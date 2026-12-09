@@ -1,0 +1,10 @@
+{
+  "distribution_names": [
+    "pytestify"
+  ],
+  "module_names": [
+    "pytestify"
+  ],
+  "test_roots": [],
+  "require_modules": []
+}
