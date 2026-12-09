@@ -1,0 +1,17 @@
+{
+  "distribution_names": [
+    "plac"
+  ],
+  "module_names": [
+    "plac"
+  ],
+  "test_roots": [
+    "doc/test_ishelve.py",
+    "doc/test_ishelve_more.py",
+    "doc/test_pi.py",
+    "doc/test_plac.py",
+    "doc/test_runp.py",
+    "doc/test_server.py"
+  ],
+  "require_modules": []
+}

@@ -1,0 +1,52 @@
+{
+  "task_id": "nl2-pdfplumber-stable",
+  "instance_id": "pdfplumber-stable",
+  "original_instance_id": "pdfplumber-stable",
+  "benchmark": "NL2RepoBench",
+  "repository": "pdfplumber-stable",
+  "repository_family": "pdfplumber",
+  "task_path": "tasks/batch300-diverse/nl2-pdfplumber-stable",
+  "task_form": "from_scratch",
+  "difficulty": "hard",
+  "difficulty_confidence": "medium",
+  "difficulty_basis": "多层几何、文字坐标、内容分类及文档生命周期相互影响",
+  "goal": "实现从 PDF 提取文字、表格和页面几何的工具",
+  "category_ids": [
+    "TEXT",
+    "TEXT.extraction",
+    "TEXT.extraction.pdf_content"
+  ],
+  "reference_available": false,
+  "reference_kind": "unavailable",
+  "preflight_status": "static_checked_runtime_pending",
+  "reference_evidence": "not_replayed",
+  "selection_status": "static_candidate",
+  "model_calls": 0,
+  "source_revision": "781a1da1ee41fb8edb0bed22f586d69111610edf",
+  "source_links": {
+    "dataset": "https://github.com/multimodal-art-projection/NL2RepoBench/tree/781a1da1ee41fb8edb0bed22f586d69111610edf/test_files/pdfplumber-stable",
+    "environment": "ghcr.io/multimodal-art-projection/nl2repobench/pdfplumber-stable:1.0"
+  },
+  "source_files_sha256": {
+    "start.md": "7b8ceee236e0505830d58ba1e30d97e93ef48747c7cb3ad055c6b410de7e94f8",
+    "test_case_count.txt": "284de502c9847342318c17d474733ef468fbdbe252cddf6e4b4be0676706d9d0",
+    "test_commands.json": "3bd822b96ae432d75e8a3d09a40c856f17f3164f200f1eb0fee6b684be49ace9",
+    "test_files.json": "af7f0b2bd342822f2fa8e6a9fda610570f911f30d3108379ea4184c0866727c3"
+  },
+  "instruction_sha256": "7b8ceee236e0505830d58ba1e30d97e93ef48747c7cb3ad055c6b410de7e94f8",
+  "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/pdfplumber-stable@sha256:5f1afa11a502918e9624cdc26b849d7c9351ec5ec0cd171c6118a8465e382f30",
+  "official_test_paths": [
+    "tests"
+  ],
+  "official_test_commands": [
+    "pip install -e .",
+    "pytest --continue-on-collection-errors tests"
+  ],
+  "test_evidence": "official path list plus OCI manifest; tests seal during separate verifier image build",
+  "verification_status": "Harbor 0.26.0 config syntax checked, no image build or score run",
+  "category_labels": [
+    "文本、文档与编解码",
+    "内容提取",
+    "PDF 文字、图形与表格提取"
+  ]
+}

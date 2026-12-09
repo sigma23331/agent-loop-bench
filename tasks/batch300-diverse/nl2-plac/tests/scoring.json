@@ -1,0 +1,28 @@
+{
+  "install": true,
+  "pytest_prefix": [],
+  "pytest_args": [
+    "--continue-on-collection-errors",
+    "doc/test_ishelve.py",
+    "doc/test_ishelve_more.py",
+    "doc/test_pi.py",
+    "doc/test_plac.py",
+    "doc/test_runp.py",
+    "doc/test_server.py"
+  ],
+  "installer_env": {},
+  "require_modules": [],
+  "official_commands": [
+    "pip install -e .",
+    "pytest --continue-on-collection-errors doc"
+  ],
+  "test_roots": [
+    "doc/test_ishelve.py",
+    "doc/test_ishelve_more.py",
+    "doc/test_pi.py",
+    "doc/test_plac.py",
+    "doc/test_runp.py",
+    "doc/test_server.py"
+  ],
+  "declared_count": 28
+}

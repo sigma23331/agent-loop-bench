@@ -1,0 +1,57 @@
+{
+  "task_id": "nl2-plac",
+  "instance_id": "plac",
+  "original_instance_id": "plac",
+  "benchmark": "NL2RepoBench",
+  "repository": "plac",
+  "repository_family": "plac",
+  "task_path": "tasks/batch300-diverse/nl2-plac",
+  "task_form": "from_scratch",
+  "difficulty": "medium",
+  "difficulty_confidence": "medium",
+  "difficulty_basis": "类型推断、位置参数、注解和交互式调用需要协调",
+  "goal": "把 Python 函数参数映射为命令行接口及命令工具",
+  "category_ids": [
+    "DEV",
+    "DEV.packaging",
+    "DEV.packaging.cli_framework"
+  ],
+  "reference_available": false,
+  "reference_kind": "unavailable",
+  "preflight_status": "static_checked_runtime_pending",
+  "reference_evidence": "not_replayed",
+  "selection_status": "static_candidate",
+  "model_calls": 0,
+  "source_revision": "781a1da1ee41fb8edb0bed22f586d69111610edf",
+  "source_links": {
+    "dataset": "https://github.com/multimodal-art-projection/NL2RepoBench/tree/781a1da1ee41fb8edb0bed22f586d69111610edf/test_files/plac",
+    "environment": "ghcr.io/multimodal-art-projection/nl2repobench/plac:1.0"
+  },
+  "source_files_sha256": {
+    "start.md": "fe027755364e116ccc63d2308084acd0fad5c1a9458fe09abdd7d4c687f96528",
+    "test_case_count.txt": "59e19706d51d39f66711c2653cd7eb1291c94d9b55eb14bda74ce4dc636d015a",
+    "test_commands.json": "a62e68b6d425858056f6e93029ed8dc641b4e0261f0ae49311ee039b480ab851",
+    "test_files.json": "5486a9f2ee26f4c85243b055105b4672400cacb37deee5a57001cd0b959c5449"
+  },
+  "instruction_sha256": "fe027755364e116ccc63d2308084acd0fad5c1a9458fe09abdd7d4c687f96528",
+  "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/plac@sha256:300c6477c35e43d05021f07652dbad70adc3641472eafd02434df1e5df0449e1",
+  "official_test_paths": [
+    "doc/test_ishelve.py",
+    "doc/test_ishelve_more.py",
+    "doc/test_pi.py",
+    "doc/test_plac.py",
+    "doc/test_runp.py",
+    "doc/test_server.py"
+  ],
+  "official_test_commands": [
+    "pip install -e .",
+    "pytest --continue-on-collection-errors doc"
+  ],
+  "test_evidence": "official path list plus OCI manifest; tests seal during separate verifier image build",
+  "verification_status": "Harbor 0.26.0 config syntax checked, no image build or score run",
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "构建与包管理",
+    "命令行框架与参数"
+  ]
+}

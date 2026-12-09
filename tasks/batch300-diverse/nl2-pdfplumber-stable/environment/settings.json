@@ -1,0 +1,11 @@
+{
+  "distribution_names": [
+    "pdfplumber",
+    "pdfplumber-stable"
+  ],
+  "module_names": [
+    "pdfplumber"
+  ],
+  "test_roots": [],
+  "require_modules": []
+}
