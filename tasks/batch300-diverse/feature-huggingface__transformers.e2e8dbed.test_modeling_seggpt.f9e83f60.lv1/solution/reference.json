@@ -1,0 +1,8 @@
+{
+  "files": {
+    "src/transformers/modeling_utils.py": "f38a4df35fbda7d0a8f880dbd62ddfc6aae3b9ef5ed082f73014bd277700b607",
+    "src/transformers/models/seggpt/configuration_seggpt.py": "63b10fd3006558c6c66f27b147796a47df1a5a9ab5543107671f927811c33f29",
+    "src/transformers/models/seggpt/modeling_seggpt.py": "43f76248417706dbb871b5b9e24cf08e7d0aac57f98021abede606d990b1db73"
+  },
+  "remove": []
+}

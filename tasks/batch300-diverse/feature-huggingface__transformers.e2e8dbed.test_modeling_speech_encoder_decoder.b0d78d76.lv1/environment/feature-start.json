@@ -1,0 +1,32 @@
+{
+  "original_source_file_sha256": {
+    "src/transformers/dynamic_module_utils.py": "475523898641cb4d2fa09511b106f8d4f246a2c4824b4465746bb13089b0171f",
+    "src/transformers/generation/configuration_utils.py": "4fcee4db1e9729ea848c6d3dc78e46c08473dc5d6dc1ee08806aa5b045fb7f76",
+    "src/transformers/generation/utils.py": "9090aa318ec101919e68c95a64632d6aa076dd201f1ea800e54a03ad6610763e",
+    "src/transformers/models/auto/configuration_auto.py": "6e769e49afd7b86f5310cad13ff3e2ad7a96cb12c39d36b4035f75ac35f8ea12",
+    "src/transformers/models/bert/modeling_bert.py": "c8c3a9e28bc5168aaba0b3a5483220caed65c106552f7df1454724236ea99fae",
+    "src/transformers/models/speech_to_text/configuration_speech_to_text.py": "92e1f52c35ca471c7ff40e73863295c682bab75c23606e11ec5f211efc76f890",
+    "src/transformers/models/speech_to_text/modeling_speech_to_text.py": "260e4d788039a25f0199921e9c14519ea6e6b91c4bb533c2cc146b40af981391",
+    "src/transformers/models/wav2vec2/configuration_wav2vec2.py": "394f1ce8e6ac4214aec50783cf42186afd4a0ae0905f1cdd9e593ef26cb0041d",
+    "src/transformers/models/wav2vec2/modeling_wav2vec2.py": "3588d4355edd2229698f6da41d207be149f60ea29d8e517563d29db24bede348",
+    "tests/models/speech_encoder_decoder/test_modeling_speech_encoder_decoder.py": "7c2c55beb4b7067055373978fe970d98ec4b2960bcb0ffe80dc48fdc731f34b9"
+  },
+  "mask_deleted_files": [],
+  "withheld_test_files": [
+    "tests/models/speech_encoder_decoder/test_modeling_speech_encoder_decoder.py"
+  ],
+  "masked_file_sha256": {
+    "src/transformers/dynamic_module_utils.py": "808af47a4d18eb41df06a78a1ed8e49913549730ed34b4ef86d1dbe84f88d1c6",
+    "src/transformers/generation/configuration_utils.py": "76fa4004aec29afa45f06e92550943fd0a2ead29106129623d308c53da9ed668",
+    "src/transformers/generation/utils.py": "92ea8a715088a60833d0b54f2359e43fcd7ae0ed361db31ffe97f86de4ce82ea",
+    "src/transformers/models/auto/configuration_auto.py": "356c5dc5e53304f013ff92a20950346fcab23eac209935773a19459f575a07a1",
+    "src/transformers/models/bert/modeling_bert.py": "8aa56ca96872ec728260554241a49399b11ea651133079a185992ddd2af13ab1",
+    "src/transformers/models/speech_to_text/configuration_speech_to_text.py": "c83c33b1675abd6f149bcd489fc3b7257221677aceda8982d54740863c720c19",
+    "src/transformers/models/speech_to_text/modeling_speech_to_text.py": "19a652665032fd1ee8da5bc82838dfa00eab57c5e88ddc9959c73ea40d0681de",
+    "src/transformers/models/wav2vec2/configuration_wav2vec2.py": "a3a4c9223e98561345d18f314fa5d4c86f301a52b9d0bd751f8b9b1dd003dc54",
+    "src/transformers/models/wav2vec2/modeling_wav2vec2.py": "132112e1b536a0857e003599d0674126c74f5c80b64d56e767e461c72aca9479"
+  },
+  "editable_packages": [
+    "src/transformers"
+  ]
+}

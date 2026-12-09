@@ -1,0 +1,8 @@
+{
+  "files": {
+    "src/transformers/generation/configuration_utils.py": "4fcee4db1e9729ea848c6d3dc78e46c08473dc5d6dc1ee08806aa5b045fb7f76",
+    "src/transformers/models/speech_to_text/configuration_speech_to_text.py": "92e1f52c35ca471c7ff40e73863295c682bab75c23606e11ec5f211efc76f890",
+    "src/transformers/models/speech_to_text/modeling_speech_to_text.py": "260e4d788039a25f0199921e9c14519ea6e6b91c4bb533c2cc146b40af981391"
+  },
+  "remove": []
+}

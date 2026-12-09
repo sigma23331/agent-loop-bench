@@ -1,0 +1,14 @@
+{
+  "files": {
+    "src/transformers/dynamic_module_utils.py": "475523898641cb4d2fa09511b106f8d4f246a2c4824b4465746bb13089b0171f",
+    "src/transformers/generation/configuration_utils.py": "4fcee4db1e9729ea848c6d3dc78e46c08473dc5d6dc1ee08806aa5b045fb7f76",
+    "src/transformers/generation/utils.py": "9090aa318ec101919e68c95a64632d6aa076dd201f1ea800e54a03ad6610763e",
+    "src/transformers/models/auto/configuration_auto.py": "6e769e49afd7b86f5310cad13ff3e2ad7a96cb12c39d36b4035f75ac35f8ea12",
+    "src/transformers/models/bert/modeling_bert.py": "c8c3a9e28bc5168aaba0b3a5483220caed65c106552f7df1454724236ea99fae",
+    "src/transformers/models/speech_to_text/configuration_speech_to_text.py": "92e1f52c35ca471c7ff40e73863295c682bab75c23606e11ec5f211efc76f890",
+    "src/transformers/models/speech_to_text/modeling_speech_to_text.py": "260e4d788039a25f0199921e9c14519ea6e6b91c4bb533c2cc146b40af981391",
+    "src/transformers/models/wav2vec2/configuration_wav2vec2.py": "394f1ce8e6ac4214aec50783cf42186afd4a0ae0905f1cdd9e593ef26cb0041d",
+    "src/transformers/models/wav2vec2/modeling_wav2vec2.py": "3588d4355edd2229698f6da41d207be149f60ea29d8e517563d29db24bede348"
+  },
+  "remove": []
+}

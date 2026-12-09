@@ -1,0 +1,20 @@
+{
+  "original_source_file_sha256": {
+    "src/transformers/generation/configuration_utils.py": "4fcee4db1e9729ea848c6d3dc78e46c08473dc5d6dc1ee08806aa5b045fb7f76",
+    "src/transformers/models/speech_to_text/configuration_speech_to_text.py": "92e1f52c35ca471c7ff40e73863295c682bab75c23606e11ec5f211efc76f890",
+    "src/transformers/models/speech_to_text/modeling_speech_to_text.py": "260e4d788039a25f0199921e9c14519ea6e6b91c4bb533c2cc146b40af981391",
+    "tests/models/speech_to_text/test_modeling_speech_to_text.py": "befea9d87feb55efbae95e1edc62f20003e407ce65af128035e81b95eb417fac"
+  },
+  "mask_deleted_files": [],
+  "withheld_test_files": [
+    "tests/models/speech_to_text/test_modeling_speech_to_text.py"
+  ],
+  "masked_file_sha256": {
+    "src/transformers/generation/configuration_utils.py": "76fa4004aec29afa45f06e92550943fd0a2ead29106129623d308c53da9ed668",
+    "src/transformers/models/speech_to_text/configuration_speech_to_text.py": "c83c33b1675abd6f149bcd489fc3b7257221677aceda8982d54740863c720c19",
+    "src/transformers/models/speech_to_text/modeling_speech_to_text.py": "8714470ab39be62a649b1fc961706a0fce3bba3bd57c2aa0bbcce4947e244929"
+  },
+  "editable_packages": [
+    "src/transformers"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "original_source_file_sha256": {
+    "src/transformers/modeling_utils.py": "f38a4df35fbda7d0a8f880dbd62ddfc6aae3b9ef5ed082f73014bd277700b607",
+    "src/transformers/models/seggpt/configuration_seggpt.py": "63b10fd3006558c6c66f27b147796a47df1a5a9ab5543107671f927811c33f29",
+    "src/transformers/models/seggpt/modeling_seggpt.py": "43f76248417706dbb871b5b9e24cf08e7d0aac57f98021abede606d990b1db73",
+    "tests/models/seggpt/test_modeling_seggpt.py": "322f2bb5eb9c9f61b00cf90b2ad1e603851d7b1cc0536a4ca2a485e0c03ee635"
+  },
+  "mask_deleted_files": [],
+  "withheld_test_files": [
+    "tests/models/seggpt/test_modeling_seggpt.py"
+  ],
+  "masked_file_sha256": {
+    "src/transformers/modeling_utils.py": "ee873e00bea27092454663bf1118330996f1142d36e6767649eeeecf029304cd",
+    "src/transformers/models/seggpt/configuration_seggpt.py": "4059fafde2f348a21909a0f5f25681252d8b7712b882a8920070c231878a55cf",
+    "src/transformers/models/seggpt/modeling_seggpt.py": "0f0e12410cc73dff0786fbde6e20ea183bf590eb954da615e05f198509ff7c69"
+  },
+  "editable_packages": [
+    "src/transformers"
+  ]
+}
