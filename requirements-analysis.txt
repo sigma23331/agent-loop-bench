@@ -1,0 +1,2 @@
+# Additional source-inventory dependency; Harbor stays in the existing shared environment.
+lizard==1.26.1

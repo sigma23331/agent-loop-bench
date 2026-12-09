@@ -1,0 +1,12 @@
+#!/bin/bash
+set -euo pipefail
+project_root="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)"
+bench_interpreter="${AGENT_LOOP_PYTHON:-$project_root/../evocode-bench-repro/.venv/bin/python}"
+if [[ ! -x "$bench_interpreter" ]]; then
+  printf 'Set AGENT_LOOP_PYTHON to a Python environment with Harbor 0.26.0 and requirements-analysis.txt installed.\n' >&2
+  exit 1
+fi
+export PATH="$(dirname -- "$bench_interpreter"):$PATH"
+export PYTHONDONTWRITEBYTECODE=1
+cd -- "$project_root"
+exec "$bench_interpreter" "$@"
