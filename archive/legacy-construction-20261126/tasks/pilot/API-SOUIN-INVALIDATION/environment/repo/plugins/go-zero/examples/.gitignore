@@ -1,0 +1,5 @@
+etc/
+internal/config/
+internal/logic/
+internal/svc/
+internal/types/

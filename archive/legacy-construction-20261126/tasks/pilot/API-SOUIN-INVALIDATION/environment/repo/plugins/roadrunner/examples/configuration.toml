@@ -1,0 +1,24 @@
+[velox]
+build_args = [
+    '-trimpath',
+    '-ldflags',
+    '-s -X github.com/roadrunner-server/roadrunner/v2023/internal/meta.version=${VERSION} -X github.com/roadrunner-server/roadrunner/v2023/internal/meta.buildTime=10:00:00',
+]
+
+[roadrunner]
+ref = "master"
+
+[github]
+[github.token]
+token = "GH_TOKEN"
+
+[github.plugins]
+logger = { ref = "v4.4.0", owner = "roadrunner-server", repository = "logger" }
+cache = { ref = "CURRENT_SHA", owner = "darkweak", repository = "souin", folder = "/plugins/roadrunner", replace = "/opt/plugins/roadrunner" }
+server = { ref = "v4.8.0", owner = "roadrunner-server", repository = "server" }
+gzip = { ref = "v4.3.0", owner = "roadrunner-server", repository = "gzip" }
+http = { ref = "v4.7.0", owner = "roadrunner-server", repository = "http" }
+
+[log]
+level = "debug"
+mode = "development"

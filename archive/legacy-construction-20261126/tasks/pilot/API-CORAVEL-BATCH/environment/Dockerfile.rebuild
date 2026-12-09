@@ -1,0 +1,9 @@
+FROM coravel-baseline-preflight@sha256:3273c6d493edb7799d5ffde6d996b4baa6fff2340f12880f523fc0339b7bee45 AS dotnet
+FROM agent-loop-pilot-lock:36f90f5302feedca0fe35cc490c885ed06f48577fe790bb6dee8bfa61c702a69
+COPY --from=dotnet /usr/share/dotnet /usr/share/dotnet
+COPY --from=dotnet /root/.nuget /root/.nuget
+COPY --from=dotnet /usr/lib/aarch64-linux-gnu/libicu* /usr/lib/aarch64-linux-gnu/
+ENV DOTNET_ROOT=/usr/share/dotnet DOTNET_CLI_TELEMETRY_OPTOUT=1 DOTNET_NOLOGO=1
+RUN ln -s /usr/share/dotnet/dotnet /usr/local/bin/dotnet && rm -rf /app && mkdir /app
+WORKDIR /app
+COPY repo/ /app/

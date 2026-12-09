@@ -1,0 +1,11 @@
+FROM golang:1.25.0-bookworm@sha256:81dc45d05a7444ead8c92a389621fafabc8e40f8fd1a19d7e5df14e61e98bc1a AS toolchain
+FROM agent-loop-pilot-lock:bbfa79c341836f4af70cbd6512d5f65a2e41769cba8886eeaf4699d8e32e9587
+RUN apt-get update && apt-get install -y --no-install-recommends git ripgrep patch && rm -rf /var/lib/apt/lists/*
+COPY --from=toolchain /usr/local/go /usr/local/go
+ENV PATH="/usr/local/go/bin:${PATH}" GOTOOLCHAIN=local GOPATH=/go GOMODCACHE=/go/pkg/mod GOCACHE=/root/.cache/go-build
+RUN rm -rf /app /fixtures && mkdir /app /fixtures
+COPY repo /app/
+COPY warm-tests.sh /opt/souin/warm-tests.sh
+WORKDIR /app
+RUN sh /opt/souin/warm-tests.sh
+ENV GOPROXY=off GOSUMDB=off

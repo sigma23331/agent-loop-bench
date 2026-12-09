@@ -1,0 +1,448 @@
+--- a/Src/Coravel/Queuing/Queue.cs
++++ b/Src/Coravel/Queuing/Queue.cs
+@@ -1,5 +1,4 @@
+ using System;
+-using System.Collections.Concurrent;
+ using System.Collections.Generic;
+ using System.Linq;
+ using System.Threading;
+@@ -16,214 +15,255 @@
+ {
+     public class Queue : IQueue, IQueueConfiguration
+     {
+-        private ConcurrentQueue<ActionOrAsyncFunc> _tasks = new ConcurrentQueue<ActionOrAsyncFunc>();
+-        private ConcurrentDictionary<Guid, CancellationTokenSource> _tokens = new ConcurrentDictionary<Guid, CancellationTokenSource>();
++        private sealed class Batch
++        {
++            public bool Cancelled;
++            public TaskCompletionSource<bool> Cancellation;
++        }
++        private sealed class Work
++        {
++            public ActionOrAsyncFunc Job;
++            public Batch Batch;
++            public CancellationTokenSource Token;
++            public bool CallerOwnsToken;
++            // 0 waiting (including dequeued), 1 started, 2 terminal.
++            public int State;
++        }
++        private readonly object _state = new object();
++        private readonly System.Collections.Generic.Queue<Work> _tasks = new System.Collections.Generic.Queue<Work>();
++        private readonly Dictionary<Guid, Work> _active = new Dictionary<Guid, Work>();
++        private readonly Dictionary<Guid, Batch> _batches = new Dictionary<Guid, Batch>();
++        private int _queueIsConsuming;
++        private int _tasksRunningCount;
++        private int _waitingCount;
++        private bool _shutdown;
+         private Action<Exception> _errorHandler;
+-
+         private ILogger<IQueue> _logger;
+-        private IServiceScopeFactory _scopeFactory;
+-        private IDispatcher _dispatcher;
+-        private int _queueIsConsuming = 0;
+-        private int _tasksRunningCount = 0;
++        private readonly IServiceScopeFactory _scopeFactory;
++        private readonly IDispatcher _dispatcher;
+ 
+         public Queue(IServiceScopeFactory scopeFactory, IDispatcher dispatcher)
+         {
+-            this._scopeFactory = scopeFactory;
+-            this._dispatcher = dispatcher;
++            _scopeFactory = scopeFactory;
++            _dispatcher = dispatcher;
+         }
+-
+-        public Guid QueueTask(Action task)
++        public Guid CreateBatch()
+         {
+-            var job = new ActionOrAsyncFunc(task);
+-            this._tasks.Enqueue(job);
+-            return job.Guid;
++            lock (_state)
++            {
++                if (_shutdown) throw new InvalidOperationException("Queue shutdown has begun.");
++                var id = Guid.NewGuid();
++                _batches.Add(id, new Batch());
++                return id;
++            }
+         }
+-
+-        public Guid QueueInvocable<T>() where T : IInvocable
++        private Batch FindBatch(Guid id)
+         {
+-            var job = EnqueueInvocable<T>();
+-            return job.Guid;
++            if (!_batches.TryGetValue(id, out var batch)) throw new ArgumentException("Unknown batch.", nameof(id));
++            return batch;
+         }
+-
+-        public Guid QueueInvocableWithPayload<T, TParams>(TParams payload) where T : IInvocable, IInvocableWithPayload<TParams>
++        private Guid Enqueue(ActionOrAsyncFunc job, Guid? batchId = null, CancellationTokenSource token = null, bool callerOwnsToken = false)
+         {
+-            var job = this.EnqueueInvocable<T>(invocable => {
+-                IInvocableWithPayload<TParams> invocableWithParams = (IInvocableWithPayload<TParams>) invocable;
+-                invocableWithParams.Payload = payload;
+-            });
+-            return job.Guid;
++            lock (_state)
++            {
++                Batch batch = null;
++                if (batchId.HasValue)
++                {
++                    batch = FindBatch(batchId.Value);
++                    if (_shutdown || batch.Cancelled) throw new InvalidOperationException("Batch is closed.");
++                }
++                var work = new Work { Job = job, Batch = batch, Token = token, CallerOwnsToken = callerOwnsToken };
++                _active.Add(job.Guid, work);
++                _tasks.Enqueue(work);
++                _waitingCount++;
++                return job.Guid;
++            }
+         }
+-
+-        public (Guid, CancellationTokenSource) QueueCancellableInvocable<T>() where T : IInvocable, ICancellableTask
++        public Guid QueueTask(Action task) => Enqueue(new ActionOrAsyncFunc(task));
++        public Guid QueueTask(Guid batchId, Action workItem)
+         {
+-            var tokenSource = new CancellationTokenSource();
+-            var func = this.EnqueueInvocable<T>((invocable) => {
+-                (invocable as ICancellableTask).Token = tokenSource.Token;
+-            });
+-            this._tokens.TryAdd(func.Guid, tokenSource);
+-            return (func.Guid, tokenSource);
++            if (workItem == null) throw new ArgumentNullException(nameof(workItem));
++            return Enqueue(new ActionOrAsyncFunc(workItem), batchId);
+         }
+-
+-        public Guid QueueAsyncTask(Func<Task> asyncTask)
++        public Guid QueueAsyncTask(Func<Task> asyncTask) => Enqueue(new ActionOrAsyncFunc(asyncTask));
++        public Guid QueueAsyncTask(Guid batchId, Func<Task> asyncItem)
+         {
+-            var job = new ActionOrAsyncFunc(asyncTask);
+-            this._tasks.Enqueue(job);
+-            return job.Guid;
++            if (asyncItem == null) throw new ArgumentNullException(nameof(asyncItem));
++            return Enqueue(new ActionOrAsyncFunc(asyncItem), batchId);
+         }
+-
+-        public void QueueBroadcast<TEvent>(TEvent toBroadcast) where TEvent : IEvent
++        public Guid QueueAsyncTask(Guid batchId, Func<CancellationToken, Task> asyncItem)
+         {
+-            this.QueueAsyncTask(async () => await this._dispatcher.Broadcast(toBroadcast));
++            if (asyncItem == null) throw new ArgumentNullException(nameof(asyncItem));
++            var token = new CancellationTokenSource();
++            try { return Enqueue(new ActionOrAsyncFunc(() => asyncItem(token.Token)), batchId, token); }
++            catch { token.Dispose(); throw; }
+         }
+-
+-        public IQueueConfiguration OnError(Action<Exception> errorHandler)
++        private ActionOrAsyncFunc InvocableJob<T>(Action<IInvocable> before = null) where T : IInvocable
+         {
+-            this._errorHandler = errorHandler;
+-            return this;
++            return new ActionOrAsyncFunc(async () =>
++            {
++                await using (var scope = _scopeFactory.CreateAsyncScope())
++                {
++                    if (scope.ServiceProvider.GetService(typeof(T)) is IInvocable invocable)
++                    {
++                        before?.Invoke(invocable);
++                        await invocable.Invoke();
++                    }
++                    else
++                    {
++                        _logger?.LogError($"Queued invocable {typeof(T)} is not a registered service.");
++                        throw new Exception($"Queued invocable {typeof(T)} is not a registered service.");
++                    }
++                }
++            });
+         }
+-
+-        public IQueueConfiguration LogQueuedTaskProgress(ILogger<IQueue> logger)
++        public Guid QueueInvocable<T>() where T : IInvocable => Enqueue(InvocableJob<T>());
++        public Guid QueueInvocable<T>(Guid batchId) where T : IInvocable => Enqueue(InvocableJob<T>(), batchId);
++        public Guid QueueInvocableWithPayload<T, TParams>(TParams payload) where T : IInvocable, IInvocableWithPayload<TParams>
++            => Enqueue(InvocableJob<T>(i => ((IInvocableWithPayload<TParams>)i).Payload = payload));
++        public Guid QueueInvocableWithPayload<T, TParams>(Guid batchId, TParams payload) where T : IInvocable, IInvocableWithPayload<TParams>
++            => Enqueue(InvocableJob<T>(i => ((IInvocableWithPayload<TParams>)i).Payload = payload), batchId);
++        private (Guid, CancellationTokenSource) Cancellable<T>(Guid? batchId) where T : IInvocable, ICancellableTask
+         {
+-            this._logger = logger;
+-            return this;
+-        }
+-
+-        public async Task ConsumeQueueAsync()
+-        {
++            var token = new CancellationTokenSource();
+             try
+             {
+-                Interlocked.Increment(ref this._queueIsConsuming);
+-
+-                await this.TryDispatchEvent(new QueueConsumationStarted());
+-
+-                var dequeuedTasks = this.DequeueAllTasks();
+-                var dequeuedGuids = dequeuedTasks.Select(t => t.Guid);
+-
+-                await Task.WhenAll(
+-                    dequeuedTasks
+-                        .Select(InvokeTask)
+-                        .ToArray()
+-                );
+-
+-                this.CleanTokens(dequeuedGuids);
+-
+-                await this.TryDispatchEvent(new QueueConsumationEnded());
++                var id = Enqueue(InvocableJob<T>(i => ((ICancellableTask)i).Token = token.Token), batchId, token, batchId.HasValue);
++                return (id, token);
+             }
+-            finally
+-            {
+-                Interlocked.Decrement(ref this._queueIsConsuming);
+-            }
++            catch { token.Dispose(); throw; }
+         }
+-
+-        public async Task ConsumeQueueOnShutdown() 
+-        {
+-            this.CancelAllTokens();
+-            await this.ConsumeQueueAsync();
+-        }
+-        public bool IsRunning => this._queueIsConsuming > 0;
+-
++        public (Guid, CancellationTokenSource) QueueCancellableInvocable<T>() where T : IInvocable, ICancellableTask => Cancellable<T>(null);
++        public (Guid, CancellationTokenSource) QueueCancellableInvocable<T>(Guid batchId) where T : IInvocable, ICancellableTask => Cancellable<T>(batchId);
++        public void QueueBroadcast<TEvent>(TEvent toBroadcast) where TEvent : IEvent
++            => QueueAsyncTask(async () => await _dispatcher.Broadcast(toBroadcast));
++        public void QueueBroadcast<TEvent>(Guid batchId, TEvent toBroadcast) where TEvent : IEvent
++            => QueueAsyncTask(batchId, async () => await _dispatcher.Broadcast(toBroadcast));
++        public IQueueConfiguration OnError(Action<Exception> errorHandler) { _errorHandler = errorHandler; return this; }
++        public IQueueConfiguration LogQueuedTaskProgress(ILogger<IQueue> logger) { _logger = logger; return this; }
++        public bool IsRunning { get { lock (_state) return _queueIsConsuming > 0; } }
+         public QueueMetrics GetMetrics()
+         {
+-            // See https://docs.microsoft.com/en-us/dotnet/api/system.collections.concurrent.concurrentqueue-1.count?view=net-5.0#remarks
+-            var waitingCount = this._tasks.IsEmpty
+-                ? 0
+-                : this._tasks.Count;
+-
+-            return new QueueMetrics(this._tasksRunningCount, waitingCount);
++            lock (_state) return new QueueMetrics(_tasksRunningCount, _waitingCount);
+         }
+-
+-        private void CancelAllTokens()
++        public Task CancelBatchAsync(Guid batchId)
+         {
+-            foreach(var kv in this._tokens.AsEnumerable())
++            Batch batch;
++            Work[] waiting;
++            CancellationTokenSource[] tokens;
++            lock (_state)
+             {
+-                if(!kv.Value.IsCancellationRequested)
++                batch = FindBatch(batchId);
++                if (batch.Cancellation != null) return batch.Cancellation.Task;
++                batch.Cancelled = true;
++                batch.Cancellation = new TaskCompletionSource<bool>(TaskCreationOptions.RunContinuationsAsynchronously);
++                var members = _active.Values.Where(w => w.Batch == batch).ToArray();
++                waiting = members.Where(w => w.State == 0).ToArray();
++                foreach (var work in waiting)
+                 {
+-                    kv.Value.Cancel();
++                    work.State = 2;
++                    _waitingCount--;
++                    _active.Remove(work.Job.Guid);
+                 }
++                // Disposal is deferred until this request finishes for internal tokens.
++                tokens = members.Where(w => w.Token != null).Select(w => w.Token).ToArray();
+             }
++            _ = PublishCancellation(batch, waiting, tokens);
++            return batch.Cancellation.Task;
+         }
+-
+-        private ActionOrAsyncFunc EnqueueInvocable<T>(Action<IInvocable> beforeInvoked = null) where T : IInvocable
++        private async Task PublishCancellation(Batch batch, Work[] waiting, CancellationTokenSource[] tokens)
+         {
+-            var func = new ActionOrAsyncFunc(async () =>
++            try
++            {
++                foreach (var token in tokens) RequestCancellation(token);
++                foreach (var work in waiting)
+                 {
+-                    Type invocableType = typeof(T);
+-                    // This allows us to scope the scheduled IInvocable object
+-                    // and allow DI to inject its dependencies.
+-                    await using (var scope = this._scopeFactory.CreateAsyncScope())
+-                    {
+-                        if (scope.ServiceProvider.GetService(invocableType) is IInvocable invocable)
+-                        {                            
+-                            if(beforeInvoked != null)
+-                            {                            
+-                                beforeInvoked(invocable);
+-                            }
+-
+-                            await invocable.Invoke();
+-                        }
+-                        else
+-                        {
+-                            this._logger?.LogError($"Queued invocable {invocableType} is not a registered service.");
+-                            throw new Exception($"Queued invocable {invocableType} is not a registered service.");
+-                        }
+-                    }
+-                });
+-            this._tasks.Enqueue(func);
+-            return func;
++                    await TryDispatchEvent(new QueueTaskCancelled(work.Job.Guid));
++                    if (!work.CallerOwnsToken) work.Token?.Dispose();
++                }
++                batch.Cancellation.TrySetResult(true);
++            }
++            catch (Exception error) { batch.Cancellation.TrySetException(error); }
+         }
+-
+-        private void CleanTokens(IEnumerable<Guid> guidsForTokensToClean)
++        private static void RequestCancellation(CancellationTokenSource token)
+         {
+-            foreach(var guid in guidsForTokensToClean)
++            // Completion can race this snapshot. A disposed completed token has no live work.
++            try { token.Cancel(); } catch (ObjectDisposedException) { }
++        }
++        public async Task ConsumeQueueAsync()
++        {
++            lock (_state) _queueIsConsuming++;
++            try
+             {
+-                if(this._tokens.TryRemove(guid, out var token))
++                await TryDispatchEvent(new QueueConsumationStarted());
++                Work[] work;
++                lock (_state)
+                 {
+-                    token.Dispose();
++                    work = _tasks.ToArray();
++                    _tasks.Clear();
+                 }
+-            }                   
++                await Task.WhenAll(work.Select(InvokeTask).ToArray());
++                foreach (var legacy in work.Where(w => w.Batch == null)) legacy.Token?.Dispose();
++                await TryDispatchEvent(new QueueConsumationEnded());
++            }
++            finally { lock (_state) _queueIsConsuming--; }
+         }
+-
+-        private List<ActionOrAsyncFunc> DequeueAllTasks()
++        public async Task ConsumeQueueOnShutdown()
+         {
+-            List<ActionOrAsyncFunc> dequeuedTasks = new List<ActionOrAsyncFunc>(this._tasks.Count());
+-            while (this._tasks.TryPeek(out var dummy))
++            CancellationTokenSource[] tokens;
++            lock (_state)
+             {
+-                this._tasks.TryDequeue(out var dequeuedTask);
+-                dequeuedTasks.Add(dequeuedTask);
++                _shutdown = true;
++                tokens = _active.Values.Where(w => w.Token != null).Select(w => w.Token).ToArray();
+             }
+-            return dequeuedTasks;
++            foreach (var token in tokens) RequestCancellation(token);
++            await ConsumeQueueAsync();
+         }
+-
+-        private async Task TryDispatchEvent(IEvent toBroadcast)
++        private Task TryDispatchEvent(IEvent toBroadcast) => _dispatcher == null ? Task.CompletedTask : _dispatcher.Broadcast(toBroadcast);
++        private async Task InvokeTask(Work work)
+         {
+-            if (this._dispatcher != null)
++            lock (_state)
+             {
+-                await this._dispatcher.Broadcast(toBroadcast);
++                if (work.State != 0) return;
++                work.State = 1;
++                _waitingCount--;
++                _tasksRunningCount++;
+             }
+-        }
+-
+-        private async Task InvokeTask(ActionOrAsyncFunc task)
+-        {
++            Exception error = null;
++            bool cancelled = false;
+             try
+             {
+-                Interlocked.Increment(ref this._tasksRunningCount);
+-                this._logger?.LogInformation("Queued task started...");
+-                await this.TryDispatchEvent(new QueueTaskStarted(task.Guid));
+-
+-                await task.Invoke();
+-
+-                this._logger?.LogInformation("Queued task finished...");
+-                await this.TryDispatchEvent(new QueueTaskCompleted(task.Guid));
++                _logger?.LogInformation("Queued task started...");
++                await TryDispatchEvent(new QueueTaskStarted(work.Job.Guid));
++                await work.Job.Invoke();
++                cancelled = work.Batch != null && work.Token != null && work.Token.IsCancellationRequested;
+             }
+-            catch (Exception e)
++            catch (Exception exception)
+             {
+-                await this.TryDispatchEvent(new DequeuedTaskFailed(task));
+-
+-                _errorHandler?.Invoke(e);
++                if (work.Batch != null && exception is OperationCanceledException && work.Token != null && work.Token.IsCancellationRequested)
++                    cancelled = true;
++                else error = exception;
+             }
++            try
++            {
++                // Claim terminal before invoking listeners; a listener may cancel the batch.
++                lock (_state) { work.State = 2; _active.Remove(work.Job.Guid); }
++                if (error != null)
++                {
++                    await TryDispatchEvent(new DequeuedTaskFailed(work.Job));
++                    _errorHandler?.Invoke(error);
++                }
++                else if (cancelled) await TryDispatchEvent(new QueueTaskCancelled(work.Job.Guid));
++                else
++                {
++                    _logger?.LogInformation("Queued task finished...");
++                    await TryDispatchEvent(new QueueTaskCompleted(work.Job.Guid));
++                }
++            }
+             finally
+             {
+-                Interlocked.Decrement(ref this._tasksRunningCount);
++                lock (_state) _tasksRunningCount--;
++                if (work.Batch != null && !work.CallerOwnsToken) work.Token?.Dispose();
+             }
+         }
+     }
+--- a/Src/Coravel/Queuing/Interfaces/IQueue.cs
++++ b/Src/Coravel/Queuing/Interfaces/IQueue.cs
+@@ -11,6 +11,16 @@
+     /// </summary>
+     public interface IQueue
+     {
++        Guid CreateBatch();
++        Guid QueueTask(Guid batchId, Action workItem);
++        Guid QueueAsyncTask(Guid batchId, Func<Task> asyncItem);
++        Guid QueueAsyncTask(Guid batchId, Func<CancellationToken, Task> asyncItem);
++        Guid QueueInvocable<T>(Guid batchId) where T : IInvocable;
++        Guid QueueInvocableWithPayload<T, TParams>(Guid batchId, TParams payload) where T : IInvocable, IInvocableWithPayload<TParams>;
++        (Guid, CancellationTokenSource) QueueCancellableInvocable<T>(Guid batchId) where T : IInvocable, ICancellableTask;
++        void QueueBroadcast<TEvent>(Guid batchId, TEvent toBroadcast) where TEvent : IEvent;
++        Task CancelBatchAsync(Guid batchId);
++
+         /// <summary>
+         /// Queue a new synchronous task.
+         /// </summary>
+--- /dev/null
++++ b/Src/Coravel/Queuing/Broadcast/QueueTaskCancelled.cs
+@@ -0,0 +1,10 @@
++using System;
++using Coravel.Events.Interfaces;
++namespace Coravel.Queuing.Broadcast
++{
++    public class QueueTaskCancelled : IEvent
++    {
++        public Guid TaskGuid { get; }
++        public QueueTaskCancelled(Guid taskGuid) { TaskGuid = taskGuid; }
++    }
++}

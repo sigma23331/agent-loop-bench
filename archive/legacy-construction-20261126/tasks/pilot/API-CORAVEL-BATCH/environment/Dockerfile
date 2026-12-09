@@ -1,0 +1,2 @@
+FROM agent-loop-pilot-lock:7d186efb34f690395afd602f876ef9f69bc10019f1b41902e760044f488c4682
+WORKDIR /app

@@ -1,0 +1,20 @@
+info (
+	title:   "Go-zero HTTP cache"
+	desc:    "HTTP cache support as plugin for go-zero"
+	author:  "darkweak"
+	email:   "darkweak@protonmail.com"
+	version: "v1.7.8"
+)
+
+type CacheReq {}
+
+type CacheRes {}
+
+service httpcache {
+	@handler main
+	get /:p (CacheReq) returns (CacheRes)
+
+	@handler souin_api
+	get /souin-api/:apis (CacheReq) returns (CacheRes)
+}
+
