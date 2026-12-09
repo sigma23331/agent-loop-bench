@@ -1,0 +1,28 @@
+{
+  "original_source_file_sha256": {
+    "src/transformers/data/processors/squad.py": "fd70c6d1b9f02ae7c77b26a6b4f9fd92dbc6d3e1f2a6cea839181173617fbd1b",
+    "src/transformers/models/auto/configuration_auto.py": "6e769e49afd7b86f5310cad13ff3e2ad7a96cb12c39d36b4035f75ac35f8ea12",
+    "src/transformers/models/bert/tokenization_bert.py": "15f92ca3917a52e2b2150ff8028e28a7493da350dff74a9e03d209a588f6b7df",
+    "src/transformers/models/prophetnet/configuration_prophetnet.py": "1bf0a8f59e161a09172965fe63a86c5b4ea9523205cb5aef94f3ef62e13c73ae",
+    "src/transformers/models/prophetnet/tokenization_prophetnet.py": "26c3f8130724c8378e46d700b1596b3657cb5e8fd8ae245b899c0b70a1331432",
+    "src/transformers/models/pvt/configuration_pvt.py": "85e701df12400f5a227b42f272ff0081094fc0f4fa94d67ca7fedd969f35faab",
+    "src/transformers/tokenization_utils.py": "421bac92985d01dff90e70bf96b8ba5ad1aeaab60f03acac7b8e15c33cc38841",
+    "tests/models/prophetnet/test_tokenization_prophetnet.py": "233511313574f910a25ea5e5f5af6f376f82bccf3a9dcaa0c7abbb0b89c8c493"
+  },
+  "mask_deleted_files": [],
+  "withheld_test_files": [
+    "tests/models/prophetnet/test_tokenization_prophetnet.py"
+  ],
+  "masked_file_sha256": {
+    "src/transformers/data/processors/squad.py": "0245b6afe9f8e445c7f253c4bba2fb3fdcd2b023ae6bfeec63c1f242f80ba96c",
+    "src/transformers/models/auto/configuration_auto.py": "58e78a2034a121aa26a3bc32a5a6aecc8032d840bedd51c6b870b1f80759a6bb",
+    "src/transformers/models/bert/tokenization_bert.py": "c20da1b155772373d7a333a719cf104cdec9a60835700e3ace7f9a54cd2aaf8b",
+    "src/transformers/models/prophetnet/configuration_prophetnet.py": "73f6811939593eb61dd25544746c7f4d904c86517f71209ff9781156b4c83a33",
+    "src/transformers/models/prophetnet/tokenization_prophetnet.py": "cb6f5d44fe08e331906a2aed5821c07ca62bc840ff74857d376382a8a36db942",
+    "src/transformers/models/pvt/configuration_pvt.py": "478f68b4ce19d739a1fb548f92341ee096e576cc2ba8aee3069e5c46912a8c78",
+    "src/transformers/tokenization_utils.py": "fbf707f0fd88edaccbb0ebf90714b83523b9a19ed576d87af5998300100f2eee"
+  },
+  "editable_packages": [
+    "src/transformers"
+  ]
+}

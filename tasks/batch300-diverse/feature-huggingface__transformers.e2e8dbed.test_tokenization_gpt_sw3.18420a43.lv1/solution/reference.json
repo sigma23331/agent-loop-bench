@@ -1,0 +1,7 @@
+{
+  "files": {
+    "src/transformers/tokenization_utils.py": "421bac92985d01dff90e70bf96b8ba5ad1aeaab60f03acac7b8e15c33cc38841",
+    "src/transformers/tokenization_utils_base.py": "de9a84493efbe97e5f50b8001c1cfa941cca14c8cde711a9db3d0bdbb8ebd39d"
+  },
+  "remove": []
+}

@@ -1,0 +1,16 @@
+{
+  "original_source_file_sha256": {
+    "tests/repo_utils/test_tests_fetcher.py": "a8125d7c65b90f446cd94db2c9e94a403b8a30208b7bc868153006d8d95b0fd3",
+    "utils/tests_fetcher.py": "ef341be621c330ee6fd1b791c3e9860d513b3e3fae41250e11d4417046e08bbb"
+  },
+  "mask_deleted_files": [],
+  "withheld_test_files": [
+    "tests/repo_utils/test_tests_fetcher.py"
+  ],
+  "masked_file_sha256": {
+    "utils/tests_fetcher.py": "9ac5b7d687d78152f443d9303b55d99b8b6fbaef625a9463d8c3c35f16d7aed6"
+  },
+  "editable_packages": [
+    "src/transformers"
+  ]
+}

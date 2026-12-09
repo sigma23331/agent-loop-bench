@@ -1,0 +1,18 @@
+{
+  "original_source_file_sha256": {
+    "src/transformers/tokenization_utils.py": "421bac92985d01dff90e70bf96b8ba5ad1aeaab60f03acac7b8e15c33cc38841",
+    "src/transformers/tokenization_utils_base.py": "de9a84493efbe97e5f50b8001c1cfa941cca14c8cde711a9db3d0bdbb8ebd39d",
+    "tests/models/gpt_sw3/test_tokenization_gpt_sw3.py": "9a3a20ada331730ad3428e627c3492a2630e1d32f4b9236bcb92e7e4011746e5"
+  },
+  "mask_deleted_files": [],
+  "withheld_test_files": [
+    "tests/models/gpt_sw3/test_tokenization_gpt_sw3.py"
+  ],
+  "masked_file_sha256": {
+    "src/transformers/tokenization_utils.py": "ffc054c6b0e69b957a5e3f2320ea30377ce6140cecd3528544e77e25446aefa1",
+    "src/transformers/tokenization_utils_base.py": "bd901faf1cd1be072855d9fb912c5c30536cd5175e5002a9c6f339f5502d52ce"
+  },
+  "editable_packages": [
+    "src/transformers"
+  ]
+}
