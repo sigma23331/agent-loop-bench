@@ -1,0 +1,22 @@
+--- a/unidecode/util.py
++++ b/unidecode/util.py
+@@ -1,5 +1,7 @@
+ # vim:ts=4 sw=4 expandtab softtabstop=4
+ import argparse
++import base64
++import binascii
+ import io
+ import locale
+ import os
+@@ -34,6 +36,11 @@
+             stream = open(args.path, 'rb')
+     elif args.text:
+         text = os.fsencode(args.text)
++        if args.text.startswith("base64:"):
++            try:
++                text = base64.b64decode(text[len(b"base64:"):], validate=True)
++            except (ValueError, binascii.Error):
++                fatal("Invalid base64-encoded command-line text")
+         # add a newline to the string if it comes from the
+         # command line so that the result is printed nicely
+         # on the console.

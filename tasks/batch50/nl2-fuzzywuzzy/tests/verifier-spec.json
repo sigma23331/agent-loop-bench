@@ -1,0 +1,19 @@
+{
+  "workspace": "/workspace",
+  "python": "/usr/local/bin/python",
+  "pythonpath": "/workspace",
+  "install": true,
+  "trusted_roots": [
+    "tests"
+  ],
+  "test_files": [
+    "tests"
+  ],
+  "timeout_sec": 600,
+  "archive_sha256": "d26dd6cdff27a6a71516e4e09db45c63312213630c5aa0fbc95d001f3761b34c",
+  "trusted_file_sha256": {
+    "tests/test_fuzzywuzzy.py": "9789eb0cd006d6ce04b17ff29eaf0e1ad3a98eeda98ab4a856c6be5abe24a235",
+    "tests/test_fuzzywuzzy_hypothesis.py": "d4de644e09da9dec9a1ed28ef44b44017a0efc4866eda8220688d3dece5268e5",
+    "tests/test_fuzzywuzzy_pytest.py": "6a42d3aadddfd36a64a6062bbfe617642109e596dcb5b83ba49abecec7e9d415"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "benchmark": "NL2RepoBench",
+  "instance_id": "aiofiles",
+  "original_prompt_sha256": "2b5671ee2dde81f977c03cf7894494a5f7d68241979ab8c39b0ed570938c55d0",
+  "original_test_commands": [
+    "pip install -e .",
+    "pytest --continue-on-collection-errors tests"
+  ],
+  "original_test_paths": [
+    "tests"
+  ],
+  "trusted_test_file_sha256": {
+    "tests/resources/multiline_file.txt": "a60f6837c341c5d59e1952e1e21be9fb16871467afb720083b259d3a06c7b52a",
+    "tests/resources/test_file1.txt": "84d89877f0d4041efb6bf91a16f0248f2fd573e6af05c19f96bedb9f882f7882",
+    "tests/test_os.py": "a9929e5054d2923b99bde9bc9032db953d594b1aa3a1b1c48a68a08a7947af17",
+    "tests/test_simple.py": "3d075c2900ded608d2461b2d4889133fb89c35a6a899475bf04d9f3e712785b1",
+    "tests/test_stdio.py": "596d3feeb5ceb8cf881fbd61e7bed45c2ed1bf28fcb0978bf7dd22dbcd2d696a",
+    "tests/test_tempfile.py": "c680d1017abe23c1cd980cda92308e74174a9798b047d382180cb554e98dc2df",
+    "tests/threadpool/test_binary.py": "8e85ed0eade676ad21c0fb6923946437fa25b04d3cfd6663edc8a38f0748e9eb",
+    "tests/threadpool/test_concurrency.py": "3e7d6ed5fc2725c453193b1d8cdf3112cdad7d8722cb910bf3f3b989b9cae4b3",
+    "tests/threadpool/test_open.py": "0e6c83652268c9b08655e8f6139abc164dd2cece4ebce78840a279e0ea0ff543",
+    "tests/threadpool/test_text.py": "4313ca799b620b13ef1f748c15167b5cc617e1abf45a6261ddde5bb91238af60",
+    "tests/threadpool/test_wrap.py": "ad89a409b84ab4f009050b2f90e4e611271a9c2d9d637f6ca3000066c85906b6"
+  },
+  "base_image_id": "sha256:c2c5990b82801b434d40d0be1fb21ae8b914a2336ff2486ebc7ea622924e4e7a",
+  "base_image_digests": [
+    "ghcr.io/multimodal-art-projection/nl2repobench/aiofiles@sha256:c2c5990b82801b434d40d0be1fb21ae8b914a2336ff2486ebc7ea622924e4e7a"
+  ],
+  "reference_kind": "unavailable",
+  "adaptations": [
+    "Original official dependency image; original test bytes archived separately.",
+    "Empty repository start; no reference implementation generated.",
+    "Native Harbor offline UID1000 agent and separate verifier.",
+    "Editable installation uses submitted project metadata, with no dependency download.",
+    "Environment-v2: explicit image name; precollection error recorded; NL2 preinstalled target modules removed where present."
+  ],
+  "source_directory": "/Users/sigma2331/Desktop/代码/reference_bench/NL2RepoBench/test_files/aiofiles",
+  "source_commit": "781a1da1ee41fb8edb0bed22f586d69111610edf",
+  "task_file_sha256": {
+    "environment/Dockerfile": "4e971c9a8c3df2998fdd928fc28510b34a7a0e8883905927f910961dee530cfb",
+    "environment/docker-compose.yaml": "4c76c7345562f18cdfa3a53fb8d9d6c2de08c8f0a790d83b8fb676e40d56d652",
+    "environment/sanitize.py": "c35a82bb645910ef0e7d1aa0b5aa112b8ad6171ba2e2ddb1a8bbb9d387dd89fd",
+    "environment/target-modules.json": "09baea88bcf287d0a98bf314ee6f05f815923d7dd9bb9f3c60c1dba70a7331c9",
+    "instruction.md": "2b5671ee2dde81f977c03cf7894494a5f7d68241979ab8c39b0ed570938c55d0",
+    "preflight-case.json": "cbb861c94d299a111afc59eeaec868f358f8521569bdf457e81706ce8589669f",
+    "provenance.json": "1b2468646251df4dade82045271046e0830095cf56109bab08cb57cc2f76d1e3",
+    "solution/solve.sh": "036d2dec2c30179cc12856687717dc41064fc2f22b6558c30032331bf20d041f",
+    "task.toml": "6cec6957b2c790a6871738415518f8fbba03d90f8125bac41e61ee09460fa157",
+    "tests/check.py": "21ce800f0079e8b5697a13c8135ada736bbf8d6f119c805d43ce318d33ed0794",
+    "tests/original-tests.tar.gz": "8a08ffe3905ca286864cd1d4447a4560b10e6939106372551fb6683a00027b7a",
+    "tests/test.sh": "94355bd6646ad0e95e64985185eb0a0dd6c5d132077571e438931cff24b7e306",
+    "tests/verifier-spec.json": "dd32ea865781a431ae19513a5141e7ccba136e1e8651a621dd117309cb60608e"
+  },
+  "model_calls": 0,
+  "batch50_environment_revision": "isolation-v2"
+}

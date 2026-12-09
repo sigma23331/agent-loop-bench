@@ -1,0 +1,71 @@
+{
+  "benchmark": "NL2RepoBench",
+  "instance_id": "frontmatter",
+  "original_prompt_sha256": "bbe70efdae51c6c917901b08151d3940a5ae60a2253ecc4934046370ceb0c235",
+  "original_test_commands": [
+    "pip install -e .",
+    "pytest --continue-on-collection-errors /workspace/tests"
+  ],
+  "original_test_paths": [
+    "tests"
+  ],
+  "trusted_test_file_sha256": {
+    "tests/empty/empty-frontmatter.result.json": "5edacdcce09c3db0e4812baf9a6d58dae52c7bba9b782031dbfffde3b879c298",
+    "tests/empty/empty-frontmatter.txt": "c690bb37fda2249bd31eb15642842bb4cbef73bf45f35571b0efdf05a4b8e188",
+    "tests/empty/no-frontmatter.result.json": "407ddce695c32bc779508a086f7f29ffc2e3effbbc8e6e91cb8c71d0c485fc3e",
+    "tests/empty/no-frontmatter.txt": "9c265d77dfac22a71779f355001beaf97fccb202b5e9001a1c49b6335d41c200",
+    "tests/json/hello-json.md": "5dbb358b01a2ee63d0a39e5c368f23fe40bb2cdb4749c33b147b2327ed952ec8",
+    "tests/json/hello-json.result.json": "92a00dc3cfc8f8228c4076f0f11cce3fa150fd813311c9784a71e09f7712840f",
+    "tests/stub_tests.py": "11845a828add1328440f3a89465f4fe5f2d14caae37f42a837663293f1623f3f",
+    "tests/test_docs.py": "70d97f054ee7305307294e1f7aed9cb666bddff219055e410f1c393a044aca63",
+    "tests/test_files.py": "9702d0e4203fdcd0e7c5d0526ad953c3bfb1267ea615b61d458e119d70bb723e",
+    "tests/toml/hello-toml.md": "43b640a773cc8b85d799bfdad6d68d63f1cfdbc771baa4239298c3ad94c3ec94",
+    "tests/toml/hello-toml.result.json": "4a1755f2155d85fee7cdf8ccea7fb03e1146b97deefcf2a5778ffdb79bad82c5",
+    "tests/unit_test.py": "b343b79c45a8841fa9ae048b36aae3728359db553e679a033f1bafb2130a476d",
+    "tests/yaml/chinese.result.json": "96dcc483b18c6a6be1ef85b2bb68755f60bb5fa073502986cc048292ce04cbf2",
+    "tests/yaml/chinese.txt": "8719cec6fcaffc1741254b1a2d82e4688f58f4b180055002e84c94b29e89bcae",
+    "tests/yaml/extra-dash.result.json": "dba744029ffe9de5c8318ed6cd51f3e762326685890ea32036ec97b987b03f0b",
+    "tests/yaml/extra-dash.txt": "f5816120ee39f501d2b7597c9ac7ffec03680ff0a4c8d56e7922aceb3c711c5d",
+    "tests/yaml/extra-space.result.json": "1e58bcff9d95b100d421757b53c6c7aeb60f21240b71a59d52468e3dfa3370d7",
+    "tests/yaml/extra-space.txt": "6522a03260c88b26bdd505e6b3f68f6c4e2cc3a307f5538a07b161f8c7377051",
+    "tests/yaml/hello-markdown.md": "5a3161f7085c53734b23318950fbbbdb75488bb1b3595e022628f51f5be4ca94",
+    "tests/yaml/hello-markdown.result.json": "efe017fa5b2007f3608049e621855964fac511e24af3607629b11d7092a1f98f",
+    "tests/yaml/hello-world.result.json": "6e3c5cc4588de8cbb1f543c9a58fa166c7ea36952ae312d492129f823c046c6a",
+    "tests/yaml/hello-world.txt": "b4b2aa377f1f27ee3b353762575740b87f7c58e81c850a891e0d574bba5e4aab",
+    "tests/yaml/network-diagrams.md": "cba88292ec9b47a1bbf5499a74e50370be38fa13009b80ace1036a6435012212",
+    "tests/yaml/network-diagrams.result.json": "f4f6086f3c39ee1c8a11fab7924e1acaa8b2459143f3a9e18451dae94719ef0b",
+    "tests/yaml/unpretty.md": "3be1a06f9a08fdb7434fdd71ff8f3ffc963fb61cead340d508d969ae9650e109",
+    "tests/yaml/unpretty.result.json": "7cadb4a78bd18ba84f386385a4ebde2abca3f0daa040df63f397673d56a15e49"
+  },
+  "base_image_id": "sha256:5e9697f2e453edaf6ba058444547515d11c17e2d7079e4e1d9c42851b8fed0b5",
+  "base_image_digests": [
+    "ghcr.io/multimodal-art-projection/nl2repobench/frontmatter@sha256:5e9697f2e453edaf6ba058444547515d11c17e2d7079e4e1d9c42851b8fed0b5"
+  ],
+  "reference_kind": "unavailable",
+  "adaptations": [
+    "Original official dependency image; original test bytes archived separately.",
+    "Empty repository start; no reference implementation generated.",
+    "Native Harbor offline UID1000 agent and separate verifier.",
+    "Editable installation uses submitted project metadata, with no dependency download.",
+    "Environment-v2: explicit image name; precollection error recorded; NL2 preinstalled target modules removed where present."
+  ],
+  "source_directory": "/Users/sigma2331/Desktop/代码/reference_bench/NL2RepoBench/test_files/frontmatter",
+  "source_commit": "781a1da1ee41fb8edb0bed22f586d69111610edf",
+  "task_file_sha256": {
+    "environment/Dockerfile": "7756171754d26cb770614f4b04b717f5027c34c933e8c383817bdc4a8693f7e5",
+    "environment/docker-compose.yaml": "060fbcda75eb9047b2aac8ca227546e098170a9f5b8ad09d8b0bebe2cf46ea46",
+    "environment/sanitize.py": "c35a82bb645910ef0e7d1aa0b5aa112b8ad6171ba2e2ddb1a8bbb9d387dd89fd",
+    "environment/target-modules.json": "698569933f20d4f32353319ac5b19e187ccff45dbc90fbd3ef1a04f65f8d8867",
+    "instruction.md": "bbe70efdae51c6c917901b08151d3940a5ae60a2253ecc4934046370ceb0c235",
+    "preflight-case.json": "30fa7e9ce3cbb4725d125ef5c6c9e4ea22e74ce579c84ef56cb772dd9bb18afe",
+    "provenance.json": "01b707631280803ce72437d71dad8a97b06d2701ac2a8033193566903c47dd73",
+    "solution/solve.sh": "036d2dec2c30179cc12856687717dc41064fc2f22b6558c30032331bf20d041f",
+    "task.toml": "8674a51c2c104cc605c1e93bd8e28a2c26af8eca344e2f2a703fa0081610dfd9",
+    "tests/check.py": "21ce800f0079e8b5697a13c8135ada736bbf8d6f119c805d43ce318d33ed0794",
+    "tests/original-tests.tar.gz": "3c340daefb4861539ad5dca1811ae4c84093ecd092684bab2d41b1bf90552d96",
+    "tests/test.sh": "94355bd6646ad0e95e64985185eb0a0dd6c5d132077571e438931cff24b7e306",
+    "tests/verifier-spec.json": "5b8edb9a6d2691d69856ea5caa067da3efcba28234324835dd51e167c5a6b506"
+  },
+  "model_calls": 0,
+  "batch50_environment_revision": "isolation-v2"
+}

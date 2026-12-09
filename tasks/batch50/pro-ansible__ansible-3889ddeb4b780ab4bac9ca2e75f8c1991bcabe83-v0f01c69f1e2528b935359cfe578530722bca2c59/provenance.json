@@ -1,0 +1,84 @@
+{
+  "benchmark": "SWE-bench Pro V2",
+  "instance_id": "instance_ansible__ansible-3889ddeb4b780ab4bac9ca2e75f8c1991bcabe83-v0f01c69f1e2528b935359cfe578530722bca2c59",
+  "original_prompt_sha256": "ac707156c720cc2952ebc169b02c5642d09460f85d9d72bc1c60abbea82ec60a",
+  "original_tests_sha256": {
+    "config.json": "2e4e73deba6e5d0a0e8f5e13e96189c20a5eda3a17fc74f7b4acbf5cc395bcd4",
+    "parser.py": "5bd3590c174898489d8bf55c60c7938cb8b32806ce812ad6e192651419396b6c",
+    "run_script.sh": "6266fd04d263adc7fe7356680ccc934e5a1d9668898e553c54671104487dc0f8",
+    "test.sh": "b6f26eecd87c1696a3702ee115d31f9d42f4704cf2116419cd879f66b60976d0",
+    "test_patch.patch": "f0f5e4def77c5343e5ea6f64c00fc29b7b213f7bad5d30ed356d0f810fa8032b"
+  },
+  "original_solution_sha256": {
+    "gold_patch.diff": "eb1fbd12a550c009ee958cd0f635ef1dc18f2dc4b166cae4d7f8cfb55c78626c",
+    "solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97"
+  },
+  "original_task_config": {
+    "schema_version": "1.4",
+    "artifacts": [],
+    "task": {
+      "name": "swebench-pro/instance_ansible__ansible-3889ddeb4b780ab4bac9ca2e75f8c1991bcabe83-v0f01c69f1e2528b935359cfe578530722bca2c59",
+      "version": "1.0.0",
+      "description": "",
+      "authors": [],
+      "keywords": []
+    },
+    "metadata": {
+      "author_name": "ScaleAI",
+      "author_email": "unknown",
+      "difficulty": "medium",
+      "category": "debugging",
+      "tags": [
+        "debugging",
+        "swe-bench-pro"
+      ]
+    },
+    "verifier": {
+      "network_mode": "public",
+      "timeout_sec": 3000.0,
+      "collect": [],
+      "env": {}
+    },
+    "agent": {
+      "network_mode": "no-network",
+      "timeout_sec": 3000.0
+    },
+    "environment": {
+      "network_mode": "public",
+      "build_timeout_sec": 1800.0,
+      "docker_image": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_ansible__ansible-3889ddeb4b780ab4bac9ca2e75f8c1991bcabe83-v0f01c69f1e2528b935359cfe578530722bca2c59",
+      "os": "linux",
+      "cpus": 1,
+      "memory_mb": 4096,
+      "storage_mb": 10240,
+      "mcp_servers": [],
+      "env": {}
+    },
+    "solution": {
+      "env": {}
+    }
+  },
+  "base_image_id": "sha256:5c8bdf5e74e55a3826319d098749112a5698f935617ec95c3d614031f6e5bee0",
+  "reference_kind": "official_gold_patch",
+  "adaptations": [
+    "Native Harbor local Docker, offline UID1000 agent and separate root verifier.",
+    "Original test.sh, parser, config, run_script and test patch preserved byte-for-byte.",
+    "Local preflight verifier cap1200s; original timeout preserved in provenance."
+  ],
+  "source_directory": "/Users/sigma2331/Desktop/代码/reference_bench/SWE-bench_Pro-os/v2/tasks/instance_ansible__ansible-3889ddeb4b780ab4bac9ca2e75f8c1991bcabe83-v0f01c69f1e2528b935359cfe578530722bca2c59",
+  "source_commit": "66f92766bba642462d4bbe5479e83f91f9211862",
+  "task_file_sha256": {
+    "environment/Dockerfile": "3ae7b5996f749cb430d1871f2bb16ee24728c5fcd41385a9557ddd51514f5b31",
+    "environment/docker-compose.yaml": "3e10fd8d4e2cedee60d254151f7a54e8cd334bee8b3bcbdb030bf2cda18d01aa",
+    "instruction.md": "ac707156c720cc2952ebc169b02c5642d09460f85d9d72bc1c60abbea82ec60a",
+    "solution/gold_patch.diff": "eb1fbd12a550c009ee958cd0f635ef1dc18f2dc4b166cae4d7f8cfb55c78626c",
+    "solution/solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97",
+    "task.toml": "1b9894f8320f44c003d8eb8b64587964f3480bda8e59de4aa038f2fbcbf90c93",
+    "tests/config.json": "2e4e73deba6e5d0a0e8f5e13e96189c20a5eda3a17fc74f7b4acbf5cc395bcd4",
+    "tests/parser.py": "5bd3590c174898489d8bf55c60c7938cb8b32806ce812ad6e192651419396b6c",
+    "tests/run_script.sh": "6266fd04d263adc7fe7356680ccc934e5a1d9668898e553c54671104487dc0f8",
+    "tests/test.sh": "b6f26eecd87c1696a3702ee115d31f9d42f4704cf2116419cd879f66b60976d0",
+    "tests/test_patch.patch": "f0f5e4def77c5343e5ea6f64c00fc29b7b213f7bad5d30ed356d0f810fa8032b"
+  },
+  "model_calls": 0
+}

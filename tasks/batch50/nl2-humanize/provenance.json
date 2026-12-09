@@ -1,0 +1,54 @@
+{
+  "benchmark": "NL2RepoBench",
+  "instance_id": "humanize",
+  "original_prompt_sha256": "0d10d7ec05f81d1a49eba658fa09ddc95cfb15284226ec7a05b867c2b100f3da",
+  "original_test_commands": [
+    "pip install -e .",
+    "pytest --continue-on-collection-errors tests"
+  ],
+  "original_test_paths": [
+    "tests/test_filesize.py",
+    "tests/test_i18n.py",
+    "tests/test_lists.py",
+    "tests/test_number.py",
+    "tests/test_time.py"
+  ],
+  "trusted_test_file_sha256": {
+    "tests/test_filesize.py": "0e26f32238eabcd062d14e63b03fc88abf1a463efaee0acec427662912fb93df",
+    "tests/test_i18n.py": "a42b8450fbfa775c538600b0d765db903cf1ead817fe9c6417a8fab3b9c60e04",
+    "tests/test_lists.py": "21d25dcfa078833dd88a360079310971c895497fc912a743fe871acbee512237",
+    "tests/test_number.py": "b228d3e4cea02eb57eebe33ca92b24a7be1641595edf972cd97f2ed4ac4f9278",
+    "tests/test_time.py": "174f00a4375b31d7ddbbd0e914a6578b7fb28978029580bc7369602c65dfd428"
+  },
+  "base_image_id": "sha256:18407d80e95c1a277a5e6fb66c1174b7f2b3699ec10125adc7d6e180f2f6a626",
+  "base_image_digests": [
+    "ghcr.io/multimodal-art-projection/nl2repobench/humanize@sha256:18407d80e95c1a277a5e6fb66c1174b7f2b3699ec10125adc7d6e180f2f6a626"
+  ],
+  "reference_kind": "unavailable",
+  "adaptations": [
+    "Original official dependency image; original test bytes archived separately.",
+    "Empty repository start; no reference implementation generated.",
+    "Native Harbor offline UID1000 agent and separate verifier.",
+    "Editable installation uses submitted project metadata, with no dependency download.",
+    "Environment-v2: explicit image name; precollection error recorded; NL2 preinstalled target modules removed where present."
+  ],
+  "source_directory": "/Users/sigma2331/Desktop/代码/reference_bench/NL2RepoBench/test_files/humanize",
+  "source_commit": "781a1da1ee41fb8edb0bed22f586d69111610edf",
+  "task_file_sha256": {
+    "environment/Dockerfile": "98890b65498e4ed37c3bc143a8a3896ad0c6f29d1ff05e2debd0cc7b46bbe034",
+    "environment/docker-compose.yaml": "d386a7d0b564e149d13d3663b1e02fc053c0d595c8f77e66ab024c80ee685b25",
+    "environment/sanitize.py": "c35a82bb645910ef0e7d1aa0b5aa112b8ad6171ba2e2ddb1a8bbb9d387dd89fd",
+    "environment/target-modules.json": "09871a277d88ac9bfdcdf13428f182fd21a60800d02450566cd3a1e46272081a",
+    "instruction.md": "0d10d7ec05f81d1a49eba658fa09ddc95cfb15284226ec7a05b867c2b100f3da",
+    "preflight-case.json": "c0619da4071f7511ffeb9aadbae4fc3de6b29adef4bf1b1e83360dbba3bf5f9d",
+    "provenance.json": "2958656d54005ad2c6d42751bde4b57100ec63ab605bde0fe39c419694afad32",
+    "solution/solve.sh": "036d2dec2c30179cc12856687717dc41064fc2f22b6558c30032331bf20d041f",
+    "task.toml": "7f85ac7099877a973a8e1f00db0fe5aac214983e6e205d80b1acbe1247316187",
+    "tests/check.py": "21ce800f0079e8b5697a13c8135ada736bbf8d6f119c805d43ce318d33ed0794",
+    "tests/original-tests.tar.gz": "a10e571fdd0181ab5638064f5fb007be19ea913d75fd22000ab1b9e2860452ea",
+    "tests/test.sh": "94355bd6646ad0e95e64985185eb0a0dd6c5d132077571e438931cff24b7e306",
+    "tests/verifier-spec.json": "5b1039086c671c45f8d581711ba51ba49771a89b6b7df86592adf7ea40cc6bca"
+  },
+  "model_calls": 0,
+  "batch50_environment_revision": "isolation-v2"
+}

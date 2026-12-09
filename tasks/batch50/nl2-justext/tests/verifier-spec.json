@@ -1,0 +1,24 @@
+{
+  "workspace": "/workspace",
+  "python": "/usr/local/bin/python",
+  "pythonpath": "/workspace",
+  "install": true,
+  "trusted_roots": [
+    "tests"
+  ],
+  "test_files": [
+    "tests"
+  ],
+  "timeout_sec": 600,
+  "archive_sha256": "72b076f4c5cf8b1fa8e54e5c7d78015771b482d30d760ba9a948bfaeafed6204",
+  "trusted_file_sha256": {
+    "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/test_classify_paragraphs.py": "e64b0dbef65112b63da66c76d7bfbbb9eeafb1882bb76f479578d867e7b5b7d3",
+    "tests/test_core.py": "97a800b14774ae8a98fa4521113404d2da4d58e699cede2c6647cca9f77e0c8c",
+    "tests/test_dom_utils.py": "cecac886eacf252ff9390aeaa50444a0139722a52909c62e6ed3dcc7de34e093",
+    "tests/test_html_encoding.py": "56ee560e7d0e232f451b3bf12e4484fcd0afe5672a4add2960c27772be6875ca",
+    "tests/test_paths.py": "059520b8c7b88945beab77c2987e97f570d9047d6077ba93027ff75541221b7a",
+    "tests/test_sax.py": "0f857c2f3fb58ddae89b5b8169853b2c5498733eab7dc28cae66daa8c0254a60",
+    "tests/test_utils.py": "4dfa97854cf5d4460dec7edd804a8256b7f3ff11cfe9a6cb3bfe472e853d7f49"
+  }
+}

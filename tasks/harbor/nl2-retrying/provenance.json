@@ -1,0 +1,50 @@
+{
+  "benchmark": "NL2RepoBench",
+  "instance_id": "retrying",
+  "workspace": "/workspace",
+  "python": "/usr/local/bin/python",
+  "original_prompt_sha256": "cd41306283b97f81d9cb8ec14985b47acf973dea92f492b53a4e1aaa796a4168",
+  "original_prompt_source": "/Users/sigma2331/Desktop/代码/reference_bench/audit/tasks/nl2-retrying/start.md",
+  "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/retrying:1.0",
+  "base_image_id": "sha256:1302235420db9d34955c42273ebaf23df8bbee31ceeaf3c336347f54b64146fe",
+  "architecture": "amd64",
+  "reference_kind": "historical_generated_implementation_with_control_only_install_metadata",
+  "source_context": null,
+  "starter_file_sha256": {},
+  "model_calls": 0,
+  "task_semantics_modified": true,
+  "source_links": {
+    "paper": "https://arxiv.org/abs/2512.12730",
+    "code": "https://github.com/multimodal-art-projection/NL2RepoBench",
+    "data": "https://github.com/multimodal-art-projection/NL2RepoBench/tree/781a1da1ee41fb8edb0bed22f586d69111610edf/test_files"
+  },
+  "original_mask_sha256": null,
+  "adaptations": [
+    "Same original prompt, masked or empty start and original test bytes.",
+    "Native Harbor separate verifier; original install requirement preserved for empty-repo tasks.",
+    "No solution or hidden-test bundle in task image; Git history and caches removed.",
+    "Static offline Linux container; ordinary agent UID1000; trusted verifier root.",
+    "Shared source context to avoid repeated full checkouts; valid normalized test timestamps.",
+    "Pinned dependency reconstruction where old derived images were previously cleaned.",
+    "User-authorized prompt-v2 compatibility clarifications; starter, environment, reference solution and tests unchanged. Original prompt retained separately."
+  ],
+  "task_input_sha256": {
+    "environment/Dockerfile": "ea462d02e9b2282157e8f8b0095d839cb96ae49e86c2b2c45cdcfa031d291a7c",
+    "environment/build-spec.json": "5e9f2f9bb80213e4b60dd1a6b23de622c5e8d88c3bc13695076cad7fbbe49b8d",
+    "environment/docker-compose.yaml": "2edc177172446bc85e4c3d15bd5d712339893f0aba8d3b8df65d3f48c9ebcd5b",
+    "environment/sanitize.py": "42193248c2af4f5781b8c2b2173239b1b0c14e788362527125efd86dfc5ef998",
+    "instruction.md": "540656fc43cba4aa1ecdab2a452842430e3cb54c97a852f7ac475c59c6b95f79",
+    "solution/reference.tar.gz": "ddce5c914ed762cf3a2767931b01823a7f63c1a69905bce914750717cb1a732d",
+    "solution/solve.sh": "69f109b6cd38f349a14870b1ff038339e28c2c85a916aac8bdab5a76fb2f4a7e",
+    "task.toml": "dd795530781bb6638a291efcd0fa9dc862ab4f16827cf8e483f8d878c75f0bca",
+    "tests/check.py": "ba9c658304ef3678c9a4623cbfab805d7ee1c4d6a3b95e991566bcfe3f05b9c0",
+    "tests/original-tests.tar.gz": "5683ced1edff478b52b4c985f3e4ec1d0721fd474346442491dd6a29389f3a84",
+    "tests/test.sh": "94355bd6646ad0e95e64985185eb0a0dd6c5d132077571e438931cff24b7e306",
+    "tests/verifier-spec.json": "c82ff73e0549b2d918dc17ebb81975991b05340a0f4d0fd1023f2183246eba15"
+  },
+  "task_revision": "20261126-prompt-v2",
+  "revision_kind": "prompt_clarification_only",
+  "current_prompt_sha256": "540656fc43cba4aa1ecdab2a452842430e3cb54c97a852f7ac475c59c6b95f79",
+  "parent_prompt_sha256": "cd41306283b97f81d9cb8ec14985b47acf973dea92f492b53a4e1aaa796a4168",
+  "revision_record": "resources/task-revisions/20261126-prompt-v2/nl2-retrying/revision.json"
+}

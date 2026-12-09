@@ -1,0 +1,56 @@
+{
+  "benchmark": "NL2RepoBench",
+  "instance_id": "math-verify",
+  "original_prompt_sha256": "8bf5695e0d6c62abe7e069fa48a9c7bc53545780f930e417344634137a5c2c58",
+  "original_test_commands": [
+    "pip install -e .",
+    "python -m pytest --continue-on-collection-errors -n 0 tests/test_all.py  -v -s"
+  ],
+  "original_test_paths": [
+    "tests"
+  ],
+  "trusted_test_file_sha256": {
+    "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/test_all.py": "70c241178313ab9583147497b56761210056d1e81e43d2918aa978ff19825378",
+    "tests/test_boxed.py": "f4045ba514b27a39c287b0864325fae5f6a2228f6a01f282fc45ad04490af534",
+    "tests/test_configs.py": "439f8a014f79df58392545a5275c52b942d52edd24b9b540075e7bb46f8f5b85",
+    "tests/test_numina_cases.py": "fc4bbbb04e86e60eaf9e6a4921dc058ec12a52db34ed52aa991cfaf44a92d899",
+    "tests/test_open_thoughts.py": "9dbe572d48205ef86665037c75704bf450dc2bda0ea0c00402c5f65841ae273b",
+    "tests/test_raise_on_error.py": "e1d8de32380c514a2dc0fc35c842ccf0765eeb81df151da79f450ecf31bb9570",
+    "tests/test_strict.py": "ff831f7e170ef1b07ac194cf6fe8191fbfd1c0927c20b2f41c3ee4013e9f1182",
+    "tests/test_string_extraction.py": "d43750f8293279f0b0ffaab8c036b5fdfd1464428e28e1c1b565af054a52e423",
+    "tests/test_timeout.py": "016f25644d8933c8411349763bb5586a360fca64d593d0d27b3cf4052fe06264",
+    "tests/test_yujianll.py": "7d9d4561087ad3af87c3d8062daef71b7a6b879f2c71df7872ceb8c126ca151b"
+  },
+  "base_image_id": "sha256:09eeca141f24aa13c6b33dae1c255f086b4916f41cbd8cb99ca0541d7c63ce02",
+  "base_image_digests": [
+    "ghcr.io/multimodal-art-projection/nl2repobench/math-verify@sha256:09eeca141f24aa13c6b33dae1c255f086b4916f41cbd8cb99ca0541d7c63ce02"
+  ],
+  "reference_kind": "unavailable",
+  "adaptations": [
+    "Original official dependency image; original test bytes archived separately.",
+    "Empty repository start; no reference implementation generated.",
+    "Native Harbor offline UID1000 agent and separate verifier.",
+    "Editable installation uses submitted project metadata, with no dependency download.",
+    "Environment-v2: explicit image name; precollection error recorded; NL2 preinstalled target modules removed where present."
+  ],
+  "source_directory": "/Users/sigma2331/Desktop/代码/reference_bench/NL2RepoBench/test_files/math-verify",
+  "source_commit": "781a1da1ee41fb8edb0bed22f586d69111610edf",
+  "task_file_sha256": {
+    "environment/Dockerfile": "22b874a5a46a53ce7d39580b49b1b7baa1f2d573a559ba0f629f55b676b178a0",
+    "environment/docker-compose.yaml": "e7fb3d68f032f11b103fbf9438a0c6f23e9f509ec70f282507a59d3aa7f8b146",
+    "environment/sanitize.py": "c35a82bb645910ef0e7d1aa0b5aa112b8ad6171ba2e2ddb1a8bbb9d387dd89fd",
+    "environment/target-modules.json": "f353f344bf61da6970b26fb5b1505edcf8468449e8cf66c151224ac9f027f681",
+    "instruction.md": "8bf5695e0d6c62abe7e069fa48a9c7bc53545780f930e417344634137a5c2c58",
+    "preflight-case.json": "90bf1048e97d8f7d1f6ce95842e6dc296fbdaf9df2b8fc4a8f4d88730b7d5fc7",
+    "provenance.json": "0594c6518bf1197afbb9dcb4a230fe65608f79e1d2c87cb93698acf895f12f66",
+    "solution/solve.sh": "036d2dec2c30179cc12856687717dc41064fc2f22b6558c30032331bf20d041f",
+    "task.toml": "ddd598a740fe92a7ad68d78ad4e8711547c343de2548a9913110c0523918c529",
+    "tests/check.py": "21ce800f0079e8b5697a13c8135ada736bbf8d6f119c805d43ce318d33ed0794",
+    "tests/original-tests.tar.gz": "0c2c57b3d8de8603d3b31ec1269635cf06c00c5325f8b26aa6b17ca0dea16af8",
+    "tests/test.sh": "94355bd6646ad0e95e64985185eb0a0dd6c5d132077571e438931cff24b7e306",
+    "tests/verifier-spec.json": "f8ac8876f368dbc33437694ee7f80bda00dceaf09cd3621bb2af891ec5c2be6b"
+  },
+  "model_calls": 0,
+  "batch50_environment_revision": "isolation-v2"
+}

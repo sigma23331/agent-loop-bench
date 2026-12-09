@@ -1,0 +1,26 @@
+{
+  "workspace": "/workspace",
+  "python": "/usr/local/bin/python",
+  "pythonpath": "/workspace",
+  "install": true,
+  "trusted_roots": [
+    "tests/test_01_util.py",
+    "tests/test_02_gitwildmatch.py",
+    "tests/test_03_pathspec.py",
+    "tests/test_04_gitignore.py"
+  ],
+  "test_files": [
+    "tests/test_01_util.py",
+    "tests/test_02_gitwildmatch.py",
+    "tests/test_03_pathspec.py",
+    "tests/test_04_gitignore.py"
+  ],
+  "timeout_sec": 600,
+  "archive_sha256": "71d965f2edd3af014d3f4561a551894e1b5ebc0b2dba1ca1c8da1f6c7bee6b4b",
+  "trusted_file_sha256": {
+    "tests/test_01_util.py": "741e9fdb6fe1fa2923331e0491b922f7206b176c4b1fd65332ccc99583baea46",
+    "tests/test_02_gitwildmatch.py": "d23c1636b79f2cd8a89d34fd05037e5c221e36208fa5e2564ba3f9b09f24fc30",
+    "tests/test_03_pathspec.py": "6abd2c27ea3f1efa8e6786c2979390c081401eaf052f8189c1c67516604a82b6",
+    "tests/test_04_gitignore.py": "96a0b034672e6e34b7a9712f7e3bc3d92fd9a3838a0dd437c0d0f45157df7370"
+  }
+}

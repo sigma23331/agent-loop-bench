@@ -1,0 +1,49 @@
+{
+  "benchmark": "NL2RepoBench",
+  "instance_id": "unidecode",
+  "original_prompt_sha256": "e56a329f69d59c4e3eb41f8f2004d17b79b0a48728d7a898252ea429a49a02b1",
+  "original_test_commands": [
+    "pip install -e .",
+    "pytest --continue-on-collection-errors tests"
+  ],
+  "original_test_paths": [
+    "tests"
+  ],
+  "trusted_test_file_sha256": {
+    "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/test_readme.py": "800e8bcc1f019f95adde946e4419b1dde1bc2922493f855510ce28a03b408b1f",
+    "tests/test_unidecode.py": "d77834122d12c262bf2fdccbe386c70e7328056fb8797b9c9ef066d92de830e6",
+    "tests/test_utility.py": "ecdd8d249395e26c01bf951263aacf1ba8858b32bf433d352b33f7a4664b0744"
+  },
+  "base_image_id": "sha256:941e1824c14fd13d4d67c457badbd2eaf2ed39459ee75582e9f9bf31f340a795",
+  "base_image_digests": [
+    "ghcr.io/multimodal-art-projection/nl2repobench/unidecode@sha256:941e1824c14fd13d4d67c457badbd2eaf2ed39459ee75582e9f9bf31f340a795"
+  ],
+  "reference_kind": "unavailable",
+  "adaptations": [
+    "Original official dependency image; original test bytes archived separately.",
+    "Empty repository start; no reference implementation generated.",
+    "Native Harbor offline UID1000 agent and separate verifier.",
+    "Editable installation uses submitted project metadata, with no dependency download.",
+    "Environment-v2: explicit image name; precollection error recorded; NL2 preinstalled target modules removed where present."
+  ],
+  "source_directory": "/Users/sigma2331/Desktop/代码/reference_bench/NL2RepoBench/test_files/unidecode",
+  "source_commit": "781a1da1ee41fb8edb0bed22f586d69111610edf",
+  "task_file_sha256": {
+    "environment/Dockerfile": "87304c86a0477b29df640417a06ae78356b9cf1a188aa05fe199c9fc337ae2e5",
+    "environment/docker-compose.yaml": "f8a62a0c5b120b475bc9a43066e3df34087cf5a02a6fe774df80f35866e08fa9",
+    "environment/sanitize.py": "c35a82bb645910ef0e7d1aa0b5aa112b8ad6171ba2e2ddb1a8bbb9d387dd89fd",
+    "environment/target-modules.json": "ddd309c7d18e73b34a3373c0fc48db13d882e1daf25c72d1c634e440bbb0ca93",
+    "instruction.md": "e56a329f69d59c4e3eb41f8f2004d17b79b0a48728d7a898252ea429a49a02b1",
+    "preflight-case.json": "f4025f2c52f2c7d0fdce44807c7e3dfa625fd798f8e350ca273634be82d00c62",
+    "provenance.json": "71eaa136f25cb5bdbe594613c9aa592be1d3bc00e170a657ca052975efed6709",
+    "solution/solve.sh": "036d2dec2c30179cc12856687717dc41064fc2f22b6558c30032331bf20d041f",
+    "task.toml": "1691f1bb6ba25bc2ace253b1eefcc51dd3e09ca88784d8c318842fecf5c3f461",
+    "tests/check.py": "72be7688a87be31fc1e1acf7b136f1a213e74f33716885666528f2d943ea0517",
+    "tests/original-tests.tar.gz": "0820a713b2d7d0a4a68538c903be9f994cfb78aadfd418b672b515663d394b31",
+    "tests/test.sh": "94355bd6646ad0e95e64985185eb0a0dd6c5d132077571e438931cff24b7e306",
+    "tests/verifier-spec.json": "68e0898a92b2e9101342955a40cb2e36a57e7567d4d834b4677578f09962116e"
+  },
+  "model_calls": 0,
+  "batch50_environment_revision": "isolation-v2"
+}

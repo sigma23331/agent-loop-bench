@@ -1,0 +1,63 @@
+{
+  "display_id": "T22",
+  "task_id": "longcli-cs61_fa24_hog",
+  "model_calls": 0,
+  "previous_searches": [],
+  "kind": "upstream_course_implementation",
+  "adapted": false,
+  "origin": {
+    "source": "https://raw.githubusercontent.com/EndeavourChiu/CS61A/893605483446dcd1168f1a5058f5cce7e06579ef/projects/hog/hog.py",
+    "commit": "893605483446dcd1168f1a5058f5cce7e06579ef",
+    "repository": "EndeavourChiu/CS61A",
+    "path": "projects/hog/hog.py",
+    "blob_sha": "fa2081da9449108dd8e1113b6fa4cff290137de7"
+  },
+  "source_sha256": "ee2e33f0f9f9881471b2bc6460db2cdc94e105861c4137ad48e4a8efd7657a01",
+  "official_course": "https://www-inst.eecs.berkeley.edu/~cs61a/fa24/proj/hog/",
+  "course_archive": "https://insideempire.github.io/CS61A-Website-Archive/proj/hog/",
+  "source_attempts": "Frozen publisher solution is empty. The archived course page points to starters. Recovered only the implementation file with signatures matching the frozen course project from a public Fall 2024 submission.",
+  "included_files": [
+    "hog.py"
+  ],
+  "status": "validated",
+  "attempt": 1,
+  "errors": [],
+  "solution": "resources/batch100/references/T22/solution",
+  "solution_sha256": {
+    "production.tar.gz": "f04a16f19383e84ef2258044a13db1bedd166cb097bd4991822b6112d55ea106",
+    "solve.sh": "e72c4bd56e9f0980924856fd0460c592594ff14cc842ef7807d840eb3bd59591"
+  },
+  "controls": {
+    "nop": {
+      "summary": "runs/batch100-references/controls/b100-reference-t22/nop/summary.json",
+      "reward": 0.0,
+      "score": {
+        "status": "scored",
+        "original_f2p_scores": {
+          "f2p_score.json": {
+            "is_pass": 0,
+            "step_score": 0.0
+          }
+        },
+        "p2p_exit_code": 0
+      }
+    },
+    "oracle": {
+      "summary": "runs/batch100-references/controls/b100-reference-t22/oracle/summary.json",
+      "reward": 1.0,
+      "score": {
+        "status": "scored",
+        "original_f2p_scores": {
+          "f2p_score.json": {
+            "is_pass": 1,
+            "step_score": 1.0
+          }
+        },
+        "p2p_exit_code": 0
+      }
+    }
+  },
+  "submitted_diffs": [
+    "cs61-hog/hog.py"
+  ]
+}

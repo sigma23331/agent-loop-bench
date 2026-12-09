@@ -1,0 +1,84 @@
+{
+  "benchmark": "SWE-bench Pro V2",
+  "instance_id": "instance_flipt-io__flipt-967855b429f749c28c112b8cb1b15bc79157f973",
+  "original_prompt_sha256": "958891ff6502542a774c39dc4c7c054e12f7251790d28b17c7a1d34ae510fc4d",
+  "original_tests_sha256": {
+    "config.json": "86a685d1a99d07cac9416f495a5294d34b97effe77a2feb864d604b8193e5820",
+    "parser.py": "fedec88f7bb3094f8c694a517fc4894d26cc508a5e932fd2099a0355dbcbd81a",
+    "run_script.sh": "affc3e4aca5eb018274202e8e88dfcb463f936b73472737e0611c9d1eb85c055",
+    "test.sh": "b6f26eecd87c1696a3702ee115d31f9d42f4704cf2116419cd879f66b60976d0",
+    "test_patch.patch": "241045a8b55b743d65e2345466930cc26749969f88c9e676d40d0ea86b8a98bc"
+  },
+  "original_solution_sha256": {
+    "gold_patch.diff": "70094ff8b147a86c20ed8b5f008a76367b32391a1163a21a74ff9a0b1e7e5bfd",
+    "solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97"
+  },
+  "original_task_config": {
+    "schema_version": "1.4",
+    "artifacts": [],
+    "task": {
+      "name": "swebench-pro/instance_flipt-io__flipt-967855b429f749c28c112b8cb1b15bc79157f973",
+      "version": "1.0.0",
+      "description": "",
+      "authors": [],
+      "keywords": []
+    },
+    "metadata": {
+      "author_name": "ScaleAI",
+      "author_email": "unknown",
+      "difficulty": "medium",
+      "category": "debugging",
+      "tags": [
+        "debugging",
+        "swe-bench-pro"
+      ]
+    },
+    "verifier": {
+      "network_mode": "public",
+      "timeout_sec": 3000.0,
+      "collect": [],
+      "env": {}
+    },
+    "agent": {
+      "network_mode": "no-network",
+      "timeout_sec": 3000.0
+    },
+    "environment": {
+      "network_mode": "public",
+      "build_timeout_sec": 1800.0,
+      "docker_image": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_flipt-io__flipt-967855b429f749c28c112b8cb1b15bc79157f973",
+      "os": "linux",
+      "cpus": 1,
+      "memory_mb": 4096,
+      "storage_mb": 10240,
+      "mcp_servers": [],
+      "env": {}
+    },
+    "solution": {
+      "env": {}
+    }
+  },
+  "base_image_id": "sha256:dde528448f2884cae405605388c10afe5ea9cc14fef2cac3a4ac285a2e891024",
+  "reference_kind": "official_gold_patch",
+  "adaptations": [
+    "Native Harbor local Docker, offline UID1000 agent and separate root verifier.",
+    "Original test.sh, parser, config, run_script and test patch preserved byte-for-byte.",
+    "Local preflight verifier cap1200s; original timeout preserved in provenance."
+  ],
+  "source_directory": "/Users/sigma2331/Desktop/代码/reference_bench/SWE-bench_Pro-os/v2/tasks/instance_flipt-io__flipt-967855b429f749c28c112b8cb1b15bc79157f973",
+  "source_commit": "66f92766bba642462d4bbe5479e83f91f9211862",
+  "task_file_sha256": {
+    "environment/Dockerfile": "773b398c82c6afdad3bd0b739b0bd1f7c4759a2db929af193e6de8bd870621c5",
+    "environment/docker-compose.yaml": "e6cef04235fb68c58f09abf151eda5b24c208e3db7c7cf2ffbcab716c26134ef",
+    "instruction.md": "958891ff6502542a774c39dc4c7c054e12f7251790d28b17c7a1d34ae510fc4d",
+    "solution/gold_patch.diff": "70094ff8b147a86c20ed8b5f008a76367b32391a1163a21a74ff9a0b1e7e5bfd",
+    "solution/solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97",
+    "task.toml": "59cb44b795153c73756c293446153e594f54191ea331b656d0d26d7a058297e9",
+    "tests/config.json": "86a685d1a99d07cac9416f495a5294d34b97effe77a2feb864d604b8193e5820",
+    "tests/parser.py": "fedec88f7bb3094f8c694a517fc4894d26cc508a5e932fd2099a0355dbcbd81a",
+    "tests/run_script.sh": "affc3e4aca5eb018274202e8e88dfcb463f936b73472737e0611c9d1eb85c055",
+    "tests/test.sh": "b6f26eecd87c1696a3702ee115d31f9d42f4704cf2116419cd879f66b60976d0",
+    "tests/test_patch.patch": "241045a8b55b743d65e2345466930cc26749969f88c9e676d40d0ea86b8a98bc"
+  },
+  "model_calls": 0
+}

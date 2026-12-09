@@ -1,0 +1,21 @@
+schema_version = "1.4"
+source = "pro-internetarchive__openlibrary-e8084193a895d8ee81200f49093389a3887479ce-ve8c8d62a2b60610a3c4631f5f23ed866bada9818"
+artifacts = [{source = "/app", exclude = [".git", "__pycache__", "*.pyc", ".pytest_cache", "test_output"]}]
+
+[metadata]
+batch = "batch50-static-v1"
+
+[agent]
+timeout_sec = 3600
+user = "1000:1000"
+
+[verifier]
+timeout_sec = 1380
+environment_mode = "separate"
+user = "root"
+
+[environment]
+build_timeout_sec = 900
+cpus = 2
+memory_mb = 4096
+workdir = "/app"

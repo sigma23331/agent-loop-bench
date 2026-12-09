@@ -1,0 +1,9 @@
+{
+  "workspace": "/testbed",
+  "family": "packaging",
+  "source_kind": "directory",
+  "apply_mask": false,
+  "remove_f2p": [
+    "tests/test_metadata.py"
+  ]
+}

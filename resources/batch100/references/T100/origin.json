@@ -1,0 +1,105 @@
+{
+  "display_id": "T100",
+  "task_id": "nl2-python-slugify",
+  "kind": "matched_upstream_release",
+  "adapted": false,
+  "origin": {
+    "name": "python-slugify",
+    "version": "8.0.4",
+    "task_id": "nl2-python-slugify",
+    "modules": [
+      "slugify"
+    ],
+    "source": "https://files.pythonhosted.org/packages/87/c7/5e1547c44e31da50a460df93af11a535ace568ef89d7a811069ead340c4a/python-slugify-8.0.4.tar.gz",
+    "sha256": "59202371d1d05b54a9e7720c5e038f928f45daaffe41dd10822f3907b937c856",
+    "release": "https://pypi.org/project/python-slugify/8.0.4/",
+    "status": "located",
+    "source_metadata": {
+      "Changelog": "https://github.com/un33k/python-slugify/blob/master/CHANGELOG.md",
+      "Homepage": "https://github.com/un33k/python-slugify",
+      "Issues": "https://github.com/un33k/python-slugify/issues"
+    },
+    "frozen_test_functions": 82,
+    "exact_test_files": 0,
+    "exact_test_function_asts": 0,
+    "upstream_test_functions_in_sdist": 0,
+    "upload_time": "2024-02-08T18:32:45.488675Z",
+    "evidence_note": "Ranked by frozen exact test file and function signature overlap, then release shortlist."
+  },
+  "production_files_before_packaging": {
+    "CHANGELOG.md": "37fa6e576a03ca58eac0566d73f512e0ffdb7dd395735810b2bd9fa8d60c537b",
+    "LICENSE": "30ba4dc69a9f4dce132dd703937c7a93b573e2524604d2d5f92c5066514c0d4f",
+    "MANIFEST.in": "e8639fe98578d680ddc31a93c05a87eb9f81fb79ff5cda9f92fd6f136d4e034a",
+    "README.md": "432884833efec537c14363f6ffb4aab291c17030cd0816f50c9ae66307c93f5f",
+    "setup.cfg": "1c473cbaee8da5fc46e7f0158794af5cea4414c34a3cf3f180c2001f5e38bd3e",
+    "setup.py": "d61f2756098b559278668e1ef47a1abb514956473580784e8412be50eb490f9c",
+    "slugify/__init__.py": "43ef5b28242ff3db9fddb26bff21f130f84159737c602ce5c50c0afe476979f2",
+    "slugify/__main__.py": "d64bfc035e5383fdfe96bc11495b87a18b80f3fca4beb6b73a1080d31628d5c6",
+    "slugify/__version__.py": "0e1df2e0c9d602334919b6a8466ddd7e2cadc85fa20f977edce09f1b297ffd8f",
+    "slugify/py.typed": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "slugify/slugify.py": "3103ecc34bb68362d4fbc0414fb2b40ce946b40848c68287403e1f5a5b4a9656",
+    "slugify/special.py": "f1b1c03c69d9fb591eb96e31d9665d15755bf4b1684bb8bd268e2dcbfd83f210"
+  },
+  "archive_sha256": "ad4ace716f1d52da959fd54e1d748ac0b4ebcd7a0541fcac87804dcec82fa470",
+  "status": "validated",
+  "model_calls": 0,
+  "previous_searches": [
+    {
+      "status": "failed_setup",
+      "errors": [
+        "ValueError: Publisher image has no complete, single installed target distribution"
+      ]
+    }
+  ],
+  "attempt": 1,
+  "errors": [],
+  "solution": "resources/batch100/references/T100/solution",
+  "solution_sha256": {
+    "solve.sh": "1decf06ba44fa842064940e1b322e06d51989f3aafc25ed4b7c7abdb4e006492",
+    "upstream-production.tar.gz": "ad4ace716f1d52da959fd54e1d748ac0b4ebcd7a0541fcac87804dcec82fa470"
+  },
+  "controls": {
+    "nop": {
+      "summary": "runs/batch100-preflight/controls/nl2-python-slugify/nop/summary.json",
+      "reused_frozen_baseline": true,
+      "reward": 0.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 1,
+        "tests": 1,
+        "failures": 0,
+        "errors": 1,
+        "skipped": 0,
+        "passed": 0
+      }
+    },
+    "oracle": {
+      "summary": "runs/batch100-references/controls/b100-reference-t100/oracle/summary.json",
+      "reward": 1.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 0,
+        "tests": 82,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 82
+      }
+    }
+  },
+  "submitted_diffs": [
+    "CHANGELOG.md",
+    "LICENSE",
+    "MANIFEST.in",
+    "README.md",
+    "setup.cfg",
+    "setup.py",
+    "slugify/__init__.py",
+    "slugify/__main__.py",
+    "slugify/__version__.py",
+    "slugify/py.typed",
+    "slugify/slugify.py",
+    "slugify/special.py"
+  ],
+  "release_search_evidence": "runs/batch100-references/supplement-20261127/source-search.json"
+}

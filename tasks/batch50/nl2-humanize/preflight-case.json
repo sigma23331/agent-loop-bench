@@ -1,0 +1,14 @@
+{
+  "id": "nl2-humanize",
+  "path": "tasks/batch50/nl2-humanize",
+  "workspace": "/workspace",
+  "python": "/usr/local/bin/python",
+  "kind": "pytest",
+  "reference_available": false,
+  "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/humanize:1.0",
+  "created_at": "2026-11-26T15:20:06.330310+00:00",
+  "model_calls": 0,
+  "target_modules": [
+    "humanize"
+  ]
+}

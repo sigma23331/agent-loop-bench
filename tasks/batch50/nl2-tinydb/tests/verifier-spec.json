@@ -1,0 +1,26 @@
+{
+  "workspace": "/workspace",
+  "python": "/usr/local/bin/python",
+  "pythonpath": "/workspace",
+  "install": true,
+  "trusted_roots": [
+    "tests"
+  ],
+  "test_files": [
+    "tests"
+  ],
+  "timeout_sec": 600,
+  "archive_sha256": "53e13cd5cef651862a4a719f9a7cfc5f0ffdc9dd032fa116fd7ae24766f8b2f0",
+  "trusted_file_sha256": {
+    "tests/.coverage": "6ce275e178ef6076c0008da3d8ad9596ef45ccae0ea6748cfe8ce58a6f4be0da",
+    "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/conftest.py": "68e9a992057d8aa2789bcb5e29f69c0df03805cae86069c981f13d30e3035484",
+    "tests/test_middlewares.py": "aa5cd0b2c7cbe729629b038319aad0f7dd5cca1a92fc515a10286e10803642b8",
+    "tests/test_operations.py": "68a038e5ea331eb2b6c2cc7d38f999117d2f60ded9a7c7b1993f977bbd99eed9",
+    "tests/test_queries.py": "8d9fad4f22ed095e8302fc2cf5a1171c24805f7e859a1e403733457fdde2b24d",
+    "tests/test_storages.py": "5ae72b2f077c2b621e0622058ded264bafee3ac14236f62ca35f6ff7b34e3f00",
+    "tests/test_tables.py": "f2318f3394bbd3ed5ddbd79aa40af12846a3b5780f082bab0d3a7bd2dadd90fd",
+    "tests/test_tinydb.py": "ad2ad6c4122a583a71362b055245c3c4beff878f4e848fcddc5344bdb5c3d748",
+    "tests/test_utils.py": "12f75e9647fb974eeff2e60ce9a84a7d0862f2f2b9b2c50680144b2664f6da52"
+  }
+}

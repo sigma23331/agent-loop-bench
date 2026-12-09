@@ -1,0 +1,14 @@
+{
+  "id": "nl2-tinydb",
+  "path": "tasks/batch50/nl2-tinydb",
+  "workspace": "/workspace",
+  "python": "/usr/local/bin/python",
+  "kind": "pytest",
+  "reference_available": false,
+  "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/tinydb:1.0",
+  "created_at": "2026-11-26T14:57:21.893977+00:00",
+  "model_calls": 0,
+  "target_modules": [
+    "tinydb"
+  ]
+}

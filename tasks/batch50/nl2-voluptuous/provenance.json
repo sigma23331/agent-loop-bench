@@ -1,0 +1,48 @@
+{
+  "benchmark": "NL2RepoBench",
+  "instance_id": "voluptuous",
+  "original_prompt_sha256": "a8207cc580f09fdad8343e0000fd6104c3a78f4178bb9189a7a973f9dd7177a0",
+  "original_test_commands": [
+    "pip install -e .",
+    "pytest --continue-on-collection-errors tests"
+  ],
+  "original_test_paths": [
+    "tests"
+  ],
+  "trusted_test_file_sha256": {
+    "tests/__init__.py": "2710f89f560c1b0f33b71e99032192e913697e51d75c4e48d07b0e6536beaeee",
+    "tests/tests.md": "bd0a420208d65ace147e5a81b91dceb00e2f24d01add9114d79ce44998726e79",
+    "tests/tests.py": "6a64bb541709831d01e6f42468e2c1a3310768b6f2c4a912c261f6e7423203fa"
+  },
+  "base_image_id": "sha256:9d1deaa58ac3e73dc8de4b8d3fdc5c574830637753d71e93ce5b5cdbad0c05fd",
+  "base_image_digests": [
+    "ghcr.io/multimodal-art-projection/nl2repobench/voluptuous@sha256:9d1deaa58ac3e73dc8de4b8d3fdc5c574830637753d71e93ce5b5cdbad0c05fd"
+  ],
+  "reference_kind": "unavailable",
+  "adaptations": [
+    "Original official dependency image; original test bytes archived separately.",
+    "Empty repository start; no reference implementation generated.",
+    "Native Harbor offline UID1000 agent and separate verifier.",
+    "Editable installation uses submitted project metadata, with no dependency download.",
+    "Environment-v2: explicit image name; precollection error recorded; NL2 preinstalled target modules removed where present."
+  ],
+  "source_directory": "/Users/sigma2331/Desktop/代码/reference_bench/NL2RepoBench/test_files/voluptuous",
+  "source_commit": "781a1da1ee41fb8edb0bed22f586d69111610edf",
+  "task_file_sha256": {
+    "environment/Dockerfile": "6e9dcbad09940201781cc0af41f12bdd2d2b18f0c5910edb42bd3c72992eceac",
+    "environment/docker-compose.yaml": "2569baa769beeb859e1b7f7e50aa6546e1b81517042930f8b7613003b46204de",
+    "environment/sanitize.py": "c35a82bb645910ef0e7d1aa0b5aa112b8ad6171ba2e2ddb1a8bbb9d387dd89fd",
+    "environment/target-modules.json": "c2ea7f5ddb45d679c42c52f7985727baf0ad7e5c73209c91831566c50ac3f93b",
+    "instruction.md": "a8207cc580f09fdad8343e0000fd6104c3a78f4178bb9189a7a973f9dd7177a0",
+    "preflight-case.json": "66eaa6bc6af60210168aa9dd1c4550a4c5009b790c8dfb558b08a90c959a0f4a",
+    "provenance.json": "9a5bc445557b48684d5190fea253cebded8a3aafe4ed8f7d749e6e40b36d8781",
+    "solution/solve.sh": "036d2dec2c30179cc12856687717dc41064fc2f22b6558c30032331bf20d041f",
+    "task.toml": "2e36447b9d7ae247d2ecb418430a1ad82bcf3647e916fd4c963b607ecf781741",
+    "tests/check.py": "21ce800f0079e8b5697a13c8135ada736bbf8d6f119c805d43ce318d33ed0794",
+    "tests/original-tests.tar.gz": "b4756961ff146aacff80217803d9a99402aeb06a81110895f191c07cd6781c8d",
+    "tests/test.sh": "94355bd6646ad0e95e64985185eb0a0dd6c5d132077571e438931cff24b7e306",
+    "tests/verifier-spec.json": "f348c18d2fb4ac2e3c4ea5f3cf01332b06c9f78222317677887a3c41ee73cad1"
+  },
+  "model_calls": 0,
+  "batch50_environment_revision": "isolation-v2"
+}

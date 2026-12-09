@@ -1,0 +1,61 @@
+{
+  "display_id": "T19",
+  "task_id": "longcli-cs61_fa24_hw08",
+  "kind": "existing_model_submission",
+  "adapted": false,
+  "adaptation_note": "Original changed-file archive preserved, unpacked by Harbor oracle.",
+  "archive_sha256": "3652a961f9b50229e8e64c286651877ebe917664ad047208ee46c813e766fb46",
+  "archive_paths": [
+    "cs61_fa24_hw08/hw08.scm"
+  ],
+  "source_archive": "runs/20261127-sample10/model/T19/changed-files.tar.gz",
+  "source_diff_manifest": "runs/20261127-sample10/model/T19/changes.json",
+  "source_score": {
+    "id": "T19",
+    "reward": 1.0,
+    "model": "deepseek-flash",
+    "attempts": 11,
+    "verifier": "runs/20261127-sample10/model/T19/jobs/model/longcli-cs61_fa24_hw08__bv9mxZN/verifier",
+    "stop": "early_exit",
+    "evidence": "runs/20261127-sample10/results.json"
+  },
+  "status": "validated",
+  "model_calls": 0,
+  "attempt": 1,
+  "errors": [],
+  "solution": "resources/batch100/references/T19/solution",
+  "solution_sha256": {
+    "solve.sh": "2b933bf0a0865b6abaef40bb2efea0657e6acbf458e298b0b724e73a68a790c5",
+    "submitted.tar.gz": "3652a961f9b50229e8e64c286651877ebe917664ad047208ee46c813e766fb46"
+  },
+  "controls": {
+    "nop": {
+      "summary": "runs/batch100-references/controls/b100-reference-t19/nop/summary.json",
+      "reward": 0.0,
+      "score": {
+        "status": "scored",
+        "original_f2p_scores": {
+          "f2p_score.json": {
+            "is_pass": 0,
+            "step_score": 0.0
+          }
+        },
+        "p2p_exit_code": 0
+      }
+    },
+    "oracle": {
+      "summary": "runs/batch100-references/controls/b100-reference-t19/oracle/summary.json",
+      "reward": 1.0,
+      "score": {
+        "status": "scored",
+        "original_f2p_scores": {
+          "f2p_score.json": {
+            "is_pass": 1,
+            "step_score": 1.0
+          }
+        },
+        "p2p_exit_code": 0
+      }
+    }
+  }
+}

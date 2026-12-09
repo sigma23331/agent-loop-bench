@@ -1,0 +1,18 @@
+{
+  "workspace": "/workspace",
+  "python": "/usr/local/bin/python",
+  "pythonpath": "/workspace",
+  "install": true,
+  "trusted_roots": [
+    "tests"
+  ],
+  "test_files": [
+    "tests"
+  ],
+  "timeout_sec": 600,
+  "archive_sha256": "d6e35c48475a957f36051a33b516c08839cc6f2d0da47946df74cab3ceea5b46",
+  "trusted_file_sha256": {
+    "tests/test_jsonlines.py": "71d4e1ceb0b90bee53c51d879980ac3f954a498b555bec897eb3fbc6df6b9851",
+    "tests/test_typing.py": "e163f2eb7007f58538f8dd88cd6a5a846cc0ee01b89b77613239c3089f6e9b23"
+  }
+}

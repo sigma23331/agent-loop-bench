@@ -1,0 +1,18 @@
+{
+  "workspace": "/workspace",
+  "python": "/usr/local/bin/python",
+  "pythonpath": "/workspace",
+  "install": true,
+  "trusted_roots": [
+    "tests"
+  ],
+  "test_files": [
+    "tests"
+  ],
+  "timeout_sec": 600,
+  "archive_sha256": "78460e9c3bec03fd3f1f7ab5e1e528eaa91b98abc3ae5530c29d901ddfd84533",
+  "trusted_file_sha256": {
+    "tests/test_asteval.py": "be4bd83a98898c7ce38e010d0f97dbf62c00bddf27168082dc7c96d882b97373",
+    "tests/test_asteval_orig.py": "6353fb3f09933c7abf57612488bb238ccb06e0523c25a99ecebd8c2985c308d8"
+  }
+}

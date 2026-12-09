@@ -1,0 +1,7 @@
+{
+  "workspace": "/workspace",
+  "family": "retrying",
+  "source_kind": "empty",
+  "apply_mask": false,
+  "remove_f2p": []
+}

@@ -1,0 +1,11 @@
+{
+  "id": "pro-qutebrowser__qutebrowser-1a9e74bfaf9a9db2a510dc14572d33ded6040a57-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+  "path": "tasks/batch50/pro-qutebrowser__qutebrowser-1a9e74bfaf9a9db2a510dc14572d33ded6040a57-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+  "workspace": "/app",
+  "python": "/usr/local/bin/python3",
+  "kind": "official-pro",
+  "reference_available": true,
+  "base_image": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_qutebrowser__qutebrowser-1a9e74bfaf9a9db2a510dc14572d33ded6040a57-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+  "created_at": "2026-11-26T15:25:42.979950+00:00",
+  "model_calls": 0
+}

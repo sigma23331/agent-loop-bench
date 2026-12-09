@@ -1,0 +1,27 @@
+{
+  "workspace": "/workspace",
+  "python": "/usr/local/bin/python",
+  "pythonpath": "/workspace",
+  "install": true,
+  "trusted_roots": [
+    "tests"
+  ],
+  "test_files": [
+    "tests"
+  ],
+  "timeout_sec": 600,
+  "archive_sha256": "0c2c57b3d8de8603d3b31ec1269635cf06c00c5325f8b26aa6b17ca0dea16af8",
+  "trusted_file_sha256": {
+    "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/test_all.py": "70c241178313ab9583147497b56761210056d1e81e43d2918aa978ff19825378",
+    "tests/test_boxed.py": "f4045ba514b27a39c287b0864325fae5f6a2228f6a01f282fc45ad04490af534",
+    "tests/test_configs.py": "439f8a014f79df58392545a5275c52b942d52edd24b9b540075e7bb46f8f5b85",
+    "tests/test_numina_cases.py": "fc4bbbb04e86e60eaf9e6a4921dc058ec12a52db34ed52aa991cfaf44a92d899",
+    "tests/test_open_thoughts.py": "9dbe572d48205ef86665037c75704bf450dc2bda0ea0c00402c5f65841ae273b",
+    "tests/test_raise_on_error.py": "e1d8de32380c514a2dc0fc35c842ccf0765eeb81df151da79f450ecf31bb9570",
+    "tests/test_strict.py": "ff831f7e170ef1b07ac194cf6fe8191fbfd1c0927c20b2f41c3ee4013e9f1182",
+    "tests/test_string_extraction.py": "d43750f8293279f0b0ffaab8c036b5fdfd1464428e28e1c1b565af054a52e423",
+    "tests/test_timeout.py": "016f25644d8933c8411349763bb5586a360fca64d593d0d27b3cf4052fe06264",
+    "tests/test_yujianll.py": "7d9d4561087ad3af87c3d8062daef71b7a6b879f2c71df7872ceb8c126ca151b"
+  }
+}

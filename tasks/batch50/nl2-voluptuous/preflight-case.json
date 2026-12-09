@@ -1,0 +1,14 @@
+{
+  "id": "nl2-voluptuous",
+  "path": "tasks/batch50/nl2-voluptuous",
+  "workspace": "/workspace",
+  "python": "/usr/local/bin/python",
+  "kind": "pytest",
+  "reference_available": false,
+  "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/voluptuous:1.0",
+  "created_at": "2026-11-26T15:22:23.199310+00:00",
+  "model_calls": 0,
+  "target_modules": [
+    "voluptuous"
+  ]
+}

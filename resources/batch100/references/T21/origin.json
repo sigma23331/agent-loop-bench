@@ -1,0 +1,142 @@
+{
+  "display_id": "T21",
+  "task_id": "longcli-61810_syscall",
+  "model_calls": 0,
+  "previous_searches": [],
+  "kind": "self_authored",
+  "adapted": false,
+  "official_course": "https://pdos.csail.mit.edu/6.1810/2024/labs/syscall.html",
+  "source_attempts": "Pinned LongCLI solution is empty. Public 2024 course-derived candidate provided trace but lacked sysinfo and included unrelated exercises. Implemented the two required services directly against the frozen starter.",
+  "input_changes": {
+    "Makefile": {
+      "before": "cdd254151bcbaf5f60036d1dd5cff9ba1b4d1ebf13baade91923190462680401",
+      "after": "0fdd0e1e2a60fb4257d419546e0a3b753b77a6febd2ec1060ed059717fc2fb61"
+    },
+    "kernel/defs.h": {
+      "before": "dd3a2e833512a13f48e6afdf72523200364abafa9eb6f16278f23a482f87e6d5",
+      "after": "dcee628ad89ac16b31d86d2901dd85a88084553063ba0ad879b0a59676788470"
+    },
+    "kernel/kalloc.c": {
+      "before": "0a81a05a229b2b757f9195ad007d4ea529b21f0dcfe99f013479a30fdb8053ad",
+      "after": "0339d5fa2769e2674580911180804a3018f1ae9cfa40e7aba09664fbbc385dae"
+    },
+    "kernel/proc.c": {
+      "before": "45d273a7022beac20d6bbbb321c283d3cb7efac6ff7c380229f54cbb2d925a40",
+      "after": "e98bba065dace8b02a341f2ec503b4d9ac3b54fa2a1b507cc93d85eaaf11b729"
+    },
+    "kernel/proc.h": {
+      "before": "31a1610a91304613742e4040c3e9ef328a7af56ba16132ea5093b98c77323e58",
+      "after": "5667410ec9d26cb56bbb7317e95c91f1d35272ae4773e78c97b5905a73157109"
+    },
+    "kernel/syscall.c": {
+      "before": "6b9090433b8320c10f43963d23cc4f40fa49f9f467a3140a739186ba9c77a71d",
+      "after": "87853df25d39ee1759ab1cf9fa0dfb6d4203366b9e2358724e9203565ed62ae4"
+    },
+    "kernel/syscall.h": {
+      "before": "052c1dd992458bc23c5cdea07ecf773d05b78c913ab82b99b91efc3ce4d47cf3",
+      "after": "6374c46cec86327de968c1d5b7a063c022053f7030f68a7060ba1bec29af0985"
+    },
+    "kernel/sysproc.c": {
+      "before": "f623e5d2c2dc3004e074e5a77321e3f4c9ba69cc317fdb21546912432805925a",
+      "after": "227c24b25eec24b8d58c6b29c6ceb44341ed7a16faa82ada47be77b7fd4acccd"
+    },
+    "user/user.h": {
+      "before": "24b5caa94757c4c8965a7df9648f560e406c7d4a96708491ddc895926bc59441",
+      "after": "4a05d62ccd1759642a2b8a2b70ffb19e51d082756226a1f18b615c98e340da7b"
+    },
+    "user/usys.pl": {
+      "before": "37e2fee190822c4c5e7a7c6f65cf467d64e236aa93fba2840aae867335314736",
+      "after": "bae0fd18d87e79b53a91864f3214bc40e49a029da43ab286be6f9aa04462e9c8"
+    },
+    "time.txt": {
+      "before": null,
+      "after": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    "answers-syscall.txt": {
+      "before": null,
+      "after": "5dabc382465fc8f04f32d38ff4cf4f5055d725f61a68ae23bfcb263fea2ddb9d"
+    }
+  },
+  "status": "validated",
+  "attempt": 2,
+  "errors": [],
+  "solution": "resources/batch100/references/T21/solution",
+  "solution_sha256": {
+    "production.tar.gz": "2d0103084093e0a1f465e8a969ba273b06ea1fa11038546d838bc29968d17616",
+    "solve.sh": "22803294ba5912fe40975dae658b92f4549354fa34574b588c0376b0b023fecb"
+  },
+  "controls": {
+    "nop": {
+      "summary": "runs/batch100-references/controls/b100-reference-t21/attempt-2/nop/summary.json",
+      "reward": 0.0,
+      "score": {
+        "status": "scored",
+        "original_f2p_scores": {
+          "f2p_score.json": {
+            "is_pass": 0,
+            "step_score": 0.0
+          }
+        },
+        "p2p_exit_code": 0
+      }
+    },
+    "oracle": {
+      "summary": "runs/batch100-references/controls/b100-reference-t21/attempt-2/oracle/summary.json",
+      "reward": 1.0,
+      "score": {
+        "status": "scored",
+        "original_f2p_scores": {
+          "f2p_score.json": {
+            "is_pass": 1,
+            "step_score": 1.0
+          }
+        },
+        "p2p_exit_code": 0
+      }
+    }
+  },
+  "submitted_diffs": [
+    "syscall/Makefile",
+    "syscall/answers-syscall.txt",
+    "syscall/kernel/defs.h",
+    "syscall/kernel/kalloc.c",
+    "syscall/kernel/proc.c",
+    "syscall/kernel/proc.h",
+    "syscall/kernel/syscall.c",
+    "syscall/kernel/syscall.h",
+    "syscall/kernel/sysproc.c",
+    "syscall/time.txt",
+    "syscall/user/user.h",
+    "syscall/user/usys.pl"
+  ],
+  "first_clean_replay": {
+    "nop": {
+      "summary": "runs/batch100-references/controls/b100-reference-t21/nop/summary.json",
+      "reward": 0.0,
+      "score": {
+        "status": "scored",
+        "original_f2p_scores": {
+          "f2p_score.json": {
+            "is_pass": 0,
+            "step_score": 0.0
+          }
+        },
+        "p2p_exit_code": 0
+      }
+    },
+    "oracle": {
+      "summary": "runs/batch100-references/controls/b100-reference-t21/oracle/summary.json",
+      "reward": 1.0,
+      "score": {
+        "status": "scored",
+        "original_f2p_scores": {
+          "f2p_score.json": {
+            "is_pass": 1,
+            "step_score": 1.0
+          }
+        },
+        "p2p_exit_code": 0
+      }
+    }
+  }
+}

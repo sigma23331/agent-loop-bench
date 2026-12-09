@@ -1,0 +1,44 @@
+{
+  "workspace": "/workspace",
+  "python": "/usr/local/bin/python",
+  "pythonpath": "/workspace",
+  "install": true,
+  "trusted_roots": [
+    "tests"
+  ],
+  "test_files": [
+    "tests"
+  ],
+  "timeout_sec": 600,
+  "archive_sha256": "0f7a90409153312adebfa294d21b5f0784e504333c276b3e2ee5715e0486206a",
+  "trusted_file_sha256": {
+    "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/conftest.py": "78a520624361004ba4d9928e332b8df9e99279bff81d73aa735e58b8fc4d7f60",
+    "tests/files/_Make_DirEntry.sql": "477c6e434484000c6d34d8a1189b636c8595a906bbfdaead27110d33be192361",
+    "tests/files/begintag.sql": "eaf3ccbbe3e8a519ec00d95e875cf2063da21be757e85fdd15c3e11627ca350f",
+    "tests/files/begintag_2.sql": "d2deb7406afd541424617d618413d632b079bd650622a58d797df197f92eead2",
+    "tests/files/casewhen_procedure.sql": "e2fffb5d1c32f750b652231ef6a8267797f91d902dd5fbd09cdafa1490d7a9f5",
+    "tests/files/dashcomment.sql": "77d2a0426573b95fea0f33ff300d29d8779d69f4d6aae52588d45832cc97a7f9",
+    "tests/files/encoding_gbk.sql": "b46e2aa2afd9973c1ecf6a1778b65c1b9c32eac1679d2dd733bff93bd8f71403",
+    "tests/files/encoding_utf8.sql": "abd229df1799a0e3cacf0262439ac446a6f9e1475a061a836d54f7bf71537dce",
+    "tests/files/function.sql": "f7ebcddcfa7366ac9ef1f2042e85980b9d1b709376504fbcac2fbaf31d500438",
+    "tests/files/function_psql.sql": "374d3ad5a85b295656c80891414575d2e914b7d44441cf0c301c8ba7823ba6e2",
+    "tests/files/function_psql2.sql": "ca09b0d5ec71d6b14c3547bd1f50bbb43a3c41c67a82ea7da7925b4a360978eb",
+    "tests/files/function_psql3.sql": "ab11189f23be717c821e84b61a43d65be26898aab0ddc3312dd4c017460e8eb2",
+    "tests/files/function_psql4.sql": "855912b6749f5252ee5a9d0a701e3fd00e8436b50953d4cb21ad66e8bab836dc",
+    "tests/files/huge_select.sql": "2833206b9559cbbac1bb0cb9c15fb66a593528ec47ae5b8168a56550903658e7",
+    "tests/files/multiple_case_in_begin.sql": "120212421cbff79b576e173d5e6f2bdd45d8a7e06cfc8379e595cdea6ee58cec",
+    "tests/files/mysql_handler.sql": "70142d797ca7acf904e77aaec0587fd578f5ce134860fd81fbe98166fcd87157",
+    "tests/files/stream.sql": "8d1fdb5798c601f75f6bbcc750d07544ea47452e78687151a39fd7eb3c4a64bb",
+    "tests/files/test_cp1251.sql": "46f1d9cafe3b6f90ee79096e434f4509f5fa725f9c1b307e9180b8e2318a90b2",
+    "tests/test_cli.py": "2283827e9658c1d785ee377a792f209bcc66ef411784706ffdf24c50030c2d46",
+    "tests/test_format.py": "4c051721c88dc46fc7eb05d94e693765ea65a789e6cb94299ed9b6b51b46d310",
+    "tests/test_grouping.py": "e553a1051a755bfabe8cfb78e633395bb9c56fe48f49b1d134d47e052aa52262",
+    "tests/test_keywords.py": "8a3575f502c3d684b9b828fa6fc092778744d2432e187672756bea821d926864",
+    "tests/test_parse.py": "3bc15350f6fc71b16f22c2a03843698041e485573bac22e923519691e840c5be",
+    "tests/test_regressions.py": "566a10844a7f4d6d214d9df7b38fca2e2477fb5e3edd12d101e3fb5a1e5f90bb",
+    "tests/test_split.py": "28d8917cc41d1755e78416e79c9ad6bd9e781938ed0ad09a12e41d771fab3d48",
+    "tests/test_tokenize.py": "59de8d033e905a3cf3ca5a99080f9cce4b0d3f66a000e4b2975331e79205faa4",
+    "tests/test_utils.py": "ee8af555aff705d379fe62a4313b9f7c20d96049dd2e2967db62cb28615e8aeb"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "display_id": "T23",
+  "task_id": "nl2-tinydb",
+  "kind": "matched_upstream_release",
+  "adapted": true,
+  "origin": {
+    "version": "4.8.2",
+    "source": "https://files.pythonhosted.org/packages/a0/79/4af51e2bb214b6ea58f857c51183d92beba85b23f7ba61c983ab3de56c33/tinydb-4.8.2.tar.gz",
+    "upstream": "https://github.com/msiemens/tinydb.git",
+    "commit": "10644a0e07ad180c5b756aba272ee6b0dbd12df8",
+    "sha256": "f7dfc39b8d7fda7a1ca62a8dbb449ffd340a117c1206b68c50b1a481fb95181d",
+    "matching_method": "Jaccard over import-normalized function and assertion ASTs at frozen test paths",
+    "similarity": 1.0,
+    "matched": 474
+  },
+  "production_files_before_packaging": {
+    "LICENSE": "b0e2a2d39271e3d96b717d7be8235ac413d74797bf7f742f0801cfaad6c8c912",
+    "README.rst": "27098895ef137ed1e72ffa1651b48b9d0fe26698400f80be3dc3513e52642de0",
+    "pyproject.toml": "4318e4525086b9ab07b2269c7a6f1ff2003ad01a663b94f56e772d63655166be",
+    "tinydb/__init__.py": "28f94493eea983ea655d6285ada5827fd0cdc6eed455121ce7c6244121d51cda",
+    "tinydb/database.py": "113f0a4a5bca46aa1beb6c88cc3d71c4b0ea048768e17f8e5a46b3c522131030",
+    "tinydb/middlewares.py": "eb5b3e53a2f80bdff86bc7560e534548e573ebe4e521405db91acd6f7e3e5d36",
+    "tinydb/mypy_plugin.py": "62eff09026209ad384b88b85e7c5a804eff3ef66b20c4bd0a0fe7c9f32d15d55",
+    "tinydb/operations.py": "09fc2723fbc2327abbf5596a6328a014dd5db4c23f97ac1e87cd75dfe1c7082f",
+    "tinydb/py.typed": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tinydb/queries.py": "2deaffc39e09bb1de74ce713b509cf9aedaed4310a74c8a39c81bb10e3aff129",
+    "tinydb/storages.py": "edcd3d20cc0c684be1a1d48cfb528867777867a6e7db05bf92beee7da44d9d44",
+    "tinydb/table.py": "02fe25fc7da803487a631ac29d380e8e8b8537de7fd9b09adbfc5309248712fc",
+    "tinydb/utils.py": "196737158a888cbf2a3f33eb7b59b7748a6421556dc56fd3885f551a8f5479b9",
+    "tinydb/version.py": "4b9a66676ab9b389e574661d94f57de836fa817a4548b31efcb7dc9d542d25c1"
+  },
+  "archive_sha256": "fc99884851a03a47e2f4022f4b894cb1537ebe59b5a1a71ad6dfffa268e44a2b",
+  "status": "validated",
+  "model_calls": 0,
+  "adaptation_path": "resources/batch100/references/T23/packaging-adaptation.patch",
+  "adaptation_sha256": "7286e27e0a4e48df43caa108c079d61fa136f2245d4ad3178857d87cc8b5ffd7",
+  "attempt": 1,
+  "errors": [],
+  "solution": "resources/batch100/references/T23/solution",
+  "solution_sha256": {
+    "solve.sh": "1decf06ba44fa842064940e1b322e06d51989f3aafc25ed4b7c7abdb4e006492",
+    "upstream-production.tar.gz": "fc99884851a03a47e2f4022f4b894cb1537ebe59b5a1a71ad6dfffa268e44a2b"
+  },
+  "controls": {
+    "nop": {
+      "summary": "runs/batch100-references/controls/b100-reference-t23/nop/summary.json",
+      "reward": 0.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 1,
+        "tests": 1,
+        "failures": 0,
+        "errors": 1,
+        "skipped": 0,
+        "passed": 0
+      }
+    },
+    "oracle": {
+      "summary": "runs/batch100-references/controls/b100-reference-t23/oracle/summary.json",
+      "reward": 1.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 0,
+        "tests": 204,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 204
+      }
+    }
+  }
+}

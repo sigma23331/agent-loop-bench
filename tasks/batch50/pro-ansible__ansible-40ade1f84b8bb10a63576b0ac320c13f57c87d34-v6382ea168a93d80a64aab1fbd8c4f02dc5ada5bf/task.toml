@@ -1,0 +1,21 @@
+schema_version = "1.4"
+source = "pro-ansible__ansible-40ade1f84b8bb10a63576b0ac320c13f57c87d34-v6382ea168a93d80a64aab1fbd8c4f02dc5ada5bf"
+artifacts = [{source = "/app", exclude = [".git", "__pycache__", "*.pyc", ".pytest_cache", "test_output"]}]
+
+[metadata]
+batch = "batch50-static-v1"
+
+[agent]
+timeout_sec = 3600
+user = "1000:1000"
+
+[verifier]
+timeout_sec = 1380
+environment_mode = "separate"
+user = "root"
+
+[environment]
+build_timeout_sec = 900
+cpus = 2
+memory_mb = 4096
+workdir = "/app"

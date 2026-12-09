@@ -1,0 +1,13 @@
+services:
+  main:
+    platform: linux/amd64
+    command: ["sleep", "infinity"]
+    build:
+      network: none
+      pull: false
+    network_mode: none
+    user: "1000:1000"
+    cap_drop: [ALL]
+    cap_add: [CHOWN, FOWNER, DAC_OVERRIDE]
+    security_opt: [no-new-privileges:true]
+    pids_limit: 256

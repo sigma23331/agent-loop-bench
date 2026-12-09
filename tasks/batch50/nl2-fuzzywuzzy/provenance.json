@@ -1,0 +1,48 @@
+{
+  "benchmark": "NL2RepoBench",
+  "instance_id": "fuzzywuzzy",
+  "original_prompt_sha256": "fd7526128764d9cafa87af0d7e7e5ba7489e688bd3d4f8e47062cd530d8368ee",
+  "original_test_commands": [
+    "pip install -e .",
+    "pytest --continue-on-collection-errors tests"
+  ],
+  "original_test_paths": [
+    "tests"
+  ],
+  "trusted_test_file_sha256": {
+    "tests/test_fuzzywuzzy.py": "9789eb0cd006d6ce04b17ff29eaf0e1ad3a98eeda98ab4a856c6be5abe24a235",
+    "tests/test_fuzzywuzzy_hypothesis.py": "d4de644e09da9dec9a1ed28ef44b44017a0efc4866eda8220688d3dece5268e5",
+    "tests/test_fuzzywuzzy_pytest.py": "6a42d3aadddfd36a64a6062bbfe617642109e596dcb5b83ba49abecec7e9d415"
+  },
+  "base_image_id": "sha256:108be49ca52d07b24d49566a517556f906c6de4e3674f30fb992452efdd7c563",
+  "base_image_digests": [
+    "ghcr.io/multimodal-art-projection/nl2repobench/fuzzywuzzy@sha256:108be49ca52d07b24d49566a517556f906c6de4e3674f30fb992452efdd7c563"
+  ],
+  "reference_kind": "unavailable",
+  "adaptations": [
+    "Original official dependency image; original test bytes archived separately.",
+    "Empty repository start; no reference implementation generated.",
+    "Native Harbor offline UID1000 agent and separate verifier.",
+    "Editable installation uses submitted project metadata, with no dependency download.",
+    "Environment-v2: explicit image name; precollection error recorded; NL2 preinstalled target modules removed where present."
+  ],
+  "source_directory": "/Users/sigma2331/Desktop/代码/reference_bench/NL2RepoBench/test_files/fuzzywuzzy",
+  "source_commit": "781a1da1ee41fb8edb0bed22f586d69111610edf",
+  "task_file_sha256": {
+    "environment/Dockerfile": "979bf772a8917e091bafdc640d85b8997ded30ceef24b88a78162e85cd87b3a4",
+    "environment/docker-compose.yaml": "bd997f17c6beb555cdbafd194c2d5d25a565ba868f0092854bb814635c6d5c9c",
+    "environment/sanitize.py": "c35a82bb645910ef0e7d1aa0b5aa112b8ad6171ba2e2ddb1a8bbb9d387dd89fd",
+    "environment/target-modules.json": "489408b01067a4e0158a172603ed83a3429551698cfde996cc45b6a18bf7a2bf",
+    "instruction.md": "fd7526128764d9cafa87af0d7e7e5ba7489e688bd3d4f8e47062cd530d8368ee",
+    "preflight-case.json": "34e379542b4a97a88f0b116c3d7b5e01429d0c1524c413af8c999ff6948cca78",
+    "provenance.json": "7904f3c55c8344566ce623b0bafd75343f93ffd1159334352af976cf8c53c31f",
+    "solution/solve.sh": "036d2dec2c30179cc12856687717dc41064fc2f22b6558c30032331bf20d041f",
+    "task.toml": "3f28083d6f9083c2a5fd874df83992bd6b5a144fb5e6f84243addd08769ac067",
+    "tests/check.py": "21ce800f0079e8b5697a13c8135ada736bbf8d6f119c805d43ce318d33ed0794",
+    "tests/original-tests.tar.gz": "d26dd6cdff27a6a71516e4e09db45c63312213630c5aa0fbc95d001f3761b34c",
+    "tests/test.sh": "94355bd6646ad0e95e64985185eb0a0dd6c5d132077571e438931cff24b7e306",
+    "tests/verifier-spec.json": "9645ff711df861b239cf5970393cca5826f6206ccb491d3c971a5dc80dd17b32"
+  },
+  "model_calls": 0,
+  "batch50_environment_revision": "isolation-v2"
+}

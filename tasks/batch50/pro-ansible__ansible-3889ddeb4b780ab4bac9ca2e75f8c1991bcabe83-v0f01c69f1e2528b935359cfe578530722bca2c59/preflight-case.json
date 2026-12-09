@@ -1,0 +1,11 @@
+{
+  "id": "pro-ansible__ansible-3889ddeb4b780ab4bac9ca2e75f8c1991bcabe83-v0f01c69f1e2528b935359cfe578530722bca2c59",
+  "path": "tasks/batch50/pro-ansible__ansible-3889ddeb4b780ab4bac9ca2e75f8c1991bcabe83-v0f01c69f1e2528b935359cfe578530722bca2c59",
+  "workspace": "/app",
+  "python": "/usr/local/bin/python3",
+  "kind": "official-pro",
+  "reference_available": true,
+  "base_image": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_ansible__ansible-3889ddeb4b780ab4bac9ca2e75f8c1991bcabe83-v0f01c69f1e2528b935359cfe578530722bca2c59",
+  "created_at": "2026-11-26T15:11:33.227286+00:00",
+  "model_calls": 0
+}

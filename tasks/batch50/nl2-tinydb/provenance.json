@@ -1,0 +1,55 @@
+{
+  "benchmark": "NL2RepoBench",
+  "instance_id": "tinydb",
+  "original_prompt_sha256": "77df3249f296f9e1f525393db2db15cc67ffeddbdc7936f10382508ace1643a4",
+  "original_test_commands": [
+    "pip install -e .",
+    "pytest --continue-on-collection-errors tests"
+  ],
+  "original_test_paths": [
+    "tests"
+  ],
+  "trusted_test_file_sha256": {
+    "tests/.coverage": "6ce275e178ef6076c0008da3d8ad9596ef45ccae0ea6748cfe8ce58a6f4be0da",
+    "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/conftest.py": "68e9a992057d8aa2789bcb5e29f69c0df03805cae86069c981f13d30e3035484",
+    "tests/test_middlewares.py": "aa5cd0b2c7cbe729629b038319aad0f7dd5cca1a92fc515a10286e10803642b8",
+    "tests/test_operations.py": "68a038e5ea331eb2b6c2cc7d38f999117d2f60ded9a7c7b1993f977bbd99eed9",
+    "tests/test_queries.py": "8d9fad4f22ed095e8302fc2cf5a1171c24805f7e859a1e403733457fdde2b24d",
+    "tests/test_storages.py": "5ae72b2f077c2b621e0622058ded264bafee3ac14236f62ca35f6ff7b34e3f00",
+    "tests/test_tables.py": "f2318f3394bbd3ed5ddbd79aa40af12846a3b5780f082bab0d3a7bd2dadd90fd",
+    "tests/test_tinydb.py": "ad2ad6c4122a583a71362b055245c3c4beff878f4e848fcddc5344bdb5c3d748",
+    "tests/test_utils.py": "12f75e9647fb974eeff2e60ce9a84a7d0862f2f2b9b2c50680144b2664f6da52"
+  },
+  "base_image_id": "sha256:3db19fe6b19b93ed836def4c78e351fc95454018a3978057ffdf99e3bb2ff1cc",
+  "base_image_digests": [
+    "ghcr.io/multimodal-art-projection/nl2repobench/tinydb@sha256:3db19fe6b19b93ed836def4c78e351fc95454018a3978057ffdf99e3bb2ff1cc"
+  ],
+  "reference_kind": "unavailable",
+  "adaptations": [
+    "Original official dependency image; original test bytes archived separately.",
+    "Empty repository start; no reference implementation generated.",
+    "Native Harbor offline UID1000 agent and separate verifier.",
+    "Editable installation uses submitted project metadata, with no dependency download.",
+    "Environment-v2: explicit image name; precollection error recorded; NL2 preinstalled target modules removed where present."
+  ],
+  "source_directory": "/Users/sigma2331/Desktop/代码/reference_bench/NL2RepoBench/test_files/tinydb",
+  "source_commit": "781a1da1ee41fb8edb0bed22f586d69111610edf",
+  "task_file_sha256": {
+    "environment/Dockerfile": "d073aec857143a90ce88f972db8c72a1b4eba4000b635c09ecd2e037f725b561",
+    "environment/docker-compose.yaml": "870292a01a4055b334d5186bdf091f1dcdbb588fc3c68e86a7b9ac3ef2919b7a",
+    "environment/sanitize.py": "c35a82bb645910ef0e7d1aa0b5aa112b8ad6171ba2e2ddb1a8bbb9d387dd89fd",
+    "environment/target-modules.json": "bcacc476483698e8098c1bf32532c5a202492ce6627dd51b9e2af526ddabb1c4",
+    "instruction.md": "77df3249f296f9e1f525393db2db15cc67ffeddbdc7936f10382508ace1643a4",
+    "preflight-case.json": "e2355f2830f70111be4835bc577e8fb32e2600444d202508754e35c16bcb2fb8",
+    "provenance.json": "0b88fd40e74acad4a88d022eccba7b29cc7a16d2a83285e1accfdc4d2127b58f",
+    "solution/solve.sh": "036d2dec2c30179cc12856687717dc41064fc2f22b6558c30032331bf20d041f",
+    "task.toml": "5d367844eae459de9b8e1ed7729513c666599d43c206005bac128ed41b29ddbc",
+    "tests/check.py": "72be7688a87be31fc1e1acf7b136f1a213e74f33716885666528f2d943ea0517",
+    "tests/original-tests.tar.gz": "53e13cd5cef651862a4a719f9a7cfc5f0ffdc9dd032fa116fd7ae24766f8b2f0",
+    "tests/test.sh": "94355bd6646ad0e95e64985185eb0a0dd6c5d132077571e438931cff24b7e306",
+    "tests/verifier-spec.json": "94def808235243131cc15ec0c1af96f58f56db668c39dfe12afb0b22bfc5851b"
+  },
+  "model_calls": 0,
+  "batch50_environment_revision": "isolation-v2"
+}

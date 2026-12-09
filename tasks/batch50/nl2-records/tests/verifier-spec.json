@@ -1,0 +1,22 @@
+{
+  "workspace": "/workspace",
+  "python": "/usr/local/bin/python",
+  "pythonpath": "/workspace",
+  "install": true,
+  "trusted_roots": [
+    "tests"
+  ],
+  "test_files": [
+    "tests"
+  ],
+  "timeout_sec": 600,
+  "archive_sha256": "93e73086b95211f926bb71e9349cbe5ea137eed8fbb610c7941f6d455de7c437",
+  "trusted_file_sha256": {
+    "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/conftest.py": "ee39073d4f9fd5e91bf740bf227096abf0d8212a12f9c9000ae398ae4636c93c",
+    "tests/test_105.py": "84558af919e0ff2256adfb026cbda8399a86f58a9c1cce51dca074fde3364073",
+    "tests/test_69.py": "58d9ba8a6b4358ece2e11b61bb70d8e14ffddbc08e2d1df1163d15ce7bc6396d",
+    "tests/test_records.py": "adaf50f977a0d0a7574995e58d75dad3935b99e4e6f696f479bda7b90aae9587",
+    "tests/test_transactions.py": "f830d4b33e36a27ed0930af28259f6f6064cd154489e64cea8fa47f7d8d2f759"
+  }
+}

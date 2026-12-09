@@ -1,0 +1,14 @@
+{
+  "id": "nl2-sqlparse",
+  "path": "tasks/batch50/nl2-sqlparse",
+  "workspace": "/workspace",
+  "python": "/usr/local/bin/python",
+  "kind": "pytest",
+  "reference_available": false,
+  "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/sqlparse:1.0",
+  "created_at": "2026-11-26T15:26:37.167505+00:00",
+  "model_calls": 0,
+  "target_modules": [
+    "sqlparse"
+  ]
+}

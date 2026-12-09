@@ -1,0 +1,93 @@
+{
+  "source_benchmark_commit": "08b25d95421f65d4600d387c5cf74e5bb3756a20",
+  "instance_id": "sympy__sympy.c1097516.test_puiseux.cd575f09.lv1",
+  "base_commit": "c1097516c793b0364c4f3fe2eeb66b15a94eedfd",
+  "repo": "sympy/sympy",
+  "F2P": [
+    "sympy/polys/tests/test_puiseux.py"
+  ],
+  "P2P": [
+    "sympy/core/tests/test_eval.py",
+    "sympy/matrices/expressions/tests/test_companion.py",
+    "sympy/liealgebras/tests/test_type_G.py",
+    "sympy/multipledispatch/tests/test_core.py",
+    "sympy/plotting/intervalmath/tests/test_intervalmath.py"
+  ],
+  "original_environment": {
+    "repository": "sympy/sympy",
+    "commit": "c109751",
+    "clone_method": "https",
+    "base_url": null,
+    "base_image": "python311",
+    "rebuild_base_image": false,
+    "rebuild_instance_image": false,
+    "custom_instance_image_build": [],
+    "pre_install": [],
+    "install": "pip install -e .",
+    "pip_packages": [
+      "mpmath",
+      "pytest",
+      "pytest-xdist",
+      "pytest-timeout",
+      "pytest-split",
+      "pytest-doctestplus",
+      "hypothesis",
+      "flake8",
+      "flake8-comprehensions"
+    ],
+    "docker_specs": {
+      "run_args": {
+        "cuda_visible_devices": "6,7",
+        "shm_size": null,
+        "cap_add": []
+      },
+      "custom_docker_args": []
+    },
+    "test_scanner_cmd": [
+      "python",
+      "-m",
+      "pytest",
+      "--rootdir=.",
+      "--collect-only",
+      "-q",
+      "--tb=no",
+      "--continue-on-collection-errors"
+    ],
+    "timeout_scanner": 300,
+    "scan_cache": true,
+    "start_time": null,
+    "min_test_num": 1,
+    "max_f2p_num": -1,
+    "max_p2p_num": -1,
+    "test_cmd": "pytest -rA --tb=short --color=no",
+    "timeout_run": 600,
+    "timeout_one": 10,
+    "test_cache": true,
+    "test_dynamic_cmd": "-p no:xdist --no-header --tb=short --color=no -vv -rA",
+    "timeout_dynamic": 1200,
+    "dynamic_cache": true,
+    "llm_cache": true,
+    "batchsize_top": 5,
+    "max_depth_top": 5,
+    "min_p2p_files": 1,
+    "max_p2p_files": 5,
+    "p2p_cache": true,
+    "max_code_line_lower_bound": 3000,
+    "max_code_line_upper_bound": 5000,
+    "data_cache": true,
+    "timeout_collect": 300,
+    "f2p_pass_rate_threshold": 0.3,
+    "llm_prompt_for_case": true,
+    "library_name": "sympy",
+    "black_links": [
+      "https://github.com/sympy/sympy"
+    ],
+    "technical_docs": []
+  },
+  "original_prompt_sha256": "5c8b85b1e77ed8176785a6067b096f937feaa4e140b051ecc2564742431b69eb",
+  "source_origin": {
+    "repo": "https://github.com/sympy/sympy",
+    "commit": "c1097516c793b0364c4f3fe2eeb66b15a94eedfd",
+    "download_sha256": "9281a0506c1efd563c3958ae97647abdf9749e3b2bba6de218fe128671d4f004"
+  }
+}

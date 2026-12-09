@@ -1,0 +1,14 @@
+{
+  "id": "nl2-justext",
+  "path": "tasks/batch50/nl2-justext",
+  "workspace": "/workspace",
+  "python": "/usr/local/bin/python",
+  "kind": "pytest",
+  "reference_available": false,
+  "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/justext:1.0",
+  "created_at": "2026-11-26T14:54:14.851691+00:00",
+  "model_calls": 0,
+  "target_modules": [
+    "justext"
+  ]
+}

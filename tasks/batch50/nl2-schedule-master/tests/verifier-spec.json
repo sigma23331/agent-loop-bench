@@ -1,0 +1,17 @@
+{
+  "workspace": "/workspace",
+  "python": "/usr/local/bin/python",
+  "pythonpath": "/workspace",
+  "install": true,
+  "trusted_roots": [
+    "test_schedule.py"
+  ],
+  "test_files": [
+    "test_schedule.py"
+  ],
+  "timeout_sec": 600,
+  "archive_sha256": "0f8f91469283fd96b671e0aec67c3eabc4744750d7b78cb92bdaddbc9f5e06a3",
+  "trusted_file_sha256": {
+    "test_schedule.py": "05bba4db69922fc2a9722451e668bb0bcc86d9a1b26550864abd7a631c46c66a"
+  }
+}

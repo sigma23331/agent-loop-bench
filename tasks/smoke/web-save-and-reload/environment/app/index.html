@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Local note</title>
+    <script src="/app.js" defer></script>
+    <style>
+      body { max-width: 36rem; margin: 3rem auto; padding: 0 1rem; font: 1rem system-ui; }
+      textarea { display: block; box-sizing: border-box; width: 100%; margin: .5rem 0 1rem; }
+      button { font: inherit; padding: .35rem .9rem; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Local note</h1>
+      <form id="note-form">
+        <label for="note">Note</label>
+        <textarea id="note" rows="7"></textarea>
+        <button type="submit">Save</button>
+        <p role="status" id="save-status"></p>
+      </form>
+    </main>
+  </body>
+</html>

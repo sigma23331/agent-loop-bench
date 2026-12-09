@@ -1,0 +1,23 @@
+schema_version = "1.4"
+source = "FeatureBench V1.1:fastapi__fastapi.02e108d1.test_compat.71e8518f.lv1"
+artifacts = [{source = "/testbed", exclude = [".git", "__pycache__", "*.pyc", ".pytest_cache"]}]
+
+[metadata]
+benchmark = "FeatureBench V1.1"
+instance_id = "fastapi__fastapi.02e108d1.test_compat.71e8518f.lv1"
+adapter_version = "harbor-native-v2"
+
+[agent]
+timeout_sec = 2400
+user = "1000:1000"
+
+[verifier]
+timeout_sec = 1380
+environment_mode = "separate"
+user = "root"
+
+[environment]
+build_timeout_sec = 600
+cpus = 2
+memory_mb = 4096
+workdir = "/testbed"

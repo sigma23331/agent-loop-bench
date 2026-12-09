@@ -1,0 +1,84 @@
+{
+  "benchmark": "SWE-bench Pro V2",
+  "instance_id": "instance_internetarchive__openlibrary-7f6b722a10f822171501d027cad60afe53337732-ve8c8d62a2b60610a3c4631f5f23ed866bada9818",
+  "original_prompt_sha256": "70876fab5e11449d429a2c940dfadff40502a57d61a439b5c33fe05e71a7f2d7",
+  "original_tests_sha256": {
+    "config.json": "602d4e0b500b9a65f8007432dd6cdd81243f6b18dc322efdbd314bb8311683ca",
+    "parser.py": "052cddaf278112acb0c21bc609bad69070ce529dc7e037cb7eba05f4f490755b",
+    "run_script.sh": "1ca04a777141fde51b2ddc9f35171f7df3531645c4909954d73febe6f89cd6d2",
+    "test.sh": "b6f26eecd87c1696a3702ee115d31f9d42f4704cf2116419cd879f66b60976d0",
+    "test_patch.patch": "a0229c0e1940d9041196157f9a522a31ee54675781304f6e0e6a775bee5dea00"
+  },
+  "original_solution_sha256": {
+    "gold_patch.diff": "422951bf6ba041d3fcd7c72be30da0a73cd1ca8371d46e1d06663a808ec93074",
+    "solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97"
+  },
+  "original_task_config": {
+    "schema_version": "1.4",
+    "artifacts": [],
+    "task": {
+      "name": "swebench-pro/instance_internetarchive__openlibrary-7f6b722a10f822171501d027cad60afe53337732-ve8c8d62a2b60610a3c4631f5f23ed866bada9818",
+      "version": "1.0.0",
+      "description": "",
+      "authors": [],
+      "keywords": []
+    },
+    "metadata": {
+      "author_name": "ScaleAI",
+      "author_email": "unknown",
+      "difficulty": "medium",
+      "category": "debugging",
+      "tags": [
+        "debugging",
+        "swe-bench-pro"
+      ]
+    },
+    "verifier": {
+      "network_mode": "public",
+      "timeout_sec": 3000.0,
+      "collect": [],
+      "env": {}
+    },
+    "agent": {
+      "network_mode": "no-network",
+      "timeout_sec": 3000.0
+    },
+    "environment": {
+      "network_mode": "public",
+      "build_timeout_sec": 1800.0,
+      "docker_image": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_internetarchive__openlibrary-7f6b722a10f822171501d027cad60afe53337732-ve8c8d62a2b60610a3c4631f5f23ed866bada9818",
+      "os": "linux",
+      "cpus": 1,
+      "memory_mb": 4096,
+      "storage_mb": 10240,
+      "mcp_servers": [],
+      "env": {}
+    },
+    "solution": {
+      "env": {}
+    }
+  },
+  "base_image_id": "sha256:774a83f5f7da4ce769a91111dfc5cef372716e503365cf996d1287aa0031fb86",
+  "reference_kind": "official_gold_patch",
+  "adaptations": [
+    "Native Harbor local Docker, offline UID1000 agent and separate root verifier.",
+    "Original test.sh, parser, config, run_script and test patch preserved byte-for-byte.",
+    "Local preflight verifier cap1200s; original timeout preserved in provenance."
+  ],
+  "source_directory": "/Users/sigma2331/Desktop/代码/reference_bench/SWE-bench_Pro-os/v2/tasks/instance_internetarchive__openlibrary-7f6b722a10f822171501d027cad60afe53337732-ve8c8d62a2b60610a3c4631f5f23ed866bada9818",
+  "source_commit": "66f92766bba642462d4bbe5479e83f91f9211862",
+  "task_file_sha256": {
+    "environment/Dockerfile": "53064540c902023f67d05a3580cf4ac350acc6fcfc6649eecd486c85e177f231",
+    "environment/docker-compose.yaml": "e6cef04235fb68c58f09abf151eda5b24c208e3db7c7cf2ffbcab716c26134ef",
+    "instruction.md": "70876fab5e11449d429a2c940dfadff40502a57d61a439b5c33fe05e71a7f2d7",
+    "solution/gold_patch.diff": "422951bf6ba041d3fcd7c72be30da0a73cd1ca8371d46e1d06663a808ec93074",
+    "solution/solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97",
+    "task.toml": "af77395ab7a1efda2da6c50f70fb267a6a962d7a8c0be642a5d4088390915015",
+    "tests/config.json": "602d4e0b500b9a65f8007432dd6cdd81243f6b18dc322efdbd314bb8311683ca",
+    "tests/parser.py": "052cddaf278112acb0c21bc609bad69070ce529dc7e037cb7eba05f4f490755b",
+    "tests/run_script.sh": "1ca04a777141fde51b2ddc9f35171f7df3531645c4909954d73febe6f89cd6d2",
+    "tests/test.sh": "b6f26eecd87c1696a3702ee115d31f9d42f4704cf2116419cd879f66b60976d0",
+    "tests/test_patch.patch": "a0229c0e1940d9041196157f9a522a31ee54675781304f6e0e6a775bee5dea00"
+  },
+  "model_calls": 0
+}

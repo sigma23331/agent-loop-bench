@@ -1,0 +1,23 @@
+{
+  "workspace": "/workspace",
+  "python": "/usr/local/bin/python",
+  "pythonpath": "/workspace",
+  "install": true,
+  "trusted_roots": [
+    "tests"
+  ],
+  "test_files": [
+    "tests"
+  ],
+  "timeout_sec": 600,
+  "archive_sha256": "088403bd1bd2c39dedbc7c119e8faba727054609919a8fed33003826094be727",
+  "trusted_file_sha256": {
+    "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/test_after.py": "36f4c0e621a365881c0410dbc0899799c9cb44be01e7bde4fab31e146d883a23",
+    "tests/test_asyncio.py": "a2f22a23c0dfc89aa1afd2b52e851751d38ad1b1f6d4cc8fabb7e282d1fe6fa7",
+    "tests/test_issue_478.py": "4ad3bef28ea8e9e3edbd2ba425bb45b7c3310211d59bc286725c82fb67998c47",
+    "tests/test_tenacity.py": "463c7648a71d61f190c6b7912e0ab4594ebe64e8d3b1e4acf298c3b6979e168c",
+    "tests/test_tornado.py": "dc05dccbfcf4d55f1023a9f8059f6d43f1d1a06ffc670fda3dcc21154cdcc507",
+    "tests/test_utils.py": "ad3cec7b6c9f1a3457cd8ce02a0c43bfdbd4a06e891e9d6b38a810d1b1b9bf0f"
+  }
+}

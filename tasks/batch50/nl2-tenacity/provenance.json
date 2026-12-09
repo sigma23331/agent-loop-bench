@@ -1,0 +1,52 @@
+{
+  "benchmark": "NL2RepoBench",
+  "instance_id": "tenacity",
+  "original_prompt_sha256": "fa037cab663ba83acdc978565deb99f9cfd964a4a59b16e519188487c3f220ae",
+  "original_test_commands": [
+    "pip install -e .",
+    "pytest --continue-on-collection-errors tests"
+  ],
+  "original_test_paths": [
+    "tests"
+  ],
+  "trusted_test_file_sha256": {
+    "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/test_after.py": "36f4c0e621a365881c0410dbc0899799c9cb44be01e7bde4fab31e146d883a23",
+    "tests/test_asyncio.py": "a2f22a23c0dfc89aa1afd2b52e851751d38ad1b1f6d4cc8fabb7e282d1fe6fa7",
+    "tests/test_issue_478.py": "4ad3bef28ea8e9e3edbd2ba425bb45b7c3310211d59bc286725c82fb67998c47",
+    "tests/test_tenacity.py": "463c7648a71d61f190c6b7912e0ab4594ebe64e8d3b1e4acf298c3b6979e168c",
+    "tests/test_tornado.py": "dc05dccbfcf4d55f1023a9f8059f6d43f1d1a06ffc670fda3dcc21154cdcc507",
+    "tests/test_utils.py": "ad3cec7b6c9f1a3457cd8ce02a0c43bfdbd4a06e891e9d6b38a810d1b1b9bf0f"
+  },
+  "base_image_id": "sha256:d8de6dbe1756b785974c57baf2a033767a6fd0324ff2fd70c861940e6372cd2e",
+  "base_image_digests": [
+    "ghcr.io/multimodal-art-projection/nl2repobench/tenacity@sha256:d8de6dbe1756b785974c57baf2a033767a6fd0324ff2fd70c861940e6372cd2e"
+  ],
+  "reference_kind": "unavailable",
+  "adaptations": [
+    "Original official dependency image; original test bytes archived separately.",
+    "Empty repository start; no reference implementation generated.",
+    "Native Harbor offline UID1000 agent and separate verifier.",
+    "Editable installation uses submitted project metadata, with no dependency download.",
+    "Environment-v2: explicit image name; precollection error recorded; NL2 preinstalled target modules removed where present."
+  ],
+  "source_directory": "/Users/sigma2331/Desktop/代码/reference_bench/NL2RepoBench/test_files/tenacity",
+  "source_commit": "781a1da1ee41fb8edb0bed22f586d69111610edf",
+  "task_file_sha256": {
+    "environment/Dockerfile": "e09af400e3e726dfec0b28cf34261228770bc4ee61d0ccf9425d6352ff5d71e4",
+    "environment/docker-compose.yaml": "841b90863665f3528955f4d7187c60bf7ed7a2e2846f42de8f93dec6eb60417a",
+    "environment/sanitize.py": "c35a82bb645910ef0e7d1aa0b5aa112b8ad6171ba2e2ddb1a8bbb9d387dd89fd",
+    "environment/target-modules.json": "2d8c2405d4e76e820f3bb8b1e5034ab04fb3689ed0d6f5dc765170c929c1cea4",
+    "instruction.md": "fa037cab663ba83acdc978565deb99f9cfd964a4a59b16e519188487c3f220ae",
+    "preflight-case.json": "d4f502c46f155ddf6a8030e3b102e3683e54f0fbbfb80b7dc87951cc87aae6ab",
+    "provenance.json": "4da124ca15b2b0531cf5dcc23fbc409ab6d491044eaf64455fd4d42336fa8f42",
+    "solution/solve.sh": "036d2dec2c30179cc12856687717dc41064fc2f22b6558c30032331bf20d041f",
+    "task.toml": "99010d03d5fe6e9622d226f72d2a3b78bc9f8c81e61d67a1ee5ac96d74b371f4",
+    "tests/check.py": "21ce800f0079e8b5697a13c8135ada736bbf8d6f119c805d43ce318d33ed0794",
+    "tests/original-tests.tar.gz": "088403bd1bd2c39dedbc7c119e8faba727054609919a8fed33003826094be727",
+    "tests/test.sh": "94355bd6646ad0e95e64985185eb0a0dd6c5d132077571e438931cff24b7e306",
+    "tests/verifier-spec.json": "6763e9d42bd589589e4d593dd03ea86a0db6be9c77f492cf09cef8d659e224c3"
+  },
+  "model_calls": 0,
+  "batch50_environment_revision": "isolation-v2"
+}

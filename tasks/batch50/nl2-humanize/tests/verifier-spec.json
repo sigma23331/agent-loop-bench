@@ -1,0 +1,29 @@
+{
+  "workspace": "/workspace",
+  "python": "/usr/local/bin/python",
+  "pythonpath": "/workspace",
+  "install": true,
+  "trusted_roots": [
+    "tests/test_filesize.py",
+    "tests/test_i18n.py",
+    "tests/test_lists.py",
+    "tests/test_number.py",
+    "tests/test_time.py"
+  ],
+  "test_files": [
+    "tests/test_filesize.py",
+    "tests/test_i18n.py",
+    "tests/test_lists.py",
+    "tests/test_number.py",
+    "tests/test_time.py"
+  ],
+  "timeout_sec": 600,
+  "archive_sha256": "a10e571fdd0181ab5638064f5fb007be19ea913d75fd22000ab1b9e2860452ea",
+  "trusted_file_sha256": {
+    "tests/test_filesize.py": "0e26f32238eabcd062d14e63b03fc88abf1a463efaee0acec427662912fb93df",
+    "tests/test_i18n.py": "a42b8450fbfa775c538600b0d765db903cf1ead817fe9c6417a8fab3b9c60e04",
+    "tests/test_lists.py": "21d25dcfa078833dd88a360079310971c895497fc912a743fe871acbee512237",
+    "tests/test_number.py": "b228d3e4cea02eb57eebe33ca92b24a7be1641595edf972cd97f2ed4ac4f9278",
+    "tests/test_time.py": "174f00a4375b31d7ddbbd0e914a6578b7fb28978029580bc7369602c65dfd428"
+  }
+}

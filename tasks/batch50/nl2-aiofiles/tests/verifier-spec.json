@@ -1,0 +1,27 @@
+{
+  "workspace": "/workspace",
+  "python": "/usr/local/bin/python",
+  "pythonpath": "/workspace",
+  "install": true,
+  "trusted_roots": [
+    "tests"
+  ],
+  "test_files": [
+    "tests"
+  ],
+  "timeout_sec": 600,
+  "archive_sha256": "8a08ffe3905ca286864cd1d4447a4560b10e6939106372551fb6683a00027b7a",
+  "trusted_file_sha256": {
+    "tests/resources/multiline_file.txt": "a60f6837c341c5d59e1952e1e21be9fb16871467afb720083b259d3a06c7b52a",
+    "tests/resources/test_file1.txt": "84d89877f0d4041efb6bf91a16f0248f2fd573e6af05c19f96bedb9f882f7882",
+    "tests/test_os.py": "a9929e5054d2923b99bde9bc9032db953d594b1aa3a1b1c48a68a08a7947af17",
+    "tests/test_simple.py": "3d075c2900ded608d2461b2d4889133fb89c35a6a899475bf04d9f3e712785b1",
+    "tests/test_stdio.py": "596d3feeb5ceb8cf881fbd61e7bed45c2ed1bf28fcb0978bf7dd22dbcd2d696a",
+    "tests/test_tempfile.py": "c680d1017abe23c1cd980cda92308e74174a9798b047d382180cb554e98dc2df",
+    "tests/threadpool/test_binary.py": "8e85ed0eade676ad21c0fb6923946437fa25b04d3cfd6663edc8a38f0748e9eb",
+    "tests/threadpool/test_concurrency.py": "3e7d6ed5fc2725c453193b1d8cdf3112cdad7d8722cb910bf3f3b989b9cae4b3",
+    "tests/threadpool/test_open.py": "0e6c83652268c9b08655e8f6139abc164dd2cece4ebce78840a279e0ea0ff543",
+    "tests/threadpool/test_text.py": "4313ca799b620b13ef1f748c15167b5cc617e1abf45a6261ddde5bb91238af60",
+    "tests/threadpool/test_wrap.py": "ad89a409b84ab4f009050b2f90e4e611271a9c2d9d637f6ca3000066c85906b6"
+  }
+}

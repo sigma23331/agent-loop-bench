@@ -1,0 +1,70 @@
+{
+  "display_id": "T20",
+  "task_id": "longcli-61810_util",
+  "model_calls": 0,
+  "previous_searches": [],
+  "kind": "upstream_course_implementation",
+  "adapted": true,
+  "reference_source": "https://github.com/qiankun25/xv6-labs2024/tree/6427be73ceeca38917dbf86b2ed225af769ae72e",
+  "archive_url": "https://codeload.github.com/qiankun25/xv6-labs2024/tar.gz/6427be73ceeca38917dbf86b2ed225af769ae72e",
+  "source_sha256": "10b6b25a9978141237b282274bcb8ec10b616251d886e46feaf723db29a70ed2",
+  "official_course": "https://pdos.csail.mit.edu/6.1810/2024/labs/util.html",
+  "source_attempts": "The LongCLI frozen publisher solution.sh is empty. The original course page provides the specification; the retained donor is a public 2024 lab implementation.",
+  "adaptation_note": "Selected implementation and required write-up files. Integrated only required user programs into the frozen Makefile; no original grading scripts carried over.",
+  "included_files": [
+    "Makefile",
+    "time.txt",
+    "user/find.c",
+    "user/pingpong.c",
+    "user/primes.c",
+    "user/sleep.c",
+    "user/xargs.c"
+  ],
+  "status": "validated",
+  "attempt": 1,
+  "errors": [],
+  "solution": "resources/batch100/references/T20/solution",
+  "solution_sha256": {
+    "production.tar.gz": "c6dab69b145496e48cd22c4ae8fd102c4c31f5d23a6967ae2b6798bedcf04101",
+    "solve.sh": "c6048b98bf5e2ac6aa6e73f30112bad2479372e7a1e10bee18c00f600e86876d"
+  },
+  "controls": {
+    "nop": {
+      "summary": "runs/batch100-references/controls/b100-reference-t20/nop/summary.json",
+      "reward": 0.0,
+      "score": {
+        "status": "scored",
+        "original_f2p_scores": {
+          "f2p_score.json": {
+            "is_pass": 0,
+            "step_score": 0.0
+          }
+        },
+        "p2p_exit_code": 0
+      }
+    },
+    "oracle": {
+      "summary": "runs/batch100-references/controls/b100-reference-t20/oracle/summary.json",
+      "reward": 1.0,
+      "score": {
+        "status": "scored",
+        "original_f2p_scores": {
+          "f2p_score.json": {
+            "is_pass": 1,
+            "step_score": 1.0
+          }
+        },
+        "p2p_exit_code": 0
+      }
+    }
+  },
+  "submitted_diffs": [
+    "util/Makefile",
+    "util/time.txt",
+    "util/user/find.c",
+    "util/user/pingpong.c",
+    "util/user/primes.c",
+    "util/user/sleep.c",
+    "util/user/xargs.c"
+  ]
+}

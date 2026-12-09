@@ -1,0 +1,29 @@
+{
+  "workspace": "/testbed",
+  "python": "/opt/miniconda3/envs/testbed/bin/python",
+  "pythonpath": "/testbed",
+  "trusted_roots": [
+    "tests"
+  ],
+  "test_files": [
+    "tests/test_utils.py"
+  ],
+  "timeout_sec": 600,
+  "archive_sha256": "c3d89aa059e1999087e5bc869d3156886ec056474445fb7b21f55856df116bfb",
+  "trusted_file_sha256": {
+    "tests/__init__.py": "c8ab77e22835e6fade87775e5a32a16ef5135c591a5362b9497fa9025fab9104",
+    "tests/compat.py": "f0d759088eaea9caf469465e88589e8af2485ac63257de86619481e4a7ac678f",
+    "tests/conftest.py": "ed316b95aacbef5b534b7d389df0fdad56d471d7da6d7e3e686496c223f960df",
+    "tests/test_help.py": "298d717f8d54a9137ff7860457c61f361211310b3f4864ee4cb77dbc2d56acf2",
+    "tests/test_hooks.py": "051dd8f381e959f3fac9247a6d7991c2459be88a6d2f4bf605759c7374fa6e71",
+    "tests/test_lowlevel.py": "96b0af34e34da09b0cd146bb1600bd8a2c85b0cdffbbb6a75e0f43d7bae58e98",
+    "tests/test_packages.py": "90875423db059d65b39416d7b6d01b18938851b8071279877400beb506e08676",
+    "tests/test_requests.py": "34a857d3ce6eb50653a07ca4855dc08cbc9ecbf6f7b3757b9c5397963f818887",
+    "tests/test_structures.py": "f26f8702aee16cdba4152a76c456669199a5b9fd3899a5b96d1b033cc37138ba",
+    "tests/test_testserver.py": "ede9f99c7a0645bcf37a1dd09d64f6bf65199abaf0682354a94c063d4d8a2e72",
+    "tests/test_utils.py": "ee75e15b6d5338db46eaa56fde5e2e34ab21fe5c97ccb6d3d7ce9c1a50a126cf",
+    "tests/testserver/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/testserver/server.py": "136ca6c6b9bc10bd36fc3ad106450489d62f77bc5890bb1a603eb378cd0c41ee",
+    "tests/utils.py": "b131b5b05b82de365aa41c820ff92d80fc70f9578dc49d728b4894128388d0af"
+  }
+}

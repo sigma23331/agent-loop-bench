@@ -1,0 +1,9 @@
+{
+  "workspace": "/testbed",
+  "family": "sympy",
+  "source_kind": "archive",
+  "apply_mask": true,
+  "remove_f2p": [
+    "sympy/polys/matrices/tests/test_inverse.py"
+  ]
+}

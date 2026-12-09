@@ -1,0 +1,9 @@
+{
+  "workspace": "/testbed",
+  "family": "sympy",
+  "source_kind": "archive",
+  "apply_mask": true,
+  "remove_f2p": [
+    "sympy/printing/tests/test_smtlib.py"
+  ]
+}

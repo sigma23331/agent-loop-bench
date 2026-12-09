@@ -1,0 +1,33 @@
+{
+  "workspace": "/workspace",
+  "python": "/usr/local/bin/python",
+  "pythonpath": "/workspace",
+  "install": true,
+  "trusted_roots": [
+    "cerberus/tests",
+    "cerberus/benchmarks/test_overall_performance_1.py",
+    "cerberus/benchmarks/test_overall_performance_2.py"
+  ],
+  "test_files": [
+    "cerberus/tests",
+    "cerberus/benchmarks/test_overall_performance_1.py",
+    "cerberus/benchmarks/test_overall_performance_2.py"
+  ],
+  "timeout_sec": 600,
+  "archive_sha256": "22411214aa693d29ee5523b11526168e3996bb4903aad9e58c079016727d6c47",
+  "trusted_file_sha256": {
+    "cerberus/benchmarks/test_overall_performance_1.py": "cfcbac8cc796d339bf164f2122dfc14ed75c4fe47a4dfcadbb7b4d2a378474af",
+    "cerberus/benchmarks/test_overall_performance_2.py": "3683acb3c25824a7a0486c8f193dd1d085ca92aa0d90a713f3596d15dd4ee00a",
+    "cerberus/tests/__init__.py": "9a8f7b8498541c2d9afe536b7d2e95c8085d51650292024d179ef13fc9125008",
+    "cerberus/tests/conftest.py": "2b55a8de7369e5d60ab94cb02124a2b14db3056ee8e204b885931765a3f65fff",
+    "cerberus/tests/test_assorted.py": "767dbf53e8b7fb0d5f4e3d0758c90cd5261aebcd9ebda00d5232a76764e432b0",
+    "cerberus/tests/test_customization.py": "9bdd1e86ff06a6a66bf65a5a2159c1a6ae588489c265469fdaf4ce4efa6ec781",
+    "cerberus/tests/test_errors.py": "ed60770460d4afda4b376e3f8a54c44f4f70e8f2c0e29aebf5aae0c49dcde776",
+    "cerberus/tests/test_legacy.py": "097b4cadec8e444f75e5e8da93b57f1cdb5b47e1f61923a265b45e4cd028504d",
+    "cerberus/tests/test_normalization.py": "1865cecdcadbefe94657bb348cb1eb3a21e179de7b429e7b402dd81e25375355",
+    "cerberus/tests/test_registries.py": "e980314963bc2def48983cad07570122db308c2b390c641fd31640631150f67b",
+    "cerberus/tests/test_schema.py": "ad4764c15d3860d7fccc37542b9d8df829a7e9706a405fae4e1578ed619225f0",
+    "cerberus/tests/test_utils.py": "68deae1e6a8d36319da5bf6e7c9ffebef41ebf9a8ff141a2cbd5fd2d63ac9ebb",
+    "cerberus/tests/test_validation.py": "047a79d9e1f767b8ac6f0baaa23041c9031f905762d198b453411213db142766"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "nl2-python-pathspec",
+  "path": "tasks/batch50/nl2-python-pathspec",
+  "workspace": "/workspace",
+  "python": "/usr/local/bin/python",
+  "kind": "pytest",
+  "reference_available": false,
+  "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/python-pathspec:1.0",
+  "created_at": "2026-11-26T15:09:05.873713+00:00",
+  "model_calls": 0,
+  "target_modules": [
+    "pathspec"
+  ]
+}

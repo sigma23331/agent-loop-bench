@@ -1,0 +1,60 @@
+{
+  "benchmark": "NL2RepoBench",
+  "instance_id": "cerberus",
+  "original_prompt_sha256": "ff3bb810b88f7d82410ee8ec012f9f328f0b5f7e2f3b3e84a281058a4b3ae1cf",
+  "original_test_commands": [
+    "pip install -e .",
+    "pytest --continue-on-collection-errors cerberus/tests cerberus/benchmarks/test_overall_performance_1.py cerberus/benchmarks/test_overall_performance_2.py"
+  ],
+  "original_test_paths": [
+    "cerberus/tests",
+    "cerberus/benchmarks/test_overall_performance_1.py",
+    "cerberus/benchmarks/test_overall_performance_2.py"
+  ],
+  "trusted_test_file_sha256": {
+    "cerberus/benchmarks/test_overall_performance_1.py": "cfcbac8cc796d339bf164f2122dfc14ed75c4fe47a4dfcadbb7b4d2a378474af",
+    "cerberus/benchmarks/test_overall_performance_2.py": "3683acb3c25824a7a0486c8f193dd1d085ca92aa0d90a713f3596d15dd4ee00a",
+    "cerberus/tests/__init__.py": "9a8f7b8498541c2d9afe536b7d2e95c8085d51650292024d179ef13fc9125008",
+    "cerberus/tests/conftest.py": "2b55a8de7369e5d60ab94cb02124a2b14db3056ee8e204b885931765a3f65fff",
+    "cerberus/tests/test_assorted.py": "767dbf53e8b7fb0d5f4e3d0758c90cd5261aebcd9ebda00d5232a76764e432b0",
+    "cerberus/tests/test_customization.py": "9bdd1e86ff06a6a66bf65a5a2159c1a6ae588489c265469fdaf4ce4efa6ec781",
+    "cerberus/tests/test_errors.py": "ed60770460d4afda4b376e3f8a54c44f4f70e8f2c0e29aebf5aae0c49dcde776",
+    "cerberus/tests/test_legacy.py": "097b4cadec8e444f75e5e8da93b57f1cdb5b47e1f61923a265b45e4cd028504d",
+    "cerberus/tests/test_normalization.py": "1865cecdcadbefe94657bb348cb1eb3a21e179de7b429e7b402dd81e25375355",
+    "cerberus/tests/test_registries.py": "e980314963bc2def48983cad07570122db308c2b390c641fd31640631150f67b",
+    "cerberus/tests/test_schema.py": "ad4764c15d3860d7fccc37542b9d8df829a7e9706a405fae4e1578ed619225f0",
+    "cerberus/tests/test_utils.py": "68deae1e6a8d36319da5bf6e7c9ffebef41ebf9a8ff141a2cbd5fd2d63ac9ebb",
+    "cerberus/tests/test_validation.py": "047a79d9e1f767b8ac6f0baaa23041c9031f905762d198b453411213db142766"
+  },
+  "base_image_id": "sha256:b097a72dfc814cc9cd26a418a4a413e2ea6bafafbef6e567413976ed70fba946",
+  "base_image_digests": [
+    "ghcr.io/multimodal-art-projection/nl2repobench/cerberus@sha256:b097a72dfc814cc9cd26a418a4a413e2ea6bafafbef6e567413976ed70fba946"
+  ],
+  "reference_kind": "unavailable",
+  "adaptations": [
+    "Original official dependency image; original test bytes archived separately.",
+    "Empty repository start; no reference implementation generated.",
+    "Native Harbor offline UID1000 agent and separate verifier.",
+    "Editable installation uses submitted project metadata, with no dependency download.",
+    "Environment-v2: explicit image name; precollection error recorded; NL2 preinstalled target modules removed where present."
+  ],
+  "source_directory": "/Users/sigma2331/Desktop/代码/reference_bench/NL2RepoBench/test_files/cerberus",
+  "source_commit": "781a1da1ee41fb8edb0bed22f586d69111610edf",
+  "task_file_sha256": {
+    "environment/Dockerfile": "51f7205112f83209f6f28d5bf180a85ec4328c242bf55229f386fcc9c0ba2346",
+    "environment/docker-compose.yaml": "14bdfa409fe17986059b2df682eb9d7a78f07a6a19bdd7641cd32c932e01678d",
+    "environment/sanitize.py": "c35a82bb645910ef0e7d1aa0b5aa112b8ad6171ba2e2ddb1a8bbb9d387dd89fd",
+    "environment/target-modules.json": "e2fdbefaae9a5a1e4cf442b7de4242084875750c3de84c7901b2fea84d52a15c",
+    "instruction.md": "ff3bb810b88f7d82410ee8ec012f9f328f0b5f7e2f3b3e84a281058a4b3ae1cf",
+    "preflight-case.json": "6f98de0942fa32153d28be1a3a7aab7065ffac2ed6de26b777949279d1cc6946",
+    "provenance.json": "0d120e1ccde6ac3f3c6bea2bfd9b20e0414a6211c1764e179d6f0be2e658e31d",
+    "solution/solve.sh": "036d2dec2c30179cc12856687717dc41064fc2f22b6558c30032331bf20d041f",
+    "task.toml": "4a96898c631a6adaf0e248938cbc711ab4eefe7ab4453751bbc6ca64b8f7b198",
+    "tests/check.py": "21ce800f0079e8b5697a13c8135ada736bbf8d6f119c805d43ce318d33ed0794",
+    "tests/original-tests.tar.gz": "22411214aa693d29ee5523b11526168e3996bb4903aad9e58c079016727d6c47",
+    "tests/test.sh": "94355bd6646ad0e95e64985185eb0a0dd6c5d132077571e438931cff24b7e306",
+    "tests/verifier-spec.json": "7f1dcdc7daa6411846fabc07d169840e8cf6d7fdb75649bfce2a07c7af4e9fdd"
+  },
+  "model_calls": 0,
+  "batch50_environment_revision": "isolation-v2"
+}

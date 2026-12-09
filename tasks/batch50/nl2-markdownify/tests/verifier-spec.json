@@ -1,0 +1,26 @@
+{
+  "workspace": "/workspace",
+  "python": "/usr/local/bin/python",
+  "pythonpath": "/workspace",
+  "install": true,
+  "trusted_roots": [
+    "tests"
+  ],
+  "test_files": [
+    "tests"
+  ],
+  "timeout_sec": 600,
+  "archive_sha256": "1ba3477f59c2aae2c120b4a63ace7ef8aa644a6956fe44a6ae582463567becf1",
+  "trusted_file_sha256": {
+    "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/test_advanced.py": "7d86a405a833b5fda0748f4b2880c0cefae00854faf4a772b00eb2cf6ee34104",
+    "tests/test_args.py": "c6cb9a8152940be4b3deb2df776223612f7c151d844e85918543064c44c36f8d",
+    "tests/test_basic.py": "aa49c960c54ae6bc3b7d8f4393cef5b769150c840fe6cc8c7584908339b3c90e",
+    "tests/test_conversions.py": "1478c54f2123b836d66a610f82efdb01657c0c88efd372a9497127493e1370cc",
+    "tests/test_custom_converter.py": "abedb2bc93ce9108a5e9aa0c6463dc77e9df46f4c7330164974eb3510e4d4238",
+    "tests/test_escaping.py": "98c17274f782c618d91622be35c25e29361404425d13937525925cd82d3ddf8c",
+    "tests/test_lists.py": "9f666e8047c5bf5ea7460047f0953385bb1e77f67144877894ce6f119b6f3cf2",
+    "tests/test_tables.py": "7fa30a128ab1de362bf73f103a5ebc5d6db7dc4b8d240182a90949d329ece7a6",
+    "tests/utils.py": "28b9e4e2008da56bed0f695aa170cc30f5b758e1e74992924db37c2c55c7d390"
+  }
+}

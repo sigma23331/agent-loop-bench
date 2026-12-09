@@ -1,0 +1,36 @@
+{
+  "workspace": "/testbed",
+  "python": "/opt/pytest-proj/.venv/bin/python",
+  "pythonpath": "/testbed",
+  "install": false,
+  "trusted_roots": [
+    "conftest.py",
+    "sympy/conftest.py",
+    "sympy/core/tests/test_eval.py",
+    "sympy/liealgebras/tests/test_type_G.py",
+    "sympy/matrices/expressions/tests/test_companion.py",
+    "sympy/multipledispatch/tests/test_core.py",
+    "sympy/plotting/intervalmath/tests/test_intervalmath.py",
+    "sympy/polys/tests/test_puiseux.py"
+  ],
+  "test_files": [
+    "sympy/polys/tests/test_puiseux.py",
+    "sympy/core/tests/test_eval.py",
+    "sympy/matrices/expressions/tests/test_companion.py",
+    "sympy/liealgebras/tests/test_type_G.py",
+    "sympy/multipledispatch/tests/test_core.py",
+    "sympy/plotting/intervalmath/tests/test_intervalmath.py"
+  ],
+  "timeout_sec": 600,
+  "archive_sha256": "07c74f48ede5b05716a150a81e0352c50cdbfe202a84ef26261b24d80201666d",
+  "trusted_file_sha256": {
+    "conftest.py": "a6e897260e6c6ecd3981647ddead53a648a89cf56d2813931c182acd41c5a5db",
+    "sympy/conftest.py": "c2f89baf616259395470b4d800510bf2d4802963e7bff43a0a3e250110423345",
+    "sympy/core/tests/test_eval.py": "a349199f7a1a32275561d36379962dc78b94281a04dc0dad5a7d8d4b886eef64",
+    "sympy/liealgebras/tests/test_type_G.py": "c156baa9c0076ddadcf5d03adec6a67b11cbdf97165894bad3aa689beea61f64",
+    "sympy/matrices/expressions/tests/test_companion.py": "2da9baafe7123a8923852949c2ce792aafa02f9fe91df795fd7baf9a7e4f9115",
+    "sympy/multipledispatch/tests/test_core.py": "51f1ffedccaf67a3c78dd1fcbe62c6e3d086ec4df45bcbb19b716d86e31cd499",
+    "sympy/plotting/intervalmath/tests/test_intervalmath.py": "9dd04c733aeceb160c3794469f208bf72abba4d531ad71d3494d66754b29e6d5",
+    "sympy/polys/tests/test_puiseux.py": "acd1f9412ad1e5e0869b6eabe9ab231803198da5fceafc2faf486aa8aeed72d4"
+  }
+}

@@ -1,0 +1,24 @@
+schema_version = "1.4"
+source = "SWE-EVO:psf__requests_v2.27.0_v2.27.1"
+artifacts = [{source = "/testbed", exclude = [".git", "__pycache__", "*.pyc", ".pytest_cache"]}]
+
+[metadata]
+benchmark = "SWE-EVO"
+instance_id = "psf__requests_v2.27.0_v2.27.1"
+adapter_version = "harbor-native-v1"
+role = "passing-control"
+
+[agent]
+timeout_sec = 1800
+user = "1000:1000"
+
+[verifier]
+timeout_sec = 660
+environment_mode = "separate"
+user = "root"
+
+[environment]
+build_timeout_sec = 300
+cpus = 2
+memory_mb = 4096
+workdir = "/testbed"

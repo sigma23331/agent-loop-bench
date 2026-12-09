@@ -1,0 +1,64 @@
+{
+  "benchmark": "NL2RepoBench",
+  "instance_id": "markdownify",
+  "original_prompt_sha256": "427eebc3c4d0038d1e0d4213911253fa7a8e1ddd4ab43765c265e7a69781af45",
+  "original_test_commands": [
+    "pip install -e .",
+    "pytest --continue-on-collection-errors tests"
+  ],
+  "original_test_paths": [
+    "tests"
+  ],
+  "trusted_test_file_sha256": {
+    "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/test_advanced.py": "7d86a405a833b5fda0748f4b2880c0cefae00854faf4a772b00eb2cf6ee34104",
+    "tests/test_args.py": "c6cb9a8152940be4b3deb2df776223612f7c151d844e85918543064c44c36f8d",
+    "tests/test_basic.py": "aa49c960c54ae6bc3b7d8f4393cef5b769150c840fe6cc8c7584908339b3c90e",
+    "tests/test_conversions.py": "1478c54f2123b836d66a610f82efdb01657c0c88efd372a9497127493e1370cc",
+    "tests/test_custom_converter.py": "abedb2bc93ce9108a5e9aa0c6463dc77e9df46f4c7330164974eb3510e4d4238",
+    "tests/test_escaping.py": "98c17274f782c618d91622be35c25e29361404425d13937525925cd82d3ddf8c",
+    "tests/test_lists.py": "9f666e8047c5bf5ea7460047f0953385bb1e77f67144877894ce6f119b6f3cf2",
+    "tests/test_tables.py": "7fa30a128ab1de362bf73f103a5ebc5d6db7dc4b8d240182a90949d329ece7a6",
+    "tests/utils.py": "28b9e4e2008da56bed0f695aa170cc30f5b758e1e74992924db37c2c55c7d390"
+  },
+  "base_image_id": "sha256:65c016ba9b1503f1c33cb01a732dc877fb43ed1a65e700f5cbab721bb06c499b",
+  "base_image_digests": [
+    "ghcr.io/multimodal-art-projection/nl2repobench/markdownify@sha256:65c016ba9b1503f1c33cb01a732dc877fb43ed1a65e700f5cbab721bb06c499b"
+  ],
+  "reference_kind": "unavailable",
+  "adaptations": [
+    "Original official dependency image; original test bytes archived separately.",
+    "Empty repository start; no reference implementation generated.",
+    "Native Harbor offline UID1000 agent and separate verifier.",
+    "Editable installation uses submitted project metadata, with no dependency download.",
+    "Environment-v2: explicit image name; precollection error recorded; NL2 preinstalled target modules removed where present."
+  ],
+  "source_directory": "/Users/sigma2331/Desktop/代码/reference_bench/NL2RepoBench/test_files/markdownify",
+  "source_commit": "781a1da1ee41fb8edb0bed22f586d69111610edf",
+  "task_file_sha256": {
+    "environment/Dockerfile": "96a35c2c534a8dff01149eef6b0246153c1487853f6212695f504be2483d757a",
+    "environment/docker-compose.yaml": "eec4090a529684aff0c655f2a410c2398e503c6ea7c4a08e740342b3643f0b60",
+    "environment/sanitize.py": "c35a82bb645910ef0e7d1aa0b5aa112b8ad6171ba2e2ddb1a8bbb9d387dd89fd",
+    "environment/target-modules.json": "95fabf766ec2f60cddac46d1636aee542b08c83d1ad3b267a3b28bad3d22b094",
+    "instruction.md": "427eebc3c4d0038d1e0d4213911253fa7a8e1ddd4ab43765c265e7a69781af45",
+    "preflight-case.json": "1dd1cf4296d5c035ff25ae42484728b6cfa19f0a6999d32029ede5ac274e6ef6",
+    "provenance.json": "8b1d4da9ac7ffd06fdb80bd2d3e98e2ea3b3c679064fd913f48545be7cf4fef9",
+    "solution/solve.sh": "036d2dec2c30179cc12856687717dc41064fc2f22b6558c30032331bf20d041f",
+    "task.toml": "0315f18887b5fcdb25e1bf3c78030fe852b429ee1cc706988dccfe3608013fe9",
+    "tests/check.py": "72be7688a87be31fc1e1acf7b136f1a213e74f33716885666528f2d943ea0517",
+    "tests/original-tests.tar.gz": "1ba3477f59c2aae2c120b4a63ace7ef8aa644a6956fe44a6ae582463567becf1",
+    "tests/test.sh": "94355bd6646ad0e95e64985185eb0a0dd6c5d132077571e438931cff24b7e306",
+    "tests/verifier-spec.json": "3296bef1fd2137ff2751bd81c30c5d4f320ce221d997288d75b3514f2906451c"
+  },
+  "model_calls": 0,
+  "batch50_environment_revision": "isolation-v2",
+  "dependency_environment_revision": {
+    "original_base": "ghcr.io/multimodal-art-projection/nl2repobench/markdownify:1.0",
+    "base_image": "agent-loop-batch50-nl2-markdownify-deps:20261126",
+    "added": [
+      "beautifulsoup4==4.13.4",
+      "six==1.17.0"
+    ],
+    "reason": "Original pip install would resolve runtime dependencies. Offline verifier requires them preinstalled; no target implementation installed."
+  }
+}
