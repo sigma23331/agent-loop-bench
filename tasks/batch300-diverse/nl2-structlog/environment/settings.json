@@ -1,0 +1,12 @@
+{
+  "distribution_names": [
+    "structlog"
+  ],
+  "module_names": [
+    "structlog"
+  ],
+  "test_roots": [],
+  "require_modules": [
+    "colorama"
+  ]
+}

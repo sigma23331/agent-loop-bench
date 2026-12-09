@@ -1,0 +1,22 @@
+{
+  "install": true,
+  "pytest_prefix": [],
+  "pytest_args": [
+    "--continue-on-collection-errors",
+    "tests"
+  ],
+  "installer_env": {},
+  "require_modules": [
+    "click"
+  ],
+  "official_commands": [
+    "pip install 'setuptools>=45'",
+    "pip install click",
+    "pip install --no-build-isolation -e .[dev]",
+    "pytest --continue-on-collection-errors tests"
+  ],
+  "test_roots": [
+    "tests"
+  ],
+  "declared_count": 145
+}

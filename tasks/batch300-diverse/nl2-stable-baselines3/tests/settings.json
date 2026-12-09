@@ -1,0 +1,12 @@
+{
+  "distribution_names": [
+    "stable-baselines3"
+  ],
+  "module_names": [
+    "stable_baselines3"
+  ],
+  "test_roots": [
+    "tests"
+  ],
+  "require_modules": []
+}

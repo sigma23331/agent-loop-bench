@@ -1,0 +1,52 @@
+{
+  "task_id": "nl2-stable-baselines3",
+  "instance_id": "stable-baselines3",
+  "original_instance_id": "stable-baselines3",
+  "benchmark": "NL2RepoBench",
+  "repository": "stable-baselines3",
+  "repository_family": "stable-baselines3",
+  "task_path": "tasks/batch300-diverse/nl2-stable-baselines3",
+  "task_form": "from_scratch",
+  "difficulty": "hard",
+  "difficulty_confidence": "medium",
+  "difficulty_basis": "状态回传、向量环境、采样、训练与模型保存相互约束",
+  "goal": "实现强化学习算法与环境容器、策略和缓冲区接口",
+  "category_ids": [
+    "ML",
+    "ML.training",
+    "ML.training.reinforcement_learning"
+  ],
+  "reference_available": false,
+  "reference_kind": "unavailable",
+  "preflight_status": "static_checked_runtime_pending",
+  "reference_evidence": "not_replayed",
+  "selection_status": "static_candidate",
+  "model_calls": 0,
+  "source_revision": "781a1da1ee41fb8edb0bed22f586d69111610edf",
+  "source_links": {
+    "dataset": "https://github.com/multimodal-art-projection/NL2RepoBench/tree/781a1da1ee41fb8edb0bed22f586d69111610edf/test_files/stable-baselines3",
+    "environment": "ghcr.io/multimodal-art-projection/nl2repobench/stable-baselines3:1.0"
+  },
+  "source_files_sha256": {
+    "start.md": "292eb484a24f98eebaf5ab4184406ad0d8c66a7265dc910d0cec67df66d8e0cf",
+    "test_case_count.txt": "4d5e5deb0353d3a6c0b5cf97de0a23087a56796a3474ee500edbe4676c3b9716",
+    "test_commands.json": "3bd822b96ae432d75e8a3d09a40c856f17f3164f200f1eb0fee6b684be49ace9",
+    "test_files.json": "af7f0b2bd342822f2fa8e6a9fda610570f911f30d3108379ea4184c0866727c3"
+  },
+  "instruction_sha256": "292eb484a24f98eebaf5ab4184406ad0d8c66a7265dc910d0cec67df66d8e0cf",
+  "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/stable-baselines3@sha256:f099a531a115b93c5207db35ab49ff792f1c4e4d222a0991a41e19d0dc6b3295",
+  "official_test_paths": [
+    "tests"
+  ],
+  "official_test_commands": [
+    "pip install -e .",
+    "pytest --continue-on-collection-errors tests"
+  ],
+  "test_evidence": "official path list plus OCI manifest; tests seal during separate verifier image build",
+  "verification_status": "Harbor 0.26.0 config syntax checked, no image build or score run",
+  "category_labels": [
+    "机器学习／AI软件",
+    "训练与优化",
+    "强化学习算法与环境接口"
+  ]
+}

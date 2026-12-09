@@ -1,0 +1,54 @@
+{
+  "task_id": "nl2-rich-click",
+  "instance_id": "rich-click",
+  "original_instance_id": "rich-click",
+  "benchmark": "NL2RepoBench",
+  "repository": "rich-click",
+  "repository_family": "rich-click",
+  "task_path": "tasks/batch300-diverse/nl2-rich-click",
+  "task_form": "from_scratch",
+  "difficulty": "medium",
+  "difficulty_confidence": "medium",
+  "difficulty_basis": "命令参数、主题、帮助分组与 CLI 的正常回退需协调",
+  "goal": "实现使用 Rich 渲染 Click 帮助和错误信息的扩展",
+  "category_ids": [
+    "DEV",
+    "DEV.packaging",
+    "DEV.packaging.cli_framework"
+  ],
+  "reference_available": false,
+  "reference_kind": "unavailable",
+  "preflight_status": "static_checked_runtime_pending",
+  "reference_evidence": "not_replayed",
+  "selection_status": "static_candidate",
+  "model_calls": 0,
+  "source_revision": "781a1da1ee41fb8edb0bed22f586d69111610edf",
+  "source_links": {
+    "dataset": "https://github.com/multimodal-art-projection/NL2RepoBench/tree/781a1da1ee41fb8edb0bed22f586d69111610edf/test_files/rich-click",
+    "environment": "ghcr.io/multimodal-art-projection/nl2repobench/rich-click:1.0"
+  },
+  "source_files_sha256": {
+    "start.md": "6795895efba326e409b594df3f446b63b788d61ad69aace7b8957dd5964421da",
+    "test_case_count.txt": "be47addbcb8f60566a3d7fd5a36f8195798e2848b368195d9a5d20e007c59a0c",
+    "test_commands.json": "35c527456d27f6e65140c5e92d54369895b48ac5454e7ec57d1a7bb5f1055805",
+    "test_files.json": "af7f0b2bd342822f2fa8e6a9fda610570f911f30d3108379ea4184c0866727c3"
+  },
+  "instruction_sha256": "6795895efba326e409b594df3f446b63b788d61ad69aace7b8957dd5964421da",
+  "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/rich-click@sha256:8f091fb134fce469a442c928a3a8494510e3ff68c7e88b2c1378aff8c813d241",
+  "official_test_paths": [
+    "tests"
+  ],
+  "official_test_commands": [
+    "pip install 'setuptools>=45'",
+    "pip install click",
+    "pip install --no-build-isolation -e .[dev]",
+    "pytest --continue-on-collection-errors tests"
+  ],
+  "test_evidence": "official path list plus OCI manifest; tests seal during separate verifier image build",
+  "verification_status": "Harbor 0.26.0 config syntax checked, no image build or score run",
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "构建与包管理",
+    "命令行框架与参数"
+  ]
+}
