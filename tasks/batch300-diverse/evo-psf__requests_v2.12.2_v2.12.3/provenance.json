@@ -1,0 +1,84 @@
+{
+  "task_id": "evo-psf__requests_v2.12.2_v2.12.3",
+  "display_id": "evo-psf__requests_v2.12.2_v2.12.3",
+  "instance_id": "psf__requests_v2.12.2_v2.12.3",
+  "benchmark": "SWE-EVO",
+  "repository": "psf/requests",
+  "repository_group": "psf/requests",
+  "repository_family": "psf/requests",
+  "task_form": "repository_evolution",
+  "task_path": "tasks/batch300-diverse/evo-psf__requests_v2.12.2_v2.12.3",
+  "goal": "Restore HTTP-style query parameter handling for http+unix and related schemes",
+  "summary": "Restore HTTP-style query parameter handling for http+unix and related schemes",
+  "difficulty": "medium",
+  "difficulty_confidence": "low",
+  "difficulty_basis": {
+    "patch_files": 3,
+    "fail_to_pass": 4,
+    "pass_to_pass": 109
+  },
+  "metrics": {
+    "patch_files": 3,
+    "fail_to_pass": 4,
+    "pass_to_pass": 109
+  },
+  "category_labels": [
+    "网络协议、Web框架与接口",
+    "HTTP与URL",
+    "URL处理"
+  ],
+  "taxon": "应用规则与网络接口",
+  "source": {
+    "repository": "SWE-EVO/SWE-EVO",
+    "revision": "9b83d5af943ba7a17567336f5b18239f73960219",
+    "local_arrow_split": "test",
+    "local_row_index": 39,
+    "source_rows": "configs/batch50/source-rows.json.gz",
+    "base_commit": "ca15d4808734c86801c8f3d80c9152c35a163dc3",
+    "target_commit": "c398ab0e7dcae24f19a998e35da41f075e1ecb44",
+    "documentation_version": "v2.12.3",
+    "starter_sha256": "a223b5d513a676a42c6933952f4f9e41d6fd277032b24853fe6a1a7db86b3980",
+    "gold_patch_sha256": "7dc423ac5c73ba18cce151e93e1c1f253c8253abd99387a6b511a8d90e6ba243",
+    "test_patch_sha256": "4a50d9b581803b9cd688307fdacb3b542bf69f97348ece9b11a445151040eb11"
+  },
+  "reference_status": "not_run",
+  "preflight_status": "static_only",
+  "execution_status": "not_run",
+  "controls": {},
+  "model_calls": 0,
+  "eligible": true,
+  "reasons": [],
+  "selection_status": "candidate",
+  "reference_available": true,
+  "reference_kind": "official_patch",
+  "image_lock": {
+    "image": "ghcr.io/epoch-research/swe-bench.eval.x86_64.psf__requests-3738",
+    "status": "resolved",
+    "tag_manifest_sha256": "sha256:41767104d2506d564071a2ebf41e74f5c664dc155d75a90e91fa1d3d78aad534",
+    "platform_digest": "sha256:41767104d2506d564071a2ebf41e74f5c664dc155d75a90e91fa1d3d78aad534",
+    "platform": "linux/amd64",
+    "reference": "ghcr.io/epoch-research/swe-bench.eval.x86_64.psf__requests-3738@sha256:41767104d2506d564071a2ebf41e74f5c664dc155d75a90e91fa1d3d78aad534"
+  },
+  "base_commit": "ca15d4808734c86801c8f3d80c9152c35a163dc3",
+  "file_sha256": {
+    "environment/Dockerfile": "57f8540f1dd537dabca6f1e6eb00c973b6bf1d40d1f6b5be9d5a854ce8abd0cb",
+    "environment/collect.sh": "5289d29517418f84119eab2ff65647dfe6dd51013e4653992c5993c0190a9dfd",
+    "environment/starter.tar.gz": "a223b5d513a676a42c6933952f4f9e41d6fd277032b24853fe6a1a7db86b3980",
+    "instruction.md": "b4d4a5fce5b8935941d367575389433aacada5bf7e058c0b60c32d0434fc8788",
+    "preflight-case.json": "32685ef7244ef60288b569c18ebc39936dfe060b03cef5e5d391a4b655d13325",
+    "solution/reference.patch": "7dc423ac5c73ba18cce151e93e1c1f253c8253abd99387a6b511a8d90e6ba243",
+    "solution/solve.sh": "468a8a21f5aacf73bb1e3f2eef97975a26cdab7d78916bf2040ec4735f0d4acc",
+    "task.toml": "3764fe17b2315f8388e064983e9bfcda5bb451a9394e8b007a1de3e1f72cd454",
+    "tests/check.py": "34b8754e284ede329c267a3395273b2d0ce8b17d47a4536de365db0fe6b54e14",
+    "tests/config.json": "bcb97c2092882069b9fd86604ed7645f8a7b774e7561e9d7f14851badc359387",
+    "tests/official-tests.patch": "4a50d9b581803b9cd688307fdacb3b542bf69f97348ece9b11a445151040eb11",
+    "tests/original_evo_grading.py": "5df0af0c6006803f77212a7057a114882ed2320055e4e8fd54da608a29b6485a",
+    "tests/test.sh": "e65b445f438c255c539a9fbe5827d0080f45973eeebdb8df585be18075e70d40"
+  },
+  "category_ids": [
+    "NET",
+    "NET.http",
+    "NET.http.url"
+  ],
+  "classification_basis": "Task objective, mapped to frozen three-level taxonomy with recorded leaf extensions."
+}

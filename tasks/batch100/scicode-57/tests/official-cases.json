@@ -1,0 +1,50 @@
+{
+  "dependencies": "import numpy as np\nfrom scipy import integrate, optimize",
+  "steps": [
+    {
+      "number": "57.1",
+      "function": "f_x",
+      "tests": [
+        "assert np.allclose(f_x(np.linspace(-5, 5, 10), 1), target)",
+        "assert np.allclose(f_x(np.linspace(0, 5, 10), 1), target)",
+        "assert np.allclose(f_x(np.linspace(0, 5, 20), 2), target)"
+      ]
+    },
+    {
+      "number": "57.2",
+      "function": "Numerov",
+      "tests": [
+        "assert np.allclose(Numerov(f_x(np.linspace(0,5,10), 1.0), 1.0, 0.0, np.linspace(0,5,10)[0]-np.linspace(0,5,10)[1]), target)",
+        "assert np.allclose(Numerov(f_x(np.linspace(0,5,100), 1.0), 1.0, 0.0, np.linspace(0,5,100)[0]-np.linspace(0,5,100)[1]), target)",
+        "assert np.allclose(Numerov(f_x(np.linspace(0,5,100), 3.0), 0.0, 1.0, np.linspace(0,5,100)[0]-np.linspace(0,5,100)[1]), target)"
+      ]
+    },
+    {
+      "number": "57.3",
+      "function": "Solve_Schrod",
+      "tests": [
+        "x = np.linspace(0,5,20)\nassert np.allclose(Solve_Schrod(x, 1.0, 1.0, 0.0, x[0]-x[1]), target)",
+        "x = np.linspace(0,5,100)\nassert np.allclose(Solve_Schrod(x, 7.0, 0.0, 1.0, x[0]-x[1]), target)",
+        "x = np.linspace(0,5,100)\nassert np.allclose(Solve_Schrod(x, 5.0, 1.0, 0.0, x[0]-x[1]), target)"
+      ]
+    },
+    {
+      "number": "57.4",
+      "function": "count_sign_changes",
+      "tests": [
+        "assert np.allclose(count_sign_changes(np.array([-1,2,-3,4,-5])), target)",
+        "assert np.allclose(count_sign_changes(np.array([-1,-2,-3,-4,-5])), target)",
+        "assert np.allclose(count_sign_changes(np.array([0,-2,3,-4,-5])), target)"
+      ]
+    },
+    {
+      "number": "57.5",
+      "function": "BoundStates",
+      "tests": [
+        "assert np.allclose(BoundStates(np.linspace(0,10,200), 2, 1e-4), target)",
+        "assert np.allclose(BoundStates(np.linspace(0,5,100), 1, 1e-4), target)",
+        "assert np.allclose(BoundStates(np.linspace(0,20,400), 11.1, 1e-4), target)"
+      ]
+    }
+  ]
+}

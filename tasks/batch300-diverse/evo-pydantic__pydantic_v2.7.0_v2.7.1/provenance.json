@@ -1,0 +1,84 @@
+{
+  "task_id": "evo-pydantic__pydantic_v2.7.0_v2.7.1",
+  "display_id": "evo-pydantic__pydantic_v2.7.0_v2.7.1",
+  "instance_id": "pydantic__pydantic_v2.7.0_v2.7.1",
+  "benchmark": "SWE-EVO",
+  "repository": "pydantic/pydantic",
+  "repository_group": "pydantic/pydantic",
+  "repository_family": "pydantic/pydantic",
+  "task_form": "repository_evolution",
+  "task_path": "tasks/batch300-diverse/evo-pydantic__pydantic_v2.7.0_v2.7.1",
+  "goal": "Update Pydantic model aliases, schema defaults, URL types and backend version",
+  "summary": "Update Pydantic model aliases, schema defaults, URL types and backend version",
+  "difficulty": "hard",
+  "difficulty_confidence": "low",
+  "difficulty_basis": {
+    "patch_files": 19,
+    "fail_to_pass": 234,
+    "pass_to_pass": 1477
+  },
+  "metrics": {
+    "patch_files": 19,
+    "fail_to_pass": 234,
+    "pass_to_pass": 1477
+  },
+  "category_labels": [
+    "通用工具、配置与数据结构",
+    "数据与类型校验",
+    "模型与类型校验演进"
+  ],
+  "taxon": "数据结构、校验与配置",
+  "source": {
+    "repository": "SWE-EVO/SWE-EVO",
+    "revision": "9b83d5af943ba7a17567336f5b18239f73960219",
+    "local_arrow_split": "test",
+    "local_row_index": 44,
+    "source_rows": "configs/batch50/source-rows.json.gz",
+    "base_commit": "7af856a1098406aea84bcadfd0f3de6b7901526c",
+    "target_commit": "26129479a06960af9d02d3a948e51985fe59ed4b",
+    "documentation_version": "v2.7.1",
+    "starter_sha256": "e762a924ee5ea760ffc40228b54bfdb58d049aa02f55de2062343ed219567ddd",
+    "gold_patch_sha256": "86892cd9a49b63f15048e7a57f51a49f5075afd034a889f6bdee9d1baf0444d9",
+    "test_patch_sha256": "d37328b4f8dd5b709f9fc80b5b5db352d60c78233a5e6b02747b98eacc2b88a2"
+  },
+  "reference_status": "not_run",
+  "preflight_status": "static_only",
+  "execution_status": "not_run",
+  "controls": {},
+  "model_calls": 0,
+  "eligible": true,
+  "reasons": [],
+  "selection_status": "candidate",
+  "reference_available": true,
+  "reference_kind": "official_patch",
+  "image_lock": {
+    "image": "xingyaoww/sweb.eval.x86_64.pydantic_s_pydantic-9214",
+    "status": "resolved",
+    "tag_manifest_sha256": "sha256:96e382c93a7e877a2602b4c7c4654e23c706c3dd62251ade31215db3771c99bd",
+    "platform_digest": "sha256:96e382c93a7e877a2602b4c7c4654e23c706c3dd62251ade31215db3771c99bd",
+    "platform": "linux/amd64",
+    "reference": "xingyaoww/sweb.eval.x86_64.pydantic_s_pydantic-9214@sha256:96e382c93a7e877a2602b4c7c4654e23c706c3dd62251ade31215db3771c99bd"
+  },
+  "base_commit": "7af856a1098406aea84bcadfd0f3de6b7901526c",
+  "file_sha256": {
+    "environment/Dockerfile": "9201e8c703b2adcc1351b75009e361848aecc8644ad582f3c2075b265ae77090",
+    "environment/collect.sh": "5289d29517418f84119eab2ff65647dfe6dd51013e4653992c5993c0190a9dfd",
+    "environment/starter.tar.gz": "e762a924ee5ea760ffc40228b54bfdb58d049aa02f55de2062343ed219567ddd",
+    "instruction.md": "5fe3d5128f598acef9dd6d835543bd171ff7cb97950f1f8b9caafdf7f4552e7a",
+    "preflight-case.json": "32685ef7244ef60288b569c18ebc39936dfe060b03cef5e5d391a4b655d13325",
+    "solution/reference.patch": "86892cd9a49b63f15048e7a57f51a49f5075afd034a889f6bdee9d1baf0444d9",
+    "solution/solve.sh": "468a8a21f5aacf73bb1e3f2eef97975a26cdab7d78916bf2040ec4735f0d4acc",
+    "task.toml": "5fade68be1ab6b0e84d420254b2cb5297b7acd6ff0cc1732f9fbf177929019a3",
+    "tests/check.py": "34b8754e284ede329c267a3395273b2d0ce8b17d47a4536de365db0fe6b54e14",
+    "tests/config.json": "afd2560318c5db687e70ce48b126ea56426ec171f855ed0cd30dc732cea1a3b2",
+    "tests/official-tests.patch": "d37328b4f8dd5b709f9fc80b5b5db352d60c78233a5e6b02747b98eacc2b88a2",
+    "tests/original_evo_grading.py": "5df0af0c6006803f77212a7057a114882ed2320055e4e8fd54da608a29b6485a",
+    "tests/test.sh": "e65b445f438c255c539a9fbe5827d0080f45973eeebdb8df585be18075e70d40"
+  },
+  "category_ids": [
+    "UTIL",
+    "UTIL.validation",
+    "UTIL.validation.model_evolution"
+  ],
+  "classification_basis": "Task objective, mapped to frozen three-level taxonomy with recorded leaf extensions."
+}

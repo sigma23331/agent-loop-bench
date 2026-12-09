@@ -1,0 +1,21 @@
+services:
+  main:
+    platform: linux/arm64
+    command:
+    - sleep
+    - infinity
+    network_mode: none
+    user: 1000:1000
+    cap_drop:
+    - ALL
+    cap_add:
+    - CHOWN
+    - FOWNER
+    - DAC_OVERRIDE
+    security_opt:
+    - no-new-privileges:true
+    pids_limit: 512
+    image: hb__b50-0208d903b2b587e2:local
+    build:
+      network: none
+      pull: false

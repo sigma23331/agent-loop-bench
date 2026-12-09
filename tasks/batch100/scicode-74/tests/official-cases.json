@@ -1,0 +1,14 @@
+{
+  "dependencies": "import numpy as np",
+  "steps": [
+    {
+      "number": "74.1",
+      "function": "householder",
+      "tests": [
+        "A = np.array([[4, 1, 3], [2, 6, 8], [1, 4, 7]], dtype=float)\nA_transformed = householder(A)\nassert np.allclose(A_transformed, target)",
+        "A = np.array([[4, 1], [2, 6], [1, 4]], dtype=float)\nA_transformed = householder(A)\nassert np.allclose(A_transformed, target)",
+        "A = np.array([[10, 1], [7, 6], [1, 4], [5,5]], dtype=float)\nA_transformed = householder(A)\nassert np.allclose(A_transformed, target)"
+      ]
+    }
+  ]
+}

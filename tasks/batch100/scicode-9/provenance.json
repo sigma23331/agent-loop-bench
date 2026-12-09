@@ -1,0 +1,41 @@
+{
+  "benchmark": "SciCode",
+  "instance_id": "9",
+  "repository": "scicode-bench/SciCode",
+  "source_commit": "e3158ea011d4235245a547460d3688d7ccbf9900",
+  "dataset_commit": "4510f6a6aa27c43fad7b43da2c59602a86e88480",
+  "original_row_sha256": "105890bf28dca969a8844d7dc166805b0b26363897ee049eaddba81e96abfa09",
+  "original_parser_sha256": "8d65df1115c0a94012f1655887bb66db5c019c4433f341b58d3493bbbdb0cd85",
+  "original_fixture_sha256": "48b0272a88b17dbd29777c217e1b4fb2b019b92e11cc2add847409db9541b890",
+  "test_subset_sha256": "55af97837bf320c872f10405f6db6baf6be50ad412b226963d5f38c2699857e8",
+  "test_counts": {
+    "9.1": 3
+  },
+  "reference_kind": "unavailable",
+  "reference_source": null,
+  "reference_adaptation": null,
+  "adaptations": [
+    "Publish original with-background descriptions in step order and add a fixed submission path.",
+    "Preserve all case statements and numeric targets verbatim; original HDF5 reader bundled with pinned fixtures.",
+    "A problem passes iff every included upstream step passes all of its original test cases."
+  ],
+  "task_file_sha256": {
+    "environment/Dockerfile": "77c6b30122b921f86a01bb6d753e262af2615f3d3177458acb57faaf0bd08092",
+    "environment/docker-compose.yaml": "992a6a5ca4493671ae6072460df8a835ac3adc44a3ceca49841a2d1781e30ca3",
+    "instruction.md": "3dfccac0fcdf7cfbefd769b81a288f4ea2a6f08f6bf1cee2bbf15c38ad9e9b54",
+    "preflight-case.json": "9e245e79d4a10777798548a64ea21badff10ee5bd0664a9b874100f39e54e795",
+    "provenance.json": "6273e452487bb21b12b2fde785c1ca66b3d127329285f32ebec233733cfa57bb",
+    "solution/solve.sh": "f3a6b2508657dadf8a4c26882714903b2371c474bb8590e393e8ee84143cfcc0",
+    "task.toml": "20cdeffbca3d6570c24d5605b0f7b4be647e31b0b3e77d4c2d5e5c2b600e8d09",
+    "tests/official-cases.json": "ceb01e7bb92c38211d85da13081424ba11ca0fd29a9a811bd3c78511f5a7f8ed",
+    "tests/scicode_inputs.py": "4afda269083275413d6f5edae287528ca90d3388873517a4258c6334a7c9a448",
+    "tests/test.sh": "c1f4afc333e97ed42cb98acf3fede9f6b945f4897a3654963daf07beeb43baf9",
+    "tests/test_data.h5": "55af97837bf320c872f10405f6db6baf6be50ad412b226963d5f38c2699857e8",
+    "tests/verify.py": "67ddc778c22cd10b2d31220df04bccc63b46829b8487bc016b8dd8f029079b0d"
+  },
+  "model_calls": 0,
+  "base_image_id": "sha256:1551134a2c6403c8da34d314fd2b35f6d60e91b2edd0d1c6131d9825c81ec005",
+  "base_image_digests": [
+    "agent-loop-batch100-deps@sha256:1551134a2c6403c8da34d314fd2b35f6d60e91b2edd0d1c6131d9825c81ec005"
+  ]
+}

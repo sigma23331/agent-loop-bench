@@ -1,0 +1,12 @@
+{
+  "id": "scicode-9",
+  "path": "tasks/batch100/scicode-9",
+  "workspace": "/app",
+  "python": "/usr/local/bin/python",
+  "kind": "scicode",
+  "reference_available": false,
+  "base_image": "agent-loop-batch100-deps:scicode-cpu",
+  "created_at": "2026-11-27T07:29:44.066307+00:00",
+  "model_calls": 0,
+  "base_image_id": "sha256:1551134a2c6403c8da34d314fd2b35f6d60e91b2edd0d1c6131d9825c81ec005"
+}
