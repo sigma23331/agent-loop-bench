@@ -1,0 +1,38 @@
+{
+  "benchmark": "LongCLI-Bench",
+  "instance_id": "61810_util",
+  "reference_kind": "unavailable_empty_official_solution",
+  "original_prompt_sha256": "6412eaf4cd6ff98e5f12c946cd1258cc2137e5f7d0c1f56bb11bf7b2ae7437e6",
+  "original_tests_sha256": {
+    "f2p.py": "0735c6db5beed448442206785ba0afa687bfa54a324d0cedd6db24161c223a0c",
+    "grade-lab-util": "d0772c7f47d4cd7c69e1bb7bd1d2311b713dade6eaa88b5a860448db75cfb2d8",
+    "gradelib.py": "7787d888199838fd9ab2cc19edd55f55d8b7cdee8c3c3d0860032a417106f8d9",
+    "p2p.py": "c58dc85476463cb961a4891d37469da36b047e7b317d5ab517238936b352b8f2",
+    "score_utils.py": "3d0b6eef0276a26f83d9641c78204abc697c91c82416875201b8726b7be0dd59"
+  },
+  "adaptations": [
+    "Native Harbor separate verifier, offline UID1000 agent.",
+    "Original OK scoring and original F2P parser plus P2P tests preserved; shell plumbing adapted to offline runtime.",
+    "No generated answer. Reference not validated."
+  ],
+  "source_directory": "/Users/sigma2331/Desktop/代码/reference_bench/longcli-bench/tasks_long_cli/61810_util",
+  "source_commit": "2015f37b5c458f2562354de6b415e9182c91af64",
+  "task_file_sha256": {
+    "environment/Dockerfile": "9496e5e55de8112d610eaf21a214f4bfea73354f0236645e19651e3e99e62fe5",
+    "environment/docker-compose.yaml": "581da9546ef651884ee9366a74aaa7eb3706df397518f57b780720f2d940236f",
+    "environment/starter.tar.gz": "d9c23ca88ebcc0c7e79d967d0ee039b0f8200360589aef36e3411820ea662bc0",
+    "instruction.md": "6412eaf4cd6ff98e5f12c946cd1258cc2137e5f7d0c1f56bb11bf7b2ae7437e6",
+    "solution/solve.sh": "0f7baf83b4997b6bd25029cd1650297680931ee7973fb7253eb5dbf2f2e4adcb",
+    "task.toml": "1b0213537375da09e168bcc9adad71cf88016b4388cf87f7404b5ae8d3135b60",
+    "tests/batch-spec.json": "a534d9fc76511af673099b49549061c521d487487959ccb44a6bf57e07919c14",
+    "tests/check.py": "f00883139e4fb30bb29c598ee2925d22d335d5621d8779bfd1cb66ee2fd7cd92",
+    "tests/original/f2p.py": "0735c6db5beed448442206785ba0afa687bfa54a324d0cedd6db24161c223a0c",
+    "tests/original/grade-lab-util": "d0772c7f47d4cd7c69e1bb7bd1d2311b713dade6eaa88b5a860448db75cfb2d8",
+    "tests/original/gradelib.py": "7787d888199838fd9ab2cc19edd55f55d8b7cdee8c3c3d0860032a417106f8d9",
+    "tests/original/p2p.py": "c58dc85476463cb961a4891d37469da36b047e7b317d5ab517238936b352b8f2",
+    "tests/original/score_utils.py": "3d0b6eef0276a26f83d9641c78204abc697c91c82416875201b8726b7be0dd59",
+    "tests/original-run-tests.sh": "bb41bf56c328ee16e08886826fb85df59627b38ded0429beeaa2c1726e16ccb3",
+    "tests/test.sh": "6bbc5da67c51436e298e696545aaa2cc8f51cc1a29ee142e2f9c36e9c89f0224"
+  },
+  "model_calls": 0
+}

@@ -1,0 +1,15 @@
+{
+  "kind": "longcli",
+  "project": "cow",
+  "grade_kind": "make",
+  "workspace": "/app",
+  "python": "/opt/pytest-proj/.venv/bin/python",
+  "timeout_sec": 600,
+  "trusted_test_sha256": {
+    "f2p.py": "95cc5160d7b50cb2ce2db72f1c4b9d6f1def884eaf36a67b2488a976023c9e34",
+    "grade-lab-cow": "633e96531a733186868977ff34c7c66f4bc81dcbf2720242d9532ce63c3442ed",
+    "gradelib.py": "7787d888199838fd9ab2cc19edd55f55d8b7cdee8c3c3d0860032a417106f8d9",
+    "p2p.py": "e17e02e7c7ec0d787542cbec75cbfebc9d52eca3974f977afaaf302da74148cf",
+    "score_utils.py": "3d0b6eef0276a26f83d9641c78204abc697c91c82416875201b8726b7be0dd59"
+  }
+}

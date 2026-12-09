@@ -1,0 +1,38 @@
+{
+  "benchmark": "LongCLI-Bench",
+  "instance_id": "61810_traps",
+  "reference_kind": "unavailable_empty_official_solution",
+  "original_prompt_sha256": "586eba0c67e26b583ddc6fcab70852c7cce39544b4f90242ea537e38aac61087",
+  "original_tests_sha256": {
+    "f2p.py": "0735c6db5beed448442206785ba0afa687bfa54a324d0cedd6db24161c223a0c",
+    "grade-lab-traps": "264a85262533adc7b357a2cd733566e936e5d3e96077ea9a91a75c038bb0cce0",
+    "gradelib.py": "7787d888199838fd9ab2cc19edd55f55d8b7cdee8c3c3d0860032a417106f8d9",
+    "p2p.py": "16df6177eac627a55a3da665c92c5e3293eb4cad7674881663c669b7200029f1",
+    "score_utils.py": "3d0b6eef0276a26f83d9641c78204abc697c91c82416875201b8726b7be0dd59"
+  },
+  "adaptations": [
+    "Native Harbor separate verifier, offline UID1000 agent.",
+    "Original OK scoring and original F2P parser plus P2P tests preserved; shell plumbing adapted to offline runtime.",
+    "No generated answer. Reference not validated."
+  ],
+  "source_directory": "/Users/sigma2331/Desktop/代码/reference_bench/longcli-bench/tasks_long_cli/61810_traps",
+  "source_commit": "2015f37b5c458f2562354de6b415e9182c91af64",
+  "task_file_sha256": {
+    "environment/Dockerfile": "766b8723c506d870e910cd90ae82ea631107d34241b24456485b0581b931981b",
+    "environment/docker-compose.yaml": "757b0654c67147ff078917e6ea7d43c3bc9729e5142d27448a246a3fe6fdc95b",
+    "environment/starter.tar.gz": "5ae4b0a05f6517e1a0a2c66b2b560bc98c81c9908ca4047426192dc433f591db",
+    "instruction.md": "586eba0c67e26b583ddc6fcab70852c7cce39544b4f90242ea537e38aac61087",
+    "solution/solve.sh": "0f7baf83b4997b6bd25029cd1650297680931ee7973fb7253eb5dbf2f2e4adcb",
+    "task.toml": "427e4c1ea70def99e289726cbe479c622ff0fd14ae0a4977ab7bdf429d484064",
+    "tests/batch-spec.json": "280b15d85d1d10e216688edbad426b642854166cb4d30506d812010faf84d88c",
+    "tests/check.py": "f00883139e4fb30bb29c598ee2925d22d335d5621d8779bfd1cb66ee2fd7cd92",
+    "tests/original/f2p.py": "0735c6db5beed448442206785ba0afa687bfa54a324d0cedd6db24161c223a0c",
+    "tests/original/grade-lab-traps": "264a85262533adc7b357a2cd733566e936e5d3e96077ea9a91a75c038bb0cce0",
+    "tests/original/gradelib.py": "7787d888199838fd9ab2cc19edd55f55d8b7cdee8c3c3d0860032a417106f8d9",
+    "tests/original/p2p.py": "16df6177eac627a55a3da665c92c5e3293eb4cad7674881663c669b7200029f1",
+    "tests/original/score_utils.py": "3d0b6eef0276a26f83d9641c78204abc697c91c82416875201b8726b7be0dd59",
+    "tests/original-run-tests.sh": "fc67eb37cb89b91d1999d71386234919b2de9aa10de78a08c85d3d6e7c2d3e4d",
+    "tests/test.sh": "6bbc5da67c51436e298e696545aaa2cc8f51cc1a29ee142e2f9c36e9c89f0224"
+  },
+  "model_calls": 0
+}

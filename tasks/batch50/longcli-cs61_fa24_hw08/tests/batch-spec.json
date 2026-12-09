@@ -1,0 +1,15 @@
+{
+  "kind": "longcli",
+  "project": "cs61_fa24_hw08",
+  "workspace": "/app",
+  "python": "/opt/pytest-proj/.venv/bin/python",
+  "timeout_sec": 600,
+  "trusted_test_sha256": {
+    ".ok_history": "48d8c53dc707f76f4e368bc7c2b383f5b1272046905c0204f2d29da741ab9e75",
+    "f2p.py": "71e7d0dc1b2948b85e2d2d85c640d7e3d6a046611f1e386b1a911857b95b4d08",
+    "hw08.ok": "cd94d83960859167b86ce76d2fdcff84b6d7392238068ab053a8634efb989be1",
+    "ok": "e0bf75b24ce9d4fcad71ed9801d790c0ab87838864851cbd32de9a6a9bebb1c1",
+    "p2p.py": "eeca0a4f18f9762a7a35acf944f7697577ffcc3bab98fb166063418064a0b6d8",
+    "score_utils.py": "3d0b6eef0276a26f83d9641c78204abc697c91c82416875201b8726b7be0dd59"
+  }
+}

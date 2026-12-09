@@ -1,0 +1,31 @@
+{
+  "kind": "longcli",
+  "project": "cs61-hog",
+  "workspace": "/app",
+  "python": "/opt/pytest-proj/.venv/bin/python",
+  "timeout_sec": 600,
+  "trusted_test_sha256": {
+    "f2p.py": "884d99f7b238339dfec6f11b205fe6182b3329ab689c77ee4a819baaebb8006c",
+    "ok": "e0bf75b24ce9d4fcad71ed9801d790c0ab87838864851cbd32de9a6a9bebb1c1",
+    "p2p.py": "0e5a2f42ca91052b90e13fbc47a116badc66372aeba13429f447ac93c58b54d5",
+    "proj01.ok": "66813a18e46997ab30af0da063ffae513f85e1e7c8e15f8ac0a50fcdbbac7950",
+    "score_utils.py": "3d0b6eef0276a26f83d9641c78204abc697c91c82416875201b8726b7be0dd59",
+    "tests/00.py": "cb10b2cef5043030d7982ea0b8417e1ea101c1aeb2a536448a8e9ffc148414d6",
+    "tests/01.py": "a37f323dbe851e6a16f5da825c49be17dfcd012e6344a280c40cec2f7fb0aa88",
+    "tests/02.py": "e12a2cf3c4d2e9ef26c7c5b8878078a7bf2d83fa5bf52b320fbe5aa3a03fdf83",
+    "tests/03.py": "023d7f5d3d419e4420266bbbecf76e15602e21693c2463b7f0199a0c79fb493d",
+    "tests/04.py": "5ac23d29b1e63447e1b5f8c78c6078811262d87fbe497d42057f7d9d135df305",
+    "tests/05.py": "4cf84b17543800bc6c7004de3eebdca65538edbaaa900e2f4bbafe7ad61605c3",
+    "tests/06.py": "fb58821e4b87fd242186e48eeea4de04d7de510aa1ea5ca7155e14e1a4711313",
+    "tests/07.py": "bbf8840c8e90ae0cabbd87deee16eab838ca81fcea362b78c5b05997f551e9e8",
+    "tests/08.py": "bf2c1db76fafa092095de064be3e912a7e0dad123397f04b61e9ff65ea5e9d4b",
+    "tests/09.py": "092a97b7d88a9f59410d4149dd96d4f1993992971277aee1256b543145216d91",
+    "tests/10.py": "ae30ad22bb7f8115a32e0566885658de5b3100a7b9ada0b52b5272cbc10b3c36",
+    "tests/11.py": "bd73a7c93f5cf7d4cb4065ed40608800c5a89c99f8a8e1b3d9837b8441f691a4",
+    "tests/12.py": "4d528dcc8c98ead15ef8c6ab50f760fc92a1ce05aa0e6fbc77e0b51f5358b863",
+    "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/check_strategy.py": "37ec2f35c30a43e6a42db30ef3f5d4a5149868ff15408cf273860b8426052710",
+    "tests/construct_check.py": "76981811b8ada8212411d2e08c6ea3fc6eeb8f0ceff757147d78eca7c2f33f1f",
+    "tests/play_utils.py": "9b7b701ac69f73512ca6605f59f9250d3ec9ac81d30e340c24f46b2627ea2a78"
+  }
+}

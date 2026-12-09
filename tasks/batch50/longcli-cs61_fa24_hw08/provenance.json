@@ -1,0 +1,40 @@
+{
+  "benchmark": "LongCLI-Bench",
+  "instance_id": "cs61_fa24_hw08",
+  "reference_kind": "unavailable_empty_official_solution",
+  "original_prompt_sha256": "bd60f31600e8a62dbebaa12601715036a6deea18dad726507cfce911b950dffc",
+  "original_tests_sha256": {
+    ".ok_history": "48d8c53dc707f76f4e368bc7c2b383f5b1272046905c0204f2d29da741ab9e75",
+    "f2p.py": "71e7d0dc1b2948b85e2d2d85c640d7e3d6a046611f1e386b1a911857b95b4d08",
+    "hw08.ok": "cd94d83960859167b86ce76d2fdcff84b6d7392238068ab053a8634efb989be1",
+    "ok": "e0bf75b24ce9d4fcad71ed9801d790c0ab87838864851cbd32de9a6a9bebb1c1",
+    "p2p.py": "eeca0a4f18f9762a7a35acf944f7697577ffcc3bab98fb166063418064a0b6d8",
+    "score_utils.py": "3d0b6eef0276a26f83d9641c78204abc697c91c82416875201b8726b7be0dd59"
+  },
+  "adaptations": [
+    "Native Harbor separate verifier, offline UID1000 agent.",
+    "Original OK scoring and original F2P parser plus P2P tests preserved; shell plumbing adapted to offline runtime.",
+    "No generated answer. Reference not validated."
+  ],
+  "source_directory": "/Users/sigma2331/Desktop/代码/reference_bench/longcli-bench/tasks_long_cli/cs61_fa24_hw08",
+  "source_commit": "2015f37b5c458f2562354de6b415e9182c91af64",
+  "task_file_sha256": {
+    "environment/Dockerfile": "f20de41b7be37d7202ac5047f059ee4a36a48590c953a5b1e85f87d0220986cf",
+    "environment/docker-compose.yaml": "08b9784c2fc536816e60cd757b03d0e5a5c53940a3580a98bfd837a52da16032",
+    "environment/starter.tar.gz": "2ad64eea11f3547633f2b3b25e5b5d260bad6108d81a25ff5e15f4a96d720ce0",
+    "instruction.md": "bd60f31600e8a62dbebaa12601715036a6deea18dad726507cfce911b950dffc",
+    "solution/solve.sh": "0f7baf83b4997b6bd25029cd1650297680931ee7973fb7253eb5dbf2f2e4adcb",
+    "task.toml": "f6b11a30235fdb136a59b8ed1e8c4fdec09a50e32fef81b790b9321581576c5d",
+    "tests/batch-spec.json": "4e524e31708055f14ffa704a8007c3945beb7d618ca2eee1d8729f1a8a9cc1c1",
+    "tests/check.py": "024fb4f06b90ea59a49b4fe34dfa36956d0ec9e3f167990d2db954e3fc12718b",
+    "tests/original/.ok_history": "48d8c53dc707f76f4e368bc7c2b383f5b1272046905c0204f2d29da741ab9e75",
+    "tests/original/f2p.py": "71e7d0dc1b2948b85e2d2d85c640d7e3d6a046611f1e386b1a911857b95b4d08",
+    "tests/original/hw08.ok": "cd94d83960859167b86ce76d2fdcff84b6d7392238068ab053a8634efb989be1",
+    "tests/original/ok": "e0bf75b24ce9d4fcad71ed9801d790c0ab87838864851cbd32de9a6a9bebb1c1",
+    "tests/original/p2p.py": "eeca0a4f18f9762a7a35acf944f7697577ffcc3bab98fb166063418064a0b6d8",
+    "tests/original/score_utils.py": "3d0b6eef0276a26f83d9641c78204abc697c91c82416875201b8726b7be0dd59",
+    "tests/original-run-tests.sh": "e90f85413e3c7493f2e45b8b0f4b9d11260635a634fdeb77bf3a175caecf72d9",
+    "tests/test.sh": "6bbc5da67c51436e298e696545aaa2cc8f51cc1a29ee142e2f9c36e9c89f0224"
+  },
+  "model_calls": 0
+}

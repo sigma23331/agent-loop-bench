@@ -1,0 +1,14 @@
+{
+  "id": "longcli-61810_traps",
+  "path": "tasks/batch50/longcli-61810_traps",
+  "workspace": "/app",
+  "python": "/opt/pytest-proj/.venv/bin/python",
+  "kind": "longcli",
+  "reference_available": false,
+  "base_image": "agent-loop-batch50-riscv-deps:20261126",
+  "created_at": "2026-11-26T15:25:28.739618+00:00",
+  "model_calls": 0,
+  "original_public_assets_sha256": {
+    "/app/INSTRUCTION.md": "586eba0c67e26b583ddc6fcab70852c7cce39544b4f90242ea537e38aac61087"
+  }
+}

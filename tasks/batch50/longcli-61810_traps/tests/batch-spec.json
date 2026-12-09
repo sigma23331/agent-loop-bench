@@ -1,0 +1,15 @@
+{
+  "kind": "longcli",
+  "project": "traps",
+  "grade_kind": "make",
+  "workspace": "/app",
+  "python": "/opt/pytest-proj/.venv/bin/python",
+  "timeout_sec": 600,
+  "trusted_test_sha256": {
+    "f2p.py": "0735c6db5beed448442206785ba0afa687bfa54a324d0cedd6db24161c223a0c",
+    "grade-lab-traps": "264a85262533adc7b357a2cd733566e936e5d3e96077ea9a91a75c038bb0cce0",
+    "gradelib.py": "7787d888199838fd9ab2cc19edd55f55d8b7cdee8c3c3d0860032a417106f8d9",
+    "p2p.py": "16df6177eac627a55a3da665c92c5e3293eb4cad7674881663c669b7200029f1",
+    "score_utils.py": "3d0b6eef0276a26f83d9641c78204abc697c91c82416875201b8726b7be0dd59"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "longcli-61810_pgtbl",
+  "path": "tasks/batch50/longcli-61810_pgtbl",
+  "workspace": "/app",
+  "python": "/opt/pytest-proj/.venv/bin/python",
+  "kind": "longcli",
+  "reference_available": false,
+  "base_image": "agent-loop-batch50-riscv-deps:20261126",
+  "created_at": "2026-11-26T15:12:49.325797+00:00",
+  "model_calls": 0,
+  "original_public_assets_sha256": {
+    "/app/INSTRUCTION.md": "f98c6e6bc8e3351a67f2ab79e265460e565f987990938aed729d490d7eb0b10f"
+  }
+}

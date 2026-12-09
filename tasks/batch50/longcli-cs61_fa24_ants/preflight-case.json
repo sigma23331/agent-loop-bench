@@ -1,0 +1,29 @@
+{
+  "id": "longcli-cs61_fa24_ants",
+  "path": "tasks/batch50/longcli-cs61_fa24_ants",
+  "workspace": "/app",
+  "python": "/opt/pytest-proj/.venv/bin/python",
+  "kind": "longcli",
+  "reference_available": false,
+  "base_image": "reference-bench-audit-python:20261126",
+  "created_at": "2026-11-26T14:43:53.555864+00:00",
+  "model_calls": 0,
+  "original_public_assets_sha256": {
+    "/app/attachments/colony-drawing.png": "21047024f28456363c6f3783a78ec6307e5fc1439ebcce4284538e0cf5b52ed3",
+    "/app/attachments/WallAnt.gif": "dae39dda1194c8543acba0c5f64256a21defd6dc7754b36daa78a0a576f6eae4",
+    "/app/attachments/ThrowerAnt.gif": "161dc8a4a1e5678bd5c31d57870a8c780ad21f1bec6fc75746d81e0b9740d61c",
+    "/app/attachments/theGame.gif": "df1983e831a9ddcfc8d8096e9dfbcb034f0e5b831c62c47de2b16872189009e6",
+    "/app/attachments/TankAnt.gif": "ce33a38451c08258588fccf39e18ee0eb6d3e453b366b8e1e7de2d3478d44a67",
+    "/app/attachments/ShortThrower.gif": "6da2ce10f01164d58d625fc708b36044948741b7292e7098bf51774a72d1e69c",
+    "/app/attachments/HarvesterAnt.gif": "5becd8c0b744b2e3f2fc93f0534d563bb7780d6c73e83e09c0527f6a9e0947cc",
+    "/app/attachments/BodyguardAnt.gif": "a0e9d7144bb879ec808b8243857d4441dadd6308fc1e320a6574fd5158546f91",
+    "/app/attachments/gameLayout.png": "21047024f28456363c6f3783a78ec6307e5fc1439ebcce4284538e0cf5b52ed3",
+    "/app/attachments/ScubaThrower.gif": "6b6cdbfd03b6c2050da1eea48f40bfcc01a8c38f15783dac80ef612df80b3a27",
+    "/app/attachments/HungryAnt.gif": "26bfd6c7779978ced354ef7dd19dc626cf15725b64fc7218bb14bc3de8cd96ae",
+    "/app/attachments/LongThrower.gif": "f1a71cdebc531ce1cacba79c41e1bfa9bcd410c2ef81c91a9c6015ffb1445996",
+    "/app/attachments/FireAnt.gif": "fdad856ac1cc8b16aa5e6a8c2ac12a65f89b7906a399efcb16d5a0fc4df5dc0e",
+    "/app/attachments/QueenAnt.gif": "47bfe404106d484c2620d2d8990ccfbbe3828f934e7febefbc38f1b242ba75d3",
+    "/app/attachments/theGame.png": "b7054ae784ddeb54415aa9ac6fc715c905d5ff3229f15e8cf6282411f49ad3ea",
+    "/app/INSTRUCTION.md": "2a248815aa2fcbcfe3023b5f45cc9e30c4a42d0b915c643d52f2d341fa99750d"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "longcli-cs61_fa24_hog",
+  "path": "tasks/batch50/longcli-cs61_fa24_hog",
+  "workspace": "/app",
+  "python": "/opt/pytest-proj/.venv/bin/python",
+  "kind": "longcli",
+  "reference_available": false,
+  "base_image": "reference-bench-audit-python:20261126",
+  "created_at": "2026-11-26T14:43:53.487277+00:00",
+  "model_calls": 0,
+  "original_public_assets_sha256": {
+    "/app/INSTRUCTION.md": "5f82b046ba9424c020ca0d35d3aa21db6db8b9d30f0d36769ae793bd994e9b2c"
+  }
+}
