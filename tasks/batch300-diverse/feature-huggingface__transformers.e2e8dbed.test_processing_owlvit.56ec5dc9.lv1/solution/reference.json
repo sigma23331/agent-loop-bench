@@ -1,0 +1,16 @@
+{
+  "files": {
+    "src/transformers/configuration_utils.py": "68da9d2acbc2f535cc8ded823db4abdd347a94572bb5b92b2da15d2c2a1d3e18",
+    "src/transformers/convert_slow_tokenizer.py": "250ac97a31c14342be5ccf7426c121bfe8e26f50568e7187f2a43db1ef24410f",
+    "src/transformers/image_processing_utils.py": "d4ce4372bd5b40001ff38c5a96a09fb517787d83f9bbf39a5038c1079a26f174",
+    "src/transformers/image_transforms.py": "579294212bfd594402f37f1db449d0f9b60d71e851f02c516484b2b972d37ddc",
+    "src/transformers/models/auto/configuration_auto.py": "6e769e49afd7b86f5310cad13ff3e2ad7a96cb12c39d36b4035f75ac35f8ea12",
+    "src/transformers/models/bert/tokenization_bert.py": "15f92ca3917a52e2b2150ff8028e28a7493da350dff74a9e03d209a588f6b7df",
+    "src/transformers/models/clip/tokenization_clip.py": "f96acfafeb7c2abf875e72f7b5d5db8ff14595a75a0cf2cc364efc23b44e2b96",
+    "src/transformers/models/clip/tokenization_clip_fast.py": "67dff0f21a56d0dc18a45f8764f3fafa02ee2b0aeafeb70761c9623f9114dd53",
+    "src/transformers/models/owlvit/image_processing_owlvit.py": "b981a66fdb151387e6429f39ba49ae546a83f44aa52b5e79456052c50f3133ca",
+    "src/transformers/tokenization_utils.py": "421bac92985d01dff90e70bf96b8ba5ad1aeaab60f03acac7b8e15c33cc38841",
+    "src/transformers/tokenization_utils_fast.py": "558e454ee6850e90e8bc5d1782e35878dfda1da9bfdf997ae113fa7ff771a0f3"
+  },
+  "remove": []
+}

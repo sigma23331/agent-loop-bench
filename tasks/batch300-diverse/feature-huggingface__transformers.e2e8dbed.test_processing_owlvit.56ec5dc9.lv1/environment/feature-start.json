@@ -1,0 +1,36 @@
+{
+  "original_source_file_sha256": {
+    "src/transformers/configuration_utils.py": "68da9d2acbc2f535cc8ded823db4abdd347a94572bb5b92b2da15d2c2a1d3e18",
+    "src/transformers/convert_slow_tokenizer.py": "250ac97a31c14342be5ccf7426c121bfe8e26f50568e7187f2a43db1ef24410f",
+    "src/transformers/image_processing_utils.py": "d4ce4372bd5b40001ff38c5a96a09fb517787d83f9bbf39a5038c1079a26f174",
+    "src/transformers/image_transforms.py": "579294212bfd594402f37f1db449d0f9b60d71e851f02c516484b2b972d37ddc",
+    "src/transformers/models/auto/configuration_auto.py": "6e769e49afd7b86f5310cad13ff3e2ad7a96cb12c39d36b4035f75ac35f8ea12",
+    "src/transformers/models/bert/tokenization_bert.py": "15f92ca3917a52e2b2150ff8028e28a7493da350dff74a9e03d209a588f6b7df",
+    "src/transformers/models/clip/tokenization_clip.py": "f96acfafeb7c2abf875e72f7b5d5db8ff14595a75a0cf2cc364efc23b44e2b96",
+    "src/transformers/models/clip/tokenization_clip_fast.py": "67dff0f21a56d0dc18a45f8764f3fafa02ee2b0aeafeb70761c9623f9114dd53",
+    "src/transformers/models/owlvit/image_processing_owlvit.py": "b981a66fdb151387e6429f39ba49ae546a83f44aa52b5e79456052c50f3133ca",
+    "src/transformers/tokenization_utils.py": "421bac92985d01dff90e70bf96b8ba5ad1aeaab60f03acac7b8e15c33cc38841",
+    "src/transformers/tokenization_utils_fast.py": "558e454ee6850e90e8bc5d1782e35878dfda1da9bfdf997ae113fa7ff771a0f3",
+    "tests/models/owlvit/test_processing_owlvit.py": "4e5ba869dd1b49897d00ba5cfded15f1a453f8aac620855d124c65ee87c22c0e"
+  },
+  "mask_deleted_files": [],
+  "withheld_test_files": [
+    "tests/models/owlvit/test_processing_owlvit.py"
+  ],
+  "masked_file_sha256": {
+    "src/transformers/configuration_utils.py": "c7dfd39e31ad8b29ea5a5abb4b1ead38cec6d5603504ba4379a04d97bad5ca15",
+    "src/transformers/convert_slow_tokenizer.py": "c33a4bb00cfd3e96cae561602d28ebd13c37381b1983c61f9aba85dd15715f9e",
+    "src/transformers/image_processing_utils.py": "bc9dc027886a5bebf265c8356012cc2b8c4b51e1391d609ee5e57d75d95cb573",
+    "src/transformers/image_transforms.py": "8625a71b3eacf26ca3bb2251d4aee974822ea5f59039eedd6ae57fafc86bc06a",
+    "src/transformers/models/auto/configuration_auto.py": "65f1c0cf95261a128794549da1f3d3a9c6bc4f471a1525d4c9c1e52e744bff93",
+    "src/transformers/models/bert/tokenization_bert.py": "c3f397b1515982535e510ee4ea911d611ed4f82b1f563b02b09eccd4c4ad894e",
+    "src/transformers/models/clip/tokenization_clip.py": "3948c97a38f93c4161391ad322620dc73dcdbf99977ef25b81be0d6c1525e50a",
+    "src/transformers/models/clip/tokenization_clip_fast.py": "2fcd1fdb278becf46bd48bfd8aecfc93bc0e098ece543f123e37cef64c15dd2a",
+    "src/transformers/models/owlvit/image_processing_owlvit.py": "e42d189f42fcaf2ebb7263938670595bdbe3d1f23a9f7652076e2d992f32a829",
+    "src/transformers/tokenization_utils.py": "329bc17078fd040b961f088e4bf3acb549dc591af6485087ea3375d402eb4b16",
+    "src/transformers/tokenization_utils_fast.py": "9be10f619254d899e9f1572c8b073b7a1f7a4c57507fd062aa0ff5886d150064"
+  },
+  "editable_packages": [
+    "src/transformers"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "original_source_file_sha256": {
+    "src/transformers/models/sam/image_processing_sam.py": "a6c3e2946b174974600d6a84733cd391d2c1f765549d9834e44e625b173acfd6",
+    "tests/models/sam_hq/test_processing_samhq.py": "6f27b3d6a23a2edd5638eae542d37c459e847226bf33074288f34011b8b2d058"
+  },
+  "mask_deleted_files": [],
+  "withheld_test_files": [
+    "tests/models/sam_hq/test_processing_samhq.py"
+  ],
+  "masked_file_sha256": {
+    "src/transformers/models/sam/image_processing_sam.py": "141b2731340aae00638005ad613d2ef4489ad0422c25acc2d86dc42a64a63799"
+  },
+  "editable_packages": [
+    "src/transformers"
+  ]
+}

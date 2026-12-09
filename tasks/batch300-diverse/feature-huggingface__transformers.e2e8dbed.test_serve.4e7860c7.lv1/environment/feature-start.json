@@ -1,0 +1,16 @@
+{
+  "original_source_file_sha256": {
+    "src/transformers/cli/serve.py": "a2bc003e7cb8d5db51d38b79ab4a822aa47e6e1f86b0247dc354af6d20b295a7",
+    "tests/cli/test_serve.py": "d3abe5c5de96d40b774ca768c95bb675e652cf187684d7364312a64af63f6a4a"
+  },
+  "mask_deleted_files": [],
+  "withheld_test_files": [
+    "tests/cli/test_serve.py"
+  ],
+  "masked_file_sha256": {
+    "src/transformers/cli/serve.py": "fc6ae90a3be4a78f9dad4b22aa43cbe91135ef99f9b4e475b63f0334cf7ae08c"
+  },
+  "editable_packages": [
+    "src/transformers"
+  ]
+}
