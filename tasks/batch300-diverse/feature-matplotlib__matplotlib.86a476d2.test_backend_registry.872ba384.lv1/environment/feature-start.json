@@ -1,0 +1,16 @@
+{
+  "original_source_file_sha256": {
+    "lib/matplotlib/backends/registry.py": "33604784129b509f04d81d901317d57fc35b00ae1916126d98a45e9416590e1e",
+    "lib/matplotlib/tests/test_backend_registry.py": "20da1ab3dfdc81e8c14bd065149c633d379674486ac4bf1745cb9cfa2b142bb9"
+  },
+  "mask_deleted_files": [],
+  "withheld_test_files": [
+    "lib/matplotlib/tests/test_backend_registry.py"
+  ],
+  "masked_file_sha256": {
+    "lib/matplotlib/backends/registry.py": "b30e6c6e6b38ca8ae8ccac3437ee7ea66b493a0f5f01e28d354b66311f93533f"
+  },
+  "editable_packages": [
+    "lib/matplotlib"
+  ]
+}

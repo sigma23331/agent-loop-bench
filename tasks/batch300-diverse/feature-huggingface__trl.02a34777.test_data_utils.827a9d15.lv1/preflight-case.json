@@ -1,0 +1,11 @@
+{
+  "status": "static_only",
+  "task_id": "feature-huggingface__trl.02a34777.test_data_utils.827a9d15.lv1",
+  "instance_id": "huggingface__trl.02a34777.test_data_utils.827a9d15.lv1",
+  "model_calls": 0,
+  "reference": "not_run",
+  "nop": "not_run",
+  "workspace": "/testbed",
+  "image_config_verified": true,
+  "image_layers_pulled": 0
+}

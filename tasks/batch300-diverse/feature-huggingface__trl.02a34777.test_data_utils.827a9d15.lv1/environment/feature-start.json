@@ -1,0 +1,22 @@
+{
+  "original_source_file_sha256": {
+    "tests/test_data_utils.py": "9a4426fa925291573aa9a941c5ce1599c2dd8e7452e529c8963caacf0dcbc694",
+    "trl/data_utils.py": "f8600fe80fb61c892107c1e63063a1dee0ad144368595a5236ed07e3b81b2239",
+    "trl/trainer/callbacks.py": "307bbe043485587a846bb082ee9fabec614e8a74478cac0fa44436731635820f",
+    "trl/trainer/dpo_trainer.py": "b2f346bb0bd1b57c820a4ce3451a844f4ab5e4ac8fe6e7085db9664e1ea37d32",
+    "trl/trainer/sft_trainer.py": "4d1922f03cd2cc55d11a3a3be128c1ac2dfaf1d7e4574161300a0f11cc4a7ebd"
+  },
+  "mask_deleted_files": [],
+  "withheld_test_files": [
+    "tests/test_data_utils.py"
+  ],
+  "masked_file_sha256": {
+    "trl/data_utils.py": "e7a0bbc444bf50df0c3dfdd0ab1725f920580dede1451a2fa819076222cf74d4",
+    "trl/trainer/callbacks.py": "ee43ec13f6f01a872e0c71219e71892cdb39ae08b072d4369d5149a6e007100e",
+    "trl/trainer/dpo_trainer.py": "2b1fea646e02481b621eecf421fbee92b6f0065093ce717ceb27fe1bf9ce4b16",
+    "trl/trainer/sft_trainer.py": "46bfed2bfdf5bbac0413df7508fa6a6b97d09c16650517182f86ac549e7a81b2"
+  },
+  "editable_packages": [
+    "trl"
+  ]
+}

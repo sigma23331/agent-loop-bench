@@ -1,0 +1,71 @@
+{
+  "benchmark": "FeatureBench V1.1",
+  "instance_id": "matplotlib__matplotlib.86a476d2.test_backend_registry.872ba384.lv1",
+  "repository": "matplotlib/matplotlib",
+  "dataset": "LiberCoders/FeatureBench",
+  "dataset_pointer": "configs/batch50/source-rows.json.gz",
+  "dataset_sha256": "0030128bb808f3f25155e1c0cdc4823a397f8321454112af29a85830f55175b1",
+  "split": "feature",
+  "row_ordinal_one_based": 132,
+  "source_row_sha256": "fa8e52a57b825a2f83f48c941d252dd6a60f54965ddcbdb52170b808fc27bb84",
+  "origin_url": "https://codeload.github.com/matplotlib/matplotlib/tar.gz/86a476d26aa86a280fa000560bdfc773a07d1a41",
+  "base_commit": "86a476d26aa86a280fa000560bdfc773a07d1a41",
+  "origin_archive_sha256": "2bac35441a9e1437713b0e85cf2c231a8e49dabbca1c5c38fc9df130499ab1b5",
+  "image": {
+    "reference": "libercoders/featurebench-specs_matplotlib-instance_1a84341f@sha256:6356bd09b20e4291aadfaa649146b3e59c57446ea2fcb36e959147b756bd5dbc",
+    "tag": "libercoders/featurebench-specs_matplotlib-instance_1a84341f",
+    "tag_manifest": "sha256:6356bd09b20e4291aadfaa649146b3e59c57446ea2fcb36e959147b756bd5dbc",
+    "platform": "linux/amd64",
+    "config": "sha256:19d971e05308a948ef37c8b6976bffaeda3e46da50ddd29a5d47b2a779395133",
+    "workdir": "/testbed/",
+    "user": null,
+    "env_keys": [
+      "PATH",
+      "TZ"
+    ],
+    "diff_ids": 19
+  },
+  "prompt_sha256": "271d353a0585c0c0ea25132a979f30026eea885f2779c0b9f8e019d60e8b5351",
+  "mask_sha256": "c8e9e1b73d7d27d5758bf55038586907390c1568cc0c5a23016ac2f2d2a2cba3",
+  "test_patch_sha256": "0f671cdfb5435201d358920978a8b8e4a03e23189687135e54be401af778a474",
+  "fail_to_pass": [
+    "lib/matplotlib/tests/test_backend_registry.py"
+  ],
+  "pass_to_pass": [
+    "lib/mpl_toolkits/axisartist/tests/test_axislines.py",
+    "lib/matplotlib/tests/test_backend_tools.py",
+    "lib/matplotlib/tests/test_axis.py",
+    "lib/matplotlib/tests/test_bezier.py",
+    "lib/matplotlib/tests/test_cm_stubs.py"
+  ],
+  "official_test_command": "pytest -rA --tb=short --color=no",
+  "reference_kind": "original_complete_base_before_mask",
+  "static_checks": [
+    "source mask and test deletion patch apply check",
+    "recovered original tests and reference checksummed",
+    "source and verifier Python syntax",
+    "Harbor TOML and shell syntax",
+    "publisher amd64 image manifest and configuration metadata"
+  ],
+  "runtime_pending": true,
+  "tasks_executed": 0,
+  "model_calls": 0,
+  "image_layers_pulled": 0,
+  "task_file_sha256": {
+    "environment/Dockerfile": "344ed9c5132f7a35f0107583916be21093f256d8bb4bc93d08547e68b31cd3db",
+    "environment/docker-compose.yaml": "bb1591ee506eb7599b5d372b5d331c4dfd74919d40934270f844b74dfa55f679",
+    "environment/feature-start.json": "5b9e3f1c8222387a771807a71934eba80fa0f5b5ddd69e5b994b4b208a594e72",
+    "environment/masked-overlay.tar.gz": "e3a31393343bee1ea957e384e5aa103c869540e6c74ec7e8b0cac473ea2c0cdb",
+    "environment/setup.py": "d152788edf34b02d98d46074b74a769290769645c547e6c959e74f144bba2f64",
+    "instruction.md": "271d353a0585c0c0ea25132a979f30026eea885f2779c0b9f8e019d60e8b5351",
+    "preflight-case.json": "77033cdbe058b9b48ba46cb3ef298854fba66f78f0a6d2b0a75f1b13116cbece",
+    "solution/reference.json": "62a115c381502b4a8ffb27e50f61d6028bf08f400bdc51648ca9fac6e4ca0f31",
+    "solution/reference.tar.gz": "f720eee2b2da6bd66631bbf0d33e3635d4e15835031a5bda66722cf596af1d3e",
+    "solution/solve.sh": "46c8f129f53c12795bc434cd2b7d4e4fe0b0442501bb0dd63b505c372548ea53",
+    "task.toml": "5d3926e256a28410d67de527f295029b0497ea55cf84730c6ce9a39e18e416a3",
+    "tests/check.py": "21ce800f0079e8b5697a13c8135ada736bbf8d6f119c805d43ce318d33ed0794",
+    "tests/original-tests.tar.gz": "503d3fa59305cd0d69dab022c1d44829ea5db25f9cf7727a22da84f0ac80904a",
+    "tests/test.sh": "528b050971e0428ea75035c08586eebd7ba9eb908a1b869bae6fc7481b9980f1",
+    "tests/verifier-spec.json": "ff8399f823241c6b084e88c8e53e8f8bd3aa43b50c9211290fdb61335d927ead"
+  }
+}
