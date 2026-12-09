@@ -1,0 +1,52 @@
+{
+  "task_id": "nl2-docopt-ng",
+  "instance_id": "docopt-ng",
+  "original_instance_id": "docopt-ng",
+  "benchmark": "NL2RepoBench",
+  "repository": "docopt-ng",
+  "repository_family": "docopt",
+  "task_path": "tasks/batch300-diverse/nl2-docopt-ng",
+  "task_form": "from_scratch",
+  "difficulty": "medium",
+  "difficulty_confidence": "medium",
+  "difficulty_basis": "文法与已解析命令行形态要保持一致，包括组合和歧义处理",
+  "goal": "从帮助文本解析 CLI 语法并解释用户参数",
+  "category_ids": [
+    "DEV",
+    "DEV.packaging",
+    "DEV.packaging.cli_framework"
+  ],
+  "reference_available": false,
+  "reference_kind": "unavailable",
+  "preflight_status": "static_checked_runtime_pending",
+  "reference_evidence": "not_replayed",
+  "selection_status": "static_candidate",
+  "model_calls": 0,
+  "source_revision": "781a1da1ee41fb8edb0bed22f586d69111610edf",
+  "source_links": {
+    "dataset": "https://github.com/multimodal-art-projection/NL2RepoBench/tree/781a1da1ee41fb8edb0bed22f586d69111610edf/test_files/docopt-ng",
+    "environment": "ghcr.io/multimodal-art-projection/nl2repobench/docopt-ng:1.0"
+  },
+  "source_files_sha256": {
+    "start.md": "9abe880eaded8be348016fb3c6986195148aa8012eafd72783b4c8b5e1575e67",
+    "test_case_count.txt": "fa7aec4efb728534ef32c172197c9560097c6d0e4893fe6b20242a566ef033d1",
+    "test_commands.json": "3bd822b96ae432d75e8a3d09a40c856f17f3164f200f1eb0fee6b684be49ace9",
+    "test_files.json": "af7f0b2bd342822f2fa8e6a9fda610570f911f30d3108379ea4184c0866727c3"
+  },
+  "instruction_sha256": "9abe880eaded8be348016fb3c6986195148aa8012eafd72783b4c8b5e1575e67",
+  "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/docopt-ng@sha256:d759e56c0c96c73e975f92d24a6464c3a99eb0832f94e4e5a4d092af37671c49",
+  "official_test_paths": [
+    "tests"
+  ],
+  "official_test_commands": [
+    "pip install -e .",
+    "pytest --continue-on-collection-errors tests"
+  ],
+  "test_evidence": "official path list plus OCI manifest; tests seal during separate verifier image build",
+  "verification_status": "Harbor 0.26.0 config syntax checked, no image build or score run",
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "构建与包管理",
+    "命令行框架与参数"
+  ]
+}

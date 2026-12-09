@@ -1,0 +1,14 @@
+services:
+  main:
+    platform: linux/amd64
+    command: [sleep, infinity]
+    network_mode: none
+    user: '1000:1000'
+    cap_drop: [ALL]
+    cap_add: [CHOWN, DAC_OVERRIDE, FOWNER, SETUID, SETGID]
+    security_opt: ['no-new-privileges:true']
+    pids_limit: 512
+    image: hb__nl2-4b7b1ef33001317d8ebc-verify:local
+    build:
+      network: none
+      pull: false

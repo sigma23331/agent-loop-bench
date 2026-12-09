@@ -1,0 +1,9 @@
+{
+  "task_id": "nl2-emoji",
+  "verifier_entrypoint": "/tests/test.sh",
+  "environment_mode": "separate",
+  "runtime_evidence": null,
+  "declared_test_count": 102,
+  "execution": "not_run",
+  "score": "min(official passed / official declared, 1)"
+}

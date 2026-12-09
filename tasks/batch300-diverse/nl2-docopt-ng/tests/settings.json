@@ -1,0 +1,13 @@
+{
+  "distribution_names": [
+    "docopt",
+    "docopt-ng"
+  ],
+  "module_names": [
+    "docopt"
+  ],
+  "test_roots": [
+    "tests"
+  ],
+  "require_modules": []
+}

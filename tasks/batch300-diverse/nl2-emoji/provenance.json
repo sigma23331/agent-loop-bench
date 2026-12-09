@@ -1,0 +1,53 @@
+{
+  "task_id": "nl2-emoji",
+  "instance_id": "emoji",
+  "original_instance_id": "emoji",
+  "benchmark": "NL2RepoBench",
+  "repository": "emoji",
+  "repository_family": "emoji",
+  "task_path": "tasks/batch300-diverse/nl2-emoji",
+  "task_form": "from_scratch",
+  "difficulty": "medium",
+  "difficulty_confidence": "medium",
+  "difficulty_basis": "复合 Unicode 序列、别名、语言支持和迭代输出联动",
+  "goal": "实现双向转换 Emoji 字符与规范用名的工具",
+  "category_ids": [
+    "TEXT",
+    "TEXT.normalization",
+    "TEXT.normalization.emoji_codes"
+  ],
+  "reference_available": false,
+  "reference_kind": "unavailable",
+  "preflight_status": "static_checked_runtime_pending",
+  "reference_evidence": "not_replayed",
+  "selection_status": "static_candidate",
+  "model_calls": 0,
+  "source_revision": "781a1da1ee41fb8edb0bed22f586d69111610edf",
+  "source_links": {
+    "dataset": "https://github.com/multimodal-art-projection/NL2RepoBench/tree/781a1da1ee41fb8edb0bed22f586d69111610edf/test_files/emoji",
+    "environment": "ghcr.io/multimodal-art-projection/nl2repobench/emoji:1.0"
+  },
+  "source_files_sha256": {
+    "start.md": "26bcdca4d1ec51bbf83ca6355856a5e67dead48167e147688c956c3c592ed695",
+    "test_case_count.txt": "37834f2f25762f23e1f74a531cbe445db73d6765ebe60878a7dfbecd7d4af6e1",
+    "test_commands.json": "3bd822b96ae432d75e8a3d09a40c856f17f3164f200f1eb0fee6b684be49ace9",
+    "test_files.json": "54207550ed9869a977196f7bd67920475db4b3bd153f561d929bf1403c861632"
+  },
+  "instruction_sha256": "26bcdca4d1ec51bbf83ca6355856a5e67dead48167e147688c956c3c592ed695",
+  "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/emoji@sha256:4b7b1ef33001317d8ebc54a7467e2ad1688d7a6d3ac0672911de770098037d0b",
+  "official_test_paths": [
+    "tests",
+    "utils/testutils.py"
+  ],
+  "official_test_commands": [
+    "pip install -e .",
+    "pytest --continue-on-collection-errors tests"
+  ],
+  "test_evidence": "official path list plus OCI manifest; tests seal during separate verifier image build",
+  "verification_status": "Harbor 0.26.0 config syntax checked, no image build or score run",
+  "category_labels": [
+    "文本、文档与编解码",
+    "文本规范化",
+    "表情符号与别名转换"
+  ]
+}

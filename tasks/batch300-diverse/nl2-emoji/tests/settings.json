@@ -1,0 +1,13 @@
+{
+  "distribution_names": [
+    "emoji"
+  ],
+  "module_names": [
+    "emoji"
+  ],
+  "test_roots": [
+    "tests",
+    "utils/testutils.py"
+  ],
+  "require_modules": []
+}
