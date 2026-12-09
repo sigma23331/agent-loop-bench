@@ -1,0 +1,22 @@
+{
+  "workspace": "/workspace/adaptix",
+  "archive_sha256": "40492c3c19f3c7e9443b0480d9fdba159e01c43fd342736bccaca9f1ba132182",
+  "trusted_files": {
+    "README.md": "77a53fca2fab58056098b110fc56467eae4eeb98c0638bde3d53353ad34a3720",
+    "tests/test_dataclass_utils.py": "8acdbf6ec592c5f4b23f5570d4767476e720d0e85e4d4363472c3339a7345eaa"
+  },
+  "passed_ptp": [
+    "tests/test_dataclass_utils.py::Test1::test_any",
+    "tests/test_dataclass_utils.py::Test1::test_complex_dataclass",
+    "tests/test_dataclass_utils.py::Test1::test_configs",
+    "tests/test_dataclass_utils.py::Test1::test_dict",
+    "tests/test_dataclass_utils.py::Test1::test_enum",
+    "tests/test_dataclass_utils.py::Test1::test_list",
+    "tests/test_dataclass_utils.py::Test1::test_myclass",
+    "tests/test_dataclass_utils.py::Test1::test_numbers",
+    "tests/test_dataclass_utils.py::Test1::test_simple_dataclass",
+    "tests/test_dataclass_utils.py::Test1::test_tuple",
+    "tests/test_dataclass_utils.py::Test1::test_typing",
+    "tests/test_dataclass_utils.py::Test1::test_union"
+  ]
+}

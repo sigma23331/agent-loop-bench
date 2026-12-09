@@ -1,0 +1,31 @@
+schema_version = "1.4"
+artifacts = ["/logs/artifacts/smith.patch"]
+
+[metadata]
+benchmark = "SWE-smith"
+instance_id = "cknd__stackprinter.219fcc52.func_pm_remove_cond__tbtz9a36"
+repository = "cknd/stackprinter"
+source_revision = "ea6d7173829c7ec8fa16c22055699ff2e9188091"
+source_start_commit = "1a5d848f2cb2ef3a3ede2235194edb8c5ec6ae89"
+difficulty = "easy"
+difficulty_confidence = "medium"
+
+[agent]
+user = "smith"
+timeout_sec = 1800.0
+
+[verifier]
+user = "root"
+timeout_sec = 1200.0
+environment_mode = "separate"
+
+[[verifier.collect]]
+command = "/opt/smith/collect.sh"
+user = "smith"
+
+[environment]
+build_timeout_sec = 900.0
+cpus = 2
+memory_mb = 4096
+storage_mb = 8192
+allow_internet = false

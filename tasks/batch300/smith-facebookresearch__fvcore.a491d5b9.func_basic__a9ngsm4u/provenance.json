@@ -1,0 +1,101 @@
+{
+  "task_id": "smith-facebookresearch__fvcore.a491d5b9.func_basic__a9ngsm4u",
+  "instance_id": "facebookresearch__fvcore.a491d5b9.func_basic__a9ngsm4u",
+  "task_path": "smith/smith-facebookresearch__fvcore.a491d5b9.func_basic__a9ngsm4u",
+  "benchmark": "SWE-smith",
+  "repository": "facebookresearch/fvcore",
+  "repository_family": "facebookresearch/fvcore",
+  "task_form": "existing_repository_repair",
+  "taxonomy": "科学计算与数据分析",
+  "language": "python",
+  "difficulty": "easy",
+  "difficulty_confidence": "medium",
+  "anchor_id": "facebookresearch__hydra.0f03eb60.func_pm_remove_cond__u5bb7kvg",
+  "old_anchor_id": "T68",
+  "anchor_basis": "同为既有仓库维护，均需核对配置选项解析后应作用于既有执行路径。候选目标为“修复 JitModelAnalysis.disable_warnings 的反向语义”，训练锚针对Hydra 字符串或列表日志配置。",
+  "source": {
+    "dataset": "SWE-bench/SWE-smith",
+    "revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+    "file": "data/train-00009-of-00011.parquet",
+    "file_sha256": "74dcce80661ef5bbb700709f05e1b23f5934fbd9fece160201c6aa0a86aa9d61",
+    "row_group": 5,
+    "row_in_group": 544,
+    "row_in_file": 5544,
+    "row_sha256": "167e8cc6b249f72783e75c0cf276de731fe564eb3e34210d5925ad86f8bea8f4",
+    "harness": "SWE-bench/SWE-smith@9b74ac08118a85c39c356802f7961893af73e07f",
+    "mirror": "https://github.com/swesmith/facebookresearch__fvcore.a491d5b9",
+    "branch": "facebookresearch__fvcore.a491d5b9.func_basic__a9ngsm4u",
+    "start_commit": "a7f70803cda68232234c284c2ab7611dec8cc4e0",
+    "git_static_audit": {
+      "hidden_test_paths": [
+        "tests/test_jit_model_analysis.py"
+      ],
+      "inspected_diff_sha256": "23cee8c16a007c1fe329bcd4feff465e33a3181e16c5059137ccb522f4d341d6",
+      "official_test_files_in_verifier": 24,
+      "production_paths": [
+        "fvcore/nn/jit_analysis.py"
+      ],
+      "raw_patch_direction": "mutation",
+      "starting_tree": "c25d6c40dda4576fb9602fcc29b60a25d0d6b465",
+      "status": "verified_static_tree",
+      "upstream_clean_commit": "a06ad86ea1d5e3c7990eede36b8be396ce140ae3",
+      "verifier_commit": "661c24e12562463286178067d35031b0b6805860"
+    }
+  },
+  "scoring": {
+    "policy": "official expected F2P/P2P node IDs; exact PASSED; separate Harbor sandbox",
+    "status": "static_only",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "FAIL_TO_PASS": 2,
+    "PASS_TO_PASS": 138
+  },
+  "difficulty_basis": "给出明确布尔配置，须验证副本继承设置",
+  "image": {
+    "reference": "jyangballin/swesmith.x86_64.facebookresearch_1776_fvcore.a491d5b9@sha256:2e35005df8560abd2d1c7797f3d9d6d0e98ef12a3b2e18a05d7d5720364f3902",
+    "platform": "linux/amd64",
+    "tag_digest": "sha256:2e35005df8560abd2d1c7797f3d9d6d0e98ef12a3b2e18a05d7d5720364f3902",
+    "manifest_digest": "sha256:2e35005df8560abd2d1c7797f3d9d6d0e98ef12a3b2e18a05d7d5720364f3902"
+  },
+  "goal": "修复 JitModelAnalysis.disable_warnings 的反向语义",
+  "domain_detail": "numerical and machine-learning utility functions",
+  "fingerprints": {
+    "raw_reference_patch_sha256": "9780359fb8dee206c2666ea962f50c9ac3168a10a8cec51685688f3db1133b38",
+    "official_test_ids_sha256": "7d1f3e860e2cb8670b29f2cbcfd5cc7f56e57080981c1d845bfe133d336cf8d9"
+  },
+  "execution_status": "not_run",
+  "files_sha256": {
+    "environment/Dockerfile": "33b1ecf2d2be0f217184aea0801fcfcbe613971f22ba0914b736346f3ff99106",
+    "environment/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "environment/collect.sh": "dec00f0fad7798dc87695ee2ded971c67b1561026136a61a64f0be67833c18b9",
+    "instruction.md": "ef0009af8c5d95bfb09e935aecb955ebc03b61618349cea8fcb3234274d28f3b",
+    "preflight-case.json": "b459c435804415527c778af897f4c748c67eacc1740f895f905eb1c427caa3b4",
+    "task.toml": "292ad3870462e439fc83816c0901a5642b119c43fdd04530875470af0bb6a4ed",
+    "tests/Dockerfile": "f75c1f4eb355bc6ed942d8809289b46e7f9b3fa5bf1c6895ccf95c7ed86c7383",
+    "tests/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "tests/config.json": "20e59c05ce22429a19dd8585013e206e08da011174f249262ddb4cf1ae9f5157",
+    "tests/score.py": "af0dccb31fae9878d557e35c186e815a7f9b9d3919ce817a2c5af17e241ca227",
+    "tests/test.sh": "7b117157751464c6dbebe8998a34743ea80def2b956becc61d3190f1e6d3bb85"
+  },
+  "builder_scope_rating": {
+    "difficulty": "easy",
+    "basis": {
+      "authored_patch_files": 1,
+      "authored_patch_directories": 1,
+      "raw_patch_lines_changed": 4,
+      "official_fail_to_pass": 2,
+      "context": "Patch topology and expected behavior counts, not measured agent difficulty."
+    }
+  },
+  "category_ids": [
+    "ML",
+    "ML.training",
+    "ML.training.model_instrumentation"
+  ],
+  "category_labels": [
+    "机器学习／AI软件",
+    "训练与优化",
+    "模型统计与训练状态"
+  ],
+  "catalogue_functional_type": "scientific_data_analysis"
+}

@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/msgspec-click",
+  "parent_commit": "8ce0835ab16dc388698ba4a68cbde066f867214b",
+  "distributions": [
+    "msgspec-click"
+  ],
+  "imports": [
+    "msgspec_click"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "status": "static_only",
+  "instance_id": "cool-RR__PySnooper.57472b46.combine_file__wbzfwl4w",
+  "model_calls": 0,
+  "expected_controls": {
+    "blank_reward": 0,
+    "reference_reward": 1
+  },
+  "runtime_controls": {
+    "blank": "not_run",
+    "reference": "not_run"
+  },
+  "image_manifest_resolved": true,
+  "image_pulled": false,
+  "source_start_commit": "ec9c35ea2fefef59dd2b5a3c5322fb79f3b5cf69",
+  "hidden_test_restore_commit": "94fab134769c9c9404ec9fbae4dd77dbd5aa2a6c",
+  "git_static_tree_audited": true,
+  "score_mode": "separate Harbor verifier",
+  "build_guard": "imports must resolve to /testbed; other active Conda copies and base site-packages copies fail",
+  "known_unverified": [
+    "container build and editable import locality guard",
+    "blank and reference scoring",
+    "runtime test fixtures and environment compatibility"
+  ]
+}

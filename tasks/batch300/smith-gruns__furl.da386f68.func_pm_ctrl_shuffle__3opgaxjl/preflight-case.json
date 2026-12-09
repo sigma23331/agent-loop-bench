@@ -1,0 +1,25 @@
+{
+  "status": "static_only",
+  "instance_id": "gruns__furl.da386f68.func_pm_ctrl_shuffle__3opgaxjl",
+  "model_calls": 0,
+  "expected_controls": {
+    "blank_reward": 0,
+    "reference_reward": 1
+  },
+  "runtime_controls": {
+    "blank": "not_run",
+    "reference": "not_run"
+  },
+  "image_manifest_resolved": true,
+  "image_pulled": false,
+  "source_start_commit": "f92ffe1a33a262e1d7446d6ae0d61d9e91eb7300",
+  "hidden_test_restore_commit": "891e8a4357c9f1fb8cbbc0bc37111e96838df16d",
+  "git_static_tree_audited": true,
+  "score_mode": "separate Harbor verifier",
+  "build_guard": "imports must resolve to /testbed; other active Conda copies and base site-packages copies fail",
+  "known_unverified": [
+    "container build and editable import locality guard",
+    "blank and reference scoring",
+    "runtime test fixtures and environment compatibility"
+  ]
+}

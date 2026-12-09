@@ -1,0 +1,50 @@
+{
+  "difficulty": "medium",
+  "anchor_id": "asottile_flake8-typing-imports_pr179",
+  "goal": "实现 Python LSP 与 mypy 的诊断适配插件",
+  "difficulty_basis": "不同检查模式、结果转换和编辑器事件相互约束",
+  "anchor_basis": "锚也检查 Python 类型相关信息，候选串接 LSP 类型诊断",
+  "category_ids": [
+    "DEV",
+    "DEV.language",
+    "DEV.language.type_tools"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-python-lsp_pylsp-mypy_pr108",
+  "instance_id": "python-lsp_pylsp-mypy_pr108",
+  "task_path": "denovo/denovo-python-lsp_pylsp-mypy_pr108",
+  "benchmark": "DeNovoSWE",
+  "repository": "python-lsp/pylsp-mypy",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 225,
+  "source_byte_offset": 60853160,
+  "source_byte_length": 81268,
+  "source_row_sha256": "aae8d0f3bc668c422916eded557d71a16ff322c5b7cf2affa69189eca40577c8",
+  "document_sha256": "1146a39290a1782ba7dd0c0cb19160caa8ba897909cb9cbbbc0a7a4a27e647da",
+  "test_patch_sha256": "772763a87cd26571c101f65e2386c9d4fbbd47f93d82180619ad5ea1d79a5d61",
+  "upstream_image": "aweaiteam/denovoswe:python-lsp_pylsp-mypy_pr108",
+  "base_image": "aweaiteam/denovoswe@sha256:1554a3f66cd15005dc7b8c0c46d47b1f28ed24c637a8054737e6eabec0ce6d1d",
+  "parent_commit": "7cde61387c7d8316b1608d6bd381bf5a3fa7bee3",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 39,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 60725,
+    "offset": 438619369,
+    "sha256": "38bf444910dd3c1679069abdcdf30f10c147c3e1465aa0182bf98d33d03ad41d"
+  },
+  "original_license_spdx": "MIT",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "语言与代码分析",
+    "类型分析与注解工具"
+  ],
+  "catalogue_functional_type": "developer_tools_languages"
+}

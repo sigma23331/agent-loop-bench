@@ -1,0 +1,111 @@
+{
+  "task_id": "smith-instagram__monkeytype.70c3acf6.func_pm_op_change_const__zg2496rz",
+  "instance_id": "Instagram__MonkeyType.70c3acf6.func_pm_op_change_const__zg2496rz",
+  "task_path": "smith/smith-instagram__monkeytype.70c3acf6.func_pm_op_change_const__zg2496rz",
+  "benchmark": "SWE-smith",
+  "repository": "instagram/monkeytype",
+  "repository_family": "instagram/monkeytype",
+  "task_form": "existing_repository_repair",
+  "taxonomy": "开发工具与编程语言",
+  "language": "python",
+  "difficulty": "easy",
+  "difficulty_confidence": "medium",
+  "anchor_id": "pyutils__line_profiler.a646bf0f.func_pm_op_swap__2qoauf50",
+  "old_anchor_id": "T38",
+  "anchor_basis": "同为既有仓库维护，均需核对面向开发者的格式化输出及调用者可见契约。候选目标为“修复函数存根签名的行长边界计算”，训练锚针对line_profiler 文本报告。",
+  "source": {
+    "dataset": "SWE-bench/SWE-smith",
+    "revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+    "file": "data/train-00005-of-00011.parquet",
+    "file_sha256": "e9e3025562ae112f6fb80d53c83971e8d418b271641481ca8715881c9cb274f1",
+    "row_group": 2,
+    "row_in_group": 748,
+    "row_in_file": 2748,
+    "row_sha256": "3725d98746bd0f0cd894073aeabfc70e5c0db36c034fb3395c7d368c3cb58a61",
+    "harness": "SWE-bench/SWE-smith@9b74ac08118a85c39c356802f7961893af73e07f",
+    "mirror": "https://github.com/swesmith/Instagram__MonkeyType.70c3acf6",
+    "branch": "Instagram__MonkeyType.70c3acf6.func_pm_op_change_const__zg2496rz",
+    "start_commit": "80697590c8e4e816cdd6830ab0fa56d7331b213a",
+    "git_static_audit": {
+      "hidden_test_paths": [
+        "demo/test_inbox.py",
+        "tests/db/test_base.py",
+        "tests/db/test_sqlite.py",
+        "tests/test_cli.py",
+        "tests/test_compat.py",
+        "tests/test_config.py",
+        "tests/test_encoding.py",
+        "tests/test_tracing.py",
+        "tests/test_type_checking_imports_transformer.py",
+        "tests/test_typing.py",
+        "tests/test_util.py"
+      ],
+      "inspected_diff_sha256": "98b47833f9744ccdd4a5c5193cad9abc6832794fa4fafc32b4ede01229aad3de",
+      "official_test_files_in_verifier": 12,
+      "production_paths": [
+        "monkeytype/stubs.py"
+      ],
+      "raw_patch_direction": "mutation",
+      "starting_tree": "11b0dba96cc763c08fb23792df4759cf59bb48a7",
+      "status": "verified_static_tree",
+      "upstream_clean_commit": "810d9de4f99bb45a9b404a943bb2c9e54d578b16",
+      "verifier_commit": "70b5f419c61b58df2bf753266bdb117ca8dc6110"
+    }
+  },
+  "scoring": {
+    "policy": "official expected F2P/P2P node IDs; exact PASSED; separate Harbor sandbox",
+    "status": "static_only",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "FAIL_TO_PASS": 249,
+    "PASS_TO_PASS": 120
+  },
+  "difficulty_basis": "题面提供临界长度，局部展示应只在适当时换行",
+  "image": {
+    "reference": "jyangballin/swesmith.x86_64.instagram_1776_monkeytype.70c3acf6@sha256:27c699457657446fe0af2e42fc5590031c160cb5c30b76750a606884659adc82",
+    "platform": "linux/amd64",
+    "tag_digest": "sha256:27c699457657446fe0af2e42fc5590031c160cb5c30b76750a606884659adc82",
+    "manifest_digest": "sha256:27c699457657446fe0af2e42fc5590031c160cb5c30b76750a606884659adc82"
+  },
+  "goal": "修复函数存根签名的行长边界计算",
+  "domain_detail": "Python type inference and stub generation",
+  "fingerprints": {
+    "raw_reference_patch_sha256": "7441e05ecf99c3abb41c05db0d61c2cd3ead2a19fa510c132df531dce3306416",
+    "official_test_ids_sha256": "3326ab8d76f63afe518403aa47d2ddcd74d6054258a0bb4814a38db6190fc299"
+  },
+  "execution_status": "not_run",
+  "files_sha256": {
+    "environment/Dockerfile": "cd2be0ab8405e8fdc8405dcb5d81aed7e9b21e47362fac6eac50c6811e63911d",
+    "environment/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "environment/collect.sh": "53af6304183bdb4f9eef94721f8af713560122c1e7a33db7088bae7e4cb9c5c4",
+    "instruction.md": "f5bbce0b51a521126d6494a3199d3c1b42bb91752a9c4a172718fb4c7d970d5d",
+    "preflight-case.json": "1f3c0b481c202b434b634c5f1e0f3fb54c2930f3c14b11646c317a15a3d3c03f",
+    "task.toml": "30bdee27a1eb723f5d619bd1e5206134ad020c5c6cb0f3ed48551fbd1a74844a",
+    "tests/Dockerfile": "eefa06e4111e00e216d7125abea0d65764c2f0567a7cc126313cdc958b80715a",
+    "tests/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "tests/config.json": "5d9c288a7547f85be414a6d974b9ce8e4a89905495a0d16793f52cd756a80825",
+    "tests/score.py": "af0dccb31fae9878d557e35c186e815a7f9b9d3919ce817a2c5af17e241ca227",
+    "tests/test.sh": "7b117157751464c6dbebe8998a34743ea80def2b956becc61d3190f1e6d3bb85"
+  },
+  "builder_scope_rating": {
+    "difficulty": "medium",
+    "basis": {
+      "authored_patch_files": 1,
+      "authored_patch_directories": 1,
+      "raw_patch_lines_changed": 2,
+      "official_fail_to_pass": 249,
+      "context": "Patch topology and expected behavior counts, not measured agent difficulty."
+    }
+  },
+  "category_ids": [
+    "DEV",
+    "DEV.language",
+    "DEV.language.type_tools"
+  ],
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "语言与代码分析",
+    "类型分析与注解工具"
+  ],
+  "catalogue_functional_type": "developer_tools_languages"
+}

@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/django-vite",
+  "parent_commit": "c6df9f5ab4d3aac8481abfcca010e2faa9653554",
+  "distributions": [
+    "django-vite"
+  ],
+  "imports": [
+    "django_vite"
+  ]
+}

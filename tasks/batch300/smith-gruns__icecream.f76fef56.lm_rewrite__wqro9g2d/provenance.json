@@ -1,0 +1,102 @@
+{
+  "task_id": "smith-gruns__icecream.f76fef56.lm_rewrite__wqro9g2d",
+  "instance_id": "gruns__icecream.f76fef56.lm_rewrite__wqro9g2d",
+  "task_path": "smith/smith-gruns__icecream.f76fef56.lm_rewrite__wqro9g2d",
+  "benchmark": "SWE-smith",
+  "repository": "gruns/icecream",
+  "repository_family": "gruns/icecream",
+  "task_form": "existing_repository_repair",
+  "taxonomy": "开发工具与编程语言",
+  "language": "python",
+  "difficulty": "easy",
+  "difficulty_confidence": "medium",
+  "anchor_id": "tobymao__sqlglot.036601ba.func_pm_ctrl_shuffle__jz2nbize",
+  "old_anchor_id": "T38",
+  "anchor_basis": "同为既有仓库维护，均需核对词元扫描及边界的既有契约与上游调用。候选目标为“修复 Source 取得带缩进的源代码时访问错误属性”，训练锚针对SQL 词法分析。",
+  "source": {
+    "dataset": "SWE-bench/SWE-smith",
+    "revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+    "file": "data/train-00007-of-00011.parquet",
+    "file_sha256": "27aa219993d814884296b4798a19bbf8ddbf636e3c0b47578cbaa1fb780a74c2",
+    "row_group": 6,
+    "row_in_group": 587,
+    "row_in_file": 6587,
+    "row_sha256": "294449816783178b0f302f1a9fb8e703a28ac12343d50aa4ee92f546c231317a",
+    "harness": "SWE-bench/SWE-smith@9b74ac08118a85c39c356802f7961893af73e07f",
+    "mirror": "https://github.com/swesmith/gruns__icecream.f76fef56",
+    "branch": "gruns__icecream.f76fef56.lm_rewrite__wqro9g2d",
+    "start_commit": "5be8999c4dc0f2aa5d61522480598bcb769d2c93",
+    "git_static_audit": {
+      "hidden_test_paths": [
+        "tests/test_icecream.py",
+        "tests/test_install.py"
+      ],
+      "inspected_diff_sha256": "5cd9f0f94050877a8234f29c08b6fa680693dfe9e375223e56239741c2240cc6",
+      "official_test_files_in_verifier": 2,
+      "production_paths": [
+        "icecream/icecream.py"
+      ],
+      "raw_patch_direction": "mutation",
+      "starting_tree": "0d5a55a894d1e53855bfaf1b092a16b814d9d66f",
+      "status": "verified_static_tree",
+      "upstream_clean_commit": "9f9af7188fdb8154485a7b60b1276db25683b28e",
+      "verifier_commit": "f302aada2a6e2b1f22d370043f3254f930cd3a54"
+    }
+  },
+  "scoring": {
+    "policy": "official expected F2P/P2P node IDs; exact PASSED; separate Harbor sandbox",
+    "status": "static_only",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "FAIL_TO_PASS": 31,
+    "PASS_TO_PASS": 6
+  },
+  "difficulty_basis": "点名 get_text_with_indentation，验证不同参数表达式传入时的缩进",
+  "image": {
+    "reference": "jyangballin/swesmith.x86_64.gruns_1776_icecream.f76fef56@sha256:3cf1121749e2b8a84b1ebe4a55c8797c002a86d27b92790e0c80cecf85d04f6c",
+    "platform": "linux/amd64",
+    "tag_digest": "sha256:3cf1121749e2b8a84b1ebe4a55c8797c002a86d27b92790e0c80cecf85d04f6c",
+    "manifest_digest": "sha256:3cf1121749e2b8a84b1ebe4a55c8797c002a86d27b92790e0c80cecf85d04f6c"
+  },
+  "goal": "修复 Source 取得带缩进的源代码时访问错误属性",
+  "domain_detail": "debug output formatting",
+  "fingerprints": {
+    "raw_reference_patch_sha256": "9870a8fda7757a113da4e4da136457439958e14a14c51ffdc1fb9b4ebdbf4a65",
+    "official_test_ids_sha256": "a41a3362f49ed70342c7d4dd20d86bef7514d7a70bf0403896d9945bf347ada1"
+  },
+  "execution_status": "not_run",
+  "files_sha256": {
+    "environment/Dockerfile": "f889aa9a362c08b7ceaf574d92f35f9439c29902ed121c2e1165e4b7602811f7",
+    "environment/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "environment/collect.sh": "a34dfa9bbad8a41d0a6169293a6fead8eb63260f1622715a4edcb5e09748f5fb",
+    "instruction.md": "a0d4e695c2fd103c17e39d29143af0e847d3f3d4a4816a88fc74faf347a11a97",
+    "preflight-case.json": "3c889e5f39a0f2456dde1edf41139536898359f2a0f1771854ffd32c28ccafa7",
+    "task.toml": "5fc8bc192a1716a785779616f20e039dd4406845f00325fa7a8a5719d54badbe",
+    "tests/Dockerfile": "57f263f963883d71eb3f8156329559b6f01c31f1d2c7788086d7c10b2af4e217",
+    "tests/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "tests/config.json": "dddf222300a264b35a138c3228b77a724cc748ccf94fdc04de21306f0e2b6ff2",
+    "tests/score.py": "af0dccb31fae9878d557e35c186e815a7f9b9d3919ce817a2c5af17e241ca227",
+    "tests/test.sh": "7b117157751464c6dbebe8998a34743ea80def2b956becc61d3190f1e6d3bb85"
+  },
+  "builder_scope_rating": {
+    "difficulty": "medium",
+    "basis": {
+      "authored_patch_files": 1,
+      "authored_patch_directories": 1,
+      "raw_patch_lines_changed": 36,
+      "official_fail_to_pass": 31,
+      "context": "Patch topology and expected behavior counts, not measured agent difficulty."
+    }
+  },
+  "category_ids": [
+    "DEV",
+    "DEV.language",
+    "DEV.language.runtime_inspection"
+  ],
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "语言与代码分析",
+    "运行时检查与调试"
+  ],
+  "catalogue_functional_type": "developer_tools_languages"
+}

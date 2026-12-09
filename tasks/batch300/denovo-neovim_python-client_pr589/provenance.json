@@ -1,0 +1,50 @@
+{
+  "difficulty": "hard",
+  "anchor_id": "palantir_python-jsonrpc-server_pr-1",
+  "goal": "实现 Neovim Python 客户端和插件运行时",
+  "difficulty_basis": "消息协议、多个客户端入口、插件发现与同步和异步流程同时约束",
+  "anchor_basis": "锚也处理 RPC 分发，候选耦合编辑器插件宿主和远程调用接口",
+  "category_ids": [
+    "DEV",
+    "DEV.packaging",
+    "DEV.packaging.extension_integration"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-neovim_python-client_pr589",
+  "instance_id": "neovim_python-client_pr589",
+  "task_path": "denovo/denovo-neovim_python-client_pr589",
+  "benchmark": "DeNovoSWE",
+  "repository": "neovim/python-client",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 284,
+  "source_byte_offset": 115575410,
+  "source_byte_length": 131068,
+  "source_row_sha256": "931e2095ffc27dba28b661bdbb70004f428f5d3c7b99d385e58849639800a0e2",
+  "document_sha256": "3569e12209ce96954566797d09f8cc57a9a9d30b53d7a1cdfa8ac63ee9c491ec",
+  "test_patch_sha256": "689a76ffd3d602a7aa415df5ddb1f783181e91dffb4884c4485d31e15d048e6b",
+  "upstream_image": "aweaiteam/denovoswe:neovim_python-client_pr589",
+  "base_image": "aweaiteam/denovoswe@sha256:6c9bc9bef12389bbfbe67eb3970652fd740138481a33e59f45c2a36a6bc54475",
+  "parent_commit": "581d7a86b8773ba3e4fc349f462500aa4c2ba793",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 74,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 71711,
+    "offset": 2106096707,
+    "sha256": "ff7cb4145e735490161133f09d8f12c96fb973aa58803c773c2e1fa61730bcc3"
+  },
+  "original_license_spdx": "Apache-2.0",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "构建与包管理",
+    "插件发现与集成"
+  ],
+  "catalogue_functional_type": "developer_tools_languages"
+}

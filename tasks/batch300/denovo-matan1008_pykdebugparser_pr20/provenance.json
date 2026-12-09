@@ -1,0 +1,50 @@
+{
+  "difficulty": "hard",
+  "anchor_id": "microsoft_cmd-call-graph_pr-1",
+  "goal": "实现 Darwin kdebug 跟踪文件的离线解析器及 CLI",
+  "difficulty_basis": "二进制记录布局、事件 ID映射、线程和时间戳跨多个阶段合成",
+  "anchor_basis": "锚也从工具数据重建执行结构，候选解析已记录的系统跟踪",
+  "category_ids": [
+    "OPS",
+    "OPS.system_management",
+    "OPS.system_management.observability"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-matan1008_pykdebugparser_pr20",
+  "instance_id": "matan1008_pykdebugparser_pr20",
+  "task_path": "denovo/denovo-matan1008_pykdebugparser_pr20",
+  "benchmark": "DeNovoSWE",
+  "repository": "matan1008/pykdebugparser",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 414,
+  "source_byte_offset": 205402657,
+  "source_byte_length": 164690,
+  "source_row_sha256": "e416df9174c421fe1ef70b0cc04eed3054cb9252f33b783b36324d10c1804d9c",
+  "document_sha256": "273389da2ff78b456673eae8b0540efe3d1a154b6be6a8e79b4dfbde45ff6ff4",
+  "test_patch_sha256": "bc04a2a09be48a08c602abe7a772a5cde69d4a525cc060824b77dfcd4adf064c",
+  "upstream_image": "aweaiteam/denovoswe:matan1008_pykdebugparser_pr20",
+  "base_image": "aweaiteam/denovoswe@sha256:94ca37266d7c1c3188d82941dccbbd1d84260245b6bc7bd20715991cec10a2ee",
+  "parent_commit": "1379775a0f1d869894a41afbb2c9dbc05b324cdd",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 63,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 103138,
+    "offset": 3328409872,
+    "sha256": "a9020e0239fc83eb1512994200e5bed24b5b2030c251e37dff04f280c020f0bc"
+  },
+  "original_license_spdx": "MIT",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "安全、身份与运维",
+    "主机与系统管理",
+    "日志、指标与错误报告"
+  ],
+  "catalogue_functional_type": "systems_execution"
+}

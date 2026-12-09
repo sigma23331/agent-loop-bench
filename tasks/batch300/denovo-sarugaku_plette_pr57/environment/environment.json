@@ -1,0 +1,11 @@
+{
+  "workspace": "/workspace/plette",
+  "parent_commit": "a23ddeb9424a9fe1b5341a70a04115bf4deeadd7",
+  "distributions": [
+    "plette"
+  ],
+  "imports": [
+    "plette",
+    "tasks"
+  ]
+}

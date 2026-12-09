@@ -1,0 +1,101 @@
+{
+  "task_id": "smith-hips__autograd.ac044f0d.lm_rewrite__ha6ddk9p",
+  "instance_id": "HIPS__autograd.ac044f0d.lm_rewrite__ha6ddk9p",
+  "task_path": "smith/smith-hips__autograd.ac044f0d.lm_rewrite__ha6ddk9p",
+  "benchmark": "SWE-smith",
+  "repository": "hips/autograd",
+  "repository_family": "hips/autograd",
+  "task_form": "existing_repository_repair",
+  "taxonomy": "科学计算与数据分析",
+  "language": "python",
+  "difficulty": "medium",
+  "difficulty_confidence": "medium",
+  "anchor_id": "rubik__radon.54b88e58.func_pm_ctrl_shuffle__ohfeo0v6",
+  "old_anchor_id": "T68",
+  "anchor_basis": "同为既有仓库维护，均需核对现有统计规则须对不同输入形状或聚合范围给出正确数字。候选目标为“修复方差计算对轴和 ddof 边界的处理”，训练锚针对Radon 复杂度均值统计。",
+  "source": {
+    "dataset": "SWE-bench/SWE-smith",
+    "revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+    "file": "data/train-00005-of-00011.parquet",
+    "file_sha256": "e9e3025562ae112f6fb80d53c83971e8d418b271641481ca8715881c9cb274f1",
+    "row_group": 0,
+    "row_in_group": 52,
+    "row_in_file": 52,
+    "row_sha256": "28c450cdef920ae88cd775fdef05eb55a9e0d40b29cc31c38b0ac9f3b692f356",
+    "harness": "SWE-bench/SWE-smith@9b74ac08118a85c39c356802f7961893af73e07f",
+    "mirror": "https://github.com/swesmith/HIPS__autograd.ac044f0d",
+    "branch": "HIPS__autograd.ac044f0d.lm_rewrite__ha6ddk9p",
+    "start_commit": "15874c0d3a8952ca78263895008827c150bbbde3",
+    "git_static_audit": {
+      "hidden_test_paths": [
+        "tests/test_systematic.py"
+      ],
+      "inspected_diff_sha256": "69d35bf96e750a931c94603fbed336d2b180872ed723de47ceff3d987e510c7f",
+      "official_test_files_in_verifier": 22,
+      "production_paths": [
+        "autograd/numpy/numpy_jvps.py"
+      ],
+      "raw_patch_direction": "mutation",
+      "starting_tree": "e45650ef1f297d0c673c89252f36ed0acdc98689",
+      "status": "verified_static_tree",
+      "upstream_clean_commit": "0de69d9506492466940493edaaf99c84aace92ff",
+      "verifier_commit": "04bc80c9014ca49f0afc9f44d5e366846ca8ab8b"
+    }
+  },
+  "scoring": {
+    "policy": "official expected F2P/P2P node IDs; exact PASSED; separate Harbor sandbox",
+    "status": "static_only",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "FAIL_TO_PASS": 1,
+    "PASS_TO_PASS": 584
+  },
+  "difficulty_basis": "参数组合影响统计值及梯度契约，目标用例聚焦方差",
+  "image": {
+    "reference": "jyangballin/swesmith.x86_64.hips_1776_autograd.ac044f0d@sha256:de0dcf1bb69d2a85ada0a7abdf3ec224681b333f01c1beb0f692b31fe7f30e20",
+    "platform": "linux/amd64",
+    "tag_digest": "sha256:de0dcf1bb69d2a85ada0a7abdf3ec224681b333f01c1beb0f692b31fe7f30e20",
+    "manifest_digest": "sha256:de0dcf1bb69d2a85ada0a7abdf3ec224681b333f01c1beb0f692b31fe7f30e20"
+  },
+  "goal": "修复方差计算对轴和 ddof 边界的处理",
+  "domain_detail": "automatic differentiation",
+  "fingerprints": {
+    "raw_reference_patch_sha256": "b1cee8ec646b9175cdead388cfda0c46bfb6348afc5e4909244dcdfc6a4ab281",
+    "official_test_ids_sha256": "3ed99151fbc5839ce611659c7f2f6d6e7af017535a11ff3ec080a06426666e49"
+  },
+  "execution_status": "not_run",
+  "files_sha256": {
+    "environment/Dockerfile": "279fa2aec7501dc866cd4b928287cd26d95292a5848c8538cc4e018a1ec7a6bf",
+    "environment/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "environment/collect.sh": "3066a7cbcd2854c1fdd81f9f4afc191f17a5eb8142846415f963716b4761cbe9",
+    "instruction.md": "07c662a8ed6b4332a31095f31c1b75a31240791711de3f8805dae8c50ffc6398",
+    "preflight-case.json": "3bbad61c60fac3be402ac5a867ea63f16d75a77a3b15def80a92373e36158a57",
+    "task.toml": "6d20b7334b1fbf6d55f67b51b571c701a1815a6e3813341ae94ce01fd944ba59",
+    "tests/Dockerfile": "89f7389966c1157208f073d8c2474fca1d628bc61fd90184b4ae8a93021dc60f",
+    "tests/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "tests/config.json": "f2d2a0a8795898d592df3db0ec8ab89ba82a7ae31a771b4258e94e731ca46ae2",
+    "tests/score.py": "af0dccb31fae9878d557e35c186e815a7f9b9d3919ce817a2c5af17e241ca227",
+    "tests/test.sh": "7b117157751464c6dbebe8998a34743ea80def2b956becc61d3190f1e6d3bb85"
+  },
+  "builder_scope_rating": {
+    "difficulty": "medium",
+    "basis": {
+      "authored_patch_files": 1,
+      "authored_patch_directories": 1,
+      "raw_patch_lines_changed": 13,
+      "official_fail_to_pass": 1,
+      "context": "Patch topology and expected behavior counts, not measured agent difficulty."
+    }
+  },
+  "category_ids": [
+    "SCI",
+    "SCI.expressions",
+    "SCI.expressions.array_computation"
+  ],
+  "category_labels": [
+    "科学计算、数据分析与处理",
+    "数值表达式与计算",
+    "数值运算、数组与微分"
+  ],
+  "catalogue_functional_type": "scientific_data_analysis"
+}

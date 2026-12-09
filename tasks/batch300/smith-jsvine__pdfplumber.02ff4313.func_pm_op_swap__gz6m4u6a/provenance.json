@@ -1,0 +1,101 @@
+{
+  "task_id": "smith-jsvine__pdfplumber.02ff4313.func_pm_op_swap__gz6m4u6a",
+  "instance_id": "jsvine__pdfplumber.02ff4313.func_pm_op_swap__gz6m4u6a",
+  "task_path": "smith/smith-jsvine__pdfplumber.02ff4313.func_pm_op_swap__gz6m4u6a",
+  "benchmark": "SWE-smith",
+  "repository": "jsvine/pdfplumber",
+  "repository_family": "jsvine/pdfplumber",
+  "task_form": "existing_repository_repair",
+  "taxonomy": "文本、文档与编解码",
+  "language": "python",
+  "difficulty": "easy",
+  "difficulty_confidence": "medium",
+  "anchor_id": "tkrajina__gpxpy.09fc46b3.func_pm_op_break_chains__v2tkfcqn",
+  "old_anchor_id": "T03",
+  "anchor_basis": "同为既有仓库维护，均需核对几何对象、坐标或边线变换后的形状契约。候选目标为“修复 WordExtractor 的旋转字符方向参数”，训练锚针对GPX 折线几何简化。",
+  "source": {
+    "dataset": "SWE-bench/SWE-smith",
+    "revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+    "file": "data/train-00006-of-00011.parquet",
+    "file_sha256": "78dba1970cbd3c466466043e83ed1d0505b45e0e3f1cad0234d40cbbce6fedbd",
+    "row_group": 5,
+    "row_in_group": 759,
+    "row_in_file": 5759,
+    "row_sha256": "556b1422b297607482dd1bb259d50087bb28c33687ea83558695e89927166136",
+    "harness": "SWE-bench/SWE-smith@9b74ac08118a85c39c356802f7961893af73e07f",
+    "mirror": "https://github.com/swesmith/jsvine__pdfplumber.02ff4313",
+    "branch": "jsvine__pdfplumber.02ff4313.func_pm_op_swap__gz6m4u6a",
+    "start_commit": "7825d1d3f6482f581cf635abc82364ae9cd24ff3",
+    "git_static_audit": {
+      "hidden_test_paths": [
+        "tests/test_utils.py"
+      ],
+      "inspected_diff_sha256": "f6ed86ab269d7a952180b6ff79fc57fa13f309b622cfe13d6c3edddc0f11b41e",
+      "official_test_files_in_verifier": 16,
+      "production_paths": [
+        "pdfplumber/utils/text.py"
+      ],
+      "raw_patch_direction": "mutation",
+      "starting_tree": "7d5e3bd6e4ce43f1e578b4d0fd8cfa4aacf7a65b",
+      "status": "verified_static_tree",
+      "upstream_clean_commit": "1b881ff1bd683e425dda6506ec027d2d1c066f21",
+      "verifier_commit": "d6eba25455d5b27a005d72409171e80fe6ca0482"
+    }
+  },
+  "scoring": {
+    "policy": "official expected F2P/P2P node IDs; exact PASSED; separate Harbor sandbox",
+    "status": "static_only",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "FAIL_TO_PASS": 2,
+    "PASS_TO_PASS": 167
+  },
+  "difficulty_basis": "题面指向具体参数映射，旋转文字和版式需同时保留",
+  "image": {
+    "reference": "jyangballin/swesmith.x86_64.jsvine_1776_pdfplumber.02ff4313@sha256:eb85075e1f4d7681121842ec978b83c2859d2bed0aa0c1aaa794a857e1f95070",
+    "platform": "linux/amd64",
+    "tag_digest": "sha256:eb85075e1f4d7681121842ec978b83c2859d2bed0aa0c1aaa794a857e1f95070",
+    "manifest_digest": "sha256:eb85075e1f4d7681121842ec978b83c2859d2bed0aa0c1aaa794a857e1f95070"
+  },
+  "goal": "修复 WordExtractor 的旋转字符方向参数",
+  "domain_detail": "PDF content and table extraction",
+  "fingerprints": {
+    "raw_reference_patch_sha256": "32ef991979c9d177f2412fca8322c8c19778203c471adaabfbce9b9540d2d49e",
+    "official_test_ids_sha256": "76b520d66ea1ecbcb2ff697b176f7f1c0747b1e92d155ed24cb310c2e35cd166"
+  },
+  "execution_status": "not_run",
+  "files_sha256": {
+    "environment/Dockerfile": "8a5fe19f1db4691078d43aaa433b685ec5a8fa6b65b10e67b5485e8c199742fe",
+    "environment/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "environment/collect.sh": "c774e5dd4b9ce229f8aa5ae383de80c71b740d2c1b6c306be60df50b2692f2c6",
+    "instruction.md": "9605efef32915f4338e8579a5732a04bd3cd35f458e21e1a29d6bfe75a2f8937",
+    "preflight-case.json": "d1239ad90e263b30e7501ad92e579a84ecdad4b9639814531f795773390514ca",
+    "task.toml": "4ad2a993067106ea436aaee82e9b334b3c89b237eb7181980b99f4f18c936168",
+    "tests/Dockerfile": "901b68b55a28bf348666783461a6ac06bffd0925472b161bc206194d16e686b9",
+    "tests/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "tests/config.json": "19920f84c9869d52a08cf2d8d37078ebd365784a4fa9af0c7faaa5f9aa935a80",
+    "tests/score.py": "af0dccb31fae9878d557e35c186e815a7f9b9d3919ce817a2c5af17e241ca227",
+    "tests/test.sh": "7b117157751464c6dbebe8998a34743ea80def2b956becc61d3190f1e6d3bb85"
+  },
+  "builder_scope_rating": {
+    "difficulty": "easy",
+    "basis": {
+      "authored_patch_files": 1,
+      "authored_patch_directories": 1,
+      "raw_patch_lines_changed": 3,
+      "official_fail_to_pass": 2,
+      "context": "Patch topology and expected behavior counts, not measured agent difficulty."
+    }
+  },
+  "category_ids": [
+    "TEXT",
+    "TEXT.extraction",
+    "TEXT.extraction.pdf_content"
+  ],
+  "category_labels": [
+    "文本、文档与编解码",
+    "内容提取",
+    "PDF 文字、图形与表格提取"
+  ],
+  "catalogue_functional_type": "text_document_codec"
+}

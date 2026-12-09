@@ -1,0 +1,23 @@
+{
+  "workspace": "/workspace/sceptre-file-resolver",
+  "archive_sha256": "a049ff2d1e13bb14a8be4a88eac811cb7c1e3ff0302dbbb68879076a659108b5",
+  "trusted_files": {
+    "README.md": "2c7216932bef2ff7cbd35934bf5e9c19e42d67a2277a7f0b79d5b6850882d7ae",
+    "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/test_file.py": "367e4248b452b3813beec0e4e731cbaccd54c005938fe91dee29771e0d0a8349"
+  },
+  "passed_ptp": [
+    "tests/test_file.py::TestFileResolver::test_resolving_with_empty_file_path",
+    "tests/test_file.py::TestFileResolver::test_resolving_with_existing_invalid_json_file",
+    "tests/test_file.py::TestFileResolver::test_resolving_with_existing_invalid_yaml_file",
+    "tests/test_file.py::TestFileResolver::test_resolving_with_existing_valid_json_file",
+    "tests/test_file.py::TestFileResolver::test_resolving_with_existing_valid_text_file",
+    "tests/test_file.py::TestFileResolver::test_resolving_with_existing_valid_yaml_file",
+    "tests/test_file.py::TestFileResolver::test_resolving_with_existing_valid_yml_file",
+    "tests/test_file.py::TestFileResolver::test_resolving_with_invalid_url_file",
+    "tests/test_file.py::TestFileResolver::test_resolving_with_no_file_path",
+    "tests/test_file.py::TestFileResolver::test_resolving_with_non_existant_file",
+    "tests/test_file.py::TestFileResolver::test_resolving_with_valid_url_json_file",
+    "tests/test_file.py::TestFileResolver::test_resolving_with_valid_url_text_file"
+  ]
+}

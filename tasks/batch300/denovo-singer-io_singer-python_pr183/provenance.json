@@ -1,0 +1,50 @@
+{
+  "difficulty": "hard",
+  "anchor_id": "dcbaker_jsonstreams_pr-1",
+  "goal": "实现 Singer 数据同步协议库",
+  "difficulty_basis": "在 schema、状态书签、序列化、消息流和抽取 CLI 之间保持一致",
+  "anchor_basis": "锚也构建流式 JSON 数据接口，本题同时管理同步状态和消息协议",
+  "category_ids": [
+    "DATA",
+    "DATA.storage",
+    "DATA.storage.data_interchange"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-singer-io_singer-python_pr183",
+  "instance_id": "singer-io_singer-python_pr183",
+  "task_path": "denovo/denovo-singer-io_singer-python_pr183",
+  "benchmark": "DeNovoSWE",
+  "repository": "singer-io/singer-python",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 2,
+  "source_byte_offset": 103970,
+  "source_byte_length": 175720,
+  "source_row_sha256": "5ecba7eec7793767f77ecb24196465e3d9439535ad5f5e210542a25bab4ce7a5",
+  "document_sha256": "580f54de6a714c049c64dcb79bed364b7fe5de812278d587cb333f26d5b4511b",
+  "test_patch_sha256": "768aece51ee45ae773b63aa6ad7e72324a4214658e74ace3b746e481c945982c",
+  "upstream_image": "aweaiteam/denovoswe:singer-io_singer-python_pr183",
+  "base_image": "aweaiteam/denovoswe@sha256:1b4a5a40beb2e1ad8281aa5cfcbbc7f34909867d0a91bd503e94f04c9da6d042",
+  "parent_commit": "9145ecb84f65c279a13e9eea5b2b704cb967e2c1",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 126,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 122364,
+    "offset": 3272131026,
+    "sha256": "c282ee1d49d52542f8039ba2c82edacf5952ea8e1ca22813eda771a56bc54b15"
+  },
+  "original_license_spdx": "Apache-2.0",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "数据库与存储",
+    "存储组件",
+    "数据记录与交换格式"
+  ],
+  "catalogue_functional_type": "data_access_storage"
+}

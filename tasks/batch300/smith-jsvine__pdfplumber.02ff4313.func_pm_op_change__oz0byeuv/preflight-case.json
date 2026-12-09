@@ -1,0 +1,25 @@
+{
+  "status": "static_only",
+  "instance_id": "jsvine__pdfplumber.02ff4313.func_pm_op_change__oz0byeuv",
+  "model_calls": 0,
+  "expected_controls": {
+    "blank_reward": 0,
+    "reference_reward": 1
+  },
+  "runtime_controls": {
+    "blank": "not_run",
+    "reference": "not_run"
+  },
+  "image_manifest_resolved": true,
+  "image_pulled": false,
+  "source_start_commit": "e979dcf8bbd5a35b88efb2b176ad936d4eaa6262",
+  "hidden_test_restore_commit": "6b43f29b98a2bb82b0913cc51e27d856f68da7ef",
+  "git_static_tree_audited": true,
+  "score_mode": "separate Harbor verifier",
+  "build_guard": "imports must resolve to /testbed; other active Conda copies and base site-packages copies fail",
+  "known_unverified": [
+    "container build and editable import locality guard",
+    "blank and reference scoring",
+    "runtime test fixtures and environment compatibility"
+  ]
+}

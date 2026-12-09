@@ -1,0 +1,101 @@
+{
+  "task_id": "smith-hips__autograd.ac044f0d.lm_rewrite__62xrpn0x",
+  "instance_id": "HIPS__autograd.ac044f0d.lm_rewrite__62xrpn0x",
+  "task_path": "smith/smith-hips__autograd.ac044f0d.lm_rewrite__62xrpn0x",
+  "benchmark": "SWE-smith",
+  "repository": "hips/autograd",
+  "repository_family": "hips/autograd",
+  "task_form": "existing_repository_repair",
+  "taxonomy": "科学计算与数据分析",
+  "language": "python",
+  "difficulty": "medium",
+  "difficulty_confidence": "medium",
+  "anchor_id": "life4__textdistance.c3aca916.func_pm_ctrl_shuffle__1vccrmac",
+  "old_anchor_id": "T68",
+  "anchor_basis": "同为既有仓库维护，均需核对数值或序列算法对空输入及退化情况的处理。候选目标为“修复排序在多维数组上的轴处理”，训练锚针对LCSSeq 的空序列递归。",
+  "source": {
+    "dataset": "SWE-bench/SWE-smith",
+    "revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+    "file": "data/train-00005-of-00011.parquet",
+    "file_sha256": "e9e3025562ae112f6fb80d53c83971e8d418b271641481ca8715881c9cb274f1",
+    "row_group": 0,
+    "row_in_group": 36,
+    "row_in_file": 36,
+    "row_sha256": "2ad90b6a2102d79c976e9d310bfa73617243a98849482d7f8b88a033f89c99bd",
+    "harness": "SWE-bench/SWE-smith@9b74ac08118a85c39c356802f7961893af73e07f",
+    "mirror": "https://github.com/swesmith/HIPS__autograd.ac044f0d",
+    "branch": "HIPS__autograd.ac044f0d.lm_rewrite__62xrpn0x",
+    "start_commit": "55216325cab4defcb908a1ed00084ac7528a592b",
+    "git_static_audit": {
+      "hidden_test_paths": [
+        "tests/test_systematic.py"
+      ],
+      "inspected_diff_sha256": "33b8532426a248880b40251d42d472b2263a808f7102b7014f04b3ac5531af32",
+      "official_test_files_in_verifier": 22,
+      "production_paths": [
+        "autograd/numpy/numpy_vjps.py"
+      ],
+      "raw_patch_direction": "mutation",
+      "starting_tree": "8fcd394b704b00fc492f076137d0d1065422849f",
+      "status": "verified_static_tree",
+      "upstream_clean_commit": "0de69d9506492466940493edaaf99c84aace92ff",
+      "verifier_commit": "6e2789abdd1311a885d736bc60d769d629afd8c4"
+    }
+  },
+  "scoring": {
+    "policy": "official expected F2P/P2P node IDs; exact PASSED; separate Harbor sandbox",
+    "status": "static_only",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "FAIL_TO_PASS": 1,
+    "PASS_TO_PASS": 584
+  },
+  "difficulty_basis": "同一排序 API 需同时遵守轴维度和梯度对应关系",
+  "image": {
+    "reference": "jyangballin/swesmith.x86_64.hips_1776_autograd.ac044f0d@sha256:de0dcf1bb69d2a85ada0a7abdf3ec224681b333f01c1beb0f692b31fe7f30e20",
+    "platform": "linux/amd64",
+    "tag_digest": "sha256:de0dcf1bb69d2a85ada0a7abdf3ec224681b333f01c1beb0f692b31fe7f30e20",
+    "manifest_digest": "sha256:de0dcf1bb69d2a85ada0a7abdf3ec224681b333f01c1beb0f692b31fe7f30e20"
+  },
+  "goal": "修复排序在多维数组上的轴处理",
+  "domain_detail": "automatic differentiation",
+  "fingerprints": {
+    "raw_reference_patch_sha256": "cd5891b0c7731b389dacd4252218abcdf8e026929c2a37f87168e6f756e7199d",
+    "official_test_ids_sha256": "ffab7f67cd7b16a7dd1ec331ae16cac346b0c32504355ff31c66f7a191d746d7"
+  },
+  "execution_status": "not_run",
+  "files_sha256": {
+    "environment/Dockerfile": "94ef79b00979629b85b80ec2bca7002cc13e4091ef5428bb19302d9c2b6c4c52",
+    "environment/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "environment/collect.sh": "3066a7cbcd2854c1fdd81f9f4afc191f17a5eb8142846415f963716b4761cbe9",
+    "instruction.md": "032ae7dbce873a23a4939d8b0e99809c18ad8794fa931f24bec0ce479773e7ea",
+    "preflight-case.json": "b0b9b4471589f3776f1d15a6f34d808b129832e4a2fe27c0bd8244a3d03550d9",
+    "task.toml": "0fcd78933dd65b23240a7a2e12dd86415e0457c75ede1e5d71f28a0ee679eea7",
+    "tests/Dockerfile": "728b9ec302a6794e544aa6d9e4b815887681b09b81900e3a21640c399b543bfd",
+    "tests/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "tests/config.json": "f1c022d1c9c61d31c41ea813ffd870b02803a48c52447e11e6fc0989a46bf0d4",
+    "tests/score.py": "af0dccb31fae9878d557e35c186e815a7f9b9d3919ce817a2c5af17e241ca227",
+    "tests/test.sh": "7b117157751464c6dbebe8998a34743ea80def2b956becc61d3190f1e6d3bb85"
+  },
+  "builder_scope_rating": {
+    "difficulty": "easy",
+    "basis": {
+      "authored_patch_files": 1,
+      "authored_patch_directories": 1,
+      "raw_patch_lines_changed": 11,
+      "official_fail_to_pass": 1,
+      "context": "Patch topology and expected behavior counts, not measured agent difficulty."
+    }
+  },
+  "category_ids": [
+    "SCI",
+    "SCI.expressions",
+    "SCI.expressions.array_computation"
+  ],
+  "category_labels": [
+    "科学计算、数据分析与处理",
+    "数值表达式与计算",
+    "数值运算、数组与微分"
+  ],
+  "catalogue_functional_type": "scientific_data_analysis"
+}

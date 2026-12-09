@@ -1,0 +1,25 @@
+{
+  "status": "static_only",
+  "instance_id": "HIPS__autograd.ac044f0d.lm_rewrite__x43lsuap",
+  "model_calls": 0,
+  "expected_controls": {
+    "blank_reward": 0,
+    "reference_reward": 1
+  },
+  "runtime_controls": {
+    "blank": "not_run",
+    "reference": "not_run"
+  },
+  "image_manifest_resolved": true,
+  "image_pulled": false,
+  "source_start_commit": "b6c84533b9120d1e5ef851318d96a2b367b6a816",
+  "hidden_test_restore_commit": "e62ba44d8ff0dee1998de38e4e653d515cb8c05f",
+  "git_static_tree_audited": true,
+  "score_mode": "separate Harbor verifier",
+  "build_guard": "imports must resolve to /testbed; other active Conda copies and base site-packages copies fail",
+  "known_unverified": [
+    "container build and editable import locality guard",
+    "blank and reference scoring",
+    "runtime test fixtures and environment compatibility"
+  ]
+}

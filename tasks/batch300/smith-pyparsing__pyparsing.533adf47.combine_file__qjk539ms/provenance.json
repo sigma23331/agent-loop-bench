@@ -1,0 +1,102 @@
+{
+  "task_id": "smith-pyparsing__pyparsing.533adf47.combine_file__qjk539ms",
+  "instance_id": "pyparsing__pyparsing.533adf47.combine_file__qjk539ms",
+  "task_path": "smith/smith-pyparsing__pyparsing.533adf47.combine_file__qjk539ms",
+  "benchmark": "SWE-smith",
+  "repository": "pyparsing/pyparsing",
+  "repository_family": "pyparsing/pyparsing",
+  "task_form": "existing_repository_repair",
+  "taxonomy": "开发工具与编程语言",
+  "language": "python",
+  "difficulty": "easy",
+  "difficulty_confidence": "medium",
+  "anchor_id": "pandas-dev__pandas.95280573.func_pm_ctrl_shuffle__j5qxd3ph",
+  "old_anchor_id": "T38",
+  "anchor_basis": "同为既有仓库维护，均需核对配置和状态更新后的可观察效果须传给后续调用。候选目标为“让 OnlyOnce.reset 清除一次性解析动作状态”，训练锚针对Pandas Styler 样式状态应用。",
+  "source": {
+    "dataset": "SWE-bench/SWE-smith",
+    "revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+    "file": "data/train-00006-of-00011.parquet",
+    "file_sha256": "78dba1970cbd3c466466043e83ed1d0505b45e0e3f1cad0234d40cbbce6fedbd",
+    "row_group": 1,
+    "row_in_group": 234,
+    "row_in_file": 1234,
+    "row_sha256": "3105dfdb4c0ee6b572724cbaa67ae5e804e525de2b2bddd93f264c77763eb49d",
+    "harness": "SWE-bench/SWE-smith@9b74ac08118a85c39c356802f7961893af73e07f",
+    "mirror": "https://github.com/swesmith/pyparsing__pyparsing.533adf47",
+    "branch": "pyparsing__pyparsing.533adf47.combine_file__qjk539ms",
+    "start_commit": "67714695f6a9f2531f2a6eea56adb5f5f2d2f28a",
+    "git_static_audit": {
+      "hidden_test_paths": [
+        "tests/test_examples.py",
+        "tests/test_unit.py"
+      ],
+      "inspected_diff_sha256": "c902397fc509885dc7e0beec102076cc93d4147a1a368645f90abeead99a6b03",
+      "official_test_files_in_verifier": 6,
+      "production_paths": [
+        "pyparsing/actions.py"
+      ],
+      "raw_patch_direction": "mutation",
+      "starting_tree": "97e0fa1ee1e442f7ef87511dc41f71490fa9bcb4",
+      "status": "verified_static_tree",
+      "upstream_clean_commit": "71cb4727e499d0fdd092f571b5523ec534a7acde",
+      "verifier_commit": "2d3c12287f4baff8083b44dafdfebdfad3e41ed5"
+    }
+  },
+  "scoring": {
+    "policy": "official expected F2P/P2P node IDs; exact PASSED; separate Harbor sandbox",
+    "status": "static_only",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "FAIL_TO_PASS": 20,
+    "PASS_TO_PASS": 1771
+  },
+  "difficulty_basis": "已命名的状态重置入口，需验证重置前后可重复调用",
+  "image": {
+    "reference": "jyangballin/swesmith.x86_64.pyparsing_1776_pyparsing.533adf47@sha256:a95d3178aaa2f97a30ef40b29ac2c77a1f5203d7f23793c408e6fff2c91bb3e7",
+    "platform": "linux/amd64",
+    "tag_digest": "sha256:a95d3178aaa2f97a30ef40b29ac2c77a1f5203d7f23793c408e6fff2c91bb3e7",
+    "manifest_digest": "sha256:a95d3178aaa2f97a30ef40b29ac2c77a1f5203d7f23793c408e6fff2c91bb3e7"
+  },
+  "goal": "让 OnlyOnce.reset 清除一次性解析动作状态",
+  "domain_detail": "grammar parsing and token handling",
+  "fingerprints": {
+    "raw_reference_patch_sha256": "a9579c7a66cf86a77d8e0c336501a34262daa7ab49925f053da847437ea709b7",
+    "official_test_ids_sha256": "34278aa23749982b17ccce21f11077538889844fef87d446eae789be0bf247a9"
+  },
+  "execution_status": "not_run",
+  "files_sha256": {
+    "environment/Dockerfile": "42fb3f877d1fbf3fec5596d83636b1c648a76686365c36d25da8fb09d6574f67",
+    "environment/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "environment/collect.sh": "6eeffe77027334321ef125a3ca639d841d5a29710f88e0a027b5a652d52bd135",
+    "instruction.md": "82fa9ca52d63992b11b2553c32f03e154ee20e09c9b6733e6a93af57ee4cce0f",
+    "preflight-case.json": "2f1f0df7215a4801f66aa77579fd963cb2c8b2cf89240cddca9e4a397c78f214",
+    "task.toml": "3c3cce88846407b3457a007a3088c57101f100466c3696ae0eac5a6d15e5daa4",
+    "tests/Dockerfile": "f29aa15b6bfb71478d6f028dce9b64f93df4c5998a1af4e802aa9ed52d994e6e",
+    "tests/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "tests/config.json": "0e3f766929be6dff4cfef3f829ca3cba1eed652f5f0b87ccc4e45a9f6e34d466",
+    "tests/score.py": "af0dccb31fae9878d557e35c186e815a7f9b9d3919ce817a2c5af17e241ca227",
+    "tests/test.sh": "7b117157751464c6dbebe8998a34743ea80def2b956becc61d3190f1e6d3bb85"
+  },
+  "builder_scope_rating": {
+    "difficulty": "medium",
+    "basis": {
+      "authored_patch_files": 1,
+      "authored_patch_directories": 1,
+      "raw_patch_lines_changed": 6,
+      "official_fail_to_pass": 20,
+      "context": "Patch topology and expected behavior counts, not measured agent difficulty."
+    }
+  },
+  "category_ids": [
+    "DEV",
+    "DEV.language",
+    "DEV.language.syntax_tools"
+  ],
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "语言与代码分析",
+    "语法解析与代码分析"
+  ],
+  "catalogue_functional_type": "developer_tools_languages"
+}

@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/cleo",
+  "parent_commit": "772b4b94f218d4ed6734af38f6c8a7dba2d066a0",
+  "distributions": [
+    "cleo"
+  ],
+  "imports": [
+    "cleo"
+  ]
+}

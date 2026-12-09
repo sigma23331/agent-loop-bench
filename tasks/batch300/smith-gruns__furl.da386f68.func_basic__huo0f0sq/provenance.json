@@ -1,0 +1,102 @@
+{
+  "task_id": "smith-gruns__furl.da386f68.func_basic__huo0f0sq",
+  "instance_id": "gruns__furl.da386f68.func_basic__huo0f0sq",
+  "task_path": "smith/smith-gruns__furl.da386f68.func_basic__huo0f0sq",
+  "benchmark": "SWE-smith",
+  "repository": "gruns/furl",
+  "repository_family": "gruns/furl",
+  "task_form": "existing_repository_repair",
+  "taxonomy": "应用规则与网络接口",
+  "language": "python",
+  "difficulty": "easy",
+  "difficulty_confidence": "medium",
+  "anchor_id": "mido__mido.a0158ff9.func_pm_ctrl_shuffle__cyg5oo56",
+  "old_anchor_id": "T05",
+  "anchor_basis": "同为既有仓库维护，均需核对Python 对象在复制或返回时保留形状和内容。候选目标为“让 omdict1D._set 返回自身以支持链式操作”，训练锚针对MIDI 消息的生成器参数复制。",
+  "source": {
+    "dataset": "SWE-bench/SWE-smith",
+    "revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+    "file": "data/train-00005-of-00011.parquet",
+    "file_sha256": "e9e3025562ae112f6fb80d53c83971e8d418b271641481ca8715881c9cb274f1",
+    "row_group": 1,
+    "row_in_group": 780,
+    "row_in_file": 1780,
+    "row_sha256": "53f0af156225b9e0a8937ab2d0828dfc3eee50880826e6435c7c84796d903c5c",
+    "harness": "SWE-bench/SWE-smith@9b74ac08118a85c39c356802f7961893af73e07f",
+    "mirror": "https://github.com/swesmith/gruns__furl.da386f68",
+    "branch": "gruns__furl.da386f68.func_basic__huo0f0sq",
+    "start_commit": "900191efd9d37c1a54361fa950382ed743c82c22",
+    "git_static_audit": {
+      "hidden_test_paths": [
+        "tests/test_furl.py",
+        "tests/test_omdict1D.py"
+      ],
+      "inspected_diff_sha256": "4282fab801b89037a8bb7feb8b3ef6745322c983ad181476da0f9796f233e4d3",
+      "official_test_files_in_verifier": 2,
+      "production_paths": [
+        "furl/omdict1D.py"
+      ],
+      "raw_patch_direction": "mutation",
+      "starting_tree": "27b0742662b7e85ec1bc1d72fed9a22772b9bb6e",
+      "status": "verified_static_tree",
+      "upstream_clean_commit": "41e0466680535b84480ce64608332a71de025bbe",
+      "verifier_commit": "2a48b86661899dc0d35c0ed8521900a6f0a9bb3a"
+    }
+  },
+  "scoring": {
+    "policy": "official expected F2P/P2P node IDs; exact PASSED; separate Harbor sandbox",
+    "status": "static_only",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "FAIL_TO_PASS": 7,
+    "PASS_TO_PASS": 70
+  },
+  "difficulty_basis": "返回身份明确，需保留映射更新功能",
+  "image": {
+    "reference": "jyangballin/swesmith.x86_64.gruns_1776_furl.da386f68@sha256:41d6849858d328f3d14ec84863254b4ed442d6af13469ecda1890a68f6d46ce9",
+    "platform": "linux/amd64",
+    "tag_digest": "sha256:41d6849858d328f3d14ec84863254b4ed442d6af13469ecda1890a68f6d46ce9",
+    "manifest_digest": "sha256:41d6849858d328f3d14ec84863254b4ed442d6af13469ecda1890a68f6d46ce9"
+  },
+  "goal": "让 omdict1D._set 返回自身以支持链式操作",
+  "domain_detail": "URL component and query manipulation",
+  "fingerprints": {
+    "raw_reference_patch_sha256": "ea876e3a0dc0e50c814c1c20a520be33b04fa38d28bb6246e8b75a9b69d7b3ec",
+    "official_test_ids_sha256": "6c657c596a7a640e9e1f083f3850e30bef6f39300a17068a709eb6dbafc86b56"
+  },
+  "execution_status": "not_run",
+  "files_sha256": {
+    "environment/Dockerfile": "99715ef6a196512e59108ba89cd8f203b219bfa474c9ce8f57aa772ddc835c54",
+    "environment/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "environment/collect.sh": "e2f78ae0f3a54c0e98f0be981605a30b840ec6005b0ff5f58371de6074c7ab71",
+    "instruction.md": "016a980be9e1e2a9685a1d2a2a874582702ebea24f8609d963b8b55505f1a930",
+    "preflight-case.json": "da9daa8b3b809bb3556bb4cea02c045c2de797eb70255853dcfe84f0671a7484",
+    "task.toml": "eb856709b581a676763f9d15e9db9f2575927803781cb1aab851e7d43ea6aa06",
+    "tests/Dockerfile": "69c26dd14251370fffe5b2cdd19fb76cadf37d2020a2189bca2025c7932c28d7",
+    "tests/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "tests/config.json": "8b0fe7132dcd24c280ba45a7c4bebc47a2e882e2f6d3fb4b1e6d75bae3f0178a",
+    "tests/score.py": "af0dccb31fae9878d557e35c186e815a7f9b9d3919ce817a2c5af17e241ca227",
+    "tests/test.sh": "7b117157751464c6dbebe8998a34743ea80def2b956becc61d3190f1e6d3bb85"
+  },
+  "builder_scope_rating": {
+    "difficulty": "medium",
+    "basis": {
+      "authored_patch_files": 1,
+      "authored_patch_directories": 1,
+      "raw_patch_lines_changed": 8,
+      "official_fail_to_pass": 7,
+      "context": "Patch topology and expected behavior counts, not measured agent difficulty."
+    }
+  },
+  "category_ids": [
+    "UTIL",
+    "UTIL.structures",
+    "UTIL.structures.mapping"
+  ],
+  "category_labels": [
+    "通用工具、配置与数据结构",
+    "数据结构与函数工具",
+    "映射数据结构"
+  ],
+  "catalogue_functional_type": "data_structures_validation_config"
+}

@@ -1,0 +1,11 @@
+{
+  "workspace": "/workspace/rasa-sdk",
+  "parent_commit": "b559adc63cb137c60a39182ebba05a47834d414e",
+  "distributions": [
+    "rasa-sdk"
+  ],
+  "imports": [
+    "rasa_core_sdk",
+    "rasa_sdk"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "status": "static_only",
+  "instance_id": "gruns__furl.da386f68.func_basic__jvkgvrku",
+  "model_calls": 0,
+  "expected_controls": {
+    "blank_reward": 0,
+    "reference_reward": 1
+  },
+  "runtime_controls": {
+    "blank": "not_run",
+    "reference": "not_run"
+  },
+  "image_manifest_resolved": true,
+  "image_pulled": false,
+  "source_start_commit": "e66951e1ad61373ccec3ae25056a01a34b1bfa29",
+  "hidden_test_restore_commit": "fb16d11738449b526e96e10102e2b00643ca8218",
+  "git_static_tree_audited": true,
+  "score_mode": "separate Harbor verifier",
+  "build_guard": "imports must resolve to /testbed; other active Conda copies and base site-packages copies fail",
+  "known_unverified": [
+    "container build and editable import locality guard",
+    "blank and reference scoring",
+    "runtime test fixtures and environment compatibility"
+  ]
+}

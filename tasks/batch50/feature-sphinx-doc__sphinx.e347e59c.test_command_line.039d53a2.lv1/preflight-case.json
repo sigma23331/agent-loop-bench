@@ -1,0 +1,11 @@
+{
+  "id": "feature-sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1",
+  "path": "tasks/batch50/feature-sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1",
+  "workspace": "/testbed",
+  "python": "/usr/local/bin/python",
+  "kind": "pytest",
+  "reference_available": true,
+  "base_image": "agent-loop-batch50-sphinx-deps:20261126",
+  "created_at": "2026-11-26T14:51:58.430142+00:00",
+  "model_calls": 0
+}

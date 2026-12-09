@@ -1,0 +1,102 @@
+{
+  "task_id": "smith-scrapy__scrapy.35212ec5.combine_module__v2ktsxkg",
+  "instance_id": "scrapy__scrapy.35212ec5.combine_module__v2ktsxkg",
+  "task_path": "smith/smith-scrapy__scrapy.35212ec5.combine_module__v2ktsxkg",
+  "benchmark": "SWE-smith",
+  "repository": "scrapy/scrapy",
+  "repository_family": "scrapy/scrapy",
+  "task_form": "existing_repository_repair",
+  "taxonomy": "应用规则与网络接口",
+  "language": "python",
+  "difficulty": "hard",
+  "difficulty_confidence": "medium",
+  "anchor_id": "pallets__click.fde47b4b.func_pm_ctrl_invert_if__zv0n3x8u",
+  "old_anchor_id": "T05",
+  "anchor_basis": "同为既有仓库维护，均需核对CLI 命令分派、参数或帮助的公开行为。候选目标为“修复 genspider 生成及 runspider 启动流程”，训练锚针对Click 链式命令组帮助。",
+  "source": {
+    "dataset": "SWE-bench/SWE-smith",
+    "revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+    "file": "data/train-00007-of-00011.parquet",
+    "file_sha256": "27aa219993d814884296b4798a19bbf8ddbf636e3c0b47578cbaa1fb780a74c2",
+    "row_group": 1,
+    "row_in_group": 631,
+    "row_in_file": 1631,
+    "row_sha256": "d6e66dccd8ece119acb903d3be8d8c8cd67e89aa60275b2c77f2332c9a414ab0",
+    "harness": "SWE-bench/SWE-smith@9b74ac08118a85c39c356802f7961893af73e07f",
+    "mirror": "https://github.com/swesmith/scrapy__scrapy.35212ec5",
+    "branch": "scrapy__scrapy.35212ec5.combine_module__v2ktsxkg",
+    "start_commit": "85f8e036975056f8ec9c5bea29baa39a16d05838",
+    "git_static_audit": {
+      "hidden_test_paths": [
+        "tests/test_commands.py"
+      ],
+      "inspected_diff_sha256": "531d6c9c62588a0def4ed54138564ae4fba07fbd40813d4288ea4be13801631e",
+      "official_test_files_in_verifier": 1,
+      "production_paths": [
+        "scrapy/commands/genspider.py",
+        "scrapy/commands/runspider.py"
+      ],
+      "raw_patch_direction": "mutation",
+      "starting_tree": "62ee77df079c2a0e0ccee57b282684d174959b96",
+      "status": "verified_static_tree",
+      "upstream_clean_commit": "e6b7862478a4658dca1fabd50971d03395c42d4e",
+      "verifier_commit": "b1e6629aa1402b20ccbd9ba6bed7b8130ef7fa9a"
+    }
+  },
+  "scoring": {
+    "policy": "official expected F2P/P2P node IDs; exact PASSED; separate Harbor sandbox",
+    "status": "static_only",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "FAIL_TO_PASS": 35,
+    "PASS_TO_PASS": 28
+  },
+  "difficulty_basis": "题面涉及两条分别有文件生成、导入和配置依赖的命令路径",
+  "image": {
+    "reference": "jyangballin/swesmith.x86_64.scrapy_1776_scrapy.35212ec5@sha256:22ba568522f80d23e883519c4da06f476a1c6ce15d392fa1d67f874a8e012b60",
+    "platform": "linux/amd64",
+    "tag_digest": "sha256:22ba568522f80d23e883519c4da06f476a1c6ce15d392fa1d67f874a8e012b60",
+    "manifest_digest": "sha256:22ba568522f80d23e883519c4da06f476a1c6ce15d392fa1d67f874a8e012b60"
+  },
+  "goal": "修复 genspider 生成及 runspider 启动流程",
+  "domain_detail": "crawler data and lifecycle handling",
+  "fingerprints": {
+    "raw_reference_patch_sha256": "5654a4be08e2e598bd476342845bdb0f223c1d938ce78a0f31c3866a52d25515",
+    "official_test_ids_sha256": "8b8e1c7c25ac0e22e232d5e3981b8926d2c5215f033a82ab03ba5e8fdfc7aaab"
+  },
+  "execution_status": "not_run",
+  "files_sha256": {
+    "environment/Dockerfile": "f21126640bbc96f5a0020a6fe446be2c82ccfa517585b435e8d66db76f3e4387",
+    "environment/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "environment/collect.sh": "2ce3154b1e42e1440eaa6e7a7144c85481566a710ab1937ac9bdafd9fa163bbf",
+    "instruction.md": "d7b6bf67c9546c1cffcd4797cd40640f87ce3c962451d0361c0b3d307194640c",
+    "preflight-case.json": "6524c1d9edeea9ed7355dbf6ee65866f3f4c9ea59f32e60cc11c52b9c5bc88c8",
+    "task.toml": "bbb9ed35a0fb9a7057559e63d442be9c933a434862b63d50bf2e92a3cc2590f8",
+    "tests/Dockerfile": "a5a8fe13956d493391cd0306ee8e882f0f399d09b817844057a95968bf79d6cc",
+    "tests/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "tests/config.json": "ba69a3b707522db60380524d16a5f8ce604212361edff97aafee01c070be06f6",
+    "tests/score.py": "af0dccb31fae9878d557e35c186e815a7f9b9d3919ce817a2c5af17e241ca227",
+    "tests/test.sh": "7b117157751464c6dbebe8998a34743ea80def2b956becc61d3190f1e6d3bb85"
+  },
+  "builder_scope_rating": {
+    "difficulty": "medium",
+    "basis": {
+      "authored_patch_files": 2,
+      "authored_patch_directories": 1,
+      "raw_patch_lines_changed": 33,
+      "official_fail_to_pass": 35,
+      "context": "Patch topology and expected behavior counts, not measured agent difficulty."
+    }
+  },
+  "category_ids": [
+    "DEV",
+    "DEV.packaging",
+    "DEV.packaging.cli_framework"
+  ],
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "构建与包管理",
+    "命令行框架与参数"
+  ],
+  "catalogue_functional_type": "developer_tools_languages"
+}

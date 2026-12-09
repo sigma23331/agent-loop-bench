@@ -1,0 +1,107 @@
+{
+  "task_id": "smith-jsvine__pdfplumber.02ff4313.func_pm_op_change__oz0byeuv",
+  "instance_id": "jsvine__pdfplumber.02ff4313.func_pm_op_change__oz0byeuv",
+  "task_path": "smith/smith-jsvine__pdfplumber.02ff4313.func_pm_op_change__oz0byeuv",
+  "benchmark": "SWE-smith",
+  "repository": "jsvine/pdfplumber",
+  "repository_family": "jsvine/pdfplumber",
+  "task_form": "existing_repository_repair",
+  "taxonomy": "文本、文档与编解码",
+  "language": "python",
+  "difficulty": "easy",
+  "difficulty_confidence": "medium",
+  "anchor_id": "rubik__radon.54b88e58.func_pm_ctrl_shuffle__0t0oj57w",
+  "old_anchor_id": "T03",
+  "anchor_basis": "同为既有仓库维护，均需核对现有表格管道将匹配结果、字段或统计量组织为表格。候选目标为“修复表格查找阶段的字符串运算类型错误”，训练锚针对Radon Markdown 表格生成。",
+  "source": {
+    "dataset": "SWE-bench/SWE-smith",
+    "revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+    "file": "data/train-00006-of-00011.parquet",
+    "file_sha256": "78dba1970cbd3c466466043e83ed1d0505b45e0e3f1cad0234d40cbbce6fedbd",
+    "row_group": 5,
+    "row_in_group": 744,
+    "row_in_file": 5744,
+    "row_sha256": "ae08ca626831be1fdf0904e7edefbc101af61784a8965d628b7b142439e58487",
+    "harness": "SWE-bench/SWE-smith@9b74ac08118a85c39c356802f7961893af73e07f",
+    "mirror": "https://github.com/swesmith/jsvine__pdfplumber.02ff4313",
+    "branch": "jsvine__pdfplumber.02ff4313.func_pm_op_change__oz0byeuv",
+    "start_commit": "e979dcf8bbd5a35b88efb2b176ad936d4eaa6262",
+    "git_static_audit": {
+      "hidden_test_paths": [
+        "tests/test_basics.py",
+        "tests/test_ca_warn_report.py",
+        "tests/test_dedupe_chars.py",
+        "tests/test_display.py",
+        "tests/test_issues.py",
+        "tests/test_nics_report.py",
+        "tests/test_table.py"
+      ],
+      "inspected_diff_sha256": "519f7957ea17fbb248163de155d9e26cf55ed0fa9dcc1d036c84b84e1dc49d7a",
+      "official_test_files_in_verifier": 16,
+      "production_paths": [
+        "pdfplumber/table.py"
+      ],
+      "raw_patch_direction": "mutation",
+      "starting_tree": "a8a681ec7f320f289617f85c9d6242e288dc11e0",
+      "status": "verified_static_tree",
+      "upstream_clean_commit": "1b881ff1bd683e425dda6506ec027d2d1c066f21",
+      "verifier_commit": "6b43f29b98a2bb82b0913cc51e27d856f68da7ef"
+    }
+  },
+  "scoring": {
+    "policy": "official expected F2P/P2P node IDs; exact PASSED; separate Harbor sandbox",
+    "status": "static_only",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "FAIL_TO_PASS": 21,
+    "PASS_TO_PASS": 148
+  },
+  "difficulty_basis": "题面有精确 TypeError，多个表格场景共用该拼接路径",
+  "image": {
+    "reference": "jyangballin/swesmith.x86_64.jsvine_1776_pdfplumber.02ff4313@sha256:eb85075e1f4d7681121842ec978b83c2859d2bed0aa0c1aaa794a857e1f95070",
+    "platform": "linux/amd64",
+    "tag_digest": "sha256:eb85075e1f4d7681121842ec978b83c2859d2bed0aa0c1aaa794a857e1f95070",
+    "manifest_digest": "sha256:eb85075e1f4d7681121842ec978b83c2859d2bed0aa0c1aaa794a857e1f95070"
+  },
+  "goal": "修复表格查找阶段的字符串运算类型错误",
+  "domain_detail": "PDF content and table extraction",
+  "fingerprints": {
+    "raw_reference_patch_sha256": "8517d167ff55502f48a32a574cdcb0ade185734e2f47f8f9a717c508dfb0a6a8",
+    "official_test_ids_sha256": "4769f82af2adb2b58fc5e55230e295a047195ade543b57e3055f76e3bd02808f"
+  },
+  "execution_status": "not_run",
+  "files_sha256": {
+    "environment/Dockerfile": "16ff8035c87eb451bee3956ac925d82d50df19746b865bb51ec63540e0738915",
+    "environment/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "environment/collect.sh": "c774e5dd4b9ce229f8aa5ae383de80c71b740d2c1b6c306be60df50b2692f2c6",
+    "instruction.md": "a231009553f40bb5b617e51a5759698ed9f5a0ac91d795ed125ab5305ba3736e",
+    "preflight-case.json": "ada4c8a33de418cb17c0f4379282bbc1a95acf894fc2310c1ebb449c3f4b5cf2",
+    "task.toml": "acc814eab7b165b7803e7b169f609bbe75782ce009433d0c0edfccc84013c10e",
+    "tests/Dockerfile": "99590f4789d5d97f4bc433e9c171045997d25dce13b4229a1fa0b449292e9a15",
+    "tests/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "tests/config.json": "2e1fe75b1bb375d369c1902f530104c9339263f2fe8fb3552107a40762e94585",
+    "tests/score.py": "af0dccb31fae9878d557e35c186e815a7f9b9d3919ce817a2c5af17e241ca227",
+    "tests/test.sh": "7b117157751464c6dbebe8998a34743ea80def2b956becc61d3190f1e6d3bb85"
+  },
+  "builder_scope_rating": {
+    "difficulty": "medium",
+    "basis": {
+      "authored_patch_files": 1,
+      "authored_patch_directories": 1,
+      "raw_patch_lines_changed": 6,
+      "official_fail_to_pass": 21,
+      "context": "Patch topology and expected behavior counts, not measured agent difficulty."
+    }
+  },
+  "category_ids": [
+    "TEXT",
+    "TEXT.extraction",
+    "TEXT.extraction.pdf_content"
+  ],
+  "category_labels": [
+    "文本、文档与编解码",
+    "内容提取",
+    "PDF 文字、图形与表格提取"
+  ],
+  "catalogue_functional_type": "text_document_codec"
+}

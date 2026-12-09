@@ -1,0 +1,22 @@
+schema_version = "1.4"
+source = "DeNovoSWE/wwrechard_pydlm_pr82"
+artifacts = [{source = "/workspace/pydlm", exclude = [".git", "__pycache__", "*.pyc", ".pytest_cache", ".venv", "*.egg-info"]}]
+
+[metadata]
+batch = "batch300-static"
+benchmark = "DeNovoSWE"
+
+[agent]
+timeout_sec = 3600
+user = "1000:1000"
+
+[verifier]
+timeout_sec = 2400
+environment_mode = "separate"
+user = "root"
+
+[environment]
+build_timeout_sec = 900
+cpus = 2
+memory_mb = 4096
+workdir = "/workspace/pydlm"

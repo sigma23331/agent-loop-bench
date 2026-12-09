@@ -1,0 +1,101 @@
+{
+  "task_id": "smith-hips__autograd.ac044f0d.lm_rewrite__itqin8qh",
+  "instance_id": "HIPS__autograd.ac044f0d.lm_rewrite__itqin8qh",
+  "task_path": "smith/smith-hips__autograd.ac044f0d.lm_rewrite__itqin8qh",
+  "benchmark": "SWE-smith",
+  "repository": "hips/autograd",
+  "repository_family": "hips/autograd",
+  "task_form": "existing_repository_repair",
+  "taxonomy": "科学计算与数据分析",
+  "language": "python",
+  "difficulty": "hard",
+  "difficulty_confidence": "medium",
+  "anchor_id": "rubik__radon.54b88e58.func_pm_ctrl_shuffle__ohfeo0v6",
+  "old_anchor_id": "T68",
+  "anchor_basis": "同为既有仓库维护，均需核对现有统计规则须对不同输入形状或聚合范围给出正确数字。候选目标为“修复 eigh 对特征值和特征向量的梯度计算”，训练锚针对Radon 复杂度均值统计。",
+  "source": {
+    "dataset": "SWE-bench/SWE-smith",
+    "revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+    "file": "data/train-00005-of-00011.parquet",
+    "file_sha256": "e9e3025562ae112f6fb80d53c83971e8d418b271641481ca8715881c9cb274f1",
+    "row_group": 0,
+    "row_in_group": 57,
+    "row_in_file": 57,
+    "row_sha256": "08fae8382b7b7dedcae47be3d7e1975487121acd7ac5579539018aa080448bfa",
+    "harness": "SWE-bench/SWE-smith@9b74ac08118a85c39c356802f7961893af73e07f",
+    "mirror": "https://github.com/swesmith/HIPS__autograd.ac044f0d",
+    "branch": "HIPS__autograd.ac044f0d.lm_rewrite__itqin8qh",
+    "start_commit": "42a78ba88fade76bd1e24e6db02f828a34796481",
+    "git_static_audit": {
+      "hidden_test_paths": [
+        "tests/test_linalg.py"
+      ],
+      "inspected_diff_sha256": "04473904900ac73fb85c3ea3f260b2b4157d12ca605638f6ea0e4d9fc11eb4c1",
+      "official_test_files_in_verifier": 22,
+      "production_paths": [
+        "autograd/numpy/linalg.py"
+      ],
+      "raw_patch_direction": "mutation",
+      "starting_tree": "f88b59fec309490efe85778d5bca6fe4e8fd1fdd",
+      "status": "verified_static_tree",
+      "upstream_clean_commit": "0de69d9506492466940493edaaf99c84aace92ff",
+      "verifier_commit": "9a2a47518ffb45cb8996c8f047fc72cab5222489"
+    }
+  },
+  "scoring": {
+    "policy": "official expected F2P/P2P node IDs; exact PASSED; separate Harbor sandbox",
+    "status": "static_only",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "FAIL_TO_PASS": 6,
+    "PASS_TO_PASS": 579
+  },
+  "difficulty_basis": "需维护矩阵方向、批广播与特征分解的反向传播约束",
+  "image": {
+    "reference": "jyangballin/swesmith.x86_64.hips_1776_autograd.ac044f0d@sha256:de0dcf1bb69d2a85ada0a7abdf3ec224681b333f01c1beb0f692b31fe7f30e20",
+    "platform": "linux/amd64",
+    "tag_digest": "sha256:de0dcf1bb69d2a85ada0a7abdf3ec224681b333f01c1beb0f692b31fe7f30e20",
+    "manifest_digest": "sha256:de0dcf1bb69d2a85ada0a7abdf3ec224681b333f01c1beb0f692b31fe7f30e20"
+  },
+  "goal": "修复 eigh 对特征值和特征向量的梯度计算",
+  "domain_detail": "automatic differentiation",
+  "fingerprints": {
+    "raw_reference_patch_sha256": "ac31651f8161f49d69e650f275cb8425550cf9d94356c485d4ac768b294fd7c4",
+    "official_test_ids_sha256": "808d738519fd051e395e648e0e506e553e97ee4636c184679954445cd7c2c60c"
+  },
+  "execution_status": "not_run",
+  "files_sha256": {
+    "environment/Dockerfile": "33952a03fffee47e139553bd09aefe0400444b8f15e7a903fb8aa448f4be37ae",
+    "environment/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "environment/collect.sh": "3066a7cbcd2854c1fdd81f9f4afc191f17a5eb8142846415f963716b4761cbe9",
+    "instruction.md": "a2683f93621548606fe71cfdac2a954dde22def99efa965b25c9c105d7781b5c",
+    "preflight-case.json": "baeac2079f12b4843369e9ec2da5397d99919d424a4c9bfbdaa76f4452a3ebf9",
+    "task.toml": "4cb4b1319fd29bc51175a397fc9011f6de977ae52f81f52b48d72b5911ea4be6",
+    "tests/Dockerfile": "cda4f280ae390e16fbf2c5b9905aec1f5c79809ad00bd73643e6d9a7d3cdcf38",
+    "tests/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "tests/config.json": "c594daed8a125396a1ed57aa36e5a91ebdcb7b7d6b7de8c2cd247b63680fdc1a",
+    "tests/score.py": "af0dccb31fae9878d557e35c186e815a7f9b9d3919ce817a2c5af17e241ca227",
+    "tests/test.sh": "7b117157751464c6dbebe8998a34743ea80def2b956becc61d3190f1e6d3bb85"
+  },
+  "builder_scope_rating": {
+    "difficulty": "medium",
+    "basis": {
+      "authored_patch_files": 1,
+      "authored_patch_directories": 1,
+      "raw_patch_lines_changed": 55,
+      "official_fail_to_pass": 6,
+      "context": "Patch topology and expected behavior counts, not measured agent difficulty."
+    }
+  },
+  "category_ids": [
+    "SCI",
+    "SCI.expressions",
+    "SCI.expressions.array_computation"
+  ],
+  "category_labels": [
+    "科学计算、数据分析与处理",
+    "数值表达式与计算",
+    "数值运算、数组与微分"
+  ],
+  "catalogue_functional_type": "scientific_data_analysis"
+}

@@ -1,0 +1,102 @@
+{
+  "task_id": "smith-gruns__icecream.f76fef56.func_pm_remove_assign__0qxyj4dh",
+  "instance_id": "gruns__icecream.f76fef56.func_pm_remove_assign__0qxyj4dh",
+  "task_path": "smith/smith-gruns__icecream.f76fef56.func_pm_remove_assign__0qxyj4dh",
+  "benchmark": "SWE-smith",
+  "repository": "gruns/icecream",
+  "repository_family": "gruns/icecream",
+  "task_form": "existing_repository_repair",
+  "taxonomy": "开发工具与编程语言",
+  "language": "python",
+  "difficulty": "medium",
+  "difficulty_confidence": "medium",
+  "anchor_id": "facebookresearch__hydra.0f03eb60.func_pm_remove_cond__u5bb7kvg",
+  "old_anchor_id": "T38",
+  "anchor_basis": "同为既有仓库维护，均需核对配置选项解析后应作用于既有执行路径。候选目标为“让 configureOutput 应用传入的调试输出配置”，训练锚针对Hydra 字符串或列表日志配置。",
+  "source": {
+    "dataset": "SWE-bench/SWE-smith",
+    "revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+    "file": "data/train-00007-of-00011.parquet",
+    "file_sha256": "27aa219993d814884296b4798a19bbf8ddbf636e3c0b47578cbaa1fb780a74c2",
+    "row_group": 6,
+    "row_in_group": 579,
+    "row_in_file": 6579,
+    "row_sha256": "2077f7d6324e9bf55301438e78653d2966c1f8043931dff27d34679f42082245",
+    "harness": "SWE-bench/SWE-smith@9b74ac08118a85c39c356802f7961893af73e07f",
+    "mirror": "https://github.com/swesmith/gruns__icecream.f76fef56",
+    "branch": "gruns__icecream.f76fef56.func_pm_remove_assign__0qxyj4dh",
+    "start_commit": "dc6e154ddfebb0449dac207f39b625b62d553ffc",
+    "git_static_audit": {
+      "hidden_test_paths": [
+        "tests/test_icecream.py",
+        "tests/test_install.py"
+      ],
+      "inspected_diff_sha256": "9218fbbca9555a8cfa0aa817c04fa54498d4ae323f01d4724dbd68618b60298b",
+      "official_test_files_in_verifier": 2,
+      "production_paths": [
+        "icecream/icecream.py"
+      ],
+      "raw_patch_direction": "mutation",
+      "starting_tree": "0a8a68b700f8fe6bfc77b0da868fe14abdb0c079",
+      "status": "verified_static_tree",
+      "upstream_clean_commit": "9f9af7188fdb8154485a7b60b1276db25683b28e",
+      "verifier_commit": "749d17a9a59351623f8ffb0c337b28bb77763c87"
+    }
+  },
+  "scoring": {
+    "policy": "official expected F2P/P2P node IDs; exact PASSED; separate Harbor sandbox",
+    "status": "static_only",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "FAIL_TO_PASS": 31,
+    "PASS_TO_PASS": 6
+  },
+  "difficulty_basis": "要核对输出格式和自定义函数传播，准备多项参数组合",
+  "image": {
+    "reference": "jyangballin/swesmith.x86_64.gruns_1776_icecream.f76fef56@sha256:3cf1121749e2b8a84b1ebe4a55c8797c002a86d27b92790e0c80cecf85d04f6c",
+    "platform": "linux/amd64",
+    "tag_digest": "sha256:3cf1121749e2b8a84b1ebe4a55c8797c002a86d27b92790e0c80cecf85d04f6c",
+    "manifest_digest": "sha256:3cf1121749e2b8a84b1ebe4a55c8797c002a86d27b92790e0c80cecf85d04f6c"
+  },
+  "goal": "让 configureOutput 应用传入的调试输出配置",
+  "domain_detail": "debug output formatting",
+  "fingerprints": {
+    "raw_reference_patch_sha256": "39ac435d36ee0cbef503bf693e568146084ea458aec236a2b37353a90686a701",
+    "official_test_ids_sha256": "fba629dd1cd3090af19ae8b95c61f73695c0eb2e476c582f4621067ec80da785"
+  },
+  "execution_status": "not_run",
+  "files_sha256": {
+    "environment/Dockerfile": "8fdcc14e6db5e4ae07181ff49901f0fadca7832cdca4effc2c6756d504d5fddf",
+    "environment/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "environment/collect.sh": "a34dfa9bbad8a41d0a6169293a6fead8eb63260f1622715a4edcb5e09748f5fb",
+    "instruction.md": "9859f79dfc2f9a91f6b4bcbaa08b8f4d37fa1acee2e1ae257ab6e572f6196625",
+    "preflight-case.json": "dcc45f9b69e3119514121a625b1d28182f88e76ba24d6afcf51ebf016679425c",
+    "task.toml": "c37835afac70ed6ce88ecbc13207be9fb151dca5bc83ee972bd1af77562c0997",
+    "tests/Dockerfile": "e54c7dcb18dbd83dbb383fb5061fbebaf0d3aff6ab708c63ee63476f7407c479",
+    "tests/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "tests/config.json": "adb87aba4ad3fe89543327e43d41378ee22cc7288c0e5886437dfc4e16e79d9d",
+    "tests/score.py": "af0dccb31fae9878d557e35c186e815a7f9b9d3919ce817a2c5af17e241ca227",
+    "tests/test.sh": "7b117157751464c6dbebe8998a34743ea80def2b956becc61d3190f1e6d3bb85"
+  },
+  "builder_scope_rating": {
+    "difficulty": "medium",
+    "basis": {
+      "authored_patch_files": 1,
+      "authored_patch_directories": 1,
+      "raw_patch_lines_changed": 7,
+      "official_fail_to_pass": 31,
+      "context": "Patch topology and expected behavior counts, not measured agent difficulty."
+    }
+  },
+  "category_ids": [
+    "DEV",
+    "DEV.language",
+    "DEV.language.runtime_inspection"
+  ],
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "语言与代码分析",
+    "运行时检查与调试"
+  ],
+  "catalogue_functional_type": "developer_tools_languages"
+}

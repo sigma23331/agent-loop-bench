@@ -1,0 +1,101 @@
+{
+  "task_id": "smith-scrapy__scrapy.35212ec5.func_pm_ctrl_invert_if__g163t06r",
+  "instance_id": "scrapy__scrapy.35212ec5.func_pm_ctrl_invert_if__g163t06r",
+  "task_path": "smith/smith-scrapy__scrapy.35212ec5.func_pm_ctrl_invert_if__g163t06r",
+  "benchmark": "SWE-smith",
+  "repository": "scrapy/scrapy",
+  "repository_family": "scrapy/scrapy",
+  "task_form": "existing_repository_repair",
+  "taxonomy": "应用规则与网络接口",
+  "language": "python",
+  "difficulty": "medium",
+  "difficulty_confidence": "medium",
+  "anchor_id": "pylint-dev__astroid.b114f6b5.func_pm_remove_loop__56lapppy",
+  "old_anchor_id": "T05",
+  "anchor_basis": "同为既有仓库维护，均需核对既有调度层把控制流和参数传给注册处理器。候选目标为“按配置正确安装 Twisted reactor，并保留默认路径”，训练锚针对Astroid 失败导入 hook 分派。",
+  "source": {
+    "dataset": "SWE-bench/SWE-smith",
+    "revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+    "file": "data/train-00007-of-00011.parquet",
+    "file_sha256": "27aa219993d814884296b4798a19bbf8ddbf636e3c0b47578cbaa1fb780a74c2",
+    "row_group": 1,
+    "row_in_group": 668,
+    "row_in_file": 1668,
+    "row_sha256": "4fef9d988bf068510c0acf7f1d5ec77d67824fb4470b1b513bc603ed4e366bd1",
+    "harness": "SWE-bench/SWE-smith@9b74ac08118a85c39c356802f7961893af73e07f",
+    "mirror": "https://github.com/swesmith/scrapy__scrapy.35212ec5",
+    "branch": "scrapy__scrapy.35212ec5.func_pm_ctrl_invert_if__g163t06r",
+    "start_commit": "d28fd134f7a79fd2029ee90de65297d772c40c96",
+    "git_static_audit": {
+      "hidden_test_paths": [
+        "tests/test_crawler.py"
+      ],
+      "inspected_diff_sha256": "b647ccce2446df81384c06d6804098c68fb8df1b0c9d82b7c09e9eedc653122c",
+      "official_test_files_in_verifier": 1,
+      "production_paths": [
+        "scrapy/crawler.py"
+      ],
+      "raw_patch_direction": "mutation",
+      "starting_tree": "cb6f92375b62e504b3dd52848855c782ac7c9c04",
+      "status": "verified_static_tree",
+      "upstream_clean_commit": "e6b7862478a4658dca1fabd50971d03395c42d4e",
+      "verifier_commit": "06428581ff4de128669b70764a264aea018826ee"
+    }
+  },
+  "scoring": {
+    "policy": "official expected F2P/P2P node IDs; exact PASSED; separate Harbor sandbox",
+    "status": "static_only",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "FAIL_TO_PASS": 16,
+    "PASS_TO_PASS": 42
+  },
+  "difficulty_basis": "配置已有复现，影响启动和原有异步设置组合",
+  "image": {
+    "reference": "jyangballin/swesmith.x86_64.scrapy_1776_scrapy.35212ec5@sha256:22ba568522f80d23e883519c4da06f476a1c6ce15d392fa1d67f874a8e012b60",
+    "platform": "linux/amd64",
+    "tag_digest": "sha256:22ba568522f80d23e883519c4da06f476a1c6ce15d392fa1d67f874a8e012b60",
+    "manifest_digest": "sha256:22ba568522f80d23e883519c4da06f476a1c6ce15d392fa1d67f874a8e012b60"
+  },
+  "goal": "按配置正确安装 Twisted reactor，并保留默认路径",
+  "domain_detail": "crawler data and lifecycle handling",
+  "fingerprints": {
+    "raw_reference_patch_sha256": "b78120a5a2a2ea8734399fa5317872e9e1c6e3d498e6feff0e25c8266d6b29ca",
+    "official_test_ids_sha256": "902736f4233f9e388b54dfcf38450384165fd7e42c0141d73c671bdb103bec07"
+  },
+  "execution_status": "not_run",
+  "files_sha256": {
+    "environment/Dockerfile": "f4987505ece8a17f54edd9f183dd0ab7c264b188218900bd910fec56a9993142",
+    "environment/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "environment/collect.sh": "2ce3154b1e42e1440eaa6e7a7144c85481566a710ab1937ac9bdafd9fa163bbf",
+    "instruction.md": "899541e408c065cc30a7bb94e2e6220426a10df6670eb2708c902cbd803c127d",
+    "preflight-case.json": "4a378de486b798269ba696d180febef06a28642860112437179a68e986ff7895",
+    "task.toml": "d16e73b3ea5b05a8db8b0d7c4e6cd738a1222865d4e45e2bee94664d44276741",
+    "tests/Dockerfile": "b7d7366a582b69d5173cd21cb6c6cc05aa327a8d9d957c91b261bc9df47da8a5",
+    "tests/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "tests/config.json": "10b92c5a5430872588389e845489b5e96e9a5a0229351b9edc75ea1cf8be988e",
+    "tests/score.py": "af0dccb31fae9878d557e35c186e815a7f9b9d3919ce817a2c5af17e241ca227",
+    "tests/test.sh": "7b117157751464c6dbebe8998a34743ea80def2b956becc61d3190f1e6d3bb85"
+  },
+  "builder_scope_rating": {
+    "difficulty": "medium",
+    "basis": {
+      "authored_patch_files": 1,
+      "authored_patch_directories": 1,
+      "raw_patch_lines_changed": 5,
+      "official_fail_to_pass": 16,
+      "context": "Patch topology and expected behavior counts, not measured agent difficulty."
+    }
+  },
+  "category_ids": [
+    "NET",
+    "NET.framework",
+    "NET.framework.compat"
+  ],
+  "category_labels": [
+    "网络协议、Web框架与接口",
+    "Web框架与接口",
+    "Web 框架兼容层"
+  ],
+  "catalogue_functional_type": "application_network"
+}

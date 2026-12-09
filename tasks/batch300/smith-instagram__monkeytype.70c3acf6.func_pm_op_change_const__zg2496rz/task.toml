@@ -1,0 +1,31 @@
+schema_version = "1.4"
+artifacts = ["/logs/artifacts/smith.patch"]
+
+[metadata]
+benchmark = "SWE-smith"
+instance_id = "Instagram__MonkeyType.70c3acf6.func_pm_op_change_const__zg2496rz"
+repository = "instagram/monkeytype"
+source_revision = "ea6d7173829c7ec8fa16c22055699ff2e9188091"
+source_start_commit = "80697590c8e4e816cdd6830ab0fa56d7331b213a"
+difficulty = "easy"
+difficulty_confidence = "medium"
+
+[agent]
+user = "smith"
+timeout_sec = 1800.0
+
+[verifier]
+user = "root"
+timeout_sec = 1200.0
+environment_mode = "separate"
+
+[[verifier.collect]]
+command = "/opt/smith/collect.sh"
+user = "smith"
+
+[environment]
+build_timeout_sec = 900.0
+cpus = 2
+memory_mb = 4096
+storage_mb = 8192
+allow_internet = false

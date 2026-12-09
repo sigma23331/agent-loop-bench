@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/binary",
+  "parent_commit": "df2a9be018c112c33a3ffbde88498b7aa836915b",
+  "distributions": [
+    "binary"
+  ],
+  "imports": [
+    "binary"
+  ]
+}

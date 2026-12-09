@@ -1,0 +1,50 @@
+{
+  "difficulty": "hard",
+  "anchor_id": "humio_python-humio_pr29",
+  "goal": "实现 Treasure Data 的 Python 查询和表操作客户端",
+  "difficulty_basis": "网络客户端、作业状态、结果流和数据库/表 API 互相依赖",
+  "anchor_basis": "锚也是查询平台 SDK，本题加入持久表和作业生命周期",
+  "category_ids": [
+    "DATA",
+    "DATA.database",
+    "DATA.database.sql_client"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-treasure-data_td-client-python_pr145",
+  "instance_id": "treasure-data_td-client-python_pr145",
+  "task_path": "denovo/denovo-treasure-data_td-client-python_pr145",
+  "benchmark": "DeNovoSWE",
+  "repository": "treasure-data/td-client-python",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 105,
+  "source_byte_offset": 27081827,
+  "source_byte_length": 322040,
+  "source_row_sha256": "abe5d77297312a9c3c4abbc81de5695071e077c933fb910d9ea3dfa18817cc6f",
+  "document_sha256": "7ba7ff03cb317df5f5e516609bd5c266f2f028264ac28e2b907f391254a74508",
+  "test_patch_sha256": "539665511ab557c24825c7e9a657cca659491f77af1c934412be32d7c38b9e87",
+  "upstream_image": "aweaiteam/denovoswe:treasure-data_td-client-python_pr145",
+  "base_image": "aweaiteam/denovoswe@sha256:83d6ef820512776b2b515285d01f9ec7c082aa94fa93292cf170b9e9120c7e38",
+  "parent_commit": "7f7a1189b4b68c240d54bec8a705401ea753d9a1",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 289,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 149588,
+    "offset": 1862386874,
+    "sha256": "bdc70c7ea1e40abfcabc873d1cdbe574966d95caf0093af556b5413938be59e0"
+  },
+  "original_license_spdx": "Apache-2.0",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "数据库与存储",
+    "数据库",
+    "SQL访问工具"
+  ],
+  "catalogue_functional_type": "data_access_storage"
+}

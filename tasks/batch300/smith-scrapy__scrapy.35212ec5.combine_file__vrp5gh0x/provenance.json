@@ -1,0 +1,101 @@
+{
+  "task_id": "smith-scrapy__scrapy.35212ec5.combine_file__vrp5gh0x",
+  "instance_id": "scrapy__scrapy.35212ec5.combine_file__vrp5gh0x",
+  "task_path": "smith/smith-scrapy__scrapy.35212ec5.combine_file__vrp5gh0x",
+  "benchmark": "SWE-smith",
+  "repository": "scrapy/scrapy",
+  "repository_family": "scrapy/scrapy",
+  "task_form": "existing_repository_repair",
+  "taxonomy": "应用规则与网络接口",
+  "language": "python",
+  "difficulty": "medium",
+  "difficulty_confidence": "medium",
+  "anchor_id": "pallets__click.fde47b4b.func_pm_ctrl_invert_if__zv0n3x8u",
+  "old_anchor_id": "T05",
+  "anchor_basis": "同为既有仓库维护，均需核对CLI 命令分派、参数或帮助的公开行为。候选目标为“恢复 startproject 对目标目录和模板的处理”，训练锚针对Click 链式命令组帮助。",
+  "source": {
+    "dataset": "SWE-bench/SWE-smith",
+    "revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+    "file": "data/train-00007-of-00011.parquet",
+    "file_sha256": "27aa219993d814884296b4798a19bbf8ddbf636e3c0b47578cbaa1fb780a74c2",
+    "row_group": 1,
+    "row_in_group": 589,
+    "row_in_file": 1589,
+    "row_sha256": "a86bd5f9b3602f5ef52369cba11be1de8b708613b98a5be07fc129426fbdee2d",
+    "harness": "SWE-bench/SWE-smith@9b74ac08118a85c39c356802f7961893af73e07f",
+    "mirror": "https://github.com/swesmith/scrapy__scrapy.35212ec5",
+    "branch": "scrapy__scrapy.35212ec5.combine_file__vrp5gh0x",
+    "start_commit": "0840b6512e27644979b2462e4715516021e2492c",
+    "git_static_audit": {
+      "hidden_test_paths": [
+        "tests/test_commands.py"
+      ],
+      "inspected_diff_sha256": "589252afa95c25cb2125f869021b04ed3d59d49fd2df73479c09379351526d44",
+      "official_test_files_in_verifier": 1,
+      "production_paths": [
+        "scrapy/commands/startproject.py"
+      ],
+      "raw_patch_direction": "mutation",
+      "starting_tree": "f187f88ee65486e67f18f355bd522b2e196b5fbe",
+      "status": "verified_static_tree",
+      "upstream_clean_commit": "e6b7862478a4658dca1fabd50971d03395c42d4e",
+      "verifier_commit": "1fb8835629a8ef7a9c0871768040a0a762508536"
+    }
+  },
+  "scoring": {
+    "policy": "official expected F2P/P2P node IDs; exact PASSED; separate Harbor sandbox",
+    "status": "static_only",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "FAIL_TO_PASS": 52,
+    "PASS_TO_PASS": 11
+  },
+  "difficulty_basis": "需保留新建和已有目录以及权限失败反馈",
+  "image": {
+    "reference": "jyangballin/swesmith.x86_64.scrapy_1776_scrapy.35212ec5@sha256:22ba568522f80d23e883519c4da06f476a1c6ce15d392fa1d67f874a8e012b60",
+    "platform": "linux/amd64",
+    "tag_digest": "sha256:22ba568522f80d23e883519c4da06f476a1c6ce15d392fa1d67f874a8e012b60",
+    "manifest_digest": "sha256:22ba568522f80d23e883519c4da06f476a1c6ce15d392fa1d67f874a8e012b60"
+  },
+  "goal": "恢复 startproject 对目标目录和模板的处理",
+  "domain_detail": "crawler data and lifecycle handling",
+  "fingerprints": {
+    "raw_reference_patch_sha256": "579c2a17154071ba836024ef01b9ebf4466aefdee664ab94b8a4643741cfa723",
+    "official_test_ids_sha256": "1f3f491bedf2e956ffce64516d8aa36fc1a4561c3a20a458f7f1a2fae7f6e72d"
+  },
+  "execution_status": "not_run",
+  "files_sha256": {
+    "environment/Dockerfile": "924d9a8fdf6f0b8836112c516d03352beb4cd8b4cccb7a9c0f953f4090e1f7bd",
+    "environment/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "environment/collect.sh": "2ce3154b1e42e1440eaa6e7a7144c85481566a710ab1937ac9bdafd9fa163bbf",
+    "instruction.md": "729cc4e057876d1eb1f52a3391b6f70a5d6f611003e1d06cbb48349730547aa3",
+    "preflight-case.json": "0498f14ca9306b0607a0e44e690f0f6485f54ad6125d30bb4e9bbcf449f2bc4b",
+    "task.toml": "51d12a5e70b404e585ec87b077516f293e3a288c63a2c0d994fc24bdefa91c02",
+    "tests/Dockerfile": "5a2b3acee7b76abfc33ffdc366823ba950fa9fb95ee1f58be12e0f3e48be964e",
+    "tests/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "tests/config.json": "0968d665d4b4c220ee9b3abedf914224f6292409e65a6a3eda54e59bae1a934d",
+    "tests/score.py": "af0dccb31fae9878d557e35c186e815a7f9b9d3919ce817a2c5af17e241ca227",
+    "tests/test.sh": "7b117157751464c6dbebe8998a34743ea80def2b956becc61d3190f1e6d3bb85"
+  },
+  "builder_scope_rating": {
+    "difficulty": "medium",
+    "basis": {
+      "authored_patch_files": 1,
+      "authored_patch_directories": 1,
+      "raw_patch_lines_changed": 58,
+      "official_fail_to_pass": 52,
+      "context": "Patch topology and expected behavior counts, not measured agent difficulty."
+    }
+  },
+  "category_ids": [
+    "DEV",
+    "DEV.packaging",
+    "DEV.packaging.cli_framework"
+  ],
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "构建与包管理",
+    "命令行框架与参数"
+  ],
+  "catalogue_functional_type": "developer_tools_languages"
+}

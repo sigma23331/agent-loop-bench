@@ -1,0 +1,50 @@
+{
+  "difficulty": "easy",
+  "anchor_id": "slightlynybbled_engineering_notation_pr26",
+  "goal": "实现 IEC 和 SI 字节大小单位之间的换算与格式化",
+  "difficulty_basis": "算法范围明确，按基数、前缀和精度规则处理边界",
+  "anchor_basis": "锚也处理数值单位格式，候选涉及 IEC/SI 两套字节前缀",
+  "category_ids": [
+    "TEXT",
+    "TEXT.normalization",
+    "TEXT.normalization.human_format"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-ofek_binary_pr13",
+  "instance_id": "ofek_binary_pr13",
+  "task_path": "denovo/denovo-ofek_binary_pr13",
+  "benchmark": "DeNovoSWE",
+  "repository": "ofek/binary",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 204,
+  "source_byte_offset": 57646966,
+  "source_byte_length": 56014,
+  "source_row_sha256": "7ca1740902c273cfa20fdb1f6eb0a7013cd81e161f7b9639c059e744d5d3564b",
+  "document_sha256": "23d7e909647ed4c0bebba28c5805d1887780c58502c1f837ff168c236cbef821",
+  "test_patch_sha256": "7fd7ac96943bf8bd13223cf1489302c49e128ddf18a630a32c48cee9a435dccd",
+  "upstream_image": "aweaiteam/denovoswe:ofek_binary_pr13",
+  "base_image": "aweaiteam/denovoswe@sha256:f5df68d6fa9d7c5a42995f073945027394fe9b1cce5f11f73fc7938021eda54d",
+  "parent_commit": "df2a9be018c112c33a3ffbde88498b7aa836915b",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 87,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 63569,
+    "offset": 37558775,
+    "sha256": "d7d7fdedb2b1d4877876fb38957b435ef9c5bd725eaef90187d914f7e6dcb9b2"
+  },
+  "original_license_spdx": "Apache-2.0",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "文本、文档与编解码",
+    "文本规范化",
+    "可读文本格式化"
+  ],
+  "catalogue_functional_type": "text_document_codec"
+}

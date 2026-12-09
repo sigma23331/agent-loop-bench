@@ -1,0 +1,121 @@
+{
+  "task_id": "smith-hips__autograd.ac044f0d.lm_rewrite__zmt92fhi",
+  "instance_id": "HIPS__autograd.ac044f0d.lm_rewrite__zmt92fhi",
+  "task_path": "smith/smith-hips__autograd.ac044f0d.lm_rewrite__zmt92fhi",
+  "benchmark": "SWE-smith",
+  "repository": "hips/autograd",
+  "repository_family": "hips/autograd",
+  "task_form": "existing_repository_repair",
+  "taxonomy": "科学计算与数据分析",
+  "language": "python",
+  "difficulty": "medium",
+  "difficulty_confidence": "medium",
+  "anchor_id": "life4__textdistance.c3aca916.func_pm_ctrl_shuffle__1vccrmac",
+  "old_anchor_id": "T68",
+  "anchor_basis": "同为既有仓库维护，均需核对数值或序列算法对空输入及退化情况的处理。候选目标为“修复 defvjp 为操作注册反向导数时的 TypeError”，训练锚针对LCSSeq 的空序列递归。",
+  "source": {
+    "dataset": "SWE-bench/SWE-smith",
+    "revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+    "file": "data/train-00005-of-00011.parquet",
+    "file_sha256": "e9e3025562ae112f6fb80d53c83971e8d418b271641481ca8715881c9cb274f1",
+    "row_group": 0,
+    "row_in_group": 91,
+    "row_in_file": 91,
+    "row_sha256": "36c172feb23df2c4d0ee0ce370c2973b2e1d9682ed406fa2ead2236a28390d81",
+    "harness": "SWE-bench/SWE-smith@9b74ac08118a85c39c356802f7961893af73e07f",
+    "mirror": "https://github.com/swesmith/HIPS__autograd.ac044f0d",
+    "branch": "HIPS__autograd.ac044f0d.lm_rewrite__zmt92fhi",
+    "start_commit": "26e4d276713632aeacec2e01859753afcb689cd1",
+    "git_static_audit": {
+      "hidden_test_paths": [
+        "tests/test_binary_ops.py",
+        "tests/test_complex.py",
+        "tests/test_core.py",
+        "tests/test_dict.py",
+        "tests/test_direct.py",
+        "tests/test_fft.py",
+        "tests/test_graphs.py",
+        "tests/test_jacobian.py",
+        "tests/test_linalg.py",
+        "tests/test_list.py",
+        "tests/test_logic.py",
+        "tests/test_misc.py",
+        "tests/test_numpy.py",
+        "tests/test_scalar_ops.py",
+        "tests/test_scipy.py",
+        "tests/test_systematic.py",
+        "tests/test_tests.py",
+        "tests/test_truediv.py",
+        "tests/test_tuple.py",
+        "tests/test_vspaces.py",
+        "tests/test_wrappers.py"
+      ],
+      "inspected_diff_sha256": "92901dfbdea95febc30d015ee28870278ab43e7aaafb30b5ee31a765d99c4745",
+      "official_test_files_in_verifier": 22,
+      "production_paths": [
+        "autograd/core.py"
+      ],
+      "raw_patch_direction": "mutation",
+      "starting_tree": "46b94906734f5a46a53ec26568b8b34809b6d9fb",
+      "status": "verified_static_tree",
+      "upstream_clean_commit": "0de69d9506492466940493edaaf99c84aace92ff",
+      "verifier_commit": "8a633f4cc8930a397b7e98b2ac24d4d49847b8aa"
+    }
+  },
+  "scoring": {
+    "policy": "official expected F2P/P2P node IDs; exact PASSED; separate Harbor sandbox",
+    "status": "static_only",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "FAIL_TO_PASS": 557,
+    "PASS_TO_PASS": 28
+  },
+  "difficulty_basis": "基础分派影响多个数学操作，需对照原始函数、导数与参数契约",
+  "image": {
+    "reference": "jyangballin/swesmith.x86_64.hips_1776_autograd.ac044f0d@sha256:de0dcf1bb69d2a85ada0a7abdf3ec224681b333f01c1beb0f692b31fe7f30e20",
+    "platform": "linux/amd64",
+    "tag_digest": "sha256:de0dcf1bb69d2a85ada0a7abdf3ec224681b333f01c1beb0f692b31fe7f30e20",
+    "manifest_digest": "sha256:de0dcf1bb69d2a85ada0a7abdf3ec224681b333f01c1beb0f692b31fe7f30e20"
+  },
+  "goal": "修复 defvjp 为操作注册反向导数时的 TypeError",
+  "domain_detail": "automatic differentiation",
+  "fingerprints": {
+    "raw_reference_patch_sha256": "4e116440449996bc4345bb35709a54d24e4461ce052a780fc8daada4f554cb75",
+    "official_test_ids_sha256": "82ed0150d2ff2dec34130b58b04bd66c7b6e1fd05b327708db294a95b79c7212"
+  },
+  "execution_status": "not_run",
+  "files_sha256": {
+    "environment/Dockerfile": "e7b43dace4b4e2b7134b9c1ecce1110cbb4ef6a5c8d24a2583957863dcb127bf",
+    "environment/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "environment/collect.sh": "3066a7cbcd2854c1fdd81f9f4afc191f17a5eb8142846415f963716b4761cbe9",
+    "instruction.md": "05e88d8af7857091b78b941c17f47d122460f755293ec428a496fc46bd39c272",
+    "preflight-case.json": "3b52f13b4a355138814f36353d5c858b110dbe49fbab5228dde2685e80727769",
+    "task.toml": "cd87fb2321543fa1b8522c2196e7443f0fe2cceb1c68b0cb6c266ee00e70f95b",
+    "tests/Dockerfile": "2da0d15f02fbd634393646e53e7ce0ba99359688e9a25912e428187143b411e9",
+    "tests/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "tests/config.json": "c1dbb86af522b25f818dc123c476835c2ef68eff7cb9ee3b99c8d55dbd519017",
+    "tests/score.py": "af0dccb31fae9878d557e35c186e815a7f9b9d3919ce817a2c5af17e241ca227",
+    "tests/test.sh": "7b117157751464c6dbebe8998a34743ea80def2b956becc61d3190f1e6d3bb85"
+  },
+  "builder_scope_rating": {
+    "difficulty": "medium",
+    "basis": {
+      "authored_patch_files": 1,
+      "authored_patch_directories": 1,
+      "raw_patch_lines_changed": 30,
+      "official_fail_to_pass": 557,
+      "context": "Patch topology and expected behavior counts, not measured agent difficulty."
+    }
+  },
+  "category_ids": [
+    "SCI",
+    "SCI.expressions",
+    "SCI.expressions.array_computation"
+  ],
+  "category_labels": [
+    "科学计算、数据分析与处理",
+    "数值表达式与计算",
+    "数值运算、数组与微分"
+  ],
+  "catalogue_functional_type": "scientific_data_analysis"
+}

@@ -1,0 +1,50 @@
+{
+  "difficulty": "hard",
+  "anchor_id": "carbonplan_xarray-schema_pr38",
+  "goal": "实现从 HTTP 数据服务读取并表示 HDF5 文件内容的库",
+  "difficulty_basis": "数据路径、元数据、多维切片、编码和服务层错误相互影响",
+  "anchor_basis": "锚也面向多维科学数据结构，候选将 HDF5 查询和多格式响应连成服务接口",
+  "category_ids": [
+    "DATA",
+    "DATA.storage",
+    "DATA.storage.data_interchange"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-silx-kit_h5grove_pr105",
+  "instance_id": "silx-kit_h5grove_pr105",
+  "task_path": "denovo/denovo-silx-kit_h5grove_pr105",
+  "benchmark": "DeNovoSWE",
+  "repository": "silx-kit/h5grove",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 349,
+  "source_byte_offset": 187288133,
+  "source_byte_length": 173869,
+  "source_row_sha256": "a960ab284852be6ac9f02b3ddd535dd82868422009669058137feeaeaa98253d",
+  "document_sha256": "16811296471819899260b0dc3262a0bddef0ee4bfb1e1d2cf30cbe585680303f",
+  "test_patch_sha256": "0cfea00ee0850fd06fa1c1f9b1bdcc9cb5731c7de58c68b0844f702047d7201b",
+  "upstream_image": "aweaiteam/denovoswe:silx-kit_h5grove_pr105",
+  "base_image": "aweaiteam/denovoswe@sha256:60f3111216d28c944e2d606912085887c5a9811c0560068f7d1630ce92b5e3e3",
+  "parent_commit": "935f8300820fa41ebcac6f07ffd3411ea6ebdbfc",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 286,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 67896,
+    "offset": 254013480,
+    "sha256": "35d6fba85d0f7021fae28837a48af79c8ee2e2596717793a6bb13009d2bd1f03"
+  },
+  "original_license_spdx": "MIT",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "数据库与存储",
+    "存储组件",
+    "数据记录与交换格式"
+  ],
+  "catalogue_functional_type": "data_access_storage"
+}

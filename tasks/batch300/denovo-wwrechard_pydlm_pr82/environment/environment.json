@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/pydlm",
+  "parent_commit": "d95da7c114851338a3bdf8a4eecc7af07ab0588b",
+  "distributions": [
+    "pydlm"
+  ],
+  "imports": [
+    "pydlm"
+  ]
+}

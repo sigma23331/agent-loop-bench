@@ -1,0 +1,50 @@
+{
+  "difficulty": "medium",
+  "anchor_id": "malte-soe_dataclass-cli_pr-1",
+  "goal": "实现 msgspec 数据结构到 Click 参数的集成",
+  "difficulty_basis": "结构类型与 CLI 选择、默认值和运行时转换联动",
+  "anchor_basis": "锚用 dataclass 构造 CLI，候选支持 msgspec/Click",
+  "category_ids": [
+    "DEV",
+    "DEV.packaging",
+    "DEV.packaging.cli_framework"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-ofek_msgspec-click_pr3",
+  "instance_id": "ofek_msgspec-click_pr3",
+  "task_path": "denovo/denovo-ofek_msgspec-click_pr3",
+  "benchmark": "DeNovoSWE",
+  "repository": "ofek/msgspec-click",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 81,
+  "source_byte_offset": 23071777,
+  "source_byte_length": 80763,
+  "source_row_sha256": "e11976a3c585de19d39c94f13df15d3054228909dbea6a2cbff69b4c5fe41040",
+  "document_sha256": "d97a6c70375ca7c13b32df59c284b926b7cabc8aa78428c2d96fb67911282b57",
+  "test_patch_sha256": "e3a931f1f236049cfcde01d7d02554c14e13a3c3619773225813f1aa12415004",
+  "upstream_image": "aweaiteam/denovoswe:ofek_msgspec-click_pr3",
+  "base_image": "aweaiteam/denovoswe@sha256:654a13145e6dd0fa31e9fb61b42fa1aa5cdb41cb40a2cce68923547c6b217518",
+  "parent_commit": "8ce0835ab16dc388698ba4a68cbde066f867214b",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 39,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 49292,
+    "offset": 3641546473,
+    "sha256": "79b7fe4ef730f9c550e56bccec044a9bcb31efc29c5999f76033b636d3bef332"
+  },
+  "original_license_spdx": "MIT",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "构建与包管理",
+    "命令行框架与参数"
+  ],
+  "catalogue_functional_type": "developer_tools_languages"
+}

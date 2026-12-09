@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/pre-commit-hooks",
+  "parent_commit": "9ba250d7b35601b5ad49f661ce18783127d0b41c",
+  "distributions": [
+    "pre_commit_hooks"
+  ],
+  "imports": [
+    "pre_commit_hooks"
+  ]
+}

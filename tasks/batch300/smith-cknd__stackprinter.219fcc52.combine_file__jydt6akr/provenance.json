@@ -1,0 +1,102 @@
+{
+  "task_id": "smith-cknd__stackprinter.219fcc52.combine_file__jydt6akr",
+  "instance_id": "cknd__stackprinter.219fcc52.combine_file__jydt6akr",
+  "task_path": "smith/smith-cknd__stackprinter.219fcc52.combine_file__jydt6akr",
+  "benchmark": "SWE-smith",
+  "repository": "cknd/stackprinter",
+  "repository_family": "cknd/stackprinter",
+  "task_form": "existing_repository_repair",
+  "taxonomy": "开发工具与编程语言",
+  "language": "python",
+  "difficulty": "medium",
+  "difficulty_confidence": "medium",
+  "anchor_id": "pyutils__line_profiler.a646bf0f.func_pm_op_swap__2qoauf50",
+  "old_anchor_id": "T38",
+  "anchor_basis": "同为既有仓库维护，均需核对面向开发者的格式化输出及调用者可见契约。候选目标为“让 trim_source 返回格式化所需的有序源码片段”，训练锚针对line_profiler 文本报告。",
+  "source": {
+    "dataset": "SWE-bench/SWE-smith",
+    "revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+    "file": "data/train-00000-of-00011.parquet",
+    "file_sha256": "c9078e71de617fcb1c6e2719b79f09890e93c3e88a61c5ee9cd7bb79850d714d",
+    "row_group": 2,
+    "row_in_group": 667,
+    "row_in_file": 2667,
+    "row_sha256": "85d2416f3ad66bcd304d505fc6af465237119354e808581832a952a8176d5122",
+    "harness": "SWE-bench/SWE-smith@9b74ac08118a85c39c356802f7961893af73e07f",
+    "mirror": "https://github.com/swesmith/cknd__stackprinter.219fcc52",
+    "branch": "cknd__stackprinter.219fcc52.combine_file__jydt6akr",
+    "start_commit": "f25c7e932fbb06faf808137de3cb4eb9080c4223",
+    "git_static_audit": {
+      "hidden_test_paths": [
+        "tests/test_formatting.py",
+        "tests/test_frame_inspection.py"
+      ],
+      "inspected_diff_sha256": "d252a39cad6fdfa4d8b42e80991e5ca8b707c4a5b0efd0468e489a82c319e753",
+      "official_test_files_in_verifier": 4,
+      "production_paths": [
+        "stackprinter/utils.py"
+      ],
+      "raw_patch_direction": "mutation",
+      "starting_tree": "4b08a55a4a09bb3cefb074e966bcd3a619af1aa8",
+      "status": "verified_static_tree",
+      "upstream_clean_commit": "60ab1766145487cbfb0d7c2fab2f5f1045c8de5b",
+      "verifier_commit": "c28277e4643c3f0d2ff593d66a9175f1a83de9c1"
+    }
+  },
+  "scoring": {
+    "policy": "official expected F2P/P2P node IDs; exact PASSED; separate Harbor sandbox",
+    "status": "static_only",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "FAIL_TO_PASS": 3,
+    "PASS_TO_PASS": 4
+  },
+  "difficulty_basis": "题面点名一个 API，调用方要求保留有序映射并传给异常及帧格式化",
+  "image": {
+    "reference": "jyangballin/swesmith.x86_64.cknd_1776_stackprinter.219fcc52@sha256:d9e850c047b2555c62b1105db939c00d298f90985a1516dd75839fc7d7247de8",
+    "platform": "linux/amd64",
+    "tag_digest": "sha256:d9e850c047b2555c62b1105db939c00d298f90985a1516dd75839fc7d7247de8",
+    "manifest_digest": "sha256:d9e850c047b2555c62b1105db939c00d298f90985a1516dd75839fc7d7247de8"
+  },
+  "goal": "让 trim_source 返回格式化所需的有序源码片段",
+  "domain_detail": "Python traceback rendering",
+  "fingerprints": {
+    "raw_reference_patch_sha256": "7213e4ce77fcde6fa21068ac91462170af4c5bbe4805650da8b158b4120f837c",
+    "official_test_ids_sha256": "ccaa0c88ec280f9df8f29f7b46ddedaf40004f8db1b46dd43eb0a6a807c1e889"
+  },
+  "execution_status": "not_run",
+  "files_sha256": {
+    "environment/Dockerfile": "f2f4176608e181362c895aa1226da76552c77bebbed19361d65549b7a0370520",
+    "environment/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "environment/collect.sh": "12847b0b3b291664832db608d611a4ad2216b1be736ff0195bba009d0809eff5",
+    "instruction.md": "b1c99510fd9bcd6c513f541f823e4e4588518bec77b573a86fdee8678aefa8df",
+    "preflight-case.json": "e78382db1664bd474a087801b9ec7b31511da307cae0085798d0f9ea87fbc9d5",
+    "task.toml": "ce92713921adf66999c63339167f19e7fea0496a0adfcddfbb321a6f76b0360f",
+    "tests/Dockerfile": "b344128296851e28ceab93f58d677dd055e62af853682bea8a58c76324efa972",
+    "tests/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "tests/config.json": "ffe6f5617ee3fa3b318e7c2e5eaa1ae0cfcc6b70ed5e6ae9cb94d4df4be41ae5",
+    "tests/score.py": "af0dccb31fae9878d557e35c186e815a7f9b9d3919ce817a2c5af17e241ca227",
+    "tests/test.sh": "7b117157751464c6dbebe8998a34743ea80def2b956becc61d3190f1e6d3bb85"
+  },
+  "builder_scope_rating": {
+    "difficulty": "hard",
+    "basis": {
+      "authored_patch_files": 1,
+      "authored_patch_directories": 1,
+      "raw_patch_lines_changed": 159,
+      "official_fail_to_pass": 3,
+      "context": "Patch topology and expected behavior counts, not measured agent difficulty."
+    }
+  },
+  "category_ids": [
+    "DEV",
+    "DEV.language",
+    "DEV.language.runtime_inspection"
+  ],
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "语言与代码分析",
+    "运行时检查与调试"
+  ],
+  "catalogue_functional_type": "developer_tools_languages"
+}

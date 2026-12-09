@@ -1,0 +1,101 @@
+{
+  "task_id": "smith-cool-rr__pysnooper.57472b46.combine_file__w5y22mlp",
+  "instance_id": "cool-RR__PySnooper.57472b46.combine_file__w5y22mlp",
+  "task_path": "smith/smith-cool-rr__pysnooper.57472b46.combine_file__w5y22mlp",
+  "benchmark": "SWE-smith",
+  "repository": "cool-rr/pysnooper",
+  "repository_family": "cool-rr/pysnooper",
+  "task_form": "existing_repository_repair",
+  "taxonomy": "开发工具与编程语言",
+  "language": "python",
+  "difficulty": "easy",
+  "difficulty_confidence": "medium",
+  "anchor_id": "pyutils__line_profiler.a646bf0f.func_pm_op_swap__2qoauf50",
+  "old_anchor_id": "T38",
+  "anchor_basis": "同为既有仓库维护，均需核对面向开发者的格式化输出及调用者可见契约。候选目标为“让 get_shortish_repr 在 repr 出错时提供回退展示”，训练锚针对line_profiler 文本报告。",
+  "source": {
+    "dataset": "SWE-bench/SWE-smith",
+    "revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+    "file": "data/train-00009-of-00011.parquet",
+    "file_sha256": "74dcce80661ef5bbb700709f05e1b23f5934fbd9fece160201c6aa0a86aa9d61",
+    "row_group": 5,
+    "row_in_group": 231,
+    "row_in_file": 5231,
+    "row_sha256": "b395ef51bc01f4615cff43057a64261bf7eba81dc6b6267fed43586d52a7861f",
+    "harness": "SWE-bench/SWE-smith@9b74ac08118a85c39c356802f7961893af73e07f",
+    "mirror": "https://github.com/swesmith/cool-RR__PySnooper.57472b46",
+    "branch": "cool-RR__PySnooper.57472b46.combine_file__w5y22mlp",
+    "start_commit": "386e79d0cc94e6f5f39b432263d01e8172b0e6ce",
+    "git_static_audit": {
+      "hidden_test_paths": [
+        "tests/test_pysnooper.py"
+      ],
+      "inspected_diff_sha256": "e4e58229f03813728aa8a56441ba4956ed1c763556a9a5df4fd3442877011136",
+      "official_test_files_in_verifier": 7,
+      "production_paths": [
+        "pysnooper/utils.py"
+      ],
+      "raw_patch_direction": "mutation",
+      "starting_tree": "b1524c970e3b9fba94acec7da2812a8c404c3852",
+      "status": "verified_static_tree",
+      "upstream_clean_commit": "540ae6f570b4fc0f62e732af704fa412c7e9503a",
+      "verifier_commit": "ce4bde79a96f4a27e144b12faac128b6724c85f2"
+    }
+  },
+  "scoring": {
+    "policy": "official expected F2P/P2P node IDs; exact PASSED; separate Harbor sandbox",
+    "status": "static_only",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "FAIL_TO_PASS": 36,
+    "PASS_TO_PASS": 42
+  },
+  "difficulty_basis": "一个异常边界，原跟踪流程在展示对象失败时仍能完成",
+  "image": {
+    "reference": "jyangballin/swesmith.x86_64.cool-rr_1776_pysnooper.57472b46@sha256:028d1e8f6ccd3b8a7be761e9f93020eff23438dbc67c76c7ede79fd69cee83cc",
+    "platform": "linux/amd64",
+    "tag_digest": "sha256:028d1e8f6ccd3b8a7be761e9f93020eff23438dbc67c76c7ede79fd69cee83cc",
+    "manifest_digest": "sha256:028d1e8f6ccd3b8a7be761e9f93020eff23438dbc67c76c7ede79fd69cee83cc"
+  },
+  "goal": "让 get_shortish_repr 在 repr 出错时提供回退展示",
+  "domain_detail": "Python execution tracing",
+  "fingerprints": {
+    "raw_reference_patch_sha256": "32dc8c2ea23cfd83df961be9b85ec88afd3f3114593e70ae75e653ef70ce7d1f",
+    "official_test_ids_sha256": "cc28bc75b34b1ccf354b048311d95a5f50c294bf302739252fe212979b8c00e4"
+  },
+  "execution_status": "not_run",
+  "files_sha256": {
+    "environment/Dockerfile": "c2387bd54a3ae5e6f2ad30d08b3e0943b07d40d81e40f0b90e8ce4584372fcf8",
+    "environment/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "environment/collect.sh": "0ade286bfb039e244704fb7eee9468ad1761c7f91a633ecf769e2cdf0ba40a82",
+    "instruction.md": "3b9ceaa132f6fdaf5b50fbf0397589f061d98d1122075a354409f4f66b861a71",
+    "preflight-case.json": "53dc883a8566bda83abe163affc43876c55f39c08bd351d59c7f98cd639914fc",
+    "task.toml": "42ca16f3642e7f6022200070f3329df29074a4a849f3a4339aa65d892a739965",
+    "tests/Dockerfile": "3dc514abe0cc4ff2c7977a4393af65708dcbc7137b5af3d38ed9399cd3ed5d3d",
+    "tests/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "tests/config.json": "735c08381c34647aebbcd54fff75ab473ddbff3cecb547d3668a36ac35d3b435",
+    "tests/score.py": "af0dccb31fae9878d557e35c186e815a7f9b9d3919ce817a2c5af17e241ca227",
+    "tests/test.sh": "7b117157751464c6dbebe8998a34743ea80def2b956becc61d3190f1e6d3bb85"
+  },
+  "builder_scope_rating": {
+    "difficulty": "medium",
+    "basis": {
+      "authored_patch_files": 1,
+      "authored_patch_directories": 1,
+      "raw_patch_lines_changed": 35,
+      "official_fail_to_pass": 36,
+      "context": "Patch topology and expected behavior counts, not measured agent difficulty."
+    }
+  },
+  "category_ids": [
+    "DEV",
+    "DEV.language",
+    "DEV.language.runtime_inspection"
+  ],
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "语言与代码分析",
+    "运行时检查与调试"
+  ],
+  "catalogue_functional_type": "developer_tools_languages"
+}

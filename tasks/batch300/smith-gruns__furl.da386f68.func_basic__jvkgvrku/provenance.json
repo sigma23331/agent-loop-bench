@@ -1,0 +1,101 @@
+{
+  "task_id": "smith-gruns__furl.da386f68.func_basic__jvkgvrku",
+  "instance_id": "gruns__furl.da386f68.func_basic__jvkgvrku",
+  "task_path": "smith/smith-gruns__furl.da386f68.func_basic__jvkgvrku",
+  "benchmark": "SWE-smith",
+  "repository": "gruns/furl",
+  "repository_family": "gruns/furl",
+  "task_form": "existing_repository_repair",
+  "taxonomy": "应用规则与网络接口",
+  "language": "python",
+  "difficulty": "easy",
+  "difficulty_confidence": "medium",
+  "anchor_id": "tobymao__sqlglot.036601ba.func_pm_ctrl_shuffle__uv0y7xl7",
+  "old_anchor_id": "T05",
+  "anchor_basis": "同为既有仓库维护，均需核对保持现有组合语法、解析顺序和输出结构。候选目标为“修复 Path.normalize 的路径段归一化”，训练锚针对PRQL 方言解析顺序。",
+  "source": {
+    "dataset": "SWE-bench/SWE-smith",
+    "revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+    "file": "data/train-00005-of-00011.parquet",
+    "file_sha256": "e9e3025562ae112f6fb80d53c83971e8d418b271641481ca8715881c9cb274f1",
+    "row_group": 1,
+    "row_in_group": 790,
+    "row_in_file": 1790,
+    "row_sha256": "51aba4f60a4749e5f093bd3b0d1c14a35ffed14ab17265b352e63f940ef32952",
+    "harness": "SWE-bench/SWE-smith@9b74ac08118a85c39c356802f7961893af73e07f",
+    "mirror": "https://github.com/swesmith/gruns__furl.da386f68",
+    "branch": "gruns__furl.da386f68.func_basic__jvkgvrku",
+    "start_commit": "e66951e1ad61373ccec3ae25056a01a34b1bfa29",
+    "git_static_audit": {
+      "hidden_test_paths": [
+        "tests/test_furl.py"
+      ],
+      "inspected_diff_sha256": "9ca5a4d70c905759b76706dcfd284da4ae416e6161b3fedb0c8fb7fef7ddbafa",
+      "official_test_files_in_verifier": 2,
+      "production_paths": [
+        "furl/furl.py"
+      ],
+      "raw_patch_direction": "mutation",
+      "starting_tree": "981b4a541d9bb0deaf874c6987c79203fd87296f",
+      "status": "verified_static_tree",
+      "upstream_clean_commit": "41e0466680535b84480ce64608332a71de025bbe",
+      "verifier_commit": "fb16d11738449b526e96e10102e2b00643ca8218"
+    }
+  },
+  "scoring": {
+    "policy": "official expected F2P/P2P node IDs; exact PASSED; separate Harbor sandbox",
+    "status": "static_only",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "FAIL_TO_PASS": 1,
+    "PASS_TO_PASS": 76
+  },
+  "difficulty_basis": "单方法和对应测试，须恢复规范路径的段结构",
+  "image": {
+    "reference": "jyangballin/swesmith.x86_64.gruns_1776_furl.da386f68@sha256:41d6849858d328f3d14ec84863254b4ed442d6af13469ecda1890a68f6d46ce9",
+    "platform": "linux/amd64",
+    "tag_digest": "sha256:41d6849858d328f3d14ec84863254b4ed442d6af13469ecda1890a68f6d46ce9",
+    "manifest_digest": "sha256:41d6849858d328f3d14ec84863254b4ed442d6af13469ecda1890a68f6d46ce9"
+  },
+  "goal": "修复 Path.normalize 的路径段归一化",
+  "domain_detail": "URL component and query manipulation",
+  "fingerprints": {
+    "raw_reference_patch_sha256": "4ce61aa14c778042a9b12a9bb0d0cf68ed765fd6cc0f2738ba57e39f4733f808",
+    "official_test_ids_sha256": "838d991df47e35f3ac98969fd05c34aaa2efdefbc3469821b8955ae0a123cb09"
+  },
+  "execution_status": "not_run",
+  "files_sha256": {
+    "environment/Dockerfile": "c7e11e0f1706a48348e5db9c3ed2d948331175a473165e1bccf6726751fc7945",
+    "environment/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "environment/collect.sh": "e2f78ae0f3a54c0e98f0be981605a30b840ec6005b0ff5f58371de6074c7ab71",
+    "instruction.md": "b11a47051be1bed360f0c26eac73816b356195ec89f1e50b380a601982f7aa19",
+    "preflight-case.json": "06b8fe352c8f8ca6276a4e633e50ed0e398906acc7322f308cb963cc1f51da34",
+    "task.toml": "084a6c7ca82067be5a018a9455000b2cc5bcb87347d26979f574e59bb4c19207",
+    "tests/Dockerfile": "abc4f2e4ccbee6c65a3893669e2f655c5956bc3076fd85210676fe43c2e9c3b0",
+    "tests/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "tests/config.json": "bd5856c89b4a1f3a7fa259255a40d556eee83156dbc2cb26b8bab8b9b92ea546",
+    "tests/score.py": "af0dccb31fae9878d557e35c186e815a7f9b9d3919ce817a2c5af17e241ca227",
+    "tests/test.sh": "7b117157751464c6dbebe8998a34743ea80def2b956becc61d3190f1e6d3bb85"
+  },
+  "builder_scope_rating": {
+    "difficulty": "easy",
+    "basis": {
+      "authored_patch_files": 1,
+      "authored_patch_directories": 1,
+      "raw_patch_lines_changed": 4,
+      "official_fail_to_pass": 1,
+      "context": "Patch topology and expected behavior counts, not measured agent difficulty."
+    }
+  },
+  "category_ids": [
+    "NET",
+    "NET.http",
+    "NET.http.url"
+  ],
+  "category_labels": [
+    "网络协议、Web框架与接口",
+    "HTTP与URL",
+    "URL处理"
+  ],
+  "catalogue_functional_type": "application_network"
+}

@@ -1,0 +1,101 @@
+{
+  "task_id": "smith-gruns__furl.da386f68.func_basic__ofw6qkh3",
+  "instance_id": "gruns__furl.da386f68.func_basic__ofw6qkh3",
+  "task_path": "smith/smith-gruns__furl.da386f68.func_basic__ofw6qkh3",
+  "benchmark": "SWE-smith",
+  "repository": "gruns/furl",
+  "repository_family": "gruns/furl",
+  "task_form": "existing_repository_repair",
+  "taxonomy": "应用规则与网络接口",
+  "language": "python",
+  "difficulty": "easy",
+  "difficulty_confidence": "medium",
+  "anchor_id": "agronholm__typeguard.b6a7e438.func_pm_remove_wrapper__q7zhg0en",
+  "old_anchor_id": "T05",
+  "anchor_basis": "同为既有仓库维护，均需核对给定输入类型后选择匹配分支并维持回退行为。候选目标为“让 is_iterable_but_not_string 区分字符串和其他可迭代值”，训练锚针对Typeguard 的 Union 类型检查。",
+  "source": {
+    "dataset": "SWE-bench/SWE-smith",
+    "revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+    "file": "data/train-00005-of-00011.parquet",
+    "file_sha256": "e9e3025562ae112f6fb80d53c83971e8d418b271641481ca8715881c9cb274f1",
+    "row_group": 1,
+    "row_in_group": 802,
+    "row_in_file": 1802,
+    "row_sha256": "24421c1b2ffcdd0efe47ae3249ddca83dc1c2140106924b32e713f7d8a970cbe",
+    "harness": "SWE-bench/SWE-smith@9b74ac08118a85c39c356802f7961893af73e07f",
+    "mirror": "https://github.com/swesmith/gruns__furl.da386f68",
+    "branch": "gruns__furl.da386f68.func_basic__ofw6qkh3",
+    "start_commit": "f7b35afd9c4cca0241c4c4f66f4de3444ac51bb4",
+    "git_static_audit": {
+      "hidden_test_paths": [
+        "tests/test_furl.py"
+      ],
+      "inspected_diff_sha256": "77beef0a86663bac65eab0b9144ec75907154d63db43be044966c0f99cee304b",
+      "official_test_files_in_verifier": 2,
+      "production_paths": [
+        "furl/common.py"
+      ],
+      "raw_patch_direction": "mutation",
+      "starting_tree": "76285e45cb65f5ee3c697ae26a7f607f23a44bcb",
+      "status": "verified_static_tree",
+      "upstream_clean_commit": "41e0466680535b84480ce64608332a71de025bbe",
+      "verifier_commit": "34f4b9586dfb973868855bd7fe83847ca96ea6e9"
+    }
+  },
+  "scoring": {
+    "policy": "official expected F2P/P2P node IDs; exact PASSED; separate Harbor sandbox",
+    "status": "static_only",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "FAIL_TO_PASS": 55,
+    "PASS_TO_PASS": 22
+  },
+  "difficulty_basis": "谓词约定明确，多种请求参数处理从该判断经过",
+  "image": {
+    "reference": "jyangballin/swesmith.x86_64.gruns_1776_furl.da386f68@sha256:41d6849858d328f3d14ec84863254b4ed442d6af13469ecda1890a68f6d46ce9",
+    "platform": "linux/amd64",
+    "tag_digest": "sha256:41d6849858d328f3d14ec84863254b4ed442d6af13469ecda1890a68f6d46ce9",
+    "manifest_digest": "sha256:41d6849858d328f3d14ec84863254b4ed442d6af13469ecda1890a68f6d46ce9"
+  },
+  "goal": "让 is_iterable_but_not_string 区分字符串和其他可迭代值",
+  "domain_detail": "URL component and query manipulation",
+  "fingerprints": {
+    "raw_reference_patch_sha256": "d3bd63ffd5b842ed7c43aa959ae0ee9d42c2fcc07251b23f3804d1188a33a753",
+    "official_test_ids_sha256": "afd680b5e270ad72fcf4c8ce832b8a6bfff617411d3603323870bbab3d1311ff"
+  },
+  "execution_status": "not_run",
+  "files_sha256": {
+    "environment/Dockerfile": "a194cfff0e003df258c7f3e8c9c1a7bd328634689856855feba9bf9aa5afbe1f",
+    "environment/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "environment/collect.sh": "e2f78ae0f3a54c0e98f0be981605a30b840ec6005b0ff5f58371de6074c7ab71",
+    "instruction.md": "03fd2ce8962a96570e38e03443abd8f938ed1198f82b7b0ea75ea0273df4b6d4",
+    "preflight-case.json": "34b9cf5f019dc7befdcc6c018e1378406dbb8a18b8cec7796be3ce16a7493a91",
+    "task.toml": "d4f7c09f5f5fa4ee9ea94402e2ae0e6e23a8ff34b8e73cc0b7d5fc81959371b8",
+    "tests/Dockerfile": "75bc4d98581e00aaca9851b83c061bc5169386f9667638682784488c5a767727",
+    "tests/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "tests/config.json": "a4977f8134e077be430d604aa4dd767f857ff819bafddc2cae9adf1cfb9553dd",
+    "tests/score.py": "af0dccb31fae9878d557e35c186e815a7f9b9d3919ce817a2c5af17e241ca227",
+    "tests/test.sh": "7b117157751464c6dbebe8998a34743ea80def2b956becc61d3190f1e6d3bb85"
+  },
+  "builder_scope_rating": {
+    "difficulty": "medium",
+    "basis": {
+      "authored_patch_files": 1,
+      "authored_patch_directories": 1,
+      "raw_patch_lines_changed": 2,
+      "official_fail_to_pass": 55,
+      "context": "Patch topology and expected behavior counts, not measured agent difficulty."
+    }
+  },
+  "category_ids": [
+    "UTIL",
+    "UTIL.structures",
+    "UTIL.structures.functional"
+  ],
+  "category_labels": [
+    "通用工具、配置与数据结构",
+    "数据结构与函数工具",
+    "函数式工具"
+  ],
+  "catalogue_functional_type": "data_structures_validation_config"
+}

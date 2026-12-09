@@ -1,0 +1,112 @@
+{
+  "task_id": "smith-instagram__monkeytype.70c3acf6.func_pm_remove_assign__2h68nc6b",
+  "instance_id": "Instagram__MonkeyType.70c3acf6.func_pm_remove_assign__2h68nc6b",
+  "task_path": "smith/smith-instagram__monkeytype.70c3acf6.func_pm_remove_assign__2h68nc6b",
+  "benchmark": "SWE-smith",
+  "repository": "instagram/monkeytype",
+  "repository_family": "instagram/monkeytype",
+  "task_form": "existing_repository_repair",
+  "taxonomy": "开发工具与编程语言",
+  "language": "python",
+  "difficulty": "medium",
+  "difficulty_confidence": "medium",
+  "anchor_id": "prettytable__prettytable.ca90b055.func_pm_ctrl_invert_if__43pobfxy",
+  "old_anchor_id": "T38",
+  "anchor_basis": "同为既有仓库维护，均需核对从内部数据映射整理名称、字段与公开返回值。候选目标为“修复 shrink_types 合并字典类型时的未定义变量”，训练锚针对表格的筛选 JSON 字段输出。",
+  "source": {
+    "dataset": "SWE-bench/SWE-smith",
+    "revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+    "file": "data/train-00005-of-00011.parquet",
+    "file_sha256": "e9e3025562ae112f6fb80d53c83971e8d418b271641481ca8715881c9cb274f1",
+    "row_group": 2,
+    "row_in_group": 759,
+    "row_in_file": 2759,
+    "row_sha256": "d1666682694d175c1f9e260e07f59dcfed82ac4833cfc86c715ee29b7bebc7e4",
+    "harness": "SWE-bench/SWE-smith@9b74ac08118a85c39c356802f7961893af73e07f",
+    "mirror": "https://github.com/swesmith/Instagram__MonkeyType.70c3acf6",
+    "branch": "Instagram__MonkeyType.70c3acf6.func_pm_remove_assign__2h68nc6b",
+    "start_commit": "d35a0433d8b8b8612f57a937f505bce9ce0026e2",
+    "git_static_audit": {
+      "hidden_test_paths": [
+        "demo/test_inbox.py",
+        "tests/db/test_base.py",
+        "tests/db/test_sqlite.py",
+        "tests/test_cli.py",
+        "tests/test_compat.py",
+        "tests/test_config.py",
+        "tests/test_encoding.py",
+        "tests/test_stubs.py",
+        "tests/test_tracing.py",
+        "tests/test_type_checking_imports_transformer.py",
+        "tests/test_typing.py",
+        "tests/test_util.py"
+      ],
+      "inspected_diff_sha256": "cab8b5f62dd8240a2dca46df509a5be0fd76e7fd66e0398ec8259de3ae78c0e1",
+      "official_test_files_in_verifier": 12,
+      "production_paths": [
+        "monkeytype/typing.py"
+      ],
+      "raw_patch_direction": "mutation",
+      "starting_tree": "181c3c7e59a7476f51dc86e795a15a09c3b9108e",
+      "status": "verified_static_tree",
+      "upstream_clean_commit": "810d9de4f99bb45a9b404a943bb2c9e54d578b16",
+      "verifier_commit": "6b11a0c433dc140c8c25fe6c79850b7b6a135ade"
+    }
+  },
+  "scoring": {
+    "policy": "official expected F2P/P2P node IDs; exact PASSED; separate Harbor sandbox",
+    "status": "static_only",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "FAIL_TO_PASS": 248,
+    "PASS_TO_PASS": 121
+  },
+  "difficulty_basis": "控制流汇聚在字典键和值的类型归并，运行时存根验收广",
+  "image": {
+    "reference": "jyangballin/swesmith.x86_64.instagram_1776_monkeytype.70c3acf6@sha256:27c699457657446fe0af2e42fc5590031c160cb5c30b76750a606884659adc82",
+    "platform": "linux/amd64",
+    "tag_digest": "sha256:27c699457657446fe0af2e42fc5590031c160cb5c30b76750a606884659adc82",
+    "manifest_digest": "sha256:27c699457657446fe0af2e42fc5590031c160cb5c30b76750a606884659adc82"
+  },
+  "goal": "修复 shrink_types 合并字典类型时的未定义变量",
+  "domain_detail": "Python type inference and stub generation",
+  "fingerprints": {
+    "raw_reference_patch_sha256": "ea2ae06ab768701a0fec5faa6bc19229d1a635f97486dda79bd8b131ee065939",
+    "official_test_ids_sha256": "857e9a190ad0be0f13531351014fc125a5224ca41ad10b72d6d47b0a102cdb7c"
+  },
+  "execution_status": "not_run",
+  "files_sha256": {
+    "environment/Dockerfile": "21c45524447d506e775a913ab66475df3c48a2a79e421114f7fb7c381e2e94ec",
+    "environment/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "environment/collect.sh": "53af6304183bdb4f9eef94721f8af713560122c1e7a33db7088bae7e4cb9c5c4",
+    "instruction.md": "0d6d68cfc07c867c042ece3d943a076beb5ed48c7e08dede10428aef15ec48ba",
+    "preflight-case.json": "0b1a0914bf4f56cc9560853cea17856049451a27f442a8b4b5b2e2b88d302578",
+    "task.toml": "d4eb7e45f73f1cc3cae0a9e7e0dca6126a5e7c04004f33c8f6f56e93eb46ff4d",
+    "tests/Dockerfile": "acc1cff4b6513ad15c03f8d143d7dc18514b11bd0417cfdc25d1e8375613e521",
+    "tests/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "tests/config.json": "3e86315867119683602a07100338b945e4dbb972b7a7adeb8f8ae9743ed2dcdc",
+    "tests/score.py": "af0dccb31fae9878d557e35c186e815a7f9b9d3919ce817a2c5af17e241ca227",
+    "tests/test.sh": "7b117157751464c6dbebe8998a34743ea80def2b956becc61d3190f1e6d3bb85"
+  },
+  "builder_scope_rating": {
+    "difficulty": "medium",
+    "basis": {
+      "authored_patch_files": 1,
+      "authored_patch_directories": 1,
+      "raw_patch_lines_changed": 4,
+      "official_fail_to_pass": 248,
+      "context": "Patch topology and expected behavior counts, not measured agent difficulty."
+    }
+  },
+  "category_ids": [
+    "DEV",
+    "DEV.language",
+    "DEV.language.type_tools"
+  ],
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "语言与代码分析",
+    "类型分析与注解工具"
+  ],
+  "catalogue_functional_type": "developer_tools_languages"
+}

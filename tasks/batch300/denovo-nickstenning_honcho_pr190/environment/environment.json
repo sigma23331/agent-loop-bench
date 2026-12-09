@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/honcho",
+  "parent_commit": "3b000363f389e3ad469d0147e9497daf6fae3abb",
+  "distributions": [
+    "honcho"
+  ],
+  "imports": [
+    "honcho"
+  ]
+}

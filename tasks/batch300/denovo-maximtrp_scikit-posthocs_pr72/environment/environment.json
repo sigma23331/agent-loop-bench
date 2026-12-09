@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/scikit-posthocs",
+  "parent_commit": "3403b677fbdfad1f46c6470260b229e27f63c4af",
+  "distributions": [
+    "scikit-posthocs"
+  ],
+  "imports": [
+    "scikit_posthocs"
+  ]
+}

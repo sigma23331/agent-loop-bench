@@ -1,0 +1,25 @@
+{
+  "status": "static_only",
+  "instance_id": "scrapy__scrapy.35212ec5.combine_module__v2ktsxkg",
+  "model_calls": 0,
+  "expected_controls": {
+    "blank_reward": 0,
+    "reference_reward": 1
+  },
+  "runtime_controls": {
+    "blank": "not_run",
+    "reference": "not_run"
+  },
+  "image_manifest_resolved": true,
+  "image_pulled": false,
+  "source_start_commit": "85f8e036975056f8ec9c5bea29baa39a16d05838",
+  "hidden_test_restore_commit": "b1e6629aa1402b20ccbd9ba6bed7b8130ef7fa9a",
+  "git_static_tree_audited": true,
+  "score_mode": "separate Harbor verifier",
+  "build_guard": "imports must resolve to /testbed; other active Conda copies and base site-packages copies fail",
+  "known_unverified": [
+    "container build and editable import locality guard",
+    "blank and reference scoring",
+    "runtime test fixtures and environment compatibility"
+  ]
+}

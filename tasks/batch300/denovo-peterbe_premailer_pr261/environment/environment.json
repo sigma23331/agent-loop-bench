@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/premailer",
+  "parent_commit": "b5c543248c104cb04f7441721113ebfe8ae97177",
+  "distributions": [
+    "premailer"
+  ],
+  "imports": [
+    "premailer"
+  ]
+}

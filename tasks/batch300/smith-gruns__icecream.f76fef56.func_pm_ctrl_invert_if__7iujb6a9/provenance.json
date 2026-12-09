@@ -1,0 +1,101 @@
+{
+  "task_id": "smith-gruns__icecream.f76fef56.func_pm_ctrl_invert_if__7iujb6a9",
+  "instance_id": "gruns__icecream.f76fef56.func_pm_ctrl_invert_if__7iujb6a9",
+  "task_path": "smith/smith-gruns__icecream.f76fef56.func_pm_ctrl_invert_if__7iujb6a9",
+  "benchmark": "SWE-smith",
+  "repository": "gruns/icecream",
+  "repository_family": "gruns/icecream",
+  "task_form": "existing_repository_repair",
+  "taxonomy": "开发工具与编程语言",
+  "language": "python",
+  "difficulty": "easy",
+  "difficulty_confidence": "medium",
+  "anchor_id": "mido__mido.a0158ff9.func_pm_ctrl_shuffle__cyg5oo56",
+  "old_anchor_id": "T38",
+  "anchor_basis": "同为既有仓库维护，均需核对Python 对象在复制或返回时保留形状和内容。候选目标为“让 ic 对单参数返回原值，对多个参数返回元组”，训练锚针对MIDI 消息的生成器参数复制。",
+  "source": {
+    "dataset": "SWE-bench/SWE-smith",
+    "revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+    "file": "data/train-00007-of-00011.parquet",
+    "file_sha256": "27aa219993d814884296b4798a19bbf8ddbf636e3c0b47578cbaa1fb780a74c2",
+    "row_group": 6,
+    "row_in_group": 572,
+    "row_in_file": 6572,
+    "row_sha256": "af7dbfc885a06f4105714999aaa3310e43f27759647eaca2e1ecdefb87014d6e",
+    "harness": "SWE-bench/SWE-smith@9b74ac08118a85c39c356802f7961893af73e07f",
+    "mirror": "https://github.com/swesmith/gruns__icecream.f76fef56",
+    "branch": "gruns__icecream.f76fef56.func_pm_ctrl_invert_if__7iujb6a9",
+    "start_commit": "4a9fa0ccb0665c9580caf4f2cb9b79fdf82e33f4",
+    "git_static_audit": {
+      "hidden_test_paths": [
+        "tests/test_icecream.py"
+      ],
+      "inspected_diff_sha256": "4073fb03284527dc88b65afc1cff39efc5cda694e7029f326c08a0d52d3cd275",
+      "official_test_files_in_verifier": 2,
+      "production_paths": [
+        "icecream/icecream.py"
+      ],
+      "raw_patch_direction": "mutation",
+      "starting_tree": "93caa91dbaf21382901e6fb9d0a70dd485279b93",
+      "status": "verified_static_tree",
+      "upstream_clean_commit": "9f9af7188fdb8154485a7b60b1276db25683b28e",
+      "verifier_commit": "c88e4d2a6dbd4525fe3e0bdf876cf6dfadc8eb80"
+    }
+  },
+  "scoring": {
+    "policy": "official expected F2P/P2P node IDs; exact PASSED; separate Harbor sandbox",
+    "status": "static_only",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "FAIL_TO_PASS": 1,
+    "PASS_TO_PASS": 36
+  },
+  "difficulty_basis": "题面直接给两种返回契约，单一返回语义测试",
+  "image": {
+    "reference": "jyangballin/swesmith.x86_64.gruns_1776_icecream.f76fef56@sha256:3cf1121749e2b8a84b1ebe4a55c8797c002a86d27b92790e0c80cecf85d04f6c",
+    "platform": "linux/amd64",
+    "tag_digest": "sha256:3cf1121749e2b8a84b1ebe4a55c8797c002a86d27b92790e0c80cecf85d04f6c",
+    "manifest_digest": "sha256:3cf1121749e2b8a84b1ebe4a55c8797c002a86d27b92790e0c80cecf85d04f6c"
+  },
+  "goal": "让 ic 对单参数返回原值，对多个参数返回元组",
+  "domain_detail": "debug output formatting",
+  "fingerprints": {
+    "raw_reference_patch_sha256": "e20e23d844097e95133dc9fa75bf5e94ddf47567db511d3b281c740df2a28244",
+    "official_test_ids_sha256": "6e418c8dc9e3c5865fd016ee46d6862f14ec92285846a44adefeee9815812caf"
+  },
+  "execution_status": "not_run",
+  "files_sha256": {
+    "environment/Dockerfile": "e197f6dfcbcb74c2f2237096b0c1819934a9433389c6b850a3188343bfd4a1e3",
+    "environment/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "environment/collect.sh": "a34dfa9bbad8a41d0a6169293a6fead8eb63260f1622715a4edcb5e09748f5fb",
+    "instruction.md": "c4fbf9ab88dede573102c8342b554995dc964fca604282ff47df7d607fb04d69",
+    "preflight-case.json": "7c9c5724f3dacb1d0f330fd24a36fb4632969a7182fedcb58d646ad51b6049de",
+    "task.toml": "57b89ec3c3ee400ecb6b6133f8e917a1c92ec7595ec56a7bb867949d099273f3",
+    "tests/Dockerfile": "b641d314930c7ae8fc0bb0c7d4ff574a05593e02c7e9a276cad4ac75f05d762f",
+    "tests/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "tests/config.json": "0e0af0a922046aeb826420ac40bfa1d05b38e4467949efb946eef9ddb6d9a2b2",
+    "tests/score.py": "af0dccb31fae9878d557e35c186e815a7f9b9d3919ce817a2c5af17e241ca227",
+    "tests/test.sh": "7b117157751464c6dbebe8998a34743ea80def2b956becc61d3190f1e6d3bb85"
+  },
+  "builder_scope_rating": {
+    "difficulty": "easy",
+    "basis": {
+      "authored_patch_files": 1,
+      "authored_patch_directories": 1,
+      "raw_patch_lines_changed": 7,
+      "official_fail_to_pass": 1,
+      "context": "Patch topology and expected behavior counts, not measured agent difficulty."
+    }
+  },
+  "category_ids": [
+    "DEV",
+    "DEV.language",
+    "DEV.language.runtime_inspection"
+  ],
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "语言与代码分析",
+    "运行时检查与调试"
+  ],
+  "catalogue_functional_type": "developer_tools_languages"
+}

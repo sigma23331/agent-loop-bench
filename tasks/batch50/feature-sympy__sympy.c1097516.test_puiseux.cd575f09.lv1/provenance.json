@@ -1,0 +1,42 @@
+{
+  "benchmark": "FeatureBench V1.1",
+  "instance_id": "sympy__sympy.c1097516.test_puiseux.cd575f09.lv1",
+  "repository": "sympy/sympy",
+  "base_commit": "c1097516c793b0364c4f3fe2eeb66b15a94eedfd",
+  "original_prompt_sha256": "5c8b85b1e77ed8176785a6067b096f937feaa4e140b051ecc2564742431b69eb",
+  "mask_sha256": "4fc9f1b068a07459a3ac50be59a32fae64843ed16aa48e2d989e17737b989617",
+  "original_tests_sha256": {
+    "conftest.py": "a6e897260e6c6ecd3981647ddead53a648a89cf56d2813931c182acd41c5a5db",
+    "sympy/conftest.py": "c2f89baf616259395470b4d800510bf2d4802963e7bff43a0a3e250110423345",
+    "sympy/core/tests/test_eval.py": "a349199f7a1a32275561d36379962dc78b94281a04dc0dad5a7d8d4b886eef64",
+    "sympy/liealgebras/tests/test_type_G.py": "c156baa9c0076ddadcf5d03adec6a67b11cbdf97165894bad3aa689beea61f64",
+    "sympy/matrices/expressions/tests/test_companion.py": "2da9baafe7123a8923852949c2ce792aafa02f9fe91df795fd7baf9a7e4f9115",
+    "sympy/multipledispatch/tests/test_core.py": "51f1ffedccaf67a3c78dd1fcbe62c6e3d086ec4df45bcbb19b716d86e31cd499",
+    "sympy/plotting/intervalmath/tests/test_intervalmath.py": "9dd04c733aeceb160c3794469f208bf72abba4d531ad71d3494d66754b29e6d5",
+    "sympy/polys/tests/test_puiseux.py": "acd1f9412ad1e5e0869b6eabe9ab231803198da5fceafc2faf486aa8aeed72d4"
+  },
+  "reference_kind": "original_complete_base_before_mask",
+  "source_context": "/Users/sigma2331/Desktop/代码/agent-loop-bench/resources/harbor/sympy-c109751",
+  "source_archive_sha256": "9281a0506c1efd563c3958ae97647abdf9749e3b2bba6de218fe128671d4f004",
+  "adaptations": [
+    "Native CPU environment reconstructed; dependency lock recorded.",
+    "Original Lv1 mask applied; F2P files removed at start and restored only by independent verifier.",
+    "Original prompt, test bytes and pass requirements retained; no task repair."
+  ],
+  "task_file_sha256": {
+    "environment/Dockerfile": "37d7dc9619c71263fae7614eaf7c1cb5232c1fe32738737a6199b162a921a77f",
+    "environment/delete.json": "ec138c0b58d85d991c10c7caec27d21c7c780924055aeed11906b884aba70c4a",
+    "environment/docker-compose.yaml": "6dd8d1d12572345785951f88b1320205b43b030711d22ff38359b6a504aa2171",
+    "environment/masked-overlay.tar.gz": "df4ea895d4ca3e5e33f95434991a3573d6f6d212a40219acd13cc28e0937e8da",
+    "environment/sanitize.py": "6ea93002eddd82c40977faf4be40097588712539f8a7fa1ed4970ac3080c531b",
+    "instruction.md": "5c8b85b1e77ed8176785a6067b096f937feaa4e140b051ecc2564742431b69eb",
+    "solution/reference.tar.gz": "22e331a6581685e2af2ccdb444322642a2b70a8ed9b9500927043ec02e95fa7c",
+    "solution/solve.sh": "32553be1959f39351915e66db1390cb0977bdec6ad3757d340b3121c7d807e9c",
+    "task.toml": "bef74548e52eb1a89be5b3abc64501e049d5ce49a553c5cefd9e312f4e82ae8c",
+    "tests/check.py": "ba9c658304ef3678c9a4623cbfab805d7ee1c4d6a3b95e991566bcfe3f05b9c0",
+    "tests/original-tests.tar.gz": "f8a17ba65a49f44baa62126b870a3ffad521611a0003740f90637f003f5eeccf",
+    "tests/test.sh": "6bbc5da67c51436e298e696545aaa2cc8f51cc1a29ee142e2f9c36e9c89f0224",
+    "tests/verifier-spec.json": "994b5f08c4e4e33ece3735511eeece3f19d45b49bbe44435f8c5acda93358967"
+  },
+  "model_calls": 0
+}

@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/copybook",
+  "parent_commit": "77bc8bd7dad6f09277eefdb46213e15a3833d91e",
+  "distributions": [
+    "copybook"
+  ],
+  "imports": [
+    "copybook"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "difficulty": "medium",
+  "anchor_id": "mikeckennedy_jinja_partials_pr6",
+  "goal": "实现 Django 与 Vite 静态资产服务配置集成",
+  "difficulty_basis": "开发/生产资源管理、依赖清单和模板接口需要协调",
+  "anchor_basis": "锚也扩展 Web 模板环境，候选加载 Vite 前端资源",
+  "category_ids": [
+    "NET",
+    "NET.framework",
+    "NET.framework.compat"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-mrbin99_django-vite_pr160",
+  "instance_id": "mrbin99_django-vite_pr160",
+  "task_path": "denovo/denovo-mrbin99_django-vite_pr160",
+  "benchmark": "DeNovoSWE",
+  "repository": "mrbin99/django-vite",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 296,
+  "source_byte_offset": 117252264,
+  "source_byte_length": 172319,
+  "source_row_sha256": "41f36709a5a6ccde425c57a835e299c00c2734971c9a35f7581ee4d6bd94bbfa",
+  "document_sha256": "af96990f948218a5b295fb7c413f7a75915fc9b0fa66c6072a74118f933cf3e4",
+  "test_patch_sha256": "ec2862385bc865ad0e17363f36e9a102af6435af35e2be1f0db84def6bd13999",
+  "upstream_image": "aweaiteam/denovoswe:mrbin99_django-vite_pr160",
+  "base_image": "aweaiteam/denovoswe@sha256:51562299479584d209921ddb2509db623134d607f85c0d498c5f0468a9992482",
+  "parent_commit": "c6df9f5ab4d3aac8481abfcca010e2faa9653554",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 102,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 68102,
+    "offset": 1932984926,
+    "sha256": "440334aacdf9d028e4fb591d2d377317b136a1bf82eacb904154b0fdd1055717"
+  },
+  "original_license_spdx": "Apache-2.0",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "网络协议、Web框架与接口",
+    "Web框架与接口",
+    "Web 框架兼容层"
+  ],
+  "catalogue_functional_type": "application_network"
+}

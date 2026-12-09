@@ -1,0 +1,50 @@
+{
+  "difficulty": "medium",
+  "anchor_id": "mnooner256_pyqrcode_pr42",
+  "goal": "实现 Iconify 图标的请求与渲染辅助库",
+  "difficulty_basis": "图标 ID、网络数据载入、SVG 输出和缓存需配合",
+  "anchor_basis": "锚也生成图形输出，候选基于远程图标集",
+  "category_ids": [
+    "APP",
+    "APP.content",
+    "APP.content.interface_components"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-pyapp-kit_pyconify_pr31",
+  "instance_id": "pyapp-kit_pyconify_pr31",
+  "task_path": "denovo/denovo-pyapp-kit_pyconify_pr31",
+  "benchmark": "DeNovoSWE",
+  "repository": "pyapp-kit/pyconify",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 203,
+  "source_byte_offset": 57581020,
+  "source_byte_length": 65946,
+  "source_row_sha256": "3e05ee27eb31e2b30faee96c68893e3ff4259ce9afb9cded2d32ab3ea40d69b2",
+  "document_sha256": "81337a8e6e5655954259e42208d45b906c115f46b9ae3aa20d98a5474cdef339",
+  "test_patch_sha256": "bf2361e7d539c4d33a9775931ecb830e1d60aa8483caefbe049cad2bd45226a1",
+  "upstream_image": "aweaiteam/denovoswe:pyapp-kit_pyconify_pr31",
+  "base_image": "aweaiteam/denovoswe@sha256:dd14ae538055d777299c99a152ce0114d824682773352b664c4eaf73d75336de",
+  "parent_commit": "82e5515f7620a2732eeadd364756cfb723eeb8b9",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 18,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 119082,
+    "offset": 1982119446,
+    "sha256": "0e51a8749a5d5168f1d3a2390e0e5044e064ed9599553ad27e8c19aa4bb7c12d"
+  },
+  "original_license_spdx": "BSD-3-Clause",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "产品与业务应用",
+    "内容与业务平台",
+    "界面与消息组件"
+  ],
+  "catalogue_functional_type": "application_network"
+}

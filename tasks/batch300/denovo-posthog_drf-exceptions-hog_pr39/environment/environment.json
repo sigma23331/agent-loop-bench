@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/drf-exceptions-hog",
+  "parent_commit": "1157708fef93bd4d6d37d9eb4ebaf3adb9f159ee",
+  "distributions": [
+    "drf-exceptions-hog"
+  ],
+  "imports": [
+    "exceptions_hog"
+  ]
+}

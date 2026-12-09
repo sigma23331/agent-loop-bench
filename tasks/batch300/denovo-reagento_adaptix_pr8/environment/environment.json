@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/adaptix",
+  "parent_commit": "14280c2bd80a9e4186ca87c1ff93b4a4be0c9f83",
+  "distributions": [
+    "dataclass_factory"
+  ],
+  "imports": [
+    "dataclass_factory"
+  ]
+}

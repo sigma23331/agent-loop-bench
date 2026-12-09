@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/python-metar-taf-parser",
+  "parent_commit": "2b68fa1dfa634b1011cd060f2c2ffc0eaaa94eb6",
+  "distributions": [
+    "metar-taf-parser-mivek"
+  ],
+  "imports": [
+    "metar_taf_parser"
+  ]
+}

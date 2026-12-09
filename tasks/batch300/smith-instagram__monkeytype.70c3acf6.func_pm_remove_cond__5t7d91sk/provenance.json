@@ -1,0 +1,112 @@
+{
+  "task_id": "smith-instagram__monkeytype.70c3acf6.func_pm_remove_cond__5t7d91sk",
+  "instance_id": "Instagram__MonkeyType.70c3acf6.func_pm_remove_cond__5t7d91sk",
+  "task_path": "smith/smith-instagram__monkeytype.70c3acf6.func_pm_remove_cond__5t7d91sk",
+  "benchmark": "SWE-smith",
+  "repository": "instagram/monkeytype",
+  "repository_family": "instagram/monkeytype",
+  "task_form": "existing_repository_repair",
+  "taxonomy": "开发工具与编程语言",
+  "language": "python",
+  "difficulty": "easy",
+  "difficulty_confidence": "medium",
+  "anchor_id": "pyutils__line_profiler.a646bf0f.func_pm_op_swap__2qoauf50",
+  "old_anchor_id": "T38",
+  "anchor_basis": "同为既有仓库维护，均需核对面向开发者的格式化输出及调用者可见契约。候选目标为“恢复 get_diff 输出真实存根差异文本”，训练锚针对line_profiler 文本报告。",
+  "source": {
+    "dataset": "SWE-bench/SWE-smith",
+    "revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+    "file": "data/train-00005-of-00011.parquet",
+    "file_sha256": "e9e3025562ae112f6fb80d53c83971e8d418b271641481ca8715881c9cb274f1",
+    "row_group": 2,
+    "row_in_group": 770,
+    "row_in_file": 2770,
+    "row_sha256": "c6e41b6e58a03acf5f63ce90858f09d5ee8132c5d00887af80a3003762ae3a68",
+    "harness": "SWE-bench/SWE-smith@9b74ac08118a85c39c356802f7961893af73e07f",
+    "mirror": "https://github.com/swesmith/Instagram__MonkeyType.70c3acf6",
+    "branch": "Instagram__MonkeyType.70c3acf6.func_pm_remove_cond__5t7d91sk",
+    "start_commit": "15c9308f719d41ef3a145769c0c85004f143b3aa",
+    "git_static_audit": {
+      "hidden_test_paths": [
+        "demo/test_inbox.py",
+        "tests/db/test_base.py",
+        "tests/db/test_sqlite.py",
+        "tests/test_cli.py",
+        "tests/test_compat.py",
+        "tests/test_config.py",
+        "tests/test_encoding.py",
+        "tests/test_stubs.py",
+        "tests/test_tracing.py",
+        "tests/test_type_checking_imports_transformer.py",
+        "tests/test_typing.py",
+        "tests/test_util.py"
+      ],
+      "inspected_diff_sha256": "b7a6fe99523c942de2586bbe9afbea3805c836a67a251c62596a7f8d62b18d67",
+      "official_test_files_in_verifier": 12,
+      "production_paths": [
+        "monkeytype/cli.py"
+      ],
+      "raw_patch_direction": "mutation",
+      "starting_tree": "78a20d518b0c4c27051b39be567a431d1e9a4bb5",
+      "status": "verified_static_tree",
+      "upstream_clean_commit": "810d9de4f99bb45a9b404a943bb2c9e54d578b16",
+      "verifier_commit": "d697169b92207d0523b21e8b2d5ca47bf91a4bc6"
+    }
+  },
+  "scoring": {
+    "policy": "official expected F2P/P2P node IDs; exact PASSED; separate Harbor sandbox",
+    "status": "static_only",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "FAIL_TO_PASS": 351,
+    "PASS_TO_PASS": 18
+  },
+  "difficulty_basis": "题面定位字符串为空的单一输出契约，回归测试范围较广",
+  "image": {
+    "reference": "jyangballin/swesmith.x86_64.instagram_1776_monkeytype.70c3acf6@sha256:27c699457657446fe0af2e42fc5590031c160cb5c30b76750a606884659adc82",
+    "platform": "linux/amd64",
+    "tag_digest": "sha256:27c699457657446fe0af2e42fc5590031c160cb5c30b76750a606884659adc82",
+    "manifest_digest": "sha256:27c699457657446fe0af2e42fc5590031c160cb5c30b76750a606884659adc82"
+  },
+  "goal": "恢复 get_diff 输出真实存根差异文本",
+  "domain_detail": "Python type inference and stub generation",
+  "fingerprints": {
+    "raw_reference_patch_sha256": "e65127078224c698e04022cfdd87b56b25002077a4a2009faf2adcc4787cc9e6",
+    "official_test_ids_sha256": "ec0ffbbc90de40e986987243b4e6e3235ccee1387110d1b85f210bd41184b535"
+  },
+  "execution_status": "not_run",
+  "files_sha256": {
+    "environment/Dockerfile": "7a8e7f8c8dfb6cd082fec651dfd082e594d2182be6dfbf2652d1d4742a677209",
+    "environment/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "environment/collect.sh": "53af6304183bdb4f9eef94721f8af713560122c1e7a33db7088bae7e4cb9c5c4",
+    "instruction.md": "8f1db474ef5aee22b9fc6aecee5f7188b63a2399d6bf6c3b56a77f9c4550ebd0",
+    "preflight-case.json": "b05263893413692ddea6fe8ca7ef72e9e1291d4350dae21757a0bcad3640137c",
+    "task.toml": "7dd08bae4a5758840f0f18c8f928d7fc1ed9ec572bc64202860a0b4a25fec60c",
+    "tests/Dockerfile": "b1ca3b2d2eee94859ae7c76de5472d4297064bd88012f7f42d7ac05e1dc32fca",
+    "tests/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "tests/config.json": "84c705897442b3dc477949186fe2662389778dda1a3bc7c946f37a8301e3c99c",
+    "tests/score.py": "af0dccb31fae9878d557e35c186e815a7f9b9d3919ce817a2c5af17e241ca227",
+    "tests/test.sh": "7b117157751464c6dbebe8998a34743ea80def2b956becc61d3190f1e6d3bb85"
+  },
+  "builder_scope_rating": {
+    "difficulty": "medium",
+    "basis": {
+      "authored_patch_files": 1,
+      "authored_patch_directories": 1,
+      "raw_patch_lines_changed": 8,
+      "official_fail_to_pass": 351,
+      "context": "Patch topology and expected behavior counts, not measured agent difficulty."
+    }
+  },
+  "category_ids": [
+    "DEV",
+    "DEV.language",
+    "DEV.language.type_tools"
+  ],
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "语言与代码分析",
+    "类型分析与注解工具"
+  ],
+  "catalogue_functional_type": "developer_tools_languages"
+}

@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/td-client-python",
+  "parent_commit": "7f7a1189b4b68c240d54bec8a705401ea753d9a1",
+  "distributions": [
+    "td-client"
+  ],
+  "imports": [
+    "tdclient"
+  ]
+}

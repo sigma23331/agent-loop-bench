@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/result",
+  "parent_commit": "27b5aba78545fbdcbbe23dd3aa39419551e6a700",
+  "distributions": [
+    "result"
+  ],
+  "imports": [
+    "result"
+  ]
+}

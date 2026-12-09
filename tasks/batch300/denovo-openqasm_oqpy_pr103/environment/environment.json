@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/oqpy",
+  "parent_commit": "65a498904d3ebc589161e47e1794d3d7290ce2af",
+  "distributions": [
+    "oqpy"
+  ],
+  "imports": [
+    "oqpy"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "difficulty": "easy",
+  "anchor_id": "en0_dnry-config_pr-1",
+  "goal": "实现 Sceptre 本地文件解析器扩展",
+  "difficulty_basis": "插件注册、路径解析和返回内容的边界明确",
+  "anchor_basis": "锚也做配置数据解析，本题从本地文件取配置",
+  "category_ids": [
+    "OPS",
+    "OPS.automation",
+    "OPS.automation.workflow_integration"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-sceptre_sceptre-file-resolver_pr5",
+  "instance_id": "sceptre_sceptre-file-resolver_pr5",
+  "task_path": "denovo/denovo-sceptre_sceptre-file-resolver_pr5",
+  "benchmark": "DeNovoSWE",
+  "repository": "sceptre/sceptre-file-resolver",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 23,
+  "source_byte_offset": 2126211,
+  "source_byte_length": 36676,
+  "source_row_sha256": "1b6c4a53fedfbad7b9abf29d983fac173a251661275071c56eda8f1988929983",
+  "document_sha256": "4f393cdb60a53546b0efbf53dd6015617d4ce5c9974078c2c1201a6377a90761",
+  "test_patch_sha256": "05757ffcd7f9fe17e4ed1ef67e2236fdba1d681b05e6646bb875ee6bc42837a1",
+  "upstream_image": "aweaiteam/denovoswe:sceptre_sceptre-file-resolver_pr5",
+  "base_image": "aweaiteam/denovoswe@sha256:f5e82aaaae2cd97b9128bac8dea771acec9a1e4ac9177ceaf3d54b386d0a7ac3",
+  "parent_commit": "4b0b08ac83c4b8217dc1dd2ee59ab3a11e4d905d",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 12,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 58479,
+    "offset": 1881782012,
+    "sha256": "0149cc1248d48f03479e19c33b096f97e65a11f9277c2f121d8bb81620340785"
+  },
+  "original_license_spdx": "Apache-2.0",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "安全、身份与运维",
+    "自动化与任务调度",
+    "基础设施与持续集成"
+  ],
+  "catalogue_functional_type": "systems_execution"
+}

@@ -1,0 +1,25 @@
+{
+  "status": "static_only",
+  "instance_id": "cknd__stackprinter.219fcc52.func_pm_remove_cond__jzvgpr4p",
+  "model_calls": 0,
+  "expected_controls": {
+    "blank_reward": 0,
+    "reference_reward": 1
+  },
+  "runtime_controls": {
+    "blank": "not_run",
+    "reference": "not_run"
+  },
+  "image_manifest_resolved": true,
+  "image_pulled": false,
+  "source_start_commit": "247fec7b6ae8e28eabaa7a022da120227e3110fe",
+  "hidden_test_restore_commit": "06ab0c734ed8731ce05e18b2e65798e92d511257",
+  "git_static_tree_audited": true,
+  "score_mode": "separate Harbor verifier",
+  "build_guard": "imports must resolve to /testbed; other active Conda copies and base site-packages copies fail",
+  "known_unverified": [
+    "container build and editable import locality guard",
+    "blank and reference scoring",
+    "runtime test fixtures and environment compatibility"
+  ]
+}

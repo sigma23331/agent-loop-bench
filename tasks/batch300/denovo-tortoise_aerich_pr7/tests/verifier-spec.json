@@ -1,0 +1,25 @@
+{
+  "workspace": "/workspace/aerich",
+  "archive_sha256": "7dee3739f407da3dc5dbfc842a76840a4a7e2c7b041d5887495e84c59d6b86f6",
+  "trusted_files": {
+    "README.rst": "6c234f344ae3fcd22502604d3ec3765a7ea0e0065b1dccd5dac6f19852f88db1",
+    "conftest.py": "4f3c512b957dc2546974eadf752dac940c4e2a3e5702959ac78b0461aac1160d",
+    "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/diff_models.py": "72b6f5820dcb5441fd136ebcbc9c4ef1654378ee0f6ccfa19f0f707da35f5f2a",
+    "tests/models.py": "5c730644c5fa54b95303863a416aa615917c3ff6c6edeb03350e527e87f9421d",
+    "tests/test_ddl.py": "2cf41130d4d8a8149a230811f6cfc6abf392d1f7d6a56655912a7f114a04c52a",
+    "tests/test_migrate.py": "21d625a9b8d9c2efb41a4d857319ee51198491be1d6b4be24b95df12d1c5503b"
+  },
+  "passed_ptp": [
+    "tests/test_ddl.py::test_create_table",
+    "tests/test_ddl.py::test_drop_table",
+    "tests/test_ddl.py::test_add_column",
+    "tests/test_ddl.py::test_modify_column",
+    "tests/test_ddl.py::test_drop_column",
+    "tests/test_ddl.py::test_add_index",
+    "tests/test_ddl.py::test_drop_index",
+    "tests/test_ddl.py::test_add_fk",
+    "tests/test_ddl.py::test_drop_fk",
+    "tests/test_migrate.py::test_migrate"
+  ]
+}

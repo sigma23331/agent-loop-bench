@@ -1,0 +1,101 @@
+{
+  "task_id": "smith-scrapy__scrapy.35212ec5.combine_file__w9rinl5f",
+  "instance_id": "scrapy__scrapy.35212ec5.combine_file__w9rinl5f",
+  "task_path": "smith/smith-scrapy__scrapy.35212ec5.combine_file__w9rinl5f",
+  "benchmark": "SWE-smith",
+  "repository": "scrapy/scrapy",
+  "repository_family": "scrapy/scrapy",
+  "task_form": "existing_repository_repair",
+  "taxonomy": "应用规则与网络接口",
+  "language": "python",
+  "difficulty": "medium",
+  "difficulty_confidence": "medium",
+  "anchor_id": "prettytable__prettytable.ca90b055.func_pm_remove_cond__zfsjpyzp",
+  "old_anchor_id": "T05",
+  "anchor_basis": "同为既有仓库维护，均需核对对多个输入或格式保持统一的导出与字段序列。候选目标为“恢复导出器对字典、普通项目和嵌套字段的序列化”，训练锚针对PrettyTable 文本、JSON 和 CSV 格式。",
+  "source": {
+    "dataset": "SWE-bench/SWE-smith",
+    "revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+    "file": "data/train-00007-of-00011.parquet",
+    "file_sha256": "27aa219993d814884296b4798a19bbf8ddbf636e3c0b47578cbaa1fb780a74c2",
+    "row_group": 1,
+    "row_in_group": 590,
+    "row_in_file": 1590,
+    "row_sha256": "3f0123c121fe5c4fbee0ac7cee1a68820029a26abc88afea4d9f3fa11b0a967b",
+    "harness": "SWE-bench/SWE-smith@9b74ac08118a85c39c356802f7961893af73e07f",
+    "mirror": "https://github.com/swesmith/scrapy__scrapy.35212ec5",
+    "branch": "scrapy__scrapy.35212ec5.combine_file__w9rinl5f",
+    "start_commit": "7938dc9f76752c6c5aa048322eb3b4f83b20ef8b",
+    "git_static_audit": {
+      "hidden_test_paths": [
+        "tests/test_exporters.py"
+      ],
+      "inspected_diff_sha256": "d0bed1d9e5cc77f95617fc7d434d1bbb8622596600ac897d30aeb0cd4cea868b",
+      "official_test_files_in_verifier": 1,
+      "production_paths": [
+        "scrapy/exporters.py"
+      ],
+      "raw_patch_direction": "mutation",
+      "starting_tree": "1b9c0d579c534e94cc71d89d03320e7111700212",
+      "status": "verified_static_tree",
+      "upstream_clean_commit": "e6b7862478a4658dca1fabd50971d03395c42d4e",
+      "verifier_commit": "9b411157efe54426a293308c05d18293925c0a73"
+    }
+  },
+  "scoring": {
+    "policy": "official expected F2P/P2P node IDs; exact PASSED; separate Harbor sandbox",
+    "status": "static_only",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "FAIL_TO_PASS": 76,
+    "PASS_TO_PASS": 86
+  },
+  "difficulty_basis": "多个导出类型和字段配置共用入口，需确认数据选择与编码",
+  "image": {
+    "reference": "jyangballin/swesmith.x86_64.scrapy_1776_scrapy.35212ec5@sha256:22ba568522f80d23e883519c4da06f476a1c6ce15d392fa1d67f874a8e012b60",
+    "platform": "linux/amd64",
+    "tag_digest": "sha256:22ba568522f80d23e883519c4da06f476a1c6ce15d392fa1d67f874a8e012b60",
+    "manifest_digest": "sha256:22ba568522f80d23e883519c4da06f476a1c6ce15d392fa1d67f874a8e012b60"
+  },
+  "goal": "恢复导出器对字典、普通项目和嵌套字段的序列化",
+  "domain_detail": "crawler data and lifecycle handling",
+  "fingerprints": {
+    "raw_reference_patch_sha256": "1285fd8b0a53894c15d91804b49320ec457cd09534e46a12cfb5ceaca0ffae03",
+    "official_test_ids_sha256": "b0ffc6859991b224aac95f8b0458359d0488d287fc58c4a2378244935e19b0ea"
+  },
+  "execution_status": "not_run",
+  "files_sha256": {
+    "environment/Dockerfile": "4e352a99f72819f41924244ae77af66803a06ab5c93ffdcdf358803d44b28035",
+    "environment/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "environment/collect.sh": "2ce3154b1e42e1440eaa6e7a7144c85481566a710ab1937ac9bdafd9fa163bbf",
+    "instruction.md": "c065d711b0e8cb67d91d321211c1ae98653234b6ad6148654972ee4112526680",
+    "preflight-case.json": "e377cd5e11da58d861d39954ffeb43b5f56cfbc13e7849e39307a547d84bb874",
+    "task.toml": "316c0c8e0520a3ad60047e0b0393bd1556825d1f35d23daaa9c68fa6ba19e51f",
+    "tests/Dockerfile": "cd0f6be60feaafd27254555716948f23f28218de4a1b2e9fce1a2adf0c73fe63",
+    "tests/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "tests/config.json": "4adae8034fd027d7a3a78ca0cde5b12b3dea1c72ec37263d1f0c495dc54f650a",
+    "tests/score.py": "af0dccb31fae9878d557e35c186e815a7f9b9d3919ce817a2c5af17e241ca227",
+    "tests/test.sh": "7b117157751464c6dbebe8998a34743ea80def2b956becc61d3190f1e6d3bb85"
+  },
+  "builder_scope_rating": {
+    "difficulty": "medium",
+    "basis": {
+      "authored_patch_files": 1,
+      "authored_patch_directories": 1,
+      "raw_patch_lines_changed": 27,
+      "official_fail_to_pass": 76,
+      "context": "Patch topology and expected behavior counts, not measured agent difficulty."
+    }
+  },
+  "category_ids": [
+    "DATA",
+    "DATA.storage",
+    "DATA.storage.data_interchange"
+  ],
+  "category_labels": [
+    "数据库与存储",
+    "存储组件",
+    "数据记录与交换格式"
+  ],
+  "catalogue_functional_type": "data_access_storage"
+}

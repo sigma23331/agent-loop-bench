@@ -1,0 +1,31 @@
+{
+  "workspace": "/workspace/pyconify",
+  "archive_sha256": "43c12034ed207c2b4ba3e1de85bbb19dc6cd6338455a0e0bad7b5c37f2fc0877",
+  "trusted_files": {
+    "README.md": "7764af0ce73cac5ade982b3030dbeb22fe50a4bbca4e1bafdf00c5ae07aae8f1",
+    "tests/conftest.py": "f8b14ff56b01bb96d5167b4de80e2164b17b59cf3c4d1f9a5dadf8c1798565c5",
+    "tests/test_cache.py": "eed3f0ba6df2202dd07a241047d1217514ec126fede79a61d85d70e85ae0154d",
+    "tests/test_freedesktop.py": "abc8c87b51377df39907742238fd15810a0eaa2daaaed7a96d66ececec081ccc",
+    "tests/test_pyconify.py": "0c62be964f4c81bbd73a20a1afe633163534b962aa113aad8fe9c552d6424f35"
+  },
+  "passed_ptp": [
+    "tests/test_cache.py::test_cache",
+    "tests/test_cache.py::test_cache_dir",
+    "tests/test_cache.py::test_delete_stale",
+    "tests/test_cache.py::test_tmp_svg_with_fixture",
+    "tests/test_cache.py::test_cache_used_offline",
+    "tests/test_cache.py::test_cache_loaded_offline",
+    "tests/test_freedesktop.py::test_freedesktop",
+    "tests/test_freedesktop.py::test_freedesktop_tmp_dir",
+    "tests/test_pyconify.py::test_collections",
+    "tests/test_pyconify.py::test_collection",
+    "tests/test_pyconify.py::test_icon_data",
+    "tests/test_pyconify.py::test_svg",
+    "tests/test_pyconify.py::test_tmp_svg",
+    "tests/test_pyconify.py::test_css",
+    "tests/test_pyconify.py::test_last_modified",
+    "tests/test_pyconify.py::test_keywords",
+    "tests/test_pyconify.py::test_search",
+    "tests/test_pyconify.py::test_iconify_version"
+  ]
+}

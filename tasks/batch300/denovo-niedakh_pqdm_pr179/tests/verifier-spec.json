@@ -1,0 +1,29 @@
+{
+  "workspace": "/workspace/pqdm",
+  "archive_sha256": "7531704f8e6adbbcda68ecccfe502e1340fe5970e7aff46a0ea3a510417797fe",
+  "trusted_files": {
+    "README.rst": "dcae502c0adb0ded0c734119f4c8533ef299215d163f0fd5b97e8fd63eeab356",
+    "tests/__init__.py": "62a0564a32133495f570c417bd0b01fdff583f07cbed9fd0e79ecf7d434df659",
+    "tests/test_pqdm.py": "c9536823e4f6bd278795747a47496037b8f8ca6172090bf50d90ef7ae4aa8b16"
+  },
+  "passed_ptp": [
+    "tests/test_pqdm.py::test_argument_types[multiply_args-input_list0-kwargs0-threads]",
+    "tests/test_pqdm.py::test_argument_types[multiply_args-input_list0-kwargs0-processes]",
+    "tests/test_pqdm.py::test_argument_types[multiply_args-input_list1-kwargs1-threads]",
+    "tests/test_pqdm.py::test_argument_types[multiply_args-input_list1-kwargs1-processes]",
+    "tests/test_pqdm.py::test_argument_types[multiply_list-input_list2-kwargs2-threads]",
+    "tests/test_pqdm.py::test_argument_types[multiply_list-input_list2-kwargs2-processes]",
+    "tests/test_pqdm.py::test_pqdm_pushes_argument_to_tqdm[multiply_args-input_list0-kwargs0-threads]",
+    "tests/test_pqdm.py::test_pqdm_pushes_argument_to_tqdm[multiply_args-input_list0-kwargs0-processes]",
+    "tests/test_pqdm.py::test_pqdm_pushes_argument_to_tqdm[multiply_args-input_list1-kwargs1-threads]",
+    "tests/test_pqdm.py::test_pqdm_pushes_argument_to_tqdm[multiply_args-input_list1-kwargs1-processes]",
+    "tests/test_pqdm.py::test_pqdm_pushes_argument_to_tqdm[multiply_list-input_list2-kwargs2-threads]",
+    "tests/test_pqdm.py::test_pqdm_pushes_argument_to_tqdm[multiply_list-input_list2-kwargs2-processes]",
+    "tests/test_pqdm.py::test_exceptions_ignored[threads]",
+    "tests/test_pqdm.py::test_exceptions_ignored[processes]",
+    "tests/test_pqdm.py::test_exceptions_immediately[threads]",
+    "tests/test_pqdm.py::test_exceptions_immediately[processes]",
+    "tests/test_pqdm.py::test_exceptions_deferred[threads]",
+    "tests/test_pqdm.py::test_exceptions_deferred[processes]"
+  ]
+}

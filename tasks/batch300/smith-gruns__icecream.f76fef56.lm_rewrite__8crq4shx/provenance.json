@@ -1,0 +1,101 @@
+{
+  "task_id": "smith-gruns__icecream.f76fef56.lm_rewrite__8crq4shx",
+  "instance_id": "gruns__icecream.f76fef56.lm_rewrite__8crq4shx",
+  "task_path": "smith/smith-gruns__icecream.f76fef56.lm_rewrite__8crq4shx",
+  "benchmark": "SWE-smith",
+  "repository": "gruns/icecream",
+  "repository_family": "gruns/icecream",
+  "task_form": "existing_repository_repair",
+  "taxonomy": "开发工具与编程语言",
+  "language": "python",
+  "difficulty": "medium",
+  "difficulty_confidence": "medium",
+  "anchor_id": "google__textfsm.c31b6007.func_pm_remove_loop__a94fupsa",
+  "old_anchor_id": "T38",
+  "anchor_basis": "同为既有仓库维护，均需核对已有的文字换行、宽度和格式化输出约束。候选目标为“修复 ic 对多行文本和长参数列表的换行和缩进”，训练锚针对TextFSM LineWrap。",
+  "source": {
+    "dataset": "SWE-bench/SWE-smith",
+    "revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+    "file": "data/train-00007-of-00011.parquet",
+    "file_sha256": "27aa219993d814884296b4798a19bbf8ddbf636e3c0b47578cbaa1fb780a74c2",
+    "row_group": 6,
+    "row_in_group": 582,
+    "row_in_file": 6582,
+    "row_sha256": "82288fcbc26f7b2d82ed916f23edfb7301a8b2b71dbbc1b3c39c3a2c667b100d",
+    "harness": "SWE-bench/SWE-smith@9b74ac08118a85c39c356802f7961893af73e07f",
+    "mirror": "https://github.com/swesmith/gruns__icecream.f76fef56",
+    "branch": "gruns__icecream.f76fef56.lm_rewrite__8crq4shx",
+    "start_commit": "4baa9eb4d4da04c32f6b2ff88d9ddc96effdc30d",
+    "git_static_audit": {
+      "hidden_test_paths": [
+        "tests/test_icecream.py"
+      ],
+      "inspected_diff_sha256": "0b3baf9902de4a22f25bcffd7c654bc9717db102113c6aa5dbfa4afa661eecbe",
+      "official_test_files_in_verifier": 2,
+      "production_paths": [
+        "icecream/icecream.py"
+      ],
+      "raw_patch_direction": "mutation",
+      "starting_tree": "654a2d7a4dc6c4691e2cde4e4cbbc4170dbd810e",
+      "status": "verified_static_tree",
+      "upstream_clean_commit": "9f9af7188fdb8154485a7b60b1276db25683b28e",
+      "verifier_commit": "5312bd9ce33d89e9f9a9fd5b4f09109d2955db23"
+    }
+  },
+  "scoring": {
+    "policy": "official expected F2P/P2P node IDs; exact PASSED; separate Harbor sandbox",
+    "status": "static_only",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "FAIL_TO_PASS": 6,
+    "PASS_TO_PASS": 31
+  },
+  "difficulty_basis": "验收覆盖上下文、容器、换行缩进和长度决策",
+  "image": {
+    "reference": "jyangballin/swesmith.x86_64.gruns_1776_icecream.f76fef56@sha256:3cf1121749e2b8a84b1ebe4a55c8797c002a86d27b92790e0c80cecf85d04f6c",
+    "platform": "linux/amd64",
+    "tag_digest": "sha256:3cf1121749e2b8a84b1ebe4a55c8797c002a86d27b92790e0c80cecf85d04f6c",
+    "manifest_digest": "sha256:3cf1121749e2b8a84b1ebe4a55c8797c002a86d27b92790e0c80cecf85d04f6c"
+  },
+  "goal": "修复 ic 对多行文本和长参数列表的换行和缩进",
+  "domain_detail": "debug output formatting",
+  "fingerprints": {
+    "raw_reference_patch_sha256": "85c9c03dfb1a256988255355cea8049216d6dbdd7bb22ce1d6b5df1b0aed1ae4",
+    "official_test_ids_sha256": "37da31bfda2864c375541bce3d5cc51e3e7b39206742de9e8266fff607051981"
+  },
+  "execution_status": "not_run",
+  "files_sha256": {
+    "environment/Dockerfile": "6245641aac1a5825763464d8b8eb813c39f0ed91e596870bb35d7ed93e11caf9",
+    "environment/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "environment/collect.sh": "a34dfa9bbad8a41d0a6169293a6fead8eb63260f1622715a4edcb5e09748f5fb",
+    "instruction.md": "85c8f8c4b027014e928622467307870c72a2f555d4d8c37efca86099e7109876",
+    "preflight-case.json": "c2d498cb1a403c40336eedac5d0031af9a30e87f17d41c7274bf9845bf06a693",
+    "task.toml": "a82e8b3a579ab374744a62210c4ff34d6858a3f1470b25c28fdfec6b0c5d539a",
+    "tests/Dockerfile": "9b4f95c023ab825209b624b273a6002dc06910172eac4dbb6e2d6193f1406a74",
+    "tests/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "tests/config.json": "db3225d94cce264eac272498656f4fb4492888288709bc55df2605cc8c0279df",
+    "tests/score.py": "af0dccb31fae9878d557e35c186e815a7f9b9d3919ce817a2c5af17e241ca227",
+    "tests/test.sh": "7b117157751464c6dbebe8998a34743ea80def2b956becc61d3190f1e6d3bb85"
+  },
+  "builder_scope_rating": {
+    "difficulty": "medium",
+    "basis": {
+      "authored_patch_files": 1,
+      "authored_patch_directories": 1,
+      "raw_patch_lines_changed": 77,
+      "official_fail_to_pass": 6,
+      "context": "Patch topology and expected behavior counts, not measured agent difficulty."
+    }
+  },
+  "category_ids": [
+    "DEV",
+    "DEV.language",
+    "DEV.language.runtime_inspection"
+  ],
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "语言与代码分析",
+    "运行时检查与调试"
+  ],
+  "catalogue_functional_type": "developer_tools_languages"
+}

@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/dunamai",
+  "parent_commit": "19e3c5c5eb1a8f57afa86e5d3a2ce40878c5b048",
+  "distributions": [
+    "dunamai"
+  ],
+  "imports": [
+    "dunamai"
+  ]
+}

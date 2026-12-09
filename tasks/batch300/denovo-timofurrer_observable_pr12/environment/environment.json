@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/observable",
+  "parent_commit": "cacdb7efb5ba3f9ef7a74fb03c6941295abb08ca",
+  "distributions": [
+    "observable"
+  ],
+  "imports": [
+    "observable"
+  ]
+}

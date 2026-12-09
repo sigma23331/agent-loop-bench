@@ -1,0 +1,50 @@
+{
+  "difficulty": "hard",
+  "anchor_id": "pre-commit_pre-commit-mirror-maker_pr-1",
+  "goal": "实现多个可独立运行的 Git pre-commit 检查程序",
+  "difficulty_basis": "各入口拥有不同文件处理和退出约定，还需一致整合 hook 配置",
+  "anchor_basis": "锚也使用 pre-commit 工具链，候选交付完整检查器集合",
+  "category_ids": [
+    "DEV",
+    "DEV.packaging",
+    "DEV.packaging.version_control"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-pre-commit_pre-commit-hooks_pr1202",
+  "instance_id": "pre-commit_pre-commit-hooks_pr1202",
+  "task_path": "denovo/denovo-pre-commit_pre-commit-hooks_pr1202",
+  "benchmark": "DeNovoSWE",
+  "repository": "pre-commit/pre-commit-hooks",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 452,
+  "source_byte_offset": 213488720,
+  "source_byte_length": 210026,
+  "source_row_sha256": "d7925923ff45522850a690a002f6bdd1df3b3e09cfdc71bf29ead82a0bbc025e",
+  "document_sha256": "4b406612d3ffe406644834928db4e8fc02a7a5c0fc93e2f5faae9cb413bfa7d6",
+  "test_patch_sha256": "57781a579f2e7ad9f212cbb4abaa4567b4753458c38d32d1953cb329247b9dc5",
+  "upstream_image": "aweaiteam/denovoswe:pre-commit_pre-commit-hooks_pr1202",
+  "base_image": "aweaiteam/denovoswe@sha256:ab5c6d987f18df7f4508f4e87f00c65995d2897d9991cfc197664e4e95cdb495",
+  "parent_commit": "9ba250d7b35601b5ad49f661ce18783127d0b41c",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 379,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 64875,
+    "offset": 2112482920,
+    "sha256": "2d135658074fdb089063fc74bbe72058bdf0628f1084759f4fad3040ec119137"
+  },
+  "original_license_spdx": "MIT",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "构建与包管理",
+    "版本控制与项目流程"
+  ],
+  "catalogue_functional_type": "developer_tools_languages"
+}

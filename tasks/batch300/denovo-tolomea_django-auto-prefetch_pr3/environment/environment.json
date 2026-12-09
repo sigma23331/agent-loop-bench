@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/django-auto-prefetch",
+  "parent_commit": "afe19a66d711f6576f9777b2684c1997d58c1e22",
+  "distributions": [
+    "django-auto-prefetch"
+  ],
+  "imports": [
+    "auto_prefetch"
+  ]
+}

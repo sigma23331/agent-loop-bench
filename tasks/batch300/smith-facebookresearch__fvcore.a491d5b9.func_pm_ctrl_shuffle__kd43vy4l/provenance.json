@@ -1,0 +1,101 @@
+{
+  "task_id": "smith-facebookresearch__fvcore.a491d5b9.func_pm_ctrl_shuffle__kd43vy4l",
+  "instance_id": "facebookresearch__fvcore.a491d5b9.func_pm_ctrl_shuffle__kd43vy4l",
+  "task_path": "smith/smith-facebookresearch__fvcore.a491d5b9.func_pm_ctrl_shuffle__kd43vy4l",
+  "benchmark": "SWE-smith",
+  "repository": "facebookresearch/fvcore",
+  "repository_family": "facebookresearch/fvcore",
+  "task_form": "existing_repository_repair",
+  "taxonomy": "科学计算与数据分析",
+  "language": "python",
+  "difficulty": "easy",
+  "difficulty_confidence": "medium",
+  "anchor_id": "rubik__radon.54b88e58.func_pm_ctrl_shuffle__ohfeo0v6",
+  "old_anchor_id": "T68",
+  "anchor_basis": "同为既有仓库维护，均需核对现有统计规则须对不同输入形状或聚合范围给出正确数字。候选目标为“修复 matmul_flop_jit 对矩阵乘及广播形状的计算”，训练锚针对Radon 复杂度均值统计。",
+  "source": {
+    "dataset": "SWE-bench/SWE-smith",
+    "revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+    "file": "data/train-00009-of-00011.parquet",
+    "file_sha256": "74dcce80661ef5bbb700709f05e1b23f5934fbd9fece160201c6aa0a86aa9d61",
+    "row_group": 5,
+    "row_in_group": 712,
+    "row_in_file": 5712,
+    "row_sha256": "66abaff756fdaa5bec9e50eaf32e6f8ee290942a66f37de26050bc048b338d05",
+    "harness": "SWE-bench/SWE-smith@9b74ac08118a85c39c356802f7961893af73e07f",
+    "mirror": "https://github.com/swesmith/facebookresearch__fvcore.a491d5b9",
+    "branch": "facebookresearch__fvcore.a491d5b9.func_pm_ctrl_shuffle__kd43vy4l",
+    "start_commit": "c7d1cf11a00fc0e7ef4ce6c3b7a56b59e9bc93f4",
+    "git_static_audit": {
+      "hidden_test_paths": [
+        "tests/test_flop_count.py"
+      ],
+      "inspected_diff_sha256": "1a293354aa862bff315c4c99baf8451db5de931e70d58a9de359775123145a28",
+      "official_test_files_in_verifier": 24,
+      "production_paths": [
+        "fvcore/nn/jit_handles.py"
+      ],
+      "raw_patch_direction": "mutation",
+      "starting_tree": "c57315e9f462760a5e32549498aba6617cd449d5",
+      "status": "verified_static_tree",
+      "upstream_clean_commit": "a06ad86ea1d5e3c7990eede36b8be396ce140ae3",
+      "verifier_commit": "6ca43571298436102e8f3daccb9e8246c0bdcd04"
+    }
+  },
+  "scoring": {
+    "policy": "official expected F2P/P2P node IDs; exact PASSED; separate Harbor sandbox",
+    "status": "static_only",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "FAIL_TO_PASS": 3,
+    "PASS_TO_PASS": 137
+  },
+  "difficulty_basis": "已给出未定义标识符，验收还覆盖不同形状与 torch.mm",
+  "image": {
+    "reference": "jyangballin/swesmith.x86_64.facebookresearch_1776_fvcore.a491d5b9@sha256:2e35005df8560abd2d1c7797f3d9d6d0e98ef12a3b2e18a05d7d5720364f3902",
+    "platform": "linux/amd64",
+    "tag_digest": "sha256:2e35005df8560abd2d1c7797f3d9d6d0e98ef12a3b2e18a05d7d5720364f3902",
+    "manifest_digest": "sha256:2e35005df8560abd2d1c7797f3d9d6d0e98ef12a3b2e18a05d7d5720364f3902"
+  },
+  "goal": "修复 matmul_flop_jit 对矩阵乘及广播形状的计算",
+  "domain_detail": "numerical and machine-learning utility functions",
+  "fingerprints": {
+    "raw_reference_patch_sha256": "92347e0e67c4754470ef965221b59ee75a8430ab79fb42a5d40d1b9377175b13",
+    "official_test_ids_sha256": "fae68e4410a48d09631fbb2f727ef22d60f88b4160ad4dc1f4fa0403cb5d66c3"
+  },
+  "execution_status": "not_run",
+  "files_sha256": {
+    "environment/Dockerfile": "94356ace035255d44e6b6c4d3575a5cca18d221d0ef55c291b53596a037f67a5",
+    "environment/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "environment/collect.sh": "dec00f0fad7798dc87695ee2ded971c67b1561026136a61a64f0be67833c18b9",
+    "instruction.md": "ea7cbd0fdcd569d643d9a3914c67ab03a358059a9cf5f66376e1bd812f1e74a3",
+    "preflight-case.json": "4fdd3ee2bd3c702d622799897babf2950e37822f799f6a46713fd1de8dc8b11e",
+    "task.toml": "adfce1afcbc7134722c62f6c5c1e0421f4a0e96116586fe344d809ba7e15f960",
+    "tests/Dockerfile": "eaa14b80e4a151c73315bdc406055f1310498dfdf5b53f07faad2392a58680ed",
+    "tests/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "tests/config.json": "fe2187a58c8b066127d7b598db0ba932c9b20ba5b45e07e84e64d81fd19a41fe",
+    "tests/score.py": "af0dccb31fae9878d557e35c186e815a7f9b9d3919ce817a2c5af17e241ca227",
+    "tests/test.sh": "7b117157751464c6dbebe8998a34743ea80def2b956becc61d3190f1e6d3bb85"
+  },
+  "builder_scope_rating": {
+    "difficulty": "easy",
+    "basis": {
+      "authored_patch_files": 1,
+      "authored_patch_directories": 1,
+      "raw_patch_lines_changed": 3,
+      "official_fail_to_pass": 3,
+      "context": "Patch topology and expected behavior counts, not measured agent difficulty."
+    }
+  },
+  "category_ids": [
+    "ML",
+    "ML.training",
+    "ML.training.model_instrumentation"
+  ],
+  "category_labels": [
+    "机器学习／AI软件",
+    "训练与优化",
+    "模型统计与训练状态"
+  ],
+  "catalogue_functional_type": "scientific_data_analysis"
+}

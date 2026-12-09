@@ -1,0 +1,50 @@
+{
+  "difficulty": "easy",
+  "anchor_id": "matthewwardrop_interface_meta_pr2",
+  "goal": "实现 Python 观察者的注册、移除和事件通知组件",
+  "difficulty_basis": "交付主要为有限的订阅接口与调用顺序",
+  "anchor_basis": "锚同为 Python 接口机制，候选实现事件订阅关系",
+  "category_ids": [
+    "UTIL",
+    "UTIL.structures",
+    "UTIL.structures.functional"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-timofurrer_observable_pr12",
+  "instance_id": "timofurrer_observable_pr12",
+  "task_path": "denovo/denovo-timofurrer_observable_pr12",
+  "benchmark": "DeNovoSWE",
+  "repository": "timofurrer/observable",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 173,
+  "source_byte_offset": 53474553,
+  "source_byte_length": 46217,
+  "source_row_sha256": "0dd237c6e16d0d60fb37b7ec414772978d9f26234a489cd1ee2ed176a2c7db8d",
+  "document_sha256": "67792d234b1c86eaacb11281169897e422a9c9a2ab7b1f90c499c3de4ded10aa",
+  "test_patch_sha256": "01d15e2f20ef122567ea4d91e6909771c4c0765e8d172b02961cea93130c540b",
+  "upstream_image": "aweaiteam/denovoswe:timofurrer_observable_pr12",
+  "base_image": "aweaiteam/denovoswe@sha256:c6cf69cb472b9781578ad691092d04de80f9e2fe0be7f505900e3ea096c1926b",
+  "parent_commit": "cacdb7efb5ba3f9ef7a74fb03c6941295abb08ca",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 18,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 83354,
+    "offset": 1874540456,
+    "sha256": "6a97a261b79c1b4ee102d68ec7339c182c3277d61426362620d7aeb212ad1645"
+  },
+  "original_license_spdx": "MIT",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "通用工具、配置与数据结构",
+    "数据结构与函数工具",
+    "函数式工具"
+  ],
+  "catalogue_functional_type": "data_structures_validation_config"
+}

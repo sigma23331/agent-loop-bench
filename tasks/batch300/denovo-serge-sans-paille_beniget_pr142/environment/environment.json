@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/beniget",
+  "parent_commit": "8e96edd5824f26d90d875fd9c6ab3b98f03d181f",
+  "distributions": [
+    "beniget"
+  ],
+  "imports": [
+    "beniget"
+  ]
+}

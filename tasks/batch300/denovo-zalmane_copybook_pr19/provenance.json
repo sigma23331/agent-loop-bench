@@ -1,0 +1,50 @@
+{
+  "difficulty": "medium",
+  "anchor_id": "brendanarnold_py-fortranformat_pr31",
+  "goal": "实现 COBOL copybook 字段及记录布局解析",
+  "difficulty_basis": "数据类型、层级、长度与固定宽度字段需要同时匹配",
+  "anchor_basis": "锚也解析固定宽度格式，候选从 copybook 读取布局",
+  "category_ids": [
+    "DATA",
+    "DATA.storage",
+    "DATA.storage.data_interchange"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-zalmane_copybook_pr19",
+  "instance_id": "zalmane_copybook_pr19",
+  "task_path": "denovo/denovo-zalmane_copybook_pr19",
+  "benchmark": "DeNovoSWE",
+  "repository": "zalmane/copybook",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 48,
+  "source_byte_offset": 6446178,
+  "source_byte_length": 71134,
+  "source_row_sha256": "6f826a159b572bcb3ba389445d112ce025f3247760de8da2a8cbf5b6b2a18d9a",
+  "document_sha256": "89cf45f756730de1daf6f6c9a2c46faf5f09b4e6f3d836acda182a9174f0d410",
+  "test_patch_sha256": "38a13aefda59b07c3a9d30531b33d58813a765c8e06800b44dd7e6f1cbebd6e1",
+  "upstream_image": "aweaiteam/denovoswe:zalmane_copybook_pr19",
+  "base_image": "aweaiteam/denovoswe@sha256:7a6930482fdee4ca66064ae88f41650a4b58062ee52140da8f49b280ef9b9513",
+  "parent_commit": "77bc8bd7dad6f09277eefdb46213e15a3833d91e",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 22,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 176212075,
+    "offset": 2159895504,
+    "sha256": "230e473e0597a37f72b3f689975fe2ebd51c4547458f66dd777c947978da6c48"
+  },
+  "original_license_spdx": "MIT",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "数据库与存储",
+    "存储组件",
+    "数据记录与交换格式"
+  ],
+  "catalogue_functional_type": "data_access_storage"
+}

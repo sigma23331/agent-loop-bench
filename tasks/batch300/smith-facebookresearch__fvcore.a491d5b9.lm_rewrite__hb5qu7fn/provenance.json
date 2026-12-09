@@ -1,0 +1,101 @@
+{
+  "task_id": "smith-facebookresearch__fvcore.a491d5b9.lm_rewrite__hb5qu7fn",
+  "instance_id": "facebookresearch__fvcore.a491d5b9.lm_rewrite__hb5qu7fn",
+  "task_path": "smith/smith-facebookresearch__fvcore.a491d5b9.lm_rewrite__hb5qu7fn",
+  "benchmark": "SWE-smith",
+  "repository": "facebookresearch/fvcore",
+  "repository_family": "facebookresearch/fvcore",
+  "task_form": "existing_repository_repair",
+  "taxonomy": "科学计算与数据分析",
+  "language": "python",
+  "difficulty": "easy",
+  "difficulty_confidence": "medium",
+  "anchor_id": "rubik__radon.54b88e58.func_pm_ctrl_shuffle__ohfeo0v6",
+  "old_anchor_id": "T68",
+  "anchor_basis": "同为既有仓库维护，均需核对现有统计规则须对不同输入形状或聚合范围给出正确数字。候选目标为“恢复卷积和线性层的 c2_msra_fill 初始化”，训练锚针对Radon 复杂度均值统计。",
+  "source": {
+    "dataset": "SWE-bench/SWE-smith",
+    "revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+    "file": "data/train-00009-of-00011.parquet",
+    "file_sha256": "74dcce80661ef5bbb700709f05e1b23f5934fbd9fece160201c6aa0a86aa9d61",
+    "row_group": 5,
+    "row_in_group": 794,
+    "row_in_file": 5794,
+    "row_sha256": "5d67746f27ae39819336bd2a6f544e583755a037d0d013cacaa544b01fc14545",
+    "harness": "SWE-bench/SWE-smith@9b74ac08118a85c39c356802f7961893af73e07f",
+    "mirror": "https://github.com/swesmith/facebookresearch__fvcore.a491d5b9",
+    "branch": "facebookresearch__fvcore.a491d5b9.lm_rewrite__hb5qu7fn",
+    "start_commit": "4b0da89154f943d49c643388c71ed1bc9f68c8c5",
+    "git_static_audit": {
+      "hidden_test_paths": [
+        "tests/test_weight_init.py"
+      ],
+      "inspected_diff_sha256": "9881b7616d3bb7e493894c2a3bd645d8bee09b6624d30b4db5ac6ff0b016d82c",
+      "official_test_files_in_verifier": 24,
+      "production_paths": [
+        "fvcore/nn/weight_init.py"
+      ],
+      "raw_patch_direction": "mutation",
+      "starting_tree": "458a4f0a20707deead0d9568d1f3bcc28c79b443",
+      "status": "verified_static_tree",
+      "upstream_clean_commit": "a06ad86ea1d5e3c7990eede36b8be396ce140ae3",
+      "verifier_commit": "700c147839e48ce0fe8119c01344156dc9a4a8ce"
+    }
+  },
+  "scoring": {
+    "policy": "official expected F2P/P2P node IDs; exact PASSED; separate Harbor sandbox",
+    "status": "static_only",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "FAIL_TO_PASS": 2,
+    "PASS_TO_PASS": 138
+  },
+  "difficulty_basis": "同一初始化 API 与明确的两类层，目标边界局部",
+  "image": {
+    "reference": "jyangballin/swesmith.x86_64.facebookresearch_1776_fvcore.a491d5b9@sha256:2e35005df8560abd2d1c7797f3d9d6d0e98ef12a3b2e18a05d7d5720364f3902",
+    "platform": "linux/amd64",
+    "tag_digest": "sha256:2e35005df8560abd2d1c7797f3d9d6d0e98ef12a3b2e18a05d7d5720364f3902",
+    "manifest_digest": "sha256:2e35005df8560abd2d1c7797f3d9d6d0e98ef12a3b2e18a05d7d5720364f3902"
+  },
+  "goal": "恢复卷积和线性层的 c2_msra_fill 初始化",
+  "domain_detail": "numerical and machine-learning utility functions",
+  "fingerprints": {
+    "raw_reference_patch_sha256": "1a70cccfa0168fd50cd7ba7d90a45f8f1dce859704ab225253a3dbfc12f55fb2",
+    "official_test_ids_sha256": "79f6180c54273b4b96094c6e98ceb441ec6a4c52464a31a69e17d2e91ea546dc"
+  },
+  "execution_status": "not_run",
+  "files_sha256": {
+    "environment/Dockerfile": "4bbebc42c37c2a21abdbb36130e0a5e5ac8f9084c1ea58487e450c359ae5b894",
+    "environment/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "environment/collect.sh": "dec00f0fad7798dc87695ee2ded971c67b1561026136a61a64f0be67833c18b9",
+    "instruction.md": "c4a347f36979c8800d372317542d91ef633b9b220e432786678dc257f686efc8",
+    "preflight-case.json": "f4ddd7874386331181ff7e4f5900f0a1ce82a558a5a198712fc58b8692eeb991",
+    "task.toml": "9d48da26dc1de721be90e052eec47fecc41f294c909c49051458e0bd8dadb6f9",
+    "tests/Dockerfile": "bef3ec0ac36834a71a9864b2fc854952615a141d3139d27cb23ba6b3c4d60296",
+    "tests/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "tests/config.json": "1d2f68c1b999787dcf02913153bd35bc57be570b6d8957aade0b704680099d89",
+    "tests/score.py": "af0dccb31fae9878d557e35c186e815a7f9b9d3919ce817a2c5af17e241ca227",
+    "tests/test.sh": "7b117157751464c6dbebe8998a34743ea80def2b956becc61d3190f1e6d3bb85"
+  },
+  "builder_scope_rating": {
+    "difficulty": "easy",
+    "basis": {
+      "authored_patch_files": 1,
+      "authored_patch_directories": 1,
+      "raw_patch_lines_changed": 10,
+      "official_fail_to_pass": 2,
+      "context": "Patch topology and expected behavior counts, not measured agent difficulty."
+    }
+  },
+  "category_ids": [
+    "ML",
+    "ML.training",
+    "ML.training.model_instrumentation"
+  ],
+  "category_labels": [
+    "机器学习／AI软件",
+    "训练与优化",
+    "模型统计与训练状态"
+  ],
+  "catalogue_functional_type": "scientific_data_analysis"
+}

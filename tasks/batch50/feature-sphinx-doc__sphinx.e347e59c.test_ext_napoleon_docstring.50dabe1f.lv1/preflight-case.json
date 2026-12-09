@@ -1,0 +1,11 @@
+{
+  "id": "feature-sphinx-doc__sphinx.e347e59c.test_ext_napoleon_docstring.50dabe1f.lv1",
+  "path": "tasks/batch50/feature-sphinx-doc__sphinx.e347e59c.test_ext_napoleon_docstring.50dabe1f.lv1",
+  "workspace": "/testbed",
+  "python": "/usr/local/bin/python",
+  "kind": "pytest",
+  "reference_available": true,
+  "base_image": "agent-loop-batch50-sphinx-deps:20261126",
+  "created_at": "2026-11-26T14:54:40.002972+00:00",
+  "model_calls": 0
+}

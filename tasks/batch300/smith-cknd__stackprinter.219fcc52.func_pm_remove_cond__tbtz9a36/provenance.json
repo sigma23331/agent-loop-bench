@@ -1,0 +1,101 @@
+{
+  "task_id": "smith-cknd__stackprinter.219fcc52.func_pm_remove_cond__tbtz9a36",
+  "instance_id": "cknd__stackprinter.219fcc52.func_pm_remove_cond__tbtz9a36",
+  "task_path": "smith/smith-cknd__stackprinter.219fcc52.func_pm_remove_cond__tbtz9a36",
+  "benchmark": "SWE-smith",
+  "repository": "cknd/stackprinter",
+  "repository_family": "cknd/stackprinter",
+  "task_form": "existing_repository_repair",
+  "taxonomy": "开发工具与编程语言",
+  "language": "python",
+  "difficulty": "easy",
+  "difficulty_confidence": "medium",
+  "anchor_id": "pylint-dev__astroid.b114f6b5.func_pm_remove_assign__07n9cz9h",
+  "old_anchor_id": "T38",
+  "anchor_basis": "同为既有仓库维护，均需核对源码或运行状态检查对局部变量和赋值作用域的依赖。候选目标为“修复 get_info 处理 frame 对象时的未初始化变量”，训练锚针对Astroid 函数签名检查的局部变量。",
+  "source": {
+    "dataset": "SWE-bench/SWE-smith",
+    "revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+    "file": "data/train-00000-of-00011.parquet",
+    "file_sha256": "c9078e71de617fcb1c6e2719b79f09890e93c3e88a61c5ee9cd7bb79850d714d",
+    "row_group": 2,
+    "row_in_group": 767,
+    "row_in_file": 2767,
+    "row_sha256": "b9b8ac0f6a9216d26ef0d7a6cb42058d04f178475b376400b2a8e455f2df777f",
+    "harness": "SWE-bench/SWE-smith@9b74ac08118a85c39c356802f7961893af73e07f",
+    "mirror": "https://github.com/swesmith/cknd__stackprinter.219fcc52",
+    "branch": "cknd__stackprinter.219fcc52.func_pm_remove_cond__tbtz9a36",
+    "start_commit": "1a5d848f2cb2ef3a3ede2235194edb8c5ec6ae89",
+    "git_static_audit": {
+      "hidden_test_paths": [
+        "tests/test_formatting.py"
+      ],
+      "inspected_diff_sha256": "072127fc5417ae852b71ba0a028c6d72ca9ab2aea1734808b40392eb46c11a06",
+      "official_test_files_in_verifier": 3,
+      "production_paths": [
+        "stackprinter/extraction.py"
+      ],
+      "raw_patch_direction": "mutation",
+      "starting_tree": "53418e9403e5de6491e7f9b771bd2532fe65a2b7",
+      "status": "verified_static_tree",
+      "upstream_clean_commit": "60ab1766145487cbfb0d7c2fab2f5f1045c8de5b",
+      "verifier_commit": "709a712883674ffc7d759fced6ca817dccb539d4"
+    }
+  },
+  "scoring": {
+    "policy": "official expected F2P/P2P node IDs; exact PASSED; separate Harbor sandbox",
+    "status": "static_only",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "FAIL_TO_PASS": 1,
+    "PASS_TO_PASS": 5
+  },
+  "difficulty_basis": "帧输入和目标方法明确，局部变量契约",
+  "image": {
+    "reference": "jyangballin/swesmith.x86_64.cknd_1776_stackprinter.219fcc52@sha256:d9e850c047b2555c62b1105db939c00d298f90985a1516dd75839fc7d7247de8",
+    "platform": "linux/amd64",
+    "tag_digest": "sha256:d9e850c047b2555c62b1105db939c00d298f90985a1516dd75839fc7d7247de8",
+    "manifest_digest": "sha256:d9e850c047b2555c62b1105db939c00d298f90985a1516dd75839fc7d7247de8"
+  },
+  "goal": "修复 get_info 处理 frame 对象时的未初始化变量",
+  "domain_detail": "Python traceback rendering",
+  "fingerprints": {
+    "raw_reference_patch_sha256": "7a96031b0631e7e773dc3bf96d82e90a1305b1f858a9ca988770871ec8a95583",
+    "official_test_ids_sha256": "c6ba5051f5a06140fa69b30b53c2facbe37ba6e25ab3852704496848bc1e1322"
+  },
+  "execution_status": "not_run",
+  "files_sha256": {
+    "environment/Dockerfile": "54e2fbcafa35b7d4d845b40853afdcce43c07eaf7fa37433289244bbd97b9138",
+    "environment/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "environment/collect.sh": "12847b0b3b291664832db608d611a4ad2216b1be736ff0195bba009d0809eff5",
+    "instruction.md": "0dd47796c5438e3066f404bd3333083a75b7b63f17a6b17d87f16fa163b4a575",
+    "preflight-case.json": "789ba0a8fcfb6204676eadeb6a0afe584b1f27313de27f7dccf1e2524848d52f",
+    "task.toml": "f74142b66a95be72bc91964ee127ab64cef9e202479ecee48ca80b1fe3ad141d",
+    "tests/Dockerfile": "9fbba8f9a703a2ce0ed79d8216b17d1df2750793f2e202580b463e2fff4b10af",
+    "tests/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "tests/config.json": "8d9eba29cb9ce619099b06f30837d9e83c63d321178934a767d529c463767af6",
+    "tests/score.py": "af0dccb31fae9878d557e35c186e815a7f9b9d3919ce817a2c5af17e241ca227",
+    "tests/test.sh": "7b117157751464c6dbebe8998a34743ea80def2b956becc61d3190f1e6d3bb85"
+  },
+  "builder_scope_rating": {
+    "difficulty": "easy",
+    "basis": {
+      "authored_patch_files": 1,
+      "authored_patch_directories": 1,
+      "raw_patch_lines_changed": 6,
+      "official_fail_to_pass": 1,
+      "context": "Patch topology and expected behavior counts, not measured agent difficulty."
+    }
+  },
+  "category_ids": [
+    "DEV",
+    "DEV.language",
+    "DEV.language.runtime_inspection"
+  ],
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "语言与代码分析",
+    "运行时检查与调试"
+  ],
+  "catalogue_functional_type": "developer_tools_languages"
+}

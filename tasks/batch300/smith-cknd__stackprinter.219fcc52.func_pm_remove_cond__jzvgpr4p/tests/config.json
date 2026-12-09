@@ -1,0 +1,16 @@
+{
+  "FAIL_TO_PASS": [
+    "tests/test_formatting.py::test_frame_formatting",
+    "tests/test_formatting.py::test_exception_formatting",
+    "tests/test_source_inspection.py::test_source_annotation"
+  ],
+  "PASS_TO_PASS": [
+    "tests/test_formatting.py::test_none_tuple_formatting",
+    "tests/test_formatting.py::test_none_value_formatting",
+    "tests/test_frame_inspection.py::test_frameinfo",
+    "tests/test_utils.py::test_match"
+  ],
+  "source_roots": [
+    "stackprinter"
+  ]
+}

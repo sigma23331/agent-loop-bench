@@ -1,0 +1,50 @@
+{
+  "difficulty": "hard",
+  "anchor_id": "asottile_astpretty_pr100",
+  "goal": "实现 Python AST 定义与依赖链分析",
+  "difficulty_basis": "语法作用域、分支与引用关系贯穿多个 visitor 阶段",
+  "anchor_basis": "锚也处理 Python AST，候选追踪语义依赖而非格式输出",
+  "category_ids": [
+    "DEV",
+    "DEV.language",
+    "DEV.language.dependency_discovery"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-serge-sans-paille_beniget_pr142",
+  "instance_id": "serge-sans-paille_beniget_pr142",
+  "task_path": "denovo/denovo-serge-sans-paille_beniget_pr142",
+  "benchmark": "DeNovoSWE",
+  "repository": "serge-sans-paille/beniget",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 27,
+  "source_byte_offset": 2873720,
+  "source_byte_length": 212337,
+  "source_row_sha256": "198b935d5cc7868e4eb1fa536843e593c5ab7189e1e13df469b347b0beaf0698",
+  "document_sha256": "c3a50d442b2eefa5d64a49809de54de31d69aae5ad7762bf2436597a05c9bd7e",
+  "test_patch_sha256": "57006f1b8d1480b6185c683707abd05b62450d1bdd98ce47cbe1d8272de31c42",
+  "upstream_image": "aweaiteam/denovoswe:serge-sans-paille_beniget_pr142",
+  "base_image": "aweaiteam/denovoswe@sha256:7c231f55cca646344c337baccae2f498d8d9af82e8e9ffe2a7b97eec8b5b1de4",
+  "parent_commit": "8e96edd5824f26d90d875fd9c6ab3b98f03d181f",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 562,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 57168,
+    "offset": 213698746,
+    "sha256": "7dac301aa3545be3f6cbaeb85a27618e3c3c664b382f2e1ac1b514b1203c045d"
+  },
+  "original_license_spdx": "BSD-3-Clause",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "语言与代码分析",
+    "模块依赖分析"
+  ],
+  "catalogue_functional_type": "developer_tools_languages"
+}

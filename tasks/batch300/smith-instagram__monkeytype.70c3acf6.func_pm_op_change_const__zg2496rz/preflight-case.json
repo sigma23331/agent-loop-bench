@@ -1,0 +1,25 @@
+{
+  "status": "static_only",
+  "instance_id": "Instagram__MonkeyType.70c3acf6.func_pm_op_change_const__zg2496rz",
+  "model_calls": 0,
+  "expected_controls": {
+    "blank_reward": 0,
+    "reference_reward": 1
+  },
+  "runtime_controls": {
+    "blank": "not_run",
+    "reference": "not_run"
+  },
+  "image_manifest_resolved": true,
+  "image_pulled": false,
+  "source_start_commit": "80697590c8e4e816cdd6830ab0fa56d7331b213a",
+  "hidden_test_restore_commit": "70b5f419c61b58df2bf753266bdb117ca8dc6110",
+  "git_static_tree_audited": true,
+  "score_mode": "separate Harbor verifier",
+  "build_guard": "imports must resolve to /testbed; other active Conda copies and base site-packages copies fail",
+  "known_unverified": [
+    "container build and editable import locality guard",
+    "blank and reference scoring",
+    "runtime test fixtures and environment compatibility"
+  ]
+}

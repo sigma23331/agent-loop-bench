@@ -1,0 +1,101 @@
+{
+  "task_id": "smith-scrapy__scrapy.35212ec5.func_pm_remove_assign__c7swzjwm",
+  "instance_id": "scrapy__scrapy.35212ec5.func_pm_remove_assign__c7swzjwm",
+  "task_path": "smith/smith-scrapy__scrapy.35212ec5.func_pm_remove_assign__c7swzjwm",
+  "benchmark": "SWE-smith",
+  "repository": "scrapy/scrapy",
+  "repository_family": "scrapy/scrapy",
+  "task_form": "existing_repository_repair",
+  "taxonomy": "应用规则与网络接口",
+  "language": "python",
+  "difficulty": "medium",
+  "difficulty_confidence": "medium",
+  "anchor_id": "agronholm__typeguard.b6a7e438.func_pm_remove_wrapper__q7zhg0en",
+  "old_anchor_id": "T05",
+  "anchor_basis": "同为既有仓库维护，均需核对给定输入类型后选择匹配分支并维持回退行为。候选目标为“修复从 Scrapy response 初始化 Selector 的未定义变量”，训练锚针对Typeguard 的 Union 类型检查。",
+  "source": {
+    "dataset": "SWE-bench/SWE-smith",
+    "revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+    "file": "data/train-00007-of-00011.parquet",
+    "file_sha256": "27aa219993d814884296b4798a19bbf8ddbf636e3c0b47578cbaa1fb780a74c2",
+    "row_group": 1,
+    "row_in_group": 722,
+    "row_in_file": 1722,
+    "row_sha256": "b17666af3a8eb1a6256ef2e13853b051834839c73100b65c82c6e0e000c70d65",
+    "harness": "SWE-bench/SWE-smith@9b74ac08118a85c39c356802f7961893af73e07f",
+    "mirror": "https://github.com/swesmith/scrapy__scrapy.35212ec5",
+    "branch": "scrapy__scrapy.35212ec5.func_pm_remove_assign__c7swzjwm",
+    "start_commit": "3d094c66f123736acd92573c5767af7710971982",
+    "git_static_audit": {
+      "hidden_test_paths": [
+        "tests/test_selector.py"
+      ],
+      "inspected_diff_sha256": "880b8e734507e460f543b5dbd151d5bbae77f696aeb5586f3656be0552cfd084",
+      "official_test_files_in_verifier": 1,
+      "production_paths": [
+        "scrapy/selector/unified.py"
+      ],
+      "raw_patch_direction": "mutation",
+      "starting_tree": "f8bb0b5d5615c9608c13966002c772b79c50694d",
+      "status": "verified_static_tree",
+      "upstream_clean_commit": "e6b7862478a4658dca1fabd50971d03395c42d4e",
+      "verifier_commit": "db92ce924a3d6dccc18a6e625e7b67715f651c5b"
+    }
+  },
+  "scoring": {
+    "policy": "official expected F2P/P2P node IDs; exact PASSED; separate Harbor sandbox",
+    "status": "static_only",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "FAIL_TO_PASS": 9,
+    "PASS_TO_PASS": 1
+  },
+  "difficulty_basis": "选择器构造依赖响应类型、编码、根 URL 与 fallback",
+  "image": {
+    "reference": "jyangballin/swesmith.x86_64.scrapy_1776_scrapy.35212ec5@sha256:22ba568522f80d23e883519c4da06f476a1c6ce15d392fa1d67f874a8e012b60",
+    "platform": "linux/amd64",
+    "tag_digest": "sha256:22ba568522f80d23e883519c4da06f476a1c6ce15d392fa1d67f874a8e012b60",
+    "manifest_digest": "sha256:22ba568522f80d23e883519c4da06f476a1c6ce15d392fa1d67f874a8e012b60"
+  },
+  "goal": "修复从 Scrapy response 初始化 Selector 的未定义变量",
+  "domain_detail": "crawler data and lifecycle handling",
+  "fingerprints": {
+    "raw_reference_patch_sha256": "440a5ab0379e755b010e6f370cdff9a097702e136c1c3d396f28bb74eb56826e",
+    "official_test_ids_sha256": "426a0b610305ea80e9782ea2dc548970a9d1b7575476d42f25f08650fadfda99"
+  },
+  "execution_status": "not_run",
+  "files_sha256": {
+    "environment/Dockerfile": "5987dfc65052e8e93bd3479479603f560c90cac794e69ba2dbe87929ef25b381",
+    "environment/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "environment/collect.sh": "2ce3154b1e42e1440eaa6e7a7144c85481566a710ab1937ac9bdafd9fa163bbf",
+    "instruction.md": "5ab5c5441d19861eff693e855cd087294fab85e537c6f79e13e40c23d725e6fb",
+    "preflight-case.json": "9b0d56d4706f0bc4b1dec070cddc62f3f120ceb2b88513c3b96831d9636b0fc4",
+    "task.toml": "da24d5a7b6823218f9e261d8ce7e52182fdf77784b30fa5a289b0cdafa9bbded",
+    "tests/Dockerfile": "b89c6ca4b8ff5bf9893452b4724be9b93789d4dc59dcb752a81140b27c670a17",
+    "tests/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "tests/config.json": "811ff5543542ca19ec2b990815f409caad7488c2ebd1b5541d8db6e3cd46c33f",
+    "tests/score.py": "af0dccb31fae9878d557e35c186e815a7f9b9d3919ce817a2c5af17e241ca227",
+    "tests/test.sh": "7b117157751464c6dbebe8998a34743ea80def2b956becc61d3190f1e6d3bb85"
+  },
+  "builder_scope_rating": {
+    "difficulty": "medium",
+    "basis": {
+      "authored_patch_files": 1,
+      "authored_patch_directories": 1,
+      "raw_patch_lines_changed": 8,
+      "official_fail_to_pass": 9,
+      "context": "Patch topology and expected behavior counts, not measured agent difficulty."
+    }
+  },
+  "category_ids": [
+    "NET",
+    "NET.framework",
+    "NET.framework.compat"
+  ],
+  "category_labels": [
+    "网络协议、Web框架与接口",
+    "Web框架与接口",
+    "Web 框架兼容层"
+  ],
+  "catalogue_functional_type": "application_network"
+}

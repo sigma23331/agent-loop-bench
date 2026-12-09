@@ -1,0 +1,50 @@
+{
+  "difficulty": "medium",
+  "anchor_id": "pgijsbers_admonitions_pr-1",
+  "goal": "实现把 CSS 样式自动内联到 HTML 文档的工具",
+  "difficulty_basis": "选择器优先级、HTML 文档序列化和外部资源匹配需协调",
+  "anchor_basis": "锚也变换标记文档，候选实现 CSS 规则内联",
+  "category_ids": [
+    "TEXT",
+    "TEXT.conversion",
+    "TEXT.conversion.document_transform"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-peterbe_premailer_pr261",
+  "instance_id": "peterbe_premailer_pr261",
+  "task_path": "denovo/denovo-peterbe_premailer_pr261",
+  "benchmark": "DeNovoSWE",
+  "repository": "peterbe/premailer",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 228,
+  "source_byte_offset": 63646757,
+  "source_byte_length": 211247,
+  "source_row_sha256": "4ae4361066ad1ede2d3cc24d764c7adb970eb6326667dd1f52af926a66ff4753",
+  "document_sha256": "eb9cb31abb7d313b3acfbcb4926d127ed374c862fc1622ec7a87fe0948abf8e9",
+  "test_patch_sha256": "da15dcfe083f6587d8c06371806a5a8f653e804b6249e3edc80d90e522c980dd",
+  "upstream_image": "aweaiteam/denovoswe:peterbe_premailer_pr261",
+  "base_image": "aweaiteam/denovoswe@sha256:b82854bbd28dc1260dba55c0c3c6a534935741889e73c62600bc03b35cf58d60",
+  "parent_commit": "b5c543248c104cb04f7441721113ebfe8ae97177",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 92,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 40236,
+    "offset": 3683712769,
+    "sha256": "e4dfbfe80f9a9ba3e7369804ba1cc1ac8dc59e5837fc8097a713209baf2530fa"
+  },
+  "original_license_spdx": "BSD-3-Clause",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "文本、文档与编解码",
+    "格式转换",
+    "文档内容与样式转换"
+  ],
+  "catalogue_functional_type": "text_document_codec"
+}

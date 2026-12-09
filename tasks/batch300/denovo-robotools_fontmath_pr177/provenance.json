@@ -1,0 +1,50 @@
+{
+  "difficulty": "hard",
+  "anchor_id": "manimcommunity_manimpango_pr-1",
+  "goal": "实现 UFO 字体源的插值、缩放及差分工具",
+  "difficulty_basis": "字形、锚点、变换、字距和字体元数据同时保持数值一致",
+  "anchor_basis": "锚也处理字体工具链，候选以设计空间中的字体算术为目标",
+  "category_ids": [
+    "SCI",
+    "SCI.expressions",
+    "SCI.expressions.array_computation"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-robotools_fontmath_pr177",
+  "instance_id": "robotools_fontmath_pr177",
+  "task_path": "denovo/denovo-robotools_fontmath_pr177",
+  "benchmark": "DeNovoSWE",
+  "repository": "robotools/fontmath",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 432,
+  "source_byte_offset": 209113336,
+  "source_byte_length": 188004,
+  "source_row_sha256": "19cae9db31ce6af1fe714ce8406893e12366382fef74530a8d22dffb0d80a662",
+  "document_sha256": "ba5d2f9f527dab53c9f3648d8ca85b1df526859c19d660187715c75517539828",
+  "test_patch_sha256": "21e174b4f677452f3e9fb4b8adb3e2daed54cd03f240d2b1bc142af76d22f378",
+  "upstream_image": "aweaiteam/denovoswe:robotools_fontmath_pr177",
+  "base_image": "aweaiteam/denovoswe@sha256:aea203f45fc75b0c395905b4fc814cb344294317c471c83ad3e9f8a62495240b",
+  "parent_commit": "519da52b9096377d4f02e9743a572b045e109110",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 120,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 5530788,
+    "offset": 3672295881,
+    "sha256": "3f2b70513f85b5bacdd1e52bcc7260a042bf998fbe2dd81bdb5ccef0c6e9ad9c"
+  },
+  "original_license_spdx": "MIT",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "科学计算、数据分析与处理",
+    "数值表达式与计算",
+    "数值运算、数组与微分"
+  ],
+  "catalogue_functional_type": "scientific_data_analysis"
+}

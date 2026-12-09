@@ -1,0 +1,35 @@
+{
+  "workspace": "/workspace/copybook",
+  "archive_sha256": "78bed86ee62aca024be17d280b5f362e748cdae22fa2daa547cfca814210817f",
+  "trusted_files": {
+    "README.md": "35c680f21b583b4d211612c11287f469e5c6bb832980e6c3c109152441425137",
+    "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/test_field.py": "4189a88e5b1477a188b0a13e2f06d5a1e79142731860e9c1489935d87fb5b1d0",
+    "tests/test_field_group.py": "ecd2ec61003978c2110246779eca9b5fdcc2e63a1550bda6eaf5b602681a4b3a",
+    "tests/test_parse_string.py": "5d4d1f01d24e27948d47080329103f1f213425927dd2b3eac9384aa82b533e40"
+  },
+  "passed_ptp": [
+    "tests/test_field.py::test_total_length",
+    "tests/test_field.py::test_total_length_explicit_decimal",
+    "tests/test_field.py::test_total_length_unsigned_implied_decimal",
+    "tests/test_field.py::test_total_length_string",
+    "tests/test_field_group.py::test_total_length_empty_field_group",
+    "tests/test_field_group.py::test_total_length_field_group",
+    "tests/test_field_group.py::test_get_field_by_name",
+    "tests/test_field_group.py::test_redefine_position",
+    "tests/test_field_group.py::test_create_group",
+    "tests/test_field_group.py::test_normalize_reoccurs",
+    "tests/test_field_group.py::test_reoccurs_positions",
+    "tests/test_field_group.py::test_flat_list",
+    "tests/test_parse_string.py::test_parse_string",
+    "tests/test_parse_string.py::test_string_pic_with_leading_0s",
+    "tests/test_parse_string.py::test_redefines_field",
+    "tests/test_parse_string.py::test_occurs_field",
+    "tests/test_parse_string.py::test_char_x_pic",
+    "tests/test_parse_string.py::test_extended_char_pic",
+    "tests/test_parse_string.py::test_ignore_value_clause",
+    "tests/test_parse_string.py::test_plus_sign_control_symbol",
+    "tests/test_parse_string.py::test_minus_sign_control_symbol",
+    "tests/test_parse_string.py::test_explicit_decimal"
+  ]
+}

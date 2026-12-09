@@ -1,0 +1,101 @@
+{
+  "task_id": "smith-facebookresearch__fvcore.a491d5b9.lm_rewrite__7t369tsx",
+  "instance_id": "facebookresearch__fvcore.a491d5b9.lm_rewrite__7t369tsx",
+  "task_path": "smith/smith-facebookresearch__fvcore.a491d5b9.lm_rewrite__7t369tsx",
+  "benchmark": "SWE-smith",
+  "repository": "facebookresearch/fvcore",
+  "repository_family": "facebookresearch/fvcore",
+  "task_form": "existing_repository_repair",
+  "taxonomy": "科学计算与数据分析",
+  "language": "python",
+  "difficulty": "easy",
+  "difficulty_confidence": "medium",
+  "anchor_id": "agronholm__typeguard.b6a7e438.func_pm_ctrl_shuffle__qr98o5at",
+  "old_anchor_id": "T68",
+  "anchor_basis": "同为既有仓库维护，均需核对类型／名称注册和后续引用解析的既有顺序。候选目标为“校验 Transform.register_type 接收函数的签名”，训练锚针对Typeguard 引用解析。",
+  "source": {
+    "dataset": "SWE-bench/SWE-smith",
+    "revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+    "file": "data/train-00009-of-00011.parquet",
+    "file_sha256": "74dcce80661ef5bbb700709f05e1b23f5934fbd9fece160201c6aa0a86aa9d61",
+    "row_group": 5,
+    "row_in_group": 787,
+    "row_in_file": 5787,
+    "row_sha256": "7c6939a71200815fc4ba9d2dea45b5dd3a45e2a3b993d643261bf501c3ddf573",
+    "harness": "SWE-bench/SWE-smith@9b74ac08118a85c39c356802f7961893af73e07f",
+    "mirror": "https://github.com/swesmith/facebookresearch__fvcore.a491d5b9",
+    "branch": "facebookresearch__fvcore.a491d5b9.lm_rewrite__7t369tsx",
+    "start_commit": "e855cefdc23a53acb47c805d73f2f99e29f62439",
+    "git_static_audit": {
+      "hidden_test_paths": [
+        "tests/test_transform.py"
+      ],
+      "inspected_diff_sha256": "1e5c829f5b2caba049b346a1260f70030804128f7597ce928dd875056e1d3cfc",
+      "official_test_files_in_verifier": 24,
+      "production_paths": [
+        "fvcore/transforms/transform.py"
+      ],
+      "raw_patch_direction": "mutation",
+      "starting_tree": "632780b18bc8aca1f7090e55327af054cf3c7995",
+      "status": "verified_static_tree",
+      "upstream_clean_commit": "a06ad86ea1d5e3c7990eede36b8be396ce140ae3",
+      "verifier_commit": "ed1861484bef1a4fd9f089379bbfd74f4893292c"
+    }
+  },
+  "scoring": {
+    "policy": "official expected F2P/P2P node IDs; exact PASSED; separate Harbor sandbox",
+    "status": "static_only",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "FAIL_TO_PASS": 1,
+    "PASS_TO_PASS": 139
+  },
+  "difficulty_basis": "定位单个类型注册方法，F2P 集中在注册和错误反馈",
+  "image": {
+    "reference": "jyangballin/swesmith.x86_64.facebookresearch_1776_fvcore.a491d5b9@sha256:2e35005df8560abd2d1c7797f3d9d6d0e98ef12a3b2e18a05d7d5720364f3902",
+    "platform": "linux/amd64",
+    "tag_digest": "sha256:2e35005df8560abd2d1c7797f3d9d6d0e98ef12a3b2e18a05d7d5720364f3902",
+    "manifest_digest": "sha256:2e35005df8560abd2d1c7797f3d9d6d0e98ef12a3b2e18a05d7d5720364f3902"
+  },
+  "goal": "校验 Transform.register_type 接收函数的签名",
+  "domain_detail": "numerical and machine-learning utility functions",
+  "fingerprints": {
+    "raw_reference_patch_sha256": "ff9779dcb50c70d2fd1fcce29051f2e4c17468300185894c0524311defa05bc8",
+    "official_test_ids_sha256": "c4b1d89ebf2274acd1c5e26a502ec32d86333292f64f0c19fc17178c951ece52"
+  },
+  "execution_status": "not_run",
+  "files_sha256": {
+    "environment/Dockerfile": "ffab22597bfd89e81dfed7719298cb6a963ffbb12c0e5aaccc21af28d394b0a9",
+    "environment/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "environment/collect.sh": "dec00f0fad7798dc87695ee2ded971c67b1561026136a61a64f0be67833c18b9",
+    "instruction.md": "a97286be9a2f94413606438ed734c36be2f0b09711c5c60735b7c3101ca6ed75",
+    "preflight-case.json": "2df28532e12c8ffe2d959d33ca6e8f8075d75ce6a127281d88a8c844d4931fc0",
+    "task.toml": "768c8a4a96e940bcd526d249000f5cbce3c43799b233b8b4e654f0fef2d657ce",
+    "tests/Dockerfile": "aae54433a013b72b1589a7a7ed9a7fd3b6afad04a23f84f95ee819ed625d575f",
+    "tests/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "tests/config.json": "fe50c02adeb36c3b92846c0a0cc88401e14137096a7613825432085ea4b284fd",
+    "tests/score.py": "af0dccb31fae9878d557e35c186e815a7f9b9d3919ce817a2c5af17e241ca227",
+    "tests/test.sh": "7b117157751464c6dbebe8998a34743ea80def2b956becc61d3190f1e6d3bb85"
+  },
+  "builder_scope_rating": {
+    "difficulty": "medium",
+    "basis": {
+      "authored_patch_files": 1,
+      "authored_patch_directories": 1,
+      "raw_patch_lines_changed": 32,
+      "official_fail_to_pass": 1,
+      "context": "Patch topology and expected behavior counts, not measured agent difficulty."
+    }
+  },
+  "category_ids": [
+    "SCI",
+    "SCI.expressions",
+    "SCI.expressions.array_computation"
+  ],
+  "category_labels": [
+    "科学计算、数据分析与处理",
+    "数值表达式与计算",
+    "数值运算、数组与微分"
+  ],
+  "catalogue_functional_type": "scientific_data_analysis"
+}

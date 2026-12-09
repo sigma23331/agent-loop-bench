@@ -1,0 +1,101 @@
+{
+  "task_id": "smith-cknd__stackprinter.219fcc52.func_pm_op_break_chains__zw6byg6p",
+  "instance_id": "cknd__stackprinter.219fcc52.func_pm_op_break_chains__zw6byg6p",
+  "task_path": "smith/smith-cknd__stackprinter.219fcc52.func_pm_op_break_chains__zw6byg6p",
+  "benchmark": "SWE-smith",
+  "repository": "cknd/stackprinter",
+  "repository_family": "cknd/stackprinter",
+  "task_form": "existing_repository_repair",
+  "taxonomy": "开发工具与编程语言",
+  "language": "python",
+  "difficulty": "easy",
+  "difficulty_confidence": "medium",
+  "anchor_id": "pylint-dev__astroid.b114f6b5.func_pm_op_change__nidbl98m",
+  "old_anchor_id": "T38",
+  "anchor_basis": "同为既有仓库维护，均需核对语法／源码定位中的起始位置与偏移传递。候选目标为“修复 head_e 指定时源码注解的头部行数”，训练锚针对Astroid 类及函数节点位置。",
+  "source": {
+    "dataset": "SWE-bench/SWE-smith",
+    "revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+    "file": "data/train-00000-of-00011.parquet",
+    "file_sha256": "c9078e71de617fcb1c6e2719b79f09890e93c3e88a61c5ee9cd7bb79850d714d",
+    "row_group": 2,
+    "row_in_group": 737,
+    "row_in_file": 2737,
+    "row_sha256": "da7748c6bc49570dbd4a8e032480a4284584ff949cb956c15a7f8bd029ebd2f0",
+    "harness": "SWE-bench/SWE-smith@9b74ac08118a85c39c356802f7961893af73e07f",
+    "mirror": "https://github.com/swesmith/cknd__stackprinter.219fcc52",
+    "branch": "cknd__stackprinter.219fcc52.func_pm_op_break_chains__zw6byg6p",
+    "start_commit": "02cff96488742a9fcb8cbfdbeb7b267a07d94aef",
+    "git_static_audit": {
+      "hidden_test_paths": [
+        "tests/test_source_inspection.py"
+      ],
+      "inspected_diff_sha256": "f88f051a8a0fc41de37bc10dd48d9007bc0730a3bdf325a4723fa79a3ed63490",
+      "official_test_files_in_verifier": 4,
+      "production_paths": [
+        "stackprinter/source_inspection.py"
+      ],
+      "raw_patch_direction": "mutation",
+      "starting_tree": "dd4f5e6a38e922353814a76a1d384b0efb9d195a",
+      "status": "verified_static_tree",
+      "upstream_clean_commit": "60ab1766145487cbfb0d7c2fab2f5f1045c8de5b",
+      "verifier_commit": "cb4e17fe591fdc218fd5d72d231e2333febba31d"
+    }
+  },
+  "scoring": {
+    "policy": "official expected F2P/P2P node IDs; exact PASSED; separate Harbor sandbox",
+    "status": "static_only",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "FAIL_TO_PASS": 1,
+    "PASS_TO_PASS": 6
+  },
+  "difficulty_basis": "单个区间计算参数，源码注解直接验收",
+  "image": {
+    "reference": "jyangballin/swesmith.x86_64.cknd_1776_stackprinter.219fcc52@sha256:d9e850c047b2555c62b1105db939c00d298f90985a1516dd75839fc7d7247de8",
+    "platform": "linux/amd64",
+    "tag_digest": "sha256:d9e850c047b2555c62b1105db939c00d298f90985a1516dd75839fc7d7247de8",
+    "manifest_digest": "sha256:d9e850c047b2555c62b1105db939c00d298f90985a1516dd75839fc7d7247de8"
+  },
+  "goal": "修复 head_e 指定时源码注解的头部行数",
+  "domain_detail": "Python traceback rendering",
+  "fingerprints": {
+    "raw_reference_patch_sha256": "8cd46e888533e11d3eb2e4a33dfe96954c89dce1884b87ad652d8ce1dbdbf14d",
+    "official_test_ids_sha256": "fb5e041b33a1df4a8c4cef1260cbd9b6a5a8a7a0241282416c4c21edf3937b2f"
+  },
+  "execution_status": "not_run",
+  "files_sha256": {
+    "environment/Dockerfile": "c2b3e9847759bedcb91182e9f1e09d4d0e755a715b93a389aded21f72d64028f",
+    "environment/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "environment/collect.sh": "12847b0b3b291664832db608d611a4ad2216b1be736ff0195bba009d0809eff5",
+    "instruction.md": "5a9ceabc54932aeb3dd5261feacb253303ab7e3bd8612d125c71e2bd3928d0ed",
+    "preflight-case.json": "4f039e5da523f219f02f5ecd64eadd38e6f28e6a9a9529d81d6368f9e402bb2c",
+    "task.toml": "829cbabfe53aa2eea24065a91452dd9488175413e641b0398958ea46d44c35c6",
+    "tests/Dockerfile": "5693e705d7d9c33a9a3f3a55bc8716b11a4a5c04cee12d442ee774d7459ab3e1",
+    "tests/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "tests/config.json": "d69b7993dc3c24e1ebb1d57b0718e83103b748f60ad70a0ab3d8f2caf3df64fc",
+    "tests/score.py": "af0dccb31fae9878d557e35c186e815a7f9b9d3919ce817a2c5af17e241ca227",
+    "tests/test.sh": "7b117157751464c6dbebe8998a34743ea80def2b956becc61d3190f1e6d3bb85"
+  },
+  "builder_scope_rating": {
+    "difficulty": "easy",
+    "basis": {
+      "authored_patch_files": 1,
+      "authored_patch_directories": 1,
+      "raw_patch_lines_changed": 3,
+      "official_fail_to_pass": 1,
+      "context": "Patch topology and expected behavior counts, not measured agent difficulty."
+    }
+  },
+  "category_ids": [
+    "DEV",
+    "DEV.language",
+    "DEV.language.runtime_inspection"
+  ],
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "语言与代码分析",
+    "运行时检查与调试"
+  ],
+  "catalogue_functional_type": "developer_tools_languages"
+}

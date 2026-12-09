@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/pyconify",
+  "parent_commit": "82e5515f7620a2732eeadd364756cfb723eeb8b9",
+  "distributions": [
+    "pyconify"
+  ],
+  "imports": [
+    "pyconify"
+  ]
+}

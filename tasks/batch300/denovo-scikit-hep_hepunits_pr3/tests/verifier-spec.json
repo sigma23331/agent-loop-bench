@@ -1,0 +1,31 @@
+{
+  "workspace": "/workspace/hepunits",
+  "archive_sha256": "a460dcec93e70160579661a2ebb58c6bbab25778bfa29c892e1875c30e73f149",
+  "trusted_files": {
+    "README.rst": "cd1c45ef8a93b7f6087616e80c08f60bd69c67e108b61d4e9b8ca0b1c62ecf29",
+    "tests/__init__.py": "602cf3c04bd831f2223afd64471bb57b848e7f44897af21602535d1a8d79ece5",
+    "tests/constants/__init__.py": "602cf3c04bd831f2223afd64471bb57b848e7f44897af21602535d1a8d79ece5",
+    "tests/constants/test_constants.py": "e0eaed006cbbd384a41d2aa728aa8cf5c1f787d1c48e8b362a2ed8ef8aeb8932",
+    "tests/units/__init__.py": "602cf3c04bd831f2223afd64471bb57b848e7f44897af21602535d1a8d79ece5",
+    "tests/units/test_prefixes.py": "a54890d1ecd7adbdcd63e3a4be7678125a55927055381803b0205dba2061e441",
+    "tests/units/test_units.py": "c0bdebf6dde04a7d4ee6d5402a67e0ef557e7000fa8a0e7c264c816e84b55504"
+  },
+  "passed_ptp": [
+    "tests/constants/test_constants.py::test_constants",
+    "tests/units/test_prefixes.py::test_prefixes_e6",
+    "tests/units/test_prefixes.py::test_prefixes_e24",
+    "tests/units/test_prefixes.py::test_prefixes_binary",
+    "tests/units/test_units.py::test_length",
+    "tests/units/test_units.py::test_area",
+    "tests/units/test_units.py::test_crosssection",
+    "tests/units/test_units.py::test_luminosity",
+    "tests/units/test_units.py::test_volume",
+    "tests/units/test_units.py::test_time",
+    "tests/units/test_units.py::test_frequency",
+    "tests/units/test_units.py::test_energy",
+    "tests/units/test_units.py::test_angle",
+    "tests/units/test_units.py::test_magnetic_field",
+    "tests/units/test_units.py::test_electricity",
+    "tests/units/test_units.py::test_radiation_units"
+  ]
+}

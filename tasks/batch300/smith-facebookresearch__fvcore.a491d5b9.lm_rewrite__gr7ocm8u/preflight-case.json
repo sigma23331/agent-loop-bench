@@ -1,0 +1,25 @@
+{
+  "status": "static_only",
+  "instance_id": "facebookresearch__fvcore.a491d5b9.lm_rewrite__gr7ocm8u",
+  "model_calls": 0,
+  "expected_controls": {
+    "blank_reward": 0,
+    "reference_reward": 1
+  },
+  "runtime_controls": {
+    "blank": "not_run",
+    "reference": "not_run"
+  },
+  "image_manifest_resolved": true,
+  "image_pulled": false,
+  "source_start_commit": "01b52b742ebe42944ec97d8580d5b8d533e72807",
+  "hidden_test_restore_commit": "0e9e830597a42f2ee4033cd879b93158f78ef0eb",
+  "git_static_tree_audited": true,
+  "score_mode": "separate Harbor verifier",
+  "build_guard": "imports must resolve to /testbed; other active Conda copies and base site-packages copies fail",
+  "known_unverified": [
+    "container build and editable import locality guard",
+    "blank and reference scoring",
+    "runtime test fixtures and environment compatibility"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "difficulty": "easy",
+  "anchor_id": "jeking3_tempenv_pr22",
+  "goal": "实现可展开环境变量的 YAML 配置读取器",
+  "difficulty_basis": "加载和路径取值行为明确，重点是变量替换和缺省规则",
+  "anchor_basis": "锚设置临时环境变量，候选在 YAML 配置中解释环境值",
+  "category_ids": [
+    "UTIL",
+    "UTIL.config",
+    "UTIL.config.environment"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-thesimj_envyaml_pr36",
+  "instance_id": "thesimj_envyaml_pr36",
+  "task_path": "denovo/denovo-thesimj_envyaml_pr36",
+  "benchmark": "DeNovoSWE",
+  "repository": "thesimj/envyaml",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 145,
+  "source_byte_offset": 37006469,
+  "source_byte_length": 69043,
+  "source_row_sha256": "4c9387fd13b7787471739e3e33592039bc138c5c8ecf53728fb91b4629cc5562",
+  "document_sha256": "2ca1295bea8204a8ce003fd357140daad1fc7dd28d573f0a1565e491788a35be",
+  "test_patch_sha256": "ede9c040368dbe82d0d68aafba807d281329d736d0bce95d03ccdf5d91866119",
+  "upstream_image": "aweaiteam/denovoswe:thesimj_envyaml_pr36",
+  "base_image": "aweaiteam/denovoswe@sha256:24c721af25b6aea846d7030d7262754d150b1272a111996e9b506c2ecda3e11e",
+  "parent_commit": "571cc41811e0ca0b352433ee15ace1152d23fdd7",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 37,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 48240,
+    "offset": 222024792,
+    "sha256": "2342f968a425d15b30c45ea69063deb4a7a843cd4d52f85c59e296467f7ad401"
+  },
+  "original_license_spdx": "MIT",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "通用工具、配置与数据结构",
+    "配置管理",
+    "环境变量文件"
+  ],
+  "catalogue_functional_type": "data_structures_validation_config"
+}

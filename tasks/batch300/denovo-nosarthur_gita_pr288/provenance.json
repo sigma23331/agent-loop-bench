@@ -1,0 +1,50 @@
+{
+  "difficulty": "medium",
+  "anchor_id": "joecummings_gitmine_pr-1",
+  "goal": "实现批量查看和管理 Git 工作区的交互式 CLI",
+  "difficulty_basis": "多仓库配置、状态解析和命令调度必须一致",
+  "anchor_basis": "锚也解析仓库信息，候选还处理多仓库配置和执行",
+  "category_ids": [
+    "DEV",
+    "DEV.packaging",
+    "DEV.packaging.version_control"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-nosarthur_gita_pr288",
+  "instance_id": "nosarthur_gita_pr288",
+  "task_path": "denovo/denovo-nosarthur_gita_pr288",
+  "benchmark": "DeNovoSWE",
+  "repository": "nosarthur/gita",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 200,
+  "source_byte_offset": 57274460,
+  "source_byte_length": 142248,
+  "source_row_sha256": "b8faace78120577c9b8292d74977a82299354de11f535a0714979058b9bc4d3c",
+  "document_sha256": "08aeaea360ccb8127862889e93545b376660c3d3e78ea9f8e4fc3a3238a35755",
+  "test_patch_sha256": "62a4968fc94ed7011ffc69e1f5a0c8169a62f6be823733a7d9e355693c820f44",
+  "upstream_image": "aweaiteam/denovoswe:nosarthur_gita_pr288",
+  "base_image": "aweaiteam/denovoswe@sha256:921d97544fe7ccfc5bf238222f4c4823275be2d073ffe17a36da2316bd9d417a",
+  "parent_commit": "34e6b8b8bf8cb903c13241684d79c47da9ba5864",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 72,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 75725,
+    "offset": 3681403882,
+    "sha256": "41f61aa49ebcfa9d00b9b1667f41635c720dd762993099ec0f3a247055607d10"
+  },
+  "original_license_spdx": "MIT",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "构建与包管理",
+    "版本控制与项目流程"
+  ],
+  "catalogue_functional_type": "developer_tools_languages"
+}

@@ -1,0 +1,16 @@
+{
+  "FAIL_TO_PASS": [
+    "tests/test_responsetypes.py::ResponseTypesTest::test_from_args"
+  ],
+  "PASS_TO_PASS": [
+    "tests/test_responsetypes.py::ResponseTypesTest::test_custom_mime_types_loaded",
+    "tests/test_responsetypes.py::ResponseTypesTest::test_from_body",
+    "tests/test_responsetypes.py::ResponseTypesTest::test_from_content_disposition",
+    "tests/test_responsetypes.py::ResponseTypesTest::test_from_content_type",
+    "tests/test_responsetypes.py::ResponseTypesTest::test_from_filename",
+    "tests/test_responsetypes.py::ResponseTypesTest::test_from_headers"
+  ],
+  "source_roots": [
+    "scrapy"
+  ]
+}

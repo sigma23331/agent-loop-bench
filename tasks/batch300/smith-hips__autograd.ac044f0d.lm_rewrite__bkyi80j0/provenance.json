@@ -1,0 +1,105 @@
+{
+  "task_id": "smith-hips__autograd.ac044f0d.lm_rewrite__bkyi80j0",
+  "instance_id": "HIPS__autograd.ac044f0d.lm_rewrite__bkyi80j0",
+  "task_path": "smith/smith-hips__autograd.ac044f0d.lm_rewrite__bkyi80j0",
+  "benchmark": "SWE-smith",
+  "repository": "hips/autograd",
+  "repository_family": "hips/autograd",
+  "task_form": "existing_repository_repair",
+  "taxonomy": "科学计算与数据分析",
+  "language": "python",
+  "difficulty": "medium",
+  "difficulty_confidence": "medium",
+  "anchor_id": "life4__textdistance.c3aca916.func_pm_ctrl_shuffle__1vccrmac",
+  "old_anchor_id": "T68",
+  "anchor_basis": "同为既有仓库维护，均需核对数值或序列算法对空输入及退化情况的处理。候选目标为“恢复自动微分对目标形状的广播”，训练锚针对LCSSeq 的空序列递归。",
+  "source": {
+    "dataset": "SWE-bench/SWE-smith",
+    "revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+    "file": "data/train-00005-of-00011.parquet",
+    "file_sha256": "e9e3025562ae112f6fb80d53c83971e8d418b271641481ca8715881c9cb274f1",
+    "row_group": 0,
+    "row_in_group": 44,
+    "row_in_file": 44,
+    "row_sha256": "267685692874d1070c8ac5d23368c2527c3d6af77aa48b8757e87bb4951dbbc3",
+    "harness": "SWE-bench/SWE-smith@9b74ac08118a85c39c356802f7961893af73e07f",
+    "mirror": "https://github.com/swesmith/HIPS__autograd.ac044f0d",
+    "branch": "HIPS__autograd.ac044f0d.lm_rewrite__bkyi80j0",
+    "start_commit": "42f68bd41fd7d90d3ef4a312d1ebd0cd4f80c33a",
+    "git_static_audit": {
+      "hidden_test_paths": [
+        "tests/test_binary_ops.py",
+        "tests/test_graphs.py",
+        "tests/test_jacobian.py",
+        "tests/test_scipy.py",
+        "tests/test_systematic.py"
+      ],
+      "inspected_diff_sha256": "a5f613fb267279c367a8eefa61b958f246844f211a361dd5da08472888815e96",
+      "official_test_files_in_verifier": 22,
+      "production_paths": [
+        "autograd/numpy/numpy_jvps.py"
+      ],
+      "raw_patch_direction": "mutation",
+      "starting_tree": "4e2628d4c750b15bafaf2c13e7bdb6ba8a401ff5",
+      "status": "verified_static_tree",
+      "upstream_clean_commit": "0de69d9506492466940493edaaf99c84aace92ff",
+      "verifier_commit": "c728935ed681631bdf5e1fa549c799b1b18ff4c2"
+    }
+  },
+  "scoring": {
+    "policy": "official expected F2P/P2P node IDs; exact PASSED; separate Harbor sandbox",
+    "status": "static_only",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "FAIL_TO_PASS": 15,
+    "PASS_TO_PASS": 570
+  },
+  "difficulty_basis": "需保持广播后的数值、维度和多种算子的梯度",
+  "image": {
+    "reference": "jyangballin/swesmith.x86_64.hips_1776_autograd.ac044f0d@sha256:de0dcf1bb69d2a85ada0a7abdf3ec224681b333f01c1beb0f692b31fe7f30e20",
+    "platform": "linux/amd64",
+    "tag_digest": "sha256:de0dcf1bb69d2a85ada0a7abdf3ec224681b333f01c1beb0f692b31fe7f30e20",
+    "manifest_digest": "sha256:de0dcf1bb69d2a85ada0a7abdf3ec224681b333f01c1beb0f692b31fe7f30e20"
+  },
+  "goal": "恢复自动微分对目标形状的广播",
+  "domain_detail": "automatic differentiation",
+  "fingerprints": {
+    "raw_reference_patch_sha256": "eff5db84b9b56f0851aee2ff473244c392860847bc4c2149e2b34cfd386e6093",
+    "official_test_ids_sha256": "7aacd8d0ccb0136df34121cca936fc30c2a3887b3d9809e0cce84f1e6692bec0"
+  },
+  "execution_status": "not_run",
+  "files_sha256": {
+    "environment/Dockerfile": "49e4e6b78559a9d9120114736e3a8d563297f7160f48aa15712a36f77a29df52",
+    "environment/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "environment/collect.sh": "3066a7cbcd2854c1fdd81f9f4afc191f17a5eb8142846415f963716b4761cbe9",
+    "instruction.md": "4aaffd12334cf83643ec956dd0853d627c6193e090d0e95e9c98a246993c7d00",
+    "preflight-case.json": "249fcccea0d62cf8f4b4127ab4a66ef1e89941efff8e4873f476929cb7c7186f",
+    "task.toml": "2967dc5e7b9224ca7f506447ebab4d6391441b8e1842a77bc9dbaad94578f465",
+    "tests/Dockerfile": "f1d87fdb25579f70f4d507e26d954e56bc72742143bb10a3ce9c4476186ce9e9",
+    "tests/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "tests/config.json": "fd0fd0bb50d951be7145ad4dfe485e4559952e17f5fc26ce57a7a2a9260f835b",
+    "tests/score.py": "af0dccb31fae9878d557e35c186e815a7f9b9d3919ce817a2c5af17e241ca227",
+    "tests/test.sh": "7b117157751464c6dbebe8998a34743ea80def2b956becc61d3190f1e6d3bb85"
+  },
+  "builder_scope_rating": {
+    "difficulty": "medium",
+    "basis": {
+      "authored_patch_files": 1,
+      "authored_patch_directories": 1,
+      "raw_patch_lines_changed": 60,
+      "official_fail_to_pass": 15,
+      "context": "Patch topology and expected behavior counts, not measured agent difficulty."
+    }
+  },
+  "category_ids": [
+    "SCI",
+    "SCI.expressions",
+    "SCI.expressions.array_computation"
+  ],
+  "category_labels": [
+    "科学计算、数据分析与处理",
+    "数值表达式与计算",
+    "数值运算、数组与微分"
+  ],
+  "catalogue_functional_type": "scientific_data_analysis"
+}

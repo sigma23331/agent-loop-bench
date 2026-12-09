@@ -1,0 +1,11 @@
+{
+  "id": "feature-pydantic__pydantic.e1dcaf9e.test_deprecated_fields.40a2ec54.lv1",
+  "path": "tasks/batch50/feature-pydantic__pydantic.e1dcaf9e.test_deprecated_fields.40a2ec54.lv1",
+  "workspace": "/testbed",
+  "python": "/usr/local/bin/python",
+  "kind": "pytest",
+  "reference_available": true,
+  "base_image": "agent-loop-batch50-pydantic-deps:20261126",
+  "created_at": "2026-11-26T14:57:10.972566+00:00",
+  "model_calls": 0
+}

@@ -1,0 +1,102 @@
+{
+  "task_id": "smith-cknd__stackprinter.219fcc52.func_pm_op_change__r4mb61ew",
+  "instance_id": "cknd__stackprinter.219fcc52.func_pm_op_change__r4mb61ew",
+  "task_path": "smith/smith-cknd__stackprinter.219fcc52.func_pm_op_change__r4mb61ew",
+  "benchmark": "SWE-smith",
+  "repository": "cknd/stackprinter",
+  "repository_family": "cknd/stackprinter",
+  "task_form": "existing_repository_repair",
+  "taxonomy": "开发工具与编程语言",
+  "language": "python",
+  "difficulty": "easy",
+  "difficulty_confidence": "medium",
+  "anchor_id": "tobymao__sqlglot.036601ba.func_pm_ctrl_shuffle__jz2nbize",
+  "old_anchor_id": "T38",
+  "anchor_basis": "同为既有仓库维护，均需核对词元扫描及边界的既有契约与上游调用。候选目标为“修复属性访问中变量名的词元边界”，训练锚针对SQL 词法分析。",
+  "source": {
+    "dataset": "SWE-bench/SWE-smith",
+    "revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+    "file": "data/train-00000-of-00011.parquet",
+    "file_sha256": "c9078e71de617fcb1c6e2719b79f09890e93c3e88a61c5ee9cd7bb79850d714d",
+    "row_group": 2,
+    "row_in_group": 741,
+    "row_in_file": 2741,
+    "row_sha256": "ef84b364adc9bf49994a745d81a961802d3ff6024ccb98237ae7af778711f25b",
+    "harness": "SWE-bench/SWE-smith@9b74ac08118a85c39c356802f7961893af73e07f",
+    "mirror": "https://github.com/swesmith/cknd__stackprinter.219fcc52",
+    "branch": "cknd__stackprinter.219fcc52.func_pm_op_change__r4mb61ew",
+    "start_commit": "cda8035e0eb8daf7ab0d7ea28743b3eff686455a",
+    "git_static_audit": {
+      "hidden_test_paths": [
+        "tests/test_formatting.py",
+        "tests/test_frame_inspection.py"
+      ],
+      "inspected_diff_sha256": "38f4b57837901eebff2ad2ede8a49d644f453cfc4c4257cf3847ada057f0f2b4",
+      "official_test_files_in_verifier": 4,
+      "production_paths": [
+        "stackprinter/source_inspection.py"
+      ],
+      "raw_patch_direction": "mutation",
+      "starting_tree": "81b58b693a4d4a36a0822a4dcd9d7994e8349b9b",
+      "status": "verified_static_tree",
+      "upstream_clean_commit": "60ab1766145487cbfb0d7c2fab2f5f1045c8de5b",
+      "verifier_commit": "71d001a1ddd2dbd86e456748bdb408b5742ca7a5"
+    }
+  },
+  "scoring": {
+    "policy": "official expected F2P/P2P node IDs; exact PASSED; separate Harbor sandbox",
+    "status": "static_only",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "FAIL_TO_PASS": 2,
+    "PASS_TO_PASS": 5
+  },
+  "difficulty_basis": "题面给点号访问样例，边界结果通过变量检查和帧格式观察",
+  "image": {
+    "reference": "jyangballin/swesmith.x86_64.cknd_1776_stackprinter.219fcc52@sha256:d9e850c047b2555c62b1105db939c00d298f90985a1516dd75839fc7d7247de8",
+    "platform": "linux/amd64",
+    "tag_digest": "sha256:d9e850c047b2555c62b1105db939c00d298f90985a1516dd75839fc7d7247de8",
+    "manifest_digest": "sha256:d9e850c047b2555c62b1105db939c00d298f90985a1516dd75839fc7d7247de8"
+  },
+  "goal": "修复属性访问中变量名的词元边界",
+  "domain_detail": "Python traceback rendering",
+  "fingerprints": {
+    "raw_reference_patch_sha256": "efafdcd32f026ceaf6abab253cf84ca1970488c0ec8c2daef90ea4d0039d8a68",
+    "official_test_ids_sha256": "9110602d13078fa77ecdfde609b2fd500a72a85df3feb08ffd27c78cf7963500"
+  },
+  "execution_status": "not_run",
+  "files_sha256": {
+    "environment/Dockerfile": "e2d90b1230119df23af3b97cf7a65af31cfd7109c665caad35ac1e01c87cc1ff",
+    "environment/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "environment/collect.sh": "12847b0b3b291664832db608d611a4ad2216b1be736ff0195bba009d0809eff5",
+    "instruction.md": "c0354ea0b2a2b4a1d6d769be7c31cc47ca391ad19e505b961b7c8260c433e6d3",
+    "preflight-case.json": "3c57de419430359bcf7081a1f46f5e507b4d09db2930962876e44ae987a6ce53",
+    "task.toml": "caea29ae1726a74ae2bcb2541f0f39da31d4aaa6b036208efbdc72346c77c5d2",
+    "tests/Dockerfile": "82ce5f1174ab1f1d018e22791d7632abf5a16c9d5e9df6ebe4f49b60972eda05",
+    "tests/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "tests/config.json": "2b3d350165649185f038dfb95be43f326d0f8152ebbaabad04460c153a1f5ca6",
+    "tests/score.py": "af0dccb31fae9878d557e35c186e815a7f9b9d3919ce817a2c5af17e241ca227",
+    "tests/test.sh": "7b117157751464c6dbebe8998a34743ea80def2b956becc61d3190f1e6d3bb85"
+  },
+  "builder_scope_rating": {
+    "difficulty": "easy",
+    "basis": {
+      "authored_patch_files": 1,
+      "authored_patch_directories": 1,
+      "raw_patch_lines_changed": 3,
+      "official_fail_to_pass": 2,
+      "context": "Patch topology and expected behavior counts, not measured agent difficulty."
+    }
+  },
+  "category_ids": [
+    "DEV",
+    "DEV.language",
+    "DEV.language.runtime_inspection"
+  ],
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "语言与代码分析",
+    "运行时检查与调试"
+  ],
+  "catalogue_functional_type": "developer_tools_languages"
+}

@@ -1,0 +1,50 @@
+{
+  "difficulty": "medium",
+  "anchor_id": "jupyterhub_simpervisor_pr19",
+  "goal": "实现按 Procfile 并行管理多个子进程的 CLI",
+  "difficulty_basis": "进程启停、退出码传播、日志分发和环境载入协同",
+  "anchor_basis": "锚也是进程监督，候选增加 Procfile 与并行日志",
+  "category_ids": [
+    "SYS",
+    "SYS.utilities",
+    "SYS.utilities.execution"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-nickstenning_honcho_pr190",
+  "instance_id": "nickstenning_honcho_pr190",
+  "task_path": "denovo/denovo-nickstenning_honcho_pr190",
+  "benchmark": "DeNovoSWE",
+  "repository": "nickstenning/honcho",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 314,
+  "source_byte_offset": 120677254,
+  "source_byte_length": 131294,
+  "source_row_sha256": "73b671e10b878265004ce1c58026c2b6e649fc3f0f8a3d0e91c77153ebe6e1e0",
+  "document_sha256": "3abe4bc1a6ffe1f17351b7138e495201121ea14e68c8fc1524db2f80107f7ea6",
+  "test_patch_sha256": "c3fd3abf1a3a2ab825531fc51aa01ad4e8a8d60060c9aaba36d090dedd77b347",
+  "upstream_image": "aweaiteam/denovoswe:nickstenning_honcho_pr190",
+  "base_image": "aweaiteam/denovoswe@sha256:d7ea1cbaaac8719dfd79512394751302383dba46cd5ba4e12e5bc4cd7d47a38c",
+  "parent_commit": "3b000363f389e3ad469d0147e9497daf6fae3abb",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 119,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 54039,
+    "offset": 284773850,
+    "sha256": "6ea0812582e52e3bacbb9c3135ff7abc172037edef483bf2d027ce3e2cc2a066"
+  },
+  "original_license_spdx": "MIT",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "操作系统与底层系统",
+    "Unix系统工具",
+    "进程与运行时控制"
+  ],
+  "catalogue_functional_type": "systems_execution"
+}

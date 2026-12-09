@@ -1,0 +1,50 @@
+{
+  "difficulty": "hard",
+  "anchor_id": "clarkperkins_click-shell_pr41",
+  "goal": "实现 Cleo 命令框架的解析、输入输出和交互工具",
+  "difficulty_basis": "命令树、选项参数、补全及交互界面共同构成应用生命周期",
+  "anchor_basis": "锚也处理交互式 CLI，候选提供完整框架",
+  "category_ids": [
+    "DEV",
+    "DEV.packaging",
+    "DEV.packaging.cli_framework"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-python-poetry_cleo_pr512",
+  "instance_id": "python-poetry_cleo_pr512",
+  "task_path": "denovo/denovo-python-poetry_cleo_pr512",
+  "benchmark": "DeNovoSWE",
+  "repository": "python-poetry/cleo",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 224,
+  "source_byte_offset": 60568082,
+  "source_byte_length": 285078,
+  "source_row_sha256": "b1ab10b60c8c5afaf9438181997afaafac4adadfe2162a10cce609f42751ded0",
+  "document_sha256": "fee6731a86273b15d90dbf03ca34a155c72c8538212692aded6f38ddc6214b1e",
+  "test_patch_sha256": "64220840e3010f093d44f77db4fe17f36ba67eca6d33d980c972a8b5168259e7",
+  "upstream_image": "aweaiteam/denovoswe:python-poetry_cleo_pr512",
+  "base_image": "aweaiteam/denovoswe@sha256:7255d0a90808c0449603dae21ffb17a40fee8e3a2cdadc2a1b6320fc4d623d83",
+  "parent_commit": "772b4b94f218d4ed6734af38f6c8a7dba2d066a0",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 227,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 70355,
+    "offset": 329982426,
+    "sha256": "813d12320bb31d63a42fccbab5504a08fad64c344350ea50beb71b7a74edc9a8"
+  },
+  "original_license_spdx": "MIT",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "构建与包管理",
+    "命令行框架与参数"
+  ],
+  "catalogue_functional_type": "developer_tools_languages"
+}

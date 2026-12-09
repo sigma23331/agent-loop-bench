@@ -1,0 +1,25 @@
+{
+  "status": "static_only",
+  "instance_id": "pyparsing__pyparsing.533adf47.combine_file__w6db3qz4",
+  "model_calls": 0,
+  "expected_controls": {
+    "blank_reward": 0,
+    "reference_reward": 1
+  },
+  "runtime_controls": {
+    "blank": "not_run",
+    "reference": "not_run"
+  },
+  "image_manifest_resolved": true,
+  "image_pulled": false,
+  "source_start_commit": "23c1fb41c860f4b224a300da359c9f87014bf947",
+  "hidden_test_restore_commit": "3ad3bbf2b9323b902fe56e4418e7649a21a3f123",
+  "git_static_tree_audited": true,
+  "score_mode": "separate Harbor verifier",
+  "build_guard": "imports must resolve to /testbed; other active Conda copies and base site-packages copies fail",
+  "known_unverified": [
+    "container build and editable import locality guard",
+    "blank and reference scoring",
+    "runtime test fixtures and environment compatibility"
+  ]
+}

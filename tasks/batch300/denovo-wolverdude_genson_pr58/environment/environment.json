@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/genson",
+  "parent_commit": "ebe8180f6d9477d4de4ee770551404e8de31c49a",
+  "distributions": [
+    "genson"
+  ],
+  "imports": [
+    "genson"
+  ]
+}

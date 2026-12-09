@@ -1,0 +1,16 @@
+{
+  "FAIL_TO_PASS": [
+    "tests/test_mail.py::MailSenderTest::test_send",
+    "tests/test_mail.py::MailSenderTest::test_send_attach",
+    "tests/test_mail.py::MailSenderTest::test_send_attach_utf8",
+    "tests/test_mail.py::MailSenderTest::test_send_html",
+    "tests/test_mail.py::MailSenderTest::test_send_utf8"
+  ],
+  "PASS_TO_PASS": [
+    "tests/test_mail.py::MailSenderTest::test_create_sender_factory_with_host",
+    "tests/test_mail.py::MailSenderTest::test_send_single_values_to_and_cc"
+  ],
+  "source_roots": [
+    "scrapy"
+  ]
+}

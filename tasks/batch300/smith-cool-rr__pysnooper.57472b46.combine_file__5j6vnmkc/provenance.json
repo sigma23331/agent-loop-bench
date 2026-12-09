@@ -1,0 +1,101 @@
+{
+  "task_id": "smith-cool-rr__pysnooper.57472b46.combine_file__5j6vnmkc",
+  "instance_id": "cool-RR__PySnooper.57472b46.combine_file__5j6vnmkc",
+  "task_path": "smith/smith-cool-rr__pysnooper.57472b46.combine_file__5j6vnmkc",
+  "benchmark": "SWE-smith",
+  "repository": "cool-rr/pysnooper",
+  "repository_family": "cool-rr/pysnooper",
+  "task_form": "existing_repository_repair",
+  "taxonomy": "开发工具与编程语言",
+  "language": "python",
+  "difficulty": "easy",
+  "difficulty_confidence": "medium",
+  "anchor_id": "agronholm__typeguard.b6a7e438.func_pm_remove_wrapper__q7zhg0en",
+  "old_anchor_id": "T38",
+  "anchor_basis": "同为既有仓库维护，均需核对给定输入类型后选择匹配分支并维持回退行为。候选目标为“修复 WritableStream 对输出对象的子类判断”，训练锚针对Typeguard 的 Union 类型检查。",
+  "source": {
+    "dataset": "SWE-bench/SWE-smith",
+    "revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+    "file": "data/train-00009-of-00011.parquet",
+    "file_sha256": "74dcce80661ef5bbb700709f05e1b23f5934fbd9fece160201c6aa0a86aa9d61",
+    "row_group": 5,
+    "row_in_group": 217,
+    "row_in_file": 5217,
+    "row_sha256": "45780a35ad65aa77cd16e407d9fef5703438af9073f4c7ebb3c60b9749353ded",
+    "harness": "SWE-bench/SWE-smith@9b74ac08118a85c39c356802f7961893af73e07f",
+    "mirror": "https://github.com/swesmith/cool-RR__PySnooper.57472b46",
+    "branch": "cool-RR__PySnooper.57472b46.combine_file__5j6vnmkc",
+    "start_commit": "37ba55cf5a1e52ed4183b80a2d66e8127d59419a",
+    "git_static_audit": {
+      "hidden_test_paths": [
+        "tests/test_pysnooper.py"
+      ],
+      "inspected_diff_sha256": "01875104977b1997cee62706be7b8de3d7c9678eb85f1b926a6542ddc63b828e",
+      "official_test_files_in_verifier": 7,
+      "production_paths": [
+        "pysnooper/utils.py"
+      ],
+      "raw_patch_direction": "mutation",
+      "starting_tree": "c8c30b5ae7627413701406c17ec59094384c9fcf",
+      "status": "verified_static_tree",
+      "upstream_clean_commit": "540ae6f570b4fc0f62e732af704fa412c7e9503a",
+      "verifier_commit": "8a780823c2e4d54b11855a9a9bb550533f00709d"
+    }
+  },
+  "scoring": {
+    "policy": "official expected F2P/P2P node IDs; exact PASSED; separate Harbor sandbox",
+    "status": "static_only",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "FAIL_TO_PASS": 38,
+    "PASS_TO_PASS": 40
+  },
+  "difficulty_basis": "单协议测试决定接受哪些输出类型，影响多种跟踪入口",
+  "image": {
+    "reference": "jyangballin/swesmith.x86_64.cool-rr_1776_pysnooper.57472b46@sha256:028d1e8f6ccd3b8a7be761e9f93020eff23438dbc67c76c7ede79fd69cee83cc",
+    "platform": "linux/amd64",
+    "tag_digest": "sha256:028d1e8f6ccd3b8a7be761e9f93020eff23438dbc67c76c7ede79fd69cee83cc",
+    "manifest_digest": "sha256:028d1e8f6ccd3b8a7be761e9f93020eff23438dbc67c76c7ede79fd69cee83cc"
+  },
+  "goal": "修复 WritableStream 对输出对象的子类判断",
+  "domain_detail": "Python execution tracing",
+  "fingerprints": {
+    "raw_reference_patch_sha256": "18f08254c6987a71beb370c3f43ba1b280a9afe6098a0338f9a915263b4864d5",
+    "official_test_ids_sha256": "e2662bd9c914ea2577c500d70f5d60c0d7c8c0e971a9a71095e9c855473b4f8c"
+  },
+  "execution_status": "not_run",
+  "files_sha256": {
+    "environment/Dockerfile": "19634189da70878193fa9f0fb46687a977b37745fae4e6b9558583a6e42a1f57",
+    "environment/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "environment/collect.sh": "0ade286bfb039e244704fb7eee9468ad1761c7f91a633ecf769e2cdf0ba40a82",
+    "instruction.md": "8fc5775f45c0cecba4cd2a2a0c5c224e7c76bda2ceb92baa483ea2b3982ee655",
+    "preflight-case.json": "5577b417eb32bfc4be41fea98c7f5ddd7299abf59bbc3ba4202b1080fe30ee76",
+    "task.toml": "0f8f0700a2311234cd84f0b43768729325ba07f86d554c0183aeda54e2d225be",
+    "tests/Dockerfile": "7a4faee29d2f70de11ef8dab2148951ee3c69c3746330eeeb927498d57e3f9df",
+    "tests/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "tests/config.json": "59c79e07c09cde346030aecba8f68cf899ae762a8899cd3035a9852cf6c07b85",
+    "tests/score.py": "af0dccb31fae9878d557e35c186e815a7f9b9d3919ce817a2c5af17e241ca227",
+    "tests/test.sh": "7b117157751464c6dbebe8998a34743ea80def2b956becc61d3190f1e6d3bb85"
+  },
+  "builder_scope_rating": {
+    "difficulty": "medium",
+    "basis": {
+      "authored_patch_files": 1,
+      "authored_patch_directories": 1,
+      "raw_patch_lines_changed": 55,
+      "official_fail_to_pass": 38,
+      "context": "Patch topology and expected behavior counts, not measured agent difficulty."
+    }
+  },
+  "category_ids": [
+    "DEV",
+    "DEV.language",
+    "DEV.language.runtime_inspection"
+  ],
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "语言与代码分析",
+    "运行时检查与调试"
+  ],
+  "catalogue_functional_type": "developer_tools_languages"
+}

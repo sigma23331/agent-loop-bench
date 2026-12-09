@@ -1,0 +1,50 @@
+{
+  "difficulty": "medium",
+  "anchor_id": "di_calver_pr-1",
+  "goal": "实现从版本控制状态计算动态版本的工具",
+  "difficulty_basis": "多个 VCS 后端的标签、分支状态和字符串序列化需要协调",
+  "anchor_basis": "锚只定义日历版本，候选从版本控制历史派生版本",
+  "category_ids": [
+    "DEV",
+    "DEV.packaging",
+    "DEV.packaging.version_control"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-mtkennerly_dunamai_pr54",
+  "instance_id": "mtkennerly_dunamai_pr54",
+  "task_path": "denovo/denovo-mtkennerly_dunamai_pr54",
+  "benchmark": "DeNovoSWE",
+  "repository": "mtkennerly/dunamai",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 121,
+  "source_byte_offset": 29152992,
+  "source_byte_length": 166574,
+  "source_row_sha256": "64a392c27895ccd74d5b62654d43c08d93c56816b890284b8e63366e367036cc",
+  "document_sha256": "3bf022a2fc4e1961cbbd2c0c8f69000e2111585a69c13731e43693ecf243a9c2",
+  "test_patch_sha256": "cb3b2253dd13ca2f80d1d962ece91239b8aba05739a7b3ff4c989706c93ccd01",
+  "upstream_image": "aweaiteam/denovoswe:mtkennerly_dunamai_pr54",
+  "base_image": "aweaiteam/denovoswe@sha256:e97034ec88da0192a9479e603baea98f94670f08efc96dd3a13c31e1f8ec2e8a",
+  "parent_commit": "19e3c5c5eb1a8f57afa86e5d3a2ce40878c5b048",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 46,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 35318,
+    "offset": 3327158208,
+    "sha256": "39eb4d7ca4a8c3480541aaf453608c31829038155116bc78cbdf4e4f5d9e4da7"
+  },
+  "original_license_spdx": "MIT",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "构建与包管理",
+    "版本控制与项目流程"
+  ],
+  "catalogue_functional_type": "developer_tools_languages"
+}

@@ -1,0 +1,115 @@
+{
+  "task_id": "smith-jsvine__pdfplumber.02ff4313.func_pm_ctrl_shuffle__otk4qa8j",
+  "instance_id": "jsvine__pdfplumber.02ff4313.func_pm_ctrl_shuffle__otk4qa8j",
+  "task_path": "smith/smith-jsvine__pdfplumber.02ff4313.func_pm_ctrl_shuffle__otk4qa8j",
+  "benchmark": "SWE-smith",
+  "repository": "jsvine/pdfplumber",
+  "repository_family": "jsvine/pdfplumber",
+  "task_form": "existing_repository_repair",
+  "taxonomy": "文本、文档与编解码",
+  "language": "python",
+  "difficulty": "easy",
+  "difficulty_confidence": "medium",
+  "anchor_id": "pylint-dev__astroid.b114f6b5.func_pm_remove_assign__07n9cz9h",
+  "old_anchor_id": "T03",
+  "anchor_basis": "同为既有仓库维护，均需核对源码或运行状态检查对局部变量和赋值作用域的依赖。候选目标为“修复 PDF 页面对象读取时访问未初始化键”，训练锚针对Astroid 函数签名检查的局部变量。",
+  "source": {
+    "dataset": "SWE-bench/SWE-smith",
+    "revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+    "file": "data/train-00006-of-00011.parquet",
+    "file_sha256": "78dba1970cbd3c466466043e83ed1d0505b45e0e3f1cad0234d40cbbce6fedbd",
+    "row_group": 5,
+    "row_in_group": 718,
+    "row_in_file": 5718,
+    "row_sha256": "99c45854eaca5742ecb92572b608f3e56c02278d9d3ea07faa7ccfff2ad837f3",
+    "harness": "SWE-bench/SWE-smith@9b74ac08118a85c39c356802f7961893af73e07f",
+    "mirror": "https://github.com/swesmith/jsvine__pdfplumber.02ff4313",
+    "branch": "jsvine__pdfplumber.02ff4313.func_pm_ctrl_shuffle__otk4qa8j",
+    "start_commit": "6acfe493534118781d5cb75dc912f36f686150c4",
+    "git_static_audit": {
+      "hidden_test_paths": [
+        "tests/test_basics.py",
+        "tests/test_ca_warn_report.py",
+        "tests/test_convert.py",
+        "tests/test_ctm.py",
+        "tests/test_dedupe_chars.py",
+        "tests/test_display.py",
+        "tests/test_issues.py",
+        "tests/test_laparams.py",
+        "tests/test_mcids.py",
+        "tests/test_nics_report.py",
+        "tests/test_oss_fuzz.py",
+        "tests/test_repair.py",
+        "tests/test_structure.py",
+        "tests/test_table.py",
+        "tests/test_utils.py"
+      ],
+      "inspected_diff_sha256": "aeaee36d0a09d9e1aadfd3b4b3689b9379083b8bdc0c4419ecd3c49042fcaa05",
+      "official_test_files_in_verifier": 16,
+      "production_paths": [
+        "pdfplumber/page.py"
+      ],
+      "raw_patch_direction": "mutation",
+      "starting_tree": "3bd2f94cdeea2e7465c77827ba81b938524d1105",
+      "status": "verified_static_tree",
+      "upstream_clean_commit": "1b881ff1bd683e425dda6506ec027d2d1c066f21",
+      "verifier_commit": "c8f0c2857aac71bea7e2b9c9f59377bd139367e1"
+    }
+  },
+  "scoring": {
+    "policy": "official expected F2P/P2P node IDs; exact PASSED; separate Harbor sandbox",
+    "status": "static_only",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "FAIL_TO_PASS": 105,
+    "PASS_TO_PASS": 64
+  },
+  "difficulty_basis": "影响字符、矩形和文本的共同对象层，题面给出精确错误变量",
+  "image": {
+    "reference": "jyangballin/swesmith.x86_64.jsvine_1776_pdfplumber.02ff4313@sha256:eb85075e1f4d7681121842ec978b83c2859d2bed0aa0c1aaa794a857e1f95070",
+    "platform": "linux/amd64",
+    "tag_digest": "sha256:eb85075e1f4d7681121842ec978b83c2859d2bed0aa0c1aaa794a857e1f95070",
+    "manifest_digest": "sha256:eb85075e1f4d7681121842ec978b83c2859d2bed0aa0c1aaa794a857e1f95070"
+  },
+  "goal": "修复 PDF 页面对象读取时访问未初始化键",
+  "domain_detail": "PDF content and table extraction",
+  "fingerprints": {
+    "raw_reference_patch_sha256": "dcae4e2609b63fc5005af68a2905403936509759fc66f3244f3d7a4318e4f6ae",
+    "official_test_ids_sha256": "74c4b19e0db3ce4b6e15505eda3e6a84e5c0ca7dfd71676ac8676f7207c2c9d4"
+  },
+  "execution_status": "not_run",
+  "files_sha256": {
+    "environment/Dockerfile": "663b35552fede8306c7371df0fb804fed255a71306dd9698093e699201449b22",
+    "environment/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "environment/collect.sh": "c774e5dd4b9ce229f8aa5ae383de80c71b740d2c1b6c306be60df50b2692f2c6",
+    "instruction.md": "7c8780853aa46310f4c54052d22c53ed622475594bc4ecd917dad43900871f5b",
+    "preflight-case.json": "3b13be5ce13c8a7f73e63f4b1935ed137bc0946aac6579f1b7a39330365fae32",
+    "task.toml": "1c7fdd3c9af742f0d3c2ed889ac99cf4363c8d8b113039734c442c96dd011cfc",
+    "tests/Dockerfile": "281a5791d1d55378186ecce2196ceea8929d7eb2113dc7d322621d2ee610b2c0",
+    "tests/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "tests/config.json": "94fa20c21ccb96e8292055538fef3258b770fbf2c42b6c000751461adf983aea",
+    "tests/score.py": "af0dccb31fae9878d557e35c186e815a7f9b9d3919ce817a2c5af17e241ca227",
+    "tests/test.sh": "7b117157751464c6dbebe8998a34743ea80def2b956becc61d3190f1e6d3bb85"
+  },
+  "builder_scope_rating": {
+    "difficulty": "medium",
+    "basis": {
+      "authored_patch_files": 1,
+      "authored_patch_directories": 1,
+      "raw_patch_lines_changed": 3,
+      "official_fail_to_pass": 105,
+      "context": "Patch topology and expected behavior counts, not measured agent difficulty."
+    }
+  },
+  "category_ids": [
+    "TEXT",
+    "TEXT.extraction",
+    "TEXT.extraction.pdf_content"
+  ],
+  "category_labels": [
+    "文本、文档与编解码",
+    "内容提取",
+    "PDF 文字、图形与表格提取"
+  ],
+  "catalogue_functional_type": "text_document_codec"
+}

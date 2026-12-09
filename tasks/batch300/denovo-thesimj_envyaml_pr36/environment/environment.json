@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/envyaml",
+  "parent_commit": "571cc41811e0ca0b352433ee15ace1152d23fdd7",
+  "distributions": [
+    "envyaml"
+  ],
+  "imports": [
+    "envyaml"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/sceptre-file-resolver",
+  "parent_commit": "4b0b08ac83c4b8217dc1dd2ee59ab3a11e4d905d",
+  "distributions": [
+    "sceptre-file-resolver"
+  ],
+  "imports": [
+    "resolver"
+  ]
+}

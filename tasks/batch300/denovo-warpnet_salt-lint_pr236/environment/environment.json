@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/salt-lint",
+  "parent_commit": "05dc6f2e1d3da6ffe7d6526bf88193cec6f09f51",
+  "distributions": [
+    "salt-lint"
+  ],
+  "imports": [
+    "saltlint"
+  ]
+}

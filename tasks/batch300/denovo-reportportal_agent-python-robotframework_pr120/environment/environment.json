@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/agent-python-robotframework",
+  "parent_commit": "fef43e009b8dc77e4678a5a5e6a1fa9f019159a7",
+  "distributions": [
+    "robotframework-reportportal"
+  ],
+  "imports": [
+    "robotframework_reportportal"
+  ]
+}

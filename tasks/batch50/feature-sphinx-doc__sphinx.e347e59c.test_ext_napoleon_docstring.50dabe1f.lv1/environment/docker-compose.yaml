@@ -1,0 +1,22 @@
+services:
+  main:
+    platform: linux/arm64
+    command:
+    - sleep
+    - infinity
+    network_mode: none
+    user: 1000:1000
+    cap_drop:
+    - ALL
+    cap_add:
+    - CHOWN
+    - FOWNER
+    - DAC_OVERRIDE
+    security_opt:
+    - no-new-privileges:true
+    pids_limit: 512
+    build:
+      network: none
+      pull: false
+      additional_contexts:
+        task_source: ../../../../resources/batch50/sphinx-doc__sphinx-e347e59ccc27

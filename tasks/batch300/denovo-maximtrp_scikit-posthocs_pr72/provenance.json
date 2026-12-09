@@ -1,0 +1,50 @@
+{
+  "difficulty": "hard",
+  "anchor_id": "mthh_jenkspy_pr17",
+  "goal": "实现事后统计检验和显著性结果比较工具",
+  "difficulty_basis": "不同检验的排序、样本形状、多重比较修正和输出表同时制约",
+  "anchor_basis": "锚也实现数值数据分组算法，候选比较多组统计检验和结果",
+  "category_ids": [
+    "SCI",
+    "SCI.dataframe",
+    "SCI.dataframe.analysis"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-maximtrp_scikit-posthocs_pr72",
+  "instance_id": "maximtrp_scikit-posthocs_pr72",
+  "task_path": "denovo/denovo-maximtrp_scikit-posthocs_pr72",
+  "benchmark": "DeNovoSWE",
+  "repository": "maximtrp/scikit-posthocs",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 375,
+  "source_byte_offset": 197312291,
+  "source_byte_length": 118826,
+  "source_row_sha256": "8ad35318f89398795fdb31de8db7c4fe2a00f11a3535c9f498344761b1214eb7",
+  "document_sha256": "33b6f4c58f176311cd4845344b1fc301fc161956ef1427826f35a124c6014779",
+  "test_patch_sha256": "5fb9e0cd21d57c440a959fd9bc1f89a6f4158fa303cf89180b4f846e86fece4c",
+  "upstream_image": "aweaiteam/denovoswe:maximtrp_scikit-posthocs_pr72",
+  "base_image": "aweaiteam/denovoswe@sha256:5a0293c1d375c0d4aa09dbea223e42176f597072e69d5d244bd92856aeac75ad",
+  "parent_commit": "3403b677fbdfad1f46c6470260b229e27f63c4af",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 48,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 86475,
+    "offset": 2351921413,
+    "sha256": "7485650d94074fa7e8070cffd38acf6bd89ec2b95f9e3b84a5fe26924ba356da"
+  },
+  "original_license_spdx": "MIT",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "科学计算、数据分析与处理",
+    "数据处理",
+    "统计建模与数据比较"
+  ],
+  "catalogue_functional_type": "scientific_data_analysis"
+}

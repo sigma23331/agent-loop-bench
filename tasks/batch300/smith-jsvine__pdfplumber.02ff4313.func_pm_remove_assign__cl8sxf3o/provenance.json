@@ -1,0 +1,109 @@
+{
+  "task_id": "smith-jsvine__pdfplumber.02ff4313.func_pm_remove_assign__cl8sxf3o",
+  "instance_id": "jsvine__pdfplumber.02ff4313.func_pm_remove_assign__cl8sxf3o",
+  "task_path": "smith/smith-jsvine__pdfplumber.02ff4313.func_pm_remove_assign__cl8sxf3o",
+  "benchmark": "SWE-smith",
+  "repository": "jsvine/pdfplumber",
+  "repository_family": "jsvine/pdfplumber",
+  "task_form": "existing_repository_repair",
+  "taxonomy": "文本、文档与编解码",
+  "language": "python",
+  "difficulty": "easy",
+  "difficulty_confidence": "medium",
+  "anchor_id": "pdfminer__pdfminer.six.1a8bd2f7.func_pm_remove_loop__q0fmi7se",
+  "old_anchor_id": "T03",
+  "anchor_basis": "同为既有仓库维护，均需核对PDF 页面中从布局对象提取可读文字。候选目标为“修复词提取时 chars_share_line 的未初始化坐标”，训练锚针对PDF 页级文字提取遍历。",
+  "source": {
+    "dataset": "SWE-bench/SWE-smith",
+    "revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+    "file": "data/train-00006-of-00011.parquet",
+    "file_sha256": "78dba1970cbd3c466466043e83ed1d0505b45e0e3f1cad0234d40cbbce6fedbd",
+    "row_group": 5,
+    "row_in_group": 777,
+    "row_in_file": 5777,
+    "row_sha256": "115b7b2121820aeec37e74608be6f0d72fea9f99b836a9250c090584d2e98bd3",
+    "harness": "SWE-bench/SWE-smith@9b74ac08118a85c39c356802f7961893af73e07f",
+    "mirror": "https://github.com/swesmith/jsvine__pdfplumber.02ff4313",
+    "branch": "jsvine__pdfplumber.02ff4313.func_pm_remove_assign__cl8sxf3o",
+    "start_commit": "d16d2ca58242030c4e613480568e9b01f0824bf8",
+    "git_static_audit": {
+      "hidden_test_paths": [
+        "tests/test_basics.py",
+        "tests/test_ca_warn_report.py",
+        "tests/test_convert.py",
+        "tests/test_dedupe_chars.py",
+        "tests/test_display.py",
+        "tests/test_issues.py",
+        "tests/test_nics_report.py",
+        "tests/test_table.py",
+        "tests/test_utils.py"
+      ],
+      "inspected_diff_sha256": "2638f1064fcc9781e3ca86989ebf764c4de47fe54d46aa6d816ff2b35c2c0d2c",
+      "official_test_files_in_verifier": 16,
+      "production_paths": [
+        "pdfplumber/utils/text.py"
+      ],
+      "raw_patch_direction": "mutation",
+      "starting_tree": "d7c8c357e727698b053071a9b5deca29779dd405",
+      "status": "verified_static_tree",
+      "upstream_clean_commit": "1b881ff1bd683e425dda6506ec027d2d1c066f21",
+      "verifier_commit": "f35c49846f055125d75be869d3243a9ed5ec603c"
+    }
+  },
+  "scoring": {
+    "policy": "official expected F2P/P2P node IDs; exact PASSED; separate Harbor sandbox",
+    "status": "static_only",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "FAIL_TO_PASS": 57,
+    "PASS_TO_PASS": 112
+  },
+  "difficulty_basis": "词／行划分被公共调用广泛使用，题面已点名具体方法和两个变量",
+  "image": {
+    "reference": "jyangballin/swesmith.x86_64.jsvine_1776_pdfplumber.02ff4313@sha256:eb85075e1f4d7681121842ec978b83c2859d2bed0aa0c1aaa794a857e1f95070",
+    "platform": "linux/amd64",
+    "tag_digest": "sha256:eb85075e1f4d7681121842ec978b83c2859d2bed0aa0c1aaa794a857e1f95070",
+    "manifest_digest": "sha256:eb85075e1f4d7681121842ec978b83c2859d2bed0aa0c1aaa794a857e1f95070"
+  },
+  "goal": "修复词提取时 chars_share_line 的未初始化坐标",
+  "domain_detail": "PDF content and table extraction",
+  "fingerprints": {
+    "raw_reference_patch_sha256": "8340ba9c6a90ed9d19643043aee35879ae0a91105c4e3ba6b7022f78d91f2075",
+    "official_test_ids_sha256": "cc6b44288daab9637cc4d429418eaef8dc8228e24150aaa2af3416af8b24a7d7"
+  },
+  "execution_status": "not_run",
+  "files_sha256": {
+    "environment/Dockerfile": "5bf98148567888bb0052d2f792cee51bc656a7357c6cd9644d7c7753f2ecdb37",
+    "environment/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "environment/collect.sh": "c774e5dd4b9ce229f8aa5ae383de80c71b740d2c1b6c306be60df50b2692f2c6",
+    "instruction.md": "3c61cd12489e580d8c2964dd2bb1b37f0c78ce5147bbbe05a73d0c074530d58b",
+    "preflight-case.json": "eb952f2aa5301c46912e10a03bedb7465c03551bd723719089872ca4b08ea8c6",
+    "task.toml": "50ea2e2a3e73458a2ca649ca9911a8a1c2766fa0bc4e425d7bd31872f011d1b4",
+    "tests/Dockerfile": "6cbe3864a47c24b56d3f846f11da93b1e2cd9797e0d5b4c545c1597df7492975",
+    "tests/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "tests/config.json": "ec3a6e94f3f86b0c4bf1a7277632ed8c9fc7c171f35576f0f0438a89fc4fd437",
+    "tests/score.py": "af0dccb31fae9878d557e35c186e815a7f9b9d3919ce817a2c5af17e241ca227",
+    "tests/test.sh": "7b117157751464c6dbebe8998a34743ea80def2b956becc61d3190f1e6d3bb85"
+  },
+  "builder_scope_rating": {
+    "difficulty": "medium",
+    "basis": {
+      "authored_patch_files": 1,
+      "authored_patch_directories": 1,
+      "raw_patch_lines_changed": 5,
+      "official_fail_to_pass": 57,
+      "context": "Patch topology and expected behavior counts, not measured agent difficulty."
+    }
+  },
+  "category_ids": [
+    "TEXT",
+    "TEXT.extraction",
+    "TEXT.extraction.pdf_content"
+  ],
+  "category_labels": [
+    "文本、文档与编解码",
+    "内容提取",
+    "PDF 文字、图形与表格提取"
+  ],
+  "catalogue_functional_type": "text_document_codec"
+}

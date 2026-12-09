@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/git-machete",
+  "parent_commit": "d5697fc862e52e82dff5bef55eda0f65cec4872d",
+  "distributions": [
+    "git-machete"
+  ],
+  "imports": [
+    "git_machete"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/aerich",
+  "parent_commit": "615d9747dc777e7fb856e3fcb3ba6a75180ae19e",
+  "distributions": [
+    "aerich"
+  ],
+  "imports": [
+    "aerich"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "status": "static_only",
+  "instance_id": "cknd__stackprinter.219fcc52.func_pm_remove_assign__p1ymybka",
+  "model_calls": 0,
+  "expected_controls": {
+    "blank_reward": 0,
+    "reference_reward": 1
+  },
+  "runtime_controls": {
+    "blank": "not_run",
+    "reference": "not_run"
+  },
+  "image_manifest_resolved": true,
+  "image_pulled": false,
+  "source_start_commit": "2453882385729a3b657a29eab6af334ded6f7e34",
+  "hidden_test_restore_commit": "b5de95d7afe283b8cb558708b32e3e8a2ada42ce",
+  "git_static_tree_audited": true,
+  "score_mode": "separate Harbor verifier",
+  "build_guard": "imports must resolve to /testbed; other active Conda copies and base site-packages copies fail",
+  "known_unverified": [
+    "container build and editable import locality guard",
+    "blank and reference scoring",
+    "runtime test fixtures and environment compatibility"
+  ]
+}

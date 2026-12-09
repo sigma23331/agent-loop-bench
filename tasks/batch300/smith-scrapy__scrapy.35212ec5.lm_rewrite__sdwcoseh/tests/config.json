@@ -1,0 +1,12 @@
+{
+  "FAIL_TO_PASS": [
+    "tests/test_spiderstate.py::SpiderStateTest::test_state_attribute"
+  ],
+  "PASS_TO_PASS": [
+    "tests/test_spiderstate.py::SpiderStateTest::test_not_configured",
+    "tests/test_spiderstate.py::SpiderStateTest::test_store_load"
+  ],
+  "source_roots": [
+    "scrapy"
+  ]
+}

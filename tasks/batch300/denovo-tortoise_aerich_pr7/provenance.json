@@ -1,0 +1,50 @@
+{
+  "difficulty": "hard",
+  "anchor_id": "narendrans_sqlalchemy_dremio_pr55",
+  "goal": "实现 Tortoise ORM 的数据库迁移生成与应用工具",
+  "difficulty_basis": "模式差分、迁移图、状态恢复和 CLI 相互制约",
+  "anchor_basis": "锚扩展 ORM 的数据库接口，候选管理迁移生命周期",
+  "category_ids": [
+    "DATA",
+    "DATA.database",
+    "DATA.database.orm"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-tortoise_aerich_pr7",
+  "instance_id": "tortoise_aerich_pr7",
+  "task_path": "denovo/denovo-tortoise_aerich_pr7",
+  "benchmark": "DeNovoSWE",
+  "repository": "tortoise/aerich",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 286,
+  "source_byte_offset": 115816525,
+  "source_byte_length": 85716,
+  "source_row_sha256": "80c86a99d23445cba5507fc23b1899988aceba6b3bffb67a504333094bb7a042",
+  "document_sha256": "28b6d52e91ded9f2b9d01d0ba90b899f8045850f4c402192c48f68bd12a5cf2f",
+  "test_patch_sha256": "f33bb82ebddcf157a88184eb36f4606642c846f029f877bd57b2538a57433843",
+  "upstream_image": "aweaiteam/denovoswe:tortoise_aerich_pr7",
+  "base_image": "aweaiteam/denovoswe@sha256:459ca0a95463d1f32825b51f1b3ff0bb582b7e3060da1e33ae5ac562954e74ae",
+  "parent_commit": "615d9747dc777e7fb856e3fcb3ba6a75180ae19e",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 10,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 75650,
+    "offset": 2435337308,
+    "sha256": "35a4cf29ba42be1b772f812aa1995f90b936331f85392ce8a94e528afae1265f"
+  },
+  "original_license_spdx": "Apache-2.0",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "数据库与存储",
+    "数据库",
+    "对象关系映射与迁移"
+  ],
+  "catalogue_functional_type": "data_access_storage"
+}

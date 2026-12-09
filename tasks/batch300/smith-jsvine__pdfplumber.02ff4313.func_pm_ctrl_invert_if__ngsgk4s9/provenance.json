@@ -1,0 +1,107 @@
+{
+  "task_id": "smith-jsvine__pdfplumber.02ff4313.func_pm_ctrl_invert_if__ngsgk4s9",
+  "instance_id": "jsvine__pdfplumber.02ff4313.func_pm_ctrl_invert_if__ngsgk4s9",
+  "task_path": "smith/smith-jsvine__pdfplumber.02ff4313.func_pm_ctrl_invert_if__ngsgk4s9",
+  "benchmark": "SWE-smith",
+  "repository": "jsvine/pdfplumber",
+  "repository_family": "jsvine/pdfplumber",
+  "task_form": "existing_repository_repair",
+  "taxonomy": "文本、文档与编解码",
+  "language": "python",
+  "difficulty": "medium",
+  "difficulty_confidence": "medium",
+  "anchor_id": "google__textfsm.c31b6007.func_pm_ctrl_shuffle__hjtsbxdc",
+  "old_anchor_id": "T03",
+  "anchor_basis": "同为既有仓库维护，均需核对有序集合的更新、分组或下游顺序。候选目标为“修复 cluster_list 按容差对 PDF 坐标聚类”，训练锚针对文本表排序。",
+  "source": {
+    "dataset": "SWE-bench/SWE-smith",
+    "revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+    "file": "data/train-00006-of-00011.parquet",
+    "file_sha256": "78dba1970cbd3c466466043e83ed1d0505b45e0e3f1cad0234d40cbbce6fedbd",
+    "row_group": 5,
+    "row_in_group": 679,
+    "row_in_file": 5679,
+    "row_sha256": "a68853a5af62db14b0dd92fecdcedcaea81fbb3917c61ceed2ecd182372908bf",
+    "harness": "SWE-bench/SWE-smith@9b74ac08118a85c39c356802f7961893af73e07f",
+    "mirror": "https://github.com/swesmith/jsvine__pdfplumber.02ff4313",
+    "branch": "jsvine__pdfplumber.02ff4313.func_pm_ctrl_invert_if__ngsgk4s9",
+    "start_commit": "1ac30e17fa1aa46b3c56ff40c379dda925b572ef",
+    "git_static_audit": {
+      "hidden_test_paths": [
+        "tests/test_ca_warn_report.py",
+        "tests/test_convert.py",
+        "tests/test_dedupe_chars.py",
+        "tests/test_issues.py",
+        "tests/test_nics_report.py",
+        "tests/test_table.py",
+        "tests/test_utils.py"
+      ],
+      "inspected_diff_sha256": "9f65934817b9f803f6787e8f832a144efe17d043c848b57beb67e767417c0ff6",
+      "official_test_files_in_verifier": 16,
+      "production_paths": [
+        "pdfplumber/utils/clustering.py"
+      ],
+      "raw_patch_direction": "mutation",
+      "starting_tree": "e18555077d4907630f6056701f29bddcf79db3bd",
+      "status": "verified_static_tree",
+      "upstream_clean_commit": "1b881ff1bd683e425dda6506ec027d2d1c066f21",
+      "verifier_commit": "087f2e1e55a345446ae9ffe335536387d90e63e9"
+    }
+  },
+  "scoring": {
+    "policy": "official expected F2P/P2P node IDs; exact PASSED; separate Harbor sandbox",
+    "status": "static_only",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "FAIL_TO_PASS": 40,
+    "PASS_TO_PASS": 129
+  },
+  "difficulty_basis": "容差如何传播到边合并与文本顺序须对下游验收",
+  "image": {
+    "reference": "jyangballin/swesmith.x86_64.jsvine_1776_pdfplumber.02ff4313@sha256:eb85075e1f4d7681121842ec978b83c2859d2bed0aa0c1aaa794a857e1f95070",
+    "platform": "linux/amd64",
+    "tag_digest": "sha256:eb85075e1f4d7681121842ec978b83c2859d2bed0aa0c1aaa794a857e1f95070",
+    "manifest_digest": "sha256:eb85075e1f4d7681121842ec978b83c2859d2bed0aa0c1aaa794a857e1f95070"
+  },
+  "goal": "修复 cluster_list 按容差对 PDF 坐标聚类",
+  "domain_detail": "PDF content and table extraction",
+  "fingerprints": {
+    "raw_reference_patch_sha256": "c5b1a1f68d80065e958dd9a264c2680f85836344284711e3e9056969563f4387",
+    "official_test_ids_sha256": "a5670190121b712b0d4c074a53489c35e9151abba2196e40f5fba90bd3571a72"
+  },
+  "execution_status": "not_run",
+  "files_sha256": {
+    "environment/Dockerfile": "e50088b6bd70e8fff2c224c906cc7cdc59bcc36235c0a3ede99d01668f7f92a7",
+    "environment/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "environment/collect.sh": "c774e5dd4b9ce229f8aa5ae383de80c71b740d2c1b6c306be60df50b2692f2c6",
+    "instruction.md": "68774665cbff344fee64f51bac7958251d0f2390c3a1de90618df0a322b95216",
+    "preflight-case.json": "372b1b871ee36ae735337c70af75a6b3768fcf7d247a0d22f26fb64e9bd042b9",
+    "task.toml": "1da4ab5390633b1f2567db733dec270226a3626bf18e75a8dac73add5e552792",
+    "tests/Dockerfile": "32de4b5c1e1b8d7a800e135bc68ac56c47ae0ae8f419f1c1e7865d29819f947b",
+    "tests/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "tests/config.json": "a449aeddf35c4f8c7d01910152d787c2d240117138f0235e63a31b45b73e8b6e",
+    "tests/score.py": "af0dccb31fae9878d557e35c186e815a7f9b9d3919ce817a2c5af17e241ca227",
+    "tests/test.sh": "7b117157751464c6dbebe8998a34743ea80def2b956becc61d3190f1e6d3bb85"
+  },
+  "builder_scope_rating": {
+    "difficulty": "medium",
+    "basis": {
+      "authored_patch_files": 1,
+      "authored_patch_directories": 1,
+      "raw_patch_lines_changed": 5,
+      "official_fail_to_pass": 40,
+      "context": "Patch topology and expected behavior counts, not measured agent difficulty."
+    }
+  },
+  "category_ids": [
+    "TEXT",
+    "TEXT.extraction",
+    "TEXT.extraction.pdf_content"
+  ],
+  "category_labels": [
+    "文本、文档与编解码",
+    "内容提取",
+    "PDF 文字、图形与表格提取"
+  ],
+  "catalogue_functional_type": "text_document_codec"
+}

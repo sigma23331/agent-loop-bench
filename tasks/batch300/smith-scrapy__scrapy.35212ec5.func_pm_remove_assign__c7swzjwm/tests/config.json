@@ -1,0 +1,19 @@
+{
+  "FAIL_TO_PASS": [
+    "tests/test_selector.py::SelectorTestCase::test_badly_encoded_body",
+    "tests/test_selector.py::SelectorTestCase::test_flavor_detection",
+    "tests/test_selector.py::SelectorTestCase::test_http_header_encoding_precedence",
+    "tests/test_selector.py::SelectorTestCase::test_root_base_url",
+    "tests/test_selector.py::SelectorTestCase::test_simple_selection",
+    "tests/test_selector.py::SelectorTestCase::test_weakref_slots",
+    "tests/test_selector.py::JMESPathTestCase::test_html_has_json",
+    "tests/test_selector.py::JMESPathTestCase::test_jmestpath_with_re",
+    "tests/test_selector.py::JMESPathTestCase::test_json_has_html"
+  ],
+  "PASS_TO_PASS": [
+    "tests/test_selector.py::SelectorTestCase::test_selector_bad_args"
+  ],
+  "source_roots": [
+    "scrapy"
+  ]
+}

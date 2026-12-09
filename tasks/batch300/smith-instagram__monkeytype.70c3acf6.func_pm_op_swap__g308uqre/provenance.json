@@ -1,0 +1,112 @@
+{
+  "task_id": "smith-instagram__monkeytype.70c3acf6.func_pm_op_swap__g308uqre",
+  "instance_id": "Instagram__MonkeyType.70c3acf6.func_pm_op_swap__g308uqre",
+  "task_path": "smith/smith-instagram__monkeytype.70c3acf6.func_pm_op_swap__g308uqre",
+  "benchmark": "SWE-smith",
+  "repository": "instagram/monkeytype",
+  "repository_family": "instagram/monkeytype",
+  "task_form": "existing_repository_repair",
+  "taxonomy": "开发工具与编程语言",
+  "language": "python",
+  "difficulty": "easy",
+  "difficulty_confidence": "medium",
+  "anchor_id": "pylint-dev__astroid.b114f6b5.func_pm_remove_loop__56lapppy",
+  "old_anchor_id": "T38",
+  "anchor_basis": "同为既有仓库维护，均需核对既有调度层把控制流和参数传给注册处理器。候选目标为“修复采样率为零时 CallTracer 的除零异常”，训练锚针对Astroid 失败导入 hook 分派。",
+  "source": {
+    "dataset": "SWE-bench/SWE-smith",
+    "revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+    "file": "data/train-00005-of-00011.parquet",
+    "file_sha256": "e9e3025562ae112f6fb80d53c83971e8d418b271641481ca8715881c9cb274f1",
+    "row_group": 2,
+    "row_in_group": 749,
+    "row_in_file": 2749,
+    "row_sha256": "89c3f9bb74158c40b5bd6d723a5ea4b21b8ec7574c95b52db77da0a6509ddd01",
+    "harness": "SWE-bench/SWE-smith@9b74ac08118a85c39c356802f7961893af73e07f",
+    "mirror": "https://github.com/swesmith/Instagram__MonkeyType.70c3acf6",
+    "branch": "Instagram__MonkeyType.70c3acf6.func_pm_op_swap__g308uqre",
+    "start_commit": "5ca1c8f851ed86a9f407c9efa90d63dba9890056",
+    "git_static_audit": {
+      "hidden_test_paths": [
+        "demo/test_inbox.py",
+        "tests/db/test_base.py",
+        "tests/db/test_sqlite.py",
+        "tests/test_cli.py",
+        "tests/test_compat.py",
+        "tests/test_config.py",
+        "tests/test_encoding.py",
+        "tests/test_stubs.py",
+        "tests/test_tracing.py",
+        "tests/test_type_checking_imports_transformer.py",
+        "tests/test_typing.py",
+        "tests/test_util.py"
+      ],
+      "inspected_diff_sha256": "1d2c509781c2dfd69b3069ebefa91d52b77b563f73b7559fcb5e4ba6938b24d3",
+      "official_test_files_in_verifier": 12,
+      "production_paths": [
+        "monkeytype/tracing.py"
+      ],
+      "raw_patch_direction": "mutation",
+      "starting_tree": "893b23dd1b6a110ed9fb4ff852c782e56df1442d",
+      "status": "verified_static_tree",
+      "upstream_clean_commit": "810d9de4f99bb45a9b404a943bb2c9e54d578b16",
+      "verifier_commit": "d6b27d0cbe26ee5c28bf415cd3e7566683cee2f5"
+    }
+  },
+  "scoring": {
+    "policy": "official expected F2P/P2P node IDs; exact PASSED; separate Harbor sandbox",
+    "status": "static_only",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "FAIL_TO_PASS": 362,
+    "PASS_TO_PASS": 7
+  },
+  "difficulty_basis": "单一采样分支输入明确，实际验收多为共享调用追踪",
+  "image": {
+    "reference": "jyangballin/swesmith.x86_64.instagram_1776_monkeytype.70c3acf6@sha256:27c699457657446fe0af2e42fc5590031c160cb5c30b76750a606884659adc82",
+    "platform": "linux/amd64",
+    "tag_digest": "sha256:27c699457657446fe0af2e42fc5590031c160cb5c30b76750a606884659adc82",
+    "manifest_digest": "sha256:27c699457657446fe0af2e42fc5590031c160cb5c30b76750a606884659adc82"
+  },
+  "goal": "修复采样率为零时 CallTracer 的除零异常",
+  "domain_detail": "Python type inference and stub generation",
+  "fingerprints": {
+    "raw_reference_patch_sha256": "bcdc52fe0b249f0c77ab14c4b7bbd4ee04df08690e12b588a7bfdaa4b0ccf255",
+    "official_test_ids_sha256": "e27e44d690e9593b50970c814099a7d2a69983cd5777aa4563ce21143fd7187a"
+  },
+  "execution_status": "not_run",
+  "files_sha256": {
+    "environment/Dockerfile": "751be4c509b4213ad23f3570df5f03a43907076d0b75d51d973a2935326b3ed8",
+    "environment/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "environment/collect.sh": "53af6304183bdb4f9eef94721f8af713560122c1e7a33db7088bae7e4cb9c5c4",
+    "instruction.md": "316bff5f80672bd80dbb0b5e623f50cc18f45cf1083174a0535ee9fa707d8d03",
+    "preflight-case.json": "577393f0033f74e2430ff86acae415c21134ea47259090f05dfd39ffec79f27b",
+    "task.toml": "a30fbcea98a673ac8fb2651ac7419b53908175b8927aaaab3c09267e39995cf4",
+    "tests/Dockerfile": "fe5de4dd98fa6f87a41954e84b08694bd03807700411a942701dd0777dd9d79f",
+    "tests/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "tests/config.json": "61a32f2debfedc7cfa047efdc005651e3d0231ab3e6d5e4c200e0b52756f50bf",
+    "tests/score.py": "af0dccb31fae9878d557e35c186e815a7f9b9d3919ce817a2c5af17e241ca227",
+    "tests/test.sh": "7b117157751464c6dbebe8998a34743ea80def2b956becc61d3190f1e6d3bb85"
+  },
+  "builder_scope_rating": {
+    "difficulty": "medium",
+    "basis": {
+      "authored_patch_files": 1,
+      "authored_patch_directories": 1,
+      "raw_patch_lines_changed": 2,
+      "official_fail_to_pass": 362,
+      "context": "Patch topology and expected behavior counts, not measured agent difficulty."
+    }
+  },
+  "category_ids": [
+    "DEV",
+    "DEV.language",
+    "DEV.language.runtime_inspection"
+  ],
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "语言与代码分析",
+    "运行时检查与调试"
+  ],
+  "catalogue_functional_type": "developer_tools_languages"
+}

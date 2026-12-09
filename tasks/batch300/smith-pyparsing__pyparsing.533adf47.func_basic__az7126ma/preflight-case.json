@@ -1,0 +1,25 @@
+{
+  "status": "static_only",
+  "instance_id": "pyparsing__pyparsing.533adf47.func_basic__az7126ma",
+  "model_calls": 0,
+  "expected_controls": {
+    "blank_reward": 0,
+    "reference_reward": 1
+  },
+  "runtime_controls": {
+    "blank": "not_run",
+    "reference": "not_run"
+  },
+  "image_manifest_resolved": true,
+  "image_pulled": false,
+  "source_start_commit": "f417a5f17001dd33edd36cff8577ad7211d24a90",
+  "hidden_test_restore_commit": "d724080e7cee77739efbeb170be18abe4885cf7b",
+  "git_static_tree_audited": true,
+  "score_mode": "separate Harbor verifier",
+  "build_guard": "imports must resolve to /testbed; other active Conda copies and base site-packages copies fail",
+  "known_unverified": [
+    "container build and editable import locality guard",
+    "blank and reference scoring",
+    "runtime test fixtures and environment compatibility"
+  ]
+}

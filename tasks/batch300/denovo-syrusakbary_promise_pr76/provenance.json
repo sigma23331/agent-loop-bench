@@ -1,0 +1,50 @@
+{
+  "difficulty": "hard",
+  "anchor_id": "alex-sherman_unsync_pr41",
+  "goal": "实现 Promises/A+ 风格的异步计算与组合",
+  "difficulty_basis": "状态迁移、异常传播、回调调度和组合操作语义相互制约",
+  "anchor_basis": "锚也组合异步计算，候选实现 promise 履约和错误链",
+  "category_ids": [
+    "SYS",
+    "SYS.utilities",
+    "SYS.utilities.execution"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-syrusakbary_promise_pr76",
+  "instance_id": "syrusakbary_promise_pr76",
+  "task_path": "denovo/denovo-syrusakbary_promise_pr76",
+  "benchmark": "DeNovoSWE",
+  "repository": "syrusakbary/promise",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 448,
+  "source_byte_offset": 213018812,
+  "source_byte_length": 152597,
+  "source_row_sha256": "17bc2b5a4ca55f87ae89962b89e586756a1611db90aa00e4f3da208d7fdaa2c6",
+  "document_sha256": "111deff17a5d6bc0e7474ab9d2fabd5c3ecfab057ff8462406288c59109f2dce",
+  "test_patch_sha256": "e2f5339783d14094f19091f4ee331d340f215c2d2bc61e03c3292478ef7031a8",
+  "upstream_image": "aweaiteam/denovoswe:syrusakbary_promise_pr76",
+  "base_image": "aweaiteam/denovoswe@sha256:b723e01784cb1c4627ebc99b3cf865d268ab64826042c957e08b94d27ab14c76",
+  "parent_commit": "729c35a8dd98b93f462acaacdbb10e98ad0482fe",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 120,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 78165,
+    "offset": 440239539,
+    "sha256": "4aec88b509dd8fce7889f0979e73a8657f4e065e3ce2e432e5b7e6c901ecddbe"
+  },
+  "original_license_spdx": "MIT",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "操作系统与底层系统",
+    "Unix系统工具",
+    "进程与运行时控制"
+  ],
+  "catalogue_functional_type": "systems_execution"
+}

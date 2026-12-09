@@ -1,0 +1,101 @@
+{
+  "task_id": "smith-scrapy__scrapy.35212ec5.lm_rewrite__u614y6h5",
+  "instance_id": "scrapy__scrapy.35212ec5.lm_rewrite__u614y6h5",
+  "task_path": "smith/smith-scrapy__scrapy.35212ec5.lm_rewrite__u614y6h5",
+  "benchmark": "SWE-smith",
+  "repository": "scrapy/scrapy",
+  "repository_family": "scrapy/scrapy",
+  "task_form": "existing_repository_repair",
+  "taxonomy": "应用规则与网络接口",
+  "language": "python",
+  "difficulty": "medium",
+  "difficulty_confidence": "medium",
+  "anchor_id": "pylint-dev__astroid.b114f6b5.func_pm_remove_loop__56lapppy",
+  "old_anchor_id": "T05",
+  "anchor_basis": "同为既有仓库维护，均需核对既有调度层把控制流和参数传给注册处理器。候选目标为“恢复 MailSender 调试模式下回调接收的消息数据”，训练锚针对Astroid 失败导入 hook 分派。",
+  "source": {
+    "dataset": "SWE-bench/SWE-smith",
+    "revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+    "file": "data/train-00007-of-00011.parquet",
+    "file_sha256": "27aa219993d814884296b4798a19bbf8ddbf636e3c0b47578cbaa1fb780a74c2",
+    "row_group": 1,
+    "row_in_group": 750,
+    "row_in_file": 1750,
+    "row_sha256": "488411f48cdebbba2f0f7553a68d88e8bca527ee0914709bb918edc36363550e",
+    "harness": "SWE-bench/SWE-smith@9b74ac08118a85c39c356802f7961893af73e07f",
+    "mirror": "https://github.com/swesmith/scrapy__scrapy.35212ec5",
+    "branch": "scrapy__scrapy.35212ec5.lm_rewrite__u614y6h5",
+    "start_commit": "14d764216cdebb808435a0c0229172db5d4b3771",
+    "git_static_audit": {
+      "hidden_test_paths": [
+        "tests/test_mail.py"
+      ],
+      "inspected_diff_sha256": "ff4e1ddf8753c4e9fc9aed919570a3ff0456bed2edab14edfa88566d815a9bae",
+      "official_test_files_in_verifier": 1,
+      "production_paths": [
+        "scrapy/mail.py"
+      ],
+      "raw_patch_direction": "mutation",
+      "starting_tree": "8edd384caf232f9eace2100161c7938d74635536",
+      "status": "verified_static_tree",
+      "upstream_clean_commit": "e6b7862478a4658dca1fabd50971d03395c42d4e",
+      "verifier_commit": "890a96e3d7a68c2a31781a0235e0dcab435db288"
+    }
+  },
+  "scoring": {
+    "policy": "official expected F2P/P2P node IDs; exact PASSED; separate Harbor sandbox",
+    "status": "static_only",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "FAIL_TO_PASS": 5,
+    "PASS_TO_PASS": 2
+  },
+  "difficulty_basis": "题面明确回调行为，需同时照顾 HTML、附件及 UTF-8 内容",
+  "image": {
+    "reference": "jyangballin/swesmith.x86_64.scrapy_1776_scrapy.35212ec5@sha256:22ba568522f80d23e883519c4da06f476a1c6ce15d392fa1d67f874a8e012b60",
+    "platform": "linux/amd64",
+    "tag_digest": "sha256:22ba568522f80d23e883519c4da06f476a1c6ce15d392fa1d67f874a8e012b60",
+    "manifest_digest": "sha256:22ba568522f80d23e883519c4da06f476a1c6ce15d392fa1d67f874a8e012b60"
+  },
+  "goal": "恢复 MailSender 调试模式下回调接收的消息数据",
+  "domain_detail": "crawler data and lifecycle handling",
+  "fingerprints": {
+    "raw_reference_patch_sha256": "1f896aa3f7ad37f19e04c6379ec07c587d0937e755461e6de9255b0025cac9d5",
+    "official_test_ids_sha256": "9eec4819bd446a26658efd1ad87b241a3e80a72260596d6d36bfc6ed68b2cc03"
+  },
+  "execution_status": "not_run",
+  "files_sha256": {
+    "environment/Dockerfile": "6db0a13a550a72454aefbd53a22f0f6d5da723d9ec76582a08a03d975a625a94",
+    "environment/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "environment/collect.sh": "2ce3154b1e42e1440eaa6e7a7144c85481566a710ab1937ac9bdafd9fa163bbf",
+    "instruction.md": "fd33e80e7d793112c4f389d17ed4895abeb628317b5a12dccd936080336b3dd1",
+    "preflight-case.json": "7bbdbbcc9665c90fa379b94297666e5de02e850319c95724ba8b6fd8daae2caa",
+    "task.toml": "140f653cb4685393352878fdc17dabc92ad67f7f17cff14286f06bf5bd107a5d",
+    "tests/Dockerfile": "725666ea03724ef50fd5a24c77011c41f2159343a6e9ea8bb55199409d1ff120",
+    "tests/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "tests/config.json": "b64125b371145af32d6846912fdb459671d164223ebd9336055843e8ce844e98",
+    "tests/score.py": "af0dccb31fae9878d557e35c186e815a7f9b9d3919ce817a2c5af17e241ca227",
+    "tests/test.sh": "7b117157751464c6dbebe8998a34743ea80def2b956becc61d3190f1e6d3bb85"
+  },
+  "builder_scope_rating": {
+    "difficulty": "hard",
+    "basis": {
+      "authored_patch_files": 1,
+      "authored_patch_directories": 1,
+      "raw_patch_lines_changed": 142,
+      "official_fail_to_pass": 5,
+      "context": "Patch topology and expected behavior counts, not measured agent difficulty."
+    }
+  },
+  "category_ids": [
+    "NET",
+    "NET.protocol",
+    "NET.protocol.message_formats"
+  ],
+  "category_labels": [
+    "网络协议、Web框架与接口",
+    "网络协议",
+    "协议消息与帧"
+  ],
+  "catalogue_functional_type": "application_network"
+}

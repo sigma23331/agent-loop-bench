@@ -1,0 +1,102 @@
+{
+  "task_id": "smith-jsvine__pdfplumber.02ff4313.lm_rewrite__dbfvmo3i",
+  "instance_id": "jsvine__pdfplumber.02ff4313.lm_rewrite__dbfvmo3i",
+  "task_path": "smith/smith-jsvine__pdfplumber.02ff4313.lm_rewrite__dbfvmo3i",
+  "benchmark": "SWE-smith",
+  "repository": "jsvine/pdfplumber",
+  "repository_family": "jsvine/pdfplumber",
+  "task_form": "existing_repository_repair",
+  "taxonomy": "文本、文档与编解码",
+  "language": "python",
+  "difficulty": "medium",
+  "difficulty_confidence": "medium",
+  "anchor_id": "tkrajina__gpxpy.09fc46b3.func_pm_op_break_chains__v2tkfcqn",
+  "old_anchor_id": "T03",
+  "anchor_basis": "同为既有仓库维护，均需核对几何对象、坐标或边线变换后的形状契约。候选目标为“恢复 PDF 曲线按顶点转换为表格边线”，训练锚针对GPX 折线几何简化。",
+  "source": {
+    "dataset": "SWE-bench/SWE-smith",
+    "revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+    "file": "data/train-00006-of-00011.parquet",
+    "file_sha256": "78dba1970cbd3c466466043e83ed1d0505b45e0e3f1cad0234d40cbbce6fedbd",
+    "row_group": 5,
+    "row_in_group": 862,
+    "row_in_file": 5862,
+    "row_sha256": "cf20526223bdcda6be817edb3cd30b0ab48b45a7542c9dae3781bfe0b724ad86",
+    "harness": "SWE-bench/SWE-smith@9b74ac08118a85c39c356802f7961893af73e07f",
+    "mirror": "https://github.com/swesmith/jsvine__pdfplumber.02ff4313",
+    "branch": "jsvine__pdfplumber.02ff4313.lm_rewrite__dbfvmo3i",
+    "start_commit": "e693a5133d1a2dbe7e43f076831a607917dead54",
+    "git_static_audit": {
+      "hidden_test_paths": [
+        "tests/test_basics.py",
+        "tests/test_table.py"
+      ],
+      "inspected_diff_sha256": "b9c582a0df1b2e637623619849131049e4cdd25de844679d54cc7b1631d19cec",
+      "official_test_files_in_verifier": 16,
+      "production_paths": [
+        "pdfplumber/utils/geometry.py"
+      ],
+      "raw_patch_direction": "mutation",
+      "starting_tree": "ff091b4e4f0fcca08937a94859d78ab75068b411",
+      "status": "verified_static_tree",
+      "upstream_clean_commit": "1b881ff1bd683e425dda6506ec027d2d1c066f21",
+      "verifier_commit": "81132095c8964717c55268626ecadfdae5c86393"
+    }
+  },
+  "scoring": {
+    "policy": "official expected F2P/P2P node IDs; exact PASSED; separate Harbor sandbox",
+    "status": "static_only",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "FAIL_TO_PASS": 2,
+    "PASS_TO_PASS": 167
+  },
+  "difficulty_basis": "几何转换需兼顾对象属性和下游表格识别",
+  "image": {
+    "reference": "jyangballin/swesmith.x86_64.jsvine_1776_pdfplumber.02ff4313@sha256:eb85075e1f4d7681121842ec978b83c2859d2bed0aa0c1aaa794a857e1f95070",
+    "platform": "linux/amd64",
+    "tag_digest": "sha256:eb85075e1f4d7681121842ec978b83c2859d2bed0aa0c1aaa794a857e1f95070",
+    "manifest_digest": "sha256:eb85075e1f4d7681121842ec978b83c2859d2bed0aa0c1aaa794a857e1f95070"
+  },
+  "goal": "恢复 PDF 曲线按顶点转换为表格边线",
+  "domain_detail": "PDF content and table extraction",
+  "fingerprints": {
+    "raw_reference_patch_sha256": "c248da27b48f7f2429883fd0aad30da8432ddcf7a36aa50163a4a5b36db7a509",
+    "official_test_ids_sha256": "94125908bf433492d908a1ded4ba4046eb2b222e7066f4d5e9dea4583313f174"
+  },
+  "execution_status": "not_run",
+  "files_sha256": {
+    "environment/Dockerfile": "bd63528c18803d8d645eb6173c83833b618c079b107d49e9b5bb6b5b78a62c91",
+    "environment/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "environment/collect.sh": "c774e5dd4b9ce229f8aa5ae383de80c71b740d2c1b6c306be60df50b2692f2c6",
+    "instruction.md": "5b2159299118057b7b0632ecd9100ae6b2f4dfc90d5bf3947f24f3de58479473",
+    "preflight-case.json": "96db02a81e48db325c398e8d77c786dffef5a9552518140c41dac71e49d40b87",
+    "task.toml": "e62919bf53f910b602fc80005c05f977fd1968e1a8358bea8001a5a5d491124c",
+    "tests/Dockerfile": "c78e93cea360edfd070760655fd17bec15a3ebb5c833e84bb78b8dcc7a47589b",
+    "tests/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "tests/config.json": "f3bd714c63670aab3d041356429c2ea6df960efe4dd369919707cff2a69fb230",
+    "tests/score.py": "af0dccb31fae9878d557e35c186e815a7f9b9d3919ce817a2c5af17e241ca227",
+    "tests/test.sh": "7b117157751464c6dbebe8998a34743ea80def2b956becc61d3190f1e6d3bb85"
+  },
+  "builder_scope_rating": {
+    "difficulty": "medium",
+    "basis": {
+      "authored_patch_files": 1,
+      "authored_patch_directories": 1,
+      "raw_patch_lines_changed": 57,
+      "official_fail_to_pass": 2,
+      "context": "Patch topology and expected behavior counts, not measured agent difficulty."
+    }
+  },
+  "category_ids": [
+    "TEXT",
+    "TEXT.extraction",
+    "TEXT.extraction.pdf_content"
+  ],
+  "category_labels": [
+    "文本、文档与编解码",
+    "内容提取",
+    "PDF 文字、图形与表格提取"
+  ],
+  "catalogue_functional_type": "text_document_codec"
+}

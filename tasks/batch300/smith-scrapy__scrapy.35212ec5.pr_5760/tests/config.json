@@ -1,0 +1,27 @@
+{
+  "FAIL_TO_PASS": [
+    "tests/test_command_shell.py::ShellTest::test_shell_fetch_async"
+  ],
+  "PASS_TO_PASS": [
+    "tests/test_command_shell.py::ShellTest::test_dns_failures",
+    "tests/test_command_shell.py::ShellTest::test_empty",
+    "tests/test_command_shell.py::ShellTest::test_fetch_redirect_follow_302",
+    "tests/test_command_shell.py::ShellTest::test_fetch_redirect_not_follow_302",
+    "tests/test_command_shell.py::ShellTest::test_local_file",
+    "tests/test_command_shell.py::ShellTest::test_local_nofile",
+    "tests/test_command_shell.py::ShellTest::test_redirect",
+    "tests/test_command_shell.py::ShellTest::test_redirect_follow_302",
+    "tests/test_command_shell.py::ShellTest::test_redirect_not_follow_302",
+    "tests/test_command_shell.py::ShellTest::test_request_replace",
+    "tests/test_command_shell.py::ShellTest::test_response_body",
+    "tests/test_command_shell.py::ShellTest::test_response_encoding_gb18030",
+    "tests/test_command_shell.py::ShellTest::test_response_selector_html",
+    "tests/test_command_shell.py::ShellTest::test_response_type_html",
+    "tests/test_command_shell.py::ShellTest::test_response_type_text",
+    "tests/test_command_shell.py::ShellTest::test_scrapy_import",
+    "tests/test_command_shell.py::InteractiveShellTest::test_fetch"
+  ],
+  "source_roots": [
+    "scrapy"
+  ]
+}

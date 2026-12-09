@@ -1,0 +1,101 @@
+{
+  "task_id": "smith-gruns__furl.da386f68.func_basic__71sxm6ak",
+  "instance_id": "gruns__furl.da386f68.func_basic__71sxm6ak",
+  "task_path": "smith/smith-gruns__furl.da386f68.func_basic__71sxm6ak",
+  "benchmark": "SWE-smith",
+  "repository": "gruns/furl",
+  "repository_family": "gruns/furl",
+  "task_form": "existing_repository_repair",
+  "taxonomy": "应用规则与网络接口",
+  "language": "python",
+  "difficulty": "easy",
+  "difficulty_confidence": "medium",
+  "anchor_id": "agronholm__typeguard.b6a7e438.func_pm_remove_wrapper__q7zhg0en",
+  "old_anchor_id": "T05",
+  "anchor_basis": "同为既有仓库维护，均需核对给定输入类型后选择匹配分支并维持回退行为。候选目标为“修正 furl.__ne__ 反映不同地址的比较”，训练锚针对Typeguard 的 Union 类型检查。",
+  "source": {
+    "dataset": "SWE-bench/SWE-smith",
+    "revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+    "file": "data/train-00005-of-00011.parquet",
+    "file_sha256": "e9e3025562ae112f6fb80d53c83971e8d418b271641481ca8715881c9cb274f1",
+    "row_group": 1,
+    "row_in_group": 745,
+    "row_in_file": 1745,
+    "row_sha256": "dc0aa36e579c3044a32f20599f363237329f7a1d7aef7cf10137406b941a9a49",
+    "harness": "SWE-bench/SWE-smith@9b74ac08118a85c39c356802f7961893af73e07f",
+    "mirror": "https://github.com/swesmith/gruns__furl.da386f68",
+    "branch": "gruns__furl.da386f68.func_basic__71sxm6ak",
+    "start_commit": "ac1b026dc403674c8b97c5e05db4e8581c97d319",
+    "git_static_audit": {
+      "hidden_test_paths": [
+        "tests/test_furl.py"
+      ],
+      "inspected_diff_sha256": "cb7137d74d7e3976508220267e4e4f74160abd17a69e14c2ddf7410ef2fcb400",
+      "official_test_files_in_verifier": 2,
+      "production_paths": [
+        "furl/furl.py"
+      ],
+      "raw_patch_direction": "mutation",
+      "starting_tree": "bb35ae1cb69811dcf664c1d5f41abe3aac4e0dd8",
+      "status": "verified_static_tree",
+      "upstream_clean_commit": "41e0466680535b84480ce64608332a71de025bbe",
+      "verifier_commit": "f6d7ccfcf7ffc0483e9ff243402f33d9c73fae59"
+    }
+  },
+  "scoring": {
+    "policy": "official expected F2P/P2P node IDs; exact PASSED; separate Harbor sandbox",
+    "status": "static_only",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "FAIL_TO_PASS": 1,
+    "PASS_TO_PASS": 76
+  },
+  "difficulty_basis": "一个比较入口，须与相等性保持一致",
+  "image": {
+    "reference": "jyangballin/swesmith.x86_64.gruns_1776_furl.da386f68@sha256:41d6849858d328f3d14ec84863254b4ed442d6af13469ecda1890a68f6d46ce9",
+    "platform": "linux/amd64",
+    "tag_digest": "sha256:41d6849858d328f3d14ec84863254b4ed442d6af13469ecda1890a68f6d46ce9",
+    "manifest_digest": "sha256:41d6849858d328f3d14ec84863254b4ed442d6af13469ecda1890a68f6d46ce9"
+  },
+  "goal": "修正 furl.__ne__ 反映不同地址的比较",
+  "domain_detail": "URL component and query manipulation",
+  "fingerprints": {
+    "raw_reference_patch_sha256": "34d8ed29102e5b839d9a8933852385c76fce486abd980f32d204c8e0a90d0845",
+    "official_test_ids_sha256": "d4b8ff7ea7d921bd3a58b2ed76aaa0b0db09bab25eb4d7046474702ac30fcfb8"
+  },
+  "execution_status": "not_run",
+  "files_sha256": {
+    "environment/Dockerfile": "ee5ec58bd838c35e24583810dc67059cb5c38ed3f58f12916a5dd1e1f18fe025",
+    "environment/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "environment/collect.sh": "e2f78ae0f3a54c0e98f0be981605a30b840ec6005b0ff5f58371de6074c7ab71",
+    "instruction.md": "71740b4af52cefe73c0edf498eace850bba355e89e2cbc68ca0c7fdad529c29f",
+    "preflight-case.json": "fd454016582148c86f554afce0e59287f26b042f6599f565e8cfd84c51257771",
+    "task.toml": "15dfc09c047b01007690cd569a259ef67858d721d687f440c7a92749defd657b",
+    "tests/Dockerfile": "ec84a4c13b8013764c1d84ceaf98ab14921a1d8c06c3d5e7d4b2f97a515dbf56",
+    "tests/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "tests/config.json": "401ef360e9fc3472c95e3241151e4e62bec6f43fecdd149e69c154efdcfafcf9",
+    "tests/score.py": "af0dccb31fae9878d557e35c186e815a7f9b9d3919ce817a2c5af17e241ca227",
+    "tests/test.sh": "7b117157751464c6dbebe8998a34743ea80def2b956becc61d3190f1e6d3bb85"
+  },
+  "builder_scope_rating": {
+    "difficulty": "easy",
+    "basis": {
+      "authored_patch_files": 1,
+      "authored_patch_directories": 1,
+      "raw_patch_lines_changed": 2,
+      "official_fail_to_pass": 1,
+      "context": "Patch topology and expected behavior counts, not measured agent difficulty."
+    }
+  },
+  "category_ids": [
+    "NET",
+    "NET.http",
+    "NET.http.url"
+  ],
+  "category_labels": [
+    "网络协议、Web框架与接口",
+    "HTTP与URL",
+    "URL处理"
+  ],
+  "catalogue_functional_type": "application_network"
+}

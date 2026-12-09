@@ -1,0 +1,102 @@
+{
+  "task_id": "smith-facebookresearch__fvcore.a491d5b9.func_basic__22og2iis",
+  "instance_id": "facebookresearch__fvcore.a491d5b9.func_basic__22og2iis",
+  "task_path": "smith/smith-facebookresearch__fvcore.a491d5b9.func_basic__22og2iis",
+  "benchmark": "SWE-smith",
+  "repository": "facebookresearch/fvcore",
+  "repository_family": "facebookresearch/fvcore",
+  "task_form": "existing_repository_repair",
+  "taxonomy": "科学计算与数据分析",
+  "language": "python",
+  "difficulty": "medium",
+  "difficulty_confidence": "medium",
+  "anchor_id": "tkrajina__gpxpy.09fc46b3.func_pm_remove_assign__tgwjf969",
+  "old_anchor_id": "T68",
+  "anchor_basis": "同为既有仓库维护，均需核对由数组或原坐标值形成可供下游消费的边界。候选目标为“修复 to_float_tensor 的图像维度排列”，训练锚针对GPX 轨迹边界计算。",
+  "source": {
+    "dataset": "SWE-bench/SWE-smith",
+    "revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+    "file": "data/train-00009-of-00011.parquet",
+    "file_sha256": "74dcce80661ef5bbb700709f05e1b23f5934fbd9fece160201c6aa0a86aa9d61",
+    "row_group": 5,
+    "row_in_group": 507,
+    "row_in_file": 5507,
+    "row_sha256": "f854ca6bf33da7167c0e2e43fbeaa2b40baed6c22b38719f58f3d9a6424f9315",
+    "harness": "SWE-bench/SWE-smith@9b74ac08118a85c39c356802f7961893af73e07f",
+    "mirror": "https://github.com/swesmith/facebookresearch__fvcore.a491d5b9",
+    "branch": "facebookresearch__fvcore.a491d5b9.func_basic__22og2iis",
+    "start_commit": "fae7bac172dadb9e0768c287aba1fec3562f8d36",
+    "git_static_audit": {
+      "hidden_test_paths": [
+        "tests/test_transform.py",
+        "tests/test_transform_util.py"
+      ],
+      "inspected_diff_sha256": "6b028cd8bd017b3fbffc7e510438729a6f83833ff149b7277ca4a8f3efad79b8",
+      "official_test_files_in_verifier": 24,
+      "production_paths": [
+        "fvcore/transforms/transform_util.py"
+      ],
+      "raw_patch_direction": "mutation",
+      "starting_tree": "00a8ce10c7678fc9cb4815a9546518d7e245c178",
+      "status": "verified_static_tree",
+      "upstream_clean_commit": "a06ad86ea1d5e3c7990eede36b8be396ce140ae3",
+      "verifier_commit": "aee3f1c40760eeb1442515cca2993db77cdd2f73"
+    }
+  },
+  "scoring": {
+    "policy": "official expected F2P/P2P node IDs; exact PASSED; separate Harbor sandbox",
+    "status": "static_only",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "FAIL_TO_PASS": 4,
+    "PASS_TO_PASS": 136
+  },
+  "difficulty_basis": "图像、分割图缩放及网格采样依赖正确维度",
+  "image": {
+    "reference": "jyangballin/swesmith.x86_64.facebookresearch_1776_fvcore.a491d5b9@sha256:2e35005df8560abd2d1c7797f3d9d6d0e98ef12a3b2e18a05d7d5720364f3902",
+    "platform": "linux/amd64",
+    "tag_digest": "sha256:2e35005df8560abd2d1c7797f3d9d6d0e98ef12a3b2e18a05d7d5720364f3902",
+    "manifest_digest": "sha256:2e35005df8560abd2d1c7797f3d9d6d0e98ef12a3b2e18a05d7d5720364f3902"
+  },
+  "goal": "修复 to_float_tensor 的图像维度排列",
+  "domain_detail": "numerical and machine-learning utility functions",
+  "fingerprints": {
+    "raw_reference_patch_sha256": "01cc08fe3142e7d07db29de16c4382873b85eaf0e1082911229ec69fe3aeef60",
+    "official_test_ids_sha256": "5714eb8a6fcf901b24a62130fdc7e0192d6e6b61b1523cc983689fb1bafc168f"
+  },
+  "execution_status": "not_run",
+  "files_sha256": {
+    "environment/Dockerfile": "f81d958fafa85797946e8e885385e2bf6198e7fa9e326bb950fa5bb9510c6ee9",
+    "environment/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "environment/collect.sh": "dec00f0fad7798dc87695ee2ded971c67b1561026136a61a64f0be67833c18b9",
+    "instruction.md": "28c06599925b86e4498cf52c11627d197d751bb6062d4e4f9bd8ecd7dcf24e26",
+    "preflight-case.json": "6c9de135812948ef57d1c0116d36c95597b97ded2b87f812b82e18b3ac8a1868",
+    "task.toml": "326d53727980f3106e24c7ac5f87f3ae4f093ec203c52c5ac38c9790fee3e767",
+    "tests/Dockerfile": "6d0ec20d1e9c2dbc8d15aa46bde5a0641b1818bd816e3f63809016c3f983387c",
+    "tests/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "tests/config.json": "0a3d43d1c0fc4f344887b8903118f6a8cce7cf0bf4d5526b569dec72b91380af",
+    "tests/score.py": "af0dccb31fae9878d557e35c186e815a7f9b9d3919ce817a2c5af17e241ca227",
+    "tests/test.sh": "7b117157751464c6dbebe8998a34743ea80def2b956becc61d3190f1e6d3bb85"
+  },
+  "builder_scope_rating": {
+    "difficulty": "medium",
+    "basis": {
+      "authored_patch_files": 1,
+      "authored_patch_directories": 1,
+      "raw_patch_lines_changed": 14,
+      "official_fail_to_pass": 4,
+      "context": "Patch topology and expected behavior counts, not measured agent difficulty."
+    }
+  },
+  "category_ids": [
+    "SCI",
+    "SCI.expressions",
+    "SCI.expressions.array_computation"
+  ],
+  "category_labels": [
+    "科学计算、数据分析与处理",
+    "数值表达式与计算",
+    "数值运算、数组与微分"
+  ],
+  "catalogue_functional_type": "scientific_data_analysis"
+}

@@ -1,0 +1,50 @@
+{
+  "difficulty": "hard",
+  "anchor_id": "fuhrysteve_marshmallow-jsonschema_pr176",
+  "goal": "实现 Python 对象模式、字段处理和转换框架",
+  "difficulty_basis": "大量类型与嵌套规则须联动，兼顾错误和数据往返",
+  "anchor_basis": "锚也基于模式定义数据，候选实现完整的字段体系",
+  "category_ids": [
+    "UTIL",
+    "UTIL.validation",
+    "UTIL.validation.schema"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-maximkulkin_lollipop_pr73",
+  "instance_id": "maximkulkin_lollipop_pr73",
+  "task_path": "denovo/denovo-maximkulkin_lollipop_pr73",
+  "benchmark": "DeNovoSWE",
+  "repository": "maximkulkin/lollipop",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 276,
+  "source_byte_offset": 114199816,
+  "source_byte_length": 295261,
+  "source_row_sha256": "168c20bee7f5f5508e67f78676e5d7a4456ca90ed2c7726c1990fbf85f0bba4e",
+  "document_sha256": "22246759a2c4804ca099fd83937fcc75f6b5d2b7d28e301546846b416b4c9d4c",
+  "test_patch_sha256": "a8b78f688003b4758e21acb647920f8c06a86e57fbac1d34d7d86c2df84ab4a0",
+  "upstream_image": "aweaiteam/denovoswe:maximkulkin_lollipop_pr73",
+  "base_image": "aweaiteam/denovoswe@sha256:1b221a83b3acf9665e4f96231666c57503ff2bcefd1a512756d07a3c6e34ce74",
+  "parent_commit": "46e32bfdc4c25619693c1bd9a73e986a12b5bc7c",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 606,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 109050,
+    "offset": 497580868,
+    "sha256": "c7d29b9d4e499abaa4dc226dafa0f6ae112e0bd332eb2217d81fb49c40583b5c"
+  },
+  "original_license_spdx": "MIT",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "通用工具、配置与数据结构",
+    "数据与类型校验",
+    "结构校验"
+  ],
+  "catalogue_functional_type": "data_structures_validation_config"
+}

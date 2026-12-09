@@ -1,0 +1,11 @@
+{
+  "workspace": "/workspace/python-client",
+  "parent_commit": "581d7a86b8773ba3e4fc349f462500aa4c2ba793",
+  "distributions": [
+    "pynvim"
+  ],
+  "imports": [
+    "neovim",
+    "pynvim"
+  ]
+}

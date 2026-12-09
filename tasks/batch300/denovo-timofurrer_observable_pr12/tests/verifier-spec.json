@@ -1,0 +1,29 @@
+{
+  "workspace": "/workspace/observable",
+  "archive_sha256": "7a9ccbd59727890e95ad9b4672ff0d8c98a07fa2594e07ed514c220131f5a7ca",
+  "trusted_files": {
+    "README.md": "4c8cb5c3199d095da77454c7418d2fbbc25c35828154fa981e0a10776a4202bc",
+    "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/test_core.py": "0f061707800b9571b31a12fd23014dfe14b7db102c8270fbb7d1c936899d9a61"
+  },
+  "passed_ptp": [
+    "tests/test_core.py::test_on_decorator",
+    "tests/test_core.py::test_on",
+    "tests/test_core.py::test_once_decorator",
+    "tests/test_core.py::test_once",
+    "tests/test_core.py::test_on_trigger",
+    "tests/test_core.py::test_once_trigger",
+    "tests/test_core.py::test_no_event_for_trigger",
+    "tests/test_core.py::test_off",
+    "tests/test_core.py::test_off_exceptions",
+    "tests/test_core.py::test_trigger_arg",
+    "tests/test_core.py::test_trigger_args",
+    "tests/test_core.py::test_trigger_kwargs",
+    "tests/test_core.py::test_on_multiple_handlers",
+    "tests/test_core.py::test_off_multiple_handlers",
+    "tests/test_core.py::test_multiple_inheritance",
+    "tests/test_core.py::test_get_all_handlers",
+    "tests/test_core.py::test_get_handlers",
+    "tests/test_core.py::test_is_registered"
+  ]
+}

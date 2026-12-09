@@ -1,0 +1,50 @@
+{
+  "difficulty": "easy",
+  "anchor_id": "coddingtonbear_python-measurement_pr60",
+  "goal": "实现高能物理单位、前缀和换算常量接口",
+  "difficulty_basis": "换算及常量关系明确，重点是兼容导入与数值一致",
+  "anchor_basis": "锚也处理度量换算，候选构建科学单位常量与转换体系",
+  "category_ids": [
+    "SCI",
+    "SCI.expressions",
+    "SCI.expressions.measurement"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-scikit-hep_hepunits_pr3",
+  "instance_id": "scikit-hep_hepunits_pr3",
+  "task_path": "denovo/denovo-scikit-hep_hepunits_pr3",
+  "benchmark": "DeNovoSWE",
+  "repository": "scikit-hep/hepunits",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 71,
+  "source_byte_offset": 10056325,
+  "source_byte_length": 44213,
+  "source_row_sha256": "58671778303d17cfd84c1db304d72624a1d17605ddcf6b2cbc5423a288d37bad",
+  "document_sha256": "75e753496ccf6e92aa7cf6a81a7719ff3d374b0762693f7adf0f502018356dbf",
+  "test_patch_sha256": "f5e1bb951edfa470b5dc24001441580307eea16ba51e221d0a630f199461fa0d",
+  "upstream_image": "aweaiteam/denovoswe:scikit-hep_hepunits_pr3",
+  "base_image": "aweaiteam/denovoswe@sha256:ed391d2c5a59f990400ff394006b2b793b5321705fb1ad713c8e7819dc368a40",
+  "parent_commit": "a85c770e7bab07db7813d0b1ab296ac359f4bad5",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 16,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 98113,
+    "offset": 1027552235,
+    "sha256": "089952b4d5e8a356d3c83db70f362810efea00cad518a15db07f2f83dfb202e8"
+  },
+  "original_license_spdx": "BSD-3-Clause",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "科学计算、数据分析与处理",
+    "数值表达式与计算",
+    "物理量与单位"
+  ],
+  "catalogue_functional_type": "scientific_data_analysis"
+}

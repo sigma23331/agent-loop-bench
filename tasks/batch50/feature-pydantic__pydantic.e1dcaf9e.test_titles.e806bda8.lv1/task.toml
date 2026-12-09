@@ -1,0 +1,21 @@
+schema_version = "1.4"
+source = "feature-pydantic__pydantic.e1dcaf9e.test_titles.e806bda8.lv1"
+artifacts = [{source = "/testbed", exclude = [".git", "__pycache__", "*.pyc", ".pytest_cache", "test_output"]}]
+
+[metadata]
+batch = "batch50-static-v1"
+
+[agent]
+timeout_sec = 3600
+user = "1000:1000"
+
+[verifier]
+timeout_sec = 780
+environment_mode = "separate"
+user = "root"
+
+[environment]
+build_timeout_sec = 900
+cpus = 2
+memory_mb = 4096
+workdir = "/testbed"

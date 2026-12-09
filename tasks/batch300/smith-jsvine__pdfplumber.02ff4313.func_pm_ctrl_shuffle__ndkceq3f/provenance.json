@@ -1,0 +1,105 @@
+{
+  "task_id": "smith-jsvine__pdfplumber.02ff4313.func_pm_ctrl_shuffle__ndkceq3f",
+  "instance_id": "jsvine__pdfplumber.02ff4313.func_pm_ctrl_shuffle__ndkceq3f",
+  "task_path": "smith/smith-jsvine__pdfplumber.02ff4313.func_pm_ctrl_shuffle__ndkceq3f",
+  "benchmark": "SWE-smith",
+  "repository": "jsvine/pdfplumber",
+  "repository_family": "jsvine/pdfplumber",
+  "task_form": "existing_repository_repair",
+  "taxonomy": "文本、文档与编解码",
+  "language": "python",
+  "difficulty": "easy",
+  "difficulty_confidence": "medium",
+  "anchor_id": "tkrajina__gpxpy.09fc46b3.func_pm_op_break_chains__v2tkfcqn",
+  "old_anchor_id": "T03",
+  "anchor_basis": "同为既有仓库维护，均需核对几何对象、坐标或边线变换后的形状契约。候选目标为“修复旋转 PDF 页面读取批注时的未初始化变量”，训练锚针对GPX 折线几何简化。",
+  "source": {
+    "dataset": "SWE-bench/SWE-smith",
+    "revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+    "file": "data/train-00006-of-00011.parquet",
+    "file_sha256": "78dba1970cbd3c466466043e83ed1d0505b45e0e3f1cad0234d40cbbce6fedbd",
+    "row_group": 5,
+    "row_in_group": 715,
+    "row_in_file": 5715,
+    "row_sha256": "4e1ca58311b90b0401b43735ca9f27c0a84b5e505514041d57901c1a3d7a2c4d",
+    "harness": "SWE-bench/SWE-smith@9b74ac08118a85c39c356802f7961893af73e07f",
+    "mirror": "https://github.com/swesmith/jsvine__pdfplumber.02ff4313",
+    "branch": "jsvine__pdfplumber.02ff4313.func_pm_ctrl_shuffle__ndkceq3f",
+    "start_commit": "195a2bd8e12a8a85960c3ef013bb3303ad13c1cf",
+    "git_static_audit": {
+      "hidden_test_paths": [
+        "tests/test_basics.py",
+        "tests/test_convert.py",
+        "tests/test_issues.py",
+        "tests/test_oss_fuzz.py",
+        "tests/test_utils.py"
+      ],
+      "inspected_diff_sha256": "ba512fe0b2439351820de3127a89cfdbb2079e50d6ac7f2c94d36424b0ee57ef",
+      "official_test_files_in_verifier": 16,
+      "production_paths": [
+        "pdfplumber/page.py"
+      ],
+      "raw_patch_direction": "mutation",
+      "starting_tree": "5c12bc0dc0a3d52260dd0248deb10053ae1247ac",
+      "status": "verified_static_tree",
+      "upstream_clean_commit": "1b881ff1bd683e425dda6506ec027d2d1c066f21",
+      "verifier_commit": "52997b24595bf52f0d567dfa6c4ea801ad274468"
+    }
+  },
+  "scoring": {
+    "policy": "official expected F2P/P2P node IDs; exact PASSED; separate Harbor sandbox",
+    "status": "static_only",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "FAIL_TO_PASS": 17,
+    "PASS_TO_PASS": 152
+  },
+  "difficulty_basis": "annots 明确且可复现，回归需保留裁剪、旋转和 CSV 消费方",
+  "image": {
+    "reference": "jyangballin/swesmith.x86_64.jsvine_1776_pdfplumber.02ff4313@sha256:eb85075e1f4d7681121842ec978b83c2859d2bed0aa0c1aaa794a857e1f95070",
+    "platform": "linux/amd64",
+    "tag_digest": "sha256:eb85075e1f4d7681121842ec978b83c2859d2bed0aa0c1aaa794a857e1f95070",
+    "manifest_digest": "sha256:eb85075e1f4d7681121842ec978b83c2859d2bed0aa0c1aaa794a857e1f95070"
+  },
+  "goal": "修复旋转 PDF 页面读取批注时的未初始化变量",
+  "domain_detail": "PDF content and table extraction",
+  "fingerprints": {
+    "raw_reference_patch_sha256": "573a4a07d467313a0387b6f4321465c81652d13ca0c7dd091c6527087fab9a85",
+    "official_test_ids_sha256": "363f4f239298247f5f715600af3ab3f329cf495f97b50014e6cf3c2140d950da"
+  },
+  "execution_status": "not_run",
+  "files_sha256": {
+    "environment/Dockerfile": "84cf120cf69732861bea4372363a3aa4dc0df3972c6ab9b9c9e7907d65e73b48",
+    "environment/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "environment/collect.sh": "c774e5dd4b9ce229f8aa5ae383de80c71b740d2c1b6c306be60df50b2692f2c6",
+    "instruction.md": "2989270ab17765f67410240f2b4d3d431a9da0eb7589ab080711b0014bcdf52b",
+    "preflight-case.json": "66ca2ffbc3e39f2c28caf7ab5d9096d255eee4ff505b6e4692b40ed21eea5e1e",
+    "task.toml": "1554b86971ee8c33a7db0ad4dab5486b447ef82f2fdc5c54cec0c103ee894a3b",
+    "tests/Dockerfile": "79d3e66195d9beebf83da20d3e9353e9bfbcc9dc4c5dfe49a8d5c4510b07cec9",
+    "tests/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "tests/config.json": "e71b28a2edb96e28fec4479698c11bb3f42b1efdd9f003525abfedfbdb6d76f3",
+    "tests/score.py": "af0dccb31fae9878d557e35c186e815a7f9b9d3919ce817a2c5af17e241ca227",
+    "tests/test.sh": "7b117157751464c6dbebe8998a34743ea80def2b956becc61d3190f1e6d3bb85"
+  },
+  "builder_scope_rating": {
+    "difficulty": "medium",
+    "basis": {
+      "authored_patch_files": 1,
+      "authored_patch_directories": 1,
+      "raw_patch_lines_changed": 3,
+      "official_fail_to_pass": 17,
+      "context": "Patch topology and expected behavior counts, not measured agent difficulty."
+    }
+  },
+  "category_ids": [
+    "TEXT",
+    "TEXT.parsing",
+    "TEXT.parsing.pdf_structure"
+  ],
+  "category_labels": [
+    "文本、文档与编解码",
+    "文本解析与匹配",
+    "PDF 元数据与文档结构"
+  ],
+  "catalogue_functional_type": "text_document_codec"
+}

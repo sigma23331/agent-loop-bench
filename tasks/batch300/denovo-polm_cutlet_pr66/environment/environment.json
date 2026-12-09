@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/cutlet",
+  "parent_commit": "e89b907054035d42233c4bd828a55f0c74c687ee",
+  "distributions": [
+    "cutlet"
+  ],
+  "imports": [
+    "cutlet"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/pyvcd",
+  "parent_commit": "fead949f6fd24c73adeb468735704df3b19cbc47",
+  "distributions": [
+    "pyvcd"
+  ],
+  "imports": [
+    "vcd"
+  ]
+}

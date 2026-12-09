@@ -1,0 +1,101 @@
+{
+  "task_id": "smith-scrapy__scrapy.35212ec5.pr_6542",
+  "instance_id": "scrapy__scrapy.35212ec5.pr_6542",
+  "task_path": "smith/smith-scrapy__scrapy.35212ec5.pr_6542",
+  "benchmark": "SWE-smith",
+  "repository": "scrapy/scrapy",
+  "repository_family": "scrapy/scrapy",
+  "task_form": "existing_repository_repair",
+  "taxonomy": "应用规则与网络接口",
+  "language": "python",
+  "difficulty": "medium",
+  "difficulty_confidence": "medium",
+  "anchor_id": "agronholm__exceptiongroup.0b4f4937.func_pm_remove_cond__hlnpnnyh",
+  "old_anchor_id": "T05",
+  "anchor_basis": "同为既有仓库维护，均需核对既有异常处理在多种异常输入下维持传递或分派。候选目标为“恢复 Scrapy 合约钩子传播 KeyboardInterrupt 等异常”，训练锚针对嵌套 ExceptionGroup 拆分。",
+  "source": {
+    "dataset": "SWE-bench/SWE-smith",
+    "revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+    "file": "data/train-00007-of-00011.parquet",
+    "file_sha256": "27aa219993d814884296b4798a19bbf8ddbf636e3c0b47578cbaa1fb780a74c2",
+    "row_group": 1,
+    "row_in_group": 773,
+    "row_in_file": 1773,
+    "row_sha256": "ce4bf64fce023c14d0f065db78f30c3db21974aaeae1dba41cd4f67750162b7a",
+    "harness": "SWE-bench/SWE-smith@9b74ac08118a85c39c356802f7961893af73e07f",
+    "mirror": "https://github.com/swesmith/scrapy__scrapy.35212ec5",
+    "branch": "scrapy__scrapy.35212ec5.pr_6542",
+    "start_commit": "495149c85df34fec209d426310f7b2df6ab1628a",
+    "git_static_audit": {
+      "hidden_test_paths": [
+        "tests/test_contracts.py"
+      ],
+      "inspected_diff_sha256": "e9f14dde92e0a82fef2a9c3885b47a37ff5a4d56cb703c93d7e64e3c4ca334e8",
+      "official_test_files_in_verifier": 1,
+      "production_paths": [
+        "scrapy/contracts/__init__.py"
+      ],
+      "raw_patch_direction": "mutation",
+      "starting_tree": "510263cb7d384e71c4e617616539c17412b31210",
+      "status": "verified_static_tree",
+      "upstream_clean_commit": "e6b7862478a4658dca1fabd50971d03395c42d4e",
+      "verifier_commit": "c2dfcd8e75cbf57b1b16f7b64fd9bb3d6e14b001"
+    }
+  },
+  "scoring": {
+    "policy": "official expected F2P/P2P node IDs; exact PASSED; separate Harbor sandbox",
+    "status": "static_only",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "FAIL_TO_PASS": 2,
+    "PASS_TO_PASS": 12
+  },
+  "difficulty_basis": "真实修复有前后两处钩子，须保持正常返回及异常传递",
+  "image": {
+    "reference": "jyangballin/swesmith.x86_64.scrapy_1776_scrapy.35212ec5@sha256:22ba568522f80d23e883519c4da06f476a1c6ce15d392fa1d67f874a8e012b60",
+    "platform": "linux/amd64",
+    "tag_digest": "sha256:22ba568522f80d23e883519c4da06f476a1c6ce15d392fa1d67f874a8e012b60",
+    "manifest_digest": "sha256:22ba568522f80d23e883519c4da06f476a1c6ce15d392fa1d67f874a8e012b60"
+  },
+  "goal": "恢复 Scrapy 合约钩子传播 KeyboardInterrupt 等异常",
+  "domain_detail": "crawler data and lifecycle handling",
+  "fingerprints": {
+    "raw_reference_patch_sha256": "0ee1cba8bbc73922f24f83ca789a09bb4e862f2daa5f05e233320ebcf07abfe2",
+    "official_test_ids_sha256": "1cb28467774339ac1fc0ef98bcec331fed7bc7752234cde031e332e2918ab95a"
+  },
+  "execution_status": "not_run",
+  "files_sha256": {
+    "environment/Dockerfile": "288a774a014d464d5b8bf44bee58743c24243e05413fb76669f31262f361994b",
+    "environment/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "environment/collect.sh": "2ce3154b1e42e1440eaa6e7a7144c85481566a710ab1937ac9bdafd9fa163bbf",
+    "instruction.md": "5145a180e6632031b92892d3a50af3ab4f0d5067e3f24f2476be4a5da52bc54e",
+    "preflight-case.json": "2f5dd2c141e79cf4a709413067c5f3b8e114513dce5fd48d4d35cca695e177e2",
+    "task.toml": "309645e53c390ad9bfa1e36d1ec82c1008832b456610ef69a28f4174824f9f13",
+    "tests/Dockerfile": "3e7957eebd0267e1876412d12bbd30a3507f3d7a31fa53b1d681fd610d61a370",
+    "tests/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "tests/config.json": "e90cb9d6fcd4df2c630889ad350d767de89920fbb2c94a86f284405e23421d1d",
+    "tests/score.py": "af0dccb31fae9878d557e35c186e815a7f9b9d3919ce817a2c5af17e241ca227",
+    "tests/test.sh": "7b117157751464c6dbebe8998a34743ea80def2b956becc61d3190f1e6d3bb85"
+  },
+  "builder_scope_rating": {
+    "difficulty": "medium",
+    "basis": {
+      "authored_patch_files": 1,
+      "authored_patch_directories": 1,
+      "raw_patch_lines_changed": 24,
+      "official_fail_to_pass": 2,
+      "context": "Patch topology and expected behavior counts, not measured agent difficulty."
+    }
+  },
+  "category_ids": [
+    "DEV",
+    "DEV.testing",
+    "DEV.testing.runner"
+  ],
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "测试工具",
+    "测试运行器"
+  ],
+  "catalogue_functional_type": "developer_tools_languages"
+}

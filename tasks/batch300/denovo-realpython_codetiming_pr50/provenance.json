@@ -1,0 +1,50 @@
+{
+  "difficulty": "easy",
+  "anchor_id": "jwodder_pytest-fail-slow_pr11",
+  "goal": "实现 Python callable 和代码块计时 API",
+  "difficulty_basis": "装饰器、上下文管理和输出格式仅需协调少量规则",
+  "anchor_basis": "锚也测量代码运行时间，候选提供通用装饰器和上下文",
+  "category_ids": [
+    "DEV",
+    "DEV.language",
+    "DEV.language.runtime_inspection"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-realpython_codetiming_pr50",
+  "instance_id": "realpython_codetiming_pr50",
+  "task_path": "denovo/denovo-realpython_codetiming_pr50",
+  "benchmark": "DeNovoSWE",
+  "repository": "realpython/codetiming",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 325,
+  "source_byte_offset": 123352539,
+  "source_byte_length": 60280,
+  "source_row_sha256": "a4da2df2c631dbd595eba8f420280a64168b900f22815cd5bb3b42625240b2dd",
+  "document_sha256": "e1140e2f03685501c00d41f6d2356eae6bf4b212ee0a2641ed6af5760384dc21",
+  "test_patch_sha256": "3eb82d745b73e3646ba56f2c04c284f4a16027a8632d0d045cdfba01f7d9e117",
+  "upstream_image": "aweaiteam/denovoswe:realpython_codetiming_pr50",
+  "base_image": "aweaiteam/denovoswe@sha256:7d23e860caf9707d6da24dd01aa4e4fc8b39d5590f88f3daa9e416a0288878b0",
+  "parent_commit": "0ebf506187a1c7808eda170918778bd223e2dd78",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 32,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 97621,
+    "offset": 1917275125,
+    "sha256": "f5c3b971944be92d3295db771e34047567dba422a5d1c52e2f92c8b32c71a835"
+  },
+  "original_license_spdx": "MIT",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "语言与代码分析",
+    "运行时检查与调试"
+  ],
+  "catalogue_functional_type": "developer_tools_languages"
+}

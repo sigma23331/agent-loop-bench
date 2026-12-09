@@ -1,0 +1,25 @@
+{
+  "status": "static_only",
+  "instance_id": "jsvine__pdfplumber.02ff4313.func_pm_ctrl_invert_if__w7c4tpz4",
+  "model_calls": 0,
+  "expected_controls": {
+    "blank_reward": 0,
+    "reference_reward": 1
+  },
+  "runtime_controls": {
+    "blank": "not_run",
+    "reference": "not_run"
+  },
+  "image_manifest_resolved": true,
+  "image_pulled": false,
+  "source_start_commit": "c880ef5733266ee3a5a1b130567e93ae48acfb16",
+  "hidden_test_restore_commit": "404ec2a75315cb7e33e3de9a609656e22199839f",
+  "git_static_tree_audited": true,
+  "score_mode": "separate Harbor verifier",
+  "build_guard": "imports must resolve to /testbed; other active Conda copies and base site-packages copies fail",
+  "known_unverified": [
+    "container build and editable import locality guard",
+    "blank and reference scoring",
+    "runtime test fixtures and environment compatibility"
+  ]
+}

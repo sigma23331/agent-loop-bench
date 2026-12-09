@@ -1,0 +1,50 @@
+{
+  "difficulty": "medium",
+  "anchor_id": "kalekundert_autoclasstoc_pr40",
+  "goal": "实现 Sphinx 从 pyproject 读取文档构建配置的适配扩展",
+  "difficulty_basis": "配置优先级、Sphinx 集成和类型转换需配合",
+  "anchor_basis": "锚也集成 Sphinx 文档构建，候选从包配置引入元数据",
+  "category_ids": [
+    "DEV",
+    "DEV.documentation",
+    "DEV.documentation.cli"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-sphinx-toolbox_sphinx-pyproject_pr36",
+  "instance_id": "sphinx-toolbox_sphinx-pyproject_pr36",
+  "task_path": "denovo/denovo-sphinx-toolbox_sphinx-pyproject_pr36",
+  "benchmark": "DeNovoSWE",
+  "repository": "sphinx-toolbox/sphinx-pyproject",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 288,
+  "source_byte_offset": 116271495,
+  "source_byte_length": 64198,
+  "source_row_sha256": "7c21d6f9cf919180687cf8aa3b2fac1f4d6b37c5cb356fa25cc00a2971dcf3c1",
+  "document_sha256": "16cfa864b72ddabf4a34104ee246895e8a76437ed2336499c6a607a066e77b9c",
+  "test_patch_sha256": "764dcfc3e526191f103c2cbdc1be8e3de06973d993b771c5ef4608bd30ce3750",
+  "upstream_image": "aweaiteam/denovoswe:sphinx-toolbox_sphinx-pyproject_pr36",
+  "base_image": "aweaiteam/denovoswe@sha256:2ede7027196242ce3ee374dacd81ff47f34b01daf80bf143236bdffff29fde69",
+  "parent_commit": "3a42ca4f1c13b2ea44f969b53dfb7a70c1ab3cd8",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 23,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 124510,
+    "offset": 211189188,
+    "sha256": "f4f0a6488ba6947bf7ec8570918dd4af7f56835bee93d6f32cde2955297e970f"
+  },
+  "original_license_spdx": "MIT",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "文档开发工具",
+    "文档构建命令"
+  ],
+  "catalogue_functional_type": "developer_tools_languages"
+}

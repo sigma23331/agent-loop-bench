@@ -1,0 +1,36 @@
+{
+  "workspace": "/testbed",
+  "python": "/opt/pytest-proj/.venv/bin/python",
+  "pythonpath": "/testbed/src:/testbed",
+  "install": false,
+  "trusted_roots": [
+    "conftest.py",
+    "sympy/conftest.py",
+    "sympy/external/tests/test_numpy.py",
+    "sympy/liealgebras/tests/test_type_G.py",
+    "sympy/physics/quantum/tests/test_boson.py",
+    "sympy/polys/tests/test_heuristicgcd.py",
+    "sympy/stats/sampling/tests/test_sample_continuous_rv.py",
+    "sympy/testing/tests/test_runtests_pytest.py"
+  ],
+  "test_files": [
+    "sympy/testing/tests/test_runtests_pytest.py",
+    "sympy/polys/tests/test_heuristicgcd.py",
+    "sympy/external/tests/test_numpy.py",
+    "sympy/stats/sampling/tests/test_sample_continuous_rv.py",
+    "sympy/physics/quantum/tests/test_boson.py",
+    "sympy/liealgebras/tests/test_type_G.py"
+  ],
+  "timeout_sec": 600,
+  "archive_sha256": "da4f8432170efada25fc305218c3e0a361029dc5a25c54c142258937f7d5ad15",
+  "trusted_file_sha256": {
+    "conftest.py": "a6e897260e6c6ecd3981647ddead53a648a89cf56d2813931c182acd41c5a5db",
+    "sympy/conftest.py": "c2f89baf616259395470b4d800510bf2d4802963e7bff43a0a3e250110423345",
+    "sympy/external/tests/test_numpy.py": "b6e1238b997a1aa6cd8efef84fa6b77bc2c3cc8db329468bcef7e5b8d5ce144d",
+    "sympy/liealgebras/tests/test_type_G.py": "c156baa9c0076ddadcf5d03adec6a67b11cbdf97165894bad3aa689beea61f64",
+    "sympy/physics/quantum/tests/test_boson.py": "0598ddad9f85d50872843a9f2b865cd551050498b53de88f8cca5f05c1de91fa",
+    "sympy/polys/tests/test_heuristicgcd.py": "f3b61cd289fde79544c45c8e809bb105986c20c173d55ab8bdc94856443ef9c1",
+    "sympy/stats/sampling/tests/test_sample_continuous_rv.py": "1a1f2114dd61145b2d844bfdc0fd9976082141f6849c4f27ec7966c975e13751",
+    "sympy/testing/tests/test_runtests_pytest.py": "0b86e8f923b1f01b31bd3e0cff438f522c121174a168caa9611a1e74c99b4758"
+  }
+}

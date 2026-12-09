@@ -1,0 +1,50 @@
+{
+  "difficulty": "medium",
+  "anchor_id": "pypa_dependency-groups_pr27",
+  "goal": "实现 Pipfile 和锁文件的 Python 数据模型",
+  "difficulty_basis": "依赖源、环境标记、哈希和读写格式应可往返",
+  "anchor_basis": "锚也维护依赖描述，候选交付 Pipfile 数据模型",
+  "category_ids": [
+    "DEV",
+    "DEV.packaging",
+    "DEV.packaging.configuration"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-sarugaku_plette_pr57",
+  "instance_id": "sarugaku_plette_pr57",
+  "task_path": "denovo/denovo-sarugaku_plette_pr57",
+  "benchmark": "DeNovoSWE",
+  "repository": "sarugaku/plette",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 209,
+  "source_byte_offset": 58200784,
+  "source_byte_length": 94156,
+  "source_row_sha256": "4e8142c90da8143132b0d4b1fd3aa47c2cdba21357c046553b0fafebce8a9ce6",
+  "document_sha256": "7fbb4008418e40c5c6f6d9ebfc52ba1640903e82aa471179e7c4e75218f93351",
+  "test_patch_sha256": "c01597ebecde98761cbde51379c640c14c16371e717e65f2f7afc81608785f63",
+  "upstream_image": "aweaiteam/denovoswe:sarugaku_plette_pr57",
+  "base_image": "aweaiteam/denovoswe@sha256:15a92081f282c9dbcca12ac197f577c1bfed168c4734c8a3a67f0d52e29a9b70",
+  "parent_commit": "a23ddeb9424a9fe1b5341a70a04115bf4deeadd7",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 46,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 74166,
+    "offset": 8796978,
+    "sha256": "b58ec40bdc57aee123499e67ce7c9b265d0bbd0ea58deca8e6a0a91449380607"
+  },
+  "original_license_spdx": "ISC",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "构建与包管理",
+    "项目配置"
+  ],
+  "catalogue_functional_type": "developer_tools_languages"
+}

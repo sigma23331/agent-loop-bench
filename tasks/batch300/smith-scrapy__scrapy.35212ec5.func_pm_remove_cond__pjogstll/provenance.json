@@ -1,0 +1,101 @@
+{
+  "task_id": "smith-scrapy__scrapy.35212ec5.func_pm_remove_cond__pjogstll",
+  "instance_id": "scrapy__scrapy.35212ec5.func_pm_remove_cond__pjogstll",
+  "task_path": "smith/smith-scrapy__scrapy.35212ec5.func_pm_remove_cond__pjogstll",
+  "benchmark": "SWE-smith",
+  "repository": "scrapy/scrapy",
+  "repository_family": "scrapy/scrapy",
+  "task_form": "existing_repository_repair",
+  "taxonomy": "应用规则与网络接口",
+  "language": "python",
+  "difficulty": "easy",
+  "difficulty_confidence": "medium",
+  "anchor_id": "agronholm__typeguard.b6a7e438.func_pm_remove_wrapper__q7zhg0en",
+  "old_anchor_id": "T05",
+  "anchor_basis": "同为既有仓库维护，均需核对给定输入类型后选择匹配分支并维持回退行为。候选目标为“让 ResponseTypes.from_args 按 URL 推断响应类型”，训练锚针对Typeguard 的 Union 类型检查。",
+  "source": {
+    "dataset": "SWE-bench/SWE-smith",
+    "revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+    "file": "data/train-00007-of-00011.parquet",
+    "file_sha256": "27aa219993d814884296b4798a19bbf8ddbf636e3c0b47578cbaa1fb780a74c2",
+    "row_group": 1,
+    "row_in_group": 732,
+    "row_in_file": 1732,
+    "row_sha256": "605c6867d2e85cb3cc79bd69b1f5e8554c6d9891fb219d8689030e264e6b6227",
+    "harness": "SWE-bench/SWE-smith@9b74ac08118a85c39c356802f7961893af73e07f",
+    "mirror": "https://github.com/swesmith/scrapy__scrapy.35212ec5",
+    "branch": "scrapy__scrapy.35212ec5.func_pm_remove_cond__pjogstll",
+    "start_commit": "b9fe2a4f1720e4852e7bd178e50f947f9d62e662",
+    "git_static_audit": {
+      "hidden_test_paths": [
+        "tests/test_responsetypes.py"
+      ],
+      "inspected_diff_sha256": "1d195cab193eccd050913e96f88be4c39f6ecfd0fffc7c1d1e250ceea0d2d23f",
+      "official_test_files_in_verifier": 1,
+      "production_paths": [
+        "scrapy/responsetypes.py"
+      ],
+      "raw_patch_direction": "mutation",
+      "starting_tree": "6e0de39a3118d6eb5f86e3507ceddb6ed63ec1f4",
+      "status": "verified_static_tree",
+      "upstream_clean_commit": "e6b7862478a4658dca1fabd50971d03395c42d4e",
+      "verifier_commit": "a10118d03ff350f3d2b16c2d7635dc307edb7eb8"
+    }
+  },
+  "scoring": {
+    "policy": "official expected F2P/P2P node IDs; exact PASSED; separate Harbor sandbox",
+    "status": "static_only",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "FAIL_TO_PASS": 1,
+    "PASS_TO_PASS": 6
+  },
+  "difficulty_basis": "一个推断入口，须保持显式输入的优先顺序",
+  "image": {
+    "reference": "jyangballin/swesmith.x86_64.scrapy_1776_scrapy.35212ec5@sha256:22ba568522f80d23e883519c4da06f476a1c6ce15d392fa1d67f874a8e012b60",
+    "platform": "linux/amd64",
+    "tag_digest": "sha256:22ba568522f80d23e883519c4da06f476a1c6ce15d392fa1d67f874a8e012b60",
+    "manifest_digest": "sha256:22ba568522f80d23e883519c4da06f476a1c6ce15d392fa1d67f874a8e012b60"
+  },
+  "goal": "让 ResponseTypes.from_args 按 URL 推断响应类型",
+  "domain_detail": "crawler data and lifecycle handling",
+  "fingerprints": {
+    "raw_reference_patch_sha256": "3010480100a6b3ed42ed81384401eca5aeb59e7416041d162a3b8d3c1fb47e96",
+    "official_test_ids_sha256": "ea4132180775f4b60d62603342b0b6d990017e53f72b921809b6de98b1dd3a16"
+  },
+  "execution_status": "not_run",
+  "files_sha256": {
+    "environment/Dockerfile": "a5bf3fdca6c05d78afedaf403e9bde718e435526176df1cd896a21450c803741",
+    "environment/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "environment/collect.sh": "2ce3154b1e42e1440eaa6e7a7144c85481566a710ab1937ac9bdafd9fa163bbf",
+    "instruction.md": "5ee174730aef12d7c04036f0dc7bdb75f83ecc0c904602372441346d23aadb79",
+    "preflight-case.json": "3d8850537f7acaaac4c14f813e1606cdfae9b9f1cdad1e457adcded05aafa26b",
+    "task.toml": "643a64b7cca7a59f559dd54e46ff305018cf59eb88ccdaf855e9dca31e9461e0",
+    "tests/Dockerfile": "2096005f837f0f475035c10d0a958b1ec97f49a2efeea5a9eef69fa87f525ebd",
+    "tests/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "tests/config.json": "f960d7a218fa160d530f9833e6ae502e644bdd029bff206cb4c7afe9999cad5f",
+    "tests/score.py": "af0dccb31fae9878d557e35c186e815a7f9b9d3919ce817a2c5af17e241ca227",
+    "tests/test.sh": "7b117157751464c6dbebe8998a34743ea80def2b956becc61d3190f1e6d3bb85"
+  },
+  "builder_scope_rating": {
+    "difficulty": "easy",
+    "basis": {
+      "authored_patch_files": 1,
+      "authored_patch_directories": 1,
+      "raw_patch_lines_changed": 3,
+      "official_fail_to_pass": 1,
+      "context": "Patch topology and expected behavior counts, not measured agent difficulty."
+    }
+  },
+  "category_ids": [
+    "NET",
+    "NET.http",
+    "NET.http.url"
+  ],
+  "category_labels": [
+    "网络协议、Web框架与接口",
+    "HTTP与URL",
+    "URL处理"
+  ],
+  "catalogue_functional_type": "application_network"
+}

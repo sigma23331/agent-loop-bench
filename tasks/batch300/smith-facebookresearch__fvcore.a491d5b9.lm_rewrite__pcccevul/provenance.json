@@ -1,0 +1,101 @@
+{
+  "task_id": "smith-facebookresearch__fvcore.a491d5b9.lm_rewrite__pcccevul",
+  "instance_id": "facebookresearch__fvcore.a491d5b9.lm_rewrite__pcccevul",
+  "task_path": "smith/smith-facebookresearch__fvcore.a491d5b9.lm_rewrite__pcccevul",
+  "benchmark": "SWE-smith",
+  "repository": "facebookresearch/fvcore",
+  "repository_family": "facebookresearch/fvcore",
+  "task_form": "existing_repository_repair",
+  "taxonomy": "科学计算与数据分析",
+  "language": "python",
+  "difficulty": "medium",
+  "difficulty_confidence": "medium",
+  "anchor_id": "rubik__radon.54b88e58.func_pm_ctrl_shuffle__ohfeo0v6",
+  "old_anchor_id": "T68",
+  "anchor_basis": "同为既有仓库维护，均需核对现有统计规则须对不同输入形状或聚合范围给出正确数字。候选目标为“恢复 parameter_count 对模块层级的参数统计”，训练锚针对Radon 复杂度均值统计。",
+  "source": {
+    "dataset": "SWE-bench/SWE-smith",
+    "revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+    "file": "data/train-00009-of-00011.parquet",
+    "file_sha256": "74dcce80661ef5bbb700709f05e1b23f5934fbd9fece160201c6aa0a86aa9d61",
+    "row_group": 5,
+    "row_in_group": 802,
+    "row_in_file": 5802,
+    "row_sha256": "e89d1ebf9b65ce57250e1806f3229a99c3dad45cb917c3f7b31649ff0ad97581",
+    "harness": "SWE-bench/SWE-smith@9b74ac08118a85c39c356802f7961893af73e07f",
+    "mirror": "https://github.com/swesmith/facebookresearch__fvcore.a491d5b9",
+    "branch": "facebookresearch__fvcore.a491d5b9.lm_rewrite__pcccevul",
+    "start_commit": "62733cb46c392bd9a572b496163dcd687b9c4acb",
+    "git_static_audit": {
+      "hidden_test_paths": [
+        "tests/test_print_model_statistics.py"
+      ],
+      "inspected_diff_sha256": "0e72da37e819c1bec0163836a7f80533f36273b4dd5b267fea2af6b0fed4a314",
+      "official_test_files_in_verifier": 24,
+      "production_paths": [
+        "fvcore/nn/parameter_count.py"
+      ],
+      "raw_patch_direction": "mutation",
+      "starting_tree": "6dddeeeae52b6afd4d9014b9cb8e168214e6b42f",
+      "status": "verified_static_tree",
+      "upstream_clean_commit": "a06ad86ea1d5e3c7990eede36b8be396ce140ae3",
+      "verifier_commit": "611c974bd91590d9c7da41b389d6dfc2371a5d75"
+    }
+  },
+  "scoring": {
+    "policy": "official expected F2P/P2P node IDs; exact PASSED; separate Harbor sandbox",
+    "status": "static_only",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "FAIL_TO_PASS": 1,
+    "PASS_TO_PASS": 139
+  },
+  "difficulty_basis": "递归模块计数需反映在统计字符串，输入是层次化模块",
+  "image": {
+    "reference": "jyangballin/swesmith.x86_64.facebookresearch_1776_fvcore.a491d5b9@sha256:2e35005df8560abd2d1c7797f3d9d6d0e98ef12a3b2e18a05d7d5720364f3902",
+    "platform": "linux/amd64",
+    "tag_digest": "sha256:2e35005df8560abd2d1c7797f3d9d6d0e98ef12a3b2e18a05d7d5720364f3902",
+    "manifest_digest": "sha256:2e35005df8560abd2d1c7797f3d9d6d0e98ef12a3b2e18a05d7d5720364f3902"
+  },
+  "goal": "恢复 parameter_count 对模块层级的参数统计",
+  "domain_detail": "numerical and machine-learning utility functions",
+  "fingerprints": {
+    "raw_reference_patch_sha256": "f69a5c475cde92bd73bee143ba3f1b31a9cd86887308b05953a07587639cd9fe",
+    "official_test_ids_sha256": "c53d1b73e2a6d6215de7899c8daa95207f55663791c6472feb1f1aab0200ea0c"
+  },
+  "execution_status": "not_run",
+  "files_sha256": {
+    "environment/Dockerfile": "ee380d19b67db53e5d0f70233c2c9f897765a7ddeab85408d4a9027d7874806e",
+    "environment/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "environment/collect.sh": "dec00f0fad7798dc87695ee2ded971c67b1561026136a61a64f0be67833c18b9",
+    "instruction.md": "2bef83adb5936284c114c861dcbf6cba3ee086b2a6f1be65a60e85760410a574",
+    "preflight-case.json": "f6687a4ebd5a8366542eae8de01e8b0dc8d62a2d155760ca9def8fa091bf6c68",
+    "task.toml": "abaa20c6421bf1439ea3234505bcc7ca13a1ecc48d997136640f0930d17fdd3e",
+    "tests/Dockerfile": "e53914ef30e229ee8309fbc9c95017e85c2eed99698150611f1ad845e3202c6a",
+    "tests/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "tests/config.json": "a0dc2fe5bf64c686c4ea04f052a435ab6b8bd87d73e6efd2c1f9ac36937e559c",
+    "tests/score.py": "af0dccb31fae9878d557e35c186e815a7f9b9d3919ce817a2c5af17e241ca227",
+    "tests/test.sh": "7b117157751464c6dbebe8998a34743ea80def2b956becc61d3190f1e6d3bb85"
+  },
+  "builder_scope_rating": {
+    "difficulty": "medium",
+    "basis": {
+      "authored_patch_files": 1,
+      "authored_patch_directories": 1,
+      "raw_patch_lines_changed": 30,
+      "official_fail_to_pass": 1,
+      "context": "Patch topology and expected behavior counts, not measured agent difficulty."
+    }
+  },
+  "category_ids": [
+    "ML",
+    "ML.training",
+    "ML.training.model_instrumentation"
+  ],
+  "category_labels": [
+    "机器学习／AI软件",
+    "训练与优化",
+    "模型统计与训练状态"
+  ],
+  "catalogue_functional_type": "scientific_data_analysis"
+}

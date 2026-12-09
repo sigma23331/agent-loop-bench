@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/fontmath",
+  "parent_commit": "519da52b9096377d4f02e9743a572b045e109110",
+  "distributions": [
+    "fontMath"
+  ],
+  "imports": [
+    "fontMath"
+  ]
+}

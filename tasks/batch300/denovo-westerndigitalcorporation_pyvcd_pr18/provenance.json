@@ -1,0 +1,50 @@
+{
+  "difficulty": "medium",
+  "anchor_id": "penlect_line-protocol-parser_pr9",
+  "goal": "实现 VCD 仿真波形数据的增量写入和 token 解析工具",
+  "difficulty_basis": "命名变量、时间戳、类型和流式读写需保持一致",
+  "anchor_basis": "锚也处理规定语法的流式文本，候选格式是仿真波形",
+  "category_ids": [
+    "DATA",
+    "DATA.storage",
+    "DATA.storage.data_interchange"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-westerndigitalcorporation_pyvcd_pr18",
+  "instance_id": "westerndigitalcorporation_pyvcd_pr18",
+  "task_path": "denovo/denovo-westerndigitalcorporation_pyvcd_pr18",
+  "benchmark": "DeNovoSWE",
+  "repository": "westerndigitalcorporation/pyvcd",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 319,
+  "source_byte_offset": 122085605,
+  "source_byte_length": 120209,
+  "source_row_sha256": "f1d7b43597712c82b6d34148365d24aaeedbe50751f3c073f3729490447c0ce2",
+  "document_sha256": "d3300ba2eadc578eb0c6a1891eacdfff685336f40d70aa5d4f04ec68ccd98be1",
+  "test_patch_sha256": "588ca113afc1bbe0b7157cf06579f55f18d2d5c1189eb07c7b1ed215c53edd07",
+  "upstream_image": "aweaiteam/denovoswe:westerndigitalcorporation_pyvcd_pr18",
+  "base_image": "aweaiteam/denovoswe@sha256:05d1dc4c22aa7fc1757c189967bb731b5ce92c927317445eb72b05dd89127b7f",
+  "parent_commit": "fead949f6fd24c73adeb468735704df3b19cbc47",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 127,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 61905,
+    "offset": 2114185483,
+    "sha256": "380b39fe6145280c03230925cfe211d526efeb8a607137ea1a8d7055aecce3ec"
+  },
+  "original_license_spdx": "MIT",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "数据库与存储",
+    "存储组件",
+    "数据记录与交换格式"
+  ],
+  "catalogue_functional_type": "data_access_storage"
+}

@@ -1,0 +1,102 @@
+{
+  "task_id": "smith-instagram__monkeytype.70c3acf6.pr_217",
+  "instance_id": "Instagram__MonkeyType.70c3acf6.pr_217",
+  "task_path": "smith/smith-instagram__monkeytype.70c3acf6.pr_217",
+  "benchmark": "SWE-smith",
+  "repository": "instagram/monkeytype",
+  "repository_family": "instagram/monkeytype",
+  "task_form": "existing_repository_repair",
+  "taxonomy": "开发工具与编程语言",
+  "language": "python",
+  "difficulty": "medium",
+  "difficulty_confidence": "medium",
+  "anchor_id": "agronholm__typeguard.b6a7e438.func_pm_remove_wrapper__q7zhg0en",
+  "old_anchor_id": "T38",
+  "anchor_basis": "同为既有仓库维护，均需核对给定输入类型后选择匹配分支并维持回退行为。候选目标为“恢复 Python 3.9 下对类型限定名称的支持”，训练锚针对Typeguard 的 Union 类型检查。",
+  "source": {
+    "dataset": "SWE-bench/SWE-smith",
+    "revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+    "file": "data/train-00005-of-00011.parquet",
+    "file_sha256": "e9e3025562ae112f6fb80d53c83971e8d418b271641481ca8715881c9cb274f1",
+    "row_group": 2,
+    "row_in_group": 815,
+    "row_in_file": 2815,
+    "row_sha256": "1d3604158adc1f0d51e8ef9e9095bd5f7b4b7a4e1785651e42860dfa3575b7b3",
+    "harness": "SWE-bench/SWE-smith@9b74ac08118a85c39c356802f7961893af73e07f",
+    "mirror": "https://github.com/swesmith/Instagram__MonkeyType.70c3acf6",
+    "branch": "Instagram__MonkeyType.70c3acf6.pr_217",
+    "start_commit": "3aa37b9eb072fb9191e6d0d3b704c65d8b9ce329",
+    "git_static_audit": {
+      "hidden_test_paths": [
+        "tests/test_encoding.py",
+        "tests/test_stubs.py"
+      ],
+      "inspected_diff_sha256": "9e7c1c219b362f343ca594b558d514804ceca36631c64206fe6555baa591cf9e",
+      "official_test_files_in_verifier": 12,
+      "production_paths": [
+        "monkeytype/compat.py"
+      ],
+      "raw_patch_direction": "mutation",
+      "starting_tree": "d887ca72ca9aa160de35ab9219b9f778b9459411",
+      "status": "verified_static_tree",
+      "upstream_clean_commit": "810d9de4f99bb45a9b404a943bb2c9e54d578b16",
+      "verifier_commit": "57ef18f2ff0732930c7de2d5b1aa7e2d407dadbc"
+    }
+  },
+  "scoring": {
+    "policy": "official expected F2P/P2P node IDs; exact PASSED; separate Harbor sandbox",
+    "status": "static_only",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "FAIL_TO_PASS": 14,
+    "PASS_TO_PASS": 355
+  },
+  "difficulty_basis": "跨版本类型反射与序列化往返必须兼容",
+  "image": {
+    "reference": "jyangballin/swesmith.x86_64.instagram_1776_monkeytype.70c3acf6@sha256:27c699457657446fe0af2e42fc5590031c160cb5c30b76750a606884659adc82",
+    "platform": "linux/amd64",
+    "tag_digest": "sha256:27c699457657446fe0af2e42fc5590031c160cb5c30b76750a606884659adc82",
+    "manifest_digest": "sha256:27c699457657446fe0af2e42fc5590031c160cb5c30b76750a606884659adc82"
+  },
+  "goal": "恢复 Python 3.9 下对类型限定名称的支持",
+  "domain_detail": "Python type inference and stub generation",
+  "fingerprints": {
+    "raw_reference_patch_sha256": "b1bac54aef47c2a29a909670363a60fd361885a4910da78700146a09c3d1168d",
+    "official_test_ids_sha256": "2453aa4cbc76c55471c936ffcc326e103086eab03cc2606dc5eaccf37d72eda7"
+  },
+  "execution_status": "not_run",
+  "files_sha256": {
+    "environment/Dockerfile": "28bd504bb5d24307b4c396c58c9e8947182d9ab3ad296b9f54d78ed3dccbacef",
+    "environment/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "environment/collect.sh": "53af6304183bdb4f9eef94721f8af713560122c1e7a33db7088bae7e4cb9c5c4",
+    "instruction.md": "fd452c6f0ebdf97e15d88d19e36b4abb8e4f57877db35fd2320437c968eca674",
+    "preflight-case.json": "22afe76fc526e62a560ea2a0637dbec4b7167910a066916b58d76f760532e58c",
+    "task.toml": "c521ce3e271f1a85f5b057b164efe658d3707944e2b029f03467cf00f251936b",
+    "tests/Dockerfile": "d68b0c39f8fcb17bffbb13dec6c07608b97713412af39b04e97014991a1a12d7",
+    "tests/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "tests/config.json": "6190ec7da4ab28c9a92183c4fb8e1f8a5507a5eac968ba89e78010bab3a41962",
+    "tests/score.py": "af0dccb31fae9878d557e35c186e815a7f9b9d3919ce817a2c5af17e241ca227",
+    "tests/test.sh": "7b117157751464c6dbebe8998a34743ea80def2b956becc61d3190f1e6d3bb85"
+  },
+  "builder_scope_rating": {
+    "difficulty": "medium",
+    "basis": {
+      "authored_patch_files": 1,
+      "authored_patch_directories": 1,
+      "raw_patch_lines_changed": 19,
+      "official_fail_to_pass": 14,
+      "context": "Patch topology and expected behavior counts, not measured agent difficulty."
+    }
+  },
+  "category_ids": [
+    "DEV",
+    "DEV.language",
+    "DEV.language.compatibility"
+  ],
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "语言与代码分析",
+    "Python兼容接口"
+  ],
+  "catalogue_functional_type": "developer_tools_languages"
+}

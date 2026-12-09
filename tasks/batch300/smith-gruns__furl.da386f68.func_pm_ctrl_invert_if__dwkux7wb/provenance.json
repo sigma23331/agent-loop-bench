@@ -1,0 +1,101 @@
+{
+  "task_id": "smith-gruns__furl.da386f68.func_pm_ctrl_invert_if__dwkux7wb",
+  "instance_id": "gruns__furl.da386f68.func_pm_ctrl_invert_if__dwkux7wb",
+  "task_path": "smith/smith-gruns__furl.da386f68.func_pm_ctrl_invert_if__dwkux7wb",
+  "benchmark": "SWE-smith",
+  "repository": "gruns/furl",
+  "repository_family": "gruns/furl",
+  "task_form": "existing_repository_repair",
+  "taxonomy": "应用规则与网络接口",
+  "language": "python",
+  "difficulty": "easy",
+  "difficulty_confidence": "medium",
+  "anchor_id": "prettytable__prettytable.ca90b055.func_pm_remove_cond__zfsjpyzp",
+  "old_anchor_id": "T05",
+  "anchor_basis": "同为既有仓库维护，均需核对对多个输入或格式保持统一的导出与字段序列。候选目标为“修复布尔 query_dont_quote 对 URL 查询编码的控制”，训练锚针对PrettyTable 文本、JSON 和 CSV 格式。",
+  "source": {
+    "dataset": "SWE-bench/SWE-smith",
+    "revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+    "file": "data/train-00005-of-00011.parquet",
+    "file_sha256": "e9e3025562ae112f6fb80d53c83971e8d418b271641481ca8715881c9cb274f1",
+    "row_group": 1,
+    "row_in_group": 841,
+    "row_in_file": 1841,
+    "row_sha256": "ef5b3a294b1d50c20c0b748ab29fc1842ac4596ed654daa2d87866eee2bcfb63",
+    "harness": "SWE-bench/SWE-smith@9b74ac08118a85c39c356802f7961893af73e07f",
+    "mirror": "https://github.com/swesmith/gruns__furl.da386f68",
+    "branch": "gruns__furl.da386f68.func_pm_ctrl_invert_if__dwkux7wb",
+    "start_commit": "e87df71c4d934ffdc303afc1fc5791e6a1b26a49",
+    "git_static_audit": {
+      "hidden_test_paths": [
+        "tests/test_furl.py"
+      ],
+      "inspected_diff_sha256": "04a08e5afbf55f793009a98e341fc8ccfb5400d64bfd308ed6a1f7be1d52b65c",
+      "official_test_files_in_verifier": 2,
+      "production_paths": [
+        "furl/furl.py"
+      ],
+      "raw_patch_direction": "mutation",
+      "starting_tree": "089df9a4206d53327efb4095d0f0fe0e44a4c5cf",
+      "status": "verified_static_tree",
+      "upstream_clean_commit": "41e0466680535b84480ce64608332a71de025bbe",
+      "verifier_commit": "6342d501635b08276b0c0227e5a2d140f4f465f9"
+    }
+  },
+  "scoring": {
+    "policy": "official expected F2P/P2P node IDs; exact PASSED; separate Harbor sandbox",
+    "status": "static_only",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "FAIL_TO_PASS": 1,
+    "PASS_TO_PASS": 76
+  },
+  "difficulty_basis": "具体参数与序列化测试唯一，普通引号行为须保持",
+  "image": {
+    "reference": "jyangballin/swesmith.x86_64.gruns_1776_furl.da386f68@sha256:41d6849858d328f3d14ec84863254b4ed442d6af13469ecda1890a68f6d46ce9",
+    "platform": "linux/amd64",
+    "tag_digest": "sha256:41d6849858d328f3d14ec84863254b4ed442d6af13469ecda1890a68f6d46ce9",
+    "manifest_digest": "sha256:41d6849858d328f3d14ec84863254b4ed442d6af13469ecda1890a68f6d46ce9"
+  },
+  "goal": "修复布尔 query_dont_quote 对 URL 查询编码的控制",
+  "domain_detail": "URL component and query manipulation",
+  "fingerprints": {
+    "raw_reference_patch_sha256": "0274ad2760c478332aefa07b521f845403f8a49a4597a8e1513ff6f964dfb7e5",
+    "official_test_ids_sha256": "76ec132de1d76ee8e1dc9b5cc8c67dfdeb67450d5c6297233c9b2f394bca6901"
+  },
+  "execution_status": "not_run",
+  "files_sha256": {
+    "environment/Dockerfile": "95394f2bc1670de5169ad6b84ebca4d031fb3d71f386a162a476ce4e0512bd55",
+    "environment/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "environment/collect.sh": "e2f78ae0f3a54c0e98f0be981605a30b840ec6005b0ff5f58371de6074c7ab71",
+    "instruction.md": "51faafc1d34979b477ee2c021156d655f0b2fdab2948931d2ed9db58a6eb8124",
+    "preflight-case.json": "9c4fbfb5b17972e8c3e8b23771e595ba6b71fa10c17804f9b911362b798503ae",
+    "task.toml": "b2c497667b123f8b71e397cfe6f13586aabaee57044b053ff91220a909dc49d2",
+    "tests/Dockerfile": "c030a09f5ae8b9b9ba5761ae9e8f95bf4ec8be3b9b3737d2454dc85ece71c3ce",
+    "tests/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "tests/config.json": "bed819c15eb9cc62fa31875e62f019f5c45e3a5fdb8ef021e4a6e28df6d461eb",
+    "tests/score.py": "af0dccb31fae9878d557e35c186e815a7f9b9d3919ce817a2c5af17e241ca227",
+    "tests/test.sh": "7b117157751464c6dbebe8998a34743ea80def2b956becc61d3190f1e6d3bb85"
+  },
+  "builder_scope_rating": {
+    "difficulty": "easy",
+    "basis": {
+      "authored_patch_files": 1,
+      "authored_patch_directories": 1,
+      "raw_patch_lines_changed": 7,
+      "official_fail_to_pass": 1,
+      "context": "Patch topology and expected behavior counts, not measured agent difficulty."
+    }
+  },
+  "category_ids": [
+    "NET",
+    "NET.http",
+    "NET.http.url"
+  ],
+  "category_labels": [
+    "网络协议、Web框架与接口",
+    "HTTP与URL",
+    "URL处理"
+  ],
+  "catalogue_functional_type": "application_network"
+}

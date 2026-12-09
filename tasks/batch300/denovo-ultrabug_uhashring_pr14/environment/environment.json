@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/uhashring",
+  "parent_commit": "751fc24a0c073c032d00ce522ca01f667b8b18a1",
+  "distributions": [
+    "uhashring"
+  ],
+  "imports": [
+    "uhashring"
+  ]
+}

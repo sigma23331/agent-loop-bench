@@ -1,0 +1,25 @@
+{
+  "FAIL_TO_PASS": [
+    "tests/test_scheduler.py::TestSchedulerInMemory::test_dequeue",
+    "tests/test_scheduler.py::TestSchedulerInMemory::test_dequeue_priorities",
+    "tests/test_scheduler.py::TestSchedulerInMemory::test_length",
+    "tests/test_scheduler.py::TestSchedulerWithDownloaderAwareInMemory::test_dequeue",
+    "tests/test_scheduler.py::TestSchedulerWithDownloaderAwareInMemory::test_dequeue_priorities",
+    "tests/test_scheduler.py::TestSchedulerWithDownloaderAwareInMemory::test_length",
+    "tests/test_scheduler.py::TestSchedulerWithDownloaderAwareInMemory::test_logic"
+  ],
+  "PASS_TO_PASS": [
+    "tests/test_scheduler.py::TestSchedulerOnDisk::test_dequeue",
+    "tests/test_scheduler.py::TestSchedulerOnDisk::test_dequeue_priorities",
+    "tests/test_scheduler.py::TestSchedulerOnDisk::test_length",
+    "tests/test_scheduler.py::TestMigration::test_migration",
+    "tests/test_scheduler.py::TestSchedulerWithDownloaderAwareOnDisk::test_dequeue",
+    "tests/test_scheduler.py::TestSchedulerWithDownloaderAwareOnDisk::test_dequeue_priorities",
+    "tests/test_scheduler.py::TestSchedulerWithDownloaderAwareOnDisk::test_length",
+    "tests/test_scheduler.py::TestSchedulerWithDownloaderAwareOnDisk::test_logic",
+    "tests/test_scheduler.py::TestIncompatibility::test_incompatibility"
+  ],
+  "source_roots": [
+    "scrapy"
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "task_id": "smith-instagram__monkeytype.70c3acf6.pr_106",
+  "instance_id": "Instagram__MonkeyType.70c3acf6.pr_106",
+  "task_path": "smith/smith-instagram__monkeytype.70c3acf6.pr_106",
+  "benchmark": "SWE-smith",
+  "repository": "instagram/monkeytype",
+  "repository_family": "instagram/monkeytype",
+  "task_form": "existing_repository_repair",
+  "taxonomy": "开发工具与编程语言",
+  "language": "python",
+  "difficulty": "easy",
+  "difficulty_confidence": "medium",
+  "anchor_id": "pallets__click.fde47b4b.func_pm_ctrl_invert_if__zv0n3x8u",
+  "old_anchor_id": "T38",
+  "anchor_basis": "同为既有仓库维护，均需核对CLI 命令分派、参数或帮助的公开行为。候选目标为“让 list-modules 无结果时遵循正常的标准输出及错误约定”，训练锚针对Click 链式命令组帮助。",
+  "source": {
+    "dataset": "SWE-bench/SWE-smith",
+    "revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+    "file": "data/train-00005-of-00011.parquet",
+    "file_sha256": "e9e3025562ae112f6fb80d53c83971e8d418b271641481ca8715881c9cb274f1",
+    "row_group": 2,
+    "row_in_group": 796,
+    "row_in_file": 2796,
+    "row_sha256": "1e946ccfccfdf05ff581bbd656748b59ca68a6f4283fbfba3e87521a5ed4dc9b",
+    "harness": "SWE-bench/SWE-smith@9b74ac08118a85c39c356802f7961893af73e07f",
+    "mirror": "https://github.com/swesmith/Instagram__MonkeyType.70c3acf6",
+    "branch": "Instagram__MonkeyType.70c3acf6.pr_106",
+    "start_commit": "e28342e435f00605364a0979881f04197eae5762",
+    "git_static_audit": {
+      "hidden_test_paths": [
+        "tests/test_cli.py"
+      ],
+      "inspected_diff_sha256": "69b717594cf476eb1fd1fb3dc265ea36c63b27424b627bf836e16ac46fc7905f",
+      "official_test_files_in_verifier": 12,
+      "production_paths": [
+        "monkeytype/cli.py"
+      ],
+      "raw_patch_direction": "mutation",
+      "starting_tree": "84e70d7d04345f6bcb5dbc506d005b8d957b6417",
+      "status": "verified_static_tree",
+      "upstream_clean_commit": "810d9de4f99bb45a9b404a943bb2c9e54d578b16",
+      "verifier_commit": "50a1c3080daa85587c6bc019bf73f6e144143062"
+    }
+  },
+  "scoring": {
+    "policy": "official expected F2P/P2P node IDs; exact PASSED; separate Harbor sandbox",
+    "status": "static_only",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "FAIL_TO_PASS": 1,
+    "PASS_TO_PASS": 368
+  },
+  "difficulty_basis": "一个命令的空结果与输出流行为已有定点测试",
+  "image": {
+    "reference": "jyangballin/swesmith.x86_64.instagram_1776_monkeytype.70c3acf6@sha256:27c699457657446fe0af2e42fc5590031c160cb5c30b76750a606884659adc82",
+    "platform": "linux/amd64",
+    "tag_digest": "sha256:27c699457657446fe0af2e42fc5590031c160cb5c30b76750a606884659adc82",
+    "manifest_digest": "sha256:27c699457657446fe0af2e42fc5590031c160cb5c30b76750a606884659adc82"
+  },
+  "goal": "让 list-modules 无结果时遵循正常的标准输出及错误约定",
+  "domain_detail": "Python type inference and stub generation",
+  "fingerprints": {
+    "raw_reference_patch_sha256": "2ff758c8d4498ac13a6983953eeb5f0dcf95c507e4a9abf33c7b506d8592ff95",
+    "official_test_ids_sha256": "2350c656aa3e182aee7b92be54edf4df1dda98cc81762794005a02dc1f742847"
+  },
+  "execution_status": "not_run",
+  "files_sha256": {
+    "environment/Dockerfile": "2ad6979324e2acd1a4731576a071063c9dc2d64e57ec47d96e0c18e1e4b8d74c",
+    "environment/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "environment/collect.sh": "53af6304183bdb4f9eef94721f8af713560122c1e7a33db7088bae7e4cb9c5c4",
+    "instruction.md": "22de5ea7122055bcac9986f46985f6c455309d0df688d01e2d2b6c847591469a",
+    "preflight-case.json": "93e7f313732a621bb5687323018883b9a538e62226a7ffc8480a52a3727378e2",
+    "task.toml": "57b058599e4dde5b907364db4b8c980f301c78800c6021408d3a4053f783d6fa",
+    "tests/Dockerfile": "73f3aedecef1dd23e84b86cceabdca55dd3c4b4bab8b8359329688ad0e57d013",
+    "tests/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "tests/config.json": "a5684b7a355e5c8c1c029d0ab5f6066f83feedc5867e8c462568775f706089b8",
+    "tests/score.py": "af0dccb31fae9878d557e35c186e815a7f9b9d3919ce817a2c5af17e241ca227",
+    "tests/test.sh": "7b117157751464c6dbebe8998a34743ea80def2b956becc61d3190f1e6d3bb85"
+  },
+  "builder_scope_rating": {
+    "difficulty": "easy",
+    "basis": {
+      "authored_patch_files": 1,
+      "authored_patch_directories": 1,
+      "raw_patch_lines_changed": 9,
+      "official_fail_to_pass": 1,
+      "context": "Patch topology and expected behavior counts, not measured agent difficulty."
+    }
+  },
+  "category_ids": [
+    "DEV",
+    "DEV.packaging",
+    "DEV.packaging.cli_framework"
+  ],
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "构建与包管理",
+    "命令行框架与参数"
+  ],
+  "catalogue_functional_type": "developer_tools_languages"
+}

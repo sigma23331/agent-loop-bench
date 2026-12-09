@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/singer-python",
+  "parent_commit": "9145ecb84f65c279a13e9eea5b2b704cb967e2c1",
+  "distributions": [
+    "singer-python"
+  ],
+  "imports": [
+    "singer"
+  ]
+}

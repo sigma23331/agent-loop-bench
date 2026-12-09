@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/lollipop",
+  "parent_commit": "46e32bfdc4c25619693c1bd9a73e986a12b5bc7c",
+  "distributions": [
+    "lollipop"
+  ],
+  "imports": [
+    "lollipop"
+  ]
+}

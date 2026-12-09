@@ -1,0 +1,50 @@
+{
+  "difficulty": "hard",
+  "anchor_id": "ami-iit_liecasadi_pr-1",
+  "goal": "实现从 Python 对象构造 OpenQASM 和 OpenPulse 的程序模型",
+  "difficulty_basis": "量子与经典类型、作用域、控制流、时间和脉冲语句需合成有效程序",
+  "anchor_basis": "锚也用 DSL 对科学数学对象建模，候选构造量子程序 AST",
+  "category_ids": [
+    "DEV",
+    "DEV.language",
+    "DEV.language.syntax_tools"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-openqasm_oqpy_pr103",
+  "instance_id": "openqasm_oqpy_pr103",
+  "task_path": "denovo/denovo-openqasm_oqpy_pr103",
+  "benchmark": "DeNovoSWE",
+  "repository": "openqasm/oqpy",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 379,
+  "source_byte_offset": 198066611,
+  "source_byte_length": 197605,
+  "source_row_sha256": "de9cdf09ca80fdb2444de4f167d6d9e09e49cc90ce0f511e00ec564eeb646284",
+  "document_sha256": "d00242059067c36d2f97034f13c3a841bbfdee2c885f8a877d995f5ae5ceb63b",
+  "test_patch_sha256": "f304af341bcf990910f4ea29fc0afc60b2b36dedf2fe2031c55d0d2489915506",
+  "upstream_image": "aweaiteam/denovoswe:openqasm_oqpy_pr103",
+  "base_image": "aweaiteam/denovoswe@sha256:6a071e188bbba40572e09e002725ba45b2d61573b4b345a65b384411b7ae7d00",
+  "parent_commit": "65a498904d3ebc589161e47e1794d3d7290ce2af",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 65,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 91705,
+    "offset": 3632971659,
+    "sha256": "1c320f96ac3aa30126bb5f9257af88c66d5fcd332a63d29a455badca8ce1fe09"
+  },
+  "original_license_spdx": "Apache-2.0",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "语言与代码分析",
+    "语法解析与代码分析"
+  ],
+  "catalogue_functional_type": "developer_tools_languages"
+}

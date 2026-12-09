@@ -1,0 +1,50 @@
+{
+  "difficulty": "medium",
+  "anchor_id": "jpadilla_django-rest-framework-xml_pr23",
+  "goal": "实现 DRF 异常分类、格式化和报告扩展",
+  "difficulty_basis": "递归展开嵌套校验错误、保持状态码、支持独立报告回调",
+  "anchor_basis": "同为 DRF 的数据表示扩展；锚处理 XML，本题处理异常语义",
+  "category_ids": [
+    "NET",
+    "NET.framework",
+    "NET.framework.web_validation"
+  ],
+  "difficulty_confidence": "high",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-posthog_drf-exceptions-hog_pr39",
+  "instance_id": "posthog_drf-exceptions-hog_pr39",
+  "task_path": "denovo/denovo-posthog_drf-exceptions-hog_pr39",
+  "benchmark": "DeNovoSWE",
+  "repository": "posthog/drf-exceptions-hog",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 4,
+  "source_byte_offset": 348635,
+  "source_byte_length": 102993,
+  "source_row_sha256": "7094644f2f0b1150d141cf0b9eeea70340284416f8a8593aa3a84116db705a26",
+  "document_sha256": "4d9d53f6ce4437831c476ec84bcf134b3525efa6eac6b84a50568527d582807c",
+  "test_patch_sha256": "c9fe365be7d45ef81a89b327f68ac7ec35d6875fc787fb96776096213f140807",
+  "upstream_image": "aweaiteam/denovoswe:posthog_drf-exceptions-hog_pr39",
+  "base_image": "aweaiteam/denovoswe@sha256:4b0a26e06c03711194d409d3c263fda9a3235f728029d6968003828bb553b7d2",
+  "parent_commit": "1157708fef93bd4d6d37d9eb4ebaf3adb9f159ee",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 38,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 46381,
+    "offset": 2060555695,
+    "sha256": "7b26d96da62c1232c275ddec3513195f5069832e589ad0c76af9697a7c5d6432"
+  },
+  "original_license_spdx": "MIT",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "网络协议、Web框架与接口",
+    "Web框架与接口",
+    "Web 接口、校验与序列化"
+  ],
+  "catalogue_functional_type": "application_network"
+}

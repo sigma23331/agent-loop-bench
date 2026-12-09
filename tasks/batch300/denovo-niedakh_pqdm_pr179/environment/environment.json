@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/pqdm",
+  "parent_commit": "89b11fbc33b797489ced8a5febfcee094bb0eff3",
+  "distributions": [
+    "pqdm"
+  ],
+  "imports": [
+    "pqdm"
+  ]
+}

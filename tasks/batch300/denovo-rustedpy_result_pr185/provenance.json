@@ -1,0 +1,50 @@
+{
+  "difficulty": "easy",
+  "anchor_id": "antonagestam_abcattrs_pr-1",
+  "goal": "实现 Python Result 数据类型及 Ok/Err 流转",
+  "difficulty_basis": "值包装、映射、解包和异常行为组合窄",
+  "anchor_basis": "锚是 Python 类型接口工具，候选实现可组合结果类型",
+  "category_ids": [
+    "UTIL",
+    "UTIL.structures",
+    "UTIL.structures.functional"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-rustedpy_result_pr185",
+  "instance_id": "rustedpy_result_pr185",
+  "task_path": "denovo/denovo-rustedpy_result_pr185",
+  "benchmark": "DeNovoSWE",
+  "repository": "rustedpy/result",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 175,
+  "source_byte_offset": 53584328,
+  "source_byte_length": 89043,
+  "source_row_sha256": "60048b04867291f4bc48626ed193c28bbfc57ca41fd609c4fc4cb5a8f03cd85c",
+  "document_sha256": "6f94c99b245fbbbae9a11f1e7f549e3134753566811b667b274aa88d6993e590",
+  "test_patch_sha256": "7d635c079e97712f16fc3cb4895dea1b6375267e59c3d45dfb7746e40e42f38a",
+  "upstream_image": "aweaiteam/denovoswe:rustedpy_result_pr185",
+  "base_image": "aweaiteam/denovoswe@sha256:dccf565316fb3c8bc4ca223ebc1c6703cc47076f96df622f88fea494569a1914",
+  "parent_commit": "27b5aba78545fbdcbbe23dd3aa39419551e6a700",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 48,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 34609,
+    "offset": 3415676662,
+    "sha256": "c6be0875aefe73d4c7b66e696981c441df7b82e01e65b4370681cbd656e20976"
+  },
+  "original_license_spdx": "MIT",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "通用工具、配置与数据结构",
+    "数据结构与函数工具",
+    "函数式工具"
+  ],
+  "catalogue_functional_type": "data_structures_validation_config"
+}

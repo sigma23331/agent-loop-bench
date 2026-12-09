@@ -1,0 +1,50 @@
+{
+  "difficulty": "medium",
+  "anchor_id": "buyalsky_ordered-hash-set_pr-1",
+  "goal": "实现 Python 一致性哈希环和节点选择",
+  "difficulty_basis": "虚拟节点、增删节点和哈希策略需要分布一致",
+  "anchor_basis": "锚也是哈希容器，候选目标是稳定的分布节点路由",
+  "category_ids": [
+    "UTIL",
+    "UTIL.structures",
+    "UTIL.structures.mapping"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-ultrabug_uhashring_pr14",
+  "instance_id": "ultrabug_uhashring_pr14",
+  "task_path": "denovo/denovo-ultrabug_uhashring_pr14",
+  "benchmark": "DeNovoSWE",
+  "repository": "ultrabug/uhashring",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 184,
+  "source_byte_offset": 54902690,
+  "source_byte_length": 91627,
+  "source_row_sha256": "0181f4e5eeabc57af15f840db6af5403f76134c4f615386842ccab92674aac6f",
+  "document_sha256": "9ecb3da031deea7404b98b238c25f3de4c63d5aefc2d06288733a6dae8afa71f",
+  "test_patch_sha256": "8f1b2f1fd974650e4481550bb8d6c539d64357f6c90cc91f281a7ce03f0cf56c",
+  "upstream_image": "aweaiteam/denovoswe:ultrabug_uhashring_pr14",
+  "base_image": "aweaiteam/denovoswe@sha256:7b8b28f6cfc5e4b4d7ad11c89ae9b18b4d3e64901ac53cf6c5c972047a0141cd",
+  "parent_commit": "751fc24a0c073c032d00ce522ca01f667b8b18a1",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 18,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 48381,
+    "offset": 1952322158,
+    "sha256": "b2b4907db45e62b9264af6b9e467aa33715c5dd854bf1c800c70cf2c0c78c231"
+  },
+  "original_license_spdx": "BSD-3-Clause",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "通用工具、配置与数据结构",
+    "数据结构与函数工具",
+    "映射数据结构"
+  ],
+  "catalogue_functional_type": "data_structures_validation_config"
+}

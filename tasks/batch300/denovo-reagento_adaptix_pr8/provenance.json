@@ -1,0 +1,50 @@
+{
+  "difficulty": "hard",
+  "anchor_id": "clarkduvall_serpy_pr57",
+  "goal": "实现 dataclass_factory 的类型驱动对象装载、转储与转换框架",
+  "difficulty_basis": "类型图、递归结构、配方和 provider 组合影响多个入口",
+  "anchor_basis": "同为 Python 对象转换；锚的序列化较窄，本题构建可组合双向转换",
+  "category_ids": [
+    "UTIL",
+    "UTIL.validation",
+    "UTIL.validation.schema"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-reagento_adaptix_pr8",
+  "instance_id": "reagento_adaptix_pr8",
+  "task_path": "denovo/denovo-reagento_adaptix_pr8",
+  "benchmark": "DeNovoSWE",
+  "repository": "reagento/adaptix",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 22,
+  "source_byte_offset": 2086791,
+  "source_byte_length": 39420,
+  "source_row_sha256": "0c177e617d9891e1703929404c8a61705f6b787534ebf4c767d2a25ced652e58",
+  "document_sha256": "c77e625ffa5d5273dbcf5854d1baecbebf66dcf848e0dd4984b1a1e3a68dcc36",
+  "test_patch_sha256": "501b7f8967e9f6263e9cff57310ced4f45d494d94c168a8d6cd1a37057debc7e",
+  "upstream_image": "aweaiteam/denovoswe:reagento_adaptix_pr8",
+  "base_image": "aweaiteam/denovoswe@sha256:36e18ce054c19027ba8c6ab497fbed58727fa1302d0c1418d5824c944a199a8c",
+  "parent_commit": "14280c2bd80a9e4186ca87c1ff93b4a4be0c9f83",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 12,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 78659,
+    "offset": 221728980,
+    "sha256": "0c4128ee56722544fc90fe1a98c4b4eeb6f5e0722940b4951edbccc0c615f7f4"
+  },
+  "original_license_spdx": "Apache-2.0",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "通用工具、配置与数据结构",
+    "数据与类型校验",
+    "结构校验"
+  ],
+  "catalogue_functional_type": "data_structures_validation_config"
+}

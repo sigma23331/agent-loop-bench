@@ -1,0 +1,101 @@
+{
+  "task_id": "smith-scrapy__scrapy.35212ec5.lm_rewrite__sdwcoseh",
+  "instance_id": "scrapy__scrapy.35212ec5.lm_rewrite__sdwcoseh",
+  "task_path": "smith/smith-scrapy__scrapy.35212ec5.lm_rewrite__sdwcoseh",
+  "benchmark": "SWE-smith",
+  "repository": "scrapy/scrapy",
+  "repository_family": "scrapy/scrapy",
+  "task_form": "existing_repository_repair",
+  "taxonomy": "应用规则与网络接口",
+  "language": "python",
+  "difficulty": "easy",
+  "difficulty_confidence": "medium",
+  "anchor_id": "pandas-dev__pandas.95280573.func_pm_ctrl_shuffle__j5qxd3ph",
+  "old_anchor_id": "T05",
+  "anchor_basis": "同为既有仓库维护，均需核对配置和状态更新后的可观察效果须传给后续调用。候选目标为“让 SpiderState 扩展还原保存的爬虫状态属性”，训练锚针对Pandas Styler 样式状态应用。",
+  "source": {
+    "dataset": "SWE-bench/SWE-smith",
+    "revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+    "file": "data/train-00007-of-00011.parquet",
+    "file_sha256": "27aa219993d814884296b4798a19bbf8ddbf636e3c0b47578cbaa1fb780a74c2",
+    "row_group": 1,
+    "row_in_group": 749,
+    "row_in_file": 1749,
+    "row_sha256": "63a6f32d4dc7c2f6c60059c131d50209196785f290e4195aa9d09a4fcf3a7121",
+    "harness": "SWE-bench/SWE-smith@9b74ac08118a85c39c356802f7961893af73e07f",
+    "mirror": "https://github.com/swesmith/scrapy__scrapy.35212ec5",
+    "branch": "scrapy__scrapy.35212ec5.lm_rewrite__sdwcoseh",
+    "start_commit": "3d2993e036194c5194f88a983386ca0ae72a95c1",
+    "git_static_audit": {
+      "hidden_test_paths": [
+        "tests/test_spiderstate.py"
+      ],
+      "inspected_diff_sha256": "574c3f779bb8db17db0708cf97b173a44df11078ca50dbfade56343bfef0cef1",
+      "official_test_files_in_verifier": 1,
+      "production_paths": [
+        "scrapy/extensions/spiderstate.py"
+      ],
+      "raw_patch_direction": "mutation",
+      "starting_tree": "ee9123f7c8bfd5d333de795cda9693b440482d58",
+      "status": "verified_static_tree",
+      "upstream_clean_commit": "e6b7862478a4658dca1fabd50971d03395c42d4e",
+      "verifier_commit": "53805b91ebe9479bae92c5d1b314da4ee0d4e51f"
+    }
+  },
+  "scoring": {
+    "policy": "official expected F2P/P2P node IDs; exact PASSED; separate Harbor sandbox",
+    "status": "static_only",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "FAIL_TO_PASS": 1,
+    "PASS_TO_PASS": 2
+  },
+  "difficulty_basis": "题面明确状态恢复时机，F2P 聚焦 state 属性",
+  "image": {
+    "reference": "jyangballin/swesmith.x86_64.scrapy_1776_scrapy.35212ec5@sha256:22ba568522f80d23e883519c4da06f476a1c6ce15d392fa1d67f874a8e012b60",
+    "platform": "linux/amd64",
+    "tag_digest": "sha256:22ba568522f80d23e883519c4da06f476a1c6ce15d392fa1d67f874a8e012b60",
+    "manifest_digest": "sha256:22ba568522f80d23e883519c4da06f476a1c6ce15d392fa1d67f874a8e012b60"
+  },
+  "goal": "让 SpiderState 扩展还原保存的爬虫状态属性",
+  "domain_detail": "crawler data and lifecycle handling",
+  "fingerprints": {
+    "raw_reference_patch_sha256": "23f7d8ceb4c800581e47b58470d4ea2e82396b54f657783f221314e5201aca5b",
+    "official_test_ids_sha256": "bc7f40970f03d2201d97b4936074d4d889108f824ed8c156461d7cbb999553c9"
+  },
+  "execution_status": "not_run",
+  "files_sha256": {
+    "environment/Dockerfile": "d2fbc457b01dbf6c51e94c42c51c059c7a6ff89325aa204027352a27429b455f",
+    "environment/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "environment/collect.sh": "2ce3154b1e42e1440eaa6e7a7144c85481566a710ab1937ac9bdafd9fa163bbf",
+    "instruction.md": "a7320a722c1728ead079c52204f90eb258c573b745933307e8be8b6d9a7a3192",
+    "preflight-case.json": "6e19c9c74fb167d15e5870aff9f225ddafd31463a3e1814ddaaf95b344184433",
+    "task.toml": "8caf35ff3c0730ca9f44f6512a2af4efc80dea19a46402b6001007d15719af5b",
+    "tests/Dockerfile": "33cc01985db1fcdbed4d7dddf760e10b00f3dcabd4d51366480aa540f61c7699",
+    "tests/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "tests/config.json": "3389d77874578901108b1323fef4604ef7c9f82150890b4a4c945318df655569",
+    "tests/score.py": "af0dccb31fae9878d557e35c186e815a7f9b9d3919ce817a2c5af17e241ca227",
+    "tests/test.sh": "7b117157751464c6dbebe8998a34743ea80def2b956becc61d3190f1e6d3bb85"
+  },
+  "builder_scope_rating": {
+    "difficulty": "medium",
+    "basis": {
+      "authored_patch_files": 1,
+      "authored_patch_directories": 1,
+      "raw_patch_lines_changed": 18,
+      "official_fail_to_pass": 1,
+      "context": "Patch topology and expected behavior counts, not measured agent difficulty."
+    }
+  },
+  "category_ids": [
+    "NET",
+    "NET.framework",
+    "NET.framework.crawling"
+  ],
+  "category_labels": [
+    "网络协议、Web框架与接口",
+    "Web框架与接口",
+    "网页抓取与爬虫调度"
+  ],
+  "catalogue_functional_type": "application_network"
+}

@@ -1,0 +1,103 @@
+{
+  "task_id": "smith-facebookresearch__fvcore.a491d5b9.combine_file__lkhvv373",
+  "instance_id": "facebookresearch__fvcore.a491d5b9.combine_file__lkhvv373",
+  "task_path": "smith/smith-facebookresearch__fvcore.a491d5b9.combine_file__lkhvv373",
+  "benchmark": "SWE-smith",
+  "repository": "facebookresearch/fvcore",
+  "repository_family": "facebookresearch/fvcore",
+  "task_form": "existing_repository_repair",
+  "taxonomy": "科学计算与数据分析",
+  "language": "python",
+  "difficulty": "medium",
+  "difficulty_confidence": "medium",
+  "anchor_id": "rubik__radon.54b88e58.func_pm_ctrl_shuffle__ohfeo0v6",
+  "old_anchor_id": "T68",
+  "anchor_basis": "同为既有仓库维护，均需核对现有统计规则须对不同输入形状或聚合范围给出正确数字。候选目标为“恢复常量和多项式学习率调度曲线”，训练锚针对Radon 复杂度均值统计。",
+  "source": {
+    "dataset": "SWE-bench/SWE-smith",
+    "revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+    "file": "data/train-00009-of-00011.parquet",
+    "file_sha256": "74dcce80661ef5bbb700709f05e1b23f5934fbd9fece160201c6aa0a86aa9d61",
+    "row_group": 5,
+    "row_in_group": 379,
+    "row_in_file": 5379,
+    "row_sha256": "28f284094455aa6c4e6c480963b2dac46e788b25bd82d553f2edb2479548f6b4",
+    "harness": "SWE-bench/SWE-smith@9b74ac08118a85c39c356802f7961893af73e07f",
+    "mirror": "https://github.com/swesmith/facebookresearch__fvcore.a491d5b9",
+    "branch": "facebookresearch__fvcore.a491d5b9.combine_file__lkhvv373",
+    "start_commit": "bac30a7dc89c34edc40d784502ead564b6644ebc",
+    "git_static_audit": {
+      "hidden_test_paths": [
+        "tests/param_scheduler/test_scheduler_composite.py",
+        "tests/param_scheduler/test_scheduler_constant.py",
+        "tests/param_scheduler/test_scheduler_polynomial.py"
+      ],
+      "inspected_diff_sha256": "a47bfe7351c669a61bfdfa125bd17787369309bc1fb9b765910ee45a4decb1a4",
+      "official_test_files_in_verifier": 24,
+      "production_paths": [
+        "fvcore/common/param_scheduler.py"
+      ],
+      "raw_patch_direction": "mutation",
+      "starting_tree": "04e0aa35e0115b9dc6c50ecde31298083136128f",
+      "status": "verified_static_tree",
+      "upstream_clean_commit": "a06ad86ea1d5e3c7990eede36b8be396ce140ae3",
+      "verifier_commit": "0db04bc88ef6643a686011a2966c066e10981181"
+    }
+  },
+  "scoring": {
+    "policy": "official expected F2P/P2P node IDs; exact PASSED; separate Harbor sandbox",
+    "status": "static_only",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "FAIL_TO_PASS": 4,
+    "PASS_TO_PASS": 136
+  },
+  "difficulty_basis": "同一调度接口下需判断两种策略的边界与终点行为",
+  "image": {
+    "reference": "jyangballin/swesmith.x86_64.facebookresearch_1776_fvcore.a491d5b9@sha256:2e35005df8560abd2d1c7797f3d9d6d0e98ef12a3b2e18a05d7d5720364f3902",
+    "platform": "linux/amd64",
+    "tag_digest": "sha256:2e35005df8560abd2d1c7797f3d9d6d0e98ef12a3b2e18a05d7d5720364f3902",
+    "manifest_digest": "sha256:2e35005df8560abd2d1c7797f3d9d6d0e98ef12a3b2e18a05d7d5720364f3902"
+  },
+  "goal": "恢复常量和多项式学习率调度曲线",
+  "domain_detail": "numerical and machine-learning utility functions",
+  "fingerprints": {
+    "raw_reference_patch_sha256": "d6d2424d286c6dee34c20530a8bb3fad367f9c7a3c11850e4417c2a032034109",
+    "official_test_ids_sha256": "f0f9852fbbf63bef65fe5ccfd17dba10018dd53d39543ee920e6e192b52db00c"
+  },
+  "execution_status": "not_run",
+  "files_sha256": {
+    "environment/Dockerfile": "84021d3bbbe04603876173c98d71df3fe389bbf62f21ff601afae4a23fdec189",
+    "environment/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "environment/collect.sh": "dec00f0fad7798dc87695ee2ded971c67b1561026136a61a64f0be67833c18b9",
+    "instruction.md": "6c81d213a161cc7ee8087f7777199a57865b6318224a9373df1cbf3ec71e3731",
+    "preflight-case.json": "eb22d1175635b6f6e9af5492c423425193f41b78320cd1060445edc317152000",
+    "task.toml": "4c8a48d066d6b4416ccd9755455490e81ac0d457f3475edf3f2370e1c9822bc1",
+    "tests/Dockerfile": "9802aab0f15c65c36425326080016aaae4ff7f9ce48d23150659f0d655e1da70",
+    "tests/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "tests/config.json": "d681752fce5d8e5356cf32ab036f3c8dc6c2fa5889f869a88dcfe14d48263058",
+    "tests/score.py": "af0dccb31fae9878d557e35c186e815a7f9b9d3919ce817a2c5af17e241ca227",
+    "tests/test.sh": "7b117157751464c6dbebe8998a34743ea80def2b956becc61d3190f1e6d3bb85"
+  },
+  "builder_scope_rating": {
+    "difficulty": "easy",
+    "basis": {
+      "authored_patch_files": 1,
+      "authored_patch_directories": 1,
+      "raw_patch_lines_changed": 6,
+      "official_fail_to_pass": 4,
+      "context": "Patch topology and expected behavior counts, not measured agent difficulty."
+    }
+  },
+  "category_ids": [
+    "ML",
+    "ML.training",
+    "ML.training.model_instrumentation"
+  ],
+  "category_labels": [
+    "机器学习／AI软件",
+    "训练与优化",
+    "模型统计与训练状态"
+  ],
+  "catalogue_functional_type": "scientific_data_analysis"
+}

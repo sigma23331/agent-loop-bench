@@ -1,0 +1,34 @@
+{
+  "workspace": "/workspace/uhashring",
+  "archive_sha256": "f1c9205f049c0fccf9fcbe0e809170ae879014445e6f230429ccac3a20c71d67",
+  "trusted_files": {
+    "README.rst": "fb7f787fcd43772455650a7d380da9797d48708d353aec0327e71fd2872ad187",
+    "conftest.py": "7d04526624b1f71259b958206a343546f2ef31fd0ad6f0d606c6f2c8494b8874",
+    "tests/benchmark.py": "b6214e2b3084049db2faa0008449eba6d89950a1529600413333e62023ad9445",
+    "tests/benchmark_hashes.py": "5ec476a670307260cefddaab624e3e1139d530fdd9d46fa57b7f32e24321ba48",
+    "tests/test_distribution.py": "a28ada6c2b8fa054bb36dc19de8a7c3d09b2357367d951fcdd8ab1ade4286f0b",
+    "tests/test_implementation.py": "4b4faa9ef44728de19ad857298429092b2590ff8a6e0f2134d5dd1085a403e12",
+    "tests/test_ketama_compatibility.py": "9ada9e8d490bdedeea2105de2ad4c2a9a0fdefdd6b41cc6b71a1e0e1c59372c3",
+    "tests/test_monkey.py": "9c8871ec8c8b85cb26028f3f316f7128c02eefe8a844bcedf2b165c19ab2b507"
+  },
+  "passed_ptp": [
+    "tests/test_distribution.py::test_distribution",
+    "tests/test_implementation.py::test_ring_size",
+    "tests/test_implementation.py::test_consistency",
+    "tests/test_implementation.py::test_aliases",
+    "tests/test_implementation.py::test_ketama_ring_hashi",
+    "tests/test_implementation.py::test_faster_ring_hashi",
+    "tests/test_implementation.py::test_conf",
+    "tests/test_implementation.py::test_empty_ring",
+    "tests/test_implementation.py::test_methods_return_types",
+    "tests/test_implementation.py::test_print_without_error",
+    "tests/test_implementation.py::test_with_non_str_objects",
+    "tests/test_implementation.py::test_weight_fn",
+    "tests/test_implementation.py::test_ring_growth_ketama",
+    "tests/test_implementation.py::test_ring_growth_meta",
+    "tests/test_implementation.py::test_ketama_ring_shrink_collision",
+    "tests/test_implementation.py::test_hash_fn",
+    "tests/test_ketama_compatibility.py::test_ketama_hashi",
+    "tests/test_ketama_compatibility.py::test_ketama_compatibility"
+  ]
+}

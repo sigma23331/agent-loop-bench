@@ -1,0 +1,29 @@
+FROM --platform=linux/amd64 jyangballin/swesmith.x86_64.cool-rr_1776_pysnooper.57472b46@sha256:028d1e8f6ccd3b8a7be761e9f93020eff23438dbc67c76c7ede79fd69cee83cc AS starter
+USER root
+SHELL ["/bin/bash", "-c"]
+RUN set -euo pipefail; \
+    git init /smith-source; \
+    git -C /smith-source fetch --depth=2 --no-tags https://github.com/swesmith/cool-RR__PySnooper.57472b46.git d2a7877b1d918141b22690c2eb19da11b85bfe15; \
+    test "$(git -C /smith-source rev-parse FETCH_HEAD)" = "d2a7877b1d918141b22690c2eb19da11b85bfe15"; \
+    mkdir /smith-export
+RUN test "$(git -C /smith-source rev-parse FETCH_HEAD^)" = "e4165923c6443189d39e3cdcf07a3d17c9571843"
+RUN set -euo pipefail; git -C /smith-source archive e4165923c6443189d39e3cdcf07a3d17c9571843 | tar -x -C /smith-export
+
+FROM --platform=linux/amd64 jyangballin/swesmith.x86_64.cool-rr_1776_pysnooper.57472b46@sha256:028d1e8f6ccd3b8a7be761e9f93020eff23438dbc67c76c7ede79fd69cee83cc
+USER root
+SHELL ["/bin/bash", "-c"]
+RUN set -euo pipefail; \
+    rm -rf /testbed /root/.cache/pip /root/.cache/uv /opt/miniconda3/pkgs; \
+    groupadd -g 18370 smith; \
+    useradd -m -u 18370 -g 18370 -s /bin/bash smith; \
+    install -d -m 755 /opt/smith; \
+    command -v runuser; \
+    test -x /opt/miniconda3/envs/testbed/bin/python
+WORKDIR /testbed
+ENV PATH="/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/bin:$PATH"
+COPY --from=starter /smith-export/ /testbed/
+COPY --chmod=755 test.sh /tests/test.sh
+COPY score.py config.json /tests/
+RUN test -z "$(find /testbed -name .git -print -quit)"
+COPY check_import.py /opt/smith/check_import.py
+RUN /opt/miniconda3/envs/testbed/bin/python -I /opt/smith/check_import.py pysnooper

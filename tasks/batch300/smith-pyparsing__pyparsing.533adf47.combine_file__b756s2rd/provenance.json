@@ -1,0 +1,102 @@
+{
+  "task_id": "smith-pyparsing__pyparsing.533adf47.combine_file__b756s2rd",
+  "instance_id": "pyparsing__pyparsing.533adf47.combine_file__b756s2rd",
+  "task_path": "smith/smith-pyparsing__pyparsing.533adf47.combine_file__b756s2rd",
+  "benchmark": "SWE-smith",
+  "repository": "pyparsing/pyparsing",
+  "repository_family": "pyparsing/pyparsing",
+  "task_form": "existing_repository_repair",
+  "taxonomy": "开发工具与编程语言",
+  "language": "python",
+  "difficulty": "easy",
+  "difficulty_confidence": "medium",
+  "anchor_id": "pytest-dev__iniconfig.16793ead.func_pm_op_swap__2aefcxl0",
+  "old_anchor_id": "T38",
+  "anchor_basis": "同为既有仓库维护，均需核对已有解析器把错误和上下文格式化成稳定反馈。候选目标为“修复 ParseException 构造参数的顺序和错误定位”，训练锚针对INI 解析错误文本。",
+  "source": {
+    "dataset": "SWE-bench/SWE-smith",
+    "revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+    "file": "data/train-00006-of-00011.parquet",
+    "file_sha256": "78dba1970cbd3c466466043e83ed1d0505b45e0e3f1cad0234d40cbbce6fedbd",
+    "row_group": 1,
+    "row_in_group": 203,
+    "row_in_file": 1203,
+    "row_sha256": "75f3a3954191f01ec9c1229896fc4e06a1fb756f36830b484864b9aa64948761",
+    "harness": "SWE-bench/SWE-smith@9b74ac08118a85c39c356802f7961893af73e07f",
+    "mirror": "https://github.com/swesmith/pyparsing__pyparsing.533adf47",
+    "branch": "pyparsing__pyparsing.533adf47.combine_file__b756s2rd",
+    "start_commit": "d3dd921b32eb71620f356fafa0d81c42d3a08fde",
+    "git_static_audit": {
+      "hidden_test_paths": [
+        "tests/test_simple_unit.py",
+        "tests/test_unit.py"
+      ],
+      "inspected_diff_sha256": "5be2437527c2ed582a361d8093f914d77d2a8b99792e070e723fdd09694a1f94",
+      "official_test_files_in_verifier": 6,
+      "production_paths": [
+        "pyparsing/exceptions.py"
+      ],
+      "raw_patch_direction": "mutation",
+      "starting_tree": "7c79ff8237498b6248d89f6b0e3f9f05a468b1a0",
+      "status": "verified_static_tree",
+      "upstream_clean_commit": "71cb4727e499d0fdd092f571b5523ec534a7acde",
+      "verifier_commit": "a9e255e612a8eb3d6e007da91447f84dc00889dd"
+    }
+  },
+  "scoring": {
+    "policy": "official expected F2P/P2P node IDs; exact PASSED; separate Harbor sandbox",
+    "status": "static_only",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "FAIL_TO_PASS": 79,
+    "PASS_TO_PASS": 1712
+  },
+  "difficulty_basis": "一个构造约定，保持普通错误与 fatal parser path 的报告位置",
+  "image": {
+    "reference": "jyangballin/swesmith.x86_64.pyparsing_1776_pyparsing.533adf47@sha256:a95d3178aaa2f97a30ef40b29ac2c77a1f5203d7f23793c408e6fff2c91bb3e7",
+    "platform": "linux/amd64",
+    "tag_digest": "sha256:a95d3178aaa2f97a30ef40b29ac2c77a1f5203d7f23793c408e6fff2c91bb3e7",
+    "manifest_digest": "sha256:a95d3178aaa2f97a30ef40b29ac2c77a1f5203d7f23793c408e6fff2c91bb3e7"
+  },
+  "goal": "修复 ParseException 构造参数的顺序和错误定位",
+  "domain_detail": "grammar parsing and token handling",
+  "fingerprints": {
+    "raw_reference_patch_sha256": "79631522b2cf7457a15d5d3330daf4043cb7d2bbe4bd864ac53ab75b3821d816",
+    "official_test_ids_sha256": "82f8a8f1f0f3821816ec6968c821c978b88da5b6a4038338c28913cd151dfc64"
+  },
+  "execution_status": "not_run",
+  "files_sha256": {
+    "environment/Dockerfile": "a96ce72d809e35e3131c1a6c01381b22c2ea8da44dee743c41258ecc2b3d12a6",
+    "environment/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "environment/collect.sh": "6eeffe77027334321ef125a3ca639d841d5a29710f88e0a027b5a652d52bd135",
+    "instruction.md": "72ae080500081ab64528c09ef1877e02d0c61da39fddfeadab6b21146a8c4cec",
+    "preflight-case.json": "7275b918efa31a11bb241146fff0954de73b3326715aa958f5accb125c68e072",
+    "task.toml": "f1e7a978c22be51670db1808df5e47506cd0a2ba678d05b00290276527f2d88b",
+    "tests/Dockerfile": "d9575061ac960f6d6d686d25bc8dc33910908023c727adedeb2dcc6361060f09",
+    "tests/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "tests/config.json": "7fedd08df322625c0a171d26028a9500c4654b8b89e3854c5f946e1884d8d299",
+    "tests/score.py": "af0dccb31fae9878d557e35c186e815a7f9b9d3919ce817a2c5af17e241ca227",
+    "tests/test.sh": "7b117157751464c6dbebe8998a34743ea80def2b956becc61d3190f1e6d3bb85"
+  },
+  "builder_scope_rating": {
+    "difficulty": "medium",
+    "basis": {
+      "authored_patch_files": 1,
+      "authored_patch_directories": 1,
+      "raw_patch_lines_changed": 8,
+      "official_fail_to_pass": 79,
+      "context": "Patch topology and expected behavior counts, not measured agent difficulty."
+    }
+  },
+  "category_ids": [
+    "DEV",
+    "DEV.language",
+    "DEV.language.syntax_tools"
+  ],
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "语言与代码分析",
+    "语法解析与代码分析"
+  ],
+  "catalogue_functional_type": "developer_tools_languages"
+}

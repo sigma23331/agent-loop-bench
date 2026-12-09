@@ -1,0 +1,101 @@
+{
+  "task_id": "smith-cool-rr__pysnooper.57472b46.func_basic__34cpun9d",
+  "instance_id": "cool-RR__PySnooper.57472b46.func_basic__34cpun9d",
+  "task_path": "smith/smith-cool-rr__pysnooper.57472b46.func_basic__34cpun9d",
+  "benchmark": "SWE-smith",
+  "repository": "cool-rr/pysnooper",
+  "repository_family": "cool-rr/pysnooper",
+  "task_form": "existing_repository_repair",
+  "taxonomy": "开发工具与编程语言",
+  "language": "python",
+  "difficulty": "easy",
+  "difficulty_confidence": "medium",
+  "anchor_id": "pyutils__line_profiler.a646bf0f.func_pm_op_swap__2qoauf50",
+  "old_anchor_id": "T38",
+  "anchor_basis": "同为既有仓库维护，均需核对面向开发者的格式化输出及调用者可见契约。候选目标为“修复嵌套函数调用的跟踪缩进”，训练锚针对line_profiler 文本报告。",
+  "source": {
+    "dataset": "SWE-bench/SWE-smith",
+    "revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+    "file": "data/train-00009-of-00011.parquet",
+    "file_sha256": "74dcce80661ef5bbb700709f05e1b23f5934fbd9fece160201c6aa0a86aa9d61",
+    "row_group": 5,
+    "row_in_group": 237,
+    "row_in_file": 5237,
+    "row_sha256": "d21b408fc3e5502a6eb29204e547cfed36b1a2c5acf80e20df4c9ad3de7d244f",
+    "harness": "SWE-bench/SWE-smith@9b74ac08118a85c39c356802f7961893af73e07f",
+    "mirror": "https://github.com/swesmith/cool-RR__PySnooper.57472b46",
+    "branch": "cool-RR__PySnooper.57472b46.func_basic__34cpun9d",
+    "start_commit": "3bdbaaf1714aba5b143076eb22bfc963c2d9e833",
+    "git_static_audit": {
+      "hidden_test_paths": [
+        "tests/test_pysnooper.py"
+      ],
+      "inspected_diff_sha256": "956e94a4698d086aa4541bdf1e3cce03412d01a4a3819b4eaec16e6766d6136b",
+      "official_test_files_in_verifier": 7,
+      "production_paths": [
+        "pysnooper/tracer.py"
+      ],
+      "raw_patch_direction": "mutation",
+      "starting_tree": "caa95c7077e6363f0aaa993f827e180cf2229753",
+      "status": "verified_static_tree",
+      "upstream_clean_commit": "540ae6f570b4fc0f62e732af704fa412c7e9503a",
+      "verifier_commit": "ec94669db29ac80568698cc8bfb7341f84249d7f"
+    }
+  },
+  "scoring": {
+    "policy": "official expected F2P/P2P node IDs; exact PASSED; separate Harbor sandbox",
+    "status": "static_only",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "FAIL_TO_PASS": 1,
+    "PASS_TO_PASS": 77
+  },
+  "difficulty_basis": "单缩进规则，经嵌套调用专门测试",
+  "image": {
+    "reference": "jyangballin/swesmith.x86_64.cool-rr_1776_pysnooper.57472b46@sha256:028d1e8f6ccd3b8a7be761e9f93020eff23438dbc67c76c7ede79fd69cee83cc",
+    "platform": "linux/amd64",
+    "tag_digest": "sha256:028d1e8f6ccd3b8a7be761e9f93020eff23438dbc67c76c7ede79fd69cee83cc",
+    "manifest_digest": "sha256:028d1e8f6ccd3b8a7be761e9f93020eff23438dbc67c76c7ede79fd69cee83cc"
+  },
+  "goal": "修复嵌套函数调用的跟踪缩进",
+  "domain_detail": "Python execution tracing",
+  "fingerprints": {
+    "raw_reference_patch_sha256": "4118822566124eb42a111b16ac7ea4e96ca83e1c84e07b2f14e3299ade592339",
+    "official_test_ids_sha256": "11894e606f5c33c6b37a00f2c48e8a2d24c964da1c7e6dc80f0985a593f86d4c"
+  },
+  "execution_status": "not_run",
+  "files_sha256": {
+    "environment/Dockerfile": "a8655af47e9f456cffce37999940cd889fde960ad2c00a0a141c21b06ee65364",
+    "environment/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "environment/collect.sh": "0ade286bfb039e244704fb7eee9468ad1761c7f91a633ecf769e2cdf0ba40a82",
+    "instruction.md": "cd076cd19b518831da4cf1099ea7e7c3eec351c9a7db29204692b29ccf76aa64",
+    "preflight-case.json": "0bf5efe43ea262c201665ff50b8385aed4cb74421909272d8e298070484ed956",
+    "task.toml": "5f41871233ea06755bbf6df429fd1ed28306621c25cf0301b504d8d983c23bfe",
+    "tests/Dockerfile": "21c25773a8c49de10a2942a29c045a3b45bf793276d5a5f3ce6443dc338cb35d",
+    "tests/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "tests/config.json": "949030501b2bfa3d1253944710eb67d1d94072e3b96f97f1d2de551caf4f5858",
+    "tests/score.py": "af0dccb31fae9878d557e35c186e815a7f9b9d3919ce817a2c5af17e241ca227",
+    "tests/test.sh": "7b117157751464c6dbebe8998a34743ea80def2b956becc61d3190f1e6d3bb85"
+  },
+  "builder_scope_rating": {
+    "difficulty": "easy",
+    "basis": {
+      "authored_patch_files": 1,
+      "authored_patch_directories": 1,
+      "raw_patch_lines_changed": 7,
+      "official_fail_to_pass": 1,
+      "context": "Patch topology and expected behavior counts, not measured agent difficulty."
+    }
+  },
+  "category_ids": [
+    "DEV",
+    "DEV.language",
+    "DEV.language.runtime_inspection"
+  ],
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "语言与代码分析",
+    "运行时检查与调试"
+  ],
+  "catalogue_functional_type": "developer_tools_languages"
+}

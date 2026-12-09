@@ -1,0 +1,50 @@
+{
+  "difficulty": "medium",
+  "anchor_id": "melevir_flake8-functions-names_pr-1",
+  "goal": "实现 Salt 配置文件的规则检查和 CLI 报告",
+  "difficulty_basis": "配置解析、内置检查和严重级别输出须协调",
+  "anchor_basis": "锚也按规则静态检查文件，候选面向 Salt 配置格式",
+  "category_ids": [
+    "DEV",
+    "DEV.language",
+    "DEV.language.syntax_tools"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-warpnet_salt-lint_pr236",
+  "instance_id": "warpnet_salt-lint_pr236",
+  "task_path": "denovo/denovo-warpnet_salt-lint_pr236",
+  "benchmark": "DeNovoSWE",
+  "repository": "warpnet/salt-lint",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 92,
+  "source_byte_offset": 24986293,
+  "source_byte_length": 119188,
+  "source_row_sha256": "2ddd3f8e0ad0c8aadeb037ee8328f77daf81eb441ad07574e21a26bc684fa61f",
+  "document_sha256": "a9447ff4f929fa0c8544fe19de34f18a35e3c63a985f0cee0456fd561a1f0dd7",
+  "test_patch_sha256": "e620044675065b3039979fa10779ecc4ced4194f84bf86ed066b57183b6cac6b",
+  "upstream_image": "aweaiteam/denovoswe:warpnet_salt-lint_pr236",
+  "base_image": "aweaiteam/denovoswe@sha256:45cbcd2d4c54ce8f4a9b08b767dd802f1b08029dc5391cbc4abdfc2e80946a50",
+  "parent_commit": "05dc6f2e1d3da6ffe7d6526bf88193cec6f09f51",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 42,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 76825,
+    "offset": 3640079211,
+    "sha256": "35495fc41276c5ae4677ce27afd05b5fea85cf2a3f1f0995e2cb3fabae310bfe"
+  },
+  "original_license_spdx": "MIT",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "语言与代码分析",
+    "语法解析与代码分析"
+  ],
+  "catalogue_functional_type": "developer_tools_languages"
+}

@@ -1,0 +1,101 @@
+{
+  "task_id": "smith-facebookresearch__fvcore.a491d5b9.lm_rewrite__xf1uoaqp",
+  "instance_id": "facebookresearch__fvcore.a491d5b9.lm_rewrite__xf1uoaqp",
+  "task_path": "smith/smith-facebookresearch__fvcore.a491d5b9.lm_rewrite__xf1uoaqp",
+  "benchmark": "SWE-smith",
+  "repository": "facebookresearch/fvcore",
+  "repository_family": "facebookresearch/fvcore",
+  "task_form": "existing_repository_repair",
+  "taxonomy": "科学计算与数据分析",
+  "language": "python",
+  "difficulty": "easy",
+  "difficulty_confidence": "medium",
+  "anchor_id": "life4__textdistance.c3aca916.func_pm_ctrl_shuffle__1vccrmac",
+  "old_anchor_id": "T68",
+  "anchor_basis": "同为既有仓库维护，均需核对数值或序列算法对空输入及退化情况的处理。候选目标为“让 smooth_l1_loss 支持空张量”，训练锚针对LCSSeq 的空序列递归。",
+  "source": {
+    "dataset": "SWE-bench/SWE-smith",
+    "revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+    "file": "data/train-00009-of-00011.parquet",
+    "file_sha256": "74dcce80661ef5bbb700709f05e1b23f5934fbd9fece160201c6aa0a86aa9d61",
+    "row_group": 5,
+    "row_in_group": 807,
+    "row_in_file": 5807,
+    "row_sha256": "93ecd44c79c9edb6c219bcb408bc2ff63fb7b563a6f19f05ed4e1097e800f26d",
+    "harness": "SWE-bench/SWE-smith@9b74ac08118a85c39c356802f7961893af73e07f",
+    "mirror": "https://github.com/swesmith/facebookresearch__fvcore.a491d5b9",
+    "branch": "facebookresearch__fvcore.a491d5b9.lm_rewrite__xf1uoaqp",
+    "start_commit": "5f7f825cb7241cd8feb18d591d227961067502a7",
+    "git_static_audit": {
+      "hidden_test_paths": [
+        "tests/test_smooth_l1_loss.py"
+      ],
+      "inspected_diff_sha256": "89c9eee6cd643d36f5588d1039bc5da8c23f46b9f1c18d69f2dea631e57d06ef",
+      "official_test_files_in_verifier": 24,
+      "production_paths": [
+        "fvcore/nn/smooth_l1_loss.py"
+      ],
+      "raw_patch_direction": "mutation",
+      "starting_tree": "992cb11cadaabc7f1c0f8f019a8ab51654de04c9",
+      "status": "verified_static_tree",
+      "upstream_clean_commit": "a06ad86ea1d5e3c7990eede36b8be396ce140ae3",
+      "verifier_commit": "d68c9aab80a476ac87e0fea1171fb0c194a5cefd"
+    }
+  },
+  "scoring": {
+    "policy": "official expected F2P/P2P node IDs; exact PASSED; separate Harbor sandbox",
+    "status": "static_only",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "FAIL_TO_PASS": 1,
+    "PASS_TO_PASS": 139
+  },
+  "difficulty_basis": "单接口异常边界，须满足 reduction 预期并维持张量返回",
+  "image": {
+    "reference": "jyangballin/swesmith.x86_64.facebookresearch_1776_fvcore.a491d5b9@sha256:2e35005df8560abd2d1c7797f3d9d6d0e98ef12a3b2e18a05d7d5720364f3902",
+    "platform": "linux/amd64",
+    "tag_digest": "sha256:2e35005df8560abd2d1c7797f3d9d6d0e98ef12a3b2e18a05d7d5720364f3902",
+    "manifest_digest": "sha256:2e35005df8560abd2d1c7797f3d9d6d0e98ef12a3b2e18a05d7d5720364f3902"
+  },
+  "goal": "让 smooth_l1_loss 支持空张量",
+  "domain_detail": "numerical and machine-learning utility functions",
+  "fingerprints": {
+    "raw_reference_patch_sha256": "5e0a148158cbb8c5805d567bf7f3628de05e26c273dc0957619b59e7a2fc658d",
+    "official_test_ids_sha256": "e51a05916be5ae1cf6e243de6e9c0138999f477f4ed2408729b48ac92760761b"
+  },
+  "execution_status": "not_run",
+  "files_sha256": {
+    "environment/Dockerfile": "53cb3d4652068a8c20a60a0ce0ed22db1f9e4cfc72141841c823ce42da80776d",
+    "environment/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "environment/collect.sh": "dec00f0fad7798dc87695ee2ded971c67b1561026136a61a64f0be67833c18b9",
+    "instruction.md": "37071f1e3eb6b64c49e3d75d95bc802b4c976af343792b58587ea24894bbe5df",
+    "preflight-case.json": "c67b342369fc27881c0e0c58809e478858d85d4b0f321589c4348bd629bca164",
+    "task.toml": "0e25c463ff3ccf02b40552e2f16530c05e9de9b3011d8f75dce3773235bd59c7",
+    "tests/Dockerfile": "05651e30f688effa4803cd2c23650d149de1a27e2604c8c4470842a4d58e091f",
+    "tests/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "tests/config.json": "79c3515718fdad4b0d98691bf07a7fc3b59b6896f51ab5e87219aaf8b7274f6c",
+    "tests/score.py": "af0dccb31fae9878d557e35c186e815a7f9b9d3919ce817a2c5af17e241ca227",
+    "tests/test.sh": "7b117157751464c6dbebe8998a34743ea80def2b956becc61d3190f1e6d3bb85"
+  },
+  "builder_scope_rating": {
+    "difficulty": "medium",
+    "basis": {
+      "authored_patch_files": 1,
+      "authored_patch_directories": 1,
+      "raw_patch_lines_changed": 35,
+      "official_fail_to_pass": 1,
+      "context": "Patch topology and expected behavior counts, not measured agent difficulty."
+    }
+  },
+  "category_ids": [
+    "SCI",
+    "SCI.expressions",
+    "SCI.expressions.array_computation"
+  ],
+  "category_labels": [
+    "科学计算、数据分析与处理",
+    "数值表达式与计算",
+    "数值运算、数组与微分"
+  ],
+  "catalogue_functional_type": "scientific_data_analysis"
+}

@@ -1,0 +1,25 @@
+{
+  "status": "static_only",
+  "instance_id": "gruns__furl.da386f68.func_basic__d8jvbpx9",
+  "model_calls": 0,
+  "expected_controls": {
+    "blank_reward": 0,
+    "reference_reward": 1
+  },
+  "runtime_controls": {
+    "blank": "not_run",
+    "reference": "not_run"
+  },
+  "image_manifest_resolved": true,
+  "image_pulled": false,
+  "source_start_commit": "0657df48e74643143a52c874e570a8da40be6a0c",
+  "hidden_test_restore_commit": "b224041d9fff3c7b82b3c425a1cc510a2273541e",
+  "git_static_tree_audited": true,
+  "score_mode": "separate Harbor verifier",
+  "build_guard": "imports must resolve to /testbed; other active Conda copies and base site-packages copies fail",
+  "known_unverified": [
+    "container build and editable import locality guard",
+    "blank and reference scoring",
+    "runtime test fixtures and environment compatibility"
+  ]
+}

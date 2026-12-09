@@ -1,0 +1,101 @@
+{
+  "task_id": "smith-pyparsing__pyparsing.533adf47.func_basic__a2bscwf4",
+  "instance_id": "pyparsing__pyparsing.533adf47.func_basic__a2bscwf4",
+  "task_path": "smith/smith-pyparsing__pyparsing.533adf47.func_basic__a2bscwf4",
+  "benchmark": "SWE-smith",
+  "repository": "pyparsing/pyparsing",
+  "repository_family": "pyparsing/pyparsing",
+  "task_form": "existing_repository_repair",
+  "taxonomy": "开发工具与编程语言",
+  "language": "python",
+  "difficulty": "easy",
+  "difficulty_confidence": "medium",
+  "anchor_id": "pytest-dev__iniconfig.16793ead.func_pm_op_swap__2aefcxl0",
+  "old_anchor_id": "T38",
+  "anchor_basis": "同为既有仓库维护，均需核对已有解析器把错误和上下文格式化成稳定反馈。候选目标为“使日期转换解析动作在失败时抛出 ParseException”，训练锚针对INI 解析错误文本。",
+  "source": {
+    "dataset": "SWE-bench/SWE-smith",
+    "revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+    "file": "data/train-00006-of-00011.parquet",
+    "file_sha256": "78dba1970cbd3c466466043e83ed1d0505b45e0e3f1cad0234d40cbbce6fedbd",
+    "row_group": 1,
+    "row_in_group": 326,
+    "row_in_file": 1326,
+    "row_sha256": "8dfaf3971538b36d048d1b571edc93c03230b52e9f159de3bded150d7d060dc8",
+    "harness": "SWE-bench/SWE-smith@9b74ac08118a85c39c356802f7961893af73e07f",
+    "mirror": "https://github.com/swesmith/pyparsing__pyparsing.533adf47",
+    "branch": "pyparsing__pyparsing.533adf47.func_basic__a2bscwf4",
+    "start_commit": "c5357cdf05e1b17b082eeb5d2295068a02060bad",
+    "git_static_audit": {
+      "hidden_test_paths": [
+        "tests/test_unit.py"
+      ],
+      "inspected_diff_sha256": "6dc570ec94f4f97ab8766ffab03919c3f9cea38559f01c12860f870fcc4644e2",
+      "official_test_files_in_verifier": 6,
+      "production_paths": [
+        "pyparsing/common.py"
+      ],
+      "raw_patch_direction": "mutation",
+      "starting_tree": "aeed18ba6fccf8204f589db0b7a560f0ea8cc6c2",
+      "status": "verified_static_tree",
+      "upstream_clean_commit": "71cb4727e499d0fdd092f571b5523ec534a7acde",
+      "verifier_commit": "b6921ec32a49a8a3669307291ec83b18a230288a"
+    }
+  },
+  "scoring": {
+    "policy": "official expected F2P/P2P node IDs; exact PASSED; separate Harbor sandbox",
+    "status": "static_only",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "FAIL_TO_PASS": 12,
+    "PASS_TO_PASS": 1779
+  },
+  "difficulty_basis": "单动作错误契约且已有有效／无效输入示例",
+  "image": {
+    "reference": "jyangballin/swesmith.x86_64.pyparsing_1776_pyparsing.533adf47@sha256:a95d3178aaa2f97a30ef40b29ac2c77a1f5203d7f23793c408e6fff2c91bb3e7",
+    "platform": "linux/amd64",
+    "tag_digest": "sha256:a95d3178aaa2f97a30ef40b29ac2c77a1f5203d7f23793c408e6fff2c91bb3e7",
+    "manifest_digest": "sha256:a95d3178aaa2f97a30ef40b29ac2c77a1f5203d7f23793c408e6fff2c91bb3e7"
+  },
+  "goal": "使日期转换解析动作在失败时抛出 ParseException",
+  "domain_detail": "grammar parsing and token handling",
+  "fingerprints": {
+    "raw_reference_patch_sha256": "4df1503dcb2bd0a2d6883a42c752e97c5acd8476d6500a7d93a6b9b29aacbf36",
+    "official_test_ids_sha256": "b780714787a25e7f9de3ba7d808a4fe07b9c00fc5d863e91d9b172344434b891"
+  },
+  "execution_status": "not_run",
+  "files_sha256": {
+    "environment/Dockerfile": "f29d38b8d9387835d35e33e2a4f83fa950c5c6515f1ea516969d7f4d8a567b92",
+    "environment/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "environment/collect.sh": "6eeffe77027334321ef125a3ca639d841d5a29710f88e0a027b5a652d52bd135",
+    "instruction.md": "445bd6118c0df25945d9b7bdd676af469d81d1a07a214a1d9a58bb83e9e02ba2",
+    "preflight-case.json": "50348fae260e7cf4505db5c299df1e19f926065cc258e0f820c4ee9b0e558f94",
+    "task.toml": "578f19adcdc4ae043131b236a42be59067ad411e6d2c427c3b673b40bc8f724c",
+    "tests/Dockerfile": "de7abbd394472b6495e8536fd8341392cf1a7477755b191bc0a36ae105fa320b",
+    "tests/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "tests/config.json": "75cbab58e6683134e67e96b85c961c998de8f69aae384a9aac97bb1c50c79d63",
+    "tests/score.py": "af0dccb31fae9878d557e35c186e815a7f9b9d3919ce817a2c5af17e241ca227",
+    "tests/test.sh": "7b117157751464c6dbebe8998a34743ea80def2b956becc61d3190f1e6d3bb85"
+  },
+  "builder_scope_rating": {
+    "difficulty": "medium",
+    "basis": {
+      "authored_patch_files": 1,
+      "authored_patch_directories": 1,
+      "raw_patch_lines_changed": 6,
+      "official_fail_to_pass": 12,
+      "context": "Patch topology and expected behavior counts, not measured agent difficulty."
+    }
+  },
+  "category_ids": [
+    "DEV",
+    "DEV.language",
+    "DEV.language.syntax_tools"
+  ],
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "语言与代码分析",
+    "语法解析与代码分析"
+  ],
+  "catalogue_functional_type": "developer_tools_languages"
+}

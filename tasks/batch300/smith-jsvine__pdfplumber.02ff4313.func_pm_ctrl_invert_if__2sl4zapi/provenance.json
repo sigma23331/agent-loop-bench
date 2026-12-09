@@ -1,0 +1,101 @@
+{
+  "task_id": "smith-jsvine__pdfplumber.02ff4313.func_pm_ctrl_invert_if__2sl4zapi",
+  "instance_id": "jsvine__pdfplumber.02ff4313.func_pm_ctrl_invert_if__2sl4zapi",
+  "task_path": "smith/smith-jsvine__pdfplumber.02ff4313.func_pm_ctrl_invert_if__2sl4zapi",
+  "benchmark": "SWE-smith",
+  "repository": "jsvine/pdfplumber",
+  "repository_family": "jsvine/pdfplumber",
+  "task_form": "existing_repository_repair",
+  "taxonomy": "文本、文档与编解码",
+  "language": "python",
+  "difficulty": "easy",
+  "difficulty_confidence": "medium",
+  "anchor_id": "facelessuser__soupsieve.a8080d97.func_pm_ctrl_invert_if__yzlxpvf7",
+  "old_anchor_id": "T03",
+  "anchor_basis": "同为既有仓库维护，均需核对现有模式分类或识别在边界输入下的分支语义。候选目标为“修复 PDF 结构树 find_all 对正则的匹配”，训练锚针对Soup Sieve 预发行版本匹配分支。",
+  "source": {
+    "dataset": "SWE-bench/SWE-smith",
+    "revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+    "file": "data/train-00006-of-00011.parquet",
+    "file_sha256": "78dba1970cbd3c466466043e83ed1d0505b45e0e3f1cad0234d40cbbce6fedbd",
+    "row_group": 5,
+    "row_in_group": 661,
+    "row_in_file": 5661,
+    "row_sha256": "22b93d2997854300d8aef506909e91b0a53ac7a3bf166bbc94b226ff5a43997a",
+    "harness": "SWE-bench/SWE-smith@9b74ac08118a85c39c356802f7961893af73e07f",
+    "mirror": "https://github.com/swesmith/jsvine__pdfplumber.02ff4313",
+    "branch": "jsvine__pdfplumber.02ff4313.func_pm_ctrl_invert_if__2sl4zapi",
+    "start_commit": "5772995a68e7b24cfadb6f5e26004acec0bdfc07",
+    "git_static_audit": {
+      "hidden_test_paths": [
+        "tests/test_structure.py"
+      ],
+      "inspected_diff_sha256": "43c94d6eb89afac2de67f77fc4775976d09d83f0192a6953c47e7f2b4e70d776",
+      "official_test_files_in_verifier": 16,
+      "production_paths": [
+        "pdfplumber/structure.py"
+      ],
+      "raw_patch_direction": "mutation",
+      "starting_tree": "bd4a44a94a87927b8d4797fe9e2f908afc36c67d",
+      "status": "verified_static_tree",
+      "upstream_clean_commit": "1b881ff1bd683e425dda6506ec027d2d1c066f21",
+      "verifier_commit": "b4a27be59598e7ba0604fb0149bc3ccaa737c413"
+    }
+  },
+  "scoring": {
+    "policy": "official expected F2P/P2P node IDs; exact PASSED; separate Harbor sandbox",
+    "status": "static_only",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "FAIL_TO_PASS": 1,
+    "PASS_TO_PASS": 168
+  },
+  "difficulty_basis": "触发点是结构树选择器，一个方法需同时兼容正则对象与普通匹配",
+  "image": {
+    "reference": "jyangballin/swesmith.x86_64.jsvine_1776_pdfplumber.02ff4313@sha256:eb85075e1f4d7681121842ec978b83c2859d2bed0aa0c1aaa794a857e1f95070",
+    "platform": "linux/amd64",
+    "tag_digest": "sha256:eb85075e1f4d7681121842ec978b83c2859d2bed0aa0c1aaa794a857e1f95070",
+    "manifest_digest": "sha256:eb85075e1f4d7681121842ec978b83c2859d2bed0aa0c1aaa794a857e1f95070"
+  },
+  "goal": "修复 PDF 结构树 find_all 对正则的匹配",
+  "domain_detail": "PDF content and table extraction",
+  "fingerprints": {
+    "raw_reference_patch_sha256": "915bfba64a6ff88219f572ffff3d097e703e25280db64c28b084a3fbff6b9110",
+    "official_test_ids_sha256": "2d6453bfa2cb5da64c12bd507b6ff945ce793cc746807f622942a7f0b2eb50af"
+  },
+  "execution_status": "not_run",
+  "files_sha256": {
+    "environment/Dockerfile": "8986131562ca5192a8d92351b294cdc1bc20656c0da518883308d7153c5d93f2",
+    "environment/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "environment/collect.sh": "c774e5dd4b9ce229f8aa5ae383de80c71b740d2c1b6c306be60df50b2692f2c6",
+    "instruction.md": "1d61c392bc4a06f4a9f81bad9c95cf571e2810dbaf2d755c9cebc969a1c5efca",
+    "preflight-case.json": "6476de2bda530c6e06e828db134bec4b7d16ed2dd2999e12535755fe0a69cb11",
+    "task.toml": "604f99e3488f11f6f0466387898bbc67792fde4a8af8a90eb6805a095e56cdbe",
+    "tests/Dockerfile": "c6669479b780f9d9824ef1028c6daf003445aa497dffa451371c11cbef348b84",
+    "tests/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "tests/config.json": "8d7d63f68c264c118e6e23cbf385e31fa58b060549a5328c58fbb9fbf8f8ddcf",
+    "tests/score.py": "af0dccb31fae9878d557e35c186e815a7f9b9d3919ce817a2c5af17e241ca227",
+    "tests/test.sh": "7b117157751464c6dbebe8998a34743ea80def2b956becc61d3190f1e6d3bb85"
+  },
+  "builder_scope_rating": {
+    "difficulty": "easy",
+    "basis": {
+      "authored_patch_files": 1,
+      "authored_patch_directories": 1,
+      "raw_patch_lines_changed": 5,
+      "official_fail_to_pass": 1,
+      "context": "Patch topology and expected behavior counts, not measured agent difficulty."
+    }
+  },
+  "category_ids": [
+    "TEXT",
+    "TEXT.parsing",
+    "TEXT.parsing.pdf_structure"
+  ],
+  "category_labels": [
+    "文本、文档与编解码",
+    "文本解析与匹配",
+    "PDF 元数据与文档结构"
+  ],
+  "catalogue_functional_type": "text_document_codec"
+}

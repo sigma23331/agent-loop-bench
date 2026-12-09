@@ -1,0 +1,101 @@
+{
+  "task_id": "smith-gruns__furl.da386f68.func_basic__d8jvbpx9",
+  "instance_id": "gruns__furl.da386f68.func_basic__d8jvbpx9",
+  "task_path": "smith/smith-gruns__furl.da386f68.func_basic__d8jvbpx9",
+  "benchmark": "SWE-smith",
+  "repository": "gruns/furl",
+  "repository_family": "gruns/furl",
+  "task_form": "existing_repository_repair",
+  "taxonomy": "应用规则与网络接口",
+  "language": "python",
+  "difficulty": "easy",
+  "difficulty_confidence": "medium",
+  "anchor_id": "prettytable__prettytable.ca90b055.func_pm_ctrl_invert_if__43pobfxy",
+  "old_anchor_id": "T05",
+  "anchor_basis": "同为既有仓库维护，均需核对从内部数据映射整理名称、字段与公开返回值。候选目标为“修复 omdict1D.set 将键和值交换的问题”，训练锚针对表格的筛选 JSON 字段输出。",
+  "source": {
+    "dataset": "SWE-bench/SWE-smith",
+    "revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+    "file": "data/train-00005-of-00011.parquet",
+    "file_sha256": "e9e3025562ae112f6fb80d53c83971e8d418b271641481ca8715881c9cb274f1",
+    "row_group": 1,
+    "row_in_group": 763,
+    "row_in_file": 1763,
+    "row_sha256": "9a1957085b34a4a648b5c6c089dbfeba1d9c26c84ac740b66ae14aa61f3f774c",
+    "harness": "SWE-bench/SWE-smith@9b74ac08118a85c39c356802f7961893af73e07f",
+    "mirror": "https://github.com/swesmith/gruns__furl.da386f68",
+    "branch": "gruns__furl.da386f68.func_basic__d8jvbpx9",
+    "start_commit": "0657df48e74643143a52c874e570a8da40be6a0c",
+    "git_static_audit": {
+      "hidden_test_paths": [
+        "tests/test_omdict1D.py"
+      ],
+      "inspected_diff_sha256": "9cac2c03fedb4bc515d7d8ec58993090b64ccf67c986d3d9e222faf96194f970",
+      "official_test_files_in_verifier": 2,
+      "production_paths": [
+        "furl/omdict1D.py"
+      ],
+      "raw_patch_direction": "mutation",
+      "starting_tree": "b374d6875fcc79393e86f8ac30ce53e11013917c",
+      "status": "verified_static_tree",
+      "upstream_clean_commit": "41e0466680535b84480ce64608332a71de025bbe",
+      "verifier_commit": "b224041d9fff3c7b82b3c425a1cc510a2273541e"
+    }
+  },
+  "scoring": {
+    "policy": "official expected F2P/P2P node IDs; exact PASSED; separate Harbor sandbox",
+    "status": "static_only",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "FAIL_TO_PASS": 1,
+    "PASS_TO_PASS": 76
+  },
+  "difficulty_basis": "入参顺序及设置操作有直接用例，区别于链式返回",
+  "image": {
+    "reference": "jyangballin/swesmith.x86_64.gruns_1776_furl.da386f68@sha256:41d6849858d328f3d14ec84863254b4ed442d6af13469ecda1890a68f6d46ce9",
+    "platform": "linux/amd64",
+    "tag_digest": "sha256:41d6849858d328f3d14ec84863254b4ed442d6af13469ecda1890a68f6d46ce9",
+    "manifest_digest": "sha256:41d6849858d328f3d14ec84863254b4ed442d6af13469ecda1890a68f6d46ce9"
+  },
+  "goal": "修复 omdict1D.set 将键和值交换的问题",
+  "domain_detail": "URL component and query manipulation",
+  "fingerprints": {
+    "raw_reference_patch_sha256": "77531468fbb88fc3462651a2dcca5739a652789fa1524f7cd801485457ab2013",
+    "official_test_ids_sha256": "59bcb6eac358ec011b8dbc582cdfe2357a6bf1df00a43c9c9adc236cd6ed71c1"
+  },
+  "execution_status": "not_run",
+  "files_sha256": {
+    "environment/Dockerfile": "6e4e6de06fcc8a8871d7216433c0567a0377c49a52ff907db68692fcc4fbec33",
+    "environment/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "environment/collect.sh": "e2f78ae0f3a54c0e98f0be981605a30b840ec6005b0ff5f58371de6074c7ab71",
+    "instruction.md": "eb08e9132e98f2689559ee97000fc4534f401a3722003b7d6033a7f4f5c53277",
+    "preflight-case.json": "57c788c0911d2f0b8c029049115d7b0c43d383f6bf2a4afea6bf34065343002f",
+    "task.toml": "11c49d5897dbf5c0f42dc4b98c8b7199f29eb981ba36d4c65b147f5937e8a757",
+    "tests/Dockerfile": "e7244ee034c834de3e44a6548b1996209733061ab707cb2d35b50166934ddca5",
+    "tests/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "tests/config.json": "56b3b23089f76af6a529c7b4fbc868f84dda6a08410f18d82a10893659cd034d",
+    "tests/score.py": "af0dccb31fae9878d557e35c186e815a7f9b9d3919ce817a2c5af17e241ca227",
+    "tests/test.sh": "7b117157751464c6dbebe8998a34743ea80def2b956becc61d3190f1e6d3bb85"
+  },
+  "builder_scope_rating": {
+    "difficulty": "easy",
+    "basis": {
+      "authored_patch_files": 1,
+      "authored_patch_directories": 1,
+      "raw_patch_lines_changed": 2,
+      "official_fail_to_pass": 1,
+      "context": "Patch topology and expected behavior counts, not measured agent difficulty."
+    }
+  },
+  "category_ids": [
+    "UTIL",
+    "UTIL.structures",
+    "UTIL.structures.mapping"
+  ],
+  "category_labels": [
+    "通用工具、配置与数据结构",
+    "数据结构与函数工具",
+    "映射数据结构"
+  ],
+  "catalogue_functional_type": "data_structures_validation_config"
+}

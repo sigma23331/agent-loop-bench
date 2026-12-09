@@ -1,0 +1,25 @@
+{
+  "status": "static_only",
+  "instance_id": "jsvine__pdfplumber.02ff4313.func_pm_ctrl_shuffle__ndkceq3f",
+  "model_calls": 0,
+  "expected_controls": {
+    "blank_reward": 0,
+    "reference_reward": 1
+  },
+  "runtime_controls": {
+    "blank": "not_run",
+    "reference": "not_run"
+  },
+  "image_manifest_resolved": true,
+  "image_pulled": false,
+  "source_start_commit": "195a2bd8e12a8a85960c3ef013bb3303ad13c1cf",
+  "hidden_test_restore_commit": "52997b24595bf52f0d567dfa6c4ea801ad274468",
+  "git_static_tree_audited": true,
+  "score_mode": "separate Harbor verifier",
+  "build_guard": "imports must resolve to /testbed; other active Conda copies and base site-packages copies fail",
+  "known_unverified": [
+    "container build and editable import locality guard",
+    "blank and reference scoring",
+    "runtime test fixtures and environment compatibility"
+  ]
+}

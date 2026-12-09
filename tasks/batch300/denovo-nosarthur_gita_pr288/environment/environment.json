@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/gita",
+  "parent_commit": "34e6b8b8bf8cb903c13241684d79c47da9ba5864",
+  "distributions": [
+    "gita"
+  ],
+  "imports": [
+    "gita"
+  ]
+}

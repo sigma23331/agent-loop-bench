@@ -1,0 +1,101 @@
+{
+  "task_id": "smith-gruns__furl.da386f68.func_basic__affh6me1",
+  "instance_id": "gruns__furl.da386f68.func_basic__affh6me1",
+  "task_path": "smith/smith-gruns__furl.da386f68.func_basic__affh6me1",
+  "benchmark": "SWE-smith",
+  "repository": "gruns/furl",
+  "repository_family": "gruns/furl",
+  "task_form": "existing_repository_repair",
+  "taxonomy": "应用规则与网络接口",
+  "language": "python",
+  "difficulty": "medium",
+  "difficulty_confidence": "medium",
+  "anchor_id": "tobymao__sqlglot.036601ba.func_pm_ctrl_shuffle__uv0y7xl7",
+  "old_anchor_id": "T05",
+  "anchor_basis": "同为既有仓库维护，均需核对保持现有组合语法、解析顺序和输出结构。候选目标为“修复 URL 片段在存在等号时区分查询和路径”，训练锚针对PRQL 方言解析顺序。",
+  "source": {
+    "dataset": "SWE-bench/SWE-smith",
+    "revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+    "file": "data/train-00005-of-00011.parquet",
+    "file_sha256": "e9e3025562ae112f6fb80d53c83971e8d418b271641481ca8715881c9cb274f1",
+    "row_group": 1,
+    "row_in_group": 755,
+    "row_in_file": 1755,
+    "row_sha256": "c96aec96727f41faad2f5f365ada575d5d85b56c9c19f986437aaef008af9268",
+    "harness": "SWE-bench/SWE-smith@9b74ac08118a85c39c356802f7961893af73e07f",
+    "mirror": "https://github.com/swesmith/gruns__furl.da386f68",
+    "branch": "gruns__furl.da386f68.func_basic__affh6me1",
+    "start_commit": "59ba6286e6431e0bd226b654562612679262a2f8",
+    "git_static_audit": {
+      "hidden_test_paths": [
+        "tests/test_furl.py"
+      ],
+      "inspected_diff_sha256": "6a960349bbb6b382e2e5c97c42e1db2941e8ec9e1d2a608d37f744bd90e33748",
+      "official_test_files_in_verifier": 2,
+      "production_paths": [
+        "furl/furl.py"
+      ],
+      "raw_patch_direction": "mutation",
+      "starting_tree": "30d2690a5c59fca53720ecc5269edad7a3f6a71b",
+      "status": "verified_static_tree",
+      "upstream_clean_commit": "41e0466680535b84480ce64608332a71de025bbe",
+      "verifier_commit": "776aa42ebd0bad63507176b7ad787ddbf469e634"
+    }
+  },
+  "scoring": {
+    "policy": "official expected F2P/P2P node IDs; exact PASSED; separate Harbor sandbox",
+    "status": "static_only",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "FAIL_TO_PASS": 11,
+    "PASS_TO_PASS": 66
+  },
+  "difficulty_basis": "明确给两类输入，解析结果需继续兼容移除、连接和编码",
+  "image": {
+    "reference": "jyangballin/swesmith.x86_64.gruns_1776_furl.da386f68@sha256:41d6849858d328f3d14ec84863254b4ed442d6af13469ecda1890a68f6d46ce9",
+    "platform": "linux/amd64",
+    "tag_digest": "sha256:41d6849858d328f3d14ec84863254b4ed442d6af13469ecda1890a68f6d46ce9",
+    "manifest_digest": "sha256:41d6849858d328f3d14ec84863254b4ed442d6af13469ecda1890a68f6d46ce9"
+  },
+  "goal": "修复 URL 片段在存在等号时区分查询和路径",
+  "domain_detail": "URL component and query manipulation",
+  "fingerprints": {
+    "raw_reference_patch_sha256": "4f36c0fd729e272591ab0df2cb7eb0d7f2b09fdd65ea228c39dc879fa3ac5e49",
+    "official_test_ids_sha256": "bbab0e8709aee54c676b39eae3ca2d5f8e4948338f2fcc653fa2adae9d44fa6f"
+  },
+  "execution_status": "not_run",
+  "files_sha256": {
+    "environment/Dockerfile": "5f4ee03b8123182c57afe10934f84229f7a6593263e13e51fac3654026a8c39e",
+    "environment/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "environment/collect.sh": "e2f78ae0f3a54c0e98f0be981605a30b840ec6005b0ff5f58371de6074c7ab71",
+    "instruction.md": "fc422d227855405f58bbcf642b457a909b38a6334e5f8c0dbf5ddc993e52da5a",
+    "preflight-case.json": "2ab72c00a6a2d3f1f48546a34ca0ba03a8433cb6ebe45f0451eed3aa29258fcc",
+    "task.toml": "938ed4a5230065589a2be03ebb402d2bcc8fa79e28b30e598f30eb5d97466eb0",
+    "tests/Dockerfile": "6f8ea2d566962f922fa08de827a3e5cd106bd01009cf6563c574d83b6f4e9ec7",
+    "tests/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "tests/config.json": "4ac652054f88a0a87f2618d90845f87f40128057b1bb32deb466d8f77a5f98ff",
+    "tests/score.py": "af0dccb31fae9878d557e35c186e815a7f9b9d3919ce817a2c5af17e241ca227",
+    "tests/test.sh": "7b117157751464c6dbebe8998a34743ea80def2b956becc61d3190f1e6d3bb85"
+  },
+  "builder_scope_rating": {
+    "difficulty": "medium",
+    "basis": {
+      "authored_patch_files": 1,
+      "authored_patch_directories": 1,
+      "raw_patch_lines_changed": 14,
+      "official_fail_to_pass": 11,
+      "context": "Patch topology and expected behavior counts, not measured agent difficulty."
+    }
+  },
+  "category_ids": [
+    "NET",
+    "NET.http",
+    "NET.http.url"
+  ],
+  "category_labels": [
+    "网络协议、Web框架与接口",
+    "HTTP与URL",
+    "URL处理"
+  ],
+  "catalogue_functional_type": "application_network"
+}

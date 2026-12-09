@@ -1,0 +1,101 @@
+{
+  "task_id": "smith-facebookresearch__fvcore.a491d5b9.func_pm_class_rm_base__zq9xtdri",
+  "instance_id": "facebookresearch__fvcore.a491d5b9.func_pm_class_rm_base__zq9xtdri",
+  "task_path": "smith/smith-facebookresearch__fvcore.a491d5b9.func_pm_class_rm_base__zq9xtdri",
+  "benchmark": "SWE-smith",
+  "repository": "facebookresearch/fvcore",
+  "repository_family": "facebookresearch/fvcore",
+  "task_form": "existing_repository_repair",
+  "taxonomy": "科学计算与数据分析",
+  "language": "python",
+  "difficulty": "medium",
+  "difficulty_confidence": "medium",
+  "anchor_id": "facebookresearch__hydra.0f03eb60.func_pm_remove_cond__u5bb7kvg",
+  "old_anchor_id": "T68",
+  "anchor_basis": "同为既有仓库维护，均需核对配置选项解析后应作用于既有执行路径。候选目标为“恢复 CfgNode 与基类的配置合并和属性契约”，训练锚针对Hydra 字符串或列表日志配置。",
+  "source": {
+    "dataset": "SWE-bench/SWE-smith",
+    "revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+    "file": "data/train-00009-of-00011.parquet",
+    "file_sha256": "74dcce80661ef5bbb700709f05e1b23f5934fbd9fece160201c6aa0a86aa9d61",
+    "row_group": 5,
+    "row_in_group": 668,
+    "row_in_file": 5668,
+    "row_sha256": "4c571e3d7476cb5bb6a56f76489cbd02e51d9b4f164dc1ed7211fd8555d969cc",
+    "harness": "SWE-bench/SWE-smith@9b74ac08118a85c39c356802f7961893af73e07f",
+    "mirror": "https://github.com/swesmith/facebookresearch__fvcore.a491d5b9",
+    "branch": "facebookresearch__fvcore.a491d5b9.func_pm_class_rm_base__zq9xtdri",
+    "start_commit": "f0d545aad244a9d10dd888ed771f444df51f97b5",
+    "git_static_audit": {
+      "hidden_test_paths": [
+        "tests/test_common.py"
+      ],
+      "inspected_diff_sha256": "6b60243e94a42e89ef7013a95d201e1487e5a60b1028b403541d2475a3cb6823",
+      "official_test_files_in_verifier": 24,
+      "production_paths": [
+        "fvcore/common/config.py"
+      ],
+      "raw_patch_direction": "mutation",
+      "starting_tree": "4087214dbceeb6c34fdefd9f84153ba1ee8a5f77",
+      "status": "verified_static_tree",
+      "upstream_clean_commit": "a06ad86ea1d5e3c7990eede36b8be396ce140ae3",
+      "verifier_commit": "55691ab6896f2679fa026abd28a1e000e748cfb2"
+    }
+  },
+  "scoring": {
+    "policy": "official expected F2P/P2P node IDs; exact PASSED; separate Harbor sandbox",
+    "status": "static_only",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "FAIL_TO_PASS": 3,
+    "PASS_TO_PASS": 137
+  },
+  "difficulty_basis": "继承关系虽被点名，文件、列表配置及属性写入需同测",
+  "image": {
+    "reference": "jyangballin/swesmith.x86_64.facebookresearch_1776_fvcore.a491d5b9@sha256:2e35005df8560abd2d1c7797f3d9d6d0e98ef12a3b2e18a05d7d5720364f3902",
+    "platform": "linux/amd64",
+    "tag_digest": "sha256:2e35005df8560abd2d1c7797f3d9d6d0e98ef12a3b2e18a05d7d5720364f3902",
+    "manifest_digest": "sha256:2e35005df8560abd2d1c7797f3d9d6d0e98ef12a3b2e18a05d7d5720364f3902"
+  },
+  "goal": "恢复 CfgNode 与基类的配置合并和属性契约",
+  "domain_detail": "numerical and machine-learning utility functions",
+  "fingerprints": {
+    "raw_reference_patch_sha256": "0b53b59ed06ba4f0527f3477bb288767bc9edc652f45c57e00ce58d337f1c765",
+    "official_test_ids_sha256": "75dd73f283a3e07b0fa64323cd2180e8dda8cd272036b907d2454f3ba45e33a4"
+  },
+  "execution_status": "not_run",
+  "files_sha256": {
+    "environment/Dockerfile": "fd1c1d0d360eb95866b5e4296676cc155c97174ade4fa3c09e90daab4bdbd7d6",
+    "environment/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "environment/collect.sh": "dec00f0fad7798dc87695ee2ded971c67b1561026136a61a64f0be67833c18b9",
+    "instruction.md": "89fc303c34c3454b1101294e930dda947b28f3ae96909d7d87af912264544a4a",
+    "preflight-case.json": "135f0d91122f0be2a3fe916e3724a1dd46e6824cfb044473b60efd663be6914b",
+    "task.toml": "1806a0368d4cb9c4dfcd70315ecca99ff164301c3be90eb767b2f014426f23af",
+    "tests/Dockerfile": "dfb760974517231c212ae2931ac1ade3fb7c3f7ded7d7267c7f3d0de534ea129",
+    "tests/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "tests/config.json": "29d3160e4932133ceba53d654f36a4a0bf0554c20efc8f69b3128e78e2af4a6b",
+    "tests/score.py": "af0dccb31fae9878d557e35c186e815a7f9b9d3919ce817a2c5af17e241ca227",
+    "tests/test.sh": "7b117157751464c6dbebe8998a34743ea80def2b956becc61d3190f1e6d3bb85"
+  },
+  "builder_scope_rating": {
+    "difficulty": "easy",
+    "basis": {
+      "authored_patch_files": 1,
+      "authored_patch_directories": 1,
+      "raw_patch_lines_changed": 4,
+      "official_fail_to_pass": 3,
+      "context": "Patch topology and expected behavior counts, not measured agent difficulty."
+    }
+  },
+  "category_ids": [
+    "UTIL",
+    "UTIL.config",
+    "UTIL.config.configuration_values"
+  ],
+  "category_labels": [
+    "通用工具、配置与数据结构",
+    "配置管理",
+    "配置读取与转换"
+  ],
+  "catalogue_functional_type": "data_structures_validation_config"
+}

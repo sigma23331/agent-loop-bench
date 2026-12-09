@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/hepunits",
+  "parent_commit": "a85c770e7bab07db7813d0b1ab296ac359f4bad5",
+  "distributions": [
+    "hepunits"
+  ],
+  "imports": [
+    "hepunits"
+  ]
+}

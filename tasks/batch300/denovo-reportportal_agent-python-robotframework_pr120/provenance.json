@@ -1,0 +1,50 @@
+{
+  "difficulty": "medium",
+  "anchor_id": "carsongee_pytest-pylint_pr193",
+  "goal": "实现 Robot Framework 测试结果到 ReportPortal 的监听器",
+  "difficulty_basis": "事件顺序、测试树与日志汇报要在监听生命周期保持一致",
+  "anchor_basis": "锚也连接测试框架与外部结果，本题处理 Robot Framework 事件",
+  "category_ids": [
+    "DEV",
+    "DEV.testing",
+    "DEV.testing.reporting"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-reportportal_agent-python-robotframework_pr120",
+  "instance_id": "reportportal_agent-python-robotframework_pr120",
+  "task_path": "denovo/denovo-reportportal_agent-python-robotframework_pr120",
+  "benchmark": "DeNovoSWE",
+  "repository": "reportportal/agent-python-robotframework",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 107,
+  "source_byte_offset": 27510842,
+  "source_byte_length": 104799,
+  "source_row_sha256": "8cf9bf77cb04e8e28565fd57756df81e0335cb974e4bede2708a647a4d770def",
+  "document_sha256": "85bf394104bbc5f554de59976061208999b0635bfbb5fa4e4f59ba07dd028463",
+  "test_patch_sha256": "8ce751cd8b6eec28360749426a0c144d1d960ba1f0c97cd1dcd7d9df23928b15",
+  "upstream_image": "aweaiteam/denovoswe:reportportal_agent-python-robotframework_pr120",
+  "base_image": "aweaiteam/denovoswe@sha256:6b1527002a4f37efc5191f449569edbe3c473e64e3c3df3ee709e3900378d7af",
+  "parent_commit": "fef43e009b8dc77e4678a5a5e6a1fa9f019159a7",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 24,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 86618,
+    "offset": 1893420337,
+    "sha256": "18a072423db6495257af67a0d10a73987bfcf5a36d31d34c1827effe6769a65b"
+  },
+  "original_license_spdx": "Apache-2.0",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "测试工具",
+    "测试报告与集成"
+  ],
+  "catalogue_functional_type": "developer_tools_languages"
+}

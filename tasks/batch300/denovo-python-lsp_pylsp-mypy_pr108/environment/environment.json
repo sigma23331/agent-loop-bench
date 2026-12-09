@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/pylsp-mypy",
+  "parent_commit": "7cde61387c7d8316b1608d6bd381bf5a3fa7bee3",
+  "distributions": [
+    "pylsp-mypy"
+  ],
+  "imports": [
+    "pylsp_mypy"
+  ]
+}

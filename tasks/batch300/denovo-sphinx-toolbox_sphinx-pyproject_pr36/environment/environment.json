@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/sphinx-pyproject",
+  "parent_commit": "3a42ca4f1c13b2ea44f969b53dfb7a70c1ab3cd8",
+  "distributions": [
+    "sphinx-pyproject"
+  ],
+  "imports": [
+    "sphinx_pyproject"
+  ]
+}

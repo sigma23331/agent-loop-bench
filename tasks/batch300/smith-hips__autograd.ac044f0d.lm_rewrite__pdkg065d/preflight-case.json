@@ -1,0 +1,25 @@
+{
+  "status": "static_only",
+  "instance_id": "HIPS__autograd.ac044f0d.lm_rewrite__pdkg065d",
+  "model_calls": 0,
+  "expected_controls": {
+    "blank_reward": 0,
+    "reference_reward": 1
+  },
+  "runtime_controls": {
+    "blank": "not_run",
+    "reference": "not_run"
+  },
+  "image_manifest_resolved": true,
+  "image_pulled": false,
+  "source_start_commit": "77dfed844a23b68afcf1eb7d1ceeed03714906e9",
+  "hidden_test_restore_commit": "5cbf75ae217f99cdb0e301bb8c4379db0b14f31f",
+  "git_static_tree_audited": true,
+  "score_mode": "separate Harbor verifier",
+  "build_guard": "imports must resolve to /testbed; other active Conda copies and base site-packages copies fail",
+  "known_unverified": [
+    "container build and editable import locality guard",
+    "blank and reference scoring",
+    "runtime test fixtures and environment compatibility"
+  ]
+}

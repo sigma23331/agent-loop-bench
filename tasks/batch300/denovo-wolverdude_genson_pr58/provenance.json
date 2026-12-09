@@ -1,0 +1,50 @@
+{
+  "difficulty": "medium",
+  "anchor_id": "aviramha_ormsgpack_pr456",
+  "goal": "实现根据 JSON 样本生成模式的工具",
+  "difficulty_basis": "统计多份输入的字段规则、合并类型及嵌套结构",
+  "anchor_basis": "锚编码结构化数据，本题从观测样本推导结构约束",
+  "category_ids": [
+    "UTIL",
+    "UTIL.validation",
+    "UTIL.validation.schema"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-wolverdude_genson_pr58",
+  "instance_id": "wolverdude_genson_pr58",
+  "task_path": "denovo/denovo-wolverdude_genson_pr58",
+  "benchmark": "DeNovoSWE",
+  "repository": "wolverdude/genson",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 164,
+  "source_byte_offset": 44376666,
+  "source_byte_length": 138123,
+  "source_row_sha256": "ab4e98353e9a7871bec90f5d8cecced441c287966dd9fb762fac960aed617b6a",
+  "document_sha256": "5882b4ae91068c9c8debcbff9dcb2a1e3020f0916279872bfffca395f1b7cce8",
+  "test_patch_sha256": "66fb5b7a6169ca3132c892c99ded2c7145273fdb944ac56f1985a5740e4b6d6f",
+  "upstream_image": "aweaiteam/denovoswe:wolverdude_genson_pr58",
+  "base_image": "aweaiteam/denovoswe@sha256:be280bead108347a951089fc1eac5b6cc133bed635c67aa5576f9765d483044f",
+  "parent_commit": "ebe8180f6d9477d4de4ee770551404e8de31c49a",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 98,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 274006,
+    "offset": 3030735349,
+    "sha256": "5afb38c9ef068462e62be51f42e394dabc517863da292d8677312220a1d7ea22"
+  },
+  "original_license_spdx": "MIT",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "通用工具、配置与数据结构",
+    "数据与类型校验",
+    "结构校验"
+  ],
+  "catalogue_functional_type": "data_structures_validation_config"
+}

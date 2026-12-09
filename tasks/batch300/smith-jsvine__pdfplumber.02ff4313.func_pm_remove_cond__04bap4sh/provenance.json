@@ -1,0 +1,101 @@
+{
+  "task_id": "smith-jsvine__pdfplumber.02ff4313.func_pm_remove_cond__04bap4sh",
+  "instance_id": "jsvine__pdfplumber.02ff4313.func_pm_remove_cond__04bap4sh",
+  "task_path": "smith/smith-jsvine__pdfplumber.02ff4313.func_pm_remove_cond__04bap4sh",
+  "benchmark": "SWE-smith",
+  "repository": "jsvine/pdfplumber",
+  "repository_family": "jsvine/pdfplumber",
+  "task_form": "existing_repository_repair",
+  "taxonomy": "文本、文档与编解码",
+  "language": "python",
+  "difficulty": "easy",
+  "difficulty_confidence": "medium",
+  "anchor_id": "benoitc__gunicorn.bacbf8aa.func_pm_ctrl_shuffle__8k08gmp5",
+  "old_anchor_id": "T03",
+  "anchor_basis": "同为既有仓库维护，均需核对既有入口对显式参数执行输入校验。候选目标为“恢复 filter_edges 对方向参数的校验”，训练锚针对Gunicorn 正整数配置校验。",
+  "source": {
+    "dataset": "SWE-bench/SWE-smith",
+    "revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+    "file": "data/train-00006-of-00011.parquet",
+    "file_sha256": "78dba1970cbd3c466466043e83ed1d0505b45e0e3f1cad0234d40cbbce6fedbd",
+    "row_group": 5,
+    "row_in_group": 797,
+    "row_in_file": 5797,
+    "row_sha256": "1a3cd946bda10d718351a9f095322478dd34426eba70a5da2f25520c2ba869e5",
+    "harness": "SWE-bench/SWE-smith@9b74ac08118a85c39c356802f7961893af73e07f",
+    "mirror": "https://github.com/swesmith/jsvine__pdfplumber.02ff4313",
+    "branch": "jsvine__pdfplumber.02ff4313.func_pm_remove_cond__04bap4sh",
+    "start_commit": "ac1409a33e72ce64ae528f5e98cd01d4716786ee",
+    "git_static_audit": {
+      "hidden_test_paths": [
+        "tests/test_utils.py"
+      ],
+      "inspected_diff_sha256": "2471c64f3ff466db32a325735841d5d0664c1c8d2dc665caf595c64a2d25268d",
+      "official_test_files_in_verifier": 16,
+      "production_paths": [
+        "pdfplumber/utils/geometry.py"
+      ],
+      "raw_patch_direction": "mutation",
+      "starting_tree": "e01a1462ee8a7147e1e415d9161d959384294a50",
+      "status": "verified_static_tree",
+      "upstream_clean_commit": "1b881ff1bd683e425dda6506ec027d2d1c066f21",
+      "verifier_commit": "386340c4d89f0b88ece2bf70a9bd69988863732a"
+    }
+  },
+  "scoring": {
+    "policy": "official expected F2P/P2P node IDs; exact PASSED; separate Harbor sandbox",
+    "status": "static_only",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "FAIL_TO_PASS": 1,
+    "PASS_TO_PASS": 168
+  },
+  "difficulty_basis": "题面明确边处理 API 与无效参数行为",
+  "image": {
+    "reference": "jyangballin/swesmith.x86_64.jsvine_1776_pdfplumber.02ff4313@sha256:eb85075e1f4d7681121842ec978b83c2859d2bed0aa0c1aaa794a857e1f95070",
+    "platform": "linux/amd64",
+    "tag_digest": "sha256:eb85075e1f4d7681121842ec978b83c2859d2bed0aa0c1aaa794a857e1f95070",
+    "manifest_digest": "sha256:eb85075e1f4d7681121842ec978b83c2859d2bed0aa0c1aaa794a857e1f95070"
+  },
+  "goal": "恢复 filter_edges 对方向参数的校验",
+  "domain_detail": "PDF content and table extraction",
+  "fingerprints": {
+    "raw_reference_patch_sha256": "7c7f1e6e48c760813ba57b3995fdcd7804b80572c46702504ad87d857416b11f",
+    "official_test_ids_sha256": "033a6ed9fa15513a0858e1ed09289e24263771a3e53b567f9e74ef994320e91e"
+  },
+  "execution_status": "not_run",
+  "files_sha256": {
+    "environment/Dockerfile": "c4a4f5eb9947f150c0b3bb6b962bf3b4525e3761d9fb89299406d2b949ff4305",
+    "environment/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "environment/collect.sh": "c774e5dd4b9ce229f8aa5ae383de80c71b740d2c1b6c306be60df50b2692f2c6",
+    "instruction.md": "2b77569787b6a4226ac10e54359377d6a6843cb59c3a4779c5b025f605f4b88a",
+    "preflight-case.json": "899413808ae0299e9883e1ef9ab6672799ee74a8942d11d8d583c1778dc05aec",
+    "task.toml": "a232644acc96ab3f571352dc8dfb7e4accab51360fdf7a928709ff2f6976521a",
+    "tests/Dockerfile": "3e982290444d648e43ff38962322791a14f9eb1e3692645d3855c964c4ecfd2e",
+    "tests/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "tests/config.json": "83279027d965bc951b649dcb840b04da3ee8636e818a478b2d5678d7d2686775",
+    "tests/score.py": "af0dccb31fae9878d557e35c186e815a7f9b9d3919ce817a2c5af17e241ca227",
+    "tests/test.sh": "7b117157751464c6dbebe8998a34743ea80def2b956becc61d3190f1e6d3bb85"
+  },
+  "builder_scope_rating": {
+    "difficulty": "easy",
+    "basis": {
+      "authored_patch_files": 1,
+      "authored_patch_directories": 1,
+      "raw_patch_lines_changed": 4,
+      "official_fail_to_pass": 1,
+      "context": "Patch topology and expected behavior counts, not measured agent difficulty."
+    }
+  },
+  "category_ids": [
+    "TEXT",
+    "TEXT.extraction",
+    "TEXT.extraction.pdf_content"
+  ],
+  "category_labels": [
+    "文本、文档与编解码",
+    "内容提取",
+    "PDF 文字、图形与表格提取"
+  ],
+  "catalogue_functional_type": "text_document_codec"
+}

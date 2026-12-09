@@ -1,0 +1,36 @@
+FROM --platform=linux/amd64 jyangballin/swesmith.x86_64.scrapy_1776_scrapy.35212ec5@sha256:22ba568522f80d23e883519c4da06f476a1c6ce15d392fa1d67f874a8e012b60 AS starter
+USER root
+SHELL ["/bin/bash", "-c"]
+RUN set -euo pipefail; \
+    git init /smith-source; \
+    git -C /smith-source fetch --depth=2 --no-tags https://github.com/swesmith/scrapy__scrapy.35212ec5.git b9fe2a4f1720e4852e7bd178e50f947f9d62e662; \
+    test "$(git -C /smith-source rev-parse FETCH_HEAD)" = "b9fe2a4f1720e4852e7bd178e50f947f9d62e662"; \
+    mkdir /smith-export
+RUN test "$(git -C /smith-source rev-parse FETCH_HEAD^)" = "a10118d03ff350f3d2b16c2d7635dc307edb7eb8"
+RUN set -euo pipefail; git -C /smith-source archive FETCH_HEAD | tar -x -C /smith-export
+
+FROM --platform=linux/amd64 jyangballin/swesmith.x86_64.scrapy_1776_scrapy.35212ec5@sha256:22ba568522f80d23e883519c4da06f476a1c6ce15d392fa1d67f874a8e012b60
+USER root
+SHELL ["/bin/bash", "-c"]
+RUN set -euo pipefail; \
+    rm -rf /testbed /root/.cache/pip /root/.cache/uv /opt/miniconda3/pkgs; \
+    groupadd -g 18370 smith; \
+    useradd -m -u 18370 -g 18370 -s /bin/bash smith; \
+    install -d -m 755 /opt/smith; \
+    command -v runuser; \
+    test -x /opt/miniconda3/envs/testbed/bin/python
+WORKDIR /testbed
+ENV PATH="/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/bin:$PATH"
+COPY --from=starter --chown=18370:18370 /smith-export/ /testbed/
+COPY --chmod=755 collect.sh /opt/smith/collect.sh
+RUN set -euo pipefail; \
+    test -z "$(find /testbed -name .git -print -quit)"; \
+    chown -R smith:smith /testbed; \
+    runuser -u smith -- git -C /testbed init; \
+    runuser -u smith -- git -C /testbed add --force --all; \
+    runuser -u smith -- git -C /testbed -c user.name=Starter -c user.email=starter@local -c commit.gpgsign=false commit -qm starter; \
+    runuser -u smith -- git -C /testbed rev-parse HEAD > /opt/smith/baseline; \
+    chmod 444 /opt/smith/baseline
+USER smith
+COPY check_import.py /opt/smith/check_import.py
+RUN /opt/miniconda3/envs/testbed/bin/python -I /opt/smith/check_import.py scrapy

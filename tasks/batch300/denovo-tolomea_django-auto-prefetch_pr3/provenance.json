@@ -1,0 +1,50 @@
+{
+  "difficulty": "medium",
+  "anchor_id": "denisorehovsky_django-rest-polymorphic_pr38",
+  "goal": "实现 Django ORM 自动预取的模型和查询扩展",
+  "difficulty_basis": "描述符、实例缓存及前向和反向关系都需兼容",
+  "anchor_basis": "锚扩展 Django 模型在 DRF 的表现，候选优化 ORM 关系预取",
+  "category_ids": [
+    "DATA",
+    "DATA.database",
+    "DATA.database.orm"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-tolomea_django-auto-prefetch_pr3",
+  "instance_id": "tolomea_django-auto-prefetch_pr3",
+  "task_path": "denovo/denovo-tolomea_django-auto-prefetch_pr3",
+  "benchmark": "DeNovoSWE",
+  "repository": "tolomea/django-auto-prefetch",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 65,
+  "source_byte_offset": 9393282,
+  "source_byte_length": 51564,
+  "source_row_sha256": "98f7da7d009182b5278af2cf3411553f225913eed6bb00eb2d44bcbbd6b60ce7",
+  "document_sha256": "c134d62d26c7d773f221008479254a1d7e125f24ff568ded810beddf3a16662a",
+  "test_patch_sha256": "887422f956bdfde116f4a587aa41b883bdea3ff7294541cb692584d235dae6b3",
+  "upstream_image": "aweaiteam/denovoswe:tolomea_django-auto-prefetch_pr3",
+  "base_image": "aweaiteam/denovoswe@sha256:d7f3c19d469468f5868f099d81a16e252a871a258395b5b2f688f9b0ad73bec2",
+  "parent_commit": "afe19a66d711f6576f9777b2684c1997d58c1e22",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 31,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 79555,
+    "offset": 345607248,
+    "sha256": "fae1d0c865ee8e61289afd7c448008026ce15e90668b03c41a8805851a3e810d"
+  },
+  "original_license_spdx": "BSD-3-Clause",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "数据库与存储",
+    "数据库",
+    "对象关系映射与迁移"
+  ],
+  "catalogue_functional_type": "data_access_storage"
+}

@@ -1,0 +1,50 @@
+{
+  "difficulty": "medium",
+  "anchor_id": "NOAA-ORR-ERD_lat_lon_parser_pr10",
+  "goal": "实现 METAR/TAF 航空天气文本解码和数据模型",
+  "difficulty_basis": "分组 token、时间和天气单位及错误处理相互关联",
+  "anchor_basis": "锚解析地理坐标文本，候选解析结构更复杂的天气报告",
+  "category_ids": [
+    "TEXT",
+    "TEXT.parsing",
+    "TEXT.parsing.format_matching"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-mivek_python-metar-taf-parser_pr73",
+  "instance_id": "mivek_python-metar-taf-parser_pr73",
+  "task_path": "denovo/denovo-mivek_python-metar-taf-parser_pr73",
+  "benchmark": "DeNovoSWE",
+  "repository": "mivek/python-metar-taf-parser",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 177,
+  "source_byte_offset": 53828742,
+  "source_byte_length": 171198,
+  "source_row_sha256": "35c11f610ce38e44097eccfc756ebca7ee6ab761a21b75bfd0ba8371009029a4",
+  "document_sha256": "5e10c48c296d40e8929bc22f0c1b3b40228777780439c76650996ebb0e4503c0",
+  "test_patch_sha256": "123b025625cd1751eedbc649cd33a240598c1603260c1c28d6b569164ba0f2b7",
+  "upstream_image": "aweaiteam/denovoswe:mivek_python-metar-taf-parser_pr73",
+  "base_image": "aweaiteam/denovoswe@sha256:ece0dceb483f28a27a39c17dcbc1408ab7a0aa0a74bb631abf6f6b5573a6808c",
+  "parent_commit": "2b68fa1dfa634b1011cd060f2c2ffc0eaaa94eb6",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 163,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 66592,
+    "offset": 346129333,
+    "sha256": "4b8248f1f163c527c163f68b29e2bb30a0267712d07dbff4799b540a6ab08cb0"
+  },
+  "original_license_spdx": "MIT",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "文本、文档与编解码",
+    "文本解析与匹配",
+    "格式模板解析"
+  ],
+  "catalogue_functional_type": "text_document_codec"
+}

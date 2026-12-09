@@ -1,0 +1,31 @@
+schema_version = "1.4"
+artifacts = ["/logs/artifacts/smith.patch"]
+
+[metadata]
+benchmark = "SWE-smith"
+instance_id = "gruns__icecream.f76fef56.func_pm_ctrl_shuffle__z95tfg9w"
+repository = "gruns/icecream"
+source_revision = "ea6d7173829c7ec8fa16c22055699ff2e9188091"
+source_start_commit = "04b69c9960584a6aec2e717aad6fa25b60bfd711"
+difficulty = "easy"
+difficulty_confidence = "medium"
+
+[agent]
+user = "smith"
+timeout_sec = 1800.0
+
+[verifier]
+user = "root"
+timeout_sec = 1200.0
+environment_mode = "separate"
+
+[[verifier.collect]]
+command = "/opt/smith/collect.sh"
+user = "smith"
+
+[environment]
+build_timeout_sec = 900.0
+cpus = 2
+memory_mb = 4096
+storage_mb = 8192
+allow_internet = false

@@ -1,0 +1,50 @@
+{
+  "difficulty": "hard",
+  "anchor_id": "maki-nage_distogram_pr6",
+  "goal": "实现动态线性模型的拟合与预测工具",
+  "difficulty_basis": "贝叶斯更新、时间序列组件和预测索引跨多个步骤",
+  "anchor_basis": "锚也维护可增量更新的统计模型，本题要求时间序列状态估计",
+  "category_ids": [
+    "SCI",
+    "SCI.dataframe",
+    "SCI.dataframe.analysis"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-wwrechard_pydlm_pr82",
+  "instance_id": "wwrechard_pydlm_pr82",
+  "task_path": "denovo/denovo-wwrechard_pydlm_pr82",
+  "benchmark": "DeNovoSWE",
+  "repository": "wwrechard/pydlm",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 72,
+  "source_byte_offset": 10100538,
+  "source_byte_length": 150618,
+  "source_row_sha256": "e7771709bc1e5e7aea08b41c8de4b8652b875c6a8548b296fd8043c7e42257b1",
+  "document_sha256": "31b6f97c776120cc1ea2cdf5a0fada141114b32495b2c83c132489d285761a05",
+  "test_patch_sha256": "e18baa32deb826e97f9ee11badd214fa5c9ec8a62de48cf361410ba1b619f503",
+  "upstream_image": "aweaiteam/denovoswe:wwrechard_pydlm_pr82",
+  "base_image": "aweaiteam/denovoswe@sha256:eaac2084b492cb1989aeb3a6cf8686a1be91d875b42a54414f58627dcccb14ce",
+  "parent_commit": "d95da7c114851338a3bdf8a4eecc7af07ab0588b",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 19,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 4591554,
+    "offset": 1988578105,
+    "sha256": "bc0f0681e104823b0b5d9ea23550ef260b478ff9365896d37d0ac8265cc33760"
+  },
+  "original_license_spdx": "BSD-3-Clause",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "科学计算、数据分析与处理",
+    "数据处理",
+    "统计建模与数据比较"
+  ],
+  "catalogue_functional_type": "scientific_data_analysis"
+}

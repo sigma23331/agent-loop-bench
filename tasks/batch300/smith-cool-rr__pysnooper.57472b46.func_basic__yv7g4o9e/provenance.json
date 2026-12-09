@@ -1,0 +1,101 @@
+{
+  "task_id": "smith-cool-rr__pysnooper.57472b46.func_basic__yv7g4o9e",
+  "instance_id": "cool-RR__PySnooper.57472b46.func_basic__yv7g4o9e",
+  "task_path": "smith/smith-cool-rr__pysnooper.57472b46.func_basic__yv7g4o9e",
+  "benchmark": "SWE-smith",
+  "repository": "cool-rr/pysnooper",
+  "repository_family": "cool-rr/pysnooper",
+  "task_form": "existing_repository_repair",
+  "taxonomy": "开发工具与编程语言",
+  "language": "python",
+  "difficulty": "medium",
+  "difficulty_confidence": "medium",
+  "anchor_id": "pylint-dev__astroid.b114f6b5.func_pm_remove_loop__56lapppy",
+  "old_anchor_id": "T38",
+  "anchor_basis": "同为既有仓库维护，均需核对既有调度层把控制流和参数传给注册处理器。候选目标为“恢复 PySnooper 跟踪生成器收到异常时的控制流”，训练锚针对Astroid 失败导入 hook 分派。",
+  "source": {
+    "dataset": "SWE-bench/SWE-smith",
+    "revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+    "file": "data/train-00009-of-00011.parquet",
+    "file_sha256": "74dcce80661ef5bbb700709f05e1b23f5934fbd9fece160201c6aa0a86aa9d61",
+    "row_group": 5,
+    "row_in_group": 268,
+    "row_in_file": 5268,
+    "row_sha256": "2f06f06ddf109dd4a5f061db82550e70b07cc10bb23982c97446e9d8d981050e",
+    "harness": "SWE-bench/SWE-smith@9b74ac08118a85c39c356802f7961893af73e07f",
+    "mirror": "https://github.com/swesmith/cool-RR__PySnooper.57472b46",
+    "branch": "cool-RR__PySnooper.57472b46.func_basic__yv7g4o9e",
+    "start_commit": "a7a2dc34fca64d3b35232508075ca3ad317fc6fd",
+    "git_static_audit": {
+      "hidden_test_paths": [
+        "tests/test_pysnooper.py"
+      ],
+      "inspected_diff_sha256": "cc5be72a370e7206726ffcee7ea0d58762370687c6cdf7ad02347f5c0a3e37fa",
+      "official_test_files_in_verifier": 7,
+      "production_paths": [
+        "pysnooper/tracer.py"
+      ],
+      "raw_patch_direction": "mutation",
+      "starting_tree": "85eb0de673fd880b8ca44bca7656f473dd453db0",
+      "status": "verified_static_tree",
+      "upstream_clean_commit": "540ae6f570b4fc0f62e732af704fa412c7e9503a",
+      "verifier_commit": "a85b4506903d8b186add4548361bf6111c9bac9a"
+    }
+  },
+  "scoring": {
+    "policy": "official expected F2P/P2P node IDs; exact PASSED; separate Harbor sandbox",
+    "status": "static_only",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "FAIL_TO_PASS": 1,
+    "PASS_TO_PASS": 77
+  },
+  "difficulty_basis": "生成器收发与异常传播要穿过跟踪包装，现有用例覆盖完整生成器",
+  "image": {
+    "reference": "jyangballin/swesmith.x86_64.cool-rr_1776_pysnooper.57472b46@sha256:028d1e8f6ccd3b8a7be761e9f93020eff23438dbc67c76c7ede79fd69cee83cc",
+    "platform": "linux/amd64",
+    "tag_digest": "sha256:028d1e8f6ccd3b8a7be761e9f93020eff23438dbc67c76c7ede79fd69cee83cc",
+    "manifest_digest": "sha256:028d1e8f6ccd3b8a7be761e9f93020eff23438dbc67c76c7ede79fd69cee83cc"
+  },
+  "goal": "恢复 PySnooper 跟踪生成器收到异常时的控制流",
+  "domain_detail": "Python execution tracing",
+  "fingerprints": {
+    "raw_reference_patch_sha256": "0e7a6c8071a9435a620b4bdb96a5d65814b30679f8a96b7a2325918668cb54ec",
+    "official_test_ids_sha256": "cb40ffb4cf5ef264597e176608352ddb5cb1f4f1385fcaf44029cea8f693d5f1"
+  },
+  "execution_status": "not_run",
+  "files_sha256": {
+    "environment/Dockerfile": "252fd908c0b16831cec0e4a10d5f1f73566597dcdb1dd7605f7d95691ad6f581",
+    "environment/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "environment/collect.sh": "0ade286bfb039e244704fb7eee9468ad1761c7f91a633ecf769e2cdf0ba40a82",
+    "instruction.md": "ed1b175160e9f1c06be520c20850999e8e7e4bbcb19ff59b6cc889bb861729ae",
+    "preflight-case.json": "4e633a543274566febdf380d65754b5b4133d83ffd3b372507b0e6ade5512ccf",
+    "task.toml": "7b6ec7ebf84e64caa5a91a12ecf208feca74649b31c982e4edb1b6390944ec70",
+    "tests/Dockerfile": "f77c8ad21015cbdb0f18b58bafb05c8574dc7e9e6b60d7581d20fa5c0379744d",
+    "tests/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "tests/config.json": "c3aa2dbc0eee4024db85757357cab28d1bc104070c78916ba9b86ff4c71d1f6a",
+    "tests/score.py": "af0dccb31fae9878d557e35c186e815a7f9b9d3919ce817a2c5af17e241ca227",
+    "tests/test.sh": "7b117157751464c6dbebe8998a34743ea80def2b956becc61d3190f1e6d3bb85"
+  },
+  "builder_scope_rating": {
+    "difficulty": "easy",
+    "basis": {
+      "authored_patch_files": 1,
+      "authored_patch_directories": 1,
+      "raw_patch_lines_changed": 6,
+      "official_fail_to_pass": 1,
+      "context": "Patch topology and expected behavior counts, not measured agent difficulty."
+    }
+  },
+  "category_ids": [
+    "DEV",
+    "DEV.language",
+    "DEV.language.runtime_inspection"
+  ],
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "语言与代码分析",
+    "运行时检查与调试"
+  ],
+  "catalogue_functional_type": "developer_tools_languages"
+}

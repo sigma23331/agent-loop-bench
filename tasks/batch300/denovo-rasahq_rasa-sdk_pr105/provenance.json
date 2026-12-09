@@ -1,0 +1,50 @@
+{
+  "difficulty": "hard",
+  "anchor_id": "beautyyuyanli_tooluser_pr-1",
+  "goal": "实现 Rasa 动作服务器 SDK 和执行约定",
+  "difficulty_basis": "动作、tracker、事件发射、响应格式和服务器端点交错",
+  "anchor_basis": "锚同为调用工具的语言任务接口，候选是完整对话动作 SDK",
+  "category_ids": [
+    "ML",
+    "ML.inference",
+    "ML.inference.agent_workflows"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-rasahq_rasa-sdk_pr105",
+  "instance_id": "rasahq_rasa-sdk_pr105",
+  "task_path": "denovo/denovo-rasahq_rasa-sdk_pr105",
+  "benchmark": "DeNovoSWE",
+  "repository": "rasahq/rasa-sdk",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 163,
+  "source_byte_offset": 44250283,
+  "source_byte_length": 126383,
+  "source_row_sha256": "eac627d46f936c322e6d2405230fbdcb35ef8b7f7d4737563df5337e0fb49d97",
+  "document_sha256": "c6d8e50c0a702af25f65a9a615c1c7a22dff8bbedd4b7071cc4e1a079f8f30a1",
+  "test_patch_sha256": "da9e4f222c4768417b97e5bee583a41ac730aaf33ea3b6ca5cb33f2488aa50b3",
+  "upstream_image": "aweaiteam/denovoswe:rasahq_rasa-sdk_pr105",
+  "base_image": "aweaiteam/denovoswe@sha256:572842799db26d3b0900d52b4a605d38c8315dbc866098cdcdaf24008da48ad7",
+  "parent_commit": "b559adc63cb137c60a39182ebba05a47834d414e",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 56,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 97157,
+    "offset": 3247424813,
+    "sha256": "8b42aa951b100b86578ee420cdb083e125a1680a8a2b39377d0ccd7680d0c867"
+  },
+  "original_license_spdx": "Apache-2.0",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "机器学习／AI软件",
+    "推理与模型工具",
+    "智能代理编排与接口"
+  ],
+  "catalogue_functional_type": "scientific_data_analysis"
+}

@@ -1,0 +1,101 @@
+{
+  "task_id": "smith-instagram__monkeytype.70c3acf6.pr_148",
+  "instance_id": "Instagram__MonkeyType.70c3acf6.pr_148",
+  "task_path": "smith/smith-instagram__monkeytype.70c3acf6.pr_148",
+  "benchmark": "SWE-smith",
+  "repository": "instagram/monkeytype",
+  "repository_family": "instagram/monkeytype",
+  "task_form": "existing_repository_repair",
+  "taxonomy": "开发工具与编程语言",
+  "language": "python",
+  "difficulty": "medium",
+  "difficulty_confidence": "medium",
+  "anchor_id": "agronholm__typeguard.b6a7e438.func_pm_remove_wrapper__q7zhg0en",
+  "old_anchor_id": "T38",
+  "anchor_basis": "同为既有仓库维护，均需核对给定输入类型后选择匹配分支并维持回退行为。候选目标为“使 MonkeyType 正确渲染 future annotations 的字符串注解”，训练锚针对Typeguard 的 Union 类型检查。",
+  "source": {
+    "dataset": "SWE-bench/SWE-smith",
+    "revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+    "file": "data/train-00005-of-00011.parquet",
+    "file_sha256": "e9e3025562ae112f6fb80d53c83971e8d418b271641481ca8715881c9cb274f1",
+    "row_group": 2,
+    "row_in_group": 802,
+    "row_in_file": 2802,
+    "row_sha256": "b63ba0e0fd2a6b2a818c5feb150c5db4f025041d3555d5333e1863c4f4effdfb",
+    "harness": "SWE-bench/SWE-smith@9b74ac08118a85c39c356802f7961893af73e07f",
+    "mirror": "https://github.com/swesmith/Instagram__MonkeyType.70c3acf6",
+    "branch": "Instagram__MonkeyType.70c3acf6.pr_148",
+    "start_commit": "ea37b0c6d8e967dd8582d808d4ec52213c71bf93",
+    "git_static_audit": {
+      "hidden_test_paths": [
+        "tests/test_stubs.py"
+      ],
+      "inspected_diff_sha256": "86bd3d827a19c36417190b2a12b6a4da5f159f249fde9132e15f8f308c711a1a",
+      "official_test_files_in_verifier": 12,
+      "production_paths": [
+        "monkeytype/stubs.py"
+      ],
+      "raw_patch_direction": "mutation",
+      "starting_tree": "275cb7ce263abd1ed288355f730334cfc8f632d1",
+      "status": "verified_static_tree",
+      "upstream_clean_commit": "810d9de4f99bb45a9b404a943bb2c9e54d578b16",
+      "verifier_commit": "74cefc8557c000220522638aac92e30eb208085c"
+    }
+  },
+  "scoring": {
+    "policy": "official expected F2P/P2P node IDs; exact PASSED; separate Harbor sandbox",
+    "status": "static_only",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "FAIL_TO_PASS": 1,
+    "PASS_TO_PASS": 368
+  },
+  "difficulty_basis": "真实 PR 处理版本语义与存根再应用，验收定位注解渲染",
+  "image": {
+    "reference": "jyangballin/swesmith.x86_64.instagram_1776_monkeytype.70c3acf6@sha256:27c699457657446fe0af2e42fc5590031c160cb5c30b76750a606884659adc82",
+    "platform": "linux/amd64",
+    "tag_digest": "sha256:27c699457657446fe0af2e42fc5590031c160cb5c30b76750a606884659adc82",
+    "manifest_digest": "sha256:27c699457657446fe0af2e42fc5590031c160cb5c30b76750a606884659adc82"
+  },
+  "goal": "使 MonkeyType 正确渲染 future annotations 的字符串注解",
+  "domain_detail": "Python type inference and stub generation",
+  "fingerprints": {
+    "raw_reference_patch_sha256": "12a974c3097afdaf29631869588e6cdaf9c94f859e8f655a68d0a66e3f3f511e",
+    "official_test_ids_sha256": "212290dce27c86de3133642d03f530a4ba9544cab600422ef28916299c8a8181"
+  },
+  "execution_status": "not_run",
+  "files_sha256": {
+    "environment/Dockerfile": "ba89e9f616b7c366bb0e3abc3bf8820f37c85821616851a7c11ff953762f7435",
+    "environment/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "environment/collect.sh": "53af6304183bdb4f9eef94721f8af713560122c1e7a33db7088bae7e4cb9c5c4",
+    "instruction.md": "f49c75f1e0a83d8b3387c3f4d967f68b2656520b1a97634152f54f5f4635ffca",
+    "preflight-case.json": "f2e6fd7c3264c30551c7c2f4f8d34229124905a9a1c13cdf6e975f7f302d48f0",
+    "task.toml": "e49c8d3e5e054bab4f2e9bb7367bcba2320f6b5feb11c7b4caa979d98735766c",
+    "tests/Dockerfile": "561d9cef34d282cdb2e8a12a9cb0b5496cc686d25200e2a421bdc42073fd92ca",
+    "tests/check_import.py": "117ab3a6dfef80d713e70ec3e7fe5bc7af07138e22936afd70ea5eb639c078d4",
+    "tests/config.json": "16fc2e4c474fd038cdcdd2129141c83460729aa060b519815ff0187d5aa7e0fc",
+    "tests/score.py": "af0dccb31fae9878d557e35c186e815a7f9b9d3919ce817a2c5af17e241ca227",
+    "tests/test.sh": "7b117157751464c6dbebe8998a34743ea80def2b956becc61d3190f1e6d3bb85"
+  },
+  "builder_scope_rating": {
+    "difficulty": "easy",
+    "basis": {
+      "authored_patch_files": 1,
+      "authored_patch_directories": 1,
+      "raw_patch_lines_changed": 4,
+      "official_fail_to_pass": 1,
+      "context": "Patch topology and expected behavior counts, not measured agent difficulty."
+    }
+  },
+  "category_ids": [
+    "DEV",
+    "DEV.language",
+    "DEV.language.type_tools"
+  ],
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "语言与代码分析",
+    "类型分析与注解工具"
+  ],
+  "catalogue_functional_type": "developer_tools_languages"
+}

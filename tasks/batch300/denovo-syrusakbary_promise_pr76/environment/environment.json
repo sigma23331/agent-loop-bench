@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/promise",
+  "parent_commit": "729c35a8dd98b93f462acaacdbb10e98ad0482fe",
+  "distributions": [
+    "promise"
+  ],
+  "imports": [
+    "promise"
+  ]
+}

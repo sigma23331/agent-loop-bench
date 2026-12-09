@@ -1,0 +1,25 @@
+{
+  "status": "static_only",
+  "instance_id": "gruns__icecream.f76fef56.lm_rewrite__8crq4shx",
+  "model_calls": 0,
+  "expected_controls": {
+    "blank_reward": 0,
+    "reference_reward": 1
+  },
+  "runtime_controls": {
+    "blank": "not_run",
+    "reference": "not_run"
+  },
+  "image_manifest_resolved": true,
+  "image_pulled": false,
+  "source_start_commit": "4baa9eb4d4da04c32f6b2ff88d9ddc96effdc30d",
+  "hidden_test_restore_commit": "5312bd9ce33d89e9f9a9fd5b4f09109d2955db23",
+  "git_static_tree_audited": true,
+  "score_mode": "separate Harbor verifier",
+  "build_guard": "imports must resolve to /testbed; other active Conda copies and base site-packages copies fail",
+  "known_unverified": [
+    "container build and editable import locality guard",
+    "blank and reference scoring",
+    "runtime test fixtures and environment compatibility"
+  ]
+}

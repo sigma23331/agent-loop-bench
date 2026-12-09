@@ -1,0 +1,50 @@
+{
+  "difficulty": "medium",
+  "anchor_id": "ikegami-yukino_jaconv_pr25",
+  "goal": "实现日语文本罗马字转写工具",
+  "difficulty_basis": "分词、不同拼写约定和混合字符文本协调处理",
+  "anchor_basis": "锚也转换日语书写形式，候选实现分词驱动转写",
+  "category_ids": [
+    "TEXT",
+    "TEXT.normalization",
+    "TEXT.normalization.transliteration"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-polm_cutlet_pr66",
+  "instance_id": "polm_cutlet_pr66",
+  "task_path": "denovo/denovo-polm_cutlet_pr66",
+  "benchmark": "DeNovoSWE",
+  "repository": "polm/cutlet",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 215,
+  "source_byte_offset": 59000670,
+  "source_byte_length": 156950,
+  "source_row_sha256": "b663a70ebdfb37d0cd9c9de2c3765d098188826c74b17d76b5269f41d1a12b6c",
+  "document_sha256": "7d2e6df6b533d5d0dc40cbb69e88f13b0b8f57fdb194ade5ca773bf1b7060040",
+  "test_patch_sha256": "c8c1b38a18354bb23181bbe92d30844f0238ecdb5f0fa0122f741de9b9976d86",
+  "upstream_image": "aweaiteam/denovoswe:polm_cutlet_pr66",
+  "base_image": "aweaiteam/denovoswe@sha256:7b1553dae47afac53bd520379dda502a0eeda190e5ae94ec953ddbc991bfa194",
+  "parent_commit": "e89b907054035d42233c4bd828a55f0c74c687ee",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 644,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 51165,
+    "offset": 497529703,
+    "sha256": "3012cbf3bce350aa87d4f757177b208686f3b646d9e5254bc6bb7bd7585f7dfe"
+  },
+  "original_license_spdx": "MIT",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "文本、文档与编解码",
+    "文本规范化",
+    "字符转写"
+  ],
+  "catalogue_functional_type": "text_document_codec"
+}

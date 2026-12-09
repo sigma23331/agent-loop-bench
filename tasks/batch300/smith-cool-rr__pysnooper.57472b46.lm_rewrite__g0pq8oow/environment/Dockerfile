@@ -1,0 +1,36 @@
+FROM --platform=linux/amd64 jyangballin/swesmith.x86_64.cool-rr_1776_pysnooper.57472b46@sha256:028d1e8f6ccd3b8a7be761e9f93020eff23438dbc67c76c7ede79fd69cee83cc AS starter
+USER root
+SHELL ["/bin/bash", "-c"]
+RUN set -euo pipefail; \
+    git init /smith-source; \
+    git -C /smith-source fetch --depth=2 --no-tags https://github.com/swesmith/cool-RR__PySnooper.57472b46.git eec70d48a61562b6a6bd8b62afd979da2e88de20; \
+    test "$(git -C /smith-source rev-parse FETCH_HEAD)" = "eec70d48a61562b6a6bd8b62afd979da2e88de20"; \
+    mkdir /smith-export
+RUN test "$(git -C /smith-source rev-parse FETCH_HEAD^)" = "e0e31ca54be24732d0f0e3d51a773dcb9285c227"
+RUN set -euo pipefail; git -C /smith-source archive FETCH_HEAD | tar -x -C /smith-export
+
+FROM --platform=linux/amd64 jyangballin/swesmith.x86_64.cool-rr_1776_pysnooper.57472b46@sha256:028d1e8f6ccd3b8a7be761e9f93020eff23438dbc67c76c7ede79fd69cee83cc
+USER root
+SHELL ["/bin/bash", "-c"]
+RUN set -euo pipefail; \
+    rm -rf /testbed /root/.cache/pip /root/.cache/uv /opt/miniconda3/pkgs; \
+    groupadd -g 18370 smith; \
+    useradd -m -u 18370 -g 18370 -s /bin/bash smith; \
+    install -d -m 755 /opt/smith; \
+    command -v runuser; \
+    test -x /opt/miniconda3/envs/testbed/bin/python
+WORKDIR /testbed
+ENV PATH="/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/bin:$PATH"
+COPY --from=starter --chown=18370:18370 /smith-export/ /testbed/
+COPY --chmod=755 collect.sh /opt/smith/collect.sh
+RUN set -euo pipefail; \
+    test -z "$(find /testbed -name .git -print -quit)"; \
+    chown -R smith:smith /testbed; \
+    runuser -u smith -- git -C /testbed init; \
+    runuser -u smith -- git -C /testbed add --force --all; \
+    runuser -u smith -- git -C /testbed -c user.name=Starter -c user.email=starter@local -c commit.gpgsign=false commit -qm starter; \
+    runuser -u smith -- git -C /testbed rev-parse HEAD > /opt/smith/baseline; \
+    chmod 444 /opt/smith/baseline
+USER smith
+COPY check_import.py /opt/smith/check_import.py
+RUN /opt/miniconda3/envs/testbed/bin/python -I /opt/smith/check_import.py pysnooper
