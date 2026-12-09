@@ -1,0 +1,13 @@
+{
+  "distribution_names": [
+    "patterns",
+    "python-patterns"
+  ],
+  "module_names": [
+    "patterns"
+  ],
+  "test_roots": [
+    "tests"
+  ],
+  "require_modules": []
+}

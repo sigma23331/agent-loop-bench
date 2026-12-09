@@ -1,0 +1,11 @@
+{
+  "distribution_names": [
+    "pytest-cases",
+    "python-pytest-cases"
+  ],
+  "module_names": [
+    "pytest_cases"
+  ],
+  "test_roots": [],
+  "require_modules": []
+}

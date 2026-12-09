@@ -1,0 +1,52 @@
+{
+  "task_id": "nl2-python-patterns",
+  "instance_id": "python-patterns",
+  "original_instance_id": "python-patterns",
+  "benchmark": "NL2RepoBench",
+  "repository": "python-patterns",
+  "repository_family": "patterns",
+  "task_path": "tasks/batch300-diverse/nl2-python-patterns",
+  "task_form": "from_scratch",
+  "difficulty": "medium",
+  "difficulty_confidence": "medium",
+  "difficulty_basis": "需要在多个独立模块中保持协议、实例行为和接口一致",
+  "goal": "实现一组可调用的 Python 设计模式示例",
+  "category_ids": [
+    "DEV",
+    "DEV.language",
+    "DEV.language.compatibility"
+  ],
+  "reference_available": false,
+  "reference_kind": "unavailable",
+  "preflight_status": "static_checked_runtime_pending",
+  "reference_evidence": "not_replayed",
+  "selection_status": "static_candidate",
+  "model_calls": 0,
+  "source_revision": "781a1da1ee41fb8edb0bed22f586d69111610edf",
+  "source_links": {
+    "dataset": "https://github.com/multimodal-art-projection/NL2RepoBench/tree/781a1da1ee41fb8edb0bed22f586d69111610edf/test_files/python-patterns",
+    "environment": "ghcr.io/multimodal-art-projection/nl2repobench/python-patterns:1.0"
+  },
+  "source_files_sha256": {
+    "start.md": "56910e9f2cc3a74c153a85c08b4bf1fad724b115b5a6ee3ca6c8527d5b0e4487",
+    "test_case_count.txt": "a21855da08cb102d1d217c53dc5824a3a795c1c1a44e971bf01ab9da3a2acbbf",
+    "test_commands.json": "3bd822b96ae432d75e8a3d09a40c856f17f3164f200f1eb0fee6b684be49ace9",
+    "test_files.json": "af7f0b2bd342822f2fa8e6a9fda610570f911f30d3108379ea4184c0866727c3"
+  },
+  "instruction_sha256": "56910e9f2cc3a74c153a85c08b4bf1fad724b115b5a6ee3ca6c8527d5b0e4487",
+  "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/python-patterns@sha256:edff5bb715056497181080dab11470d077748e40667093dfb432471df180e9ad",
+  "official_test_paths": [
+    "tests"
+  ],
+  "official_test_commands": [
+    "pip install -e .",
+    "pytest --continue-on-collection-errors tests"
+  ],
+  "test_evidence": "official path list plus OCI manifest; tests seal during separate verifier image build",
+  "verification_status": "Harbor 0.26.0 config syntax checked, no image build or score run",
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "语言与代码分析",
+    "Python兼容接口"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "task_id": "nl2-python-pytest-cases",
+  "instance_id": "python-pytest-cases",
+  "original_instance_id": "python-pytest-cases",
+  "benchmark": "NL2RepoBench",
+  "repository": "python-pytest-cases",
+  "repository_family": "pytest-cases",
+  "task_path": "tasks/batch300-diverse/nl2-python-pytest-cases",
+  "task_form": "from_scratch",
+  "difficulty": "hard",
+  "difficulty_confidence": "medium",
+  "difficulty_basis": "参数展开、收集和不同 fixture scope 生命周期相互影响",
+  "goal": "实现在 pytest 中复用和参数化用例与 fixture 的插件",
+  "category_ids": [
+    "DEV",
+    "DEV.testing",
+    "DEV.testing.unittest_parameters"
+  ],
+  "reference_available": false,
+  "reference_kind": "unavailable",
+  "preflight_status": "static_checked_runtime_pending",
+  "reference_evidence": "not_replayed",
+  "selection_status": "static_candidate",
+  "model_calls": 0,
+  "source_revision": "781a1da1ee41fb8edb0bed22f586d69111610edf",
+  "source_links": {
+    "dataset": "https://github.com/multimodal-art-projection/NL2RepoBench/tree/781a1da1ee41fb8edb0bed22f586d69111610edf/test_files/python-pytest-cases",
+    "environment": "ghcr.io/multimodal-art-projection/nl2repobench/python-pytest-cases:1.0"
+  },
+  "source_files_sha256": {
+    "start.md": "15c3d7c423a6e66ad7ecd755520ed3ef72b16a2c83d1e4b1cd34af97852908dd",
+    "test_case_count.txt": "a2144767f33525b47ccdbeb90311911fc7966c0975d14ae1df69712264d9ad47",
+    "test_commands.json": "0bd1b3d8d819a9bc29dce9aa35222ac4c7042dbf780304a6e34126f7e1d2dd3b",
+    "test_files.json": "af7f0b2bd342822f2fa8e6a9fda610570f911f30d3108379ea4184c0866727c3"
+  },
+  "instruction_sha256": "15c3d7c423a6e66ad7ecd755520ed3ef72b16a2c83d1e4b1cd34af97852908dd",
+  "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/python-pytest-cases@sha256:327e70a15c0c033f5186e9b3e8575ddd16c7ae999e6d3b692d29e7384d90b68b",
+  "official_test_paths": [
+    "tests"
+  ],
+  "official_test_commands": [
+    "pip install -e .",
+    "pytest --continue-on-collection-errors"
+  ],
+  "test_evidence": "official path list plus OCI manifest; tests seal during separate verifier image build",
+  "verification_status": "Harbor 0.26.0 config syntax checked, no image build or score run",
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "测试工具",
+    "测试参数化"
+  ]
+}
