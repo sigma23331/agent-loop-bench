@@ -1,0 +1,84 @@
+{
+  "task_id": "evo-scikit-learn__scikit-learn_0.20.1_0.20.2",
+  "display_id": "evo-scikit-learn__scikit-learn_0.20.1_0.20.2",
+  "instance_id": "scikit-learn__scikit-learn_0.20.1_0.20.2",
+  "benchmark": "SWE-EVO",
+  "repository": "scikit-learn/scikit-learn",
+  "repository_group": "scikit-learn/scikit-learn",
+  "repository_family": "scikit-learn/scikit-learn",
+  "task_form": "repository_evolution",
+  "task_path": "tasks/batch300-diverse/evo-scikit-learn__scikit-learn_0.20.1_0.20.2",
+  "goal": "Fix all-zero Jaccard inputs and repair scaled pairwise distance version regressions",
+  "summary": "Fix all-zero Jaccard inputs and repair scaled pairwise distance version regressions",
+  "difficulty": "hard",
+  "difficulty_confidence": "low",
+  "difficulty_basis": {
+    "patch_files": 31,
+    "fail_to_pass": 1,
+    "pass_to_pass": 438
+  },
+  "metrics": {
+    "patch_files": 31,
+    "fail_to_pass": 1,
+    "pass_to_pass": 438
+  },
+  "category_labels": [
+    "科学计算、数据分析与处理",
+    "数值表达式与计算",
+    "统计估计与距离计算"
+  ],
+  "taxon": "科学计算与数据分析",
+  "source": {
+    "repository": "SWE-EVO/SWE-EVO",
+    "revision": "9b83d5af943ba7a17567336f5b18239f73960219",
+    "local_arrow_split": "test",
+    "local_row_index": 46,
+    "source_rows": "configs/batch50/source-rows.json.gz",
+    "base_commit": "55bf5d93e5674f13a1134d93a11fd0cd11aabcd1",
+    "target_commit": "7389dbac82d362f296dc2746f10e43ffa1615660",
+    "documentation_version": "0.20.2",
+    "starter_sha256": "eea7b36d11be1ac5608fddc827c3940a53f3176e008a4dd96a1dc85f1a4f2b33",
+    "gold_patch_sha256": "945002f74c8a50409dc4e26c24ec9e43177faf36afa7ce86fbaba846a1b8646b",
+    "test_patch_sha256": "ea07361d98bb708e271f25962ea2405d7d5338d269f5a4d3311da6302420bd67"
+  },
+  "reference_status": "not_run",
+  "preflight_status": "static_only",
+  "execution_status": "not_run",
+  "controls": {},
+  "model_calls": 0,
+  "eligible": true,
+  "reasons": [],
+  "selection_status": "candidate",
+  "reference_available": true,
+  "reference_kind": "official_patch",
+  "image_lock": {
+    "image": "ghcr.io/epoch-research/swe-bench.eval.x86_64.scikit-learn__scikit-learn-12784",
+    "status": "resolved",
+    "tag_manifest_sha256": "sha256:0ee79f6026ac19827cf362efbb06d2fcea9f2b29547521d98c90fe746b896cc2",
+    "platform_digest": "sha256:0ee79f6026ac19827cf362efbb06d2fcea9f2b29547521d98c90fe746b896cc2",
+    "platform": "linux/amd64",
+    "reference": "ghcr.io/epoch-research/swe-bench.eval.x86_64.scikit-learn__scikit-learn-12784@sha256:0ee79f6026ac19827cf362efbb06d2fcea9f2b29547521d98c90fe746b896cc2"
+  },
+  "base_commit": "55bf5d93e5674f13a1134d93a11fd0cd11aabcd1",
+  "file_sha256": {
+    "environment/Dockerfile": "df78e6b2ac43d0649033c1cc869fdc09c83d777160e0453a283af9f97434f130",
+    "environment/collect.sh": "5289d29517418f84119eab2ff65647dfe6dd51013e4653992c5993c0190a9dfd",
+    "environment/starter.tar.gz": "eea7b36d11be1ac5608fddc827c3940a53f3176e008a4dd96a1dc85f1a4f2b33",
+    "instruction.md": "6855cfd951e39387dd29297da1eabecfe12f42507e30029d169bc89e2bd9bc01",
+    "preflight-case.json": "32685ef7244ef60288b569c18ebc39936dfe060b03cef5e5d391a4b655d13325",
+    "solution/reference.patch": "945002f74c8a50409dc4e26c24ec9e43177faf36afa7ce86fbaba846a1b8646b",
+    "solution/solve.sh": "468a8a21f5aacf73bb1e3f2eef97975a26cdab7d78916bf2040ec4735f0d4acc",
+    "task.toml": "312cb48644b4c9ccfeb08b5d90d33a0155f3a40d2e113b2e013215b85ee84dfa",
+    "tests/check.py": "34b8754e284ede329c267a3395273b2d0ce8b17d47a4536de365db0fe6b54e14",
+    "tests/config.json": "3da194f209f4101f3ddd0c41d1c8150889df0711fc6f33c364fa21b2ed3c4a0b",
+    "tests/official-tests.patch": "ea07361d98bb708e271f25962ea2405d7d5338d269f5a4d3311da6302420bd67",
+    "tests/original_evo_grading.py": "94d72cdc06e5f7047db03d7f973a7c7453d341bc0ded7027f10ca74de1abd0ab",
+    "tests/test.sh": "e65b445f438c255c539a9fbe5827d0080f45973eeebdb8df585be18075e70d40"
+  },
+  "category_ids": [
+    "SCI",
+    "SCI.expressions",
+    "SCI.expressions.statistical_estimators"
+  ],
+  "classification_basis": "Task objective, mapped to frozen three-level taxonomy with recorded leaf extensions."
+}

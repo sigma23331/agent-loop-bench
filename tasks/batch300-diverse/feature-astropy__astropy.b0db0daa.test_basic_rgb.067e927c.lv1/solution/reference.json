@@ -1,0 +1,9 @@
+{
+  "files": {
+    "astropy/visualization/basic_rgb.py": "df32898654ee3748e0c105d7810a4b58d5301653d052714a1275d0d281715abd",
+    "astropy/visualization/interval.py": "5f3e7775c5fb5ba56d7f7e1a0d03b45d6a1120ab0d1f9bdea5864c7edce200bd",
+    "astropy/visualization/lupton_rgb.py": "0a9ecdcb1b0632f2ee2bb6658270d3b5a8080662c418a3f72482182b1188fe1a",
+    "astropy/visualization/stretch.py": "f91398cb6810ce3db775b2f16bdaee4cfa789c36a246eba7d0f250a34b222bd6"
+  },
+  "remove": []
+}

@@ -1,0 +1,19 @@
+{
+  "files": {
+    "src/lightning/__init__.py": "9df49be93cdd6f8a94e2951a0edab561a237c40d9f9865446dd4e8269c354319",
+    "src/lightning/fabric/__init__.py": "8a6ab0b5782a4a7c77bd5fa3411ac3518612ce4cac3896066d0ac05eb872b841",
+    "src/lightning/fabric/fabric.py": "678ba405611e89c16bc02d0b08fbded1c88181ef8cae3b36de41ac87a51ee838",
+    "src/lightning/fabric/strategies/deepspeed.py": "7f17228b9195ef7fbafd5a6801a878fa6738fbbe004c1ad802ae238e3fcb88be",
+    "src/lightning/fabric/strategies/fsdp.py": "9db97358a98c683cf582660c4c9897747a47b4ed49a9118b0b7a6591342b8627",
+    "src/lightning/fabric/strategies/model_parallel.py": "0925fab633268d00b98abdd91896b032e16ff09a7b64f9bda8056b505fb14de7",
+    "src/lightning/fabric/utilities/data.py": "e2733347c1fdaf9e3222be87ca1ad0070fb17bd78103c49ddaea0e037f5092e4",
+    "src/lightning/fabric/utilities/seed.py": "cfa215db42b99223f26d87d6410623259036a71cc867b90292586b707aa6d444",
+    "src/lightning/pytorch/__init__.py": "0782c70d3e75cd77c40ef17b30fd0a1d18b6daf6ef38280d661e8c4d8fcbf06d",
+    "src/lightning/pytorch/strategies/ddp.py": "f988e9864d14fdb4f27419c1eb4f8e6e86e0ddaabe2e04e0b6f2760a00c8a390",
+    "src/lightning/pytorch/strategies/deepspeed.py": "09ffa1373957270a25486be6e711a85645b6d4071035d095c60bccaf931cb7b2",
+    "src/lightning/pytorch/strategies/fsdp.py": "482bc9cc1ae0c40de0fccdc59536672dedc86b54e46136a84bb2e3439ef010d4",
+    "src/lightning/pytorch/strategies/model_parallel.py": "b9a9eb21bbdfd2e35f80fc31ec1d1e6bef4bdfff82d0f328fb30574fd199c422",
+    "src/lightning/pytorch/trainer/__init__.py": "8016fa5b21fb17d31a2fdb57162e4574b880a199dfd12363776597728d4b6936"
+  },
+  "remove": []
+}

@@ -1,0 +1,40 @@
+{
+  "original_source_file_sha256": {
+    "src/lightning/fabric/fabric.py": "678ba405611e89c16bc02d0b08fbded1c88181ef8cae3b36de41ac87a51ee838",
+    "src/lightning/fabric/utilities/__init__.py": "5e9fae596ec945b96f130a5b71390db432c5fe95359e47dad2a37e3e9e54623d",
+    "src/lightning/fabric/utilities/data.py": "e2733347c1fdaf9e3222be87ca1ad0070fb17bd78103c49ddaea0e037f5092e4",
+    "src/lightning/fabric/utilities/distributed.py": "2be6ab736ec75b72064b2c30f5516e1695f4b4302e54a8b97ad6a6f82cdabe00",
+    "src/lightning/fabric/wrappers.py": "229039c694f83962256f715043f3199fcf0a336cf1e4aba6a6c2e826d0572e67",
+    "src/lightning/pytorch/loops/evaluation_loop.py": "1f2155cd0433e6128fa2f866d1b5ec5f76d4f8c16931712a337f21fade5197f5",
+    "src/lightning/pytorch/loops/fetchers.py": "a0b6f80d7acf42f452948934f9d177bea76c5cf09413b94d3671c1da9ec14dfd",
+    "src/lightning/pytorch/loops/fit_loop.py": "9de6eb84cfcafa157d7e0f3fa6c1de0b403b9fbba18d115ca0780ced79337da8",
+    "src/lightning/pytorch/trainer/connectors/data_connector.py": "2432d5a6ef9450c5951dfee663c39340b78deb4cd5076da4bbb2a2d8a54ad825",
+    "src/lightning/pytorch/utilities/__init__.py": "6ef732e46c30b15cbaa60d30464317e4a32cef562b9c0b76299e5142ab61c7e1",
+    "src/lightning/pytorch/utilities/combined_loader.py": "b598e43331c4f6e12a1a9d0cb5e7b4885a9920a2696b7931f979d226fdfe8686",
+    "src/lightning/pytorch/utilities/data.py": "22a6c81ce73ea0bf05581c4aee585db887a5fde222853939de47850090e964a5",
+    "tests/tests_fabric/utilities/test_data.py": "63cc007e9bc625b8916442ad9eb34d0ab9134139bd782f5726b1db70d32fafa0"
+  },
+  "mask_deleted_files": [],
+  "withheld_test_files": [
+    "tests/tests_fabric/utilities/test_data.py"
+  ],
+  "masked_file_sha256": {
+    "src/lightning/fabric/fabric.py": "acbbbd5cbadbc7129ac4e33472447b6030b45dbdf7bcab39f03d4d9a60a9bfb3",
+    "src/lightning/fabric/utilities/__init__.py": "c510cd5f92849c9a0782aeea4d9781a393010900fdde05d797bf9cdf07327275",
+    "src/lightning/fabric/utilities/data.py": "5e6d44d70caa4a0dca6c98e6da9986830645cd46c6e8ea2ae6359d0df7aa6d2d",
+    "src/lightning/fabric/utilities/distributed.py": "759f49a0c0529e511a6c4c41c24cdc2dea09e166b46cf4fc4e682dbc4178e45b",
+    "src/lightning/fabric/wrappers.py": "12116e25f9b78376d1644314dfa9506f7ac7262d62b3fce9d2ff8af3380691fe",
+    "src/lightning/pytorch/loops/evaluation_loop.py": "aea212d0ae0123d077c325cb3d3f88bb9c35d0e35406009759aeb6f3948a149c",
+    "src/lightning/pytorch/loops/fetchers.py": "8d18ec461e64bb8586a7c0ae205b3c61a129b7376178b3bbf04b99ac45d3a05e",
+    "src/lightning/pytorch/loops/fit_loop.py": "3f5a7379d0b0d70f7bd167b0a1d4f3d638d83df56954053b756225073cda184b",
+    "src/lightning/pytorch/trainer/connectors/data_connector.py": "e779606499304a23dcff554f2c0fd316e3b6f4c8d640ea26651467bfe8ae2cbf",
+    "src/lightning/pytorch/utilities/__init__.py": "6b32b3a649fda33acf5e870ecdd7086c3e34489eb32c46d063de568158c4378a",
+    "src/lightning/pytorch/utilities/combined_loader.py": "5e38039e79b6bf2e5990a7edcf496b62b4210d963de5d3b5cc8c681cdda6fc53",
+    "src/lightning/pytorch/utilities/data.py": "1104bdcd478f65510ef15f6b266d7416a218a0a3b335b18900416607003fc3b6"
+  },
+  "editable_packages": [
+    "src/lightning",
+    "src/lightning_fabric",
+    "src/pytorch_lightning"
+  ]
+}

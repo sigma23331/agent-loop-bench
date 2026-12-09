@@ -1,0 +1,22 @@
+{
+  "original_source_file_sha256": {
+    "astropy/visualization/basic_rgb.py": "df32898654ee3748e0c105d7810a4b58d5301653d052714a1275d0d281715abd",
+    "astropy/visualization/interval.py": "5f3e7775c5fb5ba56d7f7e1a0d03b45d6a1120ab0d1f9bdea5864c7edce200bd",
+    "astropy/visualization/lupton_rgb.py": "0a9ecdcb1b0632f2ee2bb6658270d3b5a8080662c418a3f72482182b1188fe1a",
+    "astropy/visualization/stretch.py": "f91398cb6810ce3db775b2f16bdaee4cfa789c36a246eba7d0f250a34b222bd6",
+    "astropy/visualization/tests/test_basic_rgb.py": "4ef4dbb5905043c635f70f5789decb1641a52c68da7f596e41f596d878cdeebf"
+  },
+  "mask_deleted_files": [],
+  "withheld_test_files": [
+    "astropy/visualization/tests/test_basic_rgb.py"
+  ],
+  "masked_file_sha256": {
+    "astropy/visualization/basic_rgb.py": "f02d9a90fb64fd77e6867265177bb3d08ffcff08213dc3e67326d2b7c827b011",
+    "astropy/visualization/interval.py": "7edad261adbf8e058ec8d1848aee91e5715d857b7c959abe5ee9eb95f1e68f43",
+    "astropy/visualization/lupton_rgb.py": "d30f3365582f30999463f45a981f0f3870dce5a4f28263e3c359aee15a7ce63f",
+    "astropy/visualization/stretch.py": "89970e2e58412fe15e4a7f6e1771401fc58b8726f6a95ab88af359fff9464eba"
+  },
+  "editable_packages": [
+    "astropy"
+  ]
+}

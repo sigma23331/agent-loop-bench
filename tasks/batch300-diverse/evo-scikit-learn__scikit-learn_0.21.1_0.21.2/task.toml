@@ -1,0 +1,29 @@
+schema_version = "1.4"
+artifacts = ["/logs/artifacts/submission.patch"]
+
+[metadata]
+benchmark = "SWE-EVO"
+instance_id = "scikit-learn__scikit-learn_0.21.1_0.21.2"
+delivery_status = "static_only"
+
+[agent]
+network_mode = "no-network"
+timeout_sec = 3600.0
+
+
+[verifier]
+user = "root"
+network_mode = "no-network"
+environment_mode = "separate"
+timeout_sec = 2400.0
+[[verifier.collect]]
+command = "/opt/diverse/collect.sh"
+user = "root"
+
+[environment]
+network_mode = "no-network"
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240
+build_timeout_sec = 1500.0
+workdir = "/testbed"

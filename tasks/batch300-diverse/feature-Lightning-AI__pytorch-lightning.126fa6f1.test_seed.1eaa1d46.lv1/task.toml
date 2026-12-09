@@ -1,0 +1,21 @@
+schema_version = "1.4"
+source = "feature-Lightning-AI__pytorch-lightning.126fa6f1.test_seed.1eaa1d46.lv1"
+artifacts = [{source = "/testbed", exclude = [".git", "__pycache__", "*.pyc", ".pytest_cache", "test_output"]}]
+
+[metadata]
+batch = "batch300-diverse-featurebench-v1"
+
+[agent]
+timeout_sec = 3600
+user = "1000:1000"
+
+[verifier]
+timeout_sec = 1080
+environment_mode = "separate"
+user = "root"
+
+[environment]
+build_timeout_sec = 900
+cpus = 3
+memory_mb = 8192
+workdir = "/testbed"
