@@ -1,0 +1,26 @@
+{
+  "original_source_file_sha256": {
+    "astropy/io/votable/converters.py": "b1b42dfb3407181d58df74d3acce8f64c064812b7ac163b8782e88340a55eeec",
+    "astropy/io/votable/exceptions.py": "5a37c420d36afc90e232688500be0b5a58696f3f36463b647181746b5fa097cd",
+    "astropy/io/votable/tests/test_tree.py": "9027e7f599181a97d781ab37e724366c879d401c23543dd1a9428b50fb3b8367",
+    "astropy/io/votable/tree.py": "39d0078be4ecc83f170ffe890c8e656388d73de5f519eef7f691f263125a9949",
+    "astropy/io/votable/ucd.py": "e1e854e2cb4109424f4537cefcb6797e5cf49a9ec651dbedc4a0a3316fccc215",
+    "astropy/utils/xml/check.py": "03c5491fcde5476ea2fc081f2d987329d5791051429a75df115710c9c7eaf4ea",
+    "astropy/utils/xml/iterparser.py": "492bad746c5004b1dc5ce3d83efcccb5863a321ba38c99c1c10d3fcfc55bd408"
+  },
+  "mask_deleted_files": [],
+  "withheld_test_files": [
+    "astropy/io/votable/tests/test_tree.py"
+  ],
+  "masked_file_sha256": {
+    "astropy/io/votable/converters.py": "934c19a9b8d7b843e9e49353dbcccc25eb91d11a515e7bacb65b45b053461c92",
+    "astropy/io/votable/exceptions.py": "82002c63b445d450202182e79bf9576a52ee2134f4aaff761a2dbfc9bb461b31",
+    "astropy/io/votable/tree.py": "06eee32b8972e600ee86b6c267b94b3a05f6bc6460e4bc6d2a3cec78351c8e41",
+    "astropy/io/votable/ucd.py": "9c760f4c159152077ce35180815b6ba387f0876991569a4936e5e01c90a5f1e2",
+    "astropy/utils/xml/check.py": "b17327011a1caa4b5698fa0371bac377b1efd34ed10714abfaaff482cdbd3468",
+    "astropy/utils/xml/iterparser.py": "cefbd2a41b4ec0a10fc62cd1f4117f97487cfc7a80a04b6cd97731538395b227"
+  },
+  "editable_packages": [
+    "astropy"
+  ]
+}

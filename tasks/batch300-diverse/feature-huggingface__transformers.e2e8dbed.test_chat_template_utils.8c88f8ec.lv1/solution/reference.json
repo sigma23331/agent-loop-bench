@@ -1,0 +1,7 @@
+{
+  "files": {
+    "src/transformers/utils/__init__.py": "e166231b0ace9789d86d1f8519765d4815d15da2b36de1387c5b3044666f7737",
+    "src/transformers/utils/chat_template_utils.py": "99f45bf08a733e394df9cc48dce1e27cbf06343e8f8477a1666a2c4d82ccbc9d"
+  },
+  "remove": []
+}

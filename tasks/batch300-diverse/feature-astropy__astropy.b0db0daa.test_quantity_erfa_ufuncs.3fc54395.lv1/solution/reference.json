@@ -1,0 +1,10 @@
+{
+  "files": {
+    "astropy/units/core.py": "b9cf8e197c62f41527359da46b8abfb6ed64ce19898d8e5f8989864898637851",
+    "astropy/units/physical.py": "c2f2ca42530a50eaa138dbf2357b76f73b29e18a4d3245de7127370fe6fd6069",
+    "astropy/units/quantity_helper/erfa.py": "fe075f633646025369f5691bdc31c0cdafb8b241aa45760fc04d12597648e8ff",
+    "astropy/units/quantity_helper/function_helpers.py": "a704668d4ae5d3b516aa35b5cbc511ea37a450b7c11ae9c462cece00d8cca73b",
+    "astropy/units/structured.py": "4ea6cfe655dc94e5fe7796add100142d7cb0d64647ecc816424bafa840fa3e20"
+  },
+  "remove": []
+}

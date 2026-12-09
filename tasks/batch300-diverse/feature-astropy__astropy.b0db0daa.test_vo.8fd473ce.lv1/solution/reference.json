@@ -1,0 +1,16 @@
+{
+  "files": {
+    "astropy/io/votable/converters.py": "b1b42dfb3407181d58df74d3acce8f64c064812b7ac163b8782e88340a55eeec",
+    "astropy/io/votable/exceptions.py": "5a37c420d36afc90e232688500be0b5a58696f3f36463b647181746b5fa097cd",
+    "astropy/io/votable/tree.py": "39d0078be4ecc83f170ffe890c8e656388d73de5f519eef7f691f263125a9949",
+    "astropy/io/votable/ucd.py": "e1e854e2cb4109424f4537cefcb6797e5cf49a9ec651dbedc4a0a3316fccc215",
+    "astropy/table/table.py": "4554282029cc22cd3563fd9687fe9ffe0888219a48638b39f16ed6fdb6a5c6b9",
+    "astropy/units/format/base.py": "3a50fadce8bf709404680ba5b4624ad10d8c7e0005f01d9bee0aede3978212a1",
+    "astropy/utils/data_info.py": "feac9c51b62217e6c83637554094e173a00600513f7aaa68d1b737a41cbb94ea",
+    "astropy/utils/misc.py": "6900618fa9edf07c44f579e1f604ced9511135b2187beaa68259c88dcafab9ee",
+    "astropy/utils/xml/check.py": "03c5491fcde5476ea2fc081f2d987329d5791051429a75df115710c9c7eaf4ea",
+    "astropy/utils/xml/iterparser.py": "492bad746c5004b1dc5ce3d83efcccb5863a321ba38c99c1c10d3fcfc55bd408",
+    "astropy/utils/xml/validate.py": "ffc2629b128ee3a946bf8fef8707e0bded3b672a3d0869c7dabc713bd75558f5"
+  },
+  "remove": []
+}

@@ -1,0 +1,20 @@
+{
+  "original_source_file_sha256": {
+    "astropy/uncertainty/core.py": "10c9a4f57c88c9b566f94c44dace5dafca473540fb84795318693c154137c54a",
+    "astropy/uncertainty/function_helpers.py": "314e339a468958db413bd406c15b4b5e5ac5a9a69e3fb7d5bede6e7a06931f5e",
+    "astropy/uncertainty/tests/test_functions.py": "f31421a90bab35c4fa2f5f7ea92d54114985daa3956b0d7898b50aa49de85570",
+    "astropy/units/quantity_helper/function_helpers.py": "a704668d4ae5d3b516aa35b5cbc511ea37a450b7c11ae9c462cece00d8cca73b"
+  },
+  "mask_deleted_files": [],
+  "withheld_test_files": [
+    "astropy/uncertainty/tests/test_functions.py"
+  ],
+  "masked_file_sha256": {
+    "astropy/uncertainty/core.py": "147b5044c66d0e3566179f0f140fb145cd426008e51ff3433bd32ca881fb52cd",
+    "astropy/uncertainty/function_helpers.py": "0fa503e434e63976d958f873a549790f0c6c7afff35353fdc6f348b2ed6f8ab9",
+    "astropy/units/quantity_helper/function_helpers.py": "fd2631cb9aad3e8ddd1f5936fd91019a275dbb6bf5e7864ed38366b1eb61ccf6"
+  },
+  "editable_packages": [
+    "astropy"
+  ]
+}

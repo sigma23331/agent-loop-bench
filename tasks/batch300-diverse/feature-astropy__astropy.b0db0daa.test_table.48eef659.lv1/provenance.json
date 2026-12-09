@@ -1,0 +1,71 @@
+{
+  "benchmark": "FeatureBench V1.1",
+  "instance_id": "astropy__astropy.b0db0daa.test_table.48eef659.lv1",
+  "repository": "astropy/astropy",
+  "dataset": "LiberCoders/FeatureBench",
+  "dataset_pointer": "configs/batch50/source-rows.json.gz",
+  "dataset_sha256": "0030128bb808f3f25155e1c0cdc4823a397f8321454112af29a85830f55175b1",
+  "split": "feature",
+  "row_ordinal_one_based": 118,
+  "source_row_sha256": "0fd4243ff4a4200445204c17ddbe204d8a6ca2f698de022b8f6a360e79668a0e",
+  "origin_url": "https://codeload.github.com/astropy/astropy/tar.gz/b0db0daac6b851596851cb43e5456fb6c916c071",
+  "base_commit": "b0db0daac6b851596851cb43e5456fb6c916c071",
+  "origin_archive_sha256": "20fd8053d5b43e74c78ee8eb5afa35e43489e0f8a2beecab8be720a0c9470617",
+  "image": {
+    "reference": "libercoders/featurebench-specs_astropy-instance_493bb78b@sha256:4b5e7489d8bee8e20b53f94c74833e6d9ee0163673ac4a36eecb0372ef01fda2",
+    "tag": "libercoders/featurebench-specs_astropy-instance_493bb78b",
+    "tag_manifest": "sha256:4b5e7489d8bee8e20b53f94c74833e6d9ee0163673ac4a36eecb0372ef01fda2",
+    "platform": "linux/amd64",
+    "config": "sha256:2d6d33ba199f48ef4086c319515c4f5a627232b6268ad9fbbde44f48e79c29dd",
+    "workdir": "/testbed/",
+    "user": null,
+    "env_keys": [
+      "PATH",
+      "TZ"
+    ],
+    "diff_ids": 19
+  },
+  "prompt_sha256": "e77a1ad2deafba4bd084e57ab9008392edf7da8f9156618339f6738dae75dcc1",
+  "mask_sha256": "63eeb79ecd1bb4e727c734c07e390614e5ff182fd20ce81b2088bf964adf60e6",
+  "test_patch_sha256": "d4f9f58734ff0b19ea3403b00cee60f7407d56fa7d4688abbe170db59126876e",
+  "fail_to_pass": [
+    "astropy/io/votable/tests/test_table.py"
+  ],
+  "pass_to_pass": [
+    "astropy/io/ascii/tests/test_tdat.py",
+    "astropy/io/fits/tests/test_tilde_path.py",
+    "astropy/io/fits/tests/test_core.py",
+    "astropy/io/votable/tests/test_coosys.py",
+    "astropy/modeling/tests/test_spline.py"
+  ],
+  "official_test_command": "pytest -rA --tb=short --color=no",
+  "reference_kind": "original_complete_base_before_mask",
+  "static_checks": [
+    "source mask and test deletion patch apply check",
+    "recovered original tests and reference checksummed",
+    "source and verifier Python syntax",
+    "Harbor TOML and shell syntax",
+    "publisher amd64 image manifest and configuration metadata"
+  ],
+  "runtime_pending": true,
+  "tasks_executed": 0,
+  "model_calls": 0,
+  "image_layers_pulled": 0,
+  "task_file_sha256": {
+    "environment/Dockerfile": "a2becc170d3787a5a76a0e66e4051ffa448fc3c96871442cf4ab538313f4ef0c",
+    "environment/docker-compose.yaml": "bb1591ee506eb7599b5d372b5d331c4dfd74919d40934270f844b74dfa55f679",
+    "environment/feature-start.json": "a5edcc929299611c39048dca2f8a1c4b2f17b54011ed0e592681cd6c34f15f16",
+    "environment/masked-overlay.tar.gz": "4820bca652931e67c193cca251d6af2d3018ffbdb1548326568ab9a83a9db982",
+    "environment/setup.py": "d152788edf34b02d98d46074b74a769290769645c547e6c959e74f144bba2f64",
+    "instruction.md": "e77a1ad2deafba4bd084e57ab9008392edf7da8f9156618339f6738dae75dcc1",
+    "preflight-case.json": "834eb5eb1685cc9199c2c141bf2573c1162454960dd7877086930e2e40184323",
+    "solution/reference.json": "68ccc5d25a6cf6d076bb5fdcd5207564e5a29f21500eb6c943cd4a6232af7d29",
+    "solution/reference.tar.gz": "3241e4ea4bbdadc5d55a68e89b4d33ff945ff62d42b73f5aff7c6613bfb76cae",
+    "solution/solve.sh": "46c8f129f53c12795bc434cd2b7d4e4fe0b0442501bb0dd63b505c372548ea53",
+    "task.toml": "4706de741402e21b0791c3f6aee7e7865ffab4f976f1addf0003f6c6d633215d",
+    "tests/check.py": "21ce800f0079e8b5697a13c8135ada736bbf8d6f119c805d43ce318d33ed0794",
+    "tests/original-tests.tar.gz": "3999f4a6242a1ee1af92ac615a517e64e8c274ecdedc187a7ff630a2a2a3c7cd",
+    "tests/test.sh": "528b050971e0428ea75035c08586eebd7ba9eb908a1b869bae6fc7481b9980f1",
+    "tests/verifier-spec.json": "072248cdc39b8fe745a5b75a811865361db88a53bfa53cd4a38ffc3e38b2784c"
+  }
+}

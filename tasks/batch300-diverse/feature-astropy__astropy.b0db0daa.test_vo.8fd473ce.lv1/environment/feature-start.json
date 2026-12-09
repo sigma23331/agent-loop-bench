@@ -1,0 +1,36 @@
+{
+  "original_source_file_sha256": {
+    "astropy/io/votable/converters.py": "b1b42dfb3407181d58df74d3acce8f64c064812b7ac163b8782e88340a55eeec",
+    "astropy/io/votable/exceptions.py": "5a37c420d36afc90e232688500be0b5a58696f3f36463b647181746b5fa097cd",
+    "astropy/io/votable/tests/test_vo.py": "6338f6dc3d1905a5d3c72c3f03c770ea221f0577499ed6c44215cca91a5a607b",
+    "astropy/io/votable/tree.py": "39d0078be4ecc83f170ffe890c8e656388d73de5f519eef7f691f263125a9949",
+    "astropy/io/votable/ucd.py": "e1e854e2cb4109424f4537cefcb6797e5cf49a9ec651dbedc4a0a3316fccc215",
+    "astropy/table/table.py": "4554282029cc22cd3563fd9687fe9ffe0888219a48638b39f16ed6fdb6a5c6b9",
+    "astropy/units/format/base.py": "3a50fadce8bf709404680ba5b4624ad10d8c7e0005f01d9bee0aede3978212a1",
+    "astropy/utils/data_info.py": "feac9c51b62217e6c83637554094e173a00600513f7aaa68d1b737a41cbb94ea",
+    "astropy/utils/misc.py": "6900618fa9edf07c44f579e1f604ced9511135b2187beaa68259c88dcafab9ee",
+    "astropy/utils/xml/check.py": "03c5491fcde5476ea2fc081f2d987329d5791051429a75df115710c9c7eaf4ea",
+    "astropy/utils/xml/iterparser.py": "492bad746c5004b1dc5ce3d83efcccb5863a321ba38c99c1c10d3fcfc55bd408",
+    "astropy/utils/xml/validate.py": "ffc2629b128ee3a946bf8fef8707e0bded3b672a3d0869c7dabc713bd75558f5"
+  },
+  "mask_deleted_files": [],
+  "withheld_test_files": [
+    "astropy/io/votable/tests/test_vo.py"
+  ],
+  "masked_file_sha256": {
+    "astropy/io/votable/converters.py": "eae48cbfb428dc5c6af1cf47db02ffd0b5c0996af2366985c0a9a28cc7a51f25",
+    "astropy/io/votable/exceptions.py": "82002c63b445d450202182e79bf9576a52ee2134f4aaff761a2dbfc9bb461b31",
+    "astropy/io/votable/tree.py": "f89bedaa861d8dc509973a3b106e1ac29cf4be2d062289d7cf9c9895de55cafa",
+    "astropy/io/votable/ucd.py": "9c760f4c159152077ce35180815b6ba387f0876991569a4936e5e01c90a5f1e2",
+    "astropy/table/table.py": "9ef23a586a07ad423c672cf7ac2f79b524cbc682b71a628bbf6370b80ed0d368",
+    "astropy/units/format/base.py": "b4e761e183b00078d8b5346b8bc51281bf91331edeb58e6fd59e432166b17a8e",
+    "astropy/utils/data_info.py": "d66bd22f9954ee7d63f06dc4ae746e67cc8cf3bcd22c773c0104ab3c57289155",
+    "astropy/utils/misc.py": "5c0016ecd53c29765a6a8427a7ee158ea3de854d83bcb7de5006483324fa87c4",
+    "astropy/utils/xml/check.py": "b17327011a1caa4b5698fa0371bac377b1efd34ed10714abfaaff482cdbd3468",
+    "astropy/utils/xml/iterparser.py": "cefbd2a41b4ec0a10fc62cd1f4117f97487cfc7a80a04b6cd97731538395b227",
+    "astropy/utils/xml/validate.py": "25ebd7c7656299b078153c274d9ea00fcb932ba64bf4b0370310cb4f82b30907"
+  },
+  "editable_packages": [
+    "astropy"
+  ]
+}

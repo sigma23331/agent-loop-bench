@@ -1,0 +1,11 @@
+{
+  "status": "static_only",
+  "task_id": "feature-astropy__astropy.b0db0daa.test_containers.6079987d.lv1",
+  "instance_id": "astropy__astropy.b0db0daa.test_containers.6079987d.lv1",
+  "model_calls": 0,
+  "reference": "not_run",
+  "nop": "not_run",
+  "workspace": "/testbed",
+  "image_config_verified": true,
+  "image_layers_pulled": 0
+}

@@ -1,0 +1,36 @@
+{
+  "original_source_file_sha256": {
+    "src/transformers/cache_utils.py": "a2ad80a12524669bfcd66aaa6ee4a1320a1d17231d23c7d3ccf0ca3090d1d218",
+    "src/transformers/generation/candidate_generator.py": "9809a08720d61cb0e7bb998685e6fb98c4b0e76a3f73cc0cf07603d69a00950b",
+    "src/transformers/generation/configuration_utils.py": "4fcee4db1e9729ea848c6d3dc78e46c08473dc5d6dc1ee08806aa5b045fb7f76",
+    "src/transformers/generation/utils.py": "9090aa318ec101919e68c95a64632d6aa076dd201f1ea800e54a03ad6610763e",
+    "src/transformers/masking_utils.py": "a98b33ee079facd7bd0f595bab2586928502e1bbeba03983cf0048bf8506fbbb",
+    "src/transformers/modeling_utils.py": "f38a4df35fbda7d0a8f880dbd62ddfc6aae3b9ef5ed082f73014bd277700b607",
+    "src/transformers/models/codegen/tokenization_codegen_fast.py": "efe26b5ea6066f668ed9e77d62dacf7266c622ea849287b5418a74c36aa7d927",
+    "src/transformers/models/llama/modeling_llama.py": "e8d6eca9a27686209c986df924adc99a0666bb4013c941ae41edcd4586fd9294",
+    "src/transformers/models/llama/tokenization_llama_fast.py": "9d82b9bf81910e1a0b93186d804a0baaaf24a228287cf4c0b91bfcfab4af93c5",
+    "src/transformers/models/phi/modeling_phi.py": "4c68e2d73893230e96c542d122b6347ce7b48e0aec3fa7b1d24c86117f9f04f5",
+    "tests/generation/test_candidate_generator.py": "7b4f43d0c778611bf0256107129481d3cc4b8719104e3d48c234ec921b649528",
+    "tests/generation/test_utils.py": "b413d6301b07f8d19f2ecc11842b9fce7f4cd5f259db795648b3f23129dcdd96"
+  },
+  "mask_deleted_files": [],
+  "withheld_test_files": [
+    "tests/generation/test_candidate_generator.py"
+  ],
+  "masked_file_sha256": {
+    "src/transformers/cache_utils.py": "9a12a13d4cbd1a8e12741b98677be906f1ff092bec457487114577c442b80943",
+    "src/transformers/generation/candidate_generator.py": "6492980e19cd7278942b7637189eb0d274406b328acb2f0b2857776d7cd199f1",
+    "src/transformers/generation/configuration_utils.py": "76fa4004aec29afa45f06e92550943fd0a2ead29106129623d308c53da9ed668",
+    "src/transformers/generation/utils.py": "bb18382468ed6ae95f4a140851cf80c62e91e8210b8c05d0525ed6ae740c41d5",
+    "src/transformers/masking_utils.py": "502d42633387c092ebc5e7e769b09212781c41dca393e468bed6a5b7836caad5",
+    "src/transformers/modeling_utils.py": "f0d80957d931da1a2b84fcc85663fcb65147eedc4d7069a67187a26db155dc17",
+    "src/transformers/models/codegen/tokenization_codegen_fast.py": "ffc61b3b61c2ae4beb9d580bda1ddb5ab07ffabe9938aab2d2cd07a207643395",
+    "src/transformers/models/llama/modeling_llama.py": "466ea6191dbe8ecf609bd78ca2779e1544896d6e297d9fef83431207ae54642e",
+    "src/transformers/models/llama/tokenization_llama_fast.py": "64cab16370add19979b065ada73f13c11413444845ad590305b5290784b0f42c",
+    "src/transformers/models/phi/modeling_phi.py": "0711eb0de032b2c3cd06a91dc8e6b510498a1142c4fa0504b80a7dee168dcb23",
+    "tests/generation/test_utils.py": "cd36cfb1bc37e8a4b0a9bbd6daa8a30215cfb1d9b2c8c70cec9fe955a715ac30"
+  },
+  "editable_packages": [
+    "src/transformers"
+  ]
+}

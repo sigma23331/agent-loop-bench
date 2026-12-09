@@ -1,0 +1,48 @@
+{
+  "original_source_file_sha256": {
+    "astropy/io/fits/card.py": "8676456f3086c62311c5788409afa205f03c33d6765d8c16d72d242eb44ce446",
+    "astropy/io/fits/column.py": "846b89886187c6cb4a8b349a37ad0bc63661e8ea4acdbea372c5a20399327065",
+    "astropy/io/fits/convenience.py": "836fa3ca61e4e0e163cc7ff9fd8f7ec33bffec208d27731c1b1155fc1582a742",
+    "astropy/io/fits/file.py": "63a6264ec63da7060e1d70ca3a4f4b96098ac871e4021e841797cb6ce836a8a6",
+    "astropy/io/fits/fitsrec.py": "d8b4d23f5cd787196b0d77b638a8e9b46d3fac984337294f4d87cfe5a1dca4ed",
+    "astropy/io/fits/hdu/base.py": "8dffe6dfc5cc610727b001ae441b9a73aa5f2fc0f5a01315fe2fd7be61f48c4e",
+    "astropy/io/fits/hdu/compressed/compressed.py": "8562ca23317782905250ec445c31866f68f22bff20ac77d2ea9ad0244c287f26",
+    "astropy/io/fits/hdu/groups.py": "44d07923a15c537e6e853619b9e1faf1deff8839d954fdbcf4df680bf8638565",
+    "astropy/io/fits/hdu/hdulist.py": "fa3545460f032c7106c35c091b1ff813aa86e25c438919e3aa62139a31195a18",
+    "astropy/io/fits/hdu/image.py": "048ee8bef0016b4ac47616a4940e6ac8cf9138134f9f63d9eecc830bb7a6d406",
+    "astropy/io/fits/hdu/nonstandard.py": "32c169c5b61bf6b7e7f052294247b0f5d42a4e8f8ad9ad44e6ef6ed3eec807a4",
+    "astropy/io/fits/hdu/streaming.py": "90ad7b3163a3a1e70beb2dc2b9b2df8c87827ed1daa67df0dfc9f99c4608977c",
+    "astropy/io/fits/hdu/table.py": "06d6966a11504606a2e7d4aa0a6cb224872d41607a4c99163817cd66e71e6541",
+    "astropy/io/fits/header.py": "afa2f41f617bd6c73d429f09efd843621965b3d64da6cf1608f983352a5fe906",
+    "astropy/io/fits/scripts/fitsheader.py": "4abc3828fb3a1c7a9b2f308f5877946d6e02b5ddadfe77a2154782e4b79dff1e",
+    "astropy/io/fits/tests/test_tilde_path.py": "c5c754c9a3fa602d648c8e23ef8cb33522a9c545ddf0a49dca27dccab678ffd3",
+    "astropy/io/fits/util.py": "95e94453168e6e422310dabd1aab31f10d61632bfcd387169b6e9c50c3ad8489",
+    "astropy/utils/data.py": "dc1c329e9899a295473df0d6d19af03b8b0d4bca73b3d9302eb10e28f4dc9aab"
+  },
+  "mask_deleted_files": [],
+  "withheld_test_files": [
+    "astropy/io/fits/tests/test_tilde_path.py"
+  ],
+  "masked_file_sha256": {
+    "astropy/io/fits/card.py": "ed362eefcd4f9a450b8e83bbc57bc1590c460013a7102c8719f14b5b7d0f22e1",
+    "astropy/io/fits/column.py": "dbb33cb39942d97392deaf0a7e5c0c2a46efa46ea5fc6795e6c13e1d01ef6aa8",
+    "astropy/io/fits/convenience.py": "37ef832460c4aa69c717d75bb94a35b3e1d2c989412d0b7871653499e6e4072f",
+    "astropy/io/fits/file.py": "09b4560a97edc898b98c84a14e01b8eb0b33b623b5d7f1cf24d40d8b3fbdaa88",
+    "astropy/io/fits/fitsrec.py": "4d8e095b641b1ed5f4d74801c88a6e112681559413408bd8f5dd34998b5ef8c4",
+    "astropy/io/fits/hdu/base.py": "134b408c0ef4d43f01cd602fe130e9d0bccc0c959a8bae71301db5071c89f9ec",
+    "astropy/io/fits/hdu/compressed/compressed.py": "4ec1047cdcbfc8184844f859bce332db7d3425faf7cbd2f3661ff8e22d769cfd",
+    "astropy/io/fits/hdu/groups.py": "fe4e5341bbdca1919fc5da6b4b8c8d2c685a7d3d456a2a9dc6bf536dddc5ba8c",
+    "astropy/io/fits/hdu/hdulist.py": "8a007744667ba1d4c7dba4a19e4801205351614b9f4bd6889b5579888879de77",
+    "astropy/io/fits/hdu/image.py": "5c612c2d5fd507c964e0bf0084d442b98427bdbedb6fb4c58135447b1a936a03",
+    "astropy/io/fits/hdu/nonstandard.py": "b2d75f686fe12b4ae0a03eaa63f8634e85b98e186b8fd6c05f0143340a6d61ae",
+    "astropy/io/fits/hdu/streaming.py": "5fe88120d5de025c9b519bb89d8db1ed7aba7a9e20e526b0cf80eb135965312b",
+    "astropy/io/fits/hdu/table.py": "45d7adc9b4ab955ed9eaecfe32ae43f264e48005fcb3e99ed715cb393c91d124",
+    "astropy/io/fits/header.py": "cf610384718a347542b73d9ddf3f90f25d2023088d9a5bb3a4da0889c6e8892c",
+    "astropy/io/fits/scripts/fitsheader.py": "ea3791967c0d709bd4d0c0b8c593a7509e4bdd892f2caf2e9880552e18bbaf69",
+    "astropy/io/fits/util.py": "3de078263e1db8fcf0bdf21bfed61c40f7a860faf9b3079e707d5e2a62d5ea43",
+    "astropy/utils/data.py": "2b3b1b57f8f54860c73a718d6a39495e7f9d38c3d31dd5349607b391f7b6b10d"
+  },
+  "editable_packages": [
+    "astropy"
+  ]
+}

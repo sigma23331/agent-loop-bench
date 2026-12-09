@@ -1,0 +1,20 @@
+{
+  "files": {
+    "astropy/table/table.py": "4554282029cc22cd3563fd9687fe9ffe0888219a48638b39f16ed6fdb6a5c6b9",
+    "astropy/time/core.py": "c6f1949583d037464d60a5985b5f842950a8ab552c7463516540e0173ecd9910",
+    "astropy/time/formats.py": "d74a466a3c40e350a86427e0bae91eeadbdf6eb5ee3a6f7fef694900bd5daf7f",
+    "astropy/time/utils.py": "3f6bd4cbfcab80dc9a529661ae1e19c9e471ba4b915325e56325fd67e116ffda",
+    "astropy/timeseries/core.py": "3e65aa0c695bef7c5df2b2cc25b7cf3ae22e9fcf28fdd78ca43fffe1dd3aeb49",
+    "astropy/timeseries/periodograms/bls/core.py": "5a56ba45dfcfc7be3f602417d2b72b0296129d475bbe4b107f0b96d2023111a3",
+    "astropy/timeseries/periodograms/lombscargle/core.py": "b37dc5d43ca8a14d87252aecebc55abc462e59a67ebd9f248106c8a5f67638a6",
+    "astropy/timeseries/periodograms/lombscargle/implementations/fast_impl.py": "257d5a8fdf9479f3fe7d189c89a3f03567d7eeb33c3bfe6a72a35e0e5f919dbf",
+    "astropy/timeseries/periodograms/lombscargle/implementations/fastchi2_impl.py": "766564b2c10c37394724ebce8185e0ad97253e6b3f293c9197967ccfce4076fd",
+    "astropy/timeseries/periodograms/lombscargle/implementations/utils.py": "9f425c6b61f8751ca8e035d9d464da1e33711f0d3a49db02f7042d7f9024afe6",
+    "astropy/timeseries/periodograms/lombscargle_multiband/core.py": "8c40c5269eb1fa03580b8b5cc67b41de675db21d05d3992209fbbaed8ec31b75",
+    "astropy/units/core.py": "b9cf8e197c62f41527359da46b8abfb6ed64ce19898d8e5f8989864898637851",
+    "astropy/units/physical.py": "c2f2ca42530a50eaa138dbf2357b76f73b29e18a4d3245de7127370fe6fd6069",
+    "astropy/utils/masked/function_helpers.py": "cea5f0c7479001893158e446a7086fcebab35c4c8e2b34c299b6cf22f73d2c3c",
+    "astropy/utils/shapes.py": "7851a0a9c4a4aad2d5e6b388b2d124574ca695115cd24d5f9c2a4719468a85fc"
+  },
+  "remove": []
+}

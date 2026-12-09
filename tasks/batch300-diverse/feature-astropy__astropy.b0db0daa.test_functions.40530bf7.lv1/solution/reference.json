@@ -1,0 +1,8 @@
+{
+  "files": {
+    "astropy/uncertainty/core.py": "10c9a4f57c88c9b566f94c44dace5dafca473540fb84795318693c154137c54a",
+    "astropy/uncertainty/function_helpers.py": "314e339a468958db413bd406c15b4b5e5ac5a9a69e3fb7d5bede6e7a06931f5e",
+    "astropy/units/quantity_helper/function_helpers.py": "a704668d4ae5d3b516aa35b5cbc511ea37a450b7c11ae9c462cece00d8cca73b"
+  },
+  "remove": []
+}

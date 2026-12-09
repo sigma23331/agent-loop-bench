@@ -1,0 +1,24 @@
+{
+  "original_source_file_sha256": {
+    "astropy/units/core.py": "b9cf8e197c62f41527359da46b8abfb6ed64ce19898d8e5f8989864898637851",
+    "astropy/units/physical.py": "c2f2ca42530a50eaa138dbf2357b76f73b29e18a4d3245de7127370fe6fd6069",
+    "astropy/units/quantity_helper/erfa.py": "fe075f633646025369f5691bdc31c0cdafb8b241aa45760fc04d12597648e8ff",
+    "astropy/units/quantity_helper/function_helpers.py": "a704668d4ae5d3b516aa35b5cbc511ea37a450b7c11ae9c462cece00d8cca73b",
+    "astropy/units/structured.py": "4ea6cfe655dc94e5fe7796add100142d7cb0d64647ecc816424bafa840fa3e20",
+    "astropy/units/tests/test_quantity_erfa_ufuncs.py": "eee820e5fe9cf30948ed53f94838638a28bbeecbcc3dc561efc04b204395ab65"
+  },
+  "mask_deleted_files": [],
+  "withheld_test_files": [
+    "astropy/units/tests/test_quantity_erfa_ufuncs.py"
+  ],
+  "masked_file_sha256": {
+    "astropy/units/core.py": "f15c05b67f8bbf4ecc9ee5b683a207eeed0dfe65e05e21bf576e0f449f7f9836",
+    "astropy/units/physical.py": "b2dc0479e952081d03d5ea4eee0f8d74ed6f0f3536e05a8d1f273b5238c05f23",
+    "astropy/units/quantity_helper/erfa.py": "a81c0b13c6d8f986b7f88e1afce1d3ef1c28b8c31db312c3d7caa45e0aa08fbf",
+    "astropy/units/quantity_helper/function_helpers.py": "ddf63f71462499b5e35c8ff1b6a6aab3367b7b7747ecd25daf020d99fff41b11",
+    "astropy/units/structured.py": "e0cecdcbf86c4366794db5e077a40786c5099a2412c304fa1454829c71849723"
+  },
+  "editable_packages": [
+    "astropy"
+  ]
+}

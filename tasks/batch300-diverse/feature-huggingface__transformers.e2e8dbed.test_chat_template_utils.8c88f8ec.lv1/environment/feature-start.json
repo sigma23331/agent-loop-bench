@@ -1,0 +1,18 @@
+{
+  "original_source_file_sha256": {
+    "src/transformers/utils/__init__.py": "e166231b0ace9789d86d1f8519765d4815d15da2b36de1387c5b3044666f7737",
+    "src/transformers/utils/chat_template_utils.py": "99f45bf08a733e394df9cc48dce1e27cbf06343e8f8477a1666a2c4d82ccbc9d",
+    "tests/utils/test_chat_template_utils.py": "44b1a5eafb9aa36cfe688c9a9eb0af4aed77dd8e769f8e394ddaa881135eb135"
+  },
+  "mask_deleted_files": [],
+  "withheld_test_files": [
+    "tests/utils/test_chat_template_utils.py"
+  ],
+  "masked_file_sha256": {
+    "src/transformers/utils/__init__.py": "b5e7a41d406c01100decb2b9aa1b6ac84f29912c6d8b95e10a2e7b875c3b3f0a",
+    "src/transformers/utils/chat_template_utils.py": "b1d9e08fa85f97591286640467aa586199ac80889a45b6574627df921bc2a97b"
+  },
+  "editable_packages": [
+    "src/transformers"
+  ]
+}

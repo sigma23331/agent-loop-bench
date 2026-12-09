@@ -1,0 +1,11 @@
+{
+  "files": {
+    "astropy/io/votable/converters.py": "b1b42dfb3407181d58df74d3acce8f64c064812b7ac163b8782e88340a55eeec",
+    "astropy/io/votable/exceptions.py": "5a37c420d36afc90e232688500be0b5a58696f3f36463b647181746b5fa097cd",
+    "astropy/io/votable/tree.py": "39d0078be4ecc83f170ffe890c8e656388d73de5f519eef7f691f263125a9949",
+    "astropy/io/votable/ucd.py": "e1e854e2cb4109424f4537cefcb6797e5cf49a9ec651dbedc4a0a3316fccc215",
+    "astropy/utils/xml/check.py": "03c5491fcde5476ea2fc081f2d987329d5791051429a75df115710c9c7eaf4ea",
+    "astropy/utils/xml/iterparser.py": "492bad746c5004b1dc5ce3d83efcccb5863a321ba38c99c1c10d3fcfc55bd408"
+  },
+  "remove": []
+}
