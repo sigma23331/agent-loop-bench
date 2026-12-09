@@ -1,0 +1,52 @@
+{
+  "task_id": "nl2-mechanicalsoup",
+  "instance_id": "mechanicalsoup",
+  "original_instance_id": "mechanicalsoup",
+  "benchmark": "NL2RepoBench",
+  "repository": "mechanicalsoup",
+  "repository_family": "mechanicalsoup",
+  "task_path": "tasks/batch300-diverse/nl2-mechanicalsoup",
+  "task_form": "from_scratch",
+  "difficulty": "medium",
+  "difficulty_confidence": "medium",
+  "difficulty_basis": "表单解析、控件选择、请求选项和客户端状态联动",
+  "goal": "实现基于 Requests 和 HTML 表单的浏览自动化接口",
+  "category_ids": [
+    "NET",
+    "NET.framework",
+    "NET.framework.crawling"
+  ],
+  "reference_available": false,
+  "reference_kind": "unavailable",
+  "preflight_status": "static_checked_runtime_pending",
+  "reference_evidence": "not_replayed",
+  "selection_status": "static_candidate",
+  "model_calls": 0,
+  "source_revision": "781a1da1ee41fb8edb0bed22f586d69111610edf",
+  "source_links": {
+    "dataset": "https://github.com/multimodal-art-projection/NL2RepoBench/tree/781a1da1ee41fb8edb0bed22f586d69111610edf/test_files/mechanicalsoup",
+    "environment": "ghcr.io/multimodal-art-projection/nl2repobench/mechanicalsoup:1.0"
+  },
+  "source_files_sha256": {
+    "start.md": "2b7792e9222e949350f36d5c2f731df9aacb0bb97f8888067658f4f36782ef17",
+    "test_case_count.txt": "89aa1e580023722db67646e8149eb246c748e180e34a1cf679ab0b41a416d904",
+    "test_commands.json": "3bd822b96ae432d75e8a3d09a40c856f17f3164f200f1eb0fee6b684be49ace9",
+    "test_files.json": "af7f0b2bd342822f2fa8e6a9fda610570f911f30d3108379ea4184c0866727c3"
+  },
+  "instruction_sha256": "2b7792e9222e949350f36d5c2f731df9aacb0bb97f8888067658f4f36782ef17",
+  "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/mechanicalsoup@sha256:54a9ee32015e3b67b09459f08ae752b7bd9f7920a78a2ffc5b2ba772ca8d60d6",
+  "official_test_paths": [
+    "tests"
+  ],
+  "official_test_commands": [
+    "pip install -e .",
+    "pytest --continue-on-collection-errors tests"
+  ],
+  "test_evidence": "official path list plus OCI manifest; tests seal during separate verifier image build",
+  "verification_status": "Harbor 0.26.0 config syntax checked, no image build or score run",
+  "category_labels": [
+    "网络协议、Web框架与接口",
+    "Web框架与接口",
+    "网页抓取与爬虫调度"
+  ]
+}

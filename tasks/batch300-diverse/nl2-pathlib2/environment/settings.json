@@ -1,0 +1,10 @@
+{
+  "distribution_names": [
+    "pathlib2"
+  ],
+  "module_names": [
+    "pathlib2"
+  ],
+  "test_roots": [],
+  "require_modules": []
+}

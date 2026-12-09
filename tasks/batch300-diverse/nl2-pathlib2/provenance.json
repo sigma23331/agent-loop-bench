@@ -1,0 +1,52 @@
+{
+  "task_id": "nl2-pathlib2",
+  "instance_id": "pathlib2",
+  "original_instance_id": "pathlib2",
+  "benchmark": "NL2RepoBench",
+  "repository": "pathlib2",
+  "repository_family": "pathlib2",
+  "task_path": "tasks/batch300-diverse/nl2-pathlib2",
+  "task_form": "from_scratch",
+  "difficulty": "medium",
+  "difficulty_confidence": "medium",
+  "difficulty_basis": "路径组合、访问和平台语义需要分别保持一致",
+  "goal": "实现基于对象的文件路径和平台兼容接口",
+  "category_ids": [
+    "UTIL",
+    "UTIL.filesystem",
+    "UTIL.filesystem.operations"
+  ],
+  "reference_available": false,
+  "reference_kind": "unavailable",
+  "preflight_status": "static_checked_runtime_pending",
+  "reference_evidence": "not_replayed",
+  "selection_status": "static_candidate",
+  "model_calls": 0,
+  "source_revision": "781a1da1ee41fb8edb0bed22f586d69111610edf",
+  "source_links": {
+    "dataset": "https://github.com/multimodal-art-projection/NL2RepoBench/tree/781a1da1ee41fb8edb0bed22f586d69111610edf/test_files/pathlib2",
+    "environment": "ghcr.io/multimodal-art-projection/nl2repobench/pathlib2:1.0"
+  },
+  "source_files_sha256": {
+    "start.md": "11dd14706a71d5eed2f694066f211546ce9fb0c192f8aa52dd0eaffff673ebe8",
+    "test_case_count.txt": "02e6295d8f522840f09b5194b3f023799ad6ed3306d9296005787e792224df20",
+    "test_commands.json": "97cf150f7a0ce56f7d5bbb9d6987e62413c1944209b983cbdec9360408693d8d",
+    "test_files.json": "af7f0b2bd342822f2fa8e6a9fda610570f911f30d3108379ea4184c0866727c3"
+  },
+  "instruction_sha256": "11dd14706a71d5eed2f694066f211546ce9fb0c192f8aa52dd0eaffff673ebe8",
+  "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/pathlib2@sha256:82a6649dd844244a64005c198148649222cac6f8792358a506c1f86f7a0948ba",
+  "official_test_paths": [
+    "tests"
+  ],
+  "official_test_commands": [
+    "pip install -e .",
+    "pytest --continue-on-collection-errors tests"
+  ],
+  "test_evidence": "official path list plus OCI manifest; tests seal during separate verifier image build",
+  "verification_status": "Harbor 0.26.0 config syntax checked, no image build or score run",
+  "category_labels": [
+    "通用工具、配置与数据结构",
+    "文件操作",
+    "文件操作"
+  ]
+}
