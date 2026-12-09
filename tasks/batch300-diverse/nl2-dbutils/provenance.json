@@ -1,0 +1,52 @@
+{
+  "task_id": "nl2-dbutils",
+  "instance_id": "dbutils",
+  "original_instance_id": "dbutils",
+  "benchmark": "NL2RepoBench",
+  "repository": "dbutils",
+  "repository_family": "dbutils",
+  "task_path": "tasks/batch300-diverse/nl2-dbutils",
+  "task_form": "from_scratch",
+  "difficulty": "hard",
+  "difficulty_confidence": "medium",
+  "difficulty_basis": "连接池、线程局部会话、断连恢复及数据库驱动接口相互约束",
+  "goal": "实现数据库连接的复用、共享及重建组件",
+  "category_ids": [
+    "DATA",
+    "DATA.database",
+    "DATA.database.sql_client"
+  ],
+  "reference_available": false,
+  "reference_kind": "unavailable",
+  "preflight_status": "static_checked_runtime_pending",
+  "reference_evidence": "not_replayed",
+  "selection_status": "static_candidate",
+  "model_calls": 0,
+  "source_revision": "781a1da1ee41fb8edb0bed22f586d69111610edf",
+  "source_links": {
+    "dataset": "https://github.com/multimodal-art-projection/NL2RepoBench/tree/781a1da1ee41fb8edb0bed22f586d69111610edf/test_files/dbutils",
+    "environment": "ghcr.io/multimodal-art-projection/nl2repobench/dbutils:1.0"
+  },
+  "source_files_sha256": {
+    "start.md": "d3f9f227b0c8d32fbed2638dc9e05b7c18e9731d3af46b42333d3dccdd652fea",
+    "test_case_count.txt": "dbae772db29058a88f9bd830e957c695347c41b6162a7eb9a9ea13def34be56b",
+    "test_commands.json": "3bd822b96ae432d75e8a3d09a40c856f17f3164f200f1eb0fee6b684be49ace9",
+    "test_files.json": "af7f0b2bd342822f2fa8e6a9fda610570f911f30d3108379ea4184c0866727c3"
+  },
+  "instruction_sha256": "d3f9f227b0c8d32fbed2638dc9e05b7c18e9731d3af46b42333d3dccdd652fea",
+  "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/dbutils@sha256:8794762c4581cb6862818baacd9f684a687ad275822b99d0257657b3b199e5f9",
+  "official_test_paths": [
+    "tests"
+  ],
+  "official_test_commands": [
+    "pip install -e .",
+    "pytest --continue-on-collection-errors tests"
+  ],
+  "test_evidence": "official path list plus OCI manifest; tests seal during separate verifier image build",
+  "verification_status": "Harbor 0.26.0 config syntax checked, no image build or score run",
+  "category_labels": [
+    "数据库与存储",
+    "数据库",
+    "SQL访问工具"
+  ]
+}

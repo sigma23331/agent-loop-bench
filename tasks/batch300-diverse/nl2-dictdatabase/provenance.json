@@ -1,0 +1,52 @@
+{
+  "task_id": "nl2-dictdatabase",
+  "instance_id": "dictdatabase",
+  "original_instance_id": "dictdatabase",
+  "benchmark": "NL2RepoBench",
+  "repository": "dictdatabase",
+  "repository_family": "dictdatabase",
+  "task_path": "tasks/batch300-diverse/nl2-dictdatabase",
+  "task_form": "from_scratch",
+  "difficulty": "medium",
+  "difficulty_confidence": "medium",
+  "difficulty_basis": "嵌套键、原子更新、文件状态及会话交互需配合",
+  "goal": "实现基于文件持久化的字典数据库",
+  "category_ids": [
+    "DATA",
+    "DATA.storage",
+    "DATA.storage.key_value"
+  ],
+  "reference_available": false,
+  "reference_kind": "unavailable",
+  "preflight_status": "static_checked_runtime_pending",
+  "reference_evidence": "not_replayed",
+  "selection_status": "static_candidate",
+  "model_calls": 0,
+  "source_revision": "781a1da1ee41fb8edb0bed22f586d69111610edf",
+  "source_links": {
+    "dataset": "https://github.com/multimodal-art-projection/NL2RepoBench/tree/781a1da1ee41fb8edb0bed22f586d69111610edf/test_files/dictdatabase",
+    "environment": "ghcr.io/multimodal-art-projection/nl2repobench/dictdatabase:1.0"
+  },
+  "source_files_sha256": {
+    "start.md": "13689fc88b7e6f3cbf8cbdc7c98209f94db7d33fbd4d5f0ddd6bc0d9f26c39d9",
+    "test_case_count.txt": "e2fa8f5b4364b8ef4dd1f26ab47105d908d06ec84d835e3d1aac404a63f1464a",
+    "test_commands.json": "3bd822b96ae432d75e8a3d09a40c856f17f3164f200f1eb0fee6b684be49ace9",
+    "test_files.json": "af7f0b2bd342822f2fa8e6a9fda610570f911f30d3108379ea4184c0866727c3"
+  },
+  "instruction_sha256": "13689fc88b7e6f3cbf8cbdc7c98209f94db7d33fbd4d5f0ddd6bc0d9f26c39d9",
+  "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/dictdatabase@sha256:823bcedc503f2cef1b47abe39c3a582d977376bd4b0343f011637de40dd80c7e",
+  "official_test_paths": [
+    "tests"
+  ],
+  "official_test_commands": [
+    "pip install -e .",
+    "pytest --continue-on-collection-errors tests"
+  ],
+  "test_evidence": "official path list plus OCI manifest; tests seal during separate verifier image build",
+  "verification_status": "Harbor 0.26.0 config syntax checked, no image build or score run",
+  "category_labels": [
+    "数据库与存储",
+    "存储组件",
+    "持久化键值存储"
+  ]
+}

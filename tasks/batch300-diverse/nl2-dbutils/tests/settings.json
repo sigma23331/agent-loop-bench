@@ -1,0 +1,12 @@
+{
+  "distribution_names": [
+    "dbutils"
+  ],
+  "module_names": [
+    "dbutils"
+  ],
+  "test_roots": [
+    "tests"
+  ],
+  "require_modules": []
+}

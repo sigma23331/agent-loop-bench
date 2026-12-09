@@ -1,0 +1,12 @@
+{
+  "distribution_names": [
+    "dictdatabase"
+  ],
+  "module_names": [
+    "dictdatabase"
+  ],
+  "test_roots": [
+    "tests"
+  ],
+  "require_modules": []
+}
