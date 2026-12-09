@@ -1,0 +1,12 @@
+{
+  "distribution_names": [
+    "tsfresh"
+  ],
+  "module_names": [
+    "tsfresh"
+  ],
+  "test_roots": [
+    "tests"
+  ],
+  "require_modules": []
+}

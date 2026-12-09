@@ -1,0 +1,52 @@
+{
+  "task_id": "nl2-trimming",
+  "instance_id": "trimming",
+  "original_instance_id": "trimming",
+  "benchmark": "NL2RepoBench",
+  "repository": "trimming",
+  "repository_family": "csv-trimming",
+  "task_path": "tasks/batch300-diverse/nl2-trimming",
+  "task_form": "from_scratch",
+  "difficulty": "medium",
+  "difficulty_confidence": "medium",
+  "difficulty_basis": "表格引用、过滤选项和一致的数据读写需要共同处理",
+  "goal": "裁剪和规范化 CSV 表格数据",
+  "category_ids": [
+    "DATA",
+    "DATA.storage",
+    "DATA.storage.tabular_exchange"
+  ],
+  "reference_available": false,
+  "reference_kind": "unavailable",
+  "preflight_status": "static_checked_runtime_pending",
+  "reference_evidence": "not_replayed",
+  "selection_status": "static_candidate",
+  "model_calls": 0,
+  "source_revision": "781a1da1ee41fb8edb0bed22f586d69111610edf",
+  "source_links": {
+    "dataset": "https://github.com/multimodal-art-projection/NL2RepoBench/tree/781a1da1ee41fb8edb0bed22f586d69111610edf/test_files/trimming",
+    "environment": "ghcr.io/multimodal-art-projection/nl2repobench/trimming:1.0"
+  },
+  "source_files_sha256": {
+    "start.md": "9a2cc46f72fe6d7036a0e2e75c50263711555d70c0be660667ee7cc2ca38957d",
+    "test_case_count.txt": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+    "test_commands.json": "3bd822b96ae432d75e8a3d09a40c856f17f3164f200f1eb0fee6b684be49ace9",
+    "test_files.json": "af7f0b2bd342822f2fa8e6a9fda610570f911f30d3108379ea4184c0866727c3"
+  },
+  "instruction_sha256": "9a2cc46f72fe6d7036a0e2e75c50263711555d70c0be660667ee7cc2ca38957d",
+  "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/trimming@sha256:c92870271733eac4093fba9d6738056dc458ee443f073127234e09e69f053db4",
+  "official_test_paths": [
+    "tests"
+  ],
+  "official_test_commands": [
+    "pip install -e .",
+    "pytest --continue-on-collection-errors tests"
+  ],
+  "test_evidence": "official path list plus OCI manifest; tests seal during separate verifier image build",
+  "verification_status": "Harbor 0.26.0 config syntax checked, no image build or score run",
+  "category_labels": [
+    "数据库与存储",
+    "存储组件",
+    "表格数据交换"
+  ]
+}

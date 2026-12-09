@@ -1,0 +1,52 @@
+{
+  "task_id": "nl2-tsfresh",
+  "instance_id": "tsfresh",
+  "original_instance_id": "tsfresh",
+  "benchmark": "NL2RepoBench",
+  "repository": "tsfresh",
+  "repository_family": "tsfresh",
+  "task_path": "tasks/batch300-diverse/nl2-tsfresh",
+  "task_form": "from_scratch",
+  "difficulty": "hard",
+  "difficulty_confidence": "medium",
+  "difficulty_basis": "分组时间序列、分布式提取、特征映射和显著性筛选需要协同",
+  "goal": "实现时间序列特征提取与统计筛选体系",
+  "category_ids": [
+    "SCI",
+    "SCI.dataframe",
+    "SCI.dataframe.analysis"
+  ],
+  "reference_available": false,
+  "reference_kind": "unavailable",
+  "preflight_status": "static_checked_runtime_pending",
+  "reference_evidence": "not_replayed",
+  "selection_status": "static_candidate",
+  "model_calls": 0,
+  "source_revision": "781a1da1ee41fb8edb0bed22f586d69111610edf",
+  "source_links": {
+    "dataset": "https://github.com/multimodal-art-projection/NL2RepoBench/tree/781a1da1ee41fb8edb0bed22f586d69111610edf/test_files/tsfresh",
+    "environment": "ghcr.io/multimodal-art-projection/nl2repobench/tsfresh:1.0"
+  },
+  "source_files_sha256": {
+    "start.md": "dc1689a734028b177cda85556ed8d95413206d3985c8476f783f341e3aa70c2e",
+    "test_case_count.txt": "8d1ede4f889e0ed6f0823d8c1821905b9de37a0f851dc270df0dbf72b3c93641",
+    "test_commands.json": "3bd822b96ae432d75e8a3d09a40c856f17f3164f200f1eb0fee6b684be49ace9",
+    "test_files.json": "af7f0b2bd342822f2fa8e6a9fda610570f911f30d3108379ea4184c0866727c3"
+  },
+  "instruction_sha256": "dc1689a734028b177cda85556ed8d95413206d3985c8476f783f341e3aa70c2e",
+  "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/tsfresh@sha256:8f94130037f814033e7632fc4e3271b171e3c69b1d7fd795e7b3010ec477b950",
+  "official_test_paths": [
+    "tests"
+  ],
+  "official_test_commands": [
+    "pip install -e .",
+    "pytest --continue-on-collection-errors tests"
+  ],
+  "test_evidence": "official path list plus OCI manifest; tests seal during separate verifier image build",
+  "verification_status": "Harbor 0.26.0 config syntax checked, no image build or score run",
+  "category_labels": [
+    "科学计算、数据分析与处理",
+    "数据处理",
+    "统计建模与数据比较"
+  ]
+}

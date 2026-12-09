@@ -1,0 +1,13 @@
+{
+  "distribution_names": [
+    "csv-trimming",
+    "trimming"
+  ],
+  "module_names": [
+    "csv_trimming"
+  ],
+  "test_roots": [
+    "tests"
+  ],
+  "require_modules": []
+}
