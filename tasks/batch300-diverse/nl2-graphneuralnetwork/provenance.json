@@ -1,0 +1,52 @@
+{
+  "task_id": "nl2-graphneuralnetwork",
+  "instance_id": "graphneuralnetwork",
+  "original_instance_id": "graphneuralnetwork",
+  "benchmark": "NL2RepoBench",
+  "repository": "graphneuralnetwork",
+  "repository_family": "gnn",
+  "task_path": "tasks/batch300-diverse/nl2-graphneuralnetwork",
+  "task_form": "from_scratch",
+  "difficulty": "hard",
+  "difficulty_confidence": "medium",
+  "difficulty_basis": "邻接图、张量传播、模型模块和指标计算需兼容",
+  "goal": "实现节点图结构传播与图神经网络模型训练接口",
+  "category_ids": [
+    "ML",
+    "ML.training",
+    "ML.training.graph_neural_network"
+  ],
+  "reference_available": false,
+  "reference_kind": "unavailable",
+  "preflight_status": "static_checked_runtime_pending",
+  "reference_evidence": "not_replayed",
+  "selection_status": "static_candidate",
+  "model_calls": 0,
+  "source_revision": "781a1da1ee41fb8edb0bed22f586d69111610edf",
+  "source_links": {
+    "dataset": "https://github.com/multimodal-art-projection/NL2RepoBench/tree/781a1da1ee41fb8edb0bed22f586d69111610edf/test_files/graphneuralnetwork",
+    "environment": "ghcr.io/multimodal-art-projection/nl2repobench/graphneuralnetwork:1.0"
+  },
+  "source_files_sha256": {
+    "start.md": "0445dbf713ce9499b3681935b9f4fb811efea3127e1a0d8a1f88773d2ab1e685",
+    "test_case_count.txt": "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a",
+    "test_commands.json": "3bd822b96ae432d75e8a3d09a40c856f17f3164f200f1eb0fee6b684be49ace9",
+    "test_files.json": "af7f0b2bd342822f2fa8e6a9fda610570f911f30d3108379ea4184c0866727c3"
+  },
+  "instruction_sha256": "0445dbf713ce9499b3681935b9f4fb811efea3127e1a0d8a1f88773d2ab1e685",
+  "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/graphneuralnetwork@sha256:6388582535fd9c56af5a69eef057a136c3ec4ae54ae26156b6db843286d62152",
+  "official_test_paths": [
+    "tests"
+  ],
+  "official_test_commands": [
+    "pip install -e .",
+    "pytest --continue-on-collection-errors tests"
+  ],
+  "test_evidence": "official path list plus OCI manifest; tests seal during separate verifier image build",
+  "verification_status": "Harbor 0.26.0 config syntax checked, no image build or score run",
+  "category_labels": [
+    "机器学习／AI软件",
+    "训练与优化",
+    "图神经网络与邻居消息传播"
+  ]
+}

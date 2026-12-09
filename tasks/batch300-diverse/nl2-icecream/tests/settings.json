@@ -1,0 +1,12 @@
+{
+  "distribution_names": [
+    "icecream"
+  ],
+  "module_names": [
+    "icecream"
+  ],
+  "test_roots": [
+    "tests"
+  ],
+  "require_modules": []
+}

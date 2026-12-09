@@ -1,0 +1,13 @@
+{
+  "distribution_names": [
+    "gnn",
+    "graphneuralnetwork"
+  ],
+  "module_names": [
+    "gnn"
+  ],
+  "test_roots": [
+    "tests"
+  ],
+  "require_modules": []
+}

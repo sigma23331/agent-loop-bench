@@ -1,0 +1,52 @@
+{
+  "task_id": "nl2-icecream",
+  "instance_id": "icecream",
+  "original_instance_id": "icecream",
+  "benchmark": "NL2RepoBench",
+  "repository": "icecream",
+  "repository_family": "icecream",
+  "task_path": "tasks/batch300-diverse/nl2-icecream",
+  "task_form": "from_scratch",
+  "difficulty": "medium",
+  "difficulty_confidence": "medium",
+  "difficulty_basis": "源表达式恢复、格式分派、前缀和重定向之间有多个接口",
+  "goal": "实现 Python 调试输出与调用表达式捕获工具",
+  "category_ids": [
+    "DEV",
+    "DEV.language",
+    "DEV.language.runtime_inspection"
+  ],
+  "reference_available": false,
+  "reference_kind": "unavailable",
+  "preflight_status": "static_checked_runtime_pending",
+  "reference_evidence": "not_replayed",
+  "selection_status": "static_candidate",
+  "model_calls": 0,
+  "source_revision": "781a1da1ee41fb8edb0bed22f586d69111610edf",
+  "source_links": {
+    "dataset": "https://github.com/multimodal-art-projection/NL2RepoBench/tree/781a1da1ee41fb8edb0bed22f586d69111610edf/test_files/icecream",
+    "environment": "ghcr.io/multimodal-art-projection/nl2repobench/icecream:1.0"
+  },
+  "source_files_sha256": {
+    "start.md": "bec5562e635e5b1bb39d391207ac56ff39dc6032c596491354206670e1419afe",
+    "test_case_count.txt": "d59eced1ded07f84c145592f65bdf854358e009c5cd705f5215bf18697fed103",
+    "test_commands.json": "3bd822b96ae432d75e8a3d09a40c856f17f3164f200f1eb0fee6b684be49ace9",
+    "test_files.json": "af7f0b2bd342822f2fa8e6a9fda610570f911f30d3108379ea4184c0866727c3"
+  },
+  "instruction_sha256": "bec5562e635e5b1bb39d391207ac56ff39dc6032c596491354206670e1419afe",
+  "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/icecream@sha256:dde2856313cf8fb3bf009ae690aa06d23fd25a14fd52e12c7f5f801903942243",
+  "official_test_paths": [
+    "tests"
+  ],
+  "official_test_commands": [
+    "pip install -e .",
+    "pytest --continue-on-collection-errors tests"
+  ],
+  "test_evidence": "official path list plus OCI manifest; tests seal during separate verifier image build",
+  "verification_status": "Harbor 0.26.0 config syntax checked, no image build or score run",
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "语言与代码分析",
+    "运行时检查与调试"
+  ]
+}
