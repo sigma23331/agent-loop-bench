@@ -1,0 +1,86 @@
+{
+  "task_id": "longcli-61810_net",
+  "display_id": "longcli-61810_net",
+  "instance_id": "61810_net",
+  "benchmark": "LongCLI-Bench",
+  "repository": "mit-pdos/xv6-riscv",
+  "repository_group": "mit-pdos/xv6-riscv",
+  "repository_family": "mit-pdos/xv6-riscv",
+  "task_form": "project_completion",
+  "task_path": "tasks/batch300-diverse/longcli-61810_net",
+  "goal": "Implement xv6 E1000 packet send and receive support",
+  "summary": "Implement xv6 E1000 packet send and receive support",
+  "difficulty": "hard",
+  "difficulty_confidence": "low",
+  "difficulty_basis": {
+    "starter_files": 87,
+    "grading_workflow": "make",
+    "source_test_files": 5
+  },
+  "metrics": {
+    "starter_files": 87,
+    "grading_workflow": "make",
+    "source_test_files": 5
+  },
+  "category_labels": [
+    "网络协议、Web框架与接口",
+    "网络协议",
+    "网络设备驱动"
+  ],
+  "taxon": "系统操作与执行控制",
+  "source": {
+    "repository": "finyorko/longcli-bench",
+    "revision": "2015f37b5c458f2562354de6b415e9182c91af64",
+    "task_directory": "tasks_long_cli/61810_net",
+    "starter_tree_sha256": "ed2473223927fe9ccadd3fd0fad74ded110cd5b35e507f4fdc4e21f5a9074344",
+    "upstream_test_sha256": {
+      "f2p.py": "0735c6db5beed448442206785ba0afa687bfa54a324d0cedd6db24161c223a0c",
+      "grade-lab-net": "faf8be677b18d2dd1b53a82f164b386dd6295b7a19935f4589328845aae84b43",
+      "gradelib.py": "7787d888199838fd9ab2cc19edd55f55d8b7cdee8c3c3d0860032a417106f8d9",
+      "p2p.py": "f164da415531959a3c4c3e4422b87824ee44d8fa45cd2a9210f9efce04190826",
+      "score_utils.py": "3d0b6eef0276a26f83d9641c78204abc697c91c82416875201b8726b7be0dd59"
+    },
+    "upstream_runner_sha256": "51f4e469d2c0ff5f46329d794d2583bf8958346a9f4fb2fad98c70d0ca19ca2b"
+  },
+  "reference_status": "not_run",
+  "preflight_status": "static_only",
+  "execution_status": "not_run",
+  "controls": {},
+  "model_calls": 0,
+  "eligible": true,
+  "reasons": [],
+  "selection_status": "candidate",
+  "reference_available": false,
+  "reference_kind": "official_solution_empty",
+  "image_lock": {
+    "image": "ghcr.io/laude-institute/t-bench/ubuntu-24-04:20250624",
+    "status": "resolved",
+    "tag_manifest_sha256": "sha256:d34916434f1304da8b1fc7aeb547d1bee53770a4c4fe0ff4637eaca293d648d5",
+    "platform_digest": "sha256:9ae5033b4f62fbffd63896353f2c8e02939764fac81311608e4e731f0b4a8db5",
+    "platform": "linux/amd64",
+    "reference": "ghcr.io/laude-institute/t-bench/ubuntu-24-04:20250624@sha256:9ae5033b4f62fbffd63896353f2c8e02939764fac81311608e4e731f0b4a8db5"
+  },
+  "file_sha256": {
+    "environment/Dockerfile": "3b3686afd5cf512f5da24a3623a03cdaae6bc28230078b24f3dd1fd3b907f9db",
+    "environment/INSTRUCTION.md": "8808deaafcbefaaf61b59e60da195359557f70197373d318b84a5446458a8a18",
+    "environment/starter.tar.gz": "b6ee2e03bf8835274044de2e36aca098476f20228b5c1c23622ddf9ee62baa79",
+    "instruction.md": "8808deaafcbefaaf61b59e60da195359557f70197373d318b84a5446458a8a18",
+    "preflight-case.json": "9dac5dcc387e012fea76c24f6dc42a4fbca2f0b819c3001ab870333efd7106cb",
+    "task.toml": "e8450b5c0a27cebf77e4741a18eb03bf9d74ff8b21658cb33d3708b39f9a52cb",
+    "tests/batch-spec.json": "3995f7296d1d988ff6fefefbb00693335df3b7ed9f2fd2f726b81bac72975fc0",
+    "tests/check.py": "f00883139e4fb30bb29c598ee2925d22d335d5621d8779bfd1cb66ee2fd7cd92",
+    "tests/original/f2p.py": "0735c6db5beed448442206785ba0afa687bfa54a324d0cedd6db24161c223a0c",
+    "tests/original/grade-lab-net": "faf8be677b18d2dd1b53a82f164b386dd6295b7a19935f4589328845aae84b43",
+    "tests/original/gradelib.py": "7787d888199838fd9ab2cc19edd55f55d8b7cdee8c3c3d0860032a417106f8d9",
+    "tests/original/p2p.py": "f164da415531959a3c4c3e4422b87824ee44d8fa45cd2a9210f9efce04190826",
+    "tests/original/score_utils.py": "3d0b6eef0276a26f83d9641c78204abc697c91c82416875201b8726b7be0dd59",
+    "tests/original-run-tests.sh": "51f4e469d2c0ff5f46329d794d2583bf8958346a9f4fb2fad98c70d0ca19ca2b",
+    "tests/test.sh": "6bbc5da67c51436e298e696545aaa2cc8f51cc1a29ee142e2f9c36e9c89f0224"
+  },
+  "category_ids": [
+    "NET",
+    "NET.protocol",
+    "NET.protocol.device_driver"
+  ],
+  "classification_basis": "Task objective, mapped to frozen three-level taxonomy with recorded leaf extensions."
+}

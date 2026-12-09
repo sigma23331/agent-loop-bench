@@ -1,0 +1,82 @@
+{
+  "task_id": "longcli-ap1400_2_hw35",
+  "display_id": "longcli-ap1400_2_hw35",
+  "instance_id": "ap1400_2_hw35",
+  "benchmark": "LongCLI-Bench",
+  "repository": "longcli-bench/ap1400-2",
+  "repository_group": "longcli-bench/ap1400-2",
+  "repository_family": "longcli-bench/ap1400-2",
+  "task_form": "project_completion",
+  "task_path": "tasks/batch300-diverse/longcli-ap1400_2_hw35",
+  "goal": "Complete both AP1400 C++ Homework 3 and Homework 5 components",
+  "summary": "Complete both AP1400 C++ Homework 3 and Homework 5 components",
+  "difficulty": "hard",
+  "difficulty_confidence": "low",
+  "difficulty_basis": {
+    "starter_files": 23,
+    "grading_workflow": "compiler",
+    "source_test_files": 3
+  },
+  "metrics": {
+    "starter_files": 23,
+    "grading_workflow": "compiler",
+    "source_test_files": 3
+  },
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "语言与代码分析",
+    "C++ 程序设计练习"
+  ],
+  "taxon": "开发工具与编程语言",
+  "source": {
+    "repository": "finyorko/longcli-bench",
+    "revision": "2015f37b5c458f2562354de6b415e9182c91af64",
+    "task_directory": "tasks_long_cli/ap1400_2_hw35",
+    "starter_tree_sha256": "383ea7a6495766f9174093061e5399523537eccafe982739f622359f79846483",
+    "upstream_test_sha256": {
+      "f2p.py": "949a5f19e3f08cd11ed2c3d24f964874d37c58c394092bd74fba92f46581a684",
+      "p2p.py": "9b78dfb1be1c639160a90a3199fb37006e7699a92b4717007bd60ff0513ac6ce",
+      "score_utils.py": "44cda56330da6ce4da66e08c3cec119d28367f7f4bca016255392fd50c8d73f6"
+    },
+    "upstream_runner_sha256": "49a0e2a7130081f4793286cb39dd70056adcab311607db46ce6b8954eb9a5166"
+  },
+  "reference_status": "not_run",
+  "preflight_status": "static_only",
+  "execution_status": "not_run",
+  "controls": {},
+  "model_calls": 0,
+  "eligible": true,
+  "reasons": [],
+  "selection_status": "candidate",
+  "reference_available": false,
+  "reference_kind": "official_solution_empty",
+  "image_lock": {
+    "image": "ghcr.io/laude-institute/t-bench/ubuntu-24-04:20250624",
+    "status": "resolved",
+    "tag_manifest_sha256": "sha256:d34916434f1304da8b1fc7aeb547d1bee53770a4c4fe0ff4637eaca293d648d5",
+    "platform_digest": "sha256:9ae5033b4f62fbffd63896353f2c8e02939764fac81311608e4e731f0b4a8db5",
+    "platform": "linux/amd64",
+    "reference": "ghcr.io/laude-institute/t-bench/ubuntu-24-04:20250624@sha256:9ae5033b4f62fbffd63896353f2c8e02939764fac81311608e4e731f0b4a8db5"
+  },
+  "file_sha256": {
+    "environment/Dockerfile": "92ee6a94f2c36335a69eb57dfb3b8299f98bbe8e4bcae7594dad00336f8ff987",
+    "environment/INSTRUCTION.md": "744e207b9dcaac2fa956f70b189cdc41822c61d99bc4775c5d34f72b075fc550",
+    "environment/starter.tar.gz": "58e31f6390edc9416fcac3bf1b0da9b8cc649787fef72f156ec287e7dd2ffd0a",
+    "instruction.md": "744e207b9dcaac2fa956f70b189cdc41822c61d99bc4775c5d34f72b075fc550",
+    "preflight-case.json": "9dac5dcc387e012fea76c24f6dc42a4fbca2f0b819c3001ab870333efd7106cb",
+    "task.toml": "07977390ce8b33d68e607a70dc6a9bf6cf85e1222f5c3d0474d1998e0098ce70",
+    "tests/check.py": "bf29d310d9d142083d185408ee01e5282fbb509662dcf99a9adf3cc353c0aaaf",
+    "tests/official-test-adapted.sh": "3b666f4eb28c39c16f755426c5a11f92d6b26b7b21132d4390e02a542fdb7745",
+    "tests/original/f2p.py": "949a5f19e3f08cd11ed2c3d24f964874d37c58c394092bd74fba92f46581a684",
+    "tests/original/p2p.py": "9b78dfb1be1c639160a90a3199fb37006e7699a92b4717007bd60ff0513ac6ce",
+    "tests/original/score_utils.py": "44cda56330da6ce4da66e08c3cec119d28367f7f4bca016255392fd50c8d73f6",
+    "tests/original-run-tests.sh": "49a0e2a7130081f4793286cb39dd70056adcab311607db46ce6b8954eb9a5166",
+    "tests/test.sh": "6bbc5da67c51436e298e696545aaa2cc8f51cc1a29ee142e2f9c36e9c89f0224"
+  },
+  "category_ids": [
+    "DEV",
+    "DEV.language",
+    "DEV.language.cpp_coursework"
+  ],
+  "classification_basis": "Task objective, mapped to frozen three-level taxonomy with recorded leaf extensions."
+}

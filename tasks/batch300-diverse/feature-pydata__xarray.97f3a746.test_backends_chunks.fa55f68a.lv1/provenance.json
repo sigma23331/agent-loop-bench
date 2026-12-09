@@ -1,0 +1,71 @@
+{
+  "benchmark": "FeatureBench V1.1",
+  "instance_id": "pydata__xarray.97f3a746.test_backends_chunks.fa55f68a.lv1",
+  "repository": "pydata/xarray",
+  "dataset": "LiberCoders/FeatureBench",
+  "dataset_pointer": "configs/batch50/source-rows.json.gz",
+  "dataset_sha256": "0030128bb808f3f25155e1c0cdc4823a397f8321454112af29a85830f55175b1",
+  "split": "feature",
+  "row_ordinal_one_based": 98,
+  "source_row_sha256": "e62c372cb3148c4b4aa58a35a9e5e3f605377d3384ae2b18866016eb13388f9f",
+  "origin_url": "https://codeload.github.com/pydata/xarray/tar.gz/97f3a7465a66638f68129581b658853a3992dd89",
+  "base_commit": "97f3a7465a66638f68129581b658853a3992dd89",
+  "origin_archive_sha256": "77517fc26cef125d2673a86351def3814e04ed7127b95b9843a0bdc778d3e6ea",
+  "image": {
+    "reference": "libercoders/featurebench-specs_xarray-instance_62de996a@sha256:075803e6495efc4aa64c015effcae52986a62352655127f69a262dfbedfbb7d7",
+    "tag": "libercoders/featurebench-specs_xarray-instance_62de996a",
+    "tag_manifest": "sha256:075803e6495efc4aa64c015effcae52986a62352655127f69a262dfbedfbb7d7",
+    "platform": "linux/amd64",
+    "config": "sha256:e21d60eb6e1737c874c1219b042d491511c12814e53b64003525e27365946c3e",
+    "workdir": "/testbed/",
+    "user": null,
+    "env_keys": [
+      "PATH",
+      "TZ"
+    ],
+    "diff_ids": 19
+  },
+  "prompt_sha256": "8ecf3a4a218dfae856e7eac52e5df4fda27fa46cb1390af658d88ce5aece87cd",
+  "mask_sha256": "ffb499ab35e39b8fe2a68f698641fc88b7735d9cad9be075ffcb15a91a1666ee",
+  "test_patch_sha256": "395ee82a3760c198c4a3fadc91b25c085335d8c6294d2a50bbe0d6f214e5dc15",
+  "fail_to_pass": [
+    "xarray/tests/test_backends_chunks.py"
+  ],
+  "pass_to_pass": [
+    "xarray/tests/test_utils.py",
+    "xarray/tests/test_typed_ops.py",
+    "xarray/tests/test_print_versions.py",
+    "xarray/tests/test_assertions.py",
+    "xarray/tests/test_error_messages.py"
+  ],
+  "official_test_command": "pytest -rA --tb=short --color=no",
+  "reference_kind": "original_complete_base_before_mask",
+  "static_checks": [
+    "source mask and test deletion patch apply check",
+    "recovered original tests and reference checksummed",
+    "source and verifier Python syntax",
+    "Harbor TOML and shell syntax",
+    "publisher amd64 image manifest and configuration metadata"
+  ],
+  "runtime_pending": true,
+  "tasks_executed": 0,
+  "model_calls": 0,
+  "image_layers_pulled": 0,
+  "task_file_sha256": {
+    "environment/Dockerfile": "9914cba2f088561d169fe58ad2ad1ca9c74c6222154bcc18948a9094ac062f76",
+    "environment/docker-compose.yaml": "bb1591ee506eb7599b5d372b5d331c4dfd74919d40934270f844b74dfa55f679",
+    "environment/feature-start.json": "61b778646369a234f671e2f4015948f688ac40068727808356c4b2d36dea67ac",
+    "environment/masked-overlay.tar.gz": "5969f92b316a305019ec7e47b5f7638ac6e43330f48adc80465fc2e4dfa50b88",
+    "environment/setup.py": "d152788edf34b02d98d46074b74a769290769645c547e6c959e74f144bba2f64",
+    "instruction.md": "8ecf3a4a218dfae856e7eac52e5df4fda27fa46cb1390af658d88ce5aece87cd",
+    "preflight-case.json": "3d04088191d68ad0475ac316383bc641ddc688e63e15283152e09ec7a6622184",
+    "solution/reference.json": "c23737cf31bdf9f39f680939b6623a658a5d8a048f1ee3fa6b17d8bebe2376bd",
+    "solution/reference.tar.gz": "030457a1d9c4b5c2024c0ff6015dfb70aba7430a0c3adb3db4d6ccea1787a31d",
+    "solution/solve.sh": "46c8f129f53c12795bc434cd2b7d4e4fe0b0442501bb0dd63b505c372548ea53",
+    "task.toml": "54d3bf71fa99491dc40c33dfddca46a6b5e23f61e7330341a18b7e58b3a8df4a",
+    "tests/check.py": "21ce800f0079e8b5697a13c8135ada736bbf8d6f119c805d43ce318d33ed0794",
+    "tests/original-tests.tar.gz": "a32c325f27bf0602d34a3528b3539005dadc372fc48a67fe89ea3c08268e923c",
+    "tests/test.sh": "528b050971e0428ea75035c08586eebd7ba9eb908a1b869bae6fc7481b9980f1",
+    "tests/verifier-spec.json": "84f94185e6a10b718bda6819959b23201df389e84aa598d291027b1ee774a7aa"
+  }
+}

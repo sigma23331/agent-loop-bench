@@ -1,0 +1,29 @@
+{
+  "files": {
+    "src/hatch/cli/application.py": "8a9bd72eeb12cc98900efdea8eb7b3828fd4ff824b91a2e887af999c3fad9478",
+    "src/hatch/cli/fmt/core.py": "c18d9ba8527c600a248ef57c5413721505e3a2ee1d94b43e711f2adeb8cb9b07",
+    "src/hatch/cli/terminal.py": "5c264bfb93d88d5314527ceb985cca8033012dae70ac3b80a5fe65f5c756909d",
+    "src/hatch/env/collectors/default.py": "15f20c7dba9160be9be482ab7826b44ee6821ae41b0aad09b4c90adbf9f2fef0",
+    "src/hatch/env/collectors/plugin/hooks.py": "6c3cf6484dbfdee8c5f4c039ec98c77b4fd54ca9b22ea802bb9ba280a78be1a7",
+    "src/hatch/env/collectors/plugin/interface.py": "34c50340b07b2c85955ccbc67eaae7e5de2501dd0d1a9ea8ef2f7ee053cc27cd",
+    "src/hatch/env/context.py": "3caac5c91f55ed587895c7136f9e53502ed6d88bca65c366dc55b803653b990c",
+    "src/hatch/env/internal/__init__.py": "baff84986e39f800b2ec13ed337c37103788ca0889d59b0616ad4fcd6a9553cf",
+    "src/hatch/env/plugin/hooks.py": "e1866b9a20634e2dec7a67907262c7ce2731288968e65fbd7509ec175ca64d76",
+    "src/hatch/env/plugin/interface.py": "322f24ef22fe9414f0b750bdee63c3a7aba8c15caa84207170937f97452389c9",
+    "src/hatch/env/utils.py": "f173dcfe60cb25442f5d1062938787a60fbd39c96f5a86f264b2fde392bda4b9",
+    "src/hatch/env/virtual.py": "641f0579016b27cd7471275705f4432d65d1dfb2ff86d372495d74568c037cfc",
+    "src/hatch/plugin/manager.py": "99a9db450120f89eb6edbdc6260cfec4aa871e3d4fb7c7f8d32cd4866cf73e54",
+    "src/hatch/project/config.py": "a3166c2888d05733d604059f84d79bfd7b1f336a1b459ff970256f3f1a8edb30",
+    "src/hatch/project/core.py": "03dead1891cf2bcf09ab6f4c894bf88bcb72a4d8652d2925ebf97a3558b5f607",
+    "src/hatch/project/env.py": "92e37d3488824ee7dd7f142005472aa6a8e6b43f0907ba420dec8d358003e62a",
+    "src/hatch/template/default.py": "e09a956ebc56bba9ed2a9e88064d442f195ebf03d486ce26c5a7a9c47218165c",
+    "src/hatch/template/plugin/interface.py": "3690f8d35bc27fc1e08e87cc02b71000471b373ad015b0efcb90d6e025d44f37",
+    "src/hatch/utils/env.py": "0e6e1d33fdb032c5fafcb049a4ed10c776ef42dff4578a29548e5d14d93a8bda",
+    "src/hatch/utils/platform.py": "31fc89ba716ac1f603ffa2c975272b160b40bf05a33486e0f918167cce7f3549",
+    "src/hatch/utils/shells.py": "96428af33a9e975f1d058ba5d4318d32a2c71191f1957ee383ce827dc0f037ce",
+    "src/hatch/utils/toml.py": "200e4820197436a6b243cdcbb828b157e9d70fff8bd5a1245b038d6cb0cc48ae",
+    "src/hatch/venv/core.py": "12bd0aab73d4989962902d928686958283f286f72a0c591b34475613f471f066",
+    "tests/helpers/helpers.py": "ec7280bdc12255b9949e2427182a40707e93bfbaeb704c22d044861d5f97cf76"
+  },
+  "remove": []
+}

@@ -1,0 +1,28 @@
+{
+  "original_source_file_sha256": {
+    "src/hatch/cli/dep/__init__.py": "b845d8d7f4224774d04e40a07240b75832e90f687062de6025640febcb873639",
+    "src/hatch/cli/terminal.py": "5c264bfb93d88d5314527ceb985cca8033012dae70ac3b80a5fe65f5c756909d",
+    "src/hatch/env/plugin/interface.py": "322f24ef22fe9414f0b750bdee63c3a7aba8c15caa84207170937f97452389c9",
+    "src/hatch/env/virtual.py": "641f0579016b27cd7471275705f4432d65d1dfb2ff86d372495d74568c037cfc",
+    "src/hatch/project/core.py": "03dead1891cf2bcf09ab6f4c894bf88bcb72a4d8652d2925ebf97a3558b5f607",
+    "src/hatch/utils/dep.py": "00a50d73a27e8b6c971ddd818e54b9557bc696257f2030bd05dcd9b1f24bfeb5",
+    "src/hatch/utils/metadata.py": "385a9521222cdf422c3915f1b24df54ee7b2487599a39916b6e5c7f666c907a9",
+    "tests/workspaces/test_config.py": "5bc46ef6bf4706a4e807f1e2b248cd4157b9e3d2aaa1a05b8c318d9b3661fd24"
+  },
+  "mask_deleted_files": [],
+  "withheld_test_files": [
+    "tests/workspaces/test_config.py"
+  ],
+  "masked_file_sha256": {
+    "src/hatch/cli/dep/__init__.py": "10d8109b70b0658e64b62f5b2ec1fbc9cde9d7d1b11b74c35b04fd2ff1031be9",
+    "src/hatch/cli/terminal.py": "d530768e192ee2e6732ce2562367ea7528187f7a4476c8f77407fed219247deb",
+    "src/hatch/env/plugin/interface.py": "9ba580d5c0bb315d8faae6f86165e02b838659172c77f3b4163e95f5d0fa0f5c",
+    "src/hatch/env/virtual.py": "0acaefee661575bb343529389960dffcee4cf431b67e250172ebe9d76926f637",
+    "src/hatch/project/core.py": "2643ead7c3f69df11af2184474b9eafc94da601d5a9b7023b32f8aff9dfe7a02",
+    "src/hatch/utils/dep.py": "dca34a8b16e7745e13e45e2d2bc01416a8b8ace0b578aa867de0f346022675b0",
+    "src/hatch/utils/metadata.py": "64f3061bfeee1313ed0892ebdd2f48e853e2797a1ae5063b440335fb694547ff"
+  },
+  "editable_packages": [
+    "src/hatch"
+  ]
+}

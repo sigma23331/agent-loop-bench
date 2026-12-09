@@ -1,0 +1,86 @@
+{
+  "task_id": "longcli-61810_mmap",
+  "display_id": "longcli-61810_mmap",
+  "instance_id": "61810_mmap",
+  "benchmark": "LongCLI-Bench",
+  "repository": "mit-pdos/xv6-riscv",
+  "repository_group": "mit-pdos/xv6-riscv",
+  "repository_family": "mit-pdos/xv6-riscv",
+  "task_form": "project_completion",
+  "task_path": "tasks/batch300-diverse/longcli-61810_mmap",
+  "goal": "Implement xv6 mmap and munmap with lazy file-backed mappings",
+  "summary": "Implement xv6 mmap and munmap with lazy file-backed mappings",
+  "difficulty": "hard",
+  "difficulty_confidence": "low",
+  "difficulty_basis": {
+    "starter_files": 78,
+    "grading_workflow": "make",
+    "source_test_files": 5
+  },
+  "metrics": {
+    "starter_files": 78,
+    "grading_workflow": "make",
+    "source_test_files": 5
+  },
+  "category_labels": [
+    "操作系统与底层系统",
+    "内存与地址空间",
+    "文件内存映射"
+  ],
+  "taxon": "系统操作与执行控制",
+  "source": {
+    "repository": "finyorko/longcli-bench",
+    "revision": "2015f37b5c458f2562354de6b415e9182c91af64",
+    "task_directory": "tasks_long_cli/61810_mmap",
+    "starter_tree_sha256": "55b55662492f58f7467a1344025099b130adde0d75221fc178cb28ac71c310dd",
+    "upstream_test_sha256": {
+      "f2p.py": "0735c6db5beed448442206785ba0afa687bfa54a324d0cedd6db24161c223a0c",
+      "grade-lab-mmap": "8542f2bc78e41423f2b99a0d5486dcc1f9f6a30aee6a8d9952298624d2ab8a83",
+      "gradelib.py": "7787d888199838fd9ab2cc19edd55f55d8b7cdee8c3c3d0860032a417106f8d9",
+      "p2p.py": "a16519ea8d6eac84e974a6a43df3db343a2f818ebe3201f917663b89c4b4985a",
+      "score_utils.py": "3d0b6eef0276a26f83d9641c78204abc697c91c82416875201b8726b7be0dd59"
+    },
+    "upstream_runner_sha256": "87bec9e632292a0c0ae5ba2712e6b0547f080c2f0694a7aadfd77d9e04fcee52"
+  },
+  "reference_status": "not_run",
+  "preflight_status": "static_only",
+  "execution_status": "not_run",
+  "controls": {},
+  "model_calls": 0,
+  "eligible": true,
+  "reasons": [],
+  "selection_status": "candidate",
+  "reference_available": false,
+  "reference_kind": "official_solution_empty",
+  "image_lock": {
+    "image": "ghcr.io/laude-institute/t-bench/ubuntu-24-04:20250624",
+    "status": "resolved",
+    "tag_manifest_sha256": "sha256:d34916434f1304da8b1fc7aeb547d1bee53770a4c4fe0ff4637eaca293d648d5",
+    "platform_digest": "sha256:9ae5033b4f62fbffd63896353f2c8e02939764fac81311608e4e731f0b4a8db5",
+    "platform": "linux/amd64",
+    "reference": "ghcr.io/laude-institute/t-bench/ubuntu-24-04:20250624@sha256:9ae5033b4f62fbffd63896353f2c8e02939764fac81311608e4e731f0b4a8db5"
+  },
+  "file_sha256": {
+    "environment/Dockerfile": "d1850034fad065c91c7b69987e4881d91c7823dd43acc909e5d6caf9d51fd9f0",
+    "environment/INSTRUCTION.md": "8b533185388b4b060a9ac1b0ec17b659b9ce6ca27b28842a460bfe9437d535e8",
+    "environment/starter.tar.gz": "b3e629f31511c012d30979c1789a68645d5c2e6b435e11cb1a73ca1a90fc3fd3",
+    "instruction.md": "8b533185388b4b060a9ac1b0ec17b659b9ce6ca27b28842a460bfe9437d535e8",
+    "preflight-case.json": "9dac5dcc387e012fea76c24f6dc42a4fbca2f0b819c3001ab870333efd7106cb",
+    "task.toml": "45666531db52b2f4fa69575c7ae041e5981f1997b724f3f76bc5fbe0c0b226fb",
+    "tests/batch-spec.json": "f29a389bd9784d52a9140f32370a816bcf2e3563654fca9b51d32a1f50cf6a25",
+    "tests/check.py": "f00883139e4fb30bb29c598ee2925d22d335d5621d8779bfd1cb66ee2fd7cd92",
+    "tests/original/f2p.py": "0735c6db5beed448442206785ba0afa687bfa54a324d0cedd6db24161c223a0c",
+    "tests/original/grade-lab-mmap": "8542f2bc78e41423f2b99a0d5486dcc1f9f6a30aee6a8d9952298624d2ab8a83",
+    "tests/original/gradelib.py": "7787d888199838fd9ab2cc19edd55f55d8b7cdee8c3c3d0860032a417106f8d9",
+    "tests/original/p2p.py": "a16519ea8d6eac84e974a6a43df3db343a2f818ebe3201f917663b89c4b4985a",
+    "tests/original/score_utils.py": "3d0b6eef0276a26f83d9641c78204abc697c91c82416875201b8726b7be0dd59",
+    "tests/original-run-tests.sh": "87bec9e632292a0c0ae5ba2712e6b0547f080c2f0694a7aadfd77d9e04fcee52",
+    "tests/test.sh": "6bbc5da67c51436e298e696545aaa2cc8f51cc1a29ee142e2f9c36e9c89f0224"
+  },
+  "category_ids": [
+    "SYS",
+    "SYS.memory",
+    "SYS.memory.mmap"
+  ],
+  "classification_basis": "Task objective, mapped to frozen three-level taxonomy with recorded leaf extensions."
+}

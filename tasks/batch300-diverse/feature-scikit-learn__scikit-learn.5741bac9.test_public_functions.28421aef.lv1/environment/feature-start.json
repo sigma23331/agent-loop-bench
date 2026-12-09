@@ -1,0 +1,46 @@
+{
+  "original_source_file_sha256": {
+    "sklearn/cluster/__init__.py": "7de77bab2249ae98eae9471d0bb52f4774f45bc45418745f8fc926d3aa3f6a5f",
+    "sklearn/cluster/_affinity_propagation.py": "15fdaa404f3910eacba91ce4786e13b5239e8d7a982e8d9b0bf06016862fe1ba",
+    "sklearn/cluster/_dbscan.py": "aaceef32c714ba5d9450a6be04e075e8511364a385351301f0a381ecc7ba1ffa",
+    "sklearn/cluster/_mean_shift.py": "72e0b00ef91642fe8293bec7099e100d2fc62ebf1772ada671047dd783263b9c",
+    "sklearn/cluster/_spectral.py": "d31eb4ddb6cf94f1d4cdbbd91ea8f6dde73c05c8e0af74592ea5bfa84b1d3c20",
+    "sklearn/covariance/__init__.py": "4691c5ec7a6cfb2afcec10835adbe378edbc6b9eb98dd7800ba93af1fb086387",
+    "sklearn/covariance/_graph_lasso.py": "7b414fc7e418cca1866a1aaf3c358342322b62579961fa97905d0b79935ba1c3",
+    "sklearn/covariance/_shrunk_covariance.py": "f1b3e23de01bb2400bbbac45bdab0197cbe5c526abe03075689bf86c698c661d",
+    "sklearn/decomposition/__init__.py": "720532177aad4e1b5402d0328a30d77e79ad9b4fa917c94c995b73ac6ac366b3",
+    "sklearn/decomposition/_dict_learning.py": "fc25e39e672b6e00d23cf58d146a4d388b2c1976266c672d8723abf2b00f974f",
+    "sklearn/decomposition/_nmf.py": "fc65539b6a08eccfe9fa67de8e2cb7486113ea41b831aee968f3d2154ec8418f",
+    "sklearn/decomposition/_sparse_pca.py": "b08dbda133abbc03d19df96e59bc58bafcdeb5c95e06cec5793ea7ee0cea8a18",
+    "sklearn/discriminant_analysis.py": "e486165b4eaea7d7302be4bc032434d3621322d3d0f023215b54c115f1859487",
+    "sklearn/tests/test_public_functions.py": "96089a288050e67d6e9ce9986d437ccc6d6a52263d5c07a82c1bf0ba98a9671d",
+    "sklearn/utils/_available_if.py": "094253f85a16114892089ec19df04567fffbe2c848b8c6c7481850a706d58271",
+    "sklearn/utils/_param_validation.py": "db4c637d064073e83533bcb920cc2b544a26b92d517b09d8a07c59780a3594fd",
+    "sklearn/utils/_set_output.py": "025a4fb78c8edd373a7f2102db65fcd556caceea0812f1ab0a12fc8ffb32b5fe"
+  },
+  "mask_deleted_files": [],
+  "withheld_test_files": [
+    "sklearn/tests/test_public_functions.py"
+  ],
+  "masked_file_sha256": {
+    "sklearn/cluster/__init__.py": "1c3d6aceca92353257ce55fb0665ddc240a3d96db4bd8dcd657b19227fac874b",
+    "sklearn/cluster/_affinity_propagation.py": "e26b7ee6ca5a58a42b571b31455076ff626dc184284cea30df7a68337455ed9c",
+    "sklearn/cluster/_dbscan.py": "e30fcf211d1ca6d09190fe8f4bab160d83e73c6a9ef64e250481d44de70e995d",
+    "sklearn/cluster/_mean_shift.py": "116ed10fbe892f2916cf30e60bc25a002e53d18db773908a429393e61173cc9e",
+    "sklearn/cluster/_spectral.py": "8312c90ace6b44a8f765a2c2af88d005f461af95bb3c9e681e3fef43b62138d3",
+    "sklearn/covariance/__init__.py": "35b0b473181e47f7214c58b56aa49930d9fc6444f5a4fb5c657e8cde659081d1",
+    "sklearn/covariance/_graph_lasso.py": "df9908255569e3cb215004ced3e4c0d54c339b488db10cc5c695ee7f6ba4f3bd",
+    "sklearn/covariance/_shrunk_covariance.py": "bcb743450b6d9683a966df3e99c59c67d020118a02c8bcefde16b979a673c5fc",
+    "sklearn/decomposition/__init__.py": "4857f04f971b088adb76815d48abf1ddb7369b2d6ace1bd914f39d6eca71db68",
+    "sklearn/decomposition/_dict_learning.py": "339dac11c2713945f16670deda846a546cc7067d02a6ec7c97553bc6a972677e",
+    "sklearn/decomposition/_nmf.py": "3ec861537dceb2bd50154406a99db4b56ff06709490b4cfca7d1722db2a1c8d9",
+    "sklearn/decomposition/_sparse_pca.py": "d6e453819ced145f5274593a9d2f1688534ec58fac28557d181678fb795be1be",
+    "sklearn/discriminant_analysis.py": "310e1568c6adb6598c29862f5eee92f0591b89492bfc54a1ab99961f56e8f9a3",
+    "sklearn/utils/_available_if.py": "7028ffaa31b83f62f6bdf58f572db7454769219514eadd68d24a97af3512fb53",
+    "sklearn/utils/_param_validation.py": "a39255419b0e9265d19d995745920cd8081c74d9ba5fd5d1a38e811ec6898717",
+    "sklearn/utils/_set_output.py": "df8e5304fe2f26f62f035f97226e0af33ee32cfef6ffdabd5505bcfc0ee4126e"
+  },
+  "editable_packages": [
+    "sklearn"
+  ]
+}

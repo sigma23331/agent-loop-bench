@@ -1,0 +1,86 @@
+{
+  "task_id": "longcli-61810_lock",
+  "display_id": "longcli-61810_lock",
+  "instance_id": "61810_lock",
+  "benchmark": "LongCLI-Bench",
+  "repository": "mit-pdos/xv6-riscv",
+  "repository_group": "mit-pdos/xv6-riscv",
+  "repository_family": "mit-pdos/xv6-riscv",
+  "task_form": "project_completion",
+  "task_path": "tasks/batch300-diverse/longcli-61810_lock",
+  "goal": "Reduce xv6 allocator and buffer cache lock contention",
+  "summary": "Reduce xv6 allocator and buffer cache lock contention",
+  "difficulty": "hard",
+  "difficulty_confidence": "low",
+  "difficulty_basis": {
+    "starter_files": 84,
+    "grading_workflow": "make",
+    "source_test_files": 5
+  },
+  "metrics": {
+    "starter_files": 84,
+    "grading_workflow": "make",
+    "source_test_files": 5
+  },
+  "category_labels": [
+    "操作系统与底层系统",
+    "并发控制",
+    "多核锁与共享状态"
+  ],
+  "taxon": "系统操作与执行控制",
+  "source": {
+    "repository": "finyorko/longcli-bench",
+    "revision": "2015f37b5c458f2562354de6b415e9182c91af64",
+    "task_directory": "tasks_long_cli/61810_lock",
+    "starter_tree_sha256": "8e3da043676e03c64ddaf92a057668cc8e6bebb740c7d34b04826939c35e0c5c",
+    "upstream_test_sha256": {
+      "f2p.py": "76184c262183355317ad25305da6690c111b15dadee08a7e23c06f8ce863f3c4",
+      "grade-lab-lock": "80becb1d661d6c0f22afa1e45061a0b139d3289d5f521480293e6805fc677973",
+      "gradelib.py": "7787d888199838fd9ab2cc19edd55f55d8b7cdee8c3c3d0860032a417106f8d9",
+      "p2p.py": "49094e6edf421d58b5e6561018887b41364f6e77da6ced6a37f8e33c21686192",
+      "score_utils.py": "3d0b6eef0276a26f83d9641c78204abc697c91c82416875201b8726b7be0dd59"
+    },
+    "upstream_runner_sha256": "2a789d26a045c31b464882fb2c80cab04fd56a3094bbabe02aca592fb7950696"
+  },
+  "reference_status": "not_run",
+  "preflight_status": "static_only",
+  "execution_status": "not_run",
+  "controls": {},
+  "model_calls": 0,
+  "eligible": true,
+  "reasons": [],
+  "selection_status": "candidate",
+  "reference_available": false,
+  "reference_kind": "official_solution_empty",
+  "image_lock": {
+    "image": "ghcr.io/laude-institute/t-bench/ubuntu-24-04:20250624",
+    "status": "resolved",
+    "tag_manifest_sha256": "sha256:d34916434f1304da8b1fc7aeb547d1bee53770a4c4fe0ff4637eaca293d648d5",
+    "platform_digest": "sha256:9ae5033b4f62fbffd63896353f2c8e02939764fac81311608e4e731f0b4a8db5",
+    "platform": "linux/amd64",
+    "reference": "ghcr.io/laude-institute/t-bench/ubuntu-24-04:20250624@sha256:9ae5033b4f62fbffd63896353f2c8e02939764fac81311608e4e731f0b4a8db5"
+  },
+  "file_sha256": {
+    "environment/Dockerfile": "2c3e3583b4a991373e175ea1a29686267328126ecb6708dcaa0aba3a53434374",
+    "environment/INSTRUCTION.md": "1ac4094b61127d7c9cf67d060237629f1dfc125a94930a39952d54d777ccddf8",
+    "environment/starter.tar.gz": "1becd11895f67c04f4fdf1d136654a6bdc20cefddffbb37f3cd3bed000a7bb03",
+    "instruction.md": "1ac4094b61127d7c9cf67d060237629f1dfc125a94930a39952d54d777ccddf8",
+    "preflight-case.json": "9dac5dcc387e012fea76c24f6dc42a4fbca2f0b819c3001ab870333efd7106cb",
+    "task.toml": "8987d81746aedad5377c50a519eb639bd60d868e6dc65f55a301cc260002d5bd",
+    "tests/batch-spec.json": "beba60b497d1adf0f1875abb686ac5b70c3bfdfd8c68724fb9a9a7008fc648e5",
+    "tests/check.py": "f00883139e4fb30bb29c598ee2925d22d335d5621d8779bfd1cb66ee2fd7cd92",
+    "tests/original/f2p.py": "76184c262183355317ad25305da6690c111b15dadee08a7e23c06f8ce863f3c4",
+    "tests/original/grade-lab-lock": "80becb1d661d6c0f22afa1e45061a0b139d3289d5f521480293e6805fc677973",
+    "tests/original/gradelib.py": "7787d888199838fd9ab2cc19edd55f55d8b7cdee8c3c3d0860032a417106f8d9",
+    "tests/original/p2p.py": "49094e6edf421d58b5e6561018887b41364f6e77da6ced6a37f8e33c21686192",
+    "tests/original/score_utils.py": "3d0b6eef0276a26f83d9641c78204abc697c91c82416875201b8726b7be0dd59",
+    "tests/original-run-tests.sh": "2a789d26a045c31b464882fb2c80cab04fd56a3094bbabe02aca592fb7950696",
+    "tests/test.sh": "6bbc5da67c51436e298e696545aaa2cc8f51cc1a29ee142e2f9c36e9c89f0224"
+  },
+  "category_ids": [
+    "SYS",
+    "SYS.concurrency",
+    "SYS.concurrency.locking"
+  ],
+  "classification_basis": "Task objective, mapped to frozen three-level taxonomy with recorded leaf extensions."
+}

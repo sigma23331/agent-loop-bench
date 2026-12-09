@@ -1,0 +1,11 @@
+{
+  "files": {
+    "mesonbuild/cargo/cfg.py": "d816bac394f6f7e597370511b699f38db54191afd5611e34ca58f09270aca921",
+    "mesonbuild/cargo/interpreter.py": "821da5454b9a56dc6692eabcc859f280f4bb6766be9f15872ed86b98fa415c0a",
+    "mesonbuild/cargo/manifest.py": "f3cff3569112eb0e0e13e3d55594f99805786190eee02f98e829c488b45c8b30",
+    "mesonbuild/cargo/toml.py": "6bf621f54144fbd83e1125b2b694d3ceaaea4929ddf2dfcb426a13a4e5db60f7",
+    "mesonbuild/cargo/version.py": "dee70618dc8b49787a1be0b97c8aa3795ef82da59c4833474fc4efda9f42e003",
+    "mesonbuild/wrap/wrap.py": "38bf5661c990e73a2dcd5a578cf16c14bc63be40e038fa368880abae447f4e68"
+  },
+  "remove": []
+}

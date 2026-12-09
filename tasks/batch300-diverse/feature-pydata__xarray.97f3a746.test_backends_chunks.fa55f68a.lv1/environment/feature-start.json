@@ -1,0 +1,26 @@
+{
+  "original_source_file_sha256": {
+    "xarray/backends/chunks.py": "8194057767173632a6917a60ecebc2a951f53f460441dfafc0aae102a9527e7f",
+    "xarray/backends/zarr.py": "29d00d38de7123e564aa5d3d3f459d43d8f15828c8c88c0db051fa89842d1478",
+    "xarray/coding/cftimeindex.py": "3b44c464f032a0f8a112f1037b63e124f32603334180a34bf29467aeea1844c9",
+    "xarray/core/common.py": "d77856d1e3942a1c1b1c26676f9afeb247a19136109d0d489a672c6eb5162446",
+    "xarray/groupers.py": "6a6e5b1b1947723f3ad0bcdb0fd42c1c9f344b7f4918fbc065494b84b663ee80",
+    "xarray/namedarray/parallelcompat.py": "6e81bada5cf2deea5383db706e3c37e78f0acb3132fe63c370f60c6c0190dcce",
+    "xarray/tests/test_backends_chunks.py": "51f65f0baabf3c36272e43c00c7078f1c0b2f9f762076bed48cca2dddea8a3ce"
+  },
+  "mask_deleted_files": [],
+  "withheld_test_files": [
+    "xarray/tests/test_backends_chunks.py"
+  ],
+  "masked_file_sha256": {
+    "xarray/backends/chunks.py": "d5eaa10ae5f83c538f1d3f52dbb79edddca66c50dce426ba78b652d63bd92e9a",
+    "xarray/backends/zarr.py": "be8d7ce85630ebfc9d5d38efa697fac8b0298f0bcc68cf5c6fe9a579ddff1d7c",
+    "xarray/coding/cftimeindex.py": "7e4f3bca09dae7270cb8e2ca07a7dcecf585cabecfc0cec151941a7be07b1f9b",
+    "xarray/core/common.py": "9d863f1b89e127dfb4ce632ff0ebf52c219a21f19f81003a07cdb145d8e84139",
+    "xarray/groupers.py": "e6d849a6cdef9f8feee43cbad09c1dca6e30898f5961a94db5ff1fe76215e27e",
+    "xarray/namedarray/parallelcompat.py": "6447f2f8ace39abdee0080ec0b46ebb11d05d07973395874fb638570f2571789"
+  },
+  "editable_packages": [
+    "xarray"
+  ]
+}

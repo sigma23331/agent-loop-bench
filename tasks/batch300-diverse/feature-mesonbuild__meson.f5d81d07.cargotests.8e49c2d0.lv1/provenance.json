@@ -1,0 +1,70 @@
+{
+  "benchmark": "FeatureBench V1.1",
+  "instance_id": "mesonbuild__meson.f5d81d07.cargotests.8e49c2d0.lv1",
+  "repository": "mesonbuild/meson",
+  "dataset": "LiberCoders/FeatureBench",
+  "dataset_pointer": "configs/batch50/source-rows.json.gz",
+  "dataset_sha256": "0030128bb808f3f25155e1c0cdc4823a397f8321454112af29a85830f55175b1",
+  "split": "feature",
+  "row_ordinal_one_based": 55,
+  "source_row_sha256": "f79969b373e1e4d194b5f53f2596e0413e1582991f338ef96423e05b25311f65",
+  "origin_url": "https://codeload.github.com/mesonbuild/meson/tar.gz/f5d81d071e411618ca0c1ec270565aa6f4b12dbc",
+  "base_commit": "f5d81d071e411618ca0c1ec270565aa6f4b12dbc",
+  "origin_archive_sha256": "5755877cb32592c1b24341113bb8a6387e32e2dee7270e05f48bf1fcf0eae6ae",
+  "image": {
+    "reference": "libercoders/featurebench-specs_meson-instance_80dbfb11@sha256:fa8e46b573d2153376c6e089996712d3aa67c3cb8b8569ec232e7a4b7934ec24",
+    "tag": "libercoders/featurebench-specs_meson-instance_80dbfb11",
+    "tag_manifest": "sha256:fa8e46b573d2153376c6e089996712d3aa67c3cb8b8569ec232e7a4b7934ec24",
+    "platform": "linux/amd64",
+    "config": "sha256:83014da4532baa5b7d6d5e031f4f598ec3c59acbd65cff94c75067a496d4171d",
+    "workdir": "/testbed/",
+    "user": null,
+    "env_keys": [
+      "PATH",
+      "TZ"
+    ],
+    "diff_ids": 19
+  },
+  "prompt_sha256": "f271c58da81094b3368cfc061461831196763b5d5acc657336b82ae5f938dc70",
+  "mask_sha256": "70e773090efa252c1cf7b68bd76f3d35fe15c509b217479f15b428ab24873bad",
+  "test_patch_sha256": "28246aba8b9e61db6afd02a497edb0210e4af45764d24ab8f94d9d4b3908e0d4",
+  "fail_to_pass": [
+    "unittests/cargotests.py"
+  ],
+  "pass_to_pass": [
+    "unittests/optiontests.py",
+    "unittests/failuretests.py",
+    "unittests/datatests.py",
+    "unittests/taptests.py"
+  ],
+  "official_test_command": "pytest -rA --tb=short --color=no",
+  "reference_kind": "original_complete_base_before_mask",
+  "static_checks": [
+    "source mask and test deletion patch apply check",
+    "recovered original tests and reference checksummed",
+    "source and verifier Python syntax",
+    "Harbor TOML and shell syntax",
+    "publisher amd64 image manifest and configuration metadata"
+  ],
+  "runtime_pending": true,
+  "tasks_executed": 0,
+  "model_calls": 0,
+  "image_layers_pulled": 0,
+  "task_file_sha256": {
+    "environment/Dockerfile": "a2e9231ac5f39b4ed46fa8eaa6c816db80eb6f879d01a1df5fab5f91d9b5c18f",
+    "environment/docker-compose.yaml": "bb1591ee506eb7599b5d372b5d331c4dfd74919d40934270f844b74dfa55f679",
+    "environment/feature-start.json": "b194f7117a19ed373c1a21a61fc039658e5c823848e772b2c814fd047ef3d30b",
+    "environment/masked-overlay.tar.gz": "17960dee1e7fc279d6116eec504b28099f7c823cb9c0eb9a70f8e157b707114b",
+    "environment/setup.py": "d152788edf34b02d98d46074b74a769290769645c547e6c959e74f144bba2f64",
+    "instruction.md": "f271c58da81094b3368cfc061461831196763b5d5acc657336b82ae5f938dc70",
+    "preflight-case.json": "96944854d2ea1e86440e12d154c48dd72f38791f0d674fe11f516b01b8cabf2f",
+    "solution/reference.json": "4478b178d7083bc7287b82f6f5aa1d481561a76ae425acecc19a7a76fbe3fcfc",
+    "solution/reference.tar.gz": "851e4339955d880a45e47b09e8e86d33c53479c500e9f67510705576c49ba05c",
+    "solution/solve.sh": "46c8f129f53c12795bc434cd2b7d4e4fe0b0442501bb0dd63b505c372548ea53",
+    "task.toml": "4fae0013dc5165025b10eca106faa5a8ba6421aa3c6458a03b73f23632d6eecd",
+    "tests/check.py": "21ce800f0079e8b5697a13c8135ada736bbf8d6f119c805d43ce318d33ed0794",
+    "tests/original-tests.tar.gz": "a2047acc23dd7da79cfd1f924320ec6ef7fc70b56e0f4f36fd6a3f99e5774ceb",
+    "tests/test.sh": "528b050971e0428ea75035c08586eebd7ba9eb908a1b869bae6fc7481b9980f1",
+    "tests/verifier-spec.json": "50e1630be426495b61883f41dafc5fda74607fc9c862edf4c76315e830f94fe7"
+  }
+}

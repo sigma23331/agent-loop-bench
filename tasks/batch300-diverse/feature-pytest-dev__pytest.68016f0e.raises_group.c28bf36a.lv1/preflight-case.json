@@ -1,0 +1,11 @@
+{
+  "status": "static_only",
+  "task_id": "feature-pytest-dev__pytest.68016f0e.raises_group.c28bf36a.lv1",
+  "instance_id": "pytest-dev__pytest.68016f0e.raises_group.c28bf36a.lv1",
+  "model_calls": 0,
+  "reference": "not_run",
+  "nop": "not_run",
+  "workspace": "/testbed",
+  "image_config_verified": true,
+  "image_layers_pulled": 0
+}

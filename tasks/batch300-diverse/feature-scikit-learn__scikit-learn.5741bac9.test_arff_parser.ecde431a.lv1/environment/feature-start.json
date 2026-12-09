@@ -1,0 +1,30 @@
+{
+  "original_source_file_sha256": {
+    "sklearn/datasets/_arff_parser.py": "8b67f7be648407181b32326713d6b130d3bb3d7ef7d8fc91c5af377a210bf380",
+    "sklearn/datasets/_base.py": "42d2a95b2523553b33f6c7eaa20716fb168bf3f7d3cb7518f62c61395375a961",
+    "sklearn/datasets/_openml.py": "64e71d6d04fc5d8e55098934526a8053e2594675bdb7b40b77bc43d254a73361",
+    "sklearn/datasets/tests/test_arff_parser.py": "9fd5a9c62049fc0be5b630c6987f152c9c97e845cb5b385042818a4cb6186c42",
+    "sklearn/externals/_arff.py": "61747cc60175231cae81057bd181cd8e6cdadb2bb3f3ace154cd62e8023e4520",
+    "sklearn/metrics/pairwise.py": "ee6ad669142ad444f5ca1f1b5998b82b05d0c2bcb1ba4b09a0cd768730c94af1",
+    "sklearn/utils/_chunking.py": "9b2b7178007143ad07233f252a1a345bc25fb2d7c9d9fb1ac0178fe4100db279",
+    "sklearn/utils/_optional_dependencies.py": "a6951684c05e34685570f8d90eaae60ceba3599fea0299ddba68fa39eb329ce0",
+    "sklearn/utils/fixes.py": "022044cccc2dd3746471bc8f51cb1264045f6f961d6acdcf5f0a6ecc8ec7b4ea"
+  },
+  "mask_deleted_files": [],
+  "withheld_test_files": [
+    "sklearn/datasets/tests/test_arff_parser.py"
+  ],
+  "masked_file_sha256": {
+    "sklearn/datasets/_arff_parser.py": "4b5caf452c10a37190b5da2bd1d35590edaf3cefaca899ef7f0277c974f2846d",
+    "sklearn/datasets/_base.py": "7ec2bdbe1096fb227dba6d693e72505d0db5a90c7d229e29d08d1263757db735",
+    "sklearn/datasets/_openml.py": "e97b111ae2b0adce64e7f29bb5557d21fad640de53c65e00e46505f37add1c3d",
+    "sklearn/externals/_arff.py": "fa8181cfb0ba8815b9ae32faedcfb3ba4a1fac4718f0b20f07df8766684ae84f",
+    "sklearn/metrics/pairwise.py": "442ebf601038790ce2e451ef6fe0c90f318b1f1c12d10227ab03e446a66f45fc",
+    "sklearn/utils/_chunking.py": "4e2998446e31e79ff4181dea32f171120c71486cc49a105c61b39ab4fc5634b8",
+    "sklearn/utils/_optional_dependencies.py": "295d4725b8558214ec0552b2fdda76cc311bc601690d9d9b51df3aad64b9142a",
+    "sklearn/utils/fixes.py": "cf13caeffb8207f71ccf38a306239dc1e4432c7f7e74f3b9b923d5ac1c7daaed"
+  },
+  "editable_packages": [
+    "sklearn"
+  ]
+}

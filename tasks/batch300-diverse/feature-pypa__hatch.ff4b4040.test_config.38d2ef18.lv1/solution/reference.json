@@ -1,0 +1,12 @@
+{
+  "files": {
+    "src/hatch/cli/dep/__init__.py": "b845d8d7f4224774d04e40a07240b75832e90f687062de6025640febcb873639",
+    "src/hatch/cli/terminal.py": "5c264bfb93d88d5314527ceb985cca8033012dae70ac3b80a5fe65f5c756909d",
+    "src/hatch/env/plugin/interface.py": "322f24ef22fe9414f0b750bdee63c3a7aba8c15caa84207170937f97452389c9",
+    "src/hatch/env/virtual.py": "641f0579016b27cd7471275705f4432d65d1dfb2ff86d372495d74568c037cfc",
+    "src/hatch/project/core.py": "03dead1891cf2bcf09ab6f4c894bf88bcb72a4d8652d2925ebf97a3558b5f607",
+    "src/hatch/utils/dep.py": "00a50d73a27e8b6c971ddd818e54b9557bc696257f2030bd05dcd9b1f24bfeb5",
+    "src/hatch/utils/metadata.py": "385a9521222cdf422c3915f1b24df54ee7b2487599a39916b6e5c7f666c907a9"
+  },
+  "remove": []
+}

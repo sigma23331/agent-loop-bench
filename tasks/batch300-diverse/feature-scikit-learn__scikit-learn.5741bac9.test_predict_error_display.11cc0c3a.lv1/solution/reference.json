@@ -1,0 +1,13 @@
+{
+  "files": {
+    "sklearn/calibration.py": "e2db9ad2f3ba3cc97f5bdf9d19423d34abd0de2f787ca874b2790109c35b4605",
+    "sklearn/metrics/_plot/confusion_matrix.py": "8fad8fa307eae3cdf2ad234feba48fa5267921d0ecc0df7e4cfca0c1bfcfe983",
+    "sklearn/metrics/_plot/precision_recall_curve.py": "b35b9f51f07b42cdb2f64ca9a2a5101ed64885fee51321e7805323bec16aa91d",
+    "sklearn/metrics/_plot/regression.py": "23fd3ec17af9098583ad7bbca2d580ef06c05ef593c37c348a5002897293478f",
+    "sklearn/metrics/_plot/roc_curve.py": "86708cac2c0e19d5691f2cef1a5c24d177eb6ac7f732f5170f50a22f1ef0f16f",
+    "sklearn/model_selection/_plot.py": "0a8868b86e2c1a8b0dc6f81fac3f4e2ab13aaf3f452f2d8c22bb4b8bc30531f6",
+    "sklearn/utils/_optional_dependencies.py": "a6951684c05e34685570f8d90eaae60ceba3599fea0299ddba68fa39eb329ce0",
+    "sklearn/utils/_plotting.py": "ad00a59c40821fd145b9435493f9156bde3211090a592186eaad7f92b06c775c"
+  },
+  "remove": []
+}

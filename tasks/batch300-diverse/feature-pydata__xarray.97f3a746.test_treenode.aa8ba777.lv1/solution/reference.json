@@ -1,0 +1,11 @@
+{
+  "files": {
+    "xarray/__init__.py": "13f1697a875a75fab10d51849d7f1ca7ead4e979adb915633b2e3808608868b5",
+    "xarray/backends/api.py": "86a15807d2fa1c5e8ccf5cd59bc9c83ce07fbab9fe4d2402b00762d239bc36d3",
+    "xarray/core/datatree.py": "2644df761db75c7aefee0e40904a7ad96a35cf5dc2822aa61ea99d6ba47a2707",
+    "xarray/core/datatree_mapping.py": "3bf8b2c87740840ed0b11ba41f1423cbf053195434d4b04942d799798f6a8566",
+    "xarray/core/formatting.py": "e649761116360c1068127b814b56158ce5c14590ec678f32b30b127401e45cec",
+    "xarray/core/treenode.py": "913c572e78fdaaad16e16765977415a7a145078dca3476a8ed22bcf6d25a8c33"
+  },
+  "remove": []
+}

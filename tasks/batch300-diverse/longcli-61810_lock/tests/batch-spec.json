@@ -1,0 +1,15 @@
+{
+  "kind": "longcli",
+  "project": "lock",
+  "grade_kind": "make",
+  "workspace": "/app",
+  "python": "/opt/pytest-proj/.venv/bin/python",
+  "timeout_sec": 600,
+  "trusted_test_sha256": {
+    "f2p.py": "76184c262183355317ad25305da6690c111b15dadee08a7e23c06f8ce863f3c4",
+    "grade-lab-lock": "80becb1d661d6c0f22afa1e45061a0b139d3289d5f521480293e6805fc677973",
+    "gradelib.py": "7787d888199838fd9ab2cc19edd55f55d8b7cdee8c3c3d0860032a417106f8d9",
+    "p2p.py": "49094e6edf421d58b5e6561018887b41364f6e77da6ced6a37f8e33c21686192",
+    "score_utils.py": "3d0b6eef0276a26f83d9641c78204abc697c91c82416875201b8726b7be0dd59"
+  }
+}

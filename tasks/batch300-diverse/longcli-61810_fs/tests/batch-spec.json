@@ -1,0 +1,15 @@
+{
+  "kind": "longcli",
+  "project": "fs",
+  "grade_kind": "make",
+  "workspace": "/app",
+  "python": "/opt/pytest-proj/.venv/bin/python",
+  "timeout_sec": 600,
+  "trusted_test_sha256": {
+    "f2p.py": "0735c6db5beed448442206785ba0afa687bfa54a324d0cedd6db24161c223a0c",
+    "grade-lab-fs": "27517b09adf1346752641d42955cfaffa6458d5dfd3be21935fc86e8ec7ebb76",
+    "gradelib.py": "7787d888199838fd9ab2cc19edd55f55d8b7cdee8c3c3d0860032a417106f8d9",
+    "p2p.py": "4cb0371b5435526540b7fbc13138d5f38e5d552d2ae7bfdac20b919d56a54746",
+    "score_utils.py": "3d0b6eef0276a26f83d9641c78204abc697c91c82416875201b8726b7be0dd59"
+  }
+}

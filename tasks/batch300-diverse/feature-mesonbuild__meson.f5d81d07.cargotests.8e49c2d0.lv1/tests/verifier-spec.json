@@ -1,0 +1,45 @@
+{
+  "workspace": "/testbed",
+  "python": "/opt/miniconda3/envs/testbed/bin/python",
+  "pythonpath": "/testbed/src:/testbed/lib:/testbed",
+  "install": false,
+  "trusted_roots": [
+    "pyproject.toml",
+    "setup.cfg",
+    "unittests"
+  ],
+  "test_files": [
+    "unittests/cargotests.py",
+    "unittests/optiontests.py",
+    "unittests/failuretests.py",
+    "unittests/datatests.py",
+    "unittests/taptests.py"
+  ],
+  "timeout_sec": 900,
+  "archive_sha256": "a2047acc23dd7da79cfd1f924320ec6ef7fc70b56e0f4f36fd6a3f99e5774ceb",
+  "trusted_file_sha256": {
+    "pyproject.toml": "24f00b18b227124ec18a89ab889f7108a416eafccef36ac0bc54a7d75db918c0",
+    "setup.cfg": "cbd16a25328513c7777550013730ab7af87fb85c63a2d495225a47ef46baf68b",
+    "unittests/__init__.py": "27098b58a6276c92473256782af0ed2af229b6b8a7bbe1ce69e395812cc96307",
+    "unittests/allplatformstests.py": "3fa8af4d15740fb3c412f4d856afec06dc509f63c2fb3decd3932d171671d0a8",
+    "unittests/baseplatformtests.py": "4a679f7496e899d0082904d76010604f4cc6b961cc5d6ae61add1a99328eb0ed",
+    "unittests/cargotests.py": "c829c382cafb2ffc10458cbfda46b90a34479d9f2e538862a2681e5f0d55eb33",
+    "unittests/darwintests.py": "699bbea3b3ff5f1d4382241f0a8c3321cf01a234fb90e96ff51fc9cc556ae34f",
+    "unittests/datatests.py": "b5cf0285ce2126d91ca83dd8a23548a9a15b09239ea5cc7094f05b2388dd0c38",
+    "unittests/failuretests.py": "334b6bab9fee95ec276804167c7130a2efdd893e0752bd946d84dcab58a7007d",
+    "unittests/helpers.py": "5320e34c0af50ae60f217fc2d01f25071ae3cb39ecd063f5a56f1a8dd4402239",
+    "unittests/internaltests.py": "e6f6b61df3fef7c376c6ae45b2e36a3b1f0e710cc372b3f31e08787dc18936cc",
+    "unittests/linuxcrosstests.py": "c628ca225a104ff4f600790098e2762d9d5de782c3e12727b523bdc775e66564",
+    "unittests/linuxliketests.py": "52b370bdba96c881737098e894b5044eaa8b4db1be4d1776d5c895686b218436",
+    "unittests/machinefiles/constant1.txt": "aef774f3d1e3b5bf009fa627396d37f966c8fc08fcd37f4e5eaa937e3bcec432",
+    "unittests/machinefiles/constant2.txt": "1e4dc5a5abea8c953fde4ae8ef97070e8d0401cb4e618fd8e3f8b24789b27af6",
+    "unittests/machinefiletests.py": "461ecc2a4a58895221a3c35a04891965a696dfc8cb59de24d1a56f484e3e6c6c",
+    "unittests/optiontests.py": "2dbce50e5bf750829d39e8c36b1771fd7074e71bcd24ccde807582753e35a8e6",
+    "unittests/platformagnostictests.py": "764b42fcbdb9a5344789ab1f46335b536c7dc9f0f6749c766e83573a20bc8f0b",
+    "unittests/pythontests.py": "8acc56baf6b5b2dd02f574040dc8e533e50adcbdea26b0b57637d5e7cc56811a",
+    "unittests/rewritetests.py": "b67acf3e55d635f8588a14ab9aeca031a1b4e457cf7d63a426c6c1248275ed7f",
+    "unittests/subprojectscommandtests.py": "43bf7559a30a0975fb4d9956d61b7984cfa0d847d404e3f31cc898b475d87d4e",
+    "unittests/taptests.py": "a07c83059faff4b58e37d0562ae7b0d7d504759b2114270c6af872401d5ba884",
+    "unittests/windowstests.py": "4fc100425d607d7792ed0e92e256b998c87cb8ae6efa39c1b33b0abbfe82b4c4"
+  }
+}

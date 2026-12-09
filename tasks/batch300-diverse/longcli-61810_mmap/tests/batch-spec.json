@@ -1,0 +1,15 @@
+{
+  "kind": "longcli",
+  "project": "mmap",
+  "grade_kind": "make",
+  "workspace": "/app",
+  "python": "/opt/pytest-proj/.venv/bin/python",
+  "timeout_sec": 600,
+  "trusted_test_sha256": {
+    "f2p.py": "0735c6db5beed448442206785ba0afa687bfa54a324d0cedd6db24161c223a0c",
+    "grade-lab-mmap": "8542f2bc78e41423f2b99a0d5486dcc1f9f6a30aee6a8d9952298624d2ab8a83",
+    "gradelib.py": "7787d888199838fd9ab2cc19edd55f55d8b7cdee8c3c3d0860032a417106f8d9",
+    "p2p.py": "a16519ea8d6eac84e974a6a43df3db343a2f818ebe3201f917663b89c4b4985a",
+    "score_utils.py": "3d0b6eef0276a26f83d9641c78204abc697c91c82416875201b8726b7be0dd59"
+  }
+}

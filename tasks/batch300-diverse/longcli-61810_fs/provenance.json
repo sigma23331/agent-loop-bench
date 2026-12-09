@@ -1,0 +1,86 @@
+{
+  "task_id": "longcli-61810_fs",
+  "display_id": "longcli-61810_fs",
+  "instance_id": "61810_fs",
+  "benchmark": "LongCLI-Bench",
+  "repository": "mit-pdos/xv6-riscv",
+  "repository_group": "mit-pdos/xv6-riscv",
+  "repository_family": "mit-pdos/xv6-riscv",
+  "task_form": "project_completion",
+  "task_path": "tasks/batch300-diverse/longcli-61810_fs",
+  "goal": "Extend xv6 filesystem file size and implement symbolic links",
+  "summary": "Extend xv6 filesystem file size and implement symbolic links",
+  "difficulty": "hard",
+  "difficulty_confidence": "low",
+  "difficulty_basis": {
+    "starter_files": 79,
+    "grading_workflow": "make",
+    "source_test_files": 5
+  },
+  "metrics": {
+    "starter_files": 79,
+    "grading_workflow": "make",
+    "source_test_files": 5
+  },
+  "category_labels": [
+    "操作系统与底层系统",
+    "内核文件系统",
+    "文件映射与链接"
+  ],
+  "taxon": "系统操作与执行控制",
+  "source": {
+    "repository": "finyorko/longcli-bench",
+    "revision": "2015f37b5c458f2562354de6b415e9182c91af64",
+    "task_directory": "tasks_long_cli/61810_fs",
+    "starter_tree_sha256": "484ecdd80ca6ef7019e13cd08d2afc977c44d809a91397cbc6bb8b801cf96431",
+    "upstream_test_sha256": {
+      "f2p.py": "0735c6db5beed448442206785ba0afa687bfa54a324d0cedd6db24161c223a0c",
+      "grade-lab-fs": "27517b09adf1346752641d42955cfaffa6458d5dfd3be21935fc86e8ec7ebb76",
+      "gradelib.py": "7787d888199838fd9ab2cc19edd55f55d8b7cdee8c3c3d0860032a417106f8d9",
+      "p2p.py": "4cb0371b5435526540b7fbc13138d5f38e5d552d2ae7bfdac20b919d56a54746",
+      "score_utils.py": "3d0b6eef0276a26f83d9641c78204abc697c91c82416875201b8726b7be0dd59"
+    },
+    "upstream_runner_sha256": "67959e2c31f36124675a3331770cab54b2c137cc48e0e95eb2babe393479c36d"
+  },
+  "reference_status": "not_run",
+  "preflight_status": "static_only",
+  "execution_status": "not_run",
+  "controls": {},
+  "model_calls": 0,
+  "eligible": true,
+  "reasons": [],
+  "selection_status": "candidate",
+  "reference_available": false,
+  "reference_kind": "official_solution_empty",
+  "image_lock": {
+    "image": "ghcr.io/laude-institute/t-bench/ubuntu-24-04:20250624",
+    "status": "resolved",
+    "tag_manifest_sha256": "sha256:d34916434f1304da8b1fc7aeb547d1bee53770a4c4fe0ff4637eaca293d648d5",
+    "platform_digest": "sha256:9ae5033b4f62fbffd63896353f2c8e02939764fac81311608e4e731f0b4a8db5",
+    "platform": "linux/amd64",
+    "reference": "ghcr.io/laude-institute/t-bench/ubuntu-24-04:20250624@sha256:9ae5033b4f62fbffd63896353f2c8e02939764fac81311608e4e731f0b4a8db5"
+  },
+  "file_sha256": {
+    "environment/Dockerfile": "7e5be8c67e93a945ede58bf5bb76c645443b3b11e0d9d53d1dc5d279e7104ca3",
+    "environment/INSTRUCTION.md": "e9bd1d7dc90ac1f909a255ea45d9e499a4dacc33c476d84969d7f9b4e4aede7c",
+    "environment/starter.tar.gz": "e29d5cd3b34c823d47490ce9c37cc2e205f1413f39ebdc598105a96e7effec67",
+    "instruction.md": "e9bd1d7dc90ac1f909a255ea45d9e499a4dacc33c476d84969d7f9b4e4aede7c",
+    "preflight-case.json": "9dac5dcc387e012fea76c24f6dc42a4fbca2f0b819c3001ab870333efd7106cb",
+    "task.toml": "4a6f076f6f5b152f97e9d1672b023ac1224ce880cd28b3fed9b4ceb276be672c",
+    "tests/batch-spec.json": "9f91fac6bfc3fc53f7bfc1ad8b35c9c4ff407570e3a37c2c76dc0471923e6f4b",
+    "tests/check.py": "f00883139e4fb30bb29c598ee2925d22d335d5621d8779bfd1cb66ee2fd7cd92",
+    "tests/original/f2p.py": "0735c6db5beed448442206785ba0afa687bfa54a324d0cedd6db24161c223a0c",
+    "tests/original/grade-lab-fs": "27517b09adf1346752641d42955cfaffa6458d5dfd3be21935fc86e8ec7ebb76",
+    "tests/original/gradelib.py": "7787d888199838fd9ab2cc19edd55f55d8b7cdee8c3c3d0860032a417106f8d9",
+    "tests/original/p2p.py": "4cb0371b5435526540b7fbc13138d5f38e5d552d2ae7bfdac20b919d56a54746",
+    "tests/original/score_utils.py": "3d0b6eef0276a26f83d9641c78204abc697c91c82416875201b8726b7be0dd59",
+    "tests/original-run-tests.sh": "67959e2c31f36124675a3331770cab54b2c137cc48e0e95eb2babe393479c36d",
+    "tests/test.sh": "6bbc5da67c51436e298e696545aaa2cc8f51cc1a29ee142e2f9c36e9c89f0224"
+  },
+  "category_ids": [
+    "SYS",
+    "SYS.filesystem",
+    "SYS.filesystem.files_links"
+  ],
+  "classification_basis": "Task objective, mapped to frozen three-level taxonomy with recorded leaf extensions."
+}

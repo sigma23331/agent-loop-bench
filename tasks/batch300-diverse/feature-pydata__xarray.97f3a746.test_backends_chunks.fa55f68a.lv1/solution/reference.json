@@ -1,0 +1,11 @@
+{
+  "files": {
+    "xarray/backends/chunks.py": "8194057767173632a6917a60ecebc2a951f53f460441dfafc0aae102a9527e7f",
+    "xarray/backends/zarr.py": "29d00d38de7123e564aa5d3d3f459d43d8f15828c8c88c0db051fa89842d1478",
+    "xarray/coding/cftimeindex.py": "3b44c464f032a0f8a112f1037b63e124f32603334180a34bf29467aeea1844c9",
+    "xarray/core/common.py": "d77856d1e3942a1c1b1c26676f9afeb247a19136109d0d489a672c6eb5162446",
+    "xarray/groupers.py": "6a6e5b1b1947723f3ad0bcdb0fd42c1c9f344b7f4918fbc065494b84b663ee80",
+    "xarray/namedarray/parallelcompat.py": "6e81bada5cf2deea5383db706e3c37e78f0acb3132fe63c370f60c6c0190dcce"
+  },
+  "remove": []
+}
