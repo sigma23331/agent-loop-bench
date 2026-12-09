@@ -1,0 +1,9 @@
+services:
+  main:
+    platform: linux/amd64
+    command: [sleep, infinity]
+    network_mode: none
+    user: root
+    image: hb__diversity-marathon-rust-c-compiler:local
+    build:
+      pull: false

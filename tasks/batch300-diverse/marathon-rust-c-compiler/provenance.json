@@ -1,0 +1,44 @@
+{
+  "task_id": "marathon-rust-c-compiler",
+  "task_path": "tasks/batch300-diverse/marathon-rust-c-compiler",
+  "benchmark": "SWE-Marathon",
+  "instance_id": "rust-c-compiler",
+  "original_instance_id": "rust-c-compiler",
+  "repository": "abundant-ai/swe-marathon",
+  "repository_family": "swe-marathon:rust-c-compiler",
+  "task_form": "from_scratch",
+  "difficulty": "hard",
+  "difficulty_confidence": "high",
+  "goal": "用 Rust 实现 C 编译器并生成 x86-64 汇编",
+  "difficulty_basis": "语法和类型、预处理、ABI、代码生成与外部工具链形成多阶段约束",
+  "source_revision": "9a7083e30059b04b73108708834a8cee4b21b15a",
+  "reference_available": false,
+  "reference_kind": "official_not_bundle",
+  "preflight_status": "static_checked_runtime_pending",
+  "selection_status": "static_candidate",
+  "verification_status": "static_only",
+  "model_calls": 0,
+  "source_links": {
+    "benchmark": "https://github.com/abundant-ai/swe-marathon/tree/9a7083e30059b04b73108708834a8cee4b21b15a/tasks/rust-c-compiler"
+  },
+  "original_environment_sha256": "7859fafe5191dcef09de4beae1bccb4fba59b85d18da347a00a0e66054de3622",
+  "original_test_files_sha256": {
+    "filter.json": "396b2760568ac9416e86e38193c7adf93beccfdf293d3f6512bf26a6d1dc4f29",
+    "run_tests.py": "1863657fe35c449cf720f3299355182c143b4e375396cd126a69098fabba5390",
+    "utils.py": "c2f68afb59dbacb90975c1b296db04723621de2a5a9cd936111e8027c88450bf",
+    "test.sh": "83a2aab1691ac144a3d8b4d4abb9e9c19f84407bf372abfaecb33d8fba7d4b20"
+  },
+  "instruction_sha256": "53bece3999c602ab395121fde1104ee59b1f46ee1978c2b7253d7da9b7324832",
+  "original_contains_training_canary": true,
+  "test_evidence": "Verifier uses a freshly built, pinned original test corpus rather than fetching external assets during scoring.",
+  "category_ids": [
+    "DEV",
+    "DEV.language",
+    "DEV.language.compiler"
+  ],
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "语言与代码分析",
+    "编译器前端与代码生成"
+  ]
+}

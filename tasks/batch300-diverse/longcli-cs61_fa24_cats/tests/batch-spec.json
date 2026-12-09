@@ -1,0 +1,28 @@
+{
+  "kind": "longcli",
+  "project": "cs61_fa24_cats",
+  "grade_kind": "ok",
+  "workspace": "/app",
+  "python": "/opt/pytest-proj/.venv/bin/python",
+  "timeout_sec": 600,
+  "trusted_test_sha256": {
+    "cats.ok": "0288b3a41aec0962673383623fa0ea799f3c8ec8b25331e93e9ff558e6fa452a",
+    "f2p.py": "3e681c7920de6ffea61ba0223fac6141b654644cbbfb09774de9f887c793ce82",
+    "ok": "5b391d57f571266c1e979d07e993c947e630e8703e967da6545eeeb6a0ceffde",
+    "p2p.py": "9bbdff2e4d1ac8cfeb760a72e48627bd6c36fdc878d5ddb89a8aada62f683e48",
+    "score_utils.py": "3d0b6eef0276a26f83d9641c78204abc697c91c82416875201b8726b7be0dd59",
+    "tests/01.py": "e68583ae4ce44bcbac1453b3a371e87f665a9d0cb05313dffa2615a2580c4816",
+    "tests/02.py": "8fe50d78f3de334460de87c6e77bb0e2e2d144d469cfb7fe644186b987b2e115",
+    "tests/03.py": "973a80b4f425a1b8c851919646cdf6be83a1a9f92f866e93c5fd36e170bccc8f",
+    "tests/04.py": "8a296c0c312c2ba9286f4fb12bcbc2b33db89684cee9f582c8ceca52a1a7a749",
+    "tests/05.py": "10d38ef5dbec5c3e5bb691e0836a73e5a0cd89baa699bf3d3c4cc432032a9ad3",
+    "tests/06.py": "bc8a07d7ddbd7366ec69f7e9c6d16e298872677bd5f652fc45beeeefc329a98b",
+    "tests/07.py": "28748bf1e1d04219c029ffb6a02acf20d749e3e81b83b87d9abe9825baae55c1",
+    "tests/08.py": "6039441f8246e6260ad73055841c8b4b33cde2f77308e3803e7115d48095a540",
+    "tests/09.py": "1eb08933cf2788dd93d51bc61435f7f1dffd6d16e84d17f714afa1eb2155e1a3",
+    "tests/10.py": "c6e0b31dbe49cd2708de607f97fbfc2ec31decce4f5cc3c8e229d42d4634298f",
+    "tests/EC.py": "9a35a87bb4bc79542472e40a43731aff6bef15de3745786c41b6b0ad06921124",
+    "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/construct_check.py": "76981811b8ada8212411d2e08c6ea3fc6eeb8f0ceff757147d78eca7c2f33f1f"
+  }
+}

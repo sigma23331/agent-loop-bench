@@ -1,0 +1,8 @@
+{
+  "task_id": "marathon-rust-c-compiler",
+  "verifier_entrypoint": "/tests/test.sh",
+  "environment_mode": "separate",
+  "execution": "not_run",
+  "runtime_evidence": null,
+  "policy": "official SWE-Marathon reward preserved"
+}

@@ -1,0 +1,12 @@
+{
+  "status": "static_only",
+  "image_pulled": false,
+  "container_built": false,
+  "tasks_run": false,
+  "model_calls": 0,
+  "reference_control": "not_run",
+  "empty_control": "not_run",
+  "trusted_original_tests": true,
+  "official_reference_supplied": false,
+  "transitive_build_dependencies_unverified": true
+}
