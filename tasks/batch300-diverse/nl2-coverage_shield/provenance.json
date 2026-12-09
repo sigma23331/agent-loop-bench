@@ -1,0 +1,52 @@
+{
+  "task_id": "nl2-coverage_shield",
+  "instance_id": "coverage_shield",
+  "original_instance_id": "coverage_shield",
+  "benchmark": "NL2RepoBench",
+  "repository": "coverage_shield",
+  "repository_family": "coverage-shield",
+  "task_path": "tasks/batch300-diverse/nl2-coverage_shield",
+  "task_form": "from_scratch",
+  "difficulty": "easy",
+  "difficulty_confidence": "medium",
+  "difficulty_basis": "主要是解析输入及映射数值与显示文本和颜色",
+  "goal": "根据测试覆盖率生成徽章",
+  "category_ids": [
+    "DEV",
+    "DEV.testing",
+    "DEV.testing.reporting"
+  ],
+  "reference_available": false,
+  "reference_kind": "unavailable",
+  "preflight_status": "static_checked_runtime_pending",
+  "reference_evidence": "not_replayed",
+  "selection_status": "static_candidate",
+  "model_calls": 0,
+  "source_revision": "781a1da1ee41fb8edb0bed22f586d69111610edf",
+  "source_links": {
+    "dataset": "https://github.com/multimodal-art-projection/NL2RepoBench/tree/781a1da1ee41fb8edb0bed22f586d69111610edf/test_files/coverage_shield",
+    "environment": "ghcr.io/multimodal-art-projection/nl2repobench/coverage_shield:1.0"
+  },
+  "source_files_sha256": {
+    "start.md": "95a873506d542282df730dbbf4fba42a1a574ca8bc952cc6e9449fcf5c377294",
+    "test_case_count.txt": "4fc82b26aecb47d2868c4efbe3581732a3e7cbcc6c2efb32062c08170a05eeb8",
+    "test_commands.json": "3bd822b96ae432d75e8a3d09a40c856f17f3164f200f1eb0fee6b684be49ace9",
+    "test_files.json": "af7f0b2bd342822f2fa8e6a9fda610570f911f30d3108379ea4184c0866727c3"
+  },
+  "instruction_sha256": "95a873506d542282df730dbbf4fba42a1a574ca8bc952cc6e9449fcf5c377294",
+  "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/coverage_shield@sha256:78b52f4c9cbf18b368a958cb3b933727c0a30b064b1fa33492e887129565f4c9",
+  "official_test_paths": [
+    "tests"
+  ],
+  "official_test_commands": [
+    "pip install -e .",
+    "pytest --continue-on-collection-errors tests"
+  ],
+  "test_evidence": "official path list plus OCI manifest; tests seal during separate verifier image build",
+  "verification_status": "Harbor 0.26.0 config syntax checked, no image build or score run",
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "测试工具",
+    "测试报告与集成"
+  ]
+}

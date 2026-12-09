@@ -1,0 +1,13 @@
+{
+  "distribution_names": [
+    "coverage-shield",
+    "coverage_shield"
+  ],
+  "module_names": [
+    "coverage_shield"
+  ],
+  "test_roots": [
+    "tests"
+  ],
+  "require_modules": []
+}

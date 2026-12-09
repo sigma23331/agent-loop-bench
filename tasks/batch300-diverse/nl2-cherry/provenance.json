@@ -1,0 +1,52 @@
+{
+  "task_id": "nl2-cherry",
+  "instance_id": "cherry",
+  "original_instance_id": "cherry",
+  "benchmark": "NL2RepoBench",
+  "repository": "cherry",
+  "repository_family": "cherry",
+  "task_path": "tasks/batch300-diverse/nl2-cherry",
+  "task_form": "from_scratch",
+  "difficulty": "hard",
+  "difficulty_confidence": "medium",
+  "difficulty_basis": "轨迹、环境包装、算法更新与张量形状之间有多项约束",
+  "goal": "实现强化学习环境、策略及训练过程的库接口",
+  "category_ids": [
+    "ML",
+    "ML.training",
+    "ML.training.reinforcement_learning"
+  ],
+  "reference_available": false,
+  "reference_kind": "unavailable",
+  "preflight_status": "static_checked_runtime_pending",
+  "reference_evidence": "not_replayed",
+  "selection_status": "static_candidate",
+  "model_calls": 0,
+  "source_revision": "781a1da1ee41fb8edb0bed22f586d69111610edf",
+  "source_links": {
+    "dataset": "https://github.com/multimodal-art-projection/NL2RepoBench/tree/781a1da1ee41fb8edb0bed22f586d69111610edf/test_files/cherry",
+    "environment": "ghcr.io/multimodal-art-projection/nl2repobench/cherry:1.0"
+  },
+  "source_files_sha256": {
+    "start.md": "7efc587494e468c4d95bb1b6dc358ff242ac35187121309573e1142e882b9943",
+    "test_case_count.txt": "86e50149658661312a9e0b35558d84f6c6d3da797f552a9657fe0558ca40cdef",
+    "test_commands.json": "97cf150f7a0ce56f7d5bbb9d6987e62413c1944209b983cbdec9360408693d8d",
+    "test_files.json": "af7f0b2bd342822f2fa8e6a9fda610570f911f30d3108379ea4184c0866727c3"
+  },
+  "instruction_sha256": "7efc587494e468c4d95bb1b6dc358ff242ac35187121309573e1142e882b9943",
+  "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/cherry@sha256:a99b8029e934fc887491ef41cbdc950e8aa08ea182fa3f4ed4fa2a344421421d",
+  "official_test_paths": [
+    "tests"
+  ],
+  "official_test_commands": [
+    "pip install -e .",
+    "pytest --continue-on-collection-errors tests"
+  ],
+  "test_evidence": "official path list plus OCI manifest; tests seal during separate verifier image build",
+  "verification_status": "Harbor 0.26.0 config syntax checked, no image build or score run",
+  "category_labels": [
+    "机器学习／AI软件",
+    "训练与优化",
+    "强化学习算法与环境接口"
+  ]
+}

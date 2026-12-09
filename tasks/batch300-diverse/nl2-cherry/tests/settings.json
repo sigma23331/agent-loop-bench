@@ -1,0 +1,12 @@
+{
+  "distribution_names": [
+    "cherry"
+  ],
+  "module_names": [
+    "cherry"
+  ],
+  "test_roots": [
+    "tests"
+  ],
+  "require_modules": []
+}
