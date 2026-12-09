@@ -1,0 +1,52 @@
+{
+  "task_id": "nl2-pylama",
+  "instance_id": "pylama",
+  "original_instance_id": "pylama",
+  "benchmark": "NL2RepoBench",
+  "repository": "pylama",
+  "repository_family": "pylama",
+  "task_path": "tasks/batch300-diverse/nl2-pylama",
+  "task_form": "from_scratch",
+  "difficulty": "medium",
+  "difficulty_confidence": "medium",
+  "difficulty_basis": "接入外部规则、解析配置和合并诊断输出",
+  "goal": "实现统一调度多个 Python linter 的 CLI 与报告",
+  "category_ids": [
+    "DEV",
+    "DEV.language",
+    "DEV.language.syntax_tools"
+  ],
+  "reference_available": false,
+  "reference_kind": "unavailable",
+  "preflight_status": "static_checked_runtime_pending",
+  "reference_evidence": "not_replayed",
+  "selection_status": "static_candidate",
+  "model_calls": 0,
+  "source_revision": "781a1da1ee41fb8edb0bed22f586d69111610edf",
+  "source_links": {
+    "dataset": "https://github.com/multimodal-art-projection/NL2RepoBench/tree/781a1da1ee41fb8edb0bed22f586d69111610edf/test_files/pylama",
+    "environment": "ghcr.io/multimodal-art-projection/nl2repobench/pylama:1.0"
+  },
+  "source_files_sha256": {
+    "start.md": "5c44173f80323b9ba4322366496ab58454656030b54690078356c46075229620",
+    "test_case_count.txt": "86e50149658661312a9e0b35558d84f6c6d3da797f552a9657fe0558ca40cdef",
+    "test_commands.json": "cadc8238072221f75564224456e541df542a9b3ed155d46318e07b6372942f99",
+    "test_files.json": "af7f0b2bd342822f2fa8e6a9fda610570f911f30d3108379ea4184c0866727c3"
+  },
+  "instruction_sha256": "5c44173f80323b9ba4322366496ab58454656030b54690078356c46075229620",
+  "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/pylama@sha256:e7929131b1d143025731ebdbc1d413317a69cd43773d58e2abe2ce0df8510e77",
+  "official_test_paths": [
+    "tests"
+  ],
+  "official_test_commands": [
+    "pip install -e .",
+    "pytest --continue-on-collection-errors tests/"
+  ],
+  "test_evidence": "official path list plus OCI manifest; tests seal during separate verifier image build",
+  "verification_status": "Harbor 0.26.0 config syntax checked, no image build or score run",
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "语言与代码分析",
+    "语法解析与代码分析"
+  ]
+}

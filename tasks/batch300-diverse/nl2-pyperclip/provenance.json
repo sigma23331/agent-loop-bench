@@ -1,0 +1,52 @@
+{
+  "task_id": "nl2-pyperclip",
+  "instance_id": "pyperclip",
+  "original_instance_id": "pyperclip",
+  "benchmark": "NL2RepoBench",
+  "repository": "pyperclip",
+  "repository_family": "pyperclip",
+  "task_path": "tasks/batch300-diverse/nl2-pyperclip",
+  "task_form": "from_scratch",
+  "difficulty": "easy",
+  "difficulty_confidence": "medium",
+  "difficulty_basis": "核心入口少，重点在平台后端发现和失败语义",
+  "goal": "实现跨平台文本剪贴板的 copy 和 paste API",
+  "category_ids": [
+    "SYS",
+    "SYS.devices",
+    "SYS.devices.desktop_controls"
+  ],
+  "reference_available": false,
+  "reference_kind": "unavailable",
+  "preflight_status": "static_checked_runtime_pending",
+  "reference_evidence": "not_replayed",
+  "selection_status": "static_candidate",
+  "model_calls": 0,
+  "source_revision": "781a1da1ee41fb8edb0bed22f586d69111610edf",
+  "source_links": {
+    "dataset": "https://github.com/multimodal-art-projection/NL2RepoBench/tree/781a1da1ee41fb8edb0bed22f586d69111610edf/test_files/pyperclip",
+    "environment": "ghcr.io/multimodal-art-projection/nl2repobench/pyperclip:1.0"
+  },
+  "source_files_sha256": {
+    "start.md": "a217b18cf981606d5b16b759d8f1b8cde939f121ecc929d5899a5d07344b1a0c",
+    "test_case_count.txt": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+    "test_commands.json": "3bd822b96ae432d75e8a3d09a40c856f17f3164f200f1eb0fee6b684be49ace9",
+    "test_files.json": "af7f0b2bd342822f2fa8e6a9fda610570f911f30d3108379ea4184c0866727c3"
+  },
+  "instruction_sha256": "a217b18cf981606d5b16b759d8f1b8cde939f121ecc929d5899a5d07344b1a0c",
+  "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/pyperclip@sha256:a3cac678d154fc68b673495484f834c92daa4aa3db42e0008264a49c3f7d2769",
+  "official_test_paths": [
+    "tests"
+  ],
+  "official_test_commands": [
+    "pip install -e .",
+    "pytest --continue-on-collection-errors tests"
+  ],
+  "test_evidence": "official path list plus OCI manifest; tests seal during separate verifier image build",
+  "verification_status": "Harbor 0.26.0 config syntax checked, no image build or score run",
+  "category_labels": [
+    "操作系统与底层系统",
+    "设备与外设",
+    "桌面输入与剪贴板"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "distribution_names": [
+    "pylama"
+  ],
+  "module_names": [
+    "pylama"
+  ],
+  "test_roots": [],
+  "require_modules": []
+}
