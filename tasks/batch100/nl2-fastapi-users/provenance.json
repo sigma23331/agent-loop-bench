@@ -1,0 +1,65 @@
+{
+  "benchmark": "NL2RepoBench",
+  "instance_id": "fastapi-users",
+  "original_prompt_sha256": "25411723fd6040f8eb3b58a3cd9ee4a93cf8f018694e7bf8e50addbc51978b1d",
+  "original_test_commands": [
+    "pip install -e .",
+    "pytest --continue-on-collection-errors tests"
+  ],
+  "original_test_paths": [
+    "tests"
+  ],
+  "trusted_test_file_sha256": {
+    "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/conftest.py": "1770bb802d406061b48f932b3b45b5a5ef9ff020eaa29a7424340d7dd056cd24",
+    "tests/test_authentication_authenticator.py": "774b5e7aa2aeeae2b08d8cdeee5671822eb5e4ecd6aa5d8d06eb0f4b1825e8cc",
+    "tests/test_authentication_backend.py": "e64574edacad5e783add9fc9f3d95ab01248b808be071ca47ca8ad4c3fa592ff",
+    "tests/test_authentication_strategy_db.py": "99630b9fd764f706b741634d0d30538cfb991e7e47da598c61eaf40ede017591",
+    "tests/test_authentication_strategy_jwt.py": "a50ee897e55cab8035e963ddfe01c858f19278d777192c73f46b6a1de267f641",
+    "tests/test_authentication_strategy_redis.py": "fbc70f0f5d038762f0dcb68749afb5cb1dd9e09f771290694f6db480cdb36b03",
+    "tests/test_authentication_transport_bearer.py": "d38ff288f85ef628cb755e47c5bd4bef648776655cad8158ae2fa03f4a3d720c",
+    "tests/test_authentication_transport_cookie.py": "81e70ebea1a0df7ae77ead086dfc142f67bbb504bb8962d2126f575bb25d736a",
+    "tests/test_db_base.py": "4c6ba55756acc892d36e6de40336dcc9b4b5702cdc8e77cc0b6bc98aa3c25b0c",
+    "tests/test_fastapi_users.py": "2a7a0bdbb16f82e351284d1bd3bfce933d136ed724c0d723e3e11314f5633639",
+    "tests/test_jwt.py": "7b7c524843264ff70392bf9b6780e3add5f5e661f570f7992d6047475b5ebed6",
+    "tests/test_manager.py": "1d0fd4914727e37a96de5d135650e5386875b86a2c90bac1a0654964c7b4b879",
+    "tests/test_openapi.py": "c533702182f1ca9f05a5c0d29880ed15a2e6b272eb7a94f920b74aca3fe5035d",
+    "tests/test_router_auth.py": "afae785693d43cc7763fed31a1638a8b1f6475e001e37426e067838545e58460",
+    "tests/test_router_oauth.py": "f319da0fa7bc92f154aa6a381958b7e2b8dc0e76f56152fcc12dc8bdecf687a2",
+    "tests/test_router_register.py": "809eaf786fcea04749c2f733b9f71bfc89cd123da724860b41280d172560a21f",
+    "tests/test_router_reset.py": "8a684dc917aae6f15706c1b9d0b331d84045ec496e47749f5302f9808b710817",
+    "tests/test_router_users.py": "2b0b0b10c77999a63195f00d46d420b96b9d99524c10f7a6418057968172b1bd",
+    "tests/test_router_verify.py": "0bbadd04201a4afb5f9f30e45ae4ebac6aa98ecfc16dd66b7c0ed79f9025f45a"
+  },
+  "base_image_id": "sha256:7d138cafb8b38642b53ab505c86e143ea257d808474314b41d7725bb9d259420",
+  "base_image_digests": [
+    "ghcr.io/multimodal-art-projection/nl2repobench/fastapi-users@sha256:7d138cafb8b38642b53ab505c86e143ea257d808474314b41d7725bb9d259420"
+  ],
+  "reference_kind": "unavailable",
+  "adaptations": [
+    "Original official dependency image; original test bytes archived separately.",
+    "Empty repository start; no reference implementation generated.",
+    "Native Harbor offline UID1000 agent and separate verifier.",
+    "Editable installation uses submitted project metadata, with no dependency download.",
+    "Target distributions removed and checked absent. Verifier probes offline editable install."
+  ],
+  "source_directory": "/Users/sigma2331/Desktop/代码/reference_bench/NL2RepoBench/test_files/fastapi-users",
+  "source_commit": "781a1da1ee41fb8edb0bed22f586d69111610edf",
+  "task_file_sha256": {
+    "environment/Dockerfile": "e2266b0077cf341a8191347df2655a30407267799315fd6d5f097f61ab54189d",
+    "environment/docker-compose.yaml": "507ec169b34dc4667e1b32e90fd9da6cfe7b3dc36afc4b3f5b7ee5c4a9d8904e",
+    "environment/sanitize.py": "c35a82bb645910ef0e7d1aa0b5aa112b8ad6171ba2e2ddb1a8bbb9d387dd89fd",
+    "environment/target-modules.json": "b984bd6aea70686adcf5d9c191dd17e342b832e13f167639843c000d69052778",
+    "instruction.md": "25411723fd6040f8eb3b58a3cd9ee4a93cf8f018694e7bf8e50addbc51978b1d",
+    "preflight-case.json": "803297194db61169bc23c5f950ce2fe0483e90782e36e7902e93340830892f7d",
+    "provenance.json": "e8202194956cd023046c183e08a6fd677725a9ff13bb981b7b4da0cd35bb6ff0",
+    "solution/solve.sh": "036d2dec2c30179cc12856687717dc41064fc2f22b6558c30032331bf20d041f",
+    "task.toml": "51e15413ff5a5c07602cb6f1e860936f54e37c469781d6f0c4fcd569045508a3",
+    "tests/check.py": "21ce800f0079e8b5697a13c8135ada736bbf8d6f119c805d43ce318d33ed0794",
+    "tests/offline-packaging.py": "b2915b1d78eec528b14102088dfedac266b35b5ac22619afb7980890995c7280",
+    "tests/original-tests.tar.gz": "03038d10ea89002944a508c6045420d6a5129a1047a7d80751b3b71004278b67",
+    "tests/test.sh": "11fcc8d2d7b179d8d50d689a4b31cd315ac2fcf267229cef4439586ce20f33d5",
+    "tests/verifier-spec.json": "b5f80ecf88fbe0006f566f8ea58b8cb28436c8591b9f76848adc759200cd6329"
+  },
+  "model_calls": 0
+}

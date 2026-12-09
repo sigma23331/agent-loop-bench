@@ -1,0 +1,15 @@
+{
+  "id": "nl2-sortedcontainers",
+  "path": "tasks/batch100/nl2-sortedcontainers",
+  "workspace": "/workspace",
+  "python": "/usr/local/bin/python",
+  "kind": "pytest",
+  "reference_available": false,
+  "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/sortedcontainers:1.0",
+  "created_at": "2026-11-27T07:31:34.320702+00:00",
+  "model_calls": 0,
+  "target_modules": [
+    "sortedcontainers"
+  ],
+  "base_image_id": "sha256:6958cd0d6a2c6cf84e84f3638633a3fc70c9f9392fddfa9f6385a6d6de91517a"
+}

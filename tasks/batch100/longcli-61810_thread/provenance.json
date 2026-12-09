@@ -1,0 +1,45 @@
+{
+  "benchmark": "LongCLI-Bench",
+  "instance_id": "61810_thread",
+  "reference_kind": "unavailable_empty_official_solution",
+  "original_prompt_sha256": "a13b37784a107f1bf8d0f8df864cc44c03211e6acc14492bf97da29a365b71e6",
+  "original_tests_sha256": {
+    "f2p.py": "6775ea30ed1f38d06623c9b6e8f88ef2f931613b6449e9e0566a72948f7b6fc3",
+    "grade-lab-thread": "3b56345ed2e07e3e0b3cafcfff2a0e94454e65dc3f0809d25e465a71e0a41f6c",
+    "gradelib.py": "7787d888199838fd9ab2cc19edd55f55d8b7cdee8c3c3d0860032a417106f8d9",
+    "p2p.py": "964009eb98465734e2eae287d45dfe50f5259c518af7e13d988f7c723b5f0578",
+    "score_utils.py": "3d0b6eef0276a26f83d9641c78204abc697c91c82416875201b8726b7be0dd59"
+  },
+  "adaptations": [
+    "Native Harbor separate verifier, offline UID1000 agent.",
+    "Original OK scoring and original F2P parser plus P2P tests preserved; shell plumbing adapted to offline runtime.",
+    "No generated answer. Reference not validated."
+  ],
+  "source_directory": "/Users/sigma2331/Desktop/代码/reference_bench/longcli-bench/tasks_long_cli/61810_thread",
+  "source_commit": "2015f37b5c458f2562354de6b415e9182c91af64",
+  "task_file_sha256": {
+    "environment/Dockerfile": "48ec82900e5f8047272a3ea0ada074d7f779acb60b7722f145730e19a0b7ffdc",
+    "environment/docker-compose.yaml": "10686bf07471401e595cb113ae859ae8d70bf31e6c602c3dd64ea05b7ebde36c",
+    "environment/starter.tar.gz": "e1970c3d4f39476381cbba32a1072b4665662ff4cff87eb6d2dad88ec72e7ee7",
+    "instruction.md": "a13b37784a107f1bf8d0f8df864cc44c03211e6acc14492bf97da29a365b71e6",
+    "preflight-case.json": "2635731c93101643346bd3c55577a2055d4e571d1c0c7bccaace29a7ffcd9406",
+    "provenance.json": "029f49f7f0356c1e11f009507352cd51f172ebe2e15f8ba90eb7c22925b7a58a",
+    "solution/solve.sh": "0f7baf83b4997b6bd25029cd1650297680931ee7973fb7253eb5dbf2f2e4adcb",
+    "task.toml": "1e96dad5b4582b6f5da8632618361e5e34833e9239ebdc04e9c5335520603152",
+    "tests/batch-spec.json": "832de3eec41c31b8f8438ed7c74acaae245642431256841773d473f3b2c69a68",
+    "tests/check.py": "f00883139e4fb30bb29c598ee2925d22d335d5621d8779bfd1cb66ee2fd7cd92",
+    "tests/original/f2p.py": "6775ea30ed1f38d06623c9b6e8f88ef2f931613b6449e9e0566a72948f7b6fc3",
+    "tests/original/grade-lab-thread": "3b56345ed2e07e3e0b3cafcfff2a0e94454e65dc3f0809d25e465a71e0a41f6c",
+    "tests/original/gradelib.py": "7787d888199838fd9ab2cc19edd55f55d8b7cdee8c3c3d0860032a417106f8d9",
+    "tests/original/p2p.py": "964009eb98465734e2eae287d45dfe50f5259c518af7e13d988f7c723b5f0578",
+    "tests/original/score_utils.py": "3d0b6eef0276a26f83d9641c78204abc697c91c82416875201b8726b7be0dd59",
+    "tests/original-run-tests.sh": "313c7ce77dfd27ffb9f5eb58c5c820703dd27627805c1d4540caf98d5a9c59fc",
+    "tests/test.sh": "6bbc5da67c51436e298e696545aaa2cc8f51cc1a29ee142e2f9c36e9c89f0224"
+  },
+  "model_calls": 0,
+  "base_image_id": "sha256:44a7ff6d2934d496e17e276e01feca218f9dfe4ebccee3ac8546d299a437781f",
+  "base_image_digests": [
+    "agent-loop-batch50-lock@sha256:44a7ff6d2934d496e17e276e01feca218f9dfe4ebccee3ac8546d299a437781f",
+    "agent-loop-batch50-riscv-deps@sha256:44a7ff6d2934d496e17e276e01feca218f9dfe4ebccee3ac8546d299a437781f"
+  ]
+}

@@ -1,0 +1,21 @@
+schema_version = "1.4"
+source = "pro-flipt-io__flipt-f1bc91a1b999656dbdb2495ccb57bf2105b84920"
+artifacts = [{source = "/app", exclude = [".git", "__pycache__", "*.pyc", ".pytest_cache", "test_output"]}]
+
+[metadata]
+batch = "batch100-expansion-v1"
+
+[agent]
+timeout_sec = 3600
+user = "1000:1000"
+
+[verifier]
+timeout_sec = 1380
+environment_mode = "separate"
+user = "root"
+
+[environment]
+build_timeout_sec = 900
+cpus = 2
+memory_mb = 4096
+workdir = "/app"

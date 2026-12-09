@@ -1,0 +1,26 @@
+{
+  "workspace": "/workspace",
+  "python": "/usr/local/bin/python",
+  "pythonpath": "/workspace",
+  "install": true,
+  "trusted_roots": [
+    "tests"
+  ],
+  "test_files": [
+    "tests"
+  ],
+  "timeout_sec": 600,
+  "archive_sha256": "2c8e252afe918db06b6f987463da797649c8e04bfd443d49137d980cb60dd1b5",
+  "trusted_file_sha256": {
+    "tests/README.md": "099cd6e93d034bdd6ae33cb1e694b9aa678963f47d1147d57d0f268806e8088f",
+    "tests/__init__.py": "fefc92230f9e37717336186bcc07d6c442048f4c2f62e682202e474bcccf817a",
+    "tests/requirements.txt": "0765db556c1ebb2f031a3ad9b83430a64f9ffec7a93bb2d75d5efafe1c8cb40d",
+    "tests/test_accept.py": "e40650b68509585bfbb007ef962593aabf38e0051f2ccddd790b74330a20632b",
+    "tests/test_api.py": "72e3fd04b738457d682a291297d277ac96d1b3b1f19188f020d599342145a780",
+    "tests/test_api_with_blueprint.py": "a3f3d0cea7a0255069e34c370d0ab57e786a958d8b07eb47f4d31d350cdb44a0",
+    "tests/test_cors.py": "f490d964cfd2367ca1725a2de5bd63277606b480e43ab3db7702520611237540",
+    "tests/test_fields.py": "eb270302e3a8de1203706cf7e68b895546912680be2e6dd4b7594a6aa460a9e1",
+    "tests/test_inputs.py": "d37d943428a6929e3074b94a8c805e95920dafc2d7db37da6baf353dc9dda5be",
+    "tests/test_reqparse.py": "356863911b35e71999cd7649be8bba0a21a1159d36e892c0f4ecc3e5edf49cc3"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "feature-sympy__sympy.c1097516.test_smtlib.69d52b90.lv1",
+  "path": "tasks/batch100/feature-sympy__sympy.c1097516.test_smtlib.69d52b90.lv1",
+  "workspace": "/testbed",
+  "python": "/opt/pytest-proj/.venv/bin/python",
+  "kind": "pytest",
+  "reference_available": true,
+  "base_image": "agent-loop-harbor-sympy-deps:20261126-batch8",
+  "created_at": "2026-11-27T06:23:57.220382+00:00",
+  "model_calls": 0,
+  "global_target_modules": [
+    "sympy"
+  ],
+  "base_image_id": "sha256:c305bde1713b6caaddea9fd5fcbaa50682494dee9d6b0e849699bfefe666e1f7"
+}

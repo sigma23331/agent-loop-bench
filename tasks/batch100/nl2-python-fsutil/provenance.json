@@ -1,0 +1,58 @@
+{
+  "benchmark": "NL2RepoBench",
+  "instance_id": "python-fsutil",
+  "original_prompt_sha256": "5964f03fcea0f131f9f22d03efc52798d909f2e9df4cfb6f47020640615fe705",
+  "original_test_commands": [
+    "pip install  -e .",
+    "pytest --continue-on-collection-errors tests"
+  ],
+  "original_test_paths": [
+    "tests"
+  ],
+  "trusted_test_file_sha256": {
+    "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/conftest.py": "b961200cf87e8dceee16d0d515285003ae0bb9044851a24f40d8e62eb1f78782",
+    "tests/test_archives.py": "54052cf1e23b9b6fdfb61d14093d944fb485dd1218f6549214630a68a1d6c051",
+    "tests/test_args.py": "df25bb97656700e9342b9b37a8046d253b813da93230e94d1f8773eca535990d",
+    "tests/test_checks.py": "9c22d19d347e382ac1d310f36e612bf17f9533575d9c8ac6b28d24e00ed366d2",
+    "tests/test_converters.py": "783dfa47c750f6b9c74ba6d3b63e07f0b29a6540300ed3c6f66f9110852a60e9",
+    "tests/test_deps.py": "6a1787303c2ecdcf9203982c5872922eeaf273774693396e44247c2fe218740b",
+    "tests/test_info.py": "66a4b8a0b5f151a717c2520a2d1dcd1820b248adcb5bc67ac093d76bbd22e6c4",
+    "tests/test_io.py": "0b142fbc16691238831ae297b78cf2a02c24e4970e38ec6cac0aca195a32f485",
+    "tests/test_metadata.py": "d2596d0271aa22641c0f53922ce6dc0f40b3c8d71837a6ec51ac7ef2af202e5f",
+    "tests/test_operations.py": "f7108de4c280265397a06301e1138b9e2b43001e6b4a548fd3a7d211e33c65e0",
+    "tests/test_paths.py": "595777c6797b5259328176c35319dfefd0b9212e77dfdc1067f9703b203fa459",
+    "tests/test_perms.py": "0dafe29afc598053ac7d5bfedd1ac3393bc419ec6f0fb4a58f3f23323e22b884"
+  },
+  "base_image_id": "sha256:3094bacae5c910e6bdc2d72d76346bbef8d5fbbbc3e1b45594a0a708227e85b6",
+  "base_image_digests": [
+    "ghcr.io/multimodal-art-projection/nl2repobench/python-fsutil@sha256:3094bacae5c910e6bdc2d72d76346bbef8d5fbbbc3e1b45594a0a708227e85b6"
+  ],
+  "reference_kind": "unavailable",
+  "adaptations": [
+    "Original official dependency image; original test bytes archived separately.",
+    "Empty repository start; no reference implementation generated.",
+    "Native Harbor offline UID1000 agent and separate verifier.",
+    "Editable installation uses submitted project metadata, with no dependency download.",
+    "Target distributions removed and checked absent. Verifier probes offline editable install."
+  ],
+  "source_directory": "/Users/sigma2331/Desktop/代码/reference_bench/NL2RepoBench/test_files/python-fsutil",
+  "source_commit": "781a1da1ee41fb8edb0bed22f586d69111610edf",
+  "task_file_sha256": {
+    "environment/Dockerfile": "62c313891e5daa2bd46148781a40917483d9ee1aa9528939fd6ab6448a27fb38",
+    "environment/docker-compose.yaml": "5a3ac7b186888f8bde602342f7a5312b5fcb8acd687bd40d61b3d972219777fa",
+    "environment/sanitize.py": "c35a82bb645910ef0e7d1aa0b5aa112b8ad6171ba2e2ddb1a8bbb9d387dd89fd",
+    "environment/target-modules.json": "a9438a47f90f9aee539b28b72dddb77a6bb6ff752396c6f8553ca317e5dbe824",
+    "instruction.md": "5964f03fcea0f131f9f22d03efc52798d909f2e9df4cfb6f47020640615fe705",
+    "preflight-case.json": "84ea2329dfc3bb9e3efb0f5e95e412d2b66a70e9bf35d72d70a3789f3bf6b3a5",
+    "provenance.json": "aee56b57bb278f2314e4b95c0651990e326dec8953ac1846be0780e7b92fa92e",
+    "solution/solve.sh": "036d2dec2c30179cc12856687717dc41064fc2f22b6558c30032331bf20d041f",
+    "task.toml": "5453dc9b064288b19bc016cafb723748e6be7907c252eb432fab86b4cdc4ef87",
+    "tests/check.py": "21ce800f0079e8b5697a13c8135ada736bbf8d6f119c805d43ce318d33ed0794",
+    "tests/offline-packaging.py": "b2915b1d78eec528b14102088dfedac266b35b5ac22619afb7980890995c7280",
+    "tests/original-tests.tar.gz": "59af42eac00a0b3b3d075b581cb6b905ab673fbb4b4bb8fe8a9d19149eb17452",
+    "tests/test.sh": "11fcc8d2d7b179d8d50d689a4b31cd315ac2fcf267229cef4439586ce20f33d5",
+    "tests/verifier-spec.json": "c85a3ea8d95c8995cbd0079b3031ac13e8d59b57d4fc4a4842f6e5f99afcc416"
+  },
+  "model_calls": 0
+}

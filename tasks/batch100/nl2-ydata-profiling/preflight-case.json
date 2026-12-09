@@ -1,0 +1,15 @@
+{
+  "id": "nl2-ydata-profiling",
+  "path": "tasks/batch100/nl2-ydata-profiling",
+  "workspace": "/workspace",
+  "python": "/usr/local/bin/python",
+  "kind": "pytest",
+  "reference_available": false,
+  "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/ydata-profiling:1.0",
+  "created_at": "2026-11-27T08:01:57.782035+00:00",
+  "model_calls": 0,
+  "target_modules": [
+    "ydata_profiling"
+  ],
+  "base_image_id": "sha256:baa1353a886ceaea1c411d3b88abe66adcd1407619922c874498260a7a708c15"
+}

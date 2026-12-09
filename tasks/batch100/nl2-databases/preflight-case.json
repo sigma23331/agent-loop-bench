@@ -1,0 +1,15 @@
+{
+  "id": "nl2-databases",
+  "path": "tasks/batch100/nl2-databases",
+  "workspace": "/workspace",
+  "python": "/usr/local/bin/python",
+  "kind": "pytest",
+  "reference_available": false,
+  "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/databases:1.0",
+  "created_at": "2026-11-27T07:38:10.853079+00:00",
+  "model_calls": 0,
+  "target_modules": [
+    "databases"
+  ],
+  "base_image_id": "sha256:dd74f0c7837985a4d6a122a9ddc7101f58cfdbc0114dd626a8a38ca841a12891"
+}

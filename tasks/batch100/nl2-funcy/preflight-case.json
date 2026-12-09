@@ -1,0 +1,15 @@
+{
+  "id": "nl2-funcy",
+  "path": "tasks/batch100/nl2-funcy",
+  "workspace": "/workspace",
+  "python": "/usr/local/bin/python",
+  "kind": "pytest",
+  "reference_available": false,
+  "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/funcy:1.0",
+  "created_at": "2026-11-27T07:15:08.812435+00:00",
+  "model_calls": 0,
+  "target_modules": [
+    "funcy"
+  ],
+  "base_image_id": "sha256:76ebd62df511fa695050585d0d4a8222d742ba1a451349e683857815d0aa5189"
+}

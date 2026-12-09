@@ -1,0 +1,36 @@
+{
+  "workspace": "/testbed",
+  "python": "/opt/pytest-proj/.venv/bin/python",
+  "pythonpath": "/testbed/src:/testbed",
+  "install": false,
+  "trusted_roots": [
+    "conftest.py",
+    "sympy/codegen/tests/test_cxxnodes.py",
+    "sympy/conftest.py",
+    "sympy/matrices/expressions/tests/test_inverse.py",
+    "sympy/parsing/tests/test_mathematica.py",
+    "sympy/polys/matrices/tests/test_nullspace.py",
+    "sympy/series/tests/test_kauers.py",
+    "sympy/simplify/tests/test_rewrite.py"
+  ],
+  "test_files": [
+    "sympy/polys/matrices/tests/test_nullspace.py",
+    "sympy/series/tests/test_kauers.py",
+    "sympy/codegen/tests/test_cxxnodes.py",
+    "sympy/parsing/tests/test_mathematica.py",
+    "sympy/matrices/expressions/tests/test_inverse.py",
+    "sympy/simplify/tests/test_rewrite.py"
+  ],
+  "timeout_sec": 600,
+  "archive_sha256": "d0e0475bac48221c8f4d2acca1127b47a46d3ceee6877a64240305c385dca162",
+  "trusted_file_sha256": {
+    "conftest.py": "a6e897260e6c6ecd3981647ddead53a648a89cf56d2813931c182acd41c5a5db",
+    "sympy/codegen/tests/test_cxxnodes.py": "e4ec0df03fd9b4a37dcf9b8d794c1b524c801b334bad380829495c45698e4a91",
+    "sympy/conftest.py": "c2f89baf616259395470b4d800510bf2d4802963e7bff43a0a3e250110423345",
+    "sympy/matrices/expressions/tests/test_inverse.py": "9f8830bfe187d0b3d7643560cc4074940fdf93c3263452bf0553496f414451f6",
+    "sympy/parsing/tests/test_mathematica.py": "ca1208a7351ac1b43ce31920b6e66c008fc60a612db92de239a4a35e2ec5f673",
+    "sympy/polys/matrices/tests/test_nullspace.py": "7801033e59d590a7c533d8e7d60ced394413a2cd529bdab01f5d02fadf6e2d41",
+    "sympy/series/tests/test_kauers.py": "67ce4585f5ce395922d0734678ae4110164ea64b81e929ca2b716a7cad7e68b4",
+    "sympy/simplify/tests/test_rewrite.py": "2d98f857a6bde46263d68dcd94a4681cc93bb1618f012165c36e27b26e33e379"
+  }
+}

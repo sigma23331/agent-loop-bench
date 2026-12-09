@@ -1,0 +1,190 @@
+{
+  "benchmark": "NL2RepoBench",
+  "instance_id": "flask-restful",
+  "original_prompt_sha256": "0feba264feccfffca17fe8e1c5aac3deed7612a19e530145fa1506655d3b2306",
+  "original_test_commands": [
+    "pip install -e .",
+    "pytest --continue-on-collection-errors"
+  ],
+  "original_test_paths": [
+    "tests"
+  ],
+  "trusted_test_file_sha256": {
+    "tests/README.md": "099cd6e93d034bdd6ae33cb1e694b9aa678963f47d1147d57d0f268806e8088f",
+    "tests/__init__.py": "fefc92230f9e37717336186bcc07d6c442048f4c2f62e682202e474bcccf817a",
+    "tests/requirements.txt": "0765db556c1ebb2f031a3ad9b83430a64f9ffec7a93bb2d75d5efafe1c8cb40d",
+    "tests/test_accept.py": "e40650b68509585bfbb007ef962593aabf38e0051f2ccddd790b74330a20632b",
+    "tests/test_api.py": "72e3fd04b738457d682a291297d277ac96d1b3b1f19188f020d599342145a780",
+    "tests/test_api_with_blueprint.py": "a3f3d0cea7a0255069e34c370d0ab57e786a958d8b07eb47f4d31d350cdb44a0",
+    "tests/test_cors.py": "f490d964cfd2367ca1725a2de5bd63277606b480e43ab3db7702520611237540",
+    "tests/test_fields.py": "eb270302e3a8de1203706cf7e68b895546912680be2e6dd4b7594a6aa460a9e1",
+    "tests/test_inputs.py": "d37d943428a6929e3074b94a8c805e95920dafc2d7db37da6baf353dc9dda5be",
+    "tests/test_reqparse.py": "356863911b35e71999cd7649be8bba0a21a1159d36e892c0f4ecc3e5edf49cc3"
+  },
+  "base_image_id": "sha256:79d845aef38ea77517f3d4e6f7b38440d06c717d1cce2c1869bedaabe3856237",
+  "base_image_digests": [
+    "ghcr.io/multimodal-art-projection/nl2repobench/flask-restful@sha256:79d845aef38ea77517f3d4e6f7b38440d06c717d1cce2c1869bedaabe3856237"
+  ],
+  "reference_kind": "unavailable",
+  "adaptations": [
+    "Original official dependency image; original test bytes archived separately.",
+    "Empty repository start; no reference implementation generated.",
+    "Native Harbor offline UID1000 agent and separate verifier.",
+    "Editable installation uses submitted project metadata, with no dependency download.",
+    "Recovered original public OCI image; manifest SHA, config, and rootfs layers verified.",
+    "Install the missing Flask test dependency via locked Python 3.7 compatible wheels.",
+    "Target distributions removed and checked absent. Install hashed build tools only where the publisher image lacks them, then probe both editable project formats offline.",
+    "The original published test calls Flask.app.aborter. Supply hashed Flask 2.2.5 wheels on the original Python 3.7 image."
+  ],
+  "source_directory": "/Users/sigma2331/Desktop/代码/reference_bench/NL2RepoBench/test_files/flask-restful",
+  "source_commit": "781a1da1ee41fb8edb0bed22f586d69111610edf",
+  "task_file_sha256": {
+    "environment/Dockerfile": "1cb979d3c6e026deaed6592493c8f73986471ac456847ee89fb85934e057ba15",
+    "environment/docker-compose.yaml": "0b1dddf5f5b04a01637012f640b68713288ca02cd630d6a0243481b5d996c671",
+    "environment/sanitize.py": "370d3b2f2e0baee75fc8076805226d1bed251a2d517882e58a65136b96ee872f",
+    "environment/target-modules.json": "e044791bae456e4c915f677e7772c36c5e8d31b168ffbb9408a039e688f2d44a",
+    "instruction.md": "0feba264feccfffca17fe8e1c5aac3deed7612a19e530145fa1506655d3b2306",
+    "preflight-case.json": "fcc42146e0d0943f6c703bc2c2f369d5a599d4d6c93d4a9c7b18f87420076e05",
+    "provenance.json": "c215f834f64b00da5e597d34bd6cd5896bebd68365eddc62955b60054c2fa5ee",
+    "solution/solve.sh": "036d2dec2c30179cc12856687717dc41064fc2f22b6558c30032331bf20d041f",
+    "task.toml": "46987605470607c0cb4bc13363b6834d481fdf1f88d91d2d5c5015acd6811944",
+    "tests/check.py": "21ce800f0079e8b5697a13c8135ada736bbf8d6f119c805d43ce318d33ed0794",
+    "tests/offline-packaging.py": "b2915b1d78eec528b14102088dfedac266b35b5ac22619afb7980890995c7280",
+    "tests/original-tests.tar.gz": "2c8e252afe918db06b6f987463da797649c8e04bfd443d49137d980cb60dd1b5",
+    "tests/test.sh": "11fcc8d2d7b179d8d50d689a4b31cd315ac2fcf267229cef4439586ce20f33d5",
+    "tests/verifier-spec.json": "fb669413f0688287f6e3ea5b4bec26698df840047f4de6bd0cb6ae65b703eb0c"
+  },
+  "model_calls": 0,
+  "official_oci_recovery": {
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/flask-restful:1.0",
+    "platform": "linux/amd64",
+    "oci_manifest": "sha256:79d845aef38ea77517f3d4e6f7b38440d06c717d1cce2c1869bedaabe3856237",
+    "config": "sha256:09219fdc590f991f42101f5eccbed7484c1f4dc658290e55028040bd5df5dc31",
+    "local_image_id": "sha256:79d845aef38ea77517f3d4e6f7b38440d06c717d1cce2c1869bedaabe3856237",
+    "layers": [
+      "sha256:0ecb575e629cd60aa802266a3bc6847dcf4073aa2a6d7d43f717dd61e7b90e0b",
+      "sha256:7467d1831b6947c294d92ee957902c3cd448b17c5ac2103ca5e79d15afb317c3",
+      "sha256:feab2c490a3cea21cc051ff29c33cc9857418edfa1be9966124b18abe1d5ae16",
+      "sha256:f15a0f46f8c38f4ca7daecf160ba9cdb3ddeafda769e2741e179851cfaa14eec",
+      "sha256:937782447ff61abe49fd83ca9e3bdea338c1ae1d53278b2f31eca18ab4366a1e",
+      "sha256:e78b7aaaab2cfb7598d50ad36633611a75bff6116d6a0acc2d37df61b5c797be",
+      "sha256:5d8a97050e38e498ad4a8be0fc83742051e30affc523ad887b8dbb152e279eb6",
+      "sha256:d36c23e9d08dd6af6a026f8d0c59766b9065a9ad85ead887089ca48bd8c40c02",
+      "sha256:d394962923494f5c11fc657eb0ae9bde87598f4db9622f011fca5068eb13f153",
+      "sha256:b5fda5bb24388c6d649ea65a0b59680a7d893c85fb4075a0a96aff4d1c3b4198",
+      "sha256:5d82478dd4ab0aca62cbe3056b4fab709d0c5c8248ff8c511cc9352d71e21c3c",
+      "sha256:ea951b9ef35418194877e197a7dd22147617a4e9d0d337289512a1bc68b20e81",
+      "sha256:f1f340c96e755115d2fa34b7e6457c87d0fb41c0ce231fda85a09a45f18b9a3f",
+      "sha256:2939e5c26cef41b0349bcf4e5b97967ae948565d915b7a48f539bc8b51b790b3",
+      "sha256:21d7ed6c1e3ec5d16e62dd5b4c34a1b16e9327e69839e858bb17e73472437a06",
+      "sha256:c0e183d030ed4f53efdea0fc3b79ac7b81e4b24a5990e8e81a49f7cd3a3ef3ef",
+      "sha256:79385eb7e97151e8fff9cb37d71410180cdb99143d2abf5200a2a51bd27add6c",
+      "sha256:4b6eca846c56df0dbeaf5d95994614e4afc886c3be679254af0d837740a4cced",
+      "sha256:0615b8a14814a00799a3d63db0b7a0a91df6ad22762e1207d6e40ce17578c65a",
+      "sha256:c8c466303eff28062afaf7c87b3ea5af475855a74b4f67df2417b75062774062",
+      "sha256:f934d4e27d34031b5ae43c13ffad0c1674cd1fe282f6c42ccf607c7b30bf4f91",
+      "sha256:950e938bb0d43d1a218daab4627022a684df568d5a7601e7b3fd36e1d1ac5dd0"
+    ]
+  },
+  "offline_packaging_tools": [
+    {
+      "distribution": "setuptools",
+      "version": "80.9.0",
+      "file": "setuptools-80.9.0-py3-none-any.whl",
+      "sha256": "062d34222ad13e0cc312a4c02d73f059e86a4acbfbdea8f8f76b28c99f306922",
+      "url": "https://files.pythonhosted.org/packages/a3/dc/17031897dae0efacfea57dfd3a82fdd2a2aeb58e0ff71b77b87e44edc772/setuptools-80.9.0-py3-none-any.whl"
+    },
+    {
+      "distribution": "wheel",
+      "version": "0.45.1",
+      "file": "wheel-0.45.1-py3-none-any.whl",
+      "sha256": "708e7481cc80179af0e556bbf0cc00b8444c7321e2700b8d8580231d13017248",
+      "url": "https://files.pythonhosted.org/packages/0b/2c/87f3254fd8ffd29e4c02732eee68a83a1d3c346ae39bc6822dcbcb697f2b/wheel-0.45.1-py3-none-any.whl"
+    },
+    {
+      "distribution": "setuptools",
+      "version": "67.8.0",
+      "file": "setuptools-67.8.0-py3-none-any.whl",
+      "sha256": "5df61bf30bb10c6f756eb19e7c9f3b473051f48db77fddbe06ff2ca307df9a6f",
+      "url": "https://files.pythonhosted.org/packages/f5/2c/074ab1c5be9c7d523d8d6d69d1f46f450fe7f11713147dc9e779aa4ca4ea/setuptools-67.8.0-py3-none-any.whl"
+    },
+    {
+      "distribution": "wheel",
+      "version": "0.42.0",
+      "file": "wheel-0.42.0-py3-none-any.whl",
+      "sha256": "177f9c9b0d45c47873b619f5b650346d632cdc35fb5e4d25058e09c9e581433d",
+      "url": "https://files.pythonhosted.org/packages/c7/c3/55076fc728723ef927521abaa1955213d094933dc36d4a2008d5101e1af5/wheel-0.42.0-py3-none-any.whl"
+    },
+    {
+      "distribution": "pip",
+      "version": "24.0",
+      "file": "pip-24.0-py3-none-any.whl",
+      "sha256": "ba0d021a166865d2265246961bec0152ff124de910c5cc39f1156ce3fa7c69dc",
+      "url": "https://files.pythonhosted.org/packages/8a/6a/19e9fe04fca059ccf770861c7d5721ab4c2aebc539889e97c7977528a53b/pip-24.0-py3-none-any.whl"
+    },
+    {
+      "distribution": "importlib_metadata",
+      "version": "6.7.0",
+      "file": "importlib_metadata-6.7.0-py3-none-any.whl",
+      "sha256": "cb52082e659e97afc5dac71e79de97d8681de3aa07ff18578330904a9d18e5b5",
+      "url": "https://files.pythonhosted.org/packages/ff/94/64287b38c7de4c90683630338cf28f129decbba0a44f0c6db35a873c73c4/importlib_metadata-6.7.0-py3-none-any.whl"
+    },
+    {
+      "distribution": "zipp",
+      "version": "3.15.0",
+      "file": "zipp-3.15.0-py3-none-any.whl",
+      "sha256": "48904fc76a60e542af151aded95726c1a5c34ed43ab4134b597665c86d7ad556",
+      "url": "https://files.pythonhosted.org/packages/5b/fa/c9e82bbe1af6266adf08afb563905eb87cab83fde00a0a08963510621047/zipp-3.15.0-py3-none-any.whl"
+    },
+    {
+      "distribution": "typing_extensions",
+      "version": "4.7.1",
+      "file": "typing_extensions-4.7.1-py3-none-any.whl",
+      "sha256": "440d5dd3af93b060174bf433bccd69b0babc3b15b1a8dca43789fd7f61514b36",
+      "url": "https://files.pythonhosted.org/packages/ec/6b/63cc3df74987c36fe26157ee12e09e8f9db4de771e0f3404263117e75b95/typing_extensions-4.7.1-py3-none-any.whl"
+    },
+    {
+      "distribution": "Flask",
+      "version": "1.1.4",
+      "file": "Flask-1.1.4-py2.py3-none-any.whl",
+      "sha256": "c34f04500f2cbbea882b1acb02002ad6fe6b7ffa64a6164577995657f50aed22",
+      "url": "https://files.pythonhosted.org/packages/e8/6d/994208daa354f68fd89a34a8bafbeaab26fda84e7af1e35bdaed02b667e6/Flask-1.1.4-py2.py3-none-any.whl"
+    },
+    {
+      "distribution": "Werkzeug",
+      "version": "1.0.1",
+      "file": "Werkzeug-1.0.1-py2.py3-none-any.whl",
+      "sha256": "2de2a5db0baeae7b2d2664949077c2ac63fbd16d98da0ff71837f7d1dea3fd43",
+      "url": "https://files.pythonhosted.org/packages/cc/94/5f7079a0e00bd6863ef8f1da638721e9da21e5bacee597595b318f71d62e/Werkzeug-1.0.1-py2.py3-none-any.whl"
+    },
+    {
+      "distribution": "Jinja2",
+      "version": "2.11.3",
+      "file": "Jinja2-2.11.3-py2.py3-none-any.whl",
+      "sha256": "03e47ad063331dd6a3f04a43eddca8a966a26ba0c5b7207a9a9e4e08f1b29419",
+      "url": "https://files.pythonhosted.org/packages/7e/c2/1eece8c95ddbc9b1aeb64f5783a9e07a286de42191b7204d67b7496ddf35/Jinja2-2.11.3-py2.py3-none-any.whl"
+    },
+    {
+      "distribution": "itsdangerous",
+      "version": "1.1.0",
+      "file": "itsdangerous-1.1.0-py2.py3-none-any.whl",
+      "sha256": "b12271b2047cb23eeb98c8b5622e2e5c5e9abd9784a153e9d8ef9cb4dd09d749",
+      "url": "https://files.pythonhosted.org/packages/76/ae/44b03b253d6fade317f32c24d100b3b35c2239807046a4c953c7b89fa49e/itsdangerous-1.1.0-py2.py3-none-any.whl"
+    },
+    {
+      "distribution": "click",
+      "version": "7.1.2",
+      "file": "click-7.1.2-py2.py3-none-any.whl",
+      "sha256": "dacca89f4bfadd5de3d7489b7c8a566eee0d3676333fbb50030263894c38c0dc",
+      "url": "https://files.pythonhosted.org/packages/d2/3d/fa76db83bf75c4f8d338c2fd15c8d33fdd7ad23a9b5e57eb6c5de26b430e/click-7.1.2-py2.py3-none-any.whl"
+    },
+    {
+      "distribution": "MarkupSafe",
+      "version": "2.0.1",
+      "file": "MarkupSafe-2.0.1-cp37-cp37m-manylinux1_x86_64.whl",
+      "sha256": "49e3ceeabbfb9d66c3aef5af3a60cc43b85c33df25ce03d0031a608b0a8b2e3f",
+      "url": "https://files.pythonhosted.org/packages/d7/56/9d9c0dc2b0f5dc342ff9c7df31c523cc122947970b5ea943b2311be0c391/MarkupSafe-2.0.1-cp37-cp37m-manylinux1_x86_64.whl"
+    }
+  ],
+  "flask_verifier_wheels": "resources/batch100/runtime/flask-verifier-compat/origin.json"
+}

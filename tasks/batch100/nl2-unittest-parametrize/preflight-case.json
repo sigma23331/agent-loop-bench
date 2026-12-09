@@ -1,0 +1,15 @@
+{
+  "id": "nl2-unittest-parametrize",
+  "path": "tasks/batch100/nl2-unittest-parametrize",
+  "workspace": "/workspace",
+  "python": "/usr/local/bin/python",
+  "kind": "pytest",
+  "reference_available": false,
+  "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/unittest-parametrize:1.0",
+  "created_at": "2026-11-27T08:24:22.468623+00:00",
+  "model_calls": 0,
+  "target_modules": [
+    "unittest_parametrize"
+  ],
+  "base_image_id": "sha256:fcc862e8f8ae0e6c279dc8075d4136f3713bdc72e5686626e284024e5259dacb"
+}

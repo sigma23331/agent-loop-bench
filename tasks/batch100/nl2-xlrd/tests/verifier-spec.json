@@ -1,0 +1,47 @@
+{
+  "workspace": "/workspace",
+  "python": "/usr/local/bin/python",
+  "pythonpath": "/workspace",
+  "install": true,
+  "trusted_roots": [
+    "tests"
+  ],
+  "test_files": [
+    "tests"
+  ],
+  "timeout_sec": 600,
+  "archive_sha256": "6c755c301a6466256c4dd227e55c78f78b19423007d418bb49c3e6c4d5171a48",
+  "trusted_file_sha256": {
+    "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/helpers.py": "27a7e78d53664763120efabae345faebeef865698d289fe6e5a190d425acc66b",
+    "tests/samples/Formate.xls": "ec916bcdf0df1b98fb9eda822aae06dd1b7bc80b8fbaf8cd93a8c8768e810e0e",
+    "tests/samples/biff4_no_format_no_window2.xls": "ff5be7a32b8a8f85dba86c7b5ae88069c6ddb4753968f9f5941497e6e207018b",
+    "tests/samples/corrupted_error.xls": "1b079f55d57bcc5c75f892853282c43da2749aa7f740f898006ac13612168dad",
+    "tests/samples/formula_test_names.xls": "577c00f4750464324ddebc0cda405d931f838b61687bbacc7b717d42d153446e",
+    "tests/samples/formula_test_sjmachin.xls": "318ce6ee18977add9852993aea79e41a9ddea9131e3f9bcc85febbca3e4059e0",
+    "tests/samples/invalid_formula.xls": "fbd3c06de4eabaf7c57a515822638e428797853faf417b5c81b5ab6c9e876160",
+    "tests/samples/issue20.xls": "06be33a16f611910678c43808ce190bcae1e421ecca6be3b28c9c6724441ef4d",
+    "tests/samples/namesdemo.xls": "b2185646afdfcd47c0a2a10122690ac5ef1c0bd7e5f916887f57bfcd2c5ab5ba",
+    "tests/samples/picture_in_cell.xls": "497fdab68fed04541e4ed7f5284ba1ee0a927290206000158a20fda5efbca80f",
+    "tests/samples/profiles.xls": "6235da262dd2c23d12c95f9a7190f931df6cc16717c968d47359355595ed3803",
+    "tests/samples/ragged.xls": "a144c284163641c2cb7dfc17d0116006aeffc3dff2b4878f039d4dbab6e2b07e",
+    "tests/samples/sample.ods": "1404f611c3afd1eff878875c2283987e9d7b28353745552e06959437fa2635fc",
+    "tests/samples/sample.txt": "2cfc5dc155ad8ac3663ea1beaa03883fb71d5952646b5299962981ec70fc962b",
+    "tests/samples/sample.xlsb": "fbb969989aabed2e057b2ddfc4cfd10ef1f6ebe9b7697c3755283515158d5b09",
+    "tests/samples/sample.xlsx": "7607b5495dd7452a91bac6a755133e8228fb37f91526fdaee5363ef365c05a96",
+    "tests/samples/sample.zip": "472094d5803918aeea48b75cef8223ec5215a5fe463faba6ac258b35d8c24a4b",
+    "tests/samples/xf_class.xls": "749b81008e79b99a1590387582ce0be6dd0f6a7fd106c093cddf365d95329ec1",
+    "tests/test_biffh.py": "1217cfff194abf1df4f315eeb62579726d0f37a9451b83c73b0f2c47cb312abc",
+    "tests/test_cell.py": "89546a23eed2a7494d4da424df2489e512122daf60655e5eca0e570158a68d28",
+    "tests/test_formats.py": "c0e94054dc7f91365f8dce81fee0eeaa967a82db87279017337309f0d0cf7d6e",
+    "tests/test_formulas.py": "bee5af258233d5c3e0ef5df4cdb21295da2a61ed9217deb856689fd02c573e9a",
+    "tests/test_ignore_workbook_corruption_error.py": "5880420318d3ea2c5d3ac666c88db464009a1d21d26596d8211130cb153b14f6",
+    "tests/test_inspect.py": "f348da40370ee9f8a850a9cec99234adc5730167191d6673dcdb37f1ad4fa78c",
+    "tests/test_missing_records.py": "333adb2f227c0ed5368766b488a44a6e3fd51d94e72871f55f02303ceb2ae887",
+    "tests/test_open_workbook.py": "a8bb639a13ca7ff89bb0d7bb5d43bc8332523d6251a301c9a5baa084e9a68ee8",
+    "tests/test_sheet.py": "b26d46dab53b0f1e932cc4331c7c101db10ed2c2b5bdc1eaeeb2907e372bdfbd",
+    "tests/test_workbook.py": "85e3b0d6fe60e15f2088030a25e431fa5f326000555c3f9e96afd3c2bd016028",
+    "tests/test_xldate.py": "c3b740aafbea8694b3c9a3344e58a36433b8033683cf9fe45101e6a753685e60",
+    "tests/test_xldate_to_datetime.py": "f89737440d685d4e9f4c97db152676d12d44b78343dde4359371f49c53040cd1"
+  }
+}

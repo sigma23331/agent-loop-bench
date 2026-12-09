@@ -1,0 +1,17 @@
+{
+  "workspace": "/workspace",
+  "python": "/usr/local/bin/python",
+  "pythonpath": "/workspace",
+  "install": true,
+  "trusted_roots": [
+    "test.py"
+  ],
+  "test_files": [
+    "test.py"
+  ],
+  "timeout_sec": 600,
+  "archive_sha256": "49d12556d2a25cb163e1fb989bf1d0587b8837a2923e6a0d39d87744fd4f8eae",
+  "trusted_file_sha256": {
+    "test.py": "872b4e10eaca3198b70135bd773eb28db27d2c91e97b64105ab0562716ce43b0"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "workspace": "/workspace",
+  "python": "/usr/local/bin/python",
+  "pythonpath": "/workspace",
+  "install": true,
+  "trusted_roots": [
+    "tests"
+  ],
+  "test_files": [
+    "tests"
+  ],
+  "timeout_sec": 600,
+  "archive_sha256": "df34a9871554b2c4fe2cfc1965ae411b453a522c7f2c36d2c8ea6994a4a877ec",
+  "trusted_file_sha256": {
+    "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/another_module.py": "2399a02fc99eb95fbe4d6c02d8a8ad00bbbb161c8a77df0639351ec759ac974a",
+    "tests/fake_module.py": "f827df9602482ba18c940db65c62d41fa098f71d65c564d1872371725715066a",
+    "tests/test_asyncio.py": "4435664e390eae720f3d564d62291f716357cb2868975f8d7ef002844e66058a",
+    "tests/test_class_decorator.py": "a91d8179d4d8cfd848e3408610ce1aff5e81c00c4f1b7cb72007cefab7c010ef",
+    "tests/test_class_import.py": "3714bf5cf7814fbf93000718d41adcb30ff4c3d00c460a8ce2efac486a15aa09",
+    "tests/test_configure.py": "d15e5e5a4e0f2489ff4f82cc394d30cb81480462bedc355315e5a56cc8fd8276",
+    "tests/test_datetimes.py": "173e979da2133a15b254b228a54b03a73b472716fe2ee980977deeedb9c7faaf",
+    "tests/test_errors.py": "c38d498fa05723bb157ed3ac9350b6aa4423686a68227b18b8285ffd92145f9c",
+    "tests/test_import_alias.py": "770871219b2bc4408a4080d6f27ef905f68b380fdd18cc1b7365c102298b253c",
+    "tests/test_operations.py": "f012a3be477dd5a25af4739207818ce2db37847fe992b715d57889eb93c2040e",
+    "tests/test_pickle.py": "7c3ffb2a1a6a0249f265893244fa2bffff7d29e6586686f2000e9a5f52da0f09",
+    "tests/test_sqlite3.py": "104cc11642517065d7041cca5d478d80fa9bba46228077c52bbe4f0bca86bf39",
+    "tests/test_ticking.py": "8c4bf6b11ed69a3c741938b6cf9e15ffd94675b93ef4716a5f35f1bd41b187d7",
+    "tests/test_utils.py": "a57d9b0116a8ca6e90df753381b68bc5c6e473c5e5a5dc4212477f8c00024c97",
+    "tests/test_uuid.py": "142db44601d0b54457b055c911b649261029583d7f607632153718e837271e61",
+    "tests/test_warnings.py": "c0a65fd086cf6fc83535f60f4b4d08c7e72204cb37027386178193006c19baff",
+    "tests/utils.py": "c2dcfcfd2e28dc5ca047908b596a0b1a627e2b829fd5906aa6021f414245e210"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "feature-sphinx-doc__sphinx.e347e59c.test_ext_math.96576214.lv1",
+  "path": "tasks/batch100/feature-sphinx-doc__sphinx.e347e59c.test_ext_math.96576214.lv1",
+  "workspace": "/testbed",
+  "python": "/usr/local/bin/python",
+  "kind": "pytest",
+  "reference_available": true,
+  "base_image": "agent-loop-batch50-sphinx-deps:20261126",
+  "created_at": "2026-11-27T06:44:00.914428+00:00",
+  "model_calls": 0,
+  "global_target_modules": [
+    "sphinx"
+  ],
+  "base_image_id": "sha256:d84006757ffe46eb70af78d53ef0556de27711b457c2d11eec4dd9f873e2b82f"
+}

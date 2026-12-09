@@ -1,0 +1,17 @@
+{
+  "workspace": "/workspace",
+  "python": "/usr/local/bin/python",
+  "pythonpath": "/workspace",
+  "install": true,
+  "trusted_roots": [
+    "tests"
+  ],
+  "test_files": [
+    "tests"
+  ],
+  "timeout_sec": 600,
+  "archive_sha256": "32e8807ab01aff0426165b680e0a5313ef397d45ecb08fd6952f89c2ab7a84f1",
+  "trusted_file_sha256": {
+    "tests/test_pandarallel.py": "94c75928f37417101654b14bd9598951e82c462fb0120b040c804229aaacbbe5"
+  }
+}

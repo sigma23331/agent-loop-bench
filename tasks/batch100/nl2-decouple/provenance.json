@@ -1,0 +1,183 @@
+{
+  "benchmark": "NL2RepoBench",
+  "instance_id": "decouple",
+  "original_prompt_sha256": "2bfee0380e492edc6813ed73b0e51f7438698da2dc2168ec6d7f3d0b93e51404",
+  "original_test_commands": [
+    "pip install -e .",
+    "pytest --continue-on-collection-errors tests"
+  ],
+  "original_test_paths": [
+    "tests"
+  ],
+  "trusted_test_file_sha256": {
+    "tests/__init__.py": "1dcd20f0732c3b7591821390751c9a2c2f738dcda946b540076e2e61c21f987d",
+    "tests/autoconfig/env/.env": "5b7f07de0fa0896faddd64c9f23966f5e0b611a3ff515beb3e2c82e3a2452a5b",
+    "tests/autoconfig/env/custom-path/.env": "b4eea58127083a24664bccf4cf4b278aca8804070a1384bf86ea4403c26af095",
+    "tests/autoconfig/env/project/empty.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/autoconfig/ini/project/settings.ini": "c6286712cfa541867a0acfa41595896dc59cd5e47a4324111a36866aa3c79121",
+    "tests/autoconfig/ini/project/subdir/empty.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/autoconfig/no_repository/empty.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/secrets/db_password": "486ea46224d1bb4fb680f34f7c9ad96a8f24ec88be73ea8e5a6c65260e9cb8a7",
+    "tests/secrets/db_user": "2cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824",
+    "tests/test_autoconfig.py": "80ea21fa79ba245941852ee6d430c9b80ea8399329df8de2fbf800b20c13babd",
+    "tests/test_env.py": "a3df80ba92ad0a72c81361f4788311f64cab9b270bbef7895cc027743afda1d9",
+    "tests/test_helper_choices.py": "619840dd5856d1a3f72c8590364bbb9c3f5d60ae33c33c6e609bc1eee74d8df8",
+    "tests/test_helper_csv.py": "dc10ba68cd2e9e3833fc4ba78e070e0a1cad97dd5cd6dcd5541dd16037c0e68d",
+    "tests/test_ini.py": "7256aaf7524120f180214dba145393ee70056a4490357607317f1463ccf4a025",
+    "tests/test_secrets.py": "dda90315a849d88e3c8f2b3343ff7e2aca583740f3b3ab0311c1170a3304f838",
+    "tests/test_strtobool.py": "3ad3d98f39589b3c4e88e94df0b78360e20c829576c7f25e7ac55d266f1d2906"
+  },
+  "base_image_id": "sha256:cb97d0b98c23641262708449c4de30d6294c90b139f7b01379c7e5b38ee553a6",
+  "base_image_digests": [
+    "ghcr.io/multimodal-art-projection/nl2repobench/decouple@sha256:cb97d0b98c23641262708449c4de30d6294c90b139f7b01379c7e5b38ee553a6"
+  ],
+  "reference_kind": "unavailable",
+  "adaptations": [
+    "Original official dependency image; original test bytes archived separately.",
+    "Empty repository start; no reference implementation generated.",
+    "Native Harbor offline UID1000 agent and separate verifier.",
+    "Editable installation uses submitted project metadata, with no dependency download.",
+    "Recovered original public OCI image; manifest SHA, config, and rootfs layers verified.",
+    "Target distributions removed and checked absent. Install hashed build tools only where the publisher image lacks them, then probe both editable project formats offline."
+  ],
+  "source_directory": "/Users/sigma2331/Desktop/代码/reference_bench/NL2RepoBench/test_files/decouple",
+  "source_commit": "781a1da1ee41fb8edb0bed22f586d69111610edf",
+  "task_file_sha256": {
+    "environment/Dockerfile": "ed50440bca63a9f7aeda0223c90a12829dca0438170ee4e4a44c0ee1e8ceb67b",
+    "environment/docker-compose.yaml": "8fde787e5c82016a413296986999e1a08e1e95aaad8e4cf9993d4ef27996fa6e",
+    "environment/sanitize.py": "370d3b2f2e0baee75fc8076805226d1bed251a2d517882e58a65136b96ee872f",
+    "environment/target-modules.json": "10b711cf22863bf49172d98796fdd02ab0ffcbb48aa1c8e27eeca082b29d5f01",
+    "instruction.md": "2bfee0380e492edc6813ed73b0e51f7438698da2dc2168ec6d7f3d0b93e51404",
+    "preflight-case.json": "1473c968e1fa0ab0e548ee65200ffefc0b4d78be10464a0332b14780d5cfad16",
+    "provenance.json": "3b4bb096abe79a12af4ff371f0581233d3464f39115399f5d0f4c660393530d7",
+    "solution/solve.sh": "036d2dec2c30179cc12856687717dc41064fc2f22b6558c30032331bf20d041f",
+    "task.toml": "8c851c3209fcf58980bad6b1b12eef348c48b1d95e97ced0b4a38a1cb4f6411d",
+    "tests/check.py": "21ce800f0079e8b5697a13c8135ada736bbf8d6f119c805d43ce318d33ed0794",
+    "tests/offline-packaging.py": "b2915b1d78eec528b14102088dfedac266b35b5ac22619afb7980890995c7280",
+    "tests/original-tests.tar.gz": "fcf05fb66098276a2338844f78b89fa07e7377c4b8e589e3ae1424096d1200f3",
+    "tests/test.sh": "11fcc8d2d7b179d8d50d689a4b31cd315ac2fcf267229cef4439586ce20f33d5",
+    "tests/verifier-spec.json": "7f71110fae1f690dbc03bf045358563875e9db2b4a026e83f418557f97432597"
+  },
+  "model_calls": 0,
+  "official_oci_recovery": {
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/decouple:1.0",
+    "platform": "linux/amd64",
+    "oci_manifest": "sha256:cb97d0b98c23641262708449c4de30d6294c90b139f7b01379c7e5b38ee553a6",
+    "config": "sha256:1ff90983febb0dba1cff61394b43fabfa274c2f57c75162e1d023b68fe85364a",
+    "local_image_id": "sha256:cb97d0b98c23641262708449c4de30d6294c90b139f7b01379c7e5b38ee553a6",
+    "layers": [
+      "sha256:c4332ef953ab372a071c9279caa8e70fb96ced408f666a2d885035521afd8dda",
+      "sha256:36e4db86de6eba33869491caa7946b80dd71c255f1940e96a9f755cc2b1f3829",
+      "sha256:8ea45766c6449310ca2fc621a7e00bedb4b9b803a7fbfe2607efce6d2e07e435",
+      "sha256:3cb1455cf185ce395d378e9a520710caec9909f11d6f9c69d28d3f73c50f2d23",
+      "sha256:013acb959c9563937707bfd3868610e7c0e151003bed5dc61f9c56fb4906826c",
+      "sha256:ee334269ae4fa29b61f87feb6149d08980acb35ad7e432b67918a4457b5c1dfd",
+      "sha256:3eca4263ed42f8b5c72c7ad75d160a1ec57afd25fcc9cf21b19c7f2ef651a75f",
+      "sha256:40bfeab94e8af29a1904c512cc5d77ab84823baeedefd61792fd53b52004571d",
+      "sha256:bf148484db930f7e76be46871c0369bd0d8381e3a452d40ac8c881016db8e471",
+      "sha256:504df904b10dd8f68cbe6a823a3c50068d62b833b8754529f9a9fe84c879fbb6",
+      "sha256:337c8bb3d0ab82bf40893eb0472726d3c541ddec5cf1d6210960847de8aac719",
+      "sha256:6f9740b2d2d85269f270a2cd17d654d7283cfba7291e92f51409a03cf6547059"
+    ]
+  },
+  "offline_packaging_tools": [
+    {
+      "distribution": "setuptools",
+      "version": "80.9.0",
+      "file": "setuptools-80.9.0-py3-none-any.whl",
+      "sha256": "062d34222ad13e0cc312a4c02d73f059e86a4acbfbdea8f8f76b28c99f306922",
+      "url": "https://files.pythonhosted.org/packages/a3/dc/17031897dae0efacfea57dfd3a82fdd2a2aeb58e0ff71b77b87e44edc772/setuptools-80.9.0-py3-none-any.whl"
+    },
+    {
+      "distribution": "wheel",
+      "version": "0.45.1",
+      "file": "wheel-0.45.1-py3-none-any.whl",
+      "sha256": "708e7481cc80179af0e556bbf0cc00b8444c7321e2700b8d8580231d13017248",
+      "url": "https://files.pythonhosted.org/packages/0b/2c/87f3254fd8ffd29e4c02732eee68a83a1d3c346ae39bc6822dcbcb697f2b/wheel-0.45.1-py3-none-any.whl"
+    },
+    {
+      "distribution": "setuptools",
+      "version": "67.8.0",
+      "file": "setuptools-67.8.0-py3-none-any.whl",
+      "sha256": "5df61bf30bb10c6f756eb19e7c9f3b473051f48db77fddbe06ff2ca307df9a6f",
+      "url": "https://files.pythonhosted.org/packages/f5/2c/074ab1c5be9c7d523d8d6d69d1f46f450fe7f11713147dc9e779aa4ca4ea/setuptools-67.8.0-py3-none-any.whl"
+    },
+    {
+      "distribution": "wheel",
+      "version": "0.42.0",
+      "file": "wheel-0.42.0-py3-none-any.whl",
+      "sha256": "177f9c9b0d45c47873b619f5b650346d632cdc35fb5e4d25058e09c9e581433d",
+      "url": "https://files.pythonhosted.org/packages/c7/c3/55076fc728723ef927521abaa1955213d094933dc36d4a2008d5101e1af5/wheel-0.42.0-py3-none-any.whl"
+    },
+    {
+      "distribution": "pip",
+      "version": "24.0",
+      "file": "pip-24.0-py3-none-any.whl",
+      "sha256": "ba0d021a166865d2265246961bec0152ff124de910c5cc39f1156ce3fa7c69dc",
+      "url": "https://files.pythonhosted.org/packages/8a/6a/19e9fe04fca059ccf770861c7d5721ab4c2aebc539889e97c7977528a53b/pip-24.0-py3-none-any.whl"
+    },
+    {
+      "distribution": "importlib_metadata",
+      "version": "6.7.0",
+      "file": "importlib_metadata-6.7.0-py3-none-any.whl",
+      "sha256": "cb52082e659e97afc5dac71e79de97d8681de3aa07ff18578330904a9d18e5b5",
+      "url": "https://files.pythonhosted.org/packages/ff/94/64287b38c7de4c90683630338cf28f129decbba0a44f0c6db35a873c73c4/importlib_metadata-6.7.0-py3-none-any.whl"
+    },
+    {
+      "distribution": "zipp",
+      "version": "3.15.0",
+      "file": "zipp-3.15.0-py3-none-any.whl",
+      "sha256": "48904fc76a60e542af151aded95726c1a5c34ed43ab4134b597665c86d7ad556",
+      "url": "https://files.pythonhosted.org/packages/5b/fa/c9e82bbe1af6266adf08afb563905eb87cab83fde00a0a08963510621047/zipp-3.15.0-py3-none-any.whl"
+    },
+    {
+      "distribution": "typing_extensions",
+      "version": "4.7.1",
+      "file": "typing_extensions-4.7.1-py3-none-any.whl",
+      "sha256": "440d5dd3af93b060174bf433bccd69b0babc3b15b1a8dca43789fd7f61514b36",
+      "url": "https://files.pythonhosted.org/packages/ec/6b/63cc3df74987c36fe26157ee12e09e8f9db4de771e0f3404263117e75b95/typing_extensions-4.7.1-py3-none-any.whl"
+    },
+    {
+      "distribution": "Flask",
+      "version": "1.1.4",
+      "file": "Flask-1.1.4-py2.py3-none-any.whl",
+      "sha256": "c34f04500f2cbbea882b1acb02002ad6fe6b7ffa64a6164577995657f50aed22",
+      "url": "https://files.pythonhosted.org/packages/e8/6d/994208daa354f68fd89a34a8bafbeaab26fda84e7af1e35bdaed02b667e6/Flask-1.1.4-py2.py3-none-any.whl"
+    },
+    {
+      "distribution": "Werkzeug",
+      "version": "1.0.1",
+      "file": "Werkzeug-1.0.1-py2.py3-none-any.whl",
+      "sha256": "2de2a5db0baeae7b2d2664949077c2ac63fbd16d98da0ff71837f7d1dea3fd43",
+      "url": "https://files.pythonhosted.org/packages/cc/94/5f7079a0e00bd6863ef8f1da638721e9da21e5bacee597595b318f71d62e/Werkzeug-1.0.1-py2.py3-none-any.whl"
+    },
+    {
+      "distribution": "Jinja2",
+      "version": "2.11.3",
+      "file": "Jinja2-2.11.3-py2.py3-none-any.whl",
+      "sha256": "03e47ad063331dd6a3f04a43eddca8a966a26ba0c5b7207a9a9e4e08f1b29419",
+      "url": "https://files.pythonhosted.org/packages/7e/c2/1eece8c95ddbc9b1aeb64f5783a9e07a286de42191b7204d67b7496ddf35/Jinja2-2.11.3-py2.py3-none-any.whl"
+    },
+    {
+      "distribution": "itsdangerous",
+      "version": "1.1.0",
+      "file": "itsdangerous-1.1.0-py2.py3-none-any.whl",
+      "sha256": "b12271b2047cb23eeb98c8b5622e2e5c5e9abd9784a153e9d8ef9cb4dd09d749",
+      "url": "https://files.pythonhosted.org/packages/76/ae/44b03b253d6fade317f32c24d100b3b35c2239807046a4c953c7b89fa49e/itsdangerous-1.1.0-py2.py3-none-any.whl"
+    },
+    {
+      "distribution": "click",
+      "version": "7.1.2",
+      "file": "click-7.1.2-py2.py3-none-any.whl",
+      "sha256": "dacca89f4bfadd5de3d7489b7c8a566eee0d3676333fbb50030263894c38c0dc",
+      "url": "https://files.pythonhosted.org/packages/d2/3d/fa76db83bf75c4f8d338c2fd15c8d33fdd7ad23a9b5e57eb6c5de26b430e/click-7.1.2-py2.py3-none-any.whl"
+    },
+    {
+      "distribution": "MarkupSafe",
+      "version": "2.0.1",
+      "file": "MarkupSafe-2.0.1-cp37-cp37m-manylinux1_x86_64.whl",
+      "sha256": "49e3ceeabbfb9d66c3aef5af3a60cc43b85c33df25ce03d0031a608b0a8b2e3f",
+      "url": "https://files.pythonhosted.org/packages/d7/56/9d9c0dc2b0f5dc342ff9c7df31c523cc122947970b5ea943b2311be0c391/MarkupSafe-2.0.1-cp37-cp37m-manylinux1_x86_64.whl"
+    }
+  ]
+}

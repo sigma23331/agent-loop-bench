@@ -1,0 +1,67 @@
+{
+  "benchmark": "NL2RepoBench",
+  "instance_id": "pandarallel",
+  "original_prompt_sha256": "8ff6a3eb734cf72fd52e32fdac39947b56e81272295ef2a9540aa940ea2fe065",
+  "original_test_commands": [
+    "pip install -e .",
+    "pytest --continue-on-collection-errors tests"
+  ],
+  "original_test_paths": [
+    "tests"
+  ],
+  "trusted_test_file_sha256": {
+    "tests/test_pandarallel.py": "94c75928f37417101654b14bd9598951e82c462fb0120b040c804229aaacbbe5"
+  },
+  "base_image_id": "sha256:f25336a4bdcab50fb33ef2cb008c10634915e98e7dcbe167750a5190fc46ed38",
+  "base_image_digests": [
+    "ghcr.io/multimodal-art-projection/nl2repobench/pandarallel@sha256:f25336a4bdcab50fb33ef2cb008c10634915e98e7dcbe167750a5190fc46ed38"
+  ],
+  "reference_kind": "unavailable",
+  "adaptations": [
+    "Original official dependency image; original test bytes archived separately.",
+    "Empty repository start; no reference implementation generated.",
+    "Native Harbor offline UID1000 agent and separate verifier.",
+    "Editable installation uses submitted project metadata, with no dependency download.",
+    "Recovered original public OCI image; manifest SHA, config, and rootfs layers verified.",
+    "Target distributions removed and checked absent. Verifier probes offline editable install."
+  ],
+  "source_directory": "/Users/sigma2331/Desktop/代码/reference_bench/NL2RepoBench/test_files/pandarallel",
+  "source_commit": "781a1da1ee41fb8edb0bed22f586d69111610edf",
+  "task_file_sha256": {
+    "environment/Dockerfile": "854463e2229aae9ad840bbf9928ba2f470f0046a1127b1d32162905d9fa89e40",
+    "environment/docker-compose.yaml": "b14cac0a704a3ce6ee46da5b3a0acdc503eadbf89232913233e298c130a1919a",
+    "environment/sanitize.py": "c35a82bb645910ef0e7d1aa0b5aa112b8ad6171ba2e2ddb1a8bbb9d387dd89fd",
+    "environment/target-modules.json": "925d22949db09d466d1c934be3bd435c1cd6832fc88b11d34d2730beb61a5275",
+    "instruction.md": "8ff6a3eb734cf72fd52e32fdac39947b56e81272295ef2a9540aa940ea2fe065",
+    "preflight-case.json": "3a7d8ebb6d0a744a009c3392cc39310f03ced3aa92d8a867437894595ad8fc27",
+    "provenance.json": "966367e73281d0b94692824d30b10d22b299732465173bc34b3e101118722381",
+    "solution/solve.sh": "036d2dec2c30179cc12856687717dc41064fc2f22b6558c30032331bf20d041f",
+    "task.toml": "fdc7266b1b87e7afbac662349e492db3089af867206898e35f97b12e77ed38d1",
+    "tests/check.py": "21ce800f0079e8b5697a13c8135ada736bbf8d6f119c805d43ce318d33ed0794",
+    "tests/offline-packaging.py": "b2915b1d78eec528b14102088dfedac266b35b5ac22619afb7980890995c7280",
+    "tests/original-tests.tar.gz": "32e8807ab01aff0426165b680e0a5313ef397d45ecb08fd6952f89c2ab7a84f1",
+    "tests/test.sh": "11fcc8d2d7b179d8d50d689a4b31cd315ac2fcf267229cef4439586ce20f33d5",
+    "tests/verifier-spec.json": "6738bad23c88300c77fe6456aaea50df82ae947963469abf80deebeb2ab42f63"
+  },
+  "model_calls": 0,
+  "official_oci_recovery": {
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/pandarallel:1.0",
+    "platform": "linux/amd64",
+    "oci_manifest": "sha256:f25336a4bdcab50fb33ef2cb008c10634915e98e7dcbe167750a5190fc46ed38",
+    "config": "sha256:0d88f6cd911699ae28babbe3845a6b902e39f3e3768df09e8ed4c3190981500b",
+    "local_image_id": "sha256:f25336a4bdcab50fb33ef2cb008c10634915e98e7dcbe167750a5190fc46ed38",
+    "layers": [
+      "sha256:c4332ef953ab372a071c9279caa8e70fb96ced408f666a2d885035521afd8dda",
+      "sha256:36e4db86de6eba33869491caa7946b80dd71c255f1940e96a9f755cc2b1f3829",
+      "sha256:8ea45766c6449310ca2fc621a7e00bedb4b9b803a7fbfe2607efce6d2e07e435",
+      "sha256:3cb1455cf185ce395d378e9a520710caec9909f11d6f9c69d28d3f73c50f2d23",
+      "sha256:013acb959c9563937707bfd3868610e7c0e151003bed5dc61f9c56fb4906826c",
+      "sha256:ee334269ae4fa29b61f87feb6149d08980acb35ad7e432b67918a4457b5c1dfd",
+      "sha256:3eca4263ed42f8b5c72c7ad75d160a1ec57afd25fcc9cf21b19c7f2ef651a75f",
+      "sha256:40bfeab94e8af29a1904c512cc5d77ab84823baeedefd61792fd53b52004571d",
+      "sha256:9e1f6c6e824d7b754776931ad31696b1edae6c1893087ab42d15db5cd608ad96",
+      "sha256:a93195ec9508a143e81b9f6e3cd0b5c4ee931e0a0bb00848a5e5e1c74b8814f5",
+      "sha256:b59b0e6bf7a7a8d3cd035db8b9ea244814d3fae7ac8302555ccd98b156071cfe"
+    ]
+  }
+}

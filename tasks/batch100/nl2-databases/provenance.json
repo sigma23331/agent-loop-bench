@@ -1,0 +1,80 @@
+{
+  "benchmark": "NL2RepoBench",
+  "instance_id": "databases",
+  "original_prompt_sha256": "9333e28f7d3f5e86ba11b51ceefdb604372b0c16273b9b399127bafac1c3cfb8",
+  "original_test_commands": [
+    "pip install -e .",
+    "pytest --continue-on-collection-errors tests"
+  ],
+  "original_test_paths": [
+    "tests"
+  ],
+  "trusted_test_file_sha256": {
+    "tests/importer/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/importer/raise_import_error.py": "77f67b77f8f0afa674526481a2fa8f649537652cab90942fea6750e9f1071431",
+    "tests/test_connection_options.py": "36936730c8742d0986dcf72d2cf69ac07ff733c4539518e976c9e509703d43ea",
+    "tests/test_database_url.py": "41cf85d484360b0e1f4bb062b49cab4cbbe705c0cd1f52541d90b6fe7d90e45b",
+    "tests/test_databases.py": "2d165389ac9291217b5ab74701d86bf97753be1c809a1cb1641b0bb175d9bb43",
+    "tests/test_importer.py": "88acae5560cc9883634ae8e89015830deb455b1d2a3f53ea24e49fa3f8d3e137",
+    "tests/test_integration.py": "a54785b0f796ad7baa22d3e19d65ec3a3cd29a35a0d6dc0ace721be023733ea5"
+  },
+  "base_image_id": "sha256:dd74f0c7837985a4d6a122a9ddc7101f58cfdbc0114dd626a8a38ca841a12891",
+  "base_image_digests": [
+    "ghcr.io/multimodal-art-projection/nl2repobench/databases@sha256:dd74f0c7837985a4d6a122a9ddc7101f58cfdbc0114dd626a8a38ca841a12891"
+  ],
+  "reference_kind": "unavailable",
+  "adaptations": [
+    "Original official dependency image; original test bytes archived separately.",
+    "Empty repository start; no reference implementation generated.",
+    "Native Harbor offline UID1000 agent and separate verifier.",
+    "Editable installation uses submitted project metadata, with no dependency download.",
+    "Recovered original public OCI image; manifest SHA, config, and rootfs layers verified.",
+    "Target distributions removed and checked absent. Verifier probes offline editable install."
+  ],
+  "source_directory": "/Users/sigma2331/Desktop/代码/reference_bench/NL2RepoBench/test_files/databases",
+  "source_commit": "781a1da1ee41fb8edb0bed22f586d69111610edf",
+  "task_file_sha256": {
+    "environment/Dockerfile": "b52defe99bd9bdd88fd9ca6bddef047cfe15babfc0210337c811958586b6f9e2",
+    "environment/docker-compose.yaml": "a7f839ffab88d79e8075e4d45e767fbdd24ee0a17313de6e2bdc937a51d46337",
+    "environment/sanitize.py": "c35a82bb645910ef0e7d1aa0b5aa112b8ad6171ba2e2ddb1a8bbb9d387dd89fd",
+    "environment/target-modules.json": "b22533e6dd04b610287aeab90a5e0e1f4d1e54139aeec78577263ae93ce2f47f",
+    "instruction.md": "9333e28f7d3f5e86ba11b51ceefdb604372b0c16273b9b399127bafac1c3cfb8",
+    "preflight-case.json": "9a9507767c85b7ec4676628692e6e65ddbb32d82d50c38443cf8daa664161a4b",
+    "provenance.json": "1a357759846a0963b673915c263a31ee31a5531ca697da698e35d13cee94fa93",
+    "solution/solve.sh": "036d2dec2c30179cc12856687717dc41064fc2f22b6558c30032331bf20d041f",
+    "task.toml": "08335c2381aa50ea633f19e5c9f8add086507a08df886fbc6b7d6983fc50e1e6",
+    "tests/check.py": "21ce800f0079e8b5697a13c8135ada736bbf8d6f119c805d43ce318d33ed0794",
+    "tests/offline-packaging.py": "b2915b1d78eec528b14102088dfedac266b35b5ac22619afb7980890995c7280",
+    "tests/original-tests.tar.gz": "bf890a7dd7141026cb2a89155d73d33e655bed7ca70d08912a9ef67a2654968d",
+    "tests/test.sh": "11fcc8d2d7b179d8d50d689a4b31cd315ac2fcf267229cef4439586ce20f33d5",
+    "tests/verifier-spec.json": "877e7b9a4a54a24b3502bff449318d37ef7043e752372953c99050960edf197b"
+  },
+  "model_calls": 0,
+  "official_oci_recovery": {
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/databases:1.0",
+    "platform": "linux/amd64",
+    "oci_manifest": "sha256:dd74f0c7837985a4d6a122a9ddc7101f58cfdbc0114dd626a8a38ca841a12891",
+    "config": "sha256:0ea3622601d8c007c60bbe26a0344b2902e9834deb3526297e917a07adc9c127",
+    "local_image_id": "sha256:dd74f0c7837985a4d6a122a9ddc7101f58cfdbc0114dd626a8a38ca841a12891",
+    "layers": [
+      "sha256:de4cac68b6165c40cf6f8b30417948c31be03a968e233e55ee40221553a5e570",
+      "sha256:d31b0195ec5f04dfc78eca9d73b5d223fc36a29f54ee888bc4e0615b5839e692",
+      "sha256:9b1fd34c30b75e7edb20c2fd09a9862697f302ef9ae357e521ef3c84d5534e3f",
+      "sha256:c485c4ba383179db59368a8a4d2df3e783620647fe0b014331c7fd2bd8526e5b",
+      "sha256:9c94b131279a02de1f5c2eb72e9cda9830b128840470843e0761a45d7bebbefe",
+      "sha256:620f733a13b991a9dcc9723b171916754e6835ae3142b72f3c48afeef0720e37",
+      "sha256:97b7f725207b98b1dc4c0ff26e533577a0a366d93a06ff6d5a2a01f41ac713da",
+      "sha256:e1a7d63bdd4545742abf0564007c70981d6408a87f4c33e59528adacb71312d9",
+      "sha256:7224faca9a97ec0a3c6f2db46b8375385d7bb6cc4074b21bb3a7a82f2679d2bb",
+      "sha256:5dae6ab874c3516efeed38580b0a8038fcdeed8260eb9753d54b7ada522814a1",
+      "sha256:4b7ddc6b7a34ec1817f342b4d777c467bb89ad53d7115545d3f67cd989a591fb",
+      "sha256:dda289a8cc746f6a2f36d83f9200ed4ee6572502713c60edd6a003b87da76066",
+      "sha256:0bdfbbc858066817568e04d6255f8473525134fdf36a7006409eda66b306050f",
+      "sha256:5a2f79aebf52d4106147af6e2a5a6e0578fd10def859369a97b7c714785ce9d7",
+      "sha256:7cbb58101fbe79270b5ad166d6a98203292979618301b66c624852e744932d4f",
+      "sha256:37cb0c8fd864339b33bfcd9386b085bb5c910930ba0574cbd552503ee8cbd422",
+      "sha256:f6ed2986ae546475035d662fcd32c9edb8a5c97016b9297a6b6afc1a2da65c8c",
+      "sha256:094942f0e7189ec5b74f981adcf81656d2ff3f4c3f224362a2874d3eaab06823"
+    ]
+  }
+}

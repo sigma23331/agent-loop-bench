@@ -1,0 +1,23 @@
+{
+  "dependencies": "import math\nimport numpy as np",
+  "steps": [
+    {
+      "number": "16.1",
+      "function": "init_matrix",
+      "tests": [
+        "np.random.seed(1000)\nassert np.allclose(init_matrix(10,0.), target)",
+        "np.random.seed(1000)\nassert np.allclose(init_matrix(5,0.1), target)",
+        "np.random.seed(1000)\nassert np.allclose(init_matrix(1000,0.00001), target)"
+      ]
+    },
+    {
+      "number": "16.2",
+      "function": "davidson_solver",
+      "tests": [
+        "np.random.seed(0)\nassert np.allclose(davidson_solver(init_matrix(100, 0.0),2,1e-8), target)",
+        "np.random.seed(1)\nassert np.allclose(davidson_solver(init_matrix(100, 0.0001), 5, 1e-8), target)",
+        "np.random.seed(2)\nassert np.allclose(davidson_solver(init_matrix(1000, 0.00001), 8, 1e-8), target)"
+      ]
+    }
+  ]
+}

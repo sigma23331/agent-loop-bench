@@ -1,0 +1,33 @@
+{
+  "workspace": "/workspace",
+  "python": "/usr/local/bin/python",
+  "pythonpath": "/workspace",
+  "install": true,
+  "trusted_roots": [
+    "test"
+  ],
+  "test_files": [
+    "test"
+  ],
+  "timeout_sec": 600,
+  "archive_sha256": "f2884831b6a61fea667313b6ec3d6f687d7f82afb975bbb767494c65ca4c2a63",
+  "trusted_file_sha256": {
+    "test/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "test/common.py": "a2673310eace7ebc001cd7428ba254d486935a85b6f4a2cccbd5d73ad4b01d39",
+    "test/data/bad_file.txt": "93912a010e578b51cd6254274c2e7df9eafb9552ae01714b3ca1ac8e71f69729",
+    "test/data/csv_file.csv": "f4c927b1b0c5070d6e8806580c3b5d98d4d05e6e04234889955bf461f615a43d",
+    "test/data/json_file.json": "28844eb54c17b6340066dc8d476ea98e4c4554d4afe280ef916b26f64a555e14",
+    "test/data/json_list.json": "1a1a5effcf23ba09c8a6205e6a72c769c54b8c78edb17b4e444e72bbc07641a2",
+    "test/data/msgpack_file.msgpack": "84b86b135617600472a4495c679493a007b17a209c237ea29032271a88c807f6",
+    "test/data/msgpack_list.msgpack": "6937c3129a9d4051e7ca0f2f1bdd19d0e55cb55d18c122fdbee6c56d75f8be40",
+    "test/data/toml_file.tml": "3174c41b10440493526cf19edea4df18557cb8a6aa2c0b01c5a5d1a1e4d5421d",
+    "test/data/yaml_file.yaml": "2859764c1331d74a39d2d8b77f1aba086fa33067bac4b47ca425991237f52e97",
+    "test/data/yaml_list.yaml": "785e3480464b73312b7267b8f96697e713927dc2b200cf24847f14b623462634",
+    "test/test_box.py": "731bd97a83990a3ef330c52dfc6e8956f583c42c6de684c461ab3f910ab32211",
+    "test/test_box_list.py": "f11d468f032b8c208903740d08354bef6eedbdc5b5662987021d144c7ead6bea",
+    "test/test_config_box.py": "ba3dae862162e5e236c59d268c52d200b53b1781500599e64bb95166632a7445",
+    "test/test_converters.py": "735f4fa88f377941788021964c96c8ae478c24c1972bf851a81550688d3c5e08",
+    "test/test_from_file.py": "fb9e57cf8376d2c0aa8472c847b8f012394270da8f7c41e39d10af2c4c25b168",
+    "test/test_sbox.py": "ec826d32b2643a0f0dba9b78c9f2df1930c369eb2082938fa29564d8ab575989"
+  }
+}

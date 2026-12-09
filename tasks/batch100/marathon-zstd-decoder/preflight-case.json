@@ -1,0 +1,13 @@
+{
+  "id": "marathon-zstd-decoder",
+  "path": "tasks/batch100/marathon-zstd-decoder",
+  "workspace": "/app",
+  "python": null,
+  "kind": "marathon",
+  "reference_available": true,
+  "base_image": "ubuntu:24.04",
+  "created_at": "2026-11-27T07:07:56.537350+00:00",
+  "model_calls": 0,
+  "shell_only": true,
+  "base_image_id": "sha256:562111b88caa79c71391c0c4d3c2114a7d5c35915c20561fd893cb1e07929e6b"
+}

@@ -1,0 +1,24 @@
+{
+  "workspace": "/workspace",
+  "python": "/usr/local/bin/python",
+  "pythonpath": "/workspace",
+  "install": true,
+  "trusted_roots": [
+    "tests"
+  ],
+  "test_files": [
+    "tests"
+  ],
+  "timeout_sec": 600,
+  "archive_sha256": "109ba589cbc9fdabfb44b9ac7e6f7fdc4c8b8a51c4ac3eb590603082ad8f28e9",
+  "trusted_file_sha256": {
+    "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/conftest.py": "99538b3c47ab99267d2c2872d639caf26ad55fca3b064e25a6d30047c9e859db",
+    "tests/setup.py": "5be9fbbf9fd1fd08ea88498bc6c4918dbc4d3b2621a0f0bf1b7be45084dec77b",
+    "tests/test_escape.py": "1c36c616f06ac3294640aa58591bdd8ddb911b115df0068556e2d7e2eb45bec6",
+    "tests/test_exception_custom_html.py": "44a7ae07a0223e6d8e367b4d5f753b5543bb1597c382b72a8958f73656ac5645",
+    "tests/test_ext_init.py": "138548f1bbdc1f6d41dab50fb34144bd3584bc8de556357708f25637fd1fc417",
+    "tests/test_leak.py": "cff9ff169cf0a9e10984916e83f96d91809afd553c088e1c822188440a18456c",
+    "tests/test_markupsafe.py": "0badc78e29ec8720e5fdbb33249fecb12633b59bc611ba372195fabfd8b4d2a0"
+  }
+}

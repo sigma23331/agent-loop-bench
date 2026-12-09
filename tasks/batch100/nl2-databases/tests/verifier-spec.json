@@ -1,0 +1,23 @@
+{
+  "workspace": "/workspace",
+  "python": "/usr/local/bin/python",
+  "pythonpath": "/workspace",
+  "install": true,
+  "trusted_roots": [
+    "tests"
+  ],
+  "test_files": [
+    "tests"
+  ],
+  "timeout_sec": 600,
+  "archive_sha256": "bf890a7dd7141026cb2a89155d73d33e655bed7ca70d08912a9ef67a2654968d",
+  "trusted_file_sha256": {
+    "tests/importer/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/importer/raise_import_error.py": "77f67b77f8f0afa674526481a2fa8f649537652cab90942fea6750e9f1071431",
+    "tests/test_connection_options.py": "36936730c8742d0986dcf72d2cf69ac07ff733c4539518e976c9e509703d43ea",
+    "tests/test_database_url.py": "41cf85d484360b0e1f4bb062b49cab4cbbe705c0cd1f52541d90b6fe7d90e45b",
+    "tests/test_databases.py": "2d165389ac9291217b5ab74701d86bf97753be1c809a1cb1641b0bb175d9bb43",
+    "tests/test_importer.py": "88acae5560cc9883634ae8e89015830deb455b1d2a3f53ea24e49fa3f8d3e137",
+    "tests/test_integration.py": "a54785b0f796ad7baa22d3e19d65ec3a3cd29a35a0d6dc0ace721be023733ea5"
+  }
+}

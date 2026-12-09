@@ -1,0 +1,18 @@
+{
+  "workspace": "/workspace",
+  "python": "/usr/local/bin/python",
+  "pythonpath": "/workspace",
+  "install": true,
+  "trusted_roots": [
+    "tests"
+  ],
+  "test_files": [
+    "tests"
+  ],
+  "timeout_sec": 600,
+  "archive_sha256": "e5d835df2f5b2442c39030d1de09fe294e6b3e37175fb7ec5c646b1e3e4afeb7",
+  "trusted_file_sha256": {
+    "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/test_unittest_parametrize.py": "53d678b6d7e90131f6d414b3915bf107e2123c6e289e878548babccaa9efe7a9"
+  }
+}

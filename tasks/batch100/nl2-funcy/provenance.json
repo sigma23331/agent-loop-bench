@@ -1,0 +1,107 @@
+{
+  "benchmark": "NL2RepoBench",
+  "instance_id": "funcy",
+  "original_prompt_sha256": "eb6fabfab6b68950392045009e93bdd84fc5f54becbab5ed67f2f2532acb4a2e",
+  "original_test_commands": [
+    "pip install -e .",
+    "pytest --continue-on-collection-errors tests"
+  ],
+  "original_test_paths": [
+    "tests"
+  ],
+  "trusted_test_file_sha256": {
+    "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/py38_decorators.py": "67612fd35692b32f2d64fa0ad3ea249e90d4422172fddd6ecc4800e1223c2c71",
+    "tests/py38_funcs.py": "a8e80349fcab8873de5b9d4d4dcf1be2809dbb7e4c8b9ead5d4d9dd9193d1b54",
+    "tests/test_calc.py": "5f015a320ae23037cc7ed52990d294ec07889175e59880f873d57ae7bb0207a3",
+    "tests/test_colls.py": "e3a2f0dcd62d607426fe4df88b149f8d631aae4e37e48ea4b32fc21c08d474fc",
+    "tests/test_debug.py": "f272b12b823eb1cf8f992dbfaee6bc4459e7e332ea2519acb61408dbd43725e7",
+    "tests/test_decorators.py": "dfdef1ca0ba43f5f1be84032355ec6ec6b1b97fa83b83c7f25a3ec7edb0c3e54",
+    "tests/test_decorators.py.orig": "9fcb8b9196aefa32de33f5f2750afa4c21aa1807851d321975b7ce9750a87434",
+    "tests/test_flow.py": "9171243f2fdc7182da783182e49c10694301ffb7358657ada3647d50680c7ef5",
+    "tests/test_funcmakers.py": "86a083740ac7a65e157d8c1e3fef52a46caa86cb9163e741c5c572a0584f7f99",
+    "tests/test_funcolls.py": "27157f12249c255bc0ad63951ed5ace24ceb057a0b0c37a150faa940a464d8c5",
+    "tests/test_funcs.py": "a99b2b643a829107623753ab8b6de2c3d345bbb6cbe37b2400cbaa0533c1d653",
+    "tests/test_interface.py": "974328b4e1c4286e00fdf04421314ce91c482eb4aab82292b1b85cf43b33204b",
+    "tests/test_objects.py": "34c47f576414c37058d0c50a6b042b0f41ef2cb0e4594352cf1fbfdc067bc260",
+    "tests/test_seqs.py": "8fb4d8fa212aeeecf6265113f5197c2149a947ed6f4e9d25459421d54b18df9b",
+    "tests/test_strings.py": "db57d498f298b5e2c636223f04742ae4c5139f274e4ea4ef2e7e6d893de0a085",
+    "tests/test_tree.py": "4873c5a5161f360d5a45c881e21be5066482a778bc184818c43dce8541c7cfdc",
+    "tests/test_types.py": "e01647bdec2e902d4b09d644f39ab3c8e25dde23a379c6b7328833323d99fd26"
+  },
+  "base_image_id": "sha256:76ebd62df511fa695050585d0d4a8222d742ba1a451349e683857815d0aa5189",
+  "base_image_digests": [
+    "ghcr.io/multimodal-art-projection/nl2repobench/funcy@sha256:76ebd62df511fa695050585d0d4a8222d742ba1a451349e683857815d0aa5189"
+  ],
+  "reference_kind": "unavailable",
+  "adaptations": [
+    "Original official dependency image; original test bytes archived separately.",
+    "Empty repository start; no reference implementation generated.",
+    "Native Harbor offline UID1000 agent and separate verifier.",
+    "Editable installation uses submitted project metadata, with no dependency download.",
+    "Recovered original public OCI image; manifest SHA, config, and rootfs layers verified.",
+    "Target distributions removed and checked absent. Install hashed build tools only where the publisher image lacks them, then probe both editable project formats offline."
+  ],
+  "source_directory": "/Users/sigma2331/Desktop/代码/reference_bench/NL2RepoBench/test_files/funcy",
+  "source_commit": "781a1da1ee41fb8edb0bed22f586d69111610edf",
+  "task_file_sha256": {
+    "environment/Dockerfile": "736ef3fbce703471b0b52db05f1cc4855d920592fbcff4635a0ccb3052c52b71",
+    "environment/docker-compose.yaml": "7dacbf467ab1a4400cd3528f990f4f420e93d7b30c34ee9286fa165be2cce39f",
+    "environment/sanitize.py": "c35a82bb645910ef0e7d1aa0b5aa112b8ad6171ba2e2ddb1a8bbb9d387dd89fd",
+    "environment/target-modules.json": "2f4294d9a403cae78055100ae179b44e64fe6376311c80f1a25c5c91b96065b7",
+    "instruction.md": "eb6fabfab6b68950392045009e93bdd84fc5f54becbab5ed67f2f2532acb4a2e",
+    "preflight-case.json": "2d9fff28c96814061dd57d6bc445caa648f3e6c014c0acb61f17ef2ec3d69f5e",
+    "provenance.json": "37fd446e1685abba4811e6082f32fd9e03d140fc9105a5c85904bde8246e1ad7",
+    "solution/solve.sh": "036d2dec2c30179cc12856687717dc41064fc2f22b6558c30032331bf20d041f",
+    "task.toml": "1c533139f95d765dfd6f470d23e90b4847c19b5d0404fc66876c7db58def0823",
+    "tests/check.py": "21ce800f0079e8b5697a13c8135ada736bbf8d6f119c805d43ce318d33ed0794",
+    "tests/offline-packaging.py": "b2915b1d78eec528b14102088dfedac266b35b5ac22619afb7980890995c7280",
+    "tests/original-tests.tar.gz": "fd0e1f087caa71bc4ac67f698c6ca5e7472d9f3125ecf9d6402cf655911b78e5",
+    "tests/test.sh": "11fcc8d2d7b179d8d50d689a4b31cd315ac2fcf267229cef4439586ce20f33d5",
+    "tests/verifier-spec.json": "3fc26a34e174971c8f9f34cf3f87a86007e775f79373c689e28e3c389b468384"
+  },
+  "model_calls": 0,
+  "official_oci_recovery": {
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/funcy:1.0",
+    "platform": "linux/amd64",
+    "oci_manifest": "sha256:76ebd62df511fa695050585d0d4a8222d742ba1a451349e683857815d0aa5189",
+    "config": "sha256:b86012c7e05e4c5da731f40dd4617b1b9b10c5a4e070218f6b0668c383e4e197",
+    "local_image_id": "sha256:76ebd62df511fa695050585d0d4a8222d742ba1a451349e683857815d0aa5189",
+    "layers": [
+      "sha256:a184d1887f507a2c39bb010280712e4bad4e17c4e640c55bb6c77e1546e9cab7",
+      "sha256:5bd71677db44bb63b94de61b6f1f95d5540b4ba2d6a8a6bc4d19f422b25e0c2b",
+      "sha256:551df7f94f9c131f2fec0e8063142411365f0a1c88b935b9fac22be91af227e0",
+      "sha256:ce82e98d553dd62ca6a12bebfe83992ae9f9ae2748275e74b66a68cc094f868b",
+      "sha256:07db14c4e2abc8dfd0101b363383e7c150e26bc5a8fca952c5ef7b15e458b5b9",
+      "sha256:7fd26ac3f7b8d4a63de47857fc746620b36cb34fe84f214f0a757024ce7fc18f",
+      "sha256:ff09d2a676dd13e56baacd30cbe0749bd58228cbf515cdd3da24006e6d3e8beb",
+      "sha256:8808947912f75d262967652cac9a5f0e9198117508eec65fe4f87f6a8dac5227",
+      "sha256:4a34535eba709f59c45220a0c4bb3b88bbbd2b92254d2a857afcb090121e30de",
+      "sha256:b9d9ab3e66cef341f894360ed0ddd0203aab4a6764a18dde05d3c2c91d9292ab",
+      "sha256:1118812d30e1c9b6407842f59e16f556c3798b3ca99d2cccdd65812f6f1dbb7a",
+      "sha256:ff708875902cb39c872cfe757aa7147f2501951804a22dc73adb3b8c1266c9cf",
+      "sha256:71ea4c44e5aedd7bff11da1cf9dc9b0fd06f8d4b6a01291bc8de76075b3d65b5",
+      "sha256:f6585af3e893e442e4e068b59c82186f98bdc0fb278f24fc7cece1c8d53a5250",
+      "sha256:fc9b0cccd879f98ad541941df106af8ed42647d7e2fe783f493cbdd3b4085c19",
+      "sha256:37cb0c8fd864339b33bfcd9386b085bb5c910930ba0574cbd552503ee8cbd422",
+      "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+      "sha256:870ca5c69505a6c6204ee47ea91a9f953dccd3111b50e9ead04e7df8740ad297"
+    ]
+  },
+  "offline_packaging_tools": [
+    {
+      "distribution": "setuptools",
+      "version": "80.9.0",
+      "file": "setuptools-80.9.0-py3-none-any.whl",
+      "sha256": "062d34222ad13e0cc312a4c02d73f059e86a4acbfbdea8f8f76b28c99f306922",
+      "url": "https://files.pythonhosted.org/packages/a3/dc/17031897dae0efacfea57dfd3a82fdd2a2aeb58e0ff71b77b87e44edc772/setuptools-80.9.0-py3-none-any.whl"
+    },
+    {
+      "distribution": "wheel",
+      "version": "0.45.1",
+      "file": "wheel-0.45.1-py3-none-any.whl",
+      "sha256": "708e7481cc80179af0e556bbf0cc00b8444c7321e2700b8d8580231d13017248",
+      "url": "https://files.pythonhosted.org/packages/0b/2c/87f3254fd8ffd29e4c02732eee68a83a1d3c346ae39bc6822dcbcb697f2b/wheel-0.45.1-py3-none-any.whl"
+    }
+  ]
+}

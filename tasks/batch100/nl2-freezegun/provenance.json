@@ -1,0 +1,83 @@
+{
+  "benchmark": "NL2RepoBench",
+  "instance_id": "freezegun",
+  "original_prompt_sha256": "17d408720cd3c6238853d5caacffa4fea7776f4c49366b92b819ee64e27def09",
+  "original_test_commands": [
+    "pip install -e .",
+    "pytest --continue-on-collection-errors tests"
+  ],
+  "original_test_paths": [
+    "tests"
+  ],
+  "trusted_test_file_sha256": {
+    "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/another_module.py": "2399a02fc99eb95fbe4d6c02d8a8ad00bbbb161c8a77df0639351ec759ac974a",
+    "tests/fake_module.py": "f827df9602482ba18c940db65c62d41fa098f71d65c564d1872371725715066a",
+    "tests/test_asyncio.py": "4435664e390eae720f3d564d62291f716357cb2868975f8d7ef002844e66058a",
+    "tests/test_class_decorator.py": "a91d8179d4d8cfd848e3408610ce1aff5e81c00c4f1b7cb72007cefab7c010ef",
+    "tests/test_class_import.py": "3714bf5cf7814fbf93000718d41adcb30ff4c3d00c460a8ce2efac486a15aa09",
+    "tests/test_configure.py": "d15e5e5a4e0f2489ff4f82cc394d30cb81480462bedc355315e5a56cc8fd8276",
+    "tests/test_datetimes.py": "173e979da2133a15b254b228a54b03a73b472716fe2ee980977deeedb9c7faaf",
+    "tests/test_errors.py": "c38d498fa05723bb157ed3ac9350b6aa4423686a68227b18b8285ffd92145f9c",
+    "tests/test_import_alias.py": "770871219b2bc4408a4080d6f27ef905f68b380fdd18cc1b7365c102298b253c",
+    "tests/test_operations.py": "f012a3be477dd5a25af4739207818ce2db37847fe992b715d57889eb93c2040e",
+    "tests/test_pickle.py": "7c3ffb2a1a6a0249f265893244fa2bffff7d29e6586686f2000e9a5f52da0f09",
+    "tests/test_sqlite3.py": "104cc11642517065d7041cca5d478d80fa9bba46228077c52bbe4f0bca86bf39",
+    "tests/test_ticking.py": "8c4bf6b11ed69a3c741938b6cf9e15ffd94675b93ef4716a5f35f1bd41b187d7",
+    "tests/test_utils.py": "a57d9b0116a8ca6e90df753381b68bc5c6e473c5e5a5dc4212477f8c00024c97",
+    "tests/test_uuid.py": "142db44601d0b54457b055c911b649261029583d7f607632153718e837271e61",
+    "tests/test_warnings.py": "c0a65fd086cf6fc83535f60f4b4d08c7e72204cb37027386178193006c19baff",
+    "tests/utils.py": "c2dcfcfd2e28dc5ca047908b596a0b1a627e2b829fd5906aa6021f414245e210"
+  },
+  "base_image_id": "sha256:c3525ea5c356aea4bd8e2ebef5f44db9fe9e1fbe40173ae270057d8c7641e3d5",
+  "base_image_digests": [
+    "ghcr.io/multimodal-art-projection/nl2repobench/freezegun@sha256:c3525ea5c356aea4bd8e2ebef5f44db9fe9e1fbe40173ae270057d8c7641e3d5"
+  ],
+  "reference_kind": "unavailable",
+  "adaptations": [
+    "Original official dependency image; original test bytes archived separately.",
+    "Empty repository start; no reference implementation generated.",
+    "Native Harbor offline UID1000 agent and separate verifier.",
+    "Editable installation uses submitted project metadata, with no dependency download.",
+    "Recovered original public OCI image; manifest SHA, config, and rootfs layers verified.",
+    "Target distributions removed and checked absent. Verifier probes offline editable install."
+  ],
+  "source_directory": "/Users/sigma2331/Desktop/代码/reference_bench/NL2RepoBench/test_files/freezegun",
+  "source_commit": "781a1da1ee41fb8edb0bed22f586d69111610edf",
+  "task_file_sha256": {
+    "environment/Dockerfile": "b6634aec26e10c1be5d4279c54d53187c6446d81c93280ddec8747a5c469eac0",
+    "environment/docker-compose.yaml": "9675b11e8ac76b2f173f7cdebdc95b066283219230f99ea1c7891bc7aad0b267",
+    "environment/sanitize.py": "c35a82bb645910ef0e7d1aa0b5aa112b8ad6171ba2e2ddb1a8bbb9d387dd89fd",
+    "environment/target-modules.json": "19f0942fd7a74e05d81b2b5e83465f9c4ff99a7ab8dc5c9e5b78b55ba82451c8",
+    "instruction.md": "17d408720cd3c6238853d5caacffa4fea7776f4c49366b92b819ee64e27def09",
+    "preflight-case.json": "eb93cfffc434029b772ecd4c8e8c63eb3f175390fff146604b2ee58a8e1e680f",
+    "provenance.json": "e4601e39d9b034e83c49f6c416bfc229c9ed08d6053f00419b7dad1f69674105",
+    "solution/solve.sh": "036d2dec2c30179cc12856687717dc41064fc2f22b6558c30032331bf20d041f",
+    "task.toml": "494166e3fc3091fb13bc7cee2f08ce210c77538c88e88a759cd28f617023e091",
+    "tests/check.py": "21ce800f0079e8b5697a13c8135ada736bbf8d6f119c805d43ce318d33ed0794",
+    "tests/offline-packaging.py": "b2915b1d78eec528b14102088dfedac266b35b5ac22619afb7980890995c7280",
+    "tests/original-tests.tar.gz": "df34a9871554b2c4fe2cfc1965ae411b453a522c7f2c36d2c8ea6994a4a877ec",
+    "tests/test.sh": "11fcc8d2d7b179d8d50d689a4b31cd315ac2fcf267229cef4439586ce20f33d5",
+    "tests/verifier-spec.json": "3d8cce12949a80aeaecc1e817877023520e867d54a5999dda2b457c9cb4fd33a"
+  },
+  "model_calls": 0,
+  "official_oci_recovery": {
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/freezegun:1.0",
+    "platform": "linux/amd64",
+    "oci_manifest": "sha256:c3525ea5c356aea4bd8e2ebef5f44db9fe9e1fbe40173ae270057d8c7641e3d5",
+    "config": "sha256:7d95fa4d70a614bc9a6760813cb23c3b8e5bd395417bbcc0bbd4bc3d9a1d48b6",
+    "local_image_id": "sha256:c3525ea5c356aea4bd8e2ebef5f44db9fe9e1fbe40173ae270057d8c7641e3d5",
+    "layers": [
+      "sha256:de4cac68b6165c40cf6f8b30417948c31be03a968e233e55ee40221553a5e570",
+      "sha256:d31b0195ec5f04dfc78eca9d73b5d223fc36a29f54ee888bc4e0615b5839e692",
+      "sha256:9b1fd34c30b75e7edb20c2fd09a9862697f302ef9ae357e521ef3c84d5534e3f",
+      "sha256:c485c4ba383179db59368a8a4d2df3e783620647fe0b014331c7fd2bd8526e5b",
+      "sha256:9c94b131279a02de1f5c2eb72e9cda9830b128840470843e0761a45d7bebbefe",
+      "sha256:620f733a13b991a9dcc9723b171916754e6835ae3142b72f3c48afeef0720e37",
+      "sha256:97b7f725207b98b1dc4c0ff26e533577a0a366d93a06ff6d5a2a01f41ac713da",
+      "sha256:e1a7d63bdd4545742abf0564007c70981d6408a87f4c33e59528adacb71312d9",
+      "sha256:62b255c4480b90ca8adbc893a0a43f33a8be22b8005656a0b8415a0e4baa2455",
+      "sha256:687e19dce885403020a38bbd4f8c31a2ca7ce36866457bfda06cc6bf5d93994f"
+    ]
+  }
+}

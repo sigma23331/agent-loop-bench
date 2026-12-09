@@ -1,0 +1,15 @@
+{
+  "id": "nl2-python-slugify",
+  "path": "tasks/batch100/nl2-python-slugify",
+  "workspace": "/workspace",
+  "python": "/usr/local/bin/python",
+  "kind": "pytest",
+  "reference_available": false,
+  "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/python-slugify:1.0",
+  "created_at": "2026-11-27T06:25:59.720935+00:00",
+  "model_calls": 0,
+  "target_modules": [
+    "slugify"
+  ],
+  "base_image_id": "sha256:a5124fec018d540e2201a687ee16d5748be5ac9c38981cb7a9e746b0dc76a83c"
+}

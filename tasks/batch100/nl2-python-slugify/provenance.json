@@ -1,0 +1,46 @@
+{
+  "benchmark": "NL2RepoBench",
+  "instance_id": "python-slugify",
+  "original_prompt_sha256": "eb9e3d6e25679c8620c56e3de8634d18bcaf8b7a3ce6e5c1ed27083aaaefaab1",
+  "original_test_commands": [
+    "pip install -e .",
+    "pytest --continue-on-collection-errors test.py"
+  ],
+  "original_test_paths": [
+    "test.py"
+  ],
+  "trusted_test_file_sha256": {
+    "test.py": "872b4e10eaca3198b70135bd773eb28db27d2c91e97b64105ab0562716ce43b0"
+  },
+  "base_image_id": "sha256:a5124fec018d540e2201a687ee16d5748be5ac9c38981cb7a9e746b0dc76a83c",
+  "base_image_digests": [
+    "ghcr.io/multimodal-art-projection/nl2repobench/python-slugify@sha256:a5124fec018d540e2201a687ee16d5748be5ac9c38981cb7a9e746b0dc76a83c"
+  ],
+  "reference_kind": "unavailable",
+  "adaptations": [
+    "Original official dependency image; original test bytes archived separately.",
+    "Empty repository start; no reference implementation generated.",
+    "Native Harbor offline UID1000 agent and separate verifier.",
+    "Editable installation uses submitted project metadata, with no dependency download.",
+    "Target distributions removed and checked absent. Verifier probes offline editable install."
+  ],
+  "source_directory": "/Users/sigma2331/Desktop/代码/reference_bench/NL2RepoBench/test_files/python-slugify",
+  "source_commit": "781a1da1ee41fb8edb0bed22f586d69111610edf",
+  "task_file_sha256": {
+    "environment/Dockerfile": "7255a857e8aed752259f84e1c3e52140be028204b83b593cef3b626dcd8baf5b",
+    "environment/docker-compose.yaml": "5cd074dfde64cd10dcdcaf8f695db593f792fe2d7584c7c34bfa392c12f5c7b5",
+    "environment/sanitize.py": "c35a82bb645910ef0e7d1aa0b5aa112b8ad6171ba2e2ddb1a8bbb9d387dd89fd",
+    "environment/target-modules.json": "c7b6229ee650b031ae1226119118d1135ee0617920f5bc44d665fc4f270b08fb",
+    "instruction.md": "eb9e3d6e25679c8620c56e3de8634d18bcaf8b7a3ce6e5c1ed27083aaaefaab1",
+    "preflight-case.json": "bc8cc7ea123810f97659a788522f9f7fa84418e2e6acbcc327421f30d6cb48e7",
+    "provenance.json": "d63862e8990010b3f9b91b950ab0aa3358e2488147c1ebc3a5ec0b96e417db1a",
+    "solution/solve.sh": "036d2dec2c30179cc12856687717dc41064fc2f22b6558c30032331bf20d041f",
+    "task.toml": "ffb12be1c68e2c88248fad7b171babc855a227e7d15c3fcd7375ec9252788150",
+    "tests/check.py": "21ce800f0079e8b5697a13c8135ada736bbf8d6f119c805d43ce318d33ed0794",
+    "tests/offline-packaging.py": "b2915b1d78eec528b14102088dfedac266b35b5ac22619afb7980890995c7280",
+    "tests/original-tests.tar.gz": "49d12556d2a25cb163e1fb989bf1d0587b8837a2923e6a0d39d87744fd4f8eae",
+    "tests/test.sh": "11fcc8d2d7b179d8d50d689a4b31cd315ac2fcf267229cef4439586ce20f33d5",
+    "tests/verifier-spec.json": "713c9e49ada6abffc8ecc2d0f303eebaacfc0a728a272f4b8d78420832a32b41"
+  },
+  "model_calls": 0
+}

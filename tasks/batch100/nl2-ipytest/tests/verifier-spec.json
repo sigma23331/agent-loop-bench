@@ -1,0 +1,36 @@
+{
+  "workspace": "/workspace",
+  "python": "/usr/local/bin/python",
+  "pythonpath": "/workspace",
+  "install": true,
+  "trusted_roots": [
+    "tests"
+  ],
+  "test_files": [
+    "tests"
+  ],
+  "timeout_sec": 600,
+  "archive_sha256": "d614c8ae39b1d7286bf641b83f4fa22641620818adb21cfed3591a44856f843c",
+  "trusted_file_sha256": {
+    "tests/TestAsync.ipynb": "883179b3f11a207f0ab36a82dd49e232fcac97da99c12f30bb3e5b6d4193526a",
+    "tests/TestCoverage.ipynb": "31ddb6199d4077c5b9ea0b1f11aa5d9323c00e43d6264f0974f25594e6cd812f",
+    "tests/TestCoverageWithConfig/.coveragerc": "10541b6e547d0c379ae99c7facdd548358af4843518cd1607c45fd4c4bdc5b8d",
+    "tests/TestCoverageWithConfig/TestCoverage.ipynb": "29842d8832475f323abd8bf8df4dc8dec218c894b52b162f6230b295a55bfb38",
+    "tests/TestCoverageWithConfig/TestCoverageWarning.ipynb": "2e3f935ccb2c6b494afc161d89d9e62902ad950eafd3283b8bb080dc5521f40a",
+    "tests/TestDoctestIssue.ipynb": "bb109f3914b076349dc5a22848a22859e1757aaa0bf5df3d89d444788c80b21c",
+    "tests/TestIntegration.ipynb": "c17a2de7cd28f1368caead76f3e80f94dc526672c2d67cac7ad4c85eb061064f",
+    "tests/TestIssue101_Conftest.ipynb": "d075f7a298f1dd1f8325aaf4e750a134ceb0a2eaf6e57cc603ba357f52902986",
+    "tests/TestIssue21_Doctests.ipynb": "8733c2ea9b23878fa5fddf859d5854e2d6f38640c19042a4ddf9075acc12e521",
+    "tests/TestRaiseOnError.ipynb": "781852b9e8830a5128053789b45a24df2a9743eda0f6d8138b3af8f298de7453",
+    "tests/conftest.py": "47efd70c686422109f90e4affcd866f73e228b8c854254f87a1706988f62ce53",
+    "tests/empty_module.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/nested/TestIssue101_ConftestNested.ipynb": "d075f7a298f1dd1f8325aaf4e750a134ceb0a2eaf6e57cc603ba357f52902986",
+    "tests/test_config.py": "c71f3ce6acea6b49ccc460c9e07cca9467ce33973467d4568b09ae3d1bd83b9a",
+    "tests/test_doctest.py": "c56f59a03a48f27c13fd0d75168721de42b7267aeece92fa16b50f1be15b9fd7",
+    "tests/test_force_reload.py": "6957a397f718e1787acea77f0fcc580772f3a4cb74ceb50f4c9fedf022e936ba",
+    "tests/test_ipytest.py": "7e0a7deba3e722a1abe221af2deb956035cde59b22017b41ee985ebf2172108c",
+    "tests/test_ipytest_cov.py": "f50dfc3bf59a02529e27a3b267f05341ef56787a0e16cdb033a94aedca52f8e6",
+    "tests/test_issue_71.py": "58965e8f03ecd3938dff698f44a722d24ad926e8dcc386db5ba3b170abccbc4f",
+    "tests/test_raise_on_error.py": "907d8e63e182d802002db3933cdda1444fcad1c98150e41d43f54e4bde9650ea"
+  }
+}

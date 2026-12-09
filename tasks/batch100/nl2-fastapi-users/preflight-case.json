@@ -1,0 +1,15 @@
+{
+  "id": "nl2-fastapi-users",
+  "path": "tasks/batch100/nl2-fastapi-users",
+  "workspace": "/workspace",
+  "python": "/usr/local/bin/python",
+  "kind": "pytest",
+  "reference_available": false,
+  "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/fastapi-users:1.0",
+  "created_at": "2026-11-27T06:55:35.921513+00:00",
+  "model_calls": 0,
+  "target_modules": [
+    "fastapi_users"
+  ],
+  "base_image_id": "sha256:7d138cafb8b38642b53ab505c86e143ea257d808474314b41d7725bb9d259420"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "nl2-xlrd",
+  "path": "tasks/batch100/nl2-xlrd",
+  "workspace": "/workspace",
+  "python": "/usr/local/bin/python",
+  "kind": "pytest",
+  "reference_available": false,
+  "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/xlrd:1.0",
+  "created_at": "2026-11-27T07:57:27.356841+00:00",
+  "model_calls": 0,
+  "target_modules": [
+    "xlrd"
+  ],
+  "base_image_id": "sha256:caa59581e78ccd3f66d20d1edd160ccd6b41e60f85647c112e912fb49cda5b41"
+}

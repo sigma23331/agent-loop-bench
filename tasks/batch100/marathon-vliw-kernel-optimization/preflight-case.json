@@ -1,0 +1,13 @@
+{
+  "id": "marathon-vliw-kernel-optimization",
+  "path": "tasks/batch100/marathon-vliw-kernel-optimization",
+  "workspace": "/app",
+  "python": "/usr/local/bin/python",
+  "kind": "marathon",
+  "reference_available": true,
+  "base_image": "agent-loop-batch100-deps:marathon-vliw",
+  "created_at": "2026-11-27T07:24:59.554260+00:00",
+  "model_calls": 0,
+  "shell_only": false,
+  "base_image_id": "sha256:bd9eeaebdc3270ce36384ccfa1bfb0b64963e65727fec8a6010cd9b3ea25a3e5"
+}

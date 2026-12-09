@@ -1,0 +1,50 @@
+{
+  "benchmark": "FeatureBench V1.1",
+  "instance_id": "sympy__sympy.c1097516.test_nullspace.f14fc970.lv1",
+  "repository": "sympy/sympy",
+  "base_commit": "c1097516c793b0364c4f3fe2eeb66b15a94eedfd",
+  "original_prompt_sha256": "88a7d7b9ff5a853b3cbe893ce23ab6391f606824372653430227f4ceee288ef0",
+  "mask_sha256": "a3a9bbd12f009b31dcdad36d7fa3289d5af8c149f46b558323339f1e093877ed",
+  "original_tests_sha256": {
+    "conftest.py": "a6e897260e6c6ecd3981647ddead53a648a89cf56d2813931c182acd41c5a5db",
+    "sympy/codegen/tests/test_cxxnodes.py": "e4ec0df03fd9b4a37dcf9b8d794c1b524c801b334bad380829495c45698e4a91",
+    "sympy/conftest.py": "c2f89baf616259395470b4d800510bf2d4802963e7bff43a0a3e250110423345",
+    "sympy/matrices/expressions/tests/test_inverse.py": "9f8830bfe187d0b3d7643560cc4074940fdf93c3263452bf0553496f414451f6",
+    "sympy/parsing/tests/test_mathematica.py": "ca1208a7351ac1b43ce31920b6e66c008fc60a612db92de239a4a35e2ec5f673",
+    "sympy/polys/matrices/tests/test_nullspace.py": "7801033e59d590a7c533d8e7d60ced394413a2cd529bdab01f5d02fadf6e2d41",
+    "sympy/series/tests/test_kauers.py": "67ce4585f5ce395922d0734678ae4110164ea64b81e929ca2b716a7cad7e68b4",
+    "sympy/simplify/tests/test_rewrite.py": "2d98f857a6bde46263d68dcd94a4681cc93bb1618f012165c36e27b26e33e379"
+  },
+  "reference_kind": "original_complete_base_before_mask",
+  "source_context": "/Users/sigma2331/Desktop/代码/agent-loop-bench/resources/harbor/sympy-c109751",
+  "source_archive_sha256": "9281a0506c1efd563c3958ae97647abdf9749e3b2bba6de218fe128671d4f004",
+  "adaptations": [
+    "Native CPU environment reconstructed; dependency lock recorded.",
+    "Original Lv1 mask applied; F2P files removed at start and restored only by independent verifier.",
+    "Original prompt, test bytes and pass requirements retained; no task repair.",
+    "Bind-mount pinned source at build time; no complete source archive in layers."
+  ],
+  "task_file_sha256": {
+    "environment/Dockerfile": "0b160b678baf38c32f61b1b950d77dd05a25093f6af7ea87443856f0515dbc75",
+    "environment/delete.json": "765ab066811009dbfc123baa43c6bf2ad599ab253a66d117bcaa5d99b61d4479",
+    "environment/docker-compose.yaml": "919c59bd8e28f8a2dfc476b59296fd172ea87e22547d5e60692064a273da490d",
+    "environment/masked-overlay.tar.gz": "79dfb34558116f291843c35cb09ff57320d18235d33960a0ac93866a08dbd182",
+    "environment/sanitize.py": "2a01ef583d2ee60dd43d2cbf18c541a81934b8699accb893571047b9b0ff7d73",
+    "instruction.md": "88a7d7b9ff5a853b3cbe893ce23ab6391f606824372653430227f4ceee288ef0",
+    "preflight-case.json": "f9b30fda2f137c8f44c17e5920430c2e28495d2b0e8d890342cc1d7c929463a1",
+    "provenance.json": "444e8b95808921874d05a6931d9f0e1eea5a0d2b642dec989f2522e43311f50f",
+    "solution/reference.tar.gz": "9aabfbb2cf98a42f5a06bcb250f9bbbdd6fa7e35f888fd2eabd31b23e3a3c1fa",
+    "solution/solve.sh": "32553be1959f39351915e66db1390cb0977bdec6ad3757d340b3121c7d807e9c",
+    "task.toml": "822238e28d22412d27ecc04a7e1df89ed2ac0b11cfbee3ceaf847950feabe3f5",
+    "tests/check.py": "21ce800f0079e8b5697a13c8135ada736bbf8d6f119c805d43ce318d33ed0794",
+    "tests/original-tests.tar.gz": "d0e0475bac48221c8f4d2acca1127b47a46d3ceee6877a64240305c385dca162",
+    "tests/test.sh": "6bbc5da67c51436e298e696545aaa2cc8f51cc1a29ee142e2f9c36e9c89f0224",
+    "tests/verifier-spec.json": "2dce6edfda02efec4a2509e3cf651bb9dbecbc470c941202d2bff235c49085e0"
+  },
+  "model_calls": 0,
+  "base_image_id": "sha256:c305bde1713b6caaddea9fd5fcbaa50682494dee9d6b0e849699bfefe666e1f7",
+  "base_image_digests": [
+    "agent-loop-batch50-lock@sha256:c305bde1713b6caaddea9fd5fcbaa50682494dee9d6b0e849699bfefe666e1f7",
+    "agent-loop-harbor-sympy-deps@sha256:c305bde1713b6caaddea9fd5fcbaa50682494dee9d6b0e849699bfefe666e1f7"
+  ]
+}

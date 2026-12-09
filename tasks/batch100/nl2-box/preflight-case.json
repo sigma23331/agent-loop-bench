@@ -1,0 +1,15 @@
+{
+  "id": "nl2-box",
+  "path": "tasks/batch100/nl2-box",
+  "workspace": "/workspace",
+  "python": "/usr/local/bin/python",
+  "kind": "pytest",
+  "reference_available": false,
+  "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/box:1.0",
+  "created_at": "2026-11-27T06:19:13.060883+00:00",
+  "model_calls": 0,
+  "target_modules": [
+    "box"
+  ],
+  "base_image_id": "sha256:216814b130e1822af7721203bc14c3aa0bcc100a643659db6d29ec07f9b3bd3f"
+}

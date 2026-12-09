@@ -1,0 +1,30 @@
+{
+  "workspace": "/workspace",
+  "python": "/usr/local/bin/python",
+  "pythonpath": "/workspace",
+  "install": true,
+  "trusted_roots": [
+    "tests"
+  ],
+  "test_files": [
+    "tests"
+  ],
+  "timeout_sec": 600,
+  "archive_sha256": "9a6dfb4ba2ae1604b8fcea229faf55c41086006b35ea582cf8842eee376962d1",
+  "trusted_file_sha256": {
+    "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/face.txt": "f757109c2693a04bd0c58babd9fa2513cdea7faae63e283eaa82670cdd55fd60",
+    "tests/test-cases/README.md": "ca9bd9858bc3ac30cb19659eb3212691ff0dcde683569a0b95d51587e15d3e4c",
+    "tests/test-cases/in-the-wild.json": "f72996a0e4d50ae01c8057cd5247c03dcb77cc5049c09c2227db9d98a90b7212",
+    "tests/test-cases/known-failures.json": "11459abb6985ec2eb73738b32f10717c9fcb0e61f97bb220b6fbfcc9ad4f5a8b",
+    "tests/test-cases/language-names.json": "011dd44c92877b16b03061c297834688780bccdc195e27796742608c011d6c67",
+    "tests/test-cases/negative.json": "ca80c9eab7c67909a9bd33bf88d0caa021c53e26ebc41854dc95a069dfbaccd0",
+    "tests/test-cases/synthetic.json": "260cce934da5aeb5564587e26f4ef8fb4f0f9933a58271355748c9fd6e0c4df3",
+    "tests/test_bytes.py": "e171d1aacd4a537fc7f1dfa107ab375ad51b9383f97d85812bc5416c6580c5b8",
+    "tests/test_characters.py": "084f5fbe8a76c99ec35b674c4b6453772fe89fd205914e12b8708d5622c5d3d2",
+    "tests/test_cli.py": "65ddb17872b8ed3bed2ec2e1ed111e95d5081f31209bb863522beea01b7ba382",
+    "tests/test_encodings.py": "a5656d472d3b8ef9d9b1a6b95d86f546b0286c10507eb0e967106725ce9afca3",
+    "tests/test_entities.py": "77c261b560e4c3b1396c08e4ac4324f65350491a69a51aca35b10c53918f0f1d",
+    "tests/test_examples_in_json.py": "a00fc261261b3c1826af12a2ad3b523c9fed5ddcdbeff2b0235e851a14dad714"
+  }
+}

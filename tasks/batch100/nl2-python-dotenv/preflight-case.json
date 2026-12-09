@@ -1,0 +1,15 @@
+{
+  "id": "nl2-python-dotenv",
+  "path": "tasks/batch100/nl2-python-dotenv",
+  "workspace": "/workspace",
+  "python": "/usr/local/bin/python",
+  "kind": "pytest",
+  "reference_available": false,
+  "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/python-dotenv:1.0",
+  "created_at": "2026-11-27T06:37:18.027313+00:00",
+  "model_calls": 0,
+  "target_modules": [
+    "dotenv"
+  ],
+  "base_image_id": "sha256:f604ad8f1f95679d3d78463ca6c23be1a4ca92f6a55769c2f5d60f4031dae0a0"
+}

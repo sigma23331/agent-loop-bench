@@ -1,0 +1,15 @@
+{
+  "id": "nl2-ftfy",
+  "path": "tasks/batch100/nl2-ftfy",
+  "workspace": "/workspace",
+  "python": "/usr/local/bin/python",
+  "kind": "pytest",
+  "reference_available": false,
+  "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/ftfy:1.0",
+  "created_at": "2026-11-27T08:26:13.650269+00:00",
+  "model_calls": 0,
+  "target_modules": [
+    "ftfy"
+  ],
+  "base_image_id": "sha256:7b81cb54efc741a160aac403bdb672d6a724f0726cd9376d321d26efd4367afb"
+}

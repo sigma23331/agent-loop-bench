@@ -1,0 +1,15 @@
+{
+  "id": "nl2-jsonlines",
+  "path": "tasks/batch100/nl2-jsonlines",
+  "workspace": "/workspace",
+  "python": "/usr/local/bin/python",
+  "kind": "pytest",
+  "reference_available": false,
+  "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/jsonlines:1.0",
+  "created_at": "2026-11-27T07:14:27.526129+00:00",
+  "model_calls": 0,
+  "target_modules": [
+    "jsonlines"
+  ],
+  "base_image_id": "sha256:53d4f953222214651e979d00d81b8b10af86adec9a24982be0ce95e5ece2c246"
+}

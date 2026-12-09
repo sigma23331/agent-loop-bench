@@ -1,0 +1,55 @@
+{
+  "benchmark": "NL2RepoBench",
+  "instance_id": "python-dotenv",
+  "original_prompt_sha256": "b4882c804279716104eb4e641b7d9bcb2120d1b8a6372dfb0dcb5e70660b6750",
+  "original_test_commands": [
+    "pip install -e .",
+    "pytest --continue-on-collection-errors tests"
+  ],
+  "original_test_paths": [
+    "tests"
+  ],
+  "trusted_test_file_sha256": {
+    "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/conftest.py": "1cc31c9f8e8b5e076780d7469c8f35ff8088e37a25be0bc7e07b68e593beb443",
+    "tests/test_cli.py": "78210900712da6111fe35db745bc1a52427ec79e2460a055e36de6d027e580fe",
+    "tests/test_ipython.py": "dc94cf32e949bfe559f14f5b0ab26f9f57860ae25b23bcd6295bee7e3a575b85",
+    "tests/test_is_interactive.py": "276dc7f554afffee75331f0ccd54f2623854f30535d907b906738abb68ecd8ea",
+    "tests/test_main.py": "9fab4cba52a4bd84a6733f8a20b84388360a7c239a4749e7eef4f95723ca3cc5",
+    "tests/test_parser.py": "6c71c7f6641de86f7230b96f9076e10a9289925b7656217904c9128b3ec929a6",
+    "tests/test_utils.py": "fc7598c780e848589247f81d693e1e3de6be3c50a3cf213c3b35d0bf1f191ec9",
+    "tests/test_variables.py": "23951a60b116203981984d6d8ba4dec4fc94a79776b58d1dbab61196ec483972",
+    "tests/test_zip_imports.py": "32dd01f68d6b6e45c352e2b8d5673f2234aae2d2151463b482e60be54fe9b7b9"
+  },
+  "base_image_id": "sha256:f604ad8f1f95679d3d78463ca6c23be1a4ca92f6a55769c2f5d60f4031dae0a0",
+  "base_image_digests": [
+    "ghcr.io/multimodal-art-projection/nl2repobench/python-dotenv@sha256:f604ad8f1f95679d3d78463ca6c23be1a4ca92f6a55769c2f5d60f4031dae0a0"
+  ],
+  "reference_kind": "unavailable",
+  "adaptations": [
+    "Original official dependency image; original test bytes archived separately.",
+    "Empty repository start; no reference implementation generated.",
+    "Native Harbor offline UID1000 agent and separate verifier.",
+    "Editable installation uses submitted project metadata, with no dependency download.",
+    "Target distributions removed and checked absent. Verifier probes offline editable install."
+  ],
+  "source_directory": "/Users/sigma2331/Desktop/代码/reference_bench/NL2RepoBench/test_files/python-dotenv",
+  "source_commit": "781a1da1ee41fb8edb0bed22f586d69111610edf",
+  "task_file_sha256": {
+    "environment/Dockerfile": "368ada4c0476dacbfb3d21ce88f54b50a27031a1eba447fa09a7624f27bccc5a",
+    "environment/docker-compose.yaml": "65ad1056f92e0cfafe0885128b7913375cc485fb7bd82f864a4499b10c56a01b",
+    "environment/sanitize.py": "c35a82bb645910ef0e7d1aa0b5aa112b8ad6171ba2e2ddb1a8bbb9d387dd89fd",
+    "environment/target-modules.json": "ce01c2a524f8e92c4fbc3059131910fe59cb0fd6994efcd4782a5a9add3acbb4",
+    "instruction.md": "b4882c804279716104eb4e641b7d9bcb2120d1b8a6372dfb0dcb5e70660b6750",
+    "preflight-case.json": "8d7d7243121227a6233cad6ad8882862eb735917aa6bf137c1bf2b7a45055525",
+    "provenance.json": "16e7ac539c547cab247804b4c5641a27d7b6711a3f3ffe4b2a19429d3ff0652b",
+    "solution/solve.sh": "036d2dec2c30179cc12856687717dc41064fc2f22b6558c30032331bf20d041f",
+    "task.toml": "19f7cdda4d39a45d3b892dce9503bcd080fa583ea342ee52c88e047f8a271d0c",
+    "tests/check.py": "21ce800f0079e8b5697a13c8135ada736bbf8d6f119c805d43ce318d33ed0794",
+    "tests/offline-packaging.py": "b2915b1d78eec528b14102088dfedac266b35b5ac22619afb7980890995c7280",
+    "tests/original-tests.tar.gz": "cd0a7fb67093313a4018e336ca2625ad8b8f222579de1d92e325b2e21f66b2eb",
+    "tests/test.sh": "11fcc8d2d7b179d8d50d689a4b31cd315ac2fcf267229cef4439586ce20f33d5",
+    "tests/verifier-spec.json": "e01a57b4c4c5069b3e3186f3139b5eb0b917513e5a601c9c6bc49a9c3d000be4"
+  },
+  "model_calls": 0
+}

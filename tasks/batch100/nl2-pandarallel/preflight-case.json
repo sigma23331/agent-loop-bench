@@ -1,0 +1,15 @@
+{
+  "id": "nl2-pandarallel",
+  "path": "tasks/batch100/nl2-pandarallel",
+  "workspace": "/workspace",
+  "python": "/usr/local/bin/python",
+  "kind": "pytest",
+  "reference_available": false,
+  "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/pandarallel:1.0",
+  "created_at": "2026-11-27T07:53:58.408571+00:00",
+  "model_calls": 0,
+  "target_modules": [
+    "pandarallel"
+  ],
+  "base_image_id": "sha256:f25336a4bdcab50fb33ef2cb008c10634915e98e7dcbe167750a5190fc46ed38"
+}

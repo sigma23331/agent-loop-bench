@@ -1,0 +1,15 @@
+{
+  "id": "nl2-retrying",
+  "path": "tasks/batch100/nl2-retrying",
+  "workspace": "/workspace",
+  "python": "/usr/local/bin/python",
+  "kind": "pytest",
+  "reference_available": false,
+  "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/retrying:1.0",
+  "created_at": "2026-11-27T07:14:49.942233+00:00",
+  "model_calls": 0,
+  "target_modules": [
+    "retrying"
+  ],
+  "base_image_id": "sha256:1302235420db9d34955c42273ebaf23df8bbee31ceeaf3c336347f54b64146fe"
+}

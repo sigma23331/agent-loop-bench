@@ -1,0 +1,50 @@
+{
+  "benchmark": "FeatureBench V1.1",
+  "instance_id": "sympy__sympy.c1097516.test_inverse.c240ffe7.lv1",
+  "repository": "sympy/sympy",
+  "base_commit": "c1097516c793b0364c4f3fe2eeb66b15a94eedfd",
+  "original_prompt_sha256": "b37f91d74d0dc027f6b5daab933f5313c92c978f0080c49a50377aefb331ff7d",
+  "mask_sha256": "a4f5ee27260772aac4abaf7e5afa4fc4ffc1b790d09627cbd70eeeed6a078d70",
+  "original_tests_sha256": {
+    "conftest.py": "a6e897260e6c6ecd3981647ddead53a648a89cf56d2813931c182acd41c5a5db",
+    "sympy/conftest.py": "c2f89baf616259395470b4d800510bf2d4802963e7bff43a0a3e250110423345",
+    "sympy/core/tests/test_constructor_postprocessor.py": "d1deef6d5b8a8b71829b73ca2ed88daaffc0bbbbfa458b75af345d1e20f4f2d3",
+    "sympy/functions/special/tests/test_spherical_harmonics.py": "a5416d16934f067253767aa8bb48e78927218a3ca1d6b7732aff07db8453f455",
+    "sympy/matrices/tests/test_normalforms.py": "95e159dab246ad62aff19cfc68c68742236b084416386d51a90f3ba26be5a889",
+    "sympy/plotting/intervalmath/tests/test_interval_functions.py": "81d228e73e78b486c6f210da19ddc8f2b0433faee87ad31959674cfaebedd5e7",
+    "sympy/polys/matrices/tests/test_inverse.py": "e434f9aaf7d2dcc96b80d81e1e71bc18b8e02e79a1b318fde3247771bb6610ef",
+    "sympy/polys/tests/test_galoistools.py": "d283777925af57df63b99497728e8493d9fab3a0453a6384e14204872667410b"
+  },
+  "reference_kind": "original_complete_base_before_mask",
+  "source_context": "/Users/sigma2331/Desktop/代码/agent-loop-bench/resources/harbor/sympy-c109751",
+  "source_archive_sha256": "9281a0506c1efd563c3958ae97647abdf9749e3b2bba6de218fe128671d4f004",
+  "adaptations": [
+    "Native CPU environment reconstructed; dependency lock recorded.",
+    "Original Lv1 mask applied; F2P files removed at start and restored only by independent verifier.",
+    "Original prompt, test bytes and pass requirements retained; no task repair.",
+    "Bind-mount pinned source at build time; no complete source archive in layers."
+  ],
+  "task_file_sha256": {
+    "environment/Dockerfile": "0b160b678baf38c32f61b1b950d77dd05a25093f6af7ea87443856f0515dbc75",
+    "environment/delete.json": "95b188c0198127275597fa34cd3b130ea3ae2e4ee02b516514396b6b93131c57",
+    "environment/docker-compose.yaml": "3b208d8d30e1525cc3b395504f7a8e5624936e37c0cee46a11bf20ae1e15cd06",
+    "environment/masked-overlay.tar.gz": "a66dd8a8455ac49b3e697c5859bf7ba52c2fa5364c420e644656f57144116af8",
+    "environment/sanitize.py": "2a01ef583d2ee60dd43d2cbf18c541a81934b8699accb893571047b9b0ff7d73",
+    "instruction.md": "b37f91d74d0dc027f6b5daab933f5313c92c978f0080c49a50377aefb331ff7d",
+    "preflight-case.json": "8e8d187becfc1f5d0153dd99e0fa0f588ec0256a039b6c5383d2731fd9ead045",
+    "provenance.json": "e17db429408fd4f59759ffd0a5e795819d5607bd4e4d2a70c6df3d58a646f4a0",
+    "solution/reference.tar.gz": "13e6ba58a8583304b78a2a3cb46746d5ed2a77f3fc9318c187129697571e0948",
+    "solution/solve.sh": "32553be1959f39351915e66db1390cb0977bdec6ad3757d340b3121c7d807e9c",
+    "task.toml": "f5979f045ab40b15ff064e3ab4062bca7afd84440b616296bc4c1c6eb5463ed0",
+    "tests/check.py": "21ce800f0079e8b5697a13c8135ada736bbf8d6f119c805d43ce318d33ed0794",
+    "tests/original-tests.tar.gz": "f827d159efb158be0a454df721abade3de7eb5f594978dcedc6d32d743d6ad13",
+    "tests/test.sh": "6bbc5da67c51436e298e696545aaa2cc8f51cc1a29ee142e2f9c36e9c89f0224",
+    "tests/verifier-spec.json": "4626596ce5ff073c90fec300d15b07bd6914d971b0b3e61716c58aad38e977b5"
+  },
+  "model_calls": 0,
+  "base_image_id": "sha256:c305bde1713b6caaddea9fd5fcbaa50682494dee9d6b0e849699bfefe666e1f7",
+  "base_image_digests": [
+    "agent-loop-batch50-lock@sha256:c305bde1713b6caaddea9fd5fcbaa50682494dee9d6b0e849699bfefe666e1f7",
+    "agent-loop-harbor-sympy-deps@sha256:c305bde1713b6caaddea9fd5fcbaa50682494dee9d6b0e849699bfefe666e1f7"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "pro-navidrome__navidrome-0130c6dc13438b48cf0fdfab08a89e357b5517c9",
+  "path": "tasks/batch100/pro-navidrome__navidrome-0130c6dc13438b48cf0fdfab08a89e357b5517c9",
+  "workspace": "/app",
+  "python": "/usr/bin/python3",
+  "kind": "official-pro",
+  "reference_available": true,
+  "base_image": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_navidrome__navidrome-0130c6dc13438b48cf0fdfab08a89e357b5517c9",
+  "created_at": "2026-11-27T08:28:26.238346+00:00",
+  "model_calls": 0,
+  "base_image_id": "sha256:70073895213a7fd298d5e17de4d9acfb358b0e482db0ff0fa49742d763156f97"
+}

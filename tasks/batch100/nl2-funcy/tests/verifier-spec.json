@@ -1,0 +1,34 @@
+{
+  "workspace": "/workspace",
+  "python": "/usr/local/bin/python",
+  "pythonpath": "/workspace",
+  "install": true,
+  "trusted_roots": [
+    "tests"
+  ],
+  "test_files": [
+    "tests"
+  ],
+  "timeout_sec": 600,
+  "archive_sha256": "fd0e1f087caa71bc4ac67f698c6ca5e7472d9f3125ecf9d6402cf655911b78e5",
+  "trusted_file_sha256": {
+    "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/py38_decorators.py": "67612fd35692b32f2d64fa0ad3ea249e90d4422172fddd6ecc4800e1223c2c71",
+    "tests/py38_funcs.py": "a8e80349fcab8873de5b9d4d4dcf1be2809dbb7e4c8b9ead5d4d9dd9193d1b54",
+    "tests/test_calc.py": "5f015a320ae23037cc7ed52990d294ec07889175e59880f873d57ae7bb0207a3",
+    "tests/test_colls.py": "e3a2f0dcd62d607426fe4df88b149f8d631aae4e37e48ea4b32fc21c08d474fc",
+    "tests/test_debug.py": "f272b12b823eb1cf8f992dbfaee6bc4459e7e332ea2519acb61408dbd43725e7",
+    "tests/test_decorators.py": "dfdef1ca0ba43f5f1be84032355ec6ec6b1b97fa83b83c7f25a3ec7edb0c3e54",
+    "tests/test_decorators.py.orig": "9fcb8b9196aefa32de33f5f2750afa4c21aa1807851d321975b7ce9750a87434",
+    "tests/test_flow.py": "9171243f2fdc7182da783182e49c10694301ffb7358657ada3647d50680c7ef5",
+    "tests/test_funcmakers.py": "86a083740ac7a65e157d8c1e3fef52a46caa86cb9163e741c5c572a0584f7f99",
+    "tests/test_funcolls.py": "27157f12249c255bc0ad63951ed5ace24ceb057a0b0c37a150faa940a464d8c5",
+    "tests/test_funcs.py": "a99b2b643a829107623753ab8b6de2c3d345bbb6cbe37b2400cbaa0533c1d653",
+    "tests/test_interface.py": "974328b4e1c4286e00fdf04421314ce91c482eb4aab82292b1b85cf43b33204b",
+    "tests/test_objects.py": "34c47f576414c37058d0c50a6b042b0f41ef2cb0e4594352cf1fbfdc067bc260",
+    "tests/test_seqs.py": "8fb4d8fa212aeeecf6265113f5197c2149a947ed6f4e9d25459421d54b18df9b",
+    "tests/test_strings.py": "db57d498f298b5e2c636223f04742ae4c5139f274e4ea4ef2e7e6d893de0a085",
+    "tests/test_tree.py": "4873c5a5161f360d5a45c881e21be5066482a778bc184818c43dce8541c7cfdc",
+    "tests/test_types.py": "e01647bdec2e902d4b09d644f39ab3c8e25dde23a379c6b7328833323d99fd26"
+  }
+}

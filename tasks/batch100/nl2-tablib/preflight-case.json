@@ -1,0 +1,15 @@
+{
+  "id": "nl2-tablib",
+  "path": "tasks/batch100/nl2-tablib",
+  "workspace": "/workspace",
+  "python": "/usr/local/bin/python",
+  "kind": "pytest",
+  "reference_available": false,
+  "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/tablib:1.0",
+  "created_at": "2026-11-27T07:57:00.385980+00:00",
+  "model_calls": 0,
+  "target_modules": [
+    "tablib"
+  ],
+  "base_image_id": "sha256:03b7d18dbf1c726305b417964ad657cfd6d6a0817593cb0cb98c968f66e89f48"
+}

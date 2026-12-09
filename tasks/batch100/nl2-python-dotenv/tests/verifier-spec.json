@@ -1,0 +1,26 @@
+{
+  "workspace": "/workspace",
+  "python": "/usr/local/bin/python",
+  "pythonpath": "/workspace",
+  "install": true,
+  "trusted_roots": [
+    "tests"
+  ],
+  "test_files": [
+    "tests"
+  ],
+  "timeout_sec": 600,
+  "archive_sha256": "cd0a7fb67093313a4018e336ca2625ad8b8f222579de1d92e325b2e21f66b2eb",
+  "trusted_file_sha256": {
+    "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/conftest.py": "1cc31c9f8e8b5e076780d7469c8f35ff8088e37a25be0bc7e07b68e593beb443",
+    "tests/test_cli.py": "78210900712da6111fe35db745bc1a52427ec79e2460a055e36de6d027e580fe",
+    "tests/test_ipython.py": "dc94cf32e949bfe559f14f5b0ab26f9f57860ae25b23bcd6295bee7e3a575b85",
+    "tests/test_is_interactive.py": "276dc7f554afffee75331f0ccd54f2623854f30535d907b906738abb68ecd8ea",
+    "tests/test_main.py": "9fab4cba52a4bd84a6733f8a20b84388360a7c239a4749e7eef4f95723ca3cc5",
+    "tests/test_parser.py": "6c71c7f6641de86f7230b96f9076e10a9289925b7656217904c9128b3ec929a6",
+    "tests/test_utils.py": "fc7598c780e848589247f81d693e1e3de6be3c50a3cf213c3b35d0bf1f191ec9",
+    "tests/test_variables.py": "23951a60b116203981984d6d8ba4dec4fc94a79776b58d1dbab61196ec483972",
+    "tests/test_zip_imports.py": "32dd01f68d6b6e45c352e2b8d5673f2234aae2d2151463b482e60be54fe9b7b9"
+  }
+}

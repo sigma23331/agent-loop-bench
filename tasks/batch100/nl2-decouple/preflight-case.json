@@ -1,0 +1,15 @@
+{
+  "id": "nl2-decouple",
+  "path": "tasks/batch100/nl2-decouple",
+  "workspace": "/workspace",
+  "python": "/usr/local/bin/python",
+  "kind": "pytest",
+  "reference_available": false,
+  "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/decouple:1.0",
+  "created_at": "2026-11-27T08:23:35.038729+00:00",
+  "model_calls": 0,
+  "target_modules": [
+    "decouple"
+  ],
+  "base_image_id": "sha256:cb97d0b98c23641262708449c4de30d6294c90b139f7b01379c7e5b38ee553a6"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "nl2-deslib",
+  "path": "tasks/batch100/nl2-deslib",
+  "workspace": "/workspace",
+  "python": "/usr/local/bin/python",
+  "kind": "pytest",
+  "reference_available": false,
+  "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/deslib:1.0",
+  "created_at": "2026-11-27T07:17:29.855946+00:00",
+  "model_calls": 0,
+  "target_modules": [
+    "deslib"
+  ],
+  "base_image_id": "sha256:a770394bb31e568ee05a607a6daf8b5d0b96d89e5ab45eac9fb4f6d48c0716f8",
+  "verification_revision": "deslib-published-test-layout-v3"
+}

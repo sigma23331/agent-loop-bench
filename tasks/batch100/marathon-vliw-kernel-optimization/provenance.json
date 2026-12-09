@@ -1,0 +1,57 @@
+{
+  "benchmark": "SWE-Marathon",
+  "instance_id": "vliw-kernel-optimization",
+  "repository": "abundant-ai/swe-marathon",
+  "source_commit": "9a7083e30059b04b73108708834a8cee4b21b15a",
+  "reference_kind": "official_task_solution",
+  "original_prompt_sha256": "a01a3a15a9f564e753fb0494451d15e4a20f2e2d0de937d728d031751a64b4b0",
+  "original_tests_sha256": {
+    "_build_kernel.py": "1f6495b5f069fb64a5f81ccaa64fa3c4f39c0b94cced77122b54ab13b74b1684",
+    "_run_simulator.py": "eeead184facda8ef77ce10cf546184c37dd81d013224d35a10fb17aa6e6da147",
+    "test.sh": "4ade04b60bd7eabac7ce6f91ea7d08a7feb5d7a41ee33ab9eb40f33566f15363",
+    "test_outputs.py": "0b7fdec052fecb615ab335053b9d88183907f28607bf569388c9de2d3ab107c0"
+  },
+  "original_solution_sha256": {
+    "kernel.py": "8d1c82f817f570f589e66ab9d36689374afce2fefe1852abccc361e4e06c696b",
+    "solve.sh": "be941109e966fc49358889eebb8d5151c39d3dafbc4304f468d5c4a8bb46e820"
+  },
+  "original_environment_sha256": {
+    "Dockerfile": "a86d70adc85b94e25bd62946e3634ddb0cc6666008b8e84f766d0f6d67125e01",
+    "kernel.py": "3c60b39d33983f6cf3a18dcb8d91f9099b7c684c02cb0c43749bac88ff68fc9e",
+    "problem.py": "e4ed83eb958f3a6c7a1599ca54cb8904ba3306041343c6b549dbf1cd250cd7ea",
+    "run_tests.sh": "7dbda6af78e6d657c8fd2871405ab5dc36c1bc625ede243711742809e03675a2",
+    "submission_tests.py": "2ccc8704f0d8279d74c7ed4786a7a8c9ffd2130477210d4ec5bead81261544a7"
+  },
+  "base_image_platform_digest": "agent-loop-batch100-deps:marathon-vliw",
+  "adaptations": [
+    "Native Harbor separate root verifier consumes an isolated copy of /app.",
+    "Install the original apt tools and pytest-plugin versions at image build time.",
+    "Replace in-verifier dependency download with preinstalled tooling. Original pytest invocation and assertions preserved.",
+    "Append a UID 1000 work area and keep construction separate from both offline trial phases."
+  ],
+  "task_file_sha256": {
+    "environment/Dockerfile": "bd27aa462363d087268845a285afa06373dcf5f991db4e53d5952fbd693f852d",
+    "environment/docker-compose.yaml": "705a8d06f7bb9cc3b01d26b3b51eb44f88f33dafbb7b59feabcbfecd59c5efc8",
+    "environment/kernel.py": "3c60b39d33983f6cf3a18dcb8d91f9099b7c684c02cb0c43749bac88ff68fc9e",
+    "environment/problem.py": "e4ed83eb958f3a6c7a1599ca54cb8904ba3306041343c6b549dbf1cd250cd7ea",
+    "environment/run_tests.sh": "7dbda6af78e6d657c8fd2871405ab5dc36c1bc625ede243711742809e03675a2",
+    "environment/submission_tests.py": "2ccc8704f0d8279d74c7ed4786a7a8c9ffd2130477210d4ec5bead81261544a7",
+    "instruction.md": "a01a3a15a9f564e753fb0494451d15e4a20f2e2d0de937d728d031751a64b4b0",
+    "original-task-config.json": "09b1bacc3faa223213ea0c34ac12f3edb6306dea4563320d7c6eba0179c52fd3",
+    "preflight-case.json": "1179119d8b97765bb46dee6b82ef8d66d6575f3a898b30b1adf9200b73178585",
+    "provenance.json": "056124843f00b43379bcaab49e4996b52660200e3434efc8c61c8be83eedde15",
+    "solution/kernel.py": "8d1c82f817f570f589e66ab9d36689374afce2fefe1852abccc361e4e06c696b",
+    "solution/solve.sh": "be941109e966fc49358889eebb8d5151c39d3dafbc4304f468d5c4a8bb46e820",
+    "task.toml": "a15f73d6e8ef07838758db2d6eafcb91ace25acee6b94e37f6a119359d93881a",
+    "tests/_build_kernel.py": "1f6495b5f069fb64a5f81ccaa64fa3c4f39c0b94cced77122b54ab13b74b1684",
+    "tests/_run_simulator.py": "eeead184facda8ef77ce10cf546184c37dd81d013224d35a10fb17aa6e6da147",
+    "tests/original-test.sh": "4ade04b60bd7eabac7ce6f91ea7d08a7feb5d7a41ee33ab9eb40f33566f15363",
+    "tests/test.sh": "e102f3e1d684ad35faeba0a074acee762272b679505800f023af935506cc341e",
+    "tests/test_outputs.py": "0b7fdec052fecb615ab335053b9d88183907f28607bf569388c9de2d3ab107c0"
+  },
+  "model_calls": 0,
+  "base_image_id": "sha256:bd9eeaebdc3270ce36384ccfa1bfb0b64963e65727fec8a6010cd9b3ea25a3e5",
+  "base_image_digests": [
+    "agent-loop-batch100-deps@sha256:bd9eeaebdc3270ce36384ccfa1bfb0b64963e65727fec8a6010cd9b3ea25a3e5"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "nl2-markupsafe",
+  "path": "tasks/batch100/nl2-markupsafe",
+  "workspace": "/workspace",
+  "python": "/usr/local/bin/python",
+  "kind": "pytest",
+  "reference_available": false,
+  "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/markupsafe:1.0",
+  "created_at": "2026-11-27T07:11:17.046272+00:00",
+  "model_calls": 0,
+  "target_modules": [
+    "markupsafe"
+  ],
+  "base_image_id": "sha256:9a385b240fa9430e853999c19e0bfe3a648287dd19f5c41e3d16ff18d3407d76"
+}

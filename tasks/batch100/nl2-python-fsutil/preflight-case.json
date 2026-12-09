@@ -1,0 +1,15 @@
+{
+  "id": "nl2-python-fsutil",
+  "path": "tasks/batch100/nl2-python-fsutil",
+  "workspace": "/workspace",
+  "python": "/usr/local/bin/python",
+  "kind": "pytest",
+  "reference_available": false,
+  "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/python-fsutil:1.0",
+  "created_at": "2026-11-27T06:43:01.958736+00:00",
+  "model_calls": 0,
+  "target_modules": [
+    "fsutil"
+  ],
+  "base_image_id": "sha256:3094bacae5c910e6bdc2d72d76346bbef8d5fbbbc3e1b45594a0a708227e85b6"
+}

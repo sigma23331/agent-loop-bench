@@ -1,0 +1,200 @@
+{
+  "benchmark": "NL2RepoBench",
+  "instance_id": "xlrd",
+  "original_prompt_sha256": "bf19dee36d829e37c0fae56acb28503a7be62bbd6d58266acc664a9a7921bb23",
+  "original_test_commands": [
+    "pip install -e .",
+    "pytest --continue-on-collection-errors tests"
+  ],
+  "original_test_paths": [
+    "tests"
+  ],
+  "trusted_test_file_sha256": {
+    "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/helpers.py": "27a7e78d53664763120efabae345faebeef865698d289fe6e5a190d425acc66b",
+    "tests/samples/Formate.xls": "ec916bcdf0df1b98fb9eda822aae06dd1b7bc80b8fbaf8cd93a8c8768e810e0e",
+    "tests/samples/biff4_no_format_no_window2.xls": "ff5be7a32b8a8f85dba86c7b5ae88069c6ddb4753968f9f5941497e6e207018b",
+    "tests/samples/corrupted_error.xls": "1b079f55d57bcc5c75f892853282c43da2749aa7f740f898006ac13612168dad",
+    "tests/samples/formula_test_names.xls": "577c00f4750464324ddebc0cda405d931f838b61687bbacc7b717d42d153446e",
+    "tests/samples/formula_test_sjmachin.xls": "318ce6ee18977add9852993aea79e41a9ddea9131e3f9bcc85febbca3e4059e0",
+    "tests/samples/invalid_formula.xls": "fbd3c06de4eabaf7c57a515822638e428797853faf417b5c81b5ab6c9e876160",
+    "tests/samples/issue20.xls": "06be33a16f611910678c43808ce190bcae1e421ecca6be3b28c9c6724441ef4d",
+    "tests/samples/namesdemo.xls": "b2185646afdfcd47c0a2a10122690ac5ef1c0bd7e5f916887f57bfcd2c5ab5ba",
+    "tests/samples/picture_in_cell.xls": "497fdab68fed04541e4ed7f5284ba1ee0a927290206000158a20fda5efbca80f",
+    "tests/samples/profiles.xls": "6235da262dd2c23d12c95f9a7190f931df6cc16717c968d47359355595ed3803",
+    "tests/samples/ragged.xls": "a144c284163641c2cb7dfc17d0116006aeffc3dff2b4878f039d4dbab6e2b07e",
+    "tests/samples/sample.ods": "1404f611c3afd1eff878875c2283987e9d7b28353745552e06959437fa2635fc",
+    "tests/samples/sample.txt": "2cfc5dc155ad8ac3663ea1beaa03883fb71d5952646b5299962981ec70fc962b",
+    "tests/samples/sample.xlsb": "fbb969989aabed2e057b2ddfc4cfd10ef1f6ebe9b7697c3755283515158d5b09",
+    "tests/samples/sample.xlsx": "7607b5495dd7452a91bac6a755133e8228fb37f91526fdaee5363ef365c05a96",
+    "tests/samples/sample.zip": "472094d5803918aeea48b75cef8223ec5215a5fe463faba6ac258b35d8c24a4b",
+    "tests/samples/xf_class.xls": "749b81008e79b99a1590387582ce0be6dd0f6a7fd106c093cddf365d95329ec1",
+    "tests/test_biffh.py": "1217cfff194abf1df4f315eeb62579726d0f37a9451b83c73b0f2c47cb312abc",
+    "tests/test_cell.py": "89546a23eed2a7494d4da424df2489e512122daf60655e5eca0e570158a68d28",
+    "tests/test_formats.py": "c0e94054dc7f91365f8dce81fee0eeaa967a82db87279017337309f0d0cf7d6e",
+    "tests/test_formulas.py": "bee5af258233d5c3e0ef5df4cdb21295da2a61ed9217deb856689fd02c573e9a",
+    "tests/test_ignore_workbook_corruption_error.py": "5880420318d3ea2c5d3ac666c88db464009a1d21d26596d8211130cb153b14f6",
+    "tests/test_inspect.py": "f348da40370ee9f8a850a9cec99234adc5730167191d6673dcdb37f1ad4fa78c",
+    "tests/test_missing_records.py": "333adb2f227c0ed5368766b488a44a6e3fd51d94e72871f55f02303ceb2ae887",
+    "tests/test_open_workbook.py": "a8bb639a13ca7ff89bb0d7bb5d43bc8332523d6251a301c9a5baa084e9a68ee8",
+    "tests/test_sheet.py": "b26d46dab53b0f1e932cc4331c7c101db10ed2c2b5bdc1eaeeb2907e372bdfbd",
+    "tests/test_workbook.py": "85e3b0d6fe60e15f2088030a25e431fa5f326000555c3f9e96afd3c2bd016028",
+    "tests/test_xldate.py": "c3b740aafbea8694b3c9a3344e58a36433b8033683cf9fe45101e6a753685e60",
+    "tests/test_xldate_to_datetime.py": "f89737440d685d4e9f4c97db152676d12d44b78343dde4359371f49c53040cd1"
+  },
+  "base_image_id": "sha256:caa59581e78ccd3f66d20d1edd160ccd6b41e60f85647c112e912fb49cda5b41",
+  "base_image_digests": [
+    "ghcr.io/multimodal-art-projection/nl2repobench/xlrd@sha256:caa59581e78ccd3f66d20d1edd160ccd6b41e60f85647c112e912fb49cda5b41"
+  ],
+  "reference_kind": "unavailable",
+  "adaptations": [
+    "Original official dependency image; original test bytes archived separately.",
+    "Empty repository start; no reference implementation generated.",
+    "Native Harbor offline UID1000 agent and separate verifier.",
+    "Editable installation uses submitted project metadata, with no dependency download.",
+    "Recovered original public OCI image; manifest SHA, config, and rootfs layers verified.",
+    "Target distributions removed and checked absent. Install hashed build tools only where the publisher image lacks them, then probe both editable project formats offline."
+  ],
+  "source_directory": "/Users/sigma2331/Desktop/代码/reference_bench/NL2RepoBench/test_files/xlrd",
+  "source_commit": "781a1da1ee41fb8edb0bed22f586d69111610edf",
+  "task_file_sha256": {
+    "environment/Dockerfile": "6d3e3c733206c8a785c1a3eb16c8f648eb31d957ab22edcc90bd1927822abbdc",
+    "environment/docker-compose.yaml": "03a39ce19a7a512b9da9ac98bb7d4cdb5f7af6b15443fd83750d76676583403e",
+    "environment/sanitize.py": "370d3b2f2e0baee75fc8076805226d1bed251a2d517882e58a65136b96ee872f",
+    "environment/target-modules.json": "27fa7189479fbd5fa547af560211430a4cf5c483d8d32f2b1d58faad70461c86",
+    "instruction.md": "bf19dee36d829e37c0fae56acb28503a7be62bbd6d58266acc664a9a7921bb23",
+    "preflight-case.json": "87fb179653f54c7cffe2f6a672c7d4787883c0a1d17bd4f7abaac866cea55435",
+    "provenance.json": "c1353c5f0a271931c4bcc30b9cfceb79d245501984e85a31d9cdc7db44f2181b",
+    "solution/solve.sh": "036d2dec2c30179cc12856687717dc41064fc2f22b6558c30032331bf20d041f",
+    "task.toml": "7db70f463d4e19e19088c4447a8688d82c1abd37fba8cf8ee7ab5386209d9adc",
+    "tests/check.py": "21ce800f0079e8b5697a13c8135ada736bbf8d6f119c805d43ce318d33ed0794",
+    "tests/offline-packaging.py": "b2915b1d78eec528b14102088dfedac266b35b5ac22619afb7980890995c7280",
+    "tests/original-tests.tar.gz": "6c755c301a6466256c4dd227e55c78f78b19423007d418bb49c3e6c4d5171a48",
+    "tests/test.sh": "11fcc8d2d7b179d8d50d689a4b31cd315ac2fcf267229cef4439586ce20f33d5",
+    "tests/verifier-spec.json": "f2395fc694df8f7edfe25706e00abc868e089258d0271ad072cb250c956743cd"
+  },
+  "model_calls": 0,
+  "official_oci_recovery": {
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/xlrd:1.0",
+    "platform": "linux/amd64",
+    "oci_manifest": "sha256:caa59581e78ccd3f66d20d1edd160ccd6b41e60f85647c112e912fb49cda5b41",
+    "config": "sha256:077da10c0c59fab92a33b9c6821c717f0a76ec804f95098d488ae94aa076eaca",
+    "local_image_id": "sha256:caa59581e78ccd3f66d20d1edd160ccd6b41e60f85647c112e912fb49cda5b41",
+    "layers": [
+      "sha256:0ecb575e629cd60aa802266a3bc6847dcf4073aa2a6d7d43f717dd61e7b90e0b",
+      "sha256:7467d1831b6947c294d92ee957902c3cd448b17c5ac2103ca5e79d15afb317c3",
+      "sha256:feab2c490a3cea21cc051ff29c33cc9857418edfa1be9966124b18abe1d5ae16",
+      "sha256:f15a0f46f8c38f4ca7daecf160ba9cdb3ddeafda769e2741e179851cfaa14eec",
+      "sha256:937782447ff61abe49fd83ca9e3bdea338c1ae1d53278b2f31eca18ab4366a1e",
+      "sha256:e78b7aaaab2cfb7598d50ad36633611a75bff6116d6a0acc2d37df61b5c797be",
+      "sha256:5d8a97050e38e498ad4a8be0fc83742051e30affc523ad887b8dbb152e279eb6",
+      "sha256:d36c23e9d08dd6af6a026f8d0c59766b9065a9ad85ead887089ca48bd8c40c02",
+      "sha256:d394962923494f5c11fc657eb0ae9bde87598f4db9622f011fca5068eb13f153",
+      "sha256:6a69ea24b1ad29f8242444c2fe92b0da2d7b1c1282c016da6bd484e3575d6dd4",
+      "sha256:222f63b74506d5319f45e17198692d402ac92deb853f7b4c7c5442d252a84dae",
+      "sha256:4da75044c9a19febd6281a9051ccf2e41447e0ad38dc6832e4dd8dfaf332babd",
+      "sha256:a3739d926b65707cbcc93a18ff6872356747fae769d7768385ae28a1e3201238",
+      "sha256:620cfc71b35d39c7c961883ead83dfa09d45cfc0a4b8251f19c42060c8ffd1fc"
+    ]
+  },
+  "offline_packaging_tools": [
+    {
+      "distribution": "setuptools",
+      "version": "80.9.0",
+      "file": "setuptools-80.9.0-py3-none-any.whl",
+      "sha256": "062d34222ad13e0cc312a4c02d73f059e86a4acbfbdea8f8f76b28c99f306922",
+      "url": "https://files.pythonhosted.org/packages/a3/dc/17031897dae0efacfea57dfd3a82fdd2a2aeb58e0ff71b77b87e44edc772/setuptools-80.9.0-py3-none-any.whl"
+    },
+    {
+      "distribution": "wheel",
+      "version": "0.45.1",
+      "file": "wheel-0.45.1-py3-none-any.whl",
+      "sha256": "708e7481cc80179af0e556bbf0cc00b8444c7321e2700b8d8580231d13017248",
+      "url": "https://files.pythonhosted.org/packages/0b/2c/87f3254fd8ffd29e4c02732eee68a83a1d3c346ae39bc6822dcbcb697f2b/wheel-0.45.1-py3-none-any.whl"
+    },
+    {
+      "distribution": "setuptools",
+      "version": "67.8.0",
+      "file": "setuptools-67.8.0-py3-none-any.whl",
+      "sha256": "5df61bf30bb10c6f756eb19e7c9f3b473051f48db77fddbe06ff2ca307df9a6f",
+      "url": "https://files.pythonhosted.org/packages/f5/2c/074ab1c5be9c7d523d8d6d69d1f46f450fe7f11713147dc9e779aa4ca4ea/setuptools-67.8.0-py3-none-any.whl"
+    },
+    {
+      "distribution": "wheel",
+      "version": "0.42.0",
+      "file": "wheel-0.42.0-py3-none-any.whl",
+      "sha256": "177f9c9b0d45c47873b619f5b650346d632cdc35fb5e4d25058e09c9e581433d",
+      "url": "https://files.pythonhosted.org/packages/c7/c3/55076fc728723ef927521abaa1955213d094933dc36d4a2008d5101e1af5/wheel-0.42.0-py3-none-any.whl"
+    },
+    {
+      "distribution": "pip",
+      "version": "24.0",
+      "file": "pip-24.0-py3-none-any.whl",
+      "sha256": "ba0d021a166865d2265246961bec0152ff124de910c5cc39f1156ce3fa7c69dc",
+      "url": "https://files.pythonhosted.org/packages/8a/6a/19e9fe04fca059ccf770861c7d5721ab4c2aebc539889e97c7977528a53b/pip-24.0-py3-none-any.whl"
+    },
+    {
+      "distribution": "importlib_metadata",
+      "version": "6.7.0",
+      "file": "importlib_metadata-6.7.0-py3-none-any.whl",
+      "sha256": "cb52082e659e97afc5dac71e79de97d8681de3aa07ff18578330904a9d18e5b5",
+      "url": "https://files.pythonhosted.org/packages/ff/94/64287b38c7de4c90683630338cf28f129decbba0a44f0c6db35a873c73c4/importlib_metadata-6.7.0-py3-none-any.whl"
+    },
+    {
+      "distribution": "zipp",
+      "version": "3.15.0",
+      "file": "zipp-3.15.0-py3-none-any.whl",
+      "sha256": "48904fc76a60e542af151aded95726c1a5c34ed43ab4134b597665c86d7ad556",
+      "url": "https://files.pythonhosted.org/packages/5b/fa/c9e82bbe1af6266adf08afb563905eb87cab83fde00a0a08963510621047/zipp-3.15.0-py3-none-any.whl"
+    },
+    {
+      "distribution": "typing_extensions",
+      "version": "4.7.1",
+      "file": "typing_extensions-4.7.1-py3-none-any.whl",
+      "sha256": "440d5dd3af93b060174bf433bccd69b0babc3b15b1a8dca43789fd7f61514b36",
+      "url": "https://files.pythonhosted.org/packages/ec/6b/63cc3df74987c36fe26157ee12e09e8f9db4de771e0f3404263117e75b95/typing_extensions-4.7.1-py3-none-any.whl"
+    },
+    {
+      "distribution": "Flask",
+      "version": "1.1.4",
+      "file": "Flask-1.1.4-py2.py3-none-any.whl",
+      "sha256": "c34f04500f2cbbea882b1acb02002ad6fe6b7ffa64a6164577995657f50aed22",
+      "url": "https://files.pythonhosted.org/packages/e8/6d/994208daa354f68fd89a34a8bafbeaab26fda84e7af1e35bdaed02b667e6/Flask-1.1.4-py2.py3-none-any.whl"
+    },
+    {
+      "distribution": "Werkzeug",
+      "version": "1.0.1",
+      "file": "Werkzeug-1.0.1-py2.py3-none-any.whl",
+      "sha256": "2de2a5db0baeae7b2d2664949077c2ac63fbd16d98da0ff71837f7d1dea3fd43",
+      "url": "https://files.pythonhosted.org/packages/cc/94/5f7079a0e00bd6863ef8f1da638721e9da21e5bacee597595b318f71d62e/Werkzeug-1.0.1-py2.py3-none-any.whl"
+    },
+    {
+      "distribution": "Jinja2",
+      "version": "2.11.3",
+      "file": "Jinja2-2.11.3-py2.py3-none-any.whl",
+      "sha256": "03e47ad063331dd6a3f04a43eddca8a966a26ba0c5b7207a9a9e4e08f1b29419",
+      "url": "https://files.pythonhosted.org/packages/7e/c2/1eece8c95ddbc9b1aeb64f5783a9e07a286de42191b7204d67b7496ddf35/Jinja2-2.11.3-py2.py3-none-any.whl"
+    },
+    {
+      "distribution": "itsdangerous",
+      "version": "1.1.0",
+      "file": "itsdangerous-1.1.0-py2.py3-none-any.whl",
+      "sha256": "b12271b2047cb23eeb98c8b5622e2e5c5e9abd9784a153e9d8ef9cb4dd09d749",
+      "url": "https://files.pythonhosted.org/packages/76/ae/44b03b253d6fade317f32c24d100b3b35c2239807046a4c953c7b89fa49e/itsdangerous-1.1.0-py2.py3-none-any.whl"
+    },
+    {
+      "distribution": "click",
+      "version": "7.1.2",
+      "file": "click-7.1.2-py2.py3-none-any.whl",
+      "sha256": "dacca89f4bfadd5de3d7489b7c8a566eee0d3676333fbb50030263894c38c0dc",
+      "url": "https://files.pythonhosted.org/packages/d2/3d/fa76db83bf75c4f8d338c2fd15c8d33fdd7ad23a9b5e57eb6c5de26b430e/click-7.1.2-py2.py3-none-any.whl"
+    },
+    {
+      "distribution": "MarkupSafe",
+      "version": "2.0.1",
+      "file": "MarkupSafe-2.0.1-cp37-cp37m-manylinux1_x86_64.whl",
+      "sha256": "49e3ceeabbfb9d66c3aef5af3a60cc43b85c33df25ce03d0031a608b0a8b2e3f",
+      "url": "https://files.pythonhosted.org/packages/d7/56/9d9c0dc2b0f5dc342ff9c7df31c523cc122947970b5ea943b2311be0c391/MarkupSafe-2.0.1-cp37-cp37m-manylinux1_x86_64.whl"
+    }
+  ]
+}

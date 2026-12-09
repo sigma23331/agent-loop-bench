@@ -1,0 +1,48 @@
+{
+  "workspace": "/workspace",
+  "python": "/usr/local/bin/python",
+  "pythonpath": "/workspace",
+  "install": true,
+  "trusted_roots": [
+    "tests"
+  ],
+  "test_files": [
+    "tests"
+  ],
+  "timeout_sec": 600,
+  "archive_sha256": "c2eedb2b2bd9ba5fcce46af30b6a02172f5dc69d61f90fe3043ac5d80784a14c",
+  "trusted_file_sha256": {
+    "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/benchmark.py": "3ded3875903fbb8af40d46e49c5ab820823b7d6446ec19dd5d04006d93f40309",
+    "tests/benchmark.sh": "0ddb9919ef5b9266a33b53ebb9a3e9987fee9294e98174bd9f4bc1f5c86af754",
+    "tests/benchmark_plot.py": "4f1a12394963e436d292b6d5edab68551f253d410f41c4ef4acd111f2e1330b7",
+    "tests/benchmark_scale.py": "0c7b65904a519a9533ea64663013db3108c4eddf4d544bfb9800be6e726983b6",
+    "tests/benchmark_sorteddict.py": "4ab0f8e8d4ead03513fc22e48b7cd19d4997c208cbcaa93c17495f228fedec7e",
+    "tests/benchmark_sortedlist.py": "e52c5a73a935132797f4513043388173d39116c8bb2229a493d912a14af12502",
+    "tests/benchmark_sortedset.py": "8c34f0812cc0d60f7e51e108270587c41198486960309b9fa2f16214044c0459",
+    "tests/benchmark_splits_fill.py": "14c4048dff97f5891f7a4bf0596e8ddcc34446c48d574d4f02e6ff0c92db4cc6",
+    "tests/issue_147.py": "0fc1a5dd44e5b124cccda7d2c56f01dd98df836484f47e67cd55431099e9abd3",
+    "tests/plot_lengths_histogram_add.py": "d52a22990ec2501456a505157bc1cb55cc57390877285aa8450ef7000e7ddefc",
+    "tests/plot_lengths_histogram_delitem.py": "0d3624d875cc61e7bab9bec4601f441f7f6c81d2e66c2505ff59d7b896f0f43d",
+    "tests/results_load_sorteddict.txt": "e862621951dc4eb66d29378d83e6ce8ef1dbf5b07d1ede141758488a5b2fa4cf",
+    "tests/results_load_sortedlist.txt": "a7d89a206e3c1f35be9d954ce1b1081beb6d8c0f7e4096ab14393a93b3adb60e",
+    "tests/results_load_sortedset.txt": "73a770bce34782cd387cd0b2dd55604c77160d88ec2e87c8027626a8283e70ad",
+    "tests/results_runtime_sorteddict.txt": "c7d0cd4efb3d66a8be8c1cba7f192b947a7e8b838df00ebfeff16c7ed4656bf5",
+    "tests/results_runtime_sortedlist.txt": "e8d3713e6ff103fb4491953b1e3eadbe1e38366946339bad516069d8da1cf99f",
+    "tests/results_runtime_sortedset.txt": "21114b0ab9304ba51303dbb404628b86197c442acfbd5865a4809f5f041a8778",
+    "tests/results_sorteddict.txt": "41f4b396179223e633b4b678763a003728f4b68bdc26dfee7afe1754fa21dac4",
+    "tests/results_sortedlist.txt": "33b614dc9405d3b330d61e52ec1371f43a265a20ad1ef8319239b1aba41d0d5d",
+    "tests/results_sortedset.txt": "8903519583180942a63af7788c484ec4866e1e26339234a54bab4bf81e8f6fea",
+    "tests/sortedcollection.py": "9052800ff7073734dd8baecb96508f837d636d491ebec8d12db379766a7a2d41",
+    "tests/stress.sh": "8cbebc3e327cd19b1f8a3747e01927ac7c978c728e6483d063fc9430ac579d02",
+    "tests/test_coverage_sorteddict.py": "ad93165bdf6706ea3880b635dde6656c408fd3004bc6f462dfff8698fa43eed2",
+    "tests/test_coverage_sortedkeylist_modulo.py": "29e2d32dade3c6f3fa6ce618e5550f81337097f8193b99452a75c7573ac06c06",
+    "tests/test_coverage_sortedkeylist_negate.py": "7baccdf897491e2b71c8bc2aeaea5303bf19dea89b722f3033212288bc223264",
+    "tests/test_coverage_sortedlist.py": "7843c7c2ce162903179377489aca857f52e332b0f8bd2ef4bed3f8ca46319d03",
+    "tests/test_coverage_sortedset.py": "a72ed00e2e7e299054675aec329d59f594518b80758a7be545741a7bcf4e9b3e",
+    "tests/test_stress_sorteddict.py": "4b65d92fcb8d875b633a79c311fecb0581a3cc447baae921c1675f91dc402494",
+    "tests/test_stress_sortedkeylist.py": "1cd09fbfeed68940d09e7d537739695978531e7d422116190d6f5ec83b7949b1",
+    "tests/test_stress_sortedlist.py": "8e7cdf203cc9e4ce364388df990e709413a77aba1dd698401c94fa1f8934170d",
+    "tests/test_stress_sortedset.py": "b66ad674e8203cbc05763fe2698f81bf012cfbcfe0ce797f45900bdb86f870ae"
+  }
+}

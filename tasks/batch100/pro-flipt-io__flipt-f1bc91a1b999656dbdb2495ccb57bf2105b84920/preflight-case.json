@@ -1,0 +1,12 @@
+{
+  "id": "pro-flipt-io__flipt-f1bc91a1b999656dbdb2495ccb57bf2105b84920",
+  "path": "tasks/batch100/pro-flipt-io__flipt-f1bc91a1b999656dbdb2495ccb57bf2105b84920",
+  "workspace": "/app",
+  "python": "/usr/bin/python3",
+  "kind": "official-pro",
+  "reference_available": true,
+  "base_image": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_flipt-io__flipt-f1bc91a1b999656dbdb2495ccb57bf2105b84920",
+  "created_at": "2026-11-27T07:17:01.389524+00:00",
+  "model_calls": 0,
+  "base_image_id": "sha256:775e343e8bbb4a7d9a882ae48f303b68a700017ee8f3a40ffb2492127facceec"
+}

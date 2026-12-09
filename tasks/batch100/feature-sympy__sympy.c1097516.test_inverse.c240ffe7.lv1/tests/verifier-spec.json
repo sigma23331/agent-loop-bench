@@ -1,0 +1,36 @@
+{
+  "workspace": "/testbed",
+  "python": "/opt/pytest-proj/.venv/bin/python",
+  "pythonpath": "/testbed/src:/testbed",
+  "install": false,
+  "trusted_roots": [
+    "conftest.py",
+    "sympy/conftest.py",
+    "sympy/core/tests/test_constructor_postprocessor.py",
+    "sympy/functions/special/tests/test_spherical_harmonics.py",
+    "sympy/matrices/tests/test_normalforms.py",
+    "sympy/plotting/intervalmath/tests/test_interval_functions.py",
+    "sympy/polys/matrices/tests/test_inverse.py",
+    "sympy/polys/tests/test_galoistools.py"
+  ],
+  "test_files": [
+    "sympy/polys/matrices/tests/test_inverse.py",
+    "sympy/matrices/tests/test_normalforms.py",
+    "sympy/plotting/intervalmath/tests/test_interval_functions.py",
+    "sympy/functions/special/tests/test_spherical_harmonics.py",
+    "sympy/polys/tests/test_galoistools.py",
+    "sympy/core/tests/test_constructor_postprocessor.py"
+  ],
+  "timeout_sec": 600,
+  "archive_sha256": "f827d159efb158be0a454df721abade3de7eb5f594978dcedc6d32d743d6ad13",
+  "trusted_file_sha256": {
+    "conftest.py": "a6e897260e6c6ecd3981647ddead53a648a89cf56d2813931c182acd41c5a5db",
+    "sympy/conftest.py": "c2f89baf616259395470b4d800510bf2d4802963e7bff43a0a3e250110423345",
+    "sympy/core/tests/test_constructor_postprocessor.py": "d1deef6d5b8a8b71829b73ca2ed88daaffc0bbbbfa458b75af345d1e20f4f2d3",
+    "sympy/functions/special/tests/test_spherical_harmonics.py": "a5416d16934f067253767aa8bb48e78927218a3ca1d6b7732aff07db8453f455",
+    "sympy/matrices/tests/test_normalforms.py": "95e159dab246ad62aff19cfc68c68742236b084416386d51a90f3ba26be5a889",
+    "sympy/plotting/intervalmath/tests/test_interval_functions.py": "81d228e73e78b486c6f210da19ddc8f2b0433faee87ad31959674cfaebedd5e7",
+    "sympy/polys/matrices/tests/test_inverse.py": "e434f9aaf7d2dcc96b80d81e1e71bc18b8e02e79a1b318fde3247771bb6610ef",
+    "sympy/polys/tests/test_galoistools.py": "d283777925af57df63b99497728e8493d9fab3a0453a6384e14204872667410b"
+  }
+}

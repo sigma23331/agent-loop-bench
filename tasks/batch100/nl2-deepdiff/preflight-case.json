@@ -1,0 +1,15 @@
+{
+  "id": "nl2-deepdiff",
+  "path": "tasks/batch100/nl2-deepdiff",
+  "workspace": "/workspace",
+  "python": "/usr/local/bin/python",
+  "kind": "pytest",
+  "reference_available": false,
+  "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/deepdiff:1.0",
+  "created_at": "2026-11-27T07:52:14.025817+00:00",
+  "model_calls": 0,
+  "target_modules": [
+    "deepdiff"
+  ],
+  "base_image_id": "sha256:e643e3d13892f4bd3494eec93faa93799b259e38bdae44f4d3f39794d3c65173"
+}

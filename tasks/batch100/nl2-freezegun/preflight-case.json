@@ -1,0 +1,15 @@
+{
+  "id": "nl2-freezegun",
+  "path": "tasks/batch100/nl2-freezegun",
+  "workspace": "/workspace",
+  "python": "/usr/local/bin/python",
+  "kind": "pytest",
+  "reference_available": false,
+  "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/freezegun:1.0",
+  "created_at": "2026-11-27T07:10:49.934674+00:00",
+  "model_calls": 0,
+  "target_modules": [
+    "freezegun"
+  ],
+  "base_image_id": "sha256:c3525ea5c356aea4bd8e2ebef5f44db9fe9e1fbe40173ae270057d8c7641e3d5"
+}
