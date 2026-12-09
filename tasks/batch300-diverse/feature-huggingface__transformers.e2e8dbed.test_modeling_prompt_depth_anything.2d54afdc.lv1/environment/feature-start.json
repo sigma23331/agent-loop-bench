@@ -1,0 +1,22 @@
+{
+  "original_source_file_sha256": {
+    "src/transformers/configuration_utils.py": "68da9d2acbc2f535cc8ded823db4abdd347a94572bb5b92b2da15d2c2a1d3e18",
+    "src/transformers/models/dinov2/configuration_dinov2.py": "11e3d7b5775d8efb504845c41a4887670cae47c4dad8bffdc1f1fd35fba8fc4a",
+    "src/transformers/models/dinov2/modeling_dinov2.py": "405e47ad9f7f8e4bcca3869133e65274fe531ff7c25a1eb4c5950c906c7f7609",
+    "src/transformers/models/prompt_depth_anything/configuration_prompt_depth_anything.py": "c12dacca18f4b5c545cf55c97ee9365be196cd783513e050e22b3563d87635a1",
+    "tests/models/prompt_depth_anything/test_modeling_prompt_depth_anything.py": "77cb4f97553d2d11c6f68373f4d640141f0426c96afc247ad4dc3ca2ef30378a"
+  },
+  "mask_deleted_files": [],
+  "withheld_test_files": [
+    "tests/models/prompt_depth_anything/test_modeling_prompt_depth_anything.py"
+  ],
+  "masked_file_sha256": {
+    "src/transformers/configuration_utils.py": "c7dfd39e31ad8b29ea5a5abb4b1ead38cec6d5603504ba4379a04d97bad5ca15",
+    "src/transformers/models/dinov2/configuration_dinov2.py": "7527f9a5bed181be2414a4baec526437261daa6ed2b3cf2cfdcda2d896e20f3f",
+    "src/transformers/models/dinov2/modeling_dinov2.py": "7f5cfb0c12ae935b79c8daf183014947bc3d237f3db1f7466636ff0d10727334",
+    "src/transformers/models/prompt_depth_anything/configuration_prompt_depth_anything.py": "78c33adccfab410223ae01693450c67e4db8eb0a6fbbbde4fc97f317dccd18c4"
+  },
+  "editable_packages": [
+    "src/transformers"
+  ]
+}
