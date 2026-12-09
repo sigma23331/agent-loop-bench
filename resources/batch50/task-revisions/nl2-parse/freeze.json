@@ -1,0 +1,14 @@
+{
+  "task_id": "nl2-parse",
+  "base": {
+    "original": "ghcr.io/multimodal-art-projection/nl2repobench/parse:1.0",
+    "content_id": "sha256:b62739aff75c836823bf0140ae6db4d329beb74cf79cdb170ed5adb85966ee18",
+    "public": true,
+    "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+  },
+  "changes": [],
+  "pre_freeze_dockerfile_sha256": "f1ae64953854c8d79ee51e42612618a7fd7023798f522e74708c5f3edeb7132f",
+  "frozen_dockerfile_sha256": "f1ae64953854c8d79ee51e42612618a7fd7023798f522e74708c5f3edeb7132f",
+  "test_and_instruction_semantics_changed": false,
+  "model_calls": 0
+}

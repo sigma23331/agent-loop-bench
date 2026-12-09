@@ -1,0 +1,53 @@
+{
+  "completed_at": "2026-11-26T13:43:32.816382+00:00",
+  "status": "passed",
+  "task_files_changed": {
+    "feature-packaging": [
+      "instruction.md",
+      "provenance.json"
+    ],
+    "nl2-jsonlines": [
+      "instruction.md",
+      "provenance.json"
+    ],
+    "nl2-retrying": [
+      "instruction.md",
+      "provenance.json"
+    ],
+    "feature-sympy-puiseux": []
+  },
+  "task_code_tests_environments_solutions_unchanged": true,
+  "puiseux_all_files_unchanged": true,
+  "original_model_runs": 2,
+  "original_model_request_attempts": 144,
+  "upstream_errors": 0,
+  "models_called_after_prompt_revision": 0,
+  "native_no_model_controls": 6,
+  "all_controls_match_old_per_test_outcomes": true,
+  "semantic_checks_passed": true,
+  "old_original_experiment_refuses_current_revised_prompts": [
+    "nl2-jsonlines",
+    "feature-packaging"
+  ],
+  "all_known_task_containers_removed": true,
+  "removed_python_cache_files": [],
+  "original_completion_run_size": {
+    "files": 123,
+    "logical_bytes": 2832990,
+    "allocated_bytes": 3227648
+  },
+  "probe_run_size": {
+    "files": 27,
+    "logical_bytes": 28820,
+    "allocated_bytes": 114688
+  },
+  "prompt_v2_control_run_size": {
+    "files": 117,
+    "logical_bytes": 2333197,
+    "allocated_bytes": 2666496
+  },
+  "elapsed_from_first_prompt_save_minutes": 3.6,
+  "shared_dependency_images_preserved": true,
+  "expanded_sources_not_created": true,
+  "fifty_task_expansion_started": false
+}

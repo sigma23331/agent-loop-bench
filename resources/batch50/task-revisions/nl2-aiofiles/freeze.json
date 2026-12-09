@@ -1,0 +1,14 @@
+{
+  "task_id": "nl2-aiofiles",
+  "base": {
+    "original": "ghcr.io/multimodal-art-projection/nl2repobench/aiofiles:1.0",
+    "content_id": "sha256:c2c5990b82801b434d40d0be1fb21ae8b914a2336ff2486ebc7ea622924e4e7a",
+    "public": true,
+    "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+  },
+  "changes": [],
+  "pre_freeze_dockerfile_sha256": "4e971c9a8c3df2998fdd928fc28510b34a7a0e8883905927f910961dee530cfb",
+  "frozen_dockerfile_sha256": "4e971c9a8c3df2998fdd928fc28510b34a7a0e8883905927f910961dee530cfb",
+  "test_and_instruction_semantics_changed": false,
+  "model_calls": 0
+}

@@ -1,0 +1,14 @@
+{
+  "task_id": "nl2-fuzzywuzzy",
+  "base": {
+    "original": "ghcr.io/multimodal-art-projection/nl2repobench/fuzzywuzzy:1.0",
+    "content_id": "sha256:108be49ca52d07b24d49566a517556f906c6de4e3674f30fb992452efdd7c563",
+    "public": true,
+    "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+  },
+  "changes": [],
+  "pre_freeze_dockerfile_sha256": "979bf772a8917e091bafdc640d85b8997ded30ceef24b88a78162e85cd87b3a4",
+  "frozen_dockerfile_sha256": "979bf772a8917e091bafdc640d85b8997ded30ceef24b88a78162e85cd87b3a4",
+  "test_and_instruction_semantics_changed": false,
+  "model_calls": 0
+}

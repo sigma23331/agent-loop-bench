@@ -1,0 +1,36 @@
+{
+  "removed_directory": "/private/tmp/agent-loop-prompt-v2",
+  "files": [
+    {
+      "name": "final_check.py",
+      "bytes": 6833,
+      "sha256": "f1efd4aa78b87a826958331d54fbbd2861eda9cf3d3a66da87b54df8123581d2"
+    },
+    {
+      "name": "deepseek_harbor_agent.py",
+      "bytes": 10532,
+      "sha256": "b1e1d2684251dda0c6796d0383140752151a2c05a10028bc254016307afa4e28"
+    },
+    {
+      "name": "before-files.json",
+      "bytes": 5749,
+      "sha256": "9cc3140d3772979262ee8c6b599d4f6252886e065978272f72b0a5345e0a93d0"
+    },
+    {
+      "name": "apply_prompt_clarifications.py",
+      "bytes": 13826,
+      "sha256": "1cdd85d1d898b705ea7ae31582aa8649de8b5341eed686515310ffb3970343e4"
+    },
+    {
+      "name": "finish_prompt_revision.py",
+      "bytes": 9936,
+      "sha256": "d3817cff7aa20adbd840693a72b98e201088af9ff630b4bfc0bd7096cc8c11c9"
+    },
+    {
+      "name": "run_deepseek_completion.py",
+      "bytes": 13065,
+      "sha256": "2c958c5787b94a9cdcd2693986f52187513b94851e02d7bfe8f7eada40306171"
+    }
+  ],
+  "removed": true
+}

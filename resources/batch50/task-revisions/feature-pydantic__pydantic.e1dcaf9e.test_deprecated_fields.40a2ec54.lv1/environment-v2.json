@@ -1,0 +1,16 @@
+{
+  "reason": "Explicit Docker image name; preserve precollection failure; NL2 target module isolation.",
+  "changed_files": {
+    "tests/check.py": {
+      "before": "ba9c658304ef3678c9a4623cbfab805d7ee1c4d6a3b95e991566bcfe3f05b9c0",
+      "after": "21ce800f0079e8b5697a13c8135ada736bbf8d6f119c805d43ce318d33ed0794"
+    },
+    "environment/docker-compose.yaml": {
+      "before": "8ef1668f3402b413213eb3b898d20a1af8ed29a3896b708c404c5ffb67dc0341",
+      "after": "c76b17d8c99bee5630dacbb33e426c600d6df1875f5d0f3e358aad915f31a07e"
+    }
+  },
+  "original_test_bundle_unchanged": true,
+  "task_semantics_changed": false,
+  "model_calls": 0
+}

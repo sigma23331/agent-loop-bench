@@ -1,0 +1,23 @@
+--- original/instruction.md
++++ 20261126-prompt-v2/instruction.md
+@@ -181,7 +181,7 @@
+ ```
+ **Methods**:
+ - `__iter__()`: Iterate over each line.
+-- `read()`: Read all lines and return a list.
++- `read()`: Read and return one decoded JSON value; raise `EOFError` at end of input. Use iteration or `list(reader)` to read multiple values.
+ **Parameter Description**:
+     - `type`: Specify the return value type.
+     - `allow_none`: Whether to allow returning None.
+@@ -426,3 +426,11 @@
+     assert is_json_decode_error(exc.__cause__)
+ 
+ ```
++
++## Compatibility clarifications (prompt-v2)
++
++- **Single-object reading:** each `Reader.read()` call consumes and returns one decoded JSON value, subject to its type/null/empty-line options. It does not return the whole stream as a list. Raise `EOFError` when no more input is available. Use iteration, `Reader.iter()`, or `list(reader)` to consume multiple values.
++- **Reader representation for an iterable:** `repr(reader)` includes a wrapped-object description in the form `wrapping <TYPE at 0xADDRESS>`, where `TYPE` is the wrapped iterable's class name and `ADDRESS` is its actual hexadecimal object identity. In particular, a reader wrapping a list must contain the literal substring `wrapping <list at `. Do not substitute the list's contents for that wrapped-object description. The same representation convention remains available after closing the reader; no fixed address is required.
++- **Encoding errors:** when a byte line is not valid UTF-8, raise `InvalidLineError` whose message contains the exact text `line is not valid utf-8`, along with the line information already required above. Distinguish this case from a UTF-8 line containing invalid JSON; do not report it only as a generic JSON syntax error.
++
++These rules clarify existing reading and error-reporting behavior. The installation, typing, dependency, and documentation requirements elsewhere in this task remain in effect; this clarification does not claim that the current functional tests fully verify those engineering requirements.

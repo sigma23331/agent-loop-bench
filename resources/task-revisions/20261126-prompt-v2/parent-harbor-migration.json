@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "strategy": "Native Harbor task lifecycle; review first; run model only when separately in scope",
+  "tasks": [
+    {
+      "id": "nl2-jsonlines",
+      "benchmark": "NL2RepoBench",
+      "native_status": "validated_oracle_nop",
+      "native_path": "tasks/harbor/nl2-jsonlines",
+      "quality_status": "精确契约待澄清",
+      "model_pipeline_validated": false,
+      "budget_B50_validated_in_native_pipeline": false,
+      "quality_state": "contract_clarification"
+    },
+    {
+      "id": "nl2-retrying",
+      "benchmark": "NL2RepoBench",
+      "native_status": "validated_oracle_nop",
+      "native_path": "tasks/harbor/nl2-retrying",
+      "quality_status": "回调时机待澄清",
+      "model_pipeline_validated": false,
+      "budget_B50_validated_in_native_pipeline": false,
+      "quality_state": "contract_clarification"
+    },
+    {
+      "id": "feature-packaging",
+      "benchmark": "FeatureBench V1.1",
+      "native_status": "validated_oracle_nop",
+      "native_path": "tasks/harbor/feature-packaging",
+      "quality_status": "格式契约与依赖闭包待澄清",
+      "model_pipeline_validated": false,
+      "budget_B50_validated_in_native_pipeline": false,
+      "quality_state": "contract_clarification"
+    },
+    {
+      "id": "evo-requests",
+      "benchmark": "SWE-EVO",
+      "native_status": "validated_oracle_nop",
+      "native_path": "tasks/harbor/evo-requests",
+      "quality_status": "本轮范围复核通过／通过对照",
+      "model_pipeline_validated": false,
+      "budget_B50_validated_in_native_pipeline": false,
+      "quality_state": "scope_review_pass"
+    },
+    {
+      "id": "feature-sympy-nullspace",
+      "benchmark": "FeatureBench V1.1",
+      "native_status": "validated_oracle_nop",
+      "native_path": "tasks/harbor/feature-sympy-nullspace",
+      "quality_status": "依赖及验收边界待定",
+      "model_pipeline_validated": false,
+      "budget_B50_validated_in_native_pipeline": false,
+      "quality_state": "scope_boundary_review"
+    },
+    {
+      "id": "feature-sympy-inverse",
+      "benchmark": "FeatureBench V1.1",
+      "native_status": "validated_oracle_nop",
+      "native_path": "tasks/harbor/feature-sympy-inverse",
+      "quality_status": "明确接口与额外上下文待定",
+      "model_pipeline_validated": false,
+      "budget_B50_validated_in_native_pipeline": false,
+      "quality_state": "scope_boundary_review"
+    },
+    {
+      "id": "feature-sympy-puiseux",
+      "benchmark": "FeatureBench V1.1",
+      "native_status": "validated_oracle_nop",
+      "native_path": "tasks/harbor/feature-sympy-puiseux",
+      "quality_status": "本轮未发现明显范围冲突",
+      "model_pipeline_validated": false,
+      "budget_B50_validated_in_native_pipeline": false,
+      "quality_state": "scope_review_pass"
+    },
+    {
+      "id": "feature-sympy-smtlib",
+      "benchmark": "FeatureBench V1.1",
+      "native_status": "validated_oracle_nop",
+      "native_path": "tasks/harbor/feature-sympy-smtlib",
+      "quality_status": "确认范围冲突／隔离",
+      "model_pipeline_validated": false,
+      "budget_B50_validated_in_native_pipeline": false,
+      "quality_state": "confirmed_scope_conflict"
+    },
+    {
+      "id": "feature-fastapi",
+      "benchmark": "FeatureBench V1.1",
+      "native_status": "validated_oracle_nop",
+      "native_path": "tasks/harbor/feature-fastapi",
+      "quality_status": "确认范围冲突／隔离",
+      "model_pipeline_validated": false,
+      "budget_B50_validated_in_native_pipeline": false,
+      "quality_state": "confirmed_scope_conflict"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "task_id": "nl2-python-pathspec",
+  "base": {
+    "original": "ghcr.io/multimodal-art-projection/nl2repobench/python-pathspec:1.0",
+    "content_id": "sha256:8e05b4044ed04d3c6a39dd4a468be773baaed5fb06ce8fe6dd861d30198dcb43",
+    "public": true,
+    "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+  },
+  "changes": [],
+  "pre_freeze_dockerfile_sha256": "72b4c55213b40e30dc7ecd9476b1c0a79ad98dfb4ee94836be1148d8dd4684b1",
+  "frozen_dockerfile_sha256": "72b4c55213b40e30dc7ecd9476b1c0a79ad98dfb4ee94836be1148d8dd4684b1",
+  "test_and_instruction_semantics_changed": false,
+  "model_calls": 0
+}

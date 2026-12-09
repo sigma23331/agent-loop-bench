@@ -1,0 +1,14 @@
+{
+  "task_id": "nl2-cerberus",
+  "base": {
+    "original": "ghcr.io/multimodal-art-projection/nl2repobench/cerberus:1.0",
+    "content_id": "sha256:b097a72dfc814cc9cd26a418a4a413e2ea6bafafbef6e567413976ed70fba946",
+    "public": true,
+    "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+  },
+  "changes": [],
+  "pre_freeze_dockerfile_sha256": "51f7205112f83209f6f28d5bf180a85ec4328c242bf55229f386fcc9c0ba2346",
+  "frozen_dockerfile_sha256": "51f7205112f83209f6f28d5bf180a85ec4328c242bf55229f386fcc9c0ba2346",
+  "test_and_instruction_semantics_changed": false,
+  "model_calls": 0
+}

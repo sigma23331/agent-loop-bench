@@ -1,0 +1,19 @@
+{
+  "task_id": "longcli-cs61_fa24_hw08",
+  "base": {
+    "original": "reference-bench-audit-python:20261126",
+    "locked": "agent-loop-batch50-lock:bc61aae258cfd936",
+    "content_id": "sha256:bc61aae258cfd93695d8f7317ec87f70ef86bef30153b5862feb5de33793c594",
+    "created": "2026-11-26T03:44:38.764399429Z",
+    "platform": "linux/arm64",
+    "public": false
+  },
+  "changes": [
+    "Local shared base name locked to the exact tested image content; no dependency changes.",
+    "Original public documentation/assets restored after nop preflight; actual image asset hashes independently verified; business code and tests unchanged."
+  ],
+  "pre_freeze_dockerfile_sha256": "30c7f8fcb78386e123601a43d8ac328932d5eb81ab197d5fd32247a4d2f87c29",
+  "frozen_dockerfile_sha256": "fe1c5a3a343b436baacc1ceab898731a5cd799a8cd72c2a6a3eee3ef7a3cbe3c",
+  "test_and_instruction_semantics_changed": false,
+  "model_calls": 0
+}

@@ -1,0 +1,28 @@
+{
+  "reason": "Explicit Docker image name; preserve precollection failure; NL2 target module isolation.",
+  "changed_files": {
+    "environment/target-modules.json": {
+      "before": null,
+      "after": "19f0942fd7a74e05d81b2b5e83465f9c4ff99a7ab8dc5c9e5b78b55ba82451c8"
+    },
+    "environment/sanitize.py": {
+      "before": null,
+      "after": "c35a82bb645910ef0e7d1aa0b5aa112b8ad6171ba2e2ddb1a8bbb9d387dd89fd"
+    },
+    "environment/docker-compose.yaml": {
+      "before": "e6cef04235fb68c58f09abf151eda5b24c208e3db7c7cf2ffbcab716c26134ef",
+      "after": "f0abfdb32a809c6b4ba75abaa012ba326e6b74d5c240a00ababe1343b14e4ebb"
+    },
+    "environment/Dockerfile": {
+      "before": "f9cbfe442dc7e2788493a739438b4f071a872de405a378cf55b32681f33f2129",
+      "after": "e37ce5fa9f66707fdd1d95138e2dc39777cd6c5d4b45c8ac50a45acb7266624d"
+    },
+    "tests/check.py": {
+      "before": "ba9c658304ef3678c9a4623cbfab805d7ee1c4d6a3b95e991566bcfe3f05b9c0",
+      "after": "21ce800f0079e8b5697a13c8135ada736bbf8d6f119c805d43ce318d33ed0794"
+    }
+  },
+  "original_test_bundle_unchanged": true,
+  "task_semantics_changed": false,
+  "model_calls": 0
+}

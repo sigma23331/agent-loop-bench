@@ -1,0 +1,14 @@
+{
+  "task_id": "nl2-frontmatter",
+  "base": {
+    "original": "ghcr.io/multimodal-art-projection/nl2repobench/frontmatter:1.0",
+    "content_id": "sha256:5e9697f2e453edaf6ba058444547515d11c17e2d7079e4e1d9c42851b8fed0b5",
+    "public": true,
+    "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+  },
+  "changes": [],
+  "pre_freeze_dockerfile_sha256": "7756171754d26cb770614f4b04b717f5027c34c933e8c383817bdc4a8693f7e5",
+  "frozen_dockerfile_sha256": "7756171754d26cb770614f4b04b717f5027c34c933e8c383817bdc4a8693f7e5",
+  "test_and_instruction_semantics_changed": false,
+  "model_calls": 0
+}

@@ -1,0 +1,14 @@
+{
+  "task_id": "nl2-math-verify",
+  "base": {
+    "original": "ghcr.io/multimodal-art-projection/nl2repobench/math-verify:1.0",
+    "content_id": "sha256:09eeca141f24aa13c6b33dae1c255f086b4916f41cbd8cb99ca0541d7c63ce02",
+    "public": true,
+    "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+  },
+  "changes": [],
+  "pre_freeze_dockerfile_sha256": "22b874a5a46a53ce7d39580b49b1b7baa1f2d573a559ba0f629f55b676b178a0",
+  "frozen_dockerfile_sha256": "22b874a5a46a53ce7d39580b49b1b7baa1f2d573a559ba0f629f55b676b178a0",
+  "test_and_instruction_semantics_changed": false,
+  "model_calls": 0
+}

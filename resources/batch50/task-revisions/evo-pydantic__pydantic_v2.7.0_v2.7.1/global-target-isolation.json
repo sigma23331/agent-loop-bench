@@ -1,0 +1,6 @@
+{
+  "before_sanitizer_sha256": "5fe3e00fec07c96e25de091c6f04d9ecc209809666a30b5d00f8e8ed9057e8bd",
+  "after_sanitizer_sha256": "2d2e0506b0a7a58dab6054db73b8419be3706060b1135fe4f91349761ad27a05",
+  "module": "pydantic",
+  "purpose": "Keep fixed/masked local starting code; remove preinstalled global target implementation; original task and tests unchanged."
+}

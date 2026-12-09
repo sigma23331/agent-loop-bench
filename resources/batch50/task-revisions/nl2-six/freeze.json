@@ -1,0 +1,14 @@
+{
+  "task_id": "nl2-six",
+  "base": {
+    "original": "ghcr.io/multimodal-art-projection/nl2repobench/six:1.0",
+    "content_id": "sha256:403962b64fa09689196c6d29a82bf7a9525a95dbb4459f12cca4a920a056dc91",
+    "public": true,
+    "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+  },
+  "changes": [],
+  "pre_freeze_dockerfile_sha256": "bd26b910efdd265d3bc94c3a1c14c6e07b9e17df1657a7b21ddd8ac6519aa346",
+  "frozen_dockerfile_sha256": "bd26b910efdd265d3bc94c3a1c14c6e07b9e17df1657a7b21ddd8ac6519aa346",
+  "test_and_instruction_semantics_changed": false,
+  "model_calls": 0
+}

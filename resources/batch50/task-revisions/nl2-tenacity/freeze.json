@@ -1,0 +1,14 @@
+{
+  "task_id": "nl2-tenacity",
+  "base": {
+    "original": "ghcr.io/multimodal-art-projection/nl2repobench/tenacity:1.0",
+    "content_id": "sha256:d8de6dbe1756b785974c57baf2a033767a6fd0324ff2fd70c861940e6372cd2e",
+    "public": true,
+    "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+  },
+  "changes": [],
+  "pre_freeze_dockerfile_sha256": "e09af400e3e726dfec0b28cf34261228770bc4ee61d0ccf9425d6352ff5d71e4",
+  "frozen_dockerfile_sha256": "e09af400e3e726dfec0b28cf34261228770bc4ee61d0ccf9425d6352ff5d71e4",
+  "test_and_instruction_semantics_changed": false,
+  "model_calls": 0
+}

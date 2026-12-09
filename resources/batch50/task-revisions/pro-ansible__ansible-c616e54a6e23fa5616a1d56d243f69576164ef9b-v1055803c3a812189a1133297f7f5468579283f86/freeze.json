@@ -1,0 +1,14 @@
+{
+  "task_id": "pro-ansible__ansible-c616e54a6e23fa5616a1d56d243f69576164ef9b-v1055803c3a812189a1133297f7f5468579283f86",
+  "base": {
+    "original": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_ansible__ansible-c616e54a6e23fa5616a1d56d243f69576164ef9b-v1055803c3a812189a1133297f7f5468579283f86",
+    "content_id": "sha256:5dcfd958ed7d0de1c6c8b5d8e226d11288c2228bf2e3bf1db807ad5db6a02a7f",
+    "public": true,
+    "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+  },
+  "changes": [],
+  "pre_freeze_dockerfile_sha256": "6f06a7e425aa7945f09392b12d061ae704956215c8fa86d6baea3d94dcccbc34",
+  "frozen_dockerfile_sha256": "6f06a7e425aa7945f09392b12d061ae704956215c8fa86d6baea3d94dcccbc34",
+  "test_and_instruction_semantics_changed": false,
+  "model_calls": 0
+}

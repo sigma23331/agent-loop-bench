@@ -1,0 +1,19 @@
+{
+  "task_id": "feature-sphinx-doc__sphinx.e347e59c.test_ext_napoleon_docstring.50dabe1f.lv1",
+  "base": {
+    "original": "agent-loop-batch50-sphinx-deps:20261126",
+    "locked": "agent-loop-batch50-lock:d84006757ffe46eb",
+    "content_id": "sha256:d84006757ffe46eb70af78d53ef0556de27711b457c2d11eec4dd9f873e2b82f",
+    "created": "2026-11-26T14:54:44.532527917Z",
+    "platform": "linux/arm64",
+    "public": false
+  },
+  "changes": [
+    "Local shared base name locked to the exact tested image content; no dependency changes.",
+    "Absolute shared-source build context replaced by equivalent project-relative path."
+  ],
+  "pre_freeze_dockerfile_sha256": "bd0f61a1731a13d5467746d70ab469e229427e5cd5ab01b82bf8d0f7fbcf8a49",
+  "frozen_dockerfile_sha256": "21af7c4023edc4d08c32aa27551bb65c75a5395672b4ebea93274eaa0752b63c",
+  "test_and_instruction_semantics_changed": false,
+  "model_calls": 0
+}

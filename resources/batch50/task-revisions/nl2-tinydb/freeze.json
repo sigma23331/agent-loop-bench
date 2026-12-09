@@ -1,0 +1,14 @@
+{
+  "task_id": "nl2-tinydb",
+  "base": {
+    "original": "ghcr.io/multimodal-art-projection/nl2repobench/tinydb:1.0",
+    "content_id": "sha256:3db19fe6b19b93ed836def4c78e351fc95454018a3978057ffdf99e3bb2ff1cc",
+    "public": true,
+    "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+  },
+  "changes": [],
+  "pre_freeze_dockerfile_sha256": "d073aec857143a90ce88f972db8c72a1b4eba4000b635c09ecd2e037f725b561",
+  "frozen_dockerfile_sha256": "d073aec857143a90ce88f972db8c72a1b4eba4000b635c09ecd2e037f725b561",
+  "test_and_instruction_semantics_changed": false,
+  "model_calls": 0
+}

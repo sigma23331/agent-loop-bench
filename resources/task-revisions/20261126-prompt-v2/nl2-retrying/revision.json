@@ -1,0 +1,35 @@
+{
+  "task_id": "nl2-retrying",
+  "version": "20261126-prompt-v2",
+  "kind": "prompt_clarification_only",
+  "created_at": "2026-11-26T13:39:58.156202+00:00",
+  "original_prompt_sha256": "cd41306283b97f81d9cb8ec14985b47acf973dea92f492b53a4e1aaa796a4168",
+  "revised_prompt_sha256": "540656fc43cba4aa1ecdab2a452842430e3cb54c97a852f7ac475c59c6b95f79",
+  "original_prompt_source": "/Users/sigma2331/Desktop/代码/reference_bench/audit/tasks/nl2-retrying/start.md",
+  "starter_unchanged": true,
+  "tests_unchanged": true,
+  "solution_unchanged": true,
+  "environment_unchanged": true,
+  "all_other_task_files_sha256": {
+    "README.md": "a30fea6856ca0f899ceaca1544551484c791e1361d5a243100b0e554a6ad36f8",
+    "environment/Dockerfile": "ea462d02e9b2282157e8f8b0095d839cb96ae49e86c2b2c45cdcfa031d291a7c",
+    "environment/build-spec.json": "5e9f2f9bb80213e4b60dd1a6b23de622c5e8d88c3bc13695076cad7fbbe49b8d",
+    "environment/docker-compose.yaml": "2edc177172446bc85e4c3d15bd5d712339893f0aba8d3b8df65d3f48c9ebcd5b",
+    "environment/sanitize.py": "42193248c2af4f5781b8c2b2173239b1b0c14e788362527125efd86dfc5ef998",
+    "solution/reference.tar.gz": "ddce5c914ed762cf3a2767931b01823a7f63c1a69905bce914750717cb1a732d",
+    "solution/solve.sh": "69f109b6cd38f349a14870b1ff038339e28c2c85a916aac8bdab5a76fb2f4a7e",
+    "task.toml": "dd795530781bb6638a291efcd0fa9dc862ab4f16827cf8e483f8d878c75f0bca",
+    "tests/check.py": "ba9c658304ef3678c9a4623cbfab805d7ee1c4d6a3b95e991566bcfe3f05b9c0",
+    "tests/original-tests.tar.gz": "5683ced1edff478b52b4c985f3e4ec1d0721fd474346442491dd6a29389f3a84",
+    "tests/test.sh": "94355bd6646ad0e95e64985185eb0a0dd6c5d132077571e438931cff24b7e306",
+    "tests/verifier-spec.json": "c82ff73e0549b2d918dc17ebb81975991b05340a0f4d0fd1023f2183246eba15"
+  },
+  "model_calls_after_revision": 0,
+  "difficulty_status": "unmeasured_for_revised_prompt",
+  "prior_model_results_transferable": false,
+  "completed_original_diagnostic_before_revision": "runs/20261126-deepseek-completion-original/experiment.json",
+  "original_diagnostic_finished_at": "2026-11-26T13:38:46.059493+00:00",
+  "remaining_limitations": [
+    "Historical generated reference; broad engineering coverage not fully independently verified"
+  ]
+}

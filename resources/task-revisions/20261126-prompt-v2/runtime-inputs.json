@@ -1,0 +1,6 @@
+{
+  "current_adapter_sha256": "b1e1d2684251dda0c6796d0383140752151a2c05a10028bc254016307afa4e28",
+  "current_guarded_runner_sha256": "7e911485607604aa87931c1d7a6126e5cff044c4d41b092420176de48d9401ae",
+  "tested_original_runtime_archive_sha256": "08158b0b194c678df8cb65dffd31bd400cb177bb6e437085d77d0f892934c353",
+  "no_model_calls_after_prompt_changes": true
+}

@@ -1,0 +1,7 @@
+{
+  "original_model_experiment_finished_at": "2026-11-26T13:38:46.059493+00:00",
+  "first_prompt_revision_at": "2026-11-26T13:39:58.147885+00:00",
+  "all_model_trials_finished_before_prompt_edits": true,
+  "all_model_trials_finished_before_user_was_shown_results_and_edits_started": true,
+  "model_calls_on_revised_prompts": 0
+}

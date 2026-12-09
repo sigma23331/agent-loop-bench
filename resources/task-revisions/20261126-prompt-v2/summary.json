@@ -1,0 +1,112 @@
+{
+  "version": "20261126-prompt-v2",
+  "tasks": [
+    {
+      "task_id": "feature-packaging",
+      "version": "20261126-prompt-v2",
+      "kind": "prompt_clarification_only",
+      "created_at": "2026-11-26T13:39:58.147885+00:00",
+      "original_prompt_sha256": "edcbc8a3c7e2c4783f1a866612ddb4185d6c844eb3e28c9f4a909844dbc409c0",
+      "revised_prompt_sha256": "cc00ad8dba8605466b0f8c4b7d8b2e92a9348803a8bc50a2b0655eabf5301fa6",
+      "original_prompt_source": "/Users/sigma2331/Desktop/代码/reference_bench/audit/tasks/feature-packaging/prompt.md",
+      "starter_unchanged": true,
+      "tests_unchanged": true,
+      "solution_unchanged": true,
+      "environment_unchanged": true,
+      "all_other_task_files_sha256": {
+        "README.md": "f5e717f14f590c4bbf66c5e2203128ad4e090cbbe5be8f27cf5962b2fab31956",
+        "environment/Dockerfile": "8962a155cc5c456fc9b8e368e0a61d9d52e1b2361829a221a1f1c01a90084549",
+        "environment/build-spec.json": "383c9887413e540a8543b88e0e325001805e165c271f35ddad3267e18138d14d",
+        "environment/docker-compose.yaml": "0fac697ba0a01ebf7e57b10e846de2a3a472575157d9862d2e895905b93ed1f3",
+        "environment/sanitize.py": "b2a02ba10f557ce7d822c77f3d6f9994b1c19df2be9c163b10764dea7104955b",
+        "solution/mask.patch": "26b63856550849f57f4b3d127c11b5a88295936e1aec879ea16e5b89f2e3497b",
+        "solution/reference.tar.gz": "47898a33d6850c994318f7a11943aa812766d53eba7047012e12c15e8fa31091",
+        "solution/solve.sh": "32553be1959f39351915e66db1390cb0977bdec6ad3757d340b3121c7d807e9c",
+        "task.toml": "441381f44533c94842538133c77c8507852fbdc750676627d1cb497fbb1075a2",
+        "tests/check.py": "ba9c658304ef3678c9a4623cbfab805d7ee1c4d6a3b95e991566bcfe3f05b9c0",
+        "tests/original-tests.tar.gz": "cf164e7103f06d2e5296bd05c0597634d769dc00063c02809c46df76df74f9e3",
+        "tests/test.sh": "6bbc5da67c51436e298e696545aaa2cc8f51cc1a29ee142e2f9c36e9c89f0224",
+        "tests/verifier-spec.json": "4f54e1b8d4eed6286ee0d674ee1c251b62f19170b107499e63f1a5a7aa723f6f"
+      },
+      "model_calls_after_revision": 0,
+      "difficulty_status": "unmeasured_for_revised_prompt",
+      "prior_model_results_transferable": false,
+      "completed_original_diagnostic_before_revision": "runs/20261126-deepseek-completion-original/experiment.json",
+      "original_diagnostic_finished_at": "2026-11-26T13:38:46.059493+00:00",
+      "remaining_limitations": []
+    },
+    {
+      "task_id": "nl2-jsonlines",
+      "version": "20261126-prompt-v2",
+      "kind": "prompt_clarification_only",
+      "created_at": "2026-11-26T13:39:58.152201+00:00",
+      "original_prompt_sha256": "f50c66a0fcfbc47dea028d488f2c139734bde45e562addb60c63857563bb390c",
+      "revised_prompt_sha256": "d62fdc684f7ea11b9eac001a4456694d936cd4ba1a70248b3a5d8269554decaa",
+      "original_prompt_source": "/Users/sigma2331/Desktop/代码/reference_bench/audit/tasks/nl2-jsonlines/start.md",
+      "starter_unchanged": true,
+      "tests_unchanged": true,
+      "solution_unchanged": true,
+      "environment_unchanged": true,
+      "all_other_task_files_sha256": {
+        "README.md": "5333058980e42064176c33a6fa6b6d0ec8c13c64fde74dc3c5140b1313e21a01",
+        "environment/Dockerfile": "4003cf41ec3a1f8c7659843ec2d7dfb817a29cf6d30972b412e89ab493973e49",
+        "environment/build-spec.json": "c1020441f1fbd59f53d14261a1ed63e58d1eb4459f67429eb6b5664594c517e5",
+        "environment/docker-compose.yaml": "2edc177172446bc85e4c3d15bd5d712339893f0aba8d3b8df65d3f48c9ebcd5b",
+        "environment/sanitize.py": "42193248c2af4f5781b8c2b2173239b1b0c14e788362527125efd86dfc5ef998",
+        "solution/reference.tar.gz": "2dff2ff33bbe6924d1e0800a2dcdecaa27870c5cc68ed780d2b88befca8e5e8d",
+        "solution/solve.sh": "69f109b6cd38f349a14870b1ff038339e28c2c85a916aac8bdab5a76fb2f4a7e",
+        "task.toml": "eeb8685a737dc256035b1230130f847438d35b7b6449a88e67080eb114ca260c",
+        "tests/check.py": "ba9c658304ef3678c9a4623cbfab805d7ee1c4d6a3b95e991566bcfe3f05b9c0",
+        "tests/original-tests.tar.gz": "d6e35c48475a957f36051a33b516c08839cc6f2d0da47946df74cab3ceea5b46",
+        "tests/test.sh": "94355bd6646ad0e95e64985185eb0a0dd6c5d132077571e438931cff24b7e306",
+        "tests/verifier-spec.json": "12e8bdb4dcb60c074f7b1a18f0457b47ef08b0f7532af31054d32519848b5707"
+      },
+      "model_calls_after_revision": 0,
+      "difficulty_status": "unmeasured_for_revised_prompt",
+      "prior_model_results_transferable": false,
+      "completed_original_diagnostic_before_revision": "runs/20261126-deepseek-completion-original/experiment.json",
+      "original_diagnostic_finished_at": "2026-11-26T13:38:46.059493+00:00",
+      "remaining_limitations": [
+        "Historical generated reference; broad engineering coverage not fully independently verified"
+      ]
+    },
+    {
+      "task_id": "nl2-retrying",
+      "version": "20261126-prompt-v2",
+      "kind": "prompt_clarification_only",
+      "created_at": "2026-11-26T13:39:58.156202+00:00",
+      "original_prompt_sha256": "cd41306283b97f81d9cb8ec14985b47acf973dea92f492b53a4e1aaa796a4168",
+      "revised_prompt_sha256": "540656fc43cba4aa1ecdab2a452842430e3cb54c97a852f7ac475c59c6b95f79",
+      "original_prompt_source": "/Users/sigma2331/Desktop/代码/reference_bench/audit/tasks/nl2-retrying/start.md",
+      "starter_unchanged": true,
+      "tests_unchanged": true,
+      "solution_unchanged": true,
+      "environment_unchanged": true,
+      "all_other_task_files_sha256": {
+        "README.md": "a30fea6856ca0f899ceaca1544551484c791e1361d5a243100b0e554a6ad36f8",
+        "environment/Dockerfile": "ea462d02e9b2282157e8f8b0095d839cb96ae49e86c2b2c45cdcfa031d291a7c",
+        "environment/build-spec.json": "5e9f2f9bb80213e4b60dd1a6b23de622c5e8d88c3bc13695076cad7fbbe49b8d",
+        "environment/docker-compose.yaml": "2edc177172446bc85e4c3d15bd5d712339893f0aba8d3b8df65d3f48c9ebcd5b",
+        "environment/sanitize.py": "42193248c2af4f5781b8c2b2173239b1b0c14e788362527125efd86dfc5ef998",
+        "solution/reference.tar.gz": "ddce5c914ed762cf3a2767931b01823a7f63c1a69905bce914750717cb1a732d",
+        "solution/solve.sh": "69f109b6cd38f349a14870b1ff038339e28c2c85a916aac8bdab5a76fb2f4a7e",
+        "task.toml": "dd795530781bb6638a291efcd0fa9dc862ab4f16827cf8e483f8d878c75f0bca",
+        "tests/check.py": "ba9c658304ef3678c9a4623cbfab805d7ee1c4d6a3b95e991566bcfe3f05b9c0",
+        "tests/original-tests.tar.gz": "5683ced1edff478b52b4c985f3e4ec1d0721fd474346442491dd6a29389f3a84",
+        "tests/test.sh": "94355bd6646ad0e95e64985185eb0a0dd6c5d132077571e438931cff24b7e306",
+        "tests/verifier-spec.json": "c82ff73e0549b2d918dc17ebb81975991b05340a0f4d0fd1023f2183246eba15"
+      },
+      "model_calls_after_revision": 0,
+      "difficulty_status": "unmeasured_for_revised_prompt",
+      "prior_model_results_transferable": false,
+      "completed_original_diagnostic_before_revision": "runs/20261126-deepseek-completion-original/experiment.json",
+      "original_diagnostic_finished_at": "2026-11-26T13:38:46.059493+00:00",
+      "remaining_limitations": [
+        "Historical generated reference; broad engineering coverage not fully independently verified"
+      ]
+    }
+  ],
+  "puiseux_unchanged": true,
+  "no_changes_to_task_code_tests_or_environments": true,
+  "models_called_after_revision": 0
+}

@@ -1,0 +1,14 @@
+{
+  "task_id": "nl2-unidecode",
+  "base": {
+    "original": "ghcr.io/multimodal-art-projection/nl2repobench/unidecode:1.0",
+    "content_id": "sha256:941e1824c14fd13d4d67c457badbd2eaf2ed39459ee75582e9f9bf31f340a795",
+    "public": true,
+    "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+  },
+  "changes": [],
+  "pre_freeze_dockerfile_sha256": "87304c86a0477b29df640417a06ae78356b9cf1a188aa05fe199c9fc337ae2e5",
+  "frozen_dockerfile_sha256": "87304c86a0477b29df640417a06ae78356b9cf1a188aa05fe199c9fc337ae2e5",
+  "test_and_instruction_semantics_changed": false,
+  "model_calls": 0
+}

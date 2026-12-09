@@ -1,0 +1,14 @@
+{
+  "task_id": "pro-flipt-io__flipt-967855b429f749c28c112b8cb1b15bc79157f973",
+  "base": {
+    "original": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_flipt-io__flipt-967855b429f749c28c112b8cb1b15bc79157f973",
+    "content_id": "sha256:dde528448f2884cae405605388c10afe5ea9cc14fef2cac3a4ac285a2e891024",
+    "public": true,
+    "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+  },
+  "changes": [],
+  "pre_freeze_dockerfile_sha256": "773b398c82c6afdad3bd0b739b0bd1f7c4759a2db929af193e6de8bd870621c5",
+  "frozen_dockerfile_sha256": "773b398c82c6afdad3bd0b739b0bd1f7c4759a2db929af193e6de8bd870621c5",
+  "test_and_instruction_semantics_changed": false,
+  "model_calls": 0
+}

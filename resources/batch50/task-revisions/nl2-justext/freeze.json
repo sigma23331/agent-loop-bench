@@ -1,0 +1,14 @@
+{
+  "task_id": "nl2-justext",
+  "base": {
+    "original": "ghcr.io/multimodal-art-projection/nl2repobench/justext:1.0",
+    "content_id": "sha256:8f5f01415624b39a05c64ea288f714f8be74ea4d58c2e0149dc02b148da67082",
+    "public": true,
+    "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+  },
+  "changes": [],
+  "pre_freeze_dockerfile_sha256": "406c9f2a0e8b8acd56b92a993532a670694e152778af75665549d501b5b0168e",
+  "frozen_dockerfile_sha256": "406c9f2a0e8b8acd56b92a993532a670694e152778af75665549d501b5b0168e",
+  "test_and_instruction_semantics_changed": false,
+  "model_calls": 0
+}

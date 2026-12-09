@@ -1,0 +1,14 @@
+{
+  "task_id": "nl2-voluptuous",
+  "base": {
+    "original": "ghcr.io/multimodal-art-projection/nl2repobench/voluptuous:1.0",
+    "content_id": "sha256:9d1deaa58ac3e73dc8de4b8d3fdc5c574830637753d71e93ce5b5cdbad0c05fd",
+    "public": true,
+    "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+  },
+  "changes": [],
+  "pre_freeze_dockerfile_sha256": "6e9dcbad09940201781cc0af41f12bdd2d2b18f0c5910edb42bd3c72992eceac",
+  "frozen_dockerfile_sha256": "6e9dcbad09940201781cc0af41f12bdd2d2b18f0c5910edb42bd3c72992eceac",
+  "test_and_instruction_semantics_changed": false,
+  "model_calls": 0
+}

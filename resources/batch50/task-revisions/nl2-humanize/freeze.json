@@ -1,0 +1,14 @@
+{
+  "task_id": "nl2-humanize",
+  "base": {
+    "original": "ghcr.io/multimodal-art-projection/nl2repobench/humanize:1.0",
+    "content_id": "sha256:18407d80e95c1a277a5e6fb66c1174b7f2b3699ec10125adc7d6e180f2f6a626",
+    "public": true,
+    "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+  },
+  "changes": [],
+  "pre_freeze_dockerfile_sha256": "98890b65498e4ed37c3bc143a8a3896ad0c6f29d1ff05e2debd0cc7b46bbe034",
+  "frozen_dockerfile_sha256": "98890b65498e4ed37c3bc143a8a3896ad0c6f29d1ff05e2debd0cc7b46bbe034",
+  "test_and_instruction_semantics_changed": false,
+  "model_calls": 0
+}

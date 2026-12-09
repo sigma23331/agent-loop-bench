@@ -1,0 +1,14 @@
+{
+  "task_id": "pro-qutebrowser__qutebrowser-1a9e74bfaf9a9db2a510dc14572d33ded6040a57-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+  "base": {
+    "original": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_qutebrowser__qutebrowser-1a9e74bfaf9a9db2a510dc14572d33ded6040a57-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+    "content_id": "sha256:59254c0b571b4a30fd3746913470f0e92be33b7af52a9b085a7c89910fb7f743",
+    "public": true,
+    "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+  },
+  "changes": [],
+  "pre_freeze_dockerfile_sha256": "7bb984eb4e8346ee97894c1da157e70f6f4f438235ca1b1af491918ab995fc44",
+  "frozen_dockerfile_sha256": "7bb984eb4e8346ee97894c1da157e70f6f4f438235ca1b1af491918ab995fc44",
+  "test_and_instruction_semantics_changed": false,
+  "model_calls": 0
+}

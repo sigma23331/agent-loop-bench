@@ -1,0 +1,14 @@
+{
+  "task_id": "nl2-asteval",
+  "base": {
+    "original": "ghcr.io/multimodal-art-projection/nl2repobench/asteval:1.0",
+    "content_id": "sha256:7c9fd70a06c18ab0d5d3f806bbef2edd8484e7f6c01375033caecdb03d29468d",
+    "public": true,
+    "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+  },
+  "changes": [],
+  "pre_freeze_dockerfile_sha256": "db645d4fe1ac2dfa912ff4338d4ee9dd46dc6e788a7d779339f61c5674ff3d5a",
+  "frozen_dockerfile_sha256": "db645d4fe1ac2dfa912ff4338d4ee9dd46dc6e788a7d779339f61c5674ff3d5a",
+  "test_and_instruction_semantics_changed": false,
+  "model_calls": 0
+}

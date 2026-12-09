@@ -1,0 +1,20 @@
+[
+  {
+    "timestamp": "2026-01-01T10:05:00Z",
+    "generation_w": 1000,
+    "consumption_w": 600,
+    "battery_percent": 40
+  },
+  {
+    "timestamp": "2026-01-01T10:35:00Z",
+    "generation_w": 1200,
+    "consumption_w": 800,
+    "battery_percent": 50
+  },
+  {
+    "timestamp": "2026-01-01T11:05:00Z",
+    "generation_w": 2000,
+    "consumption_w": 900,
+    "battery_percent": 60
+  }
+]

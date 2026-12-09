@@ -1,0 +1,11 @@
+{
+  "original_asset_sha256": {
+    "/app/INSTRUCTION.md": "cd017296ab6648dd367b9b0ceff87361cf8dd123ca564ba32863b40a26e2a2d2"
+  },
+  "image_probe_sha256": {
+    "/app/INSTRUCTION.md": "cd017296ab6648dd367b9b0ceff87361cf8dd123ca564ba32863b40a26e2a2d2"
+  },
+  "original_task_code_and_tests_unchanged": true,
+  "adaptation": "Original Dockerfile public instruction/assets restored to original /app paths.",
+  "model_calls": 0
+}

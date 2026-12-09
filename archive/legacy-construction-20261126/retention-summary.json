@@ -1,0 +1,152 @@
+{
+  "date": "2026-11-26",
+  "archive": "/Users/sigma2331/Desktop/代码/agent-loop-bench/archive/legacy-construction-20261126",
+  "active_registry_empty": true,
+  "smoke_tasks_retained": 2,
+  "archived_pilot_tasks": 18,
+  "source_run_files": 8208,
+  "deleted_files": 4638,
+  "deleted_logical_bytes": 140758548,
+  "deleted_allocated_bytes": 150831104,
+  "losslessly_compressed_files": 24,
+  "compression_logical_bytes_reduction": 29293431,
+  "archived_task_files_verified": 5312,
+  "raw_critical_artifacts_verified": 806,
+  "all_retained_run_bytes_verified": true,
+  "original_scores_unchanged": true,
+  "full_trajectories_replayable": false,
+  "trajectory_summaries": 38,
+  "core_before_sha256": {
+    "scripts/run_pilot.py": "9dd2dbf54c398877176fb99c1af80c3287b39b7c4d83265e524a7a1ba587bc27",
+    "scripts/run_smoke.py": "301bf8f5138d89fe67dcd4c9b76f83138ceb5b4a0a4a6c4e0ad52b655117659c",
+    "src/request_recorder.py": "d7208793bfede288dd76b628e033fb2e3f231e5d136d72282dedbb22f8c6f6d5",
+    "src/pilot_boundary.py": "4758a42071d284d5327b4612619c8d75b33c96c1534a7388b16da0b91d90900f"
+  },
+  "core_unchanged": {
+    "scripts/run_pilot.py": false,
+    "scripts/run_smoke.py": true,
+    "src/request_recorder.py": true,
+    "src/pilot_boundary.py": true
+  },
+  "run_pilot_change": "Only configurable registry and safe empty --list behavior; budget/worker/phase code unchanged",
+  "before": {
+    "tasks": {
+      "files": 5327,
+      "logical_bytes": 68319776,
+      "allocated_bytes": 81760256
+    },
+    "runs": {
+      "files": 8208,
+      "logical_bytes": 196704910,
+      "allocated_bytes": 215523328
+    },
+    "docs": {
+      "files": 33,
+      "logical_bytes": 594036,
+      "allocated_bytes": 663552
+    },
+    "scripts": {
+      "files": 27,
+      "logical_bytes": 213801,
+      "allocated_bytes": 270336
+    },
+    "configs": {
+      "files": 3,
+      "logical_bytes": 2774,
+      "allocated_bytes": 12288
+    },
+    "src": {
+      "files": 6,
+      "logical_bytes": 42559,
+      "allocated_bytes": 53248
+    }
+  },
+  "active_after": {
+    "tasks": {
+      "files": 16,
+      "logical_bytes": 12125,
+      "allocated_bytes": 65536
+    },
+    "runs": {
+      "files": 1,
+      "logical_bytes": 490,
+      "allocated_bytes": 4096
+    },
+    "docs": {
+      "files": 2,
+      "logical_bytes": 2842,
+      "allocated_bytes": 8192
+    },
+    "scripts": {
+      "files": 8,
+      "logical_bytes": 79155,
+      "allocated_bytes": 98304
+    },
+    "configs": {
+      "files": 2,
+      "logical_bytes": 503,
+      "allocated_bytes": 8192
+    },
+    "src": {
+      "files": 6,
+      "logical_bytes": 42559,
+      "allocated_bytes": 53248
+    }
+  },
+  "archive_after": {
+    "files": 8936,
+    "logical_bytes": 96226438,
+    "allocated_bytes": 118484992
+  },
+  "new_model_calls": 0,
+  "notes": [
+    "Bytes describe logical files or allocated blocks, not measured filesystem free-space increase or RAM.",
+    "Shared images, external caches, credentials and unrelated projects untouched.",
+    "All archived task files preserved exactly; temporary task copies inside runs removed except unique NL2R candidates."
+  ],
+  "verified_entrypoints": [
+    {
+      "command": [
+        "./scripts/bench-python",
+        "-m",
+        "scripts.run_pilot",
+        "--list"
+      ],
+      "exit_code": 0,
+      "meaning": "Read-only entrypoint check passed"
+    },
+    {
+      "command": [
+        "./scripts/bench-python",
+        "-m",
+        "scripts.run_pilot",
+        "--validate"
+      ],
+      "exit_code": 2,
+      "meaning": "No active task: safely rejected before preflight/model invocation"
+    },
+    {
+      "command": [
+        "./scripts/bench-python",
+        "-m",
+        "scripts.run_smoke",
+        "--list"
+      ],
+      "exit_code": 0,
+      "meaning": "Read-only entrypoint check passed"
+    },
+    {
+      "command": [
+        "./scripts/bench-python",
+        "scripts/screen_abc_seeds.py",
+        "--help"
+      ],
+      "exit_code": 0,
+      "meaning": "Read-only entrypoint check passed"
+    }
+  ],
+  "broken_markdown_links_after_cleanup": 0,
+  "retained_archive_runs_logical_bytes": 26652931,
+  "run_logical_bytes_reduction": 170051979,
+  "verification_complete": true
+}

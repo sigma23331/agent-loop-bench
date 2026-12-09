@@ -1,0 +1,14 @@
+{
+  "task_id": "nl2-sqlparse",
+  "base": {
+    "original": "ghcr.io/multimodal-art-projection/nl2repobench/sqlparse:1.0",
+    "content_id": "sha256:fdc248879569aa72db0c14a15cafb5a57436879a530726d313de83b3c6061138",
+    "public": true,
+    "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+  },
+  "changes": [],
+  "pre_freeze_dockerfile_sha256": "18c13636d4ac63ecf9cdc76b8c52300b0d53b64ffdfcad7a864f097d35787bf5",
+  "frozen_dockerfile_sha256": "18c13636d4ac63ecf9cdc76b8c52300b0d53b64ffdfcad7a864f097d35787bf5",
+  "test_and_instruction_semantics_changed": false,
+  "model_calls": 0
+}

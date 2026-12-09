@@ -1,0 +1,13 @@
+{
+  "original_asset_sha256": {
+    "/app/prime.gif": "1b0022b21e3f882568dd1931dbd910afa4d133c07c5641a42f5c5128cc1f5f8e",
+    "/app/INSTRUCTION.md": "6412eaf4cd6ff98e5f12c946cd1258cc2137e5f7d0c1f56bb11bf7b2ae7437e6"
+  },
+  "image_probe_sha256": {
+    "/app/prime.gif": "1b0022b21e3f882568dd1931dbd910afa4d133c07c5641a42f5c5128cc1f5f8e",
+    "/app/INSTRUCTION.md": "6412eaf4cd6ff98e5f12c946cd1258cc2137e5f7d0c1f56bb11bf7b2ae7437e6"
+  },
+  "original_task_code_and_tests_unchanged": true,
+  "adaptation": "Original Dockerfile public instruction/assets restored to original /app paths.",
+  "model_calls": 0
+}

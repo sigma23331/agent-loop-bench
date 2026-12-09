@@ -1,0 +1,77 @@
+--- original/instruction.md
++++ 20261126-prompt-v2/instruction.md
+@@ -468,7 +468,7 @@
+ from retrying import retry
+ 
+ def before_attempt(attempt_number):
+-    print(f"Starting the {attempt_number}th attempt")
++    print(f"Starting attempt {attempt_number}")
+ 
+ def after_attempt(attempt_number):
+     print(f"Completed the {attempt_number}th attempt")
+@@ -670,7 +670,7 @@
+ ```
+ 
+ ### Node 6: Callback Function System
+-**Function description**: Support the execution of callback functions before and after retries, providing a complete lifecycle hook mechanism.
++**Function description**: Run callbacks before every attempt and after rejected attempts; accepted results do not trigger the after callback.
+ 
+ **Core algorithms**:
+ - Registration and storage of callback functions
+@@ -684,10 +684,12 @@
+ from retrying import retry
+ 
+ def before_attempt(attempt_number):
+-    print(f"Starting the {attempt_number}th attempt")
++    print(f"Starting attempt {attempt_number}")
+ 
+ def after_attempt(attempt_number):
+-    print(f"Completed the {attempt_number}th attempt")
++    print(f"Rejected attempt {attempt_number}")
++
++calls = 0
+ 
+ @retry(
+     stop_max_attempt_number=3,
+@@ -695,14 +697,20 @@
+     after_attempts=after_attempt
+ )
+ def unreliable_function():
+-    # Operations that may fail
+-    pass
++    global calls
++    calls += 1
++    if calls < 3:
++        raise ValueError("try again")
++    return "ok"
++
++unreliable_function()
+ 
+ # Execution result:
+-# Starting the 1st attempt
+-# Completed the 1st attempt
+-# Starting the 2nd attempt
+-# Completed the 2nd attempt
++# Starting attempt 1
++# Rejected attempt 1
++# Starting attempt 2
++# Rejected attempt 2
++# Starting attempt 3
+ ```
+ 
+ ### Node 7: Attempt Result Encapsulation
+@@ -826,4 +834,14 @@
+     before_attempts=lambda x: print(f"Attempt {x}"),
+     after_attempts=lambda x: print(f"Completed {x}")
+ )
+-```+```
++
++## Compatibility clarifications (prompt-v2)
++
++- Attempt numbers start at 1. Invoke `before_attempts(attempt_number)` immediately before every call of the wrapped function, including an attempt whose result is eventually accepted.
++- Invoke `after_attempts(attempt_number)` only after an attempt has been **rejected by the retry policy** (`should_reject` is true). A rejection can come from a retryable exception or from a return value rejected by `retry_on_result`.
++- Do not invoke `after_attempts` for an accepted result. In particular, do not invoke it once more after the final successful call.
++- Invoke the after callback for a rejected attempt before applying the stop/wait decision. This includes a final rejected attempt that reaches the stop condition; it is not conditional on another attempt actually being made.
++- Example: if calls 1 and 2 are rejected and call 3 succeeds, the before callback receives `[1, 2, 3]`, while the after callback receives `[1, 2]`. If the first call succeeds, those sequences are `[1]` and `[]`.
++
++The callback rules apply equally through the decorator and `Retrying.call()`. They clarify the existing lifecycle contract without changing the retry strategies, exception wrapping, or installation requirements.

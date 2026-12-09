@@ -1,0 +1,16 @@
+--- original/instruction.md
++++ 20261126-prompt-v2/instruction.md
+@@ -949,3 +949,13 @@
+ ```
+ 
+ Remember, **the interface template above is extremely important**. You must generate callable interfaces strictly according to the specified requirements, as this will directly determine whether you can pass our tests. If your implementation has incorrect naming or improper input/output formats, it may directly result in a 0% pass rate for this case.
++
++## Compatibility clarifications (prompt-v2)
++
++The requirements below make the existing metadata compatibility contract explicit. They do not add a new subsystem or require a particular algorithm.
++
++- **Implementation scope:** keep the named public interfaces and their signatures. Implement or complete the internal parsing, validation, and serialization helpers needed by those interfaces in the supplied repository. The interface list is not a prohibition on adding or repairing directly related private helpers. Preserve unrelated existing behavior.
++- **Description content type:** MIME media types are recognized without case sensitivity. For the `charset` parameter, however, this task requires the exact value `UTF-8` when supplied; omitted charset is permitted. Reject `charset=utf-8`, `charset=ascii`, and other values with `InvalidMetadata`. For Markdown, accepted explicit `variant` values are exactly `GFM` and `CommonMark`, including case; an omitted variant is permitted. Return the original accepted content-type string rather than rewriting it. This is the compatibility behavior of this task, not a statement that all MIME consumers must enforce this casing.
++- **Metadata header spelling and order:** `Metadata.as_rfc822()` emits lowercase, hyphenated metadata header names, such as `metadata-version`, `name`, and `version`. Emit fields in the order of the metadata validator attributes declared on `Metadata`, not the insertion order of the input dictionary. Preserve list item order and project-URL mapping order. A directly constructed `RFC822Message` preserves the spelling and insertion order of headers supplied by its caller.
++- **Exact text serialization:** use LF (`\n`) line endings and one blank line between the headers and the body. Preserve the description body, including its Unicode characters and existing trailing newline; do not invent a trailing body newline. For a multiline header value, indent continuation lines by `len(header_name) + 2` spaces so they align with the first value character; for example, a `license` continuation has nine leading spaces. Do not introduce additional wrapping of long single-line values. For the default serialization, `as_bytes()` is the UTF-8 encoding of the corresponding string representation.
++- **Repeated and special fields:** emit repeated list values as repeated headers; serialize project URLs as `label, URL`; join keywords with commas without added spaces; represent an explicitly empty `import_names` list by one empty `import-name` header. Put the description in the message body rather than a `description` header.

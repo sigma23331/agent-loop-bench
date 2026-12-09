@@ -1,0 +1,14 @@
+{
+  "task_id": "nl2-records",
+  "base": {
+    "original": "ghcr.io/multimodal-art-projection/nl2repobench/records:1.0",
+    "content_id": "sha256:03378b1619c4ddcfebb0f3941e8fd448fe2754cf9489f13594cb0b40551f5a2d",
+    "public": true,
+    "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+  },
+  "changes": [],
+  "pre_freeze_dockerfile_sha256": "1f530aee70aaa5fc6a45dea39458eafa84c84cc7b168e274aecee2b65084dfbd",
+  "frozen_dockerfile_sha256": "1f530aee70aaa5fc6a45dea39458eafa84c84cc7b168e274aecee2b65084dfbd",
+  "test_and_instruction_semantics_changed": false,
+  "model_calls": 0
+}

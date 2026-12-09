@@ -1,0 +1,19 @@
+{
+  "task_id": "feature-pydantic__pydantic.e1dcaf9e.test_types_self.3ae7e16d.lv1",
+  "base": {
+    "original": "agent-loop-batch50-pydantic-deps:20261126",
+    "locked": "agent-loop-batch50-lock:41de9c518e12ec34",
+    "content_id": "sha256:41de9c518e12ec34f2fc9e78e9b97d8495c67568166cb147b0cb8396a4330376",
+    "created": "2026-11-26T15:00:00.710460883Z",
+    "platform": "linux/arm64",
+    "public": false
+  },
+  "changes": [
+    "Local shared base name locked to the exact tested image content; no dependency changes.",
+    "Absolute shared-source build context replaced by equivalent project-relative path."
+  ],
+  "pre_freeze_dockerfile_sha256": "0835342956757ed516c652e15a091e2a3d785dce1fa7778ae828ad4d74579ac0",
+  "frozen_dockerfile_sha256": "b5c4f477634e7cb4e542872a7f18fa6ddfe1a6e08028055109a299d8a18e4cb2",
+  "test_and_instruction_semantics_changed": false,
+  "model_calls": 0
+}

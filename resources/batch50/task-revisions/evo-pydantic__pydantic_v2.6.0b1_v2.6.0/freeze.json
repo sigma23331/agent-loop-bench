@@ -1,0 +1,19 @@
+{
+  "task_id": "evo-pydantic__pydantic_v2.6.0b1_v2.6.0",
+  "base": {
+    "original": "agent-loop-batch50-evo-pydantic:2.16.1",
+    "locked": "agent-loop-batch50-lock:f16894a315dd7dfb",
+    "content_id": "sha256:f16894a315dd7dfb3d146392c4a9e6aed42d337cf90ee632d77b1329b1089d92",
+    "created": "2026-11-26T14:55:59.635078883Z",
+    "platform": "linux/arm64",
+    "public": false
+  },
+  "changes": [
+    "Local shared base name locked to the exact tested image content; no dependency changes.",
+    "Absolute shared-source build context replaced by equivalent project-relative path."
+  ],
+  "pre_freeze_dockerfile_sha256": "977e976394fe4b9616405d1e38834a4905f798b9e28338518323ea5222fc8b59",
+  "frozen_dockerfile_sha256": "d90040882489db7e13020f14fc7261a4a401929eed0dda76cb53953abc90af03",
+  "test_and_instruction_semantics_changed": false,
+  "model_calls": 0
+}

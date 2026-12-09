@@ -1,0 +1,9 @@
+{
+  "model_calls": 0,
+  "retrying_example_executes_against_existing_reference": true,
+  "retrying_example_output_matches_documentation": true,
+  "last_rejected_attempt_calls_after_before_stop": true,
+  "accepted_first_attempt_does_not_call_after": true,
+  "jsonlines_conflicting_read_all_sentence_removed": true,
+  "packaging_contract_present": true
+}

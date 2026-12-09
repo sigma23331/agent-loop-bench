@@ -1,0 +1,19 @@
+{
+  "task_id": "evo-psf__requests_v2.27.0_v2.27.1",
+  "base": {
+    "original": "reference-bench-audit-evo-requests:20261126",
+    "locked": "agent-loop-batch50-lock:3bab2a3b7a93d9cf",
+    "content_id": "sha256:3bab2a3b7a93d9cfe85af44dffeeedc876e77720b821963e9dca0f75d17a86fa",
+    "created": "2026-11-26T03:48:38.315562262Z",
+    "platform": "linux/amd64",
+    "public": false
+  },
+  "changes": [
+    "Local shared base name locked to the exact tested image content; no dependency changes.",
+    "Absolute shared-source build context replaced by equivalent project-relative path."
+  ],
+  "pre_freeze_dockerfile_sha256": "4422b31b3e7f00a3c05b1570ec671036a0369f02072b6f7f8cfe5e5b378c5bd6",
+  "frozen_dockerfile_sha256": "57b810db349c74bef67e0817c3970b10006a2f4ab640c0733b543e3f76729f5d",
+  "test_and_instruction_semantics_changed": false,
+  "model_calls": 0
+}

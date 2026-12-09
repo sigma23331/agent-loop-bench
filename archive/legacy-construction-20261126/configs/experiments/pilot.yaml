@@ -1,0 +1,84 @@
+model_id: deepseek-flash
+tasks:
+  - id: DATA-01
+    path: tasks/pilot/DATA-01
+    runs:
+      - harness: claude-code
+        budgets: [8]
+  - id: DATA-01-LONG
+    path: tasks/pilot/DATA-01-LONG
+    runs:
+      - harness: claude-code
+        budgets: [50]
+  - id: DATA-01-REVISION
+    path: tasks/pilot/DATA-01-REVISION
+    runs:
+      - harness: claude-code
+        budgets: [50]
+  - id: TUI-01
+    path: tasks/pilot/TUI-01
+    runs:
+      - harness: claude-code
+        budgets: [8]
+  - id: TUI-02
+    path: tasks/pilot/TUI-02
+    runs:
+      - harness: claude-code
+        budgets: [8]
+  - id: API-01
+    path: tasks/pilot/API-01
+    runs:
+      - harness: claude-code
+        budgets: [8]
+  - id: API-02
+    path: tasks/pilot/API-02
+    runs:
+      - harness: claude-code
+        budgets: [8]
+  - id: DATA-02
+    path: tasks/pilot/DATA-02
+    runs:
+      - harness: claude-code
+        budgets: [8]
+  - id: Web-01
+    path: tasks/pilot/Web-01
+    runs:
+      - harness: claude-code
+        budgets: [8]
+  - id: Web-02
+    path: tasks/pilot/Web-02
+    runs:
+      - harness: claude-code
+        budgets: [8]
+  - id: Game-01
+    path: tasks/pilot/Game-01
+    runs:
+      - harness: claude-code
+        budgets: [8]
+  - id: Game-02
+    path: tasks/pilot/Game-02
+    runs:
+      - harness: claude-code
+        budgets: [8]
+  - id: Web-01-STAGED
+    path: tasks/pilot/Web-01-STAGED
+    runs:
+      - harness: claude-code
+        budgets: [50]
+  - id: Web-01-SINGLE
+    path: tasks/pilot/Web-01-SINGLE
+    runs:
+      - harness: claude-code
+        budgets: [50]
+
+  - id: API-TUSD-V3
+    path: tasks/pilot/API-TUSD-V3
+    runs:
+      - harness: claude-code
+        budgets: [50]
+
+  - id: API-ABC-TIMBERLAKE-V2
+    path: tasks/pilot/API-ABC-TIMBERLAKE-V2
+    runs:
+      - harness: claude-code
+        budgets: [50]

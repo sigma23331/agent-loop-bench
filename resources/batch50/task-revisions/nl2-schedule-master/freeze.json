@@ -1,0 +1,14 @@
+{
+  "task_id": "nl2-schedule-master",
+  "base": {
+    "original": "ghcr.io/multimodal-art-projection/nl2repobench/schedule-master:1.0",
+    "content_id": "sha256:903e864b08437cacb1dbf4305f6ecc1443d09c6af7a714e2d81c4c5fee2d6677",
+    "public": true,
+    "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+  },
+  "changes": [],
+  "pre_freeze_dockerfile_sha256": "5c52ea141c6ea0f8c5117d5c440a55f3c47ae7341255a85ffb608c709bef3f0e",
+  "frozen_dockerfile_sha256": "5c52ea141c6ea0f8c5117d5c440a55f3c47ae7341255a85ffb608c709bef3f0e",
+  "test_and_instruction_semantics_changed": false,
+  "model_calls": 0
+}

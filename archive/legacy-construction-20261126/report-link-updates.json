@@ -1,0 +1,357 @@
+[
+  {
+    "document": "docs/experiments/coravel-evolution-pilot-20261125.md",
+    "original": "../../runs/coravel-pilot/solution-build.log",
+    "new": null
+  },
+  {
+    "document": "docs/experiments/souin-evolution-pilot-20261125.md",
+    "original": "../../runs/souin-pilot/frozen-admission.json",
+    "new": "../../runs/souin-pilot/frozen-admission.json.gz"
+  },
+  {
+    "document": "docs/experiments/long-horizon-pipeline-validation.md",
+    "original": "../../runs/long-horizon-pipeline-validation/sorted-performance-calibration.log",
+    "new": null
+  },
+  {
+    "document": "docs/experiments/long-horizon-pipeline-validation.md",
+    "original": "../../runs/long-horizon-pipeline-validation/github-workload-rechecks.log",
+    "new": null
+  },
+  {
+    "document": "docs/experiments/coravel-independent-review.md",
+    "original": "../../runs/coravel-pilot/solution-build.log",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/Web-01-staged.md",
+    "original": "/Users/sigma2331/Desktop/代码/agent-loop-bench/runs/20261123T074121Z-pilot-fixed-blsvujj2/Web-01-STAGED/claude-code/b50/jobs/trial/Web-01-STAGED__64bc5CN/agent/sessions/projects/-app/57ffe35e-ce89-4037-a62d-74d1b6940f49.jsonl",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/Web-01-staged.md",
+    "original": "/Users/sigma2331/Desktop/代码/agent-loop-bench/runs/20261123T074121Z-pilot-fixed-blsvujj2/Web-01-STAGED/claude-code/b50/jobs/trial/Web-01-STAGED__64bc5CN/verifier/test-stdout.txt",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/task-review-checklist.md",
+    "original": "../../runs/pilot-Game-01-checks/partial-complete/Game-01__uNtSfMF/verifier/test-stdout.txt",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/Game-02.md",
+    "original": "../../tasks/smoke/web-save-and-reload/instruction.md",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/Game-02.md",
+    "original": "../../configs/experiments/smoke.yaml",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/Game-02.md",
+    "original": "../../scripts/run_smoke.py",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/Game-02.md",
+    "original": "../../runs/pilot-Game-02-checks/oracle-verified/Game-02__mX9XVkq/verifier/test-stdout.txt",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/Game-02.md",
+    "original": "../../runs/pilot-Game-02-checks/nop-verified/Game-02__9RYDvcB/verifier/test-stdout.txt",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/Game-02.md",
+    "original": "../../runs/pilot-Game-02-checks/partial-verified/Game-02__HpTp7US/verifier/test-stdout.txt",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/Game-02.md",
+    "original": "../../runs/pilot-Game-02-checks/oracle-verified/Game-02__mX9XVkq/verifier/public-battle.png",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/Game-02.md",
+    "original": "../../runs/pilot-Game-02-checks/initial-image-check.log",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/Game-02.md",
+    "original": "../../runs/pilot-Game-02-checks/environment-fault-check.log",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/API-SOUIN-invalidation-task-card.md",
+    "original": "../../runs/souin-pilot/frozen-admission.json",
+    "new": "../../runs/souin-pilot/frozen-admission.json.gz"
+  },
+  {
+    "document": "docs/pilot/API-01.md",
+    "original": "API-01-validation.md",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/API-01.md",
+    "original": "../../README.md",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/API-01.md",
+    "original": "../../configs/experiments/smoke.yaml",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/API-01.md",
+    "original": "../../scripts/run_smoke.py",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/TUI-02.md",
+    "original": "TUI-02-validation.md",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/TUI-02.md",
+    "original": "../../README.md",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/TUI-02.md",
+    "original": "../../configs/experiments/smoke.yaml",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/TUI-02.md",
+    "original": "TUI-02-validation.md",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/DATA-02.md",
+    "original": "../../tasks/smoke/cli-csv-to-json/instruction.md",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/DATA-02.md",
+    "original": "../../tasks/smoke/web-save-and-reload/instruction.md",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/DATA-02.md",
+    "original": "../../README.md",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/DATA-02.md",
+    "original": "../../scripts/run_smoke.py",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/DATA-02.md",
+    "original": "../../configs/experiments/smoke.yaml",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/DATA-02.md",
+    "original": "../../runs/pilot-DATA-02-checks/oracle-final/DATA-02__9iWsQxv/verifier/test-stdout.txt",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/DATA-02.md",
+    "original": "../../runs/pilot-DATA-02-checks/nop-final/DATA-02__qouM3ZN/verifier/test-stdout.txt",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/DATA-02.md",
+    "original": "../../runs/pilot-DATA-02-checks/partial-final/DATA-02__oM2bu46/verifier/test-stdout.txt",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/Web-01.md",
+    "original": "../../tasks/smoke/web-save-and-reload/instruction.md",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/Web-01.md",
+    "original": "../../configs/experiments/smoke.yaml",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/Web-01.md",
+    "original": "../../scripts/run_smoke.py",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/Web-01.md",
+    "original": "../../README.md",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/Web-01.md",
+    "original": "../../runs/pilot-Web-01-checks/oracle-complete/Web-01__WEJMBth/verifier/test-stdout.txt",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/Web-01.md",
+    "original": "../../runs/pilot-Web-01-checks/nop-complete/Web-01__mTx7zyQ/verifier/test-stdout.txt",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/Web-01.md",
+    "original": "../../runs/pilot-Web-01-checks/partial-complete/Web-01__Vx7CxjP/verifier/test-stdout.txt",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/Web-01.md",
+    "original": "../../runs/pilot-Web-01-checks/oracle-complete/Web-01__WEJMBth/verifier/public-flow.png",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/Web-01.md",
+    "original": "../../runs/pilot-Web-01-checks/oracle-complete/Web-01__WEJMBth/verifier/hidden-default.png",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/Web-01.md",
+    "original": "../../runs/pilot-Web-01-checks/partial-complete/Web-01__Vx7CxjP/verifier/public-flow.png",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/Web-02.md",
+    "original": "../../tasks/smoke/web-save-and-reload/instruction.md",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/Web-02.md",
+    "original": "../../configs/experiments/smoke.yaml",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/Web-02.md",
+    "original": "../../scripts/run_smoke.py",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/Web-02.md",
+    "original": "../../runs/pilot-Web-02-checks/oracle-final/Web-02__3j3zCoT/verifier/test-stdout.txt",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/Web-02.md",
+    "original": "../../runs/pilot-Web-02-checks/nop-complete/Web-02__36HEjBd/verifier/test-stdout.txt",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/Web-02.md",
+    "original": "../../runs/pilot-Web-02-checks/partial-complete/Web-02__MHML42y/verifier/test-stdout.txt",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/Web-02.md",
+    "original": "../../runs/pilot-Web-02-checks/oracle-final/Web-02__3j3zCoT/verifier/public-flow.png",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/Web-02.md",
+    "original": "../../runs/pilot-Web-02-checks/initial-image-check.log",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/Web-02.md",
+    "original": "../../runs/pilot-Web-02-checks/environment-fault-check.log",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/Web-01-single.md",
+    "original": "/Users/sigma2331/Desktop/代码/agent-loop-bench/runs/20261123T114541Z-pilot-fixed-_jq8dbev/Web-01-SINGLE/claude-code/b50/jobs/trial/Web-01-SINGLE__CdgyzCB/agent/sessions/projects/-app/2ce666b2-7c58-4550-95a0-6e955f1c7ca8.jsonl",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/Web-01-single.md",
+    "original": "/Users/sigma2331/Desktop/代码/agent-loop-bench/runs/20261123T114541Z-pilot-fixed-_jq8dbev/first-implementation-replay.log",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/Web-01-single.md",
+    "original": "/Users/sigma2331/Desktop/代码/agent-loop-bench/runs/20261123T114541Z-pilot-fixed-ye909kud/Web-01-SINGLE/claude-code/unlimited/jobs/trial/Web-01-SINGLE__u6hV4Nj/agent/sessions/projects/-app/79deadf7-bb16-42a4-beed-58a2c6143ab9.jsonl",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/Web-01-single.md",
+    "original": "/Users/sigma2331/Desktop/代码/agent-loop-bench/runs/20261123T114541Z-pilot-fixed-ye909kud/first-implementation-replay.log",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/Game-01.md",
+    "original": "../../tasks/smoke/web-save-and-reload/instruction.md",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/Game-01.md",
+    "original": "../../configs/experiments/smoke.yaml",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/Game-01.md",
+    "original": "../../scripts/run_smoke.py",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/Game-01.md",
+    "original": "../../runs/pilot-Game-01-checks/oracle-complete/Game-01__JjNo9a4/verifier/test-stdout.txt",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/Game-01.md",
+    "original": "../../runs/pilot-Game-01-checks/nop-complete/Game-01__KY5Do3K/verifier/test-stdout.txt",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/Game-01.md",
+    "original": "../../runs/pilot-Game-01-checks/partial-complete/Game-01__uNtSfMF/verifier/test-stdout.txt",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/Game-01.md",
+    "original": "../../runs/pilot-Game-01-checks/oracle-complete/Game-01__JjNo9a4/verifier/public-flow.png",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/Game-01.md",
+    "original": "../../runs/pilot-Game-01-checks/initial-image-check.log",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/Game-01.md",
+    "original": "../../runs/pilot-Game-01-checks/environment-fault-check.log",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/API-02.md",
+    "original": "../../README.md",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/API-02.md",
+    "original": "../../tasks/smoke/cli-csv-to-json/instruction.md",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/API-02.md",
+    "original": "../../tasks/smoke/web-save-and-reload/instruction.md",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/API-02.md",
+    "original": "../../configs/experiments/smoke.yaml",
+    "new": null
+  },
+  {
+    "document": "docs/pilot/API-02.md",
+    "original": "../../scripts/run_smoke.py",
+    "new": null
+  }
+]

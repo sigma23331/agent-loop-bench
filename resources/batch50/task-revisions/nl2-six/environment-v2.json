@@ -1,0 +1,20 @@
+{
+  "reason": "Explicit Docker image name; preserve precollection failure; NL2 target module isolation.",
+  "changed_files": {
+    "environment/Dockerfile": {
+      "before": "685f0a533f8aa029a052ff3e75e6f36be60aae7148dae2dd06e283675150581b",
+      "after": "bd26b910efdd265d3bc94c3a1c14c6e07b9e17df1657a7b21ddd8ac6519aa346"
+    },
+    "environment/sanitize.py": {
+      "before": null,
+      "after": "c35a82bb645910ef0e7d1aa0b5aa112b8ad6171ba2e2ddb1a8bbb9d387dd89fd"
+    },
+    "environment/target-modules.json": {
+      "before": null,
+      "after": "0695a222468e9b8819acab78add6877c2e3021697480f88471b4e7297b7e50e6"
+    }
+  },
+  "original_test_bundle_unchanged": true,
+  "task_semantics_changed": false,
+  "model_calls": 0
+}

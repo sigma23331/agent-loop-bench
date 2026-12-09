@@ -1,0 +1,14 @@
+{
+  "task_id": "pro-internetarchive__openlibrary-b4f7c185ae5f1824ac7f3a18e8adf6a4b468459c-v08d8e8889ec945ab821fb156c04c7d2e2810debb",
+  "base": {
+    "original": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_internetarchive__openlibrary-b4f7c185ae5f1824ac7f3a18e8adf6a4b468459c-v08d8e8889ec945ab821fb156c04c7d2e2810debb",
+    "content_id": "sha256:a529b1b23aec4f633ea9c1e3b8718eaf197d44a441c19060d7d45b778e12f492",
+    "public": true,
+    "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+  },
+  "changes": [],
+  "pre_freeze_dockerfile_sha256": "04b342c0c1bf946caf04a964df40b2ec92c464c400aa2c480d00c76a2a857ded",
+  "frozen_dockerfile_sha256": "04b342c0c1bf946caf04a964df40b2ec92c464c400aa2c480d00c76a2a857ded",
+  "test_and_instruction_semantics_changed": false,
+  "model_calls": 0
+}

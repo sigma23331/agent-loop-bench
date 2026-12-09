@@ -1,0 +1,19 @@
+{
+  "task_id": "feature-sympy__sympy.c1097516.test_puiseux.cd575f09.lv1",
+  "base": {
+    "original": "agent-loop-harbor-sympy-deps:20261126-batch8",
+    "locked": "agent-loop-batch50-lock:c305bde1713b6caa",
+    "content_id": "sha256:c305bde1713b6caaddea9fd5fcbaa50682494dee9d6b0e849699bfefe666e1f7",
+    "created": "2026-11-26T12:39:00.964468054Z",
+    "platform": "linux/arm64",
+    "public": false
+  },
+  "changes": [
+    "Local shared base name locked to the exact tested image content; no dependency changes.",
+    "Absolute shared-source build context replaced by equivalent project-relative path."
+  ],
+  "pre_freeze_dockerfile_sha256": "37d7dc9619c71263fae7614eaf7c1cb5232c1fe32738737a6199b162a921a77f",
+  "frozen_dockerfile_sha256": "6fd80a2b0ffa20ec63350956b2c262056580ec3a3364ee01b4e81b3c99783432",
+  "test_and_instruction_semantics_changed": false,
+  "model_calls": 0
+}
