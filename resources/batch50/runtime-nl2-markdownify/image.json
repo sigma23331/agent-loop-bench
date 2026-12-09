@@ -1,0 +1,5 @@
+{
+  "image": "agent-loop-batch50-nl2-markdownify-deps:20261126",
+  "image_id": "sha256:9ea90c7ae55f108d8dd03696b23b34ba404c07a61721c8d3dbae04792469d9f9",
+  "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/markdownify:1.0"
+}

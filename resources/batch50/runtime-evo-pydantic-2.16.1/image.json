@@ -1,0 +1,24 @@
+{
+  "image": "agent-loop-batch50-evo-pydantic:2.16.1",
+  "image_id": "sha256:f16894a315dd7dfb3d146392c4a9e6aed42d337cf90ee632d77b1329b1089d92",
+  "requested": [
+    "pytest==8.4.1",
+    "pytest-xdist",
+    "pytest-timeout",
+    "hypothesis",
+    "setuptools",
+    "wheel",
+    "packaging",
+    "pydantic-core==2.16.1",
+    "annotated-types",
+    "typing-extensions",
+    "email-validator",
+    "dirty-equals",
+    "pytest-mock",
+    "faker",
+    "pytest-benchmark",
+    "jsonschema",
+    "tzdata",
+    "eval-type-backport"
+  ]
+}

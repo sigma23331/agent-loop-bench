@@ -1,0 +1,33 @@
+{
+  "image": "agent-loop-batch50-pydantic-deps:20261126",
+  "image_id": "sha256:41de9c518e12ec34f2fc9e78e9b97d8495c67568166cb147b0cb8396a4330376",
+  "requested": [
+    "pytest==8.4.1",
+    "pytest-xdist",
+    "pytest-timeout",
+    "hypothesis",
+    "packaging",
+    "setuptools",
+    "wheel",
+    "pydantic-core==2.41.5",
+    "annotated-types",
+    "typing-extensions",
+    "typing-inspection",
+    "email-validator",
+    "tzdata",
+    "dirty-equals",
+    "eval-type-backport",
+    "pytest-mock",
+    "pytest-pretty",
+    "pytest-examples",
+    "faker",
+    "pytest-benchmark",
+    "pytest-codspeed",
+    "pytest-run-parallel",
+    "jsonschema",
+    "pytz"
+  ],
+  "model_calls": 0,
+  "previous_image_id": "sha256:4c2e71134e464c966986385a74e8033c81dbdc11cb20bf63218594bf162fb882",
+  "environment_revision": "typing-extensions pinned4.14.1 to preserve experimental Sentinel xfail behavior"
+}
