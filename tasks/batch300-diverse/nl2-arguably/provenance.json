@@ -1,0 +1,52 @@
+{
+  "task_id": "nl2-arguably",
+  "instance_id": "arguably",
+  "original_instance_id": "arguably",
+  "benchmark": "NL2RepoBench",
+  "repository": "arguably",
+  "repository_family": "arguably",
+  "task_path": "tasks/batch300-diverse/nl2-arguably",
+  "task_form": "from_scratch",
+  "difficulty": "medium",
+  "difficulty_confidence": "medium",
+  "difficulty_basis": "要协调装饰器注册、命令层级和参数类型转换",
+  "goal": "将带类型注解的 Python 函数及类型变成命令行命令",
+  "category_ids": [
+    "DEV",
+    "DEV.packaging",
+    "DEV.packaging.cli_framework"
+  ],
+  "reference_available": false,
+  "reference_kind": "unavailable",
+  "preflight_status": "static_checked_runtime_pending",
+  "reference_evidence": "not_replayed",
+  "selection_status": "static_candidate",
+  "model_calls": 0,
+  "source_revision": "781a1da1ee41fb8edb0bed22f586d69111610edf",
+  "source_links": {
+    "dataset": "https://github.com/multimodal-art-projection/NL2RepoBench/tree/781a1da1ee41fb8edb0bed22f586d69111610edf/test_files/arguably",
+    "environment": "ghcr.io/multimodal-art-projection/nl2repobench/arguably:1.0"
+  },
+  "source_files_sha256": {
+    "start.md": "b612db8c449a6bfcc63747277ea7246972d60dd232d2f5d7e24bf23d14d9e12f",
+    "test_case_count.txt": "ff5a1ae012afa5d4c889c50ad427aaf545d31a4fac04ffc1c4d03d403ba4250a",
+    "test_commands.json": "69c951a45d31bb01099b9f222f19e8682b19c94407e0436fe85ece8248ca92b7",
+    "test_files.json": "ecfd160805b1b0481fd0793c745be3b45d2054582de1c4df5d9b8fa4d78e7fbc"
+  },
+  "instruction_sha256": "b612db8c449a6bfcc63747277ea7246972d60dd232d2f5d7e24bf23d14d9e12f",
+  "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/arguably@sha256:93563ba710a490978afdb11275583ac8357492bd41821a28d8b5fb9eccb84751",
+  "official_test_paths": [
+    "test"
+  ],
+  "official_test_commands": [
+    "pip install -e .",
+    "pytest --continue-on-collection-errors test"
+  ],
+  "test_evidence": "official path list plus OCI manifest; tests seal during separate verifier image build",
+  "verification_status": "Harbor 0.26.0 config syntax checked, no image build or score run",
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "构建与包管理",
+    "命令行框架与参数"
+  ]
+}

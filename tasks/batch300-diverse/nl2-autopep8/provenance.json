@@ -1,0 +1,52 @@
+{
+  "task_id": "nl2-autopep8",
+  "instance_id": "autopep8",
+  "original_instance_id": "autopep8",
+  "benchmark": "NL2RepoBench",
+  "repository": "autopep8",
+  "repository_family": "autopep8",
+  "task_path": "tasks/batch300-diverse/nl2-autopep8",
+  "task_form": "from_scratch",
+  "difficulty": "hard",
+  "difficulty_confidence": "medium",
+  "difficulty_basis": "多轮格式化、规则优先级与语法保持相互影响，具有库与 CLI 接口",
+  "goal": "实现将 Python 代码改写为 PEP 8 风格的工具",
+  "category_ids": [
+    "DEV",
+    "DEV.packaging",
+    "DEV.packaging.formatting"
+  ],
+  "reference_available": false,
+  "reference_kind": "unavailable",
+  "preflight_status": "static_checked_runtime_pending",
+  "reference_evidence": "not_replayed",
+  "selection_status": "static_candidate",
+  "model_calls": 0,
+  "source_revision": "781a1da1ee41fb8edb0bed22f586d69111610edf",
+  "source_links": {
+    "dataset": "https://github.com/multimodal-art-projection/NL2RepoBench/tree/781a1da1ee41fb8edb0bed22f586d69111610edf/test_files/autopep8",
+    "environment": "ghcr.io/multimodal-art-projection/nl2repobench/autopep8:1.0"
+  },
+  "source_files_sha256": {
+    "start.md": "5b201c34a1d3e6129a5c2ece83dc5fd46c47435ca1223d743877de304bab4044",
+    "test_case_count.txt": "621cb5d0bdea9584dc9f7ede1479e7cca67f8d9778d7e3c8c5cb8aa9eaef47ef",
+    "test_commands.json": "69c951a45d31bb01099b9f222f19e8682b19c94407e0436fe85ece8248ca92b7",
+    "test_files.json": "ecfd160805b1b0481fd0793c745be3b45d2054582de1c4df5d9b8fa4d78e7fbc"
+  },
+  "instruction_sha256": "5b201c34a1d3e6129a5c2ece83dc5fd46c47435ca1223d743877de304bab4044",
+  "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/autopep8@sha256:dbecf8fbccb83e9071ba33e16d127c2b0797c6f31372b9cbf40104b8ac9a66fe",
+  "official_test_paths": [
+    "test"
+  ],
+  "official_test_commands": [
+    "pip install -e .",
+    "pytest --continue-on-collection-errors test"
+  ],
+  "test_evidence": "official path list plus OCI manifest; tests seal during separate verifier image build",
+  "verification_status": "Harbor 0.26.0 config syntax checked, no image build or score run",
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "构建与包管理",
+    "格式化工具集成"
+  ]
+}

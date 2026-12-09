@@ -1,0 +1,18 @@
+{
+  "install": true,
+  "pytest_prefix": [],
+  "pytest_args": [
+    "--continue-on-collection-errors",
+    "test"
+  ],
+  "installer_env": {},
+  "require_modules": [],
+  "official_commands": [
+    "pip install -e .",
+    "pytest --continue-on-collection-errors test"
+  ],
+  "test_roots": [
+    "test"
+  ],
+  "declared_count": 564
+}

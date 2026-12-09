@@ -1,0 +1,10 @@
+{
+  "distribution_names": [
+    "autopep8"
+  ],
+  "module_names": [
+    "autopep8"
+  ],
+  "test_roots": [],
+  "require_modules": []
+}

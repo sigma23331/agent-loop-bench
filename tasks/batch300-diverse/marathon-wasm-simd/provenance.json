@@ -1,0 +1,43 @@
+{
+  "task_id": "marathon-wasm-simd",
+  "task_path": "tasks/batch300-diverse/marathon-wasm-simd",
+  "benchmark": "SWE-Marathon",
+  "instance_id": "wasm-simd",
+  "original_instance_id": "wasm-simd",
+  "repository": "abundant-ai/swe-marathon",
+  "repository_family": "swe-marathon:wasm-simd",
+  "task_form": "repository_change",
+  "difficulty": "hard",
+  "difficulty_confidence": "high",
+  "goal": "修复 WebAssembly 解释器并实现 SIMD 指令",
+  "difficulty_basis": "指令解码、向量执行、栈、内存与浮点边界须同时满足 MVP 和 SIMD 套件",
+  "source_revision": "9a7083e30059b04b73108708834a8cee4b21b15a",
+  "reference_available": false,
+  "reference_kind": "official_not_bundle",
+  "preflight_status": "static_checked_runtime_pending",
+  "selection_status": "static_candidate",
+  "verification_status": "static_only",
+  "model_calls": 0,
+  "source_links": {
+    "benchmark": "https://github.com/abundant-ai/swe-marathon/tree/9a7083e30059b04b73108708834a8cee4b21b15a/tasks/wasm-simd"
+  },
+  "original_environment_sha256": "a793f211b2a7192a56dd8a4a8f0ac6ea409f60bb9589394479eeaf63404c2d91",
+  "original_test_files_sha256": {
+    "run_tests.py": "248121fd9a51caec9cb0b39e84a608bb0082f2ca1f641c501ba107a89124f831",
+    "test.sh": "919cf3ccfd46a50a179be81c86c652cac5c3e48b6e35021c96cf30ea0c9a13e0"
+  },
+  "instruction_sha256": "9785a715a16a15e67da62bc899ac092083f079aec26732920a0d40deabef5a0b",
+  "original_contains_training_canary": true,
+  "test_evidence": "Verifier uses a freshly built, pinned original test corpus rather than fetching external assets during scoring.",
+  "category_ids": [
+    "DEV",
+    "DEV.language",
+    "DEV.language.wasm_simd"
+  ],
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "语言与代码分析",
+    "WebAssembly 解释器与 SIMD"
+  ],
+  "test_assets_commit": "fffc6e12fa454e475455a7b58d3b5dc343980c10"
+}

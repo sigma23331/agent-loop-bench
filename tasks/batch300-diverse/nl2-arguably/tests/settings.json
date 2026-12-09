@@ -1,0 +1,12 @@
+{
+  "distribution_names": [
+    "arguably"
+  ],
+  "module_names": [
+    "arguably"
+  ],
+  "test_roots": [
+    "test"
+  ],
+  "require_modules": []
+}

@@ -1,0 +1,48 @@
+{
+  "task_id": "marathon-rust-java-lsp",
+  "task_path": "tasks/batch300-diverse/marathon-rust-java-lsp",
+  "benchmark": "SWE-Marathon",
+  "instance_id": "rust-java-lsp",
+  "original_instance_id": "rust-java-lsp",
+  "repository": "abundant-ai/swe-marathon",
+  "repository_family": "swe-marathon:rust-java-lsp",
+  "task_form": "from_scratch",
+  "difficulty": "hard",
+  "difficulty_confidence": "high",
+  "goal": "用 Rust 构建 Java 语言服务器",
+  "difficulty_basis": "跨 Java 文件解析、符号和类型查询、JSON-RPC 生命周期和兼容响应约定",
+  "source_revision": "9a7083e30059b04b73108708834a8cee4b21b15a",
+  "reference_available": false,
+  "reference_kind": "official_not_bundle",
+  "preflight_status": "static_checked_runtime_pending",
+  "selection_status": "static_candidate",
+  "verification_status": "static_only",
+  "model_calls": 0,
+  "source_links": {
+    "benchmark": "https://github.com/abundant-ai/swe-marathon/tree/9a7083e30059b04b73108708834a8cee4b21b15a/tasks/rust-java-lsp"
+  },
+  "original_environment_sha256": "40c54da35e611c73501fee1f92968c88f38ee9d5c29112bf39892cfc3fcf5224",
+  "original_test_files_sha256": {
+    "verify_solution.sh": "abc4096efc705413c37885e8b68f8624fbc452abb974f7e172a321608debdabe",
+    "build_manifest.py": "412ae385928d88d24f6fb9381bbc9a49c443014b193400248e531add5045bf87",
+    "anti_cheat.py": "3b2054a4bb6b911dcc42d5c82f056f6708cd41200b6773b15e4d5c298aaad983",
+    "manifest.sha256": "3ee7303bdd593d22d274ee05546317b3208244134c042cfe2bba82b2210e77a3",
+    "score_golden.py": "ffe0690192ddabaa3146f51765495ae9282d4754e424ecd5178a8a307162b4a3",
+    "verify_integrity.py": "73f307a17d5269318a0ff5bb4e265b02582c63910aee65185e0fd356123a98b9",
+    "test.sh": "a025ccd77b13412915382c5dc631cce888d12358cc123e5507d3892b63d70f29",
+    "holdout/golden.jsonl": "d4b4782d62bb63e3d8f76b971b3747465c7fe33a0040e22f57927a63e9068d65"
+  },
+  "instruction_sha256": "e90122b8b16ee94908ff5d353bb423909ca65cbcc635b2effb8bd38835c2921d",
+  "original_contains_training_canary": true,
+  "test_evidence": "Original publishes the Java-input/golden development corpus; verifier hashes and protects it independently. Only the original known Rust dependency set is prefetched during the future build.",
+  "category_ids": [
+    "DEV",
+    "DEV.language",
+    "DEV.language.language_servers"
+  ],
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "语言与代码分析",
+    "语言服务器协议与静态语义"
+  ]
+}
