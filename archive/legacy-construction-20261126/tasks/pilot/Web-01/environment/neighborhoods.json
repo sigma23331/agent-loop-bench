@@ -1,0 +1,19 @@
+{
+  "months": ["2026-01", "2026-02", "2026-03"],
+  "neighborhoods": [
+    {"id":"cedar","name":"Cedar Grove","series":[
+      {"month":"2026-01","population":1000,"median_income":30000,"crime_count":2},
+      {"month":"2026-02","population":1100,"median_income":32000,"crime_count":0},
+      {"month":"2026-03","population":1200,"median_income":null,"crime_count":3}
+    ]},
+    {"id":"river","name":"River Bend","series":[
+      {"month":"2026-01","population":800,"median_income":28000,"crime_count":1},
+      {"month":"2026-03","population":900,"median_income":29000,"crime_count":2}
+    ]},
+    {"id":"summit","name":"Summit Park","series":[
+      {"month":"2026-01","population":600,"median_income":40000,"crime_count":4},
+      {"month":"2026-02","population":650,"median_income":41000,"crime_count":5},
+      {"month":"2026-03","population":700,"median_income":42000,"crime_count":6}
+    ]}
+  ]
+}

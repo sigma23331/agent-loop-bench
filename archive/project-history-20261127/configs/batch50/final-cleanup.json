@@ -1,0 +1,465 @@
+{
+  "at": "2026-11-26T16:42:42.969280+00:00",
+  "image_actions": [
+    {
+      "image_id": "sha256:8c4b5a917cefc921bda4e3717debd5806ea53e11481f4ce1667d4ea1d1e0d90e",
+      "tags": [
+        "evo-dask__dask_2023-8-0_2023-8-1__suppkha__env-main:latest"
+      ],
+      "removed": true,
+      "reason": "Created/pulled by this batch, no container users, not baseline or selected shared runtime.",
+      "error": null
+    },
+    {
+      "image_id": "sha256:23e475adbda99c9cc73a6dc83461f3b3d1296881943a41e9e966be156679c036",
+      "tags": [
+        "evo-dask__dask_2023-8-0_2023-8-1__d2wpkga__env-main:latest"
+      ],
+      "removed": true,
+      "reason": "Created/pulled by this batch, no container users, not baseline or selected shared runtime.",
+      "error": null
+    },
+    {
+      "image_id": "sha256:949e289e185eb1415b27ad6b99a5ed5fb035a4b63f8ecd451aa040181472fb12",
+      "tags": [
+        "evo-pydantic__pydantic_v2-6-0b1__yvuerq8__env-main:latest"
+      ],
+      "removed": true,
+      "reason": "Created/pulled by this batch, no container users, not baseline or selected shared runtime.",
+      "error": null
+    },
+    {
+      "image_id": "sha256:cca2e1b1e14873cd42d08d3ca55f8b8f1270a333f441adbc317c53d9d4c7216b",
+      "tags": [
+        "evo-pydantic__pydantic_v2-6-0b1__lqji2tk__env-main:latest"
+      ],
+      "removed": true,
+      "reason": "Created/pulled by this batch, no container users, not baseline or selected shared runtime.",
+      "error": null
+    },
+    {
+      "image_id": "sha256:f37821b2a14d914e672515887110aa405401cb831410ed51cea0c9bbca0d81b8",
+      "tags": [
+        "evo-dask__dask_2023-6-1_2023-7-0__phpbrmp__env-main:latest"
+      ],
+      "removed": true,
+      "reason": "Created/pulled by this batch, no container users, not baseline or selected shared runtime.",
+      "error": null
+    },
+    {
+      "image_id": "sha256:30ba6490847b50485ce7e55e9ff453ce3e2b1674f112fe3f1dba715d8688c58b",
+      "tags": [
+        "evo-dask__dask_2023-6-1_2023-7-0__a5xoyzf__env-main:latest"
+      ],
+      "removed": true,
+      "reason": "Created/pulled by this batch, no container users, not baseline or selected shared runtime.",
+      "error": null
+    },
+    {
+      "image_id": "sha256:14faac88a0ce3cb3ee58dfde6f9fc98bd6c92fa6b840158a3708148abd913347",
+      "tags": [
+        "evo-dask__dask_2023-6-1_2023-7-0__djwu7j4__env-main:latest"
+      ],
+      "removed": true,
+      "reason": "Created/pulled by this batch, no container users, not baseline or selected shared runtime.",
+      "error": null
+    },
+    {
+      "image_id": "sha256:54d35c3cfdb11746a2c92997caa3a94839f73f935dc80e1eceac578c11b89b00",
+      "tags": [
+        "evo-dask__dask_2023-6-1_2023-7-0__7rteaz8__env-main:latest"
+      ],
+      "removed": true,
+      "reason": "Created/pulled by this batch, no container users, not baseline or selected shared runtime.",
+      "error": null
+    },
+    {
+      "image_id": "sha256:46dbffba4b2fac59d9ceb4e4fc01065307307a7f7358098548522304a50daac2",
+      "tags": [
+        "evo-pydantic__pydantic_v2-7-0_v2__kdv53o9__env-main:latest"
+      ],
+      "removed": true,
+      "reason": "Created/pulled by this batch, no container users, not baseline or selected shared runtime.",
+      "error": null
+    },
+    {
+      "image_id": "sha256:1faf38b898a2a40690dded12d24fc1bb0458019ef11962fbf83a4de191984c45",
+      "tags": [
+        "evo-pydantic__pydantic_v2-7-0_v2__o35skoj__env-main:latest"
+      ],
+      "removed": true,
+      "reason": "Created/pulled by this batch, no container users, not baseline or selected shared runtime.",
+      "error": null
+    },
+    {
+      "image_id": "sha256:69d0b07358c09665bcd62d141d41fb43760c70d27320fa1f25e7b4d2d57b6073",
+      "tags": [
+        "agent-loop-batch50-evo-dask:20261126"
+      ],
+      "removed": true,
+      "reason": "Created/pulled by this batch, no container users, not baseline or selected shared runtime.",
+      "error": null
+    },
+    {
+      "image_id": "sha256:bf07118f810b7b9c7a2e0083bc0256d6bcd10c55ca860bc7560b5536451de3d2",
+      "tags": [
+        "agent-loop-batch50-hatch-deps:20261126"
+      ],
+      "removed": true,
+      "reason": "Created/pulled by this batch, no container users, not baseline or selected shared runtime.",
+      "error": null
+    },
+    {
+      "image_id": "sha256:9f0c883eb56ddc68bdda5dc0c94333aad8e02ebef6ff67f2d4e6915ffff1e979",
+      "tags": [
+        "agent-loop-batch50-evo-pydantic:2.18.1"
+      ],
+      "removed": true,
+      "reason": "Created/pulled by this batch, no container users, not baseline or selected shared runtime.",
+      "error": null
+    },
+    {
+      "image_id": "sha256:a529b1b23aec4f633ea9c1e3b8718eaf197d44a441c19060d7d45b778e12f492",
+      "tags": [
+        "ghcr.io/scaleapi/swe-bench_pro-v2:instance_internetarchive__openlibrary-b4f7c185ae5f1824ac7f3a18e8adf6a4b468459c-v08d8e8889ec945ab821fb156c04c7d2e2810debb"
+      ],
+      "removed": true,
+      "reason": "Created/pulled by this batch, no container users, not baseline or selected shared runtime.",
+      "error": null
+    },
+    {
+      "image_id": "sha256:59254c0b571b4a30fd3746913470f0e92be33b7af52a9b085a7c89910fb7f743",
+      "tags": [
+        "ghcr.io/scaleapi/swe-bench_pro-v2:instance_qutebrowser__qutebrowser-1a9e74bfaf9a9db2a510dc14572d33ded6040a57-v2ef375ac784985212b1805e1d0431dc8f1b3c171"
+      ],
+      "removed": true,
+      "reason": "Created/pulled by this batch, no container users, not baseline or selected shared runtime.",
+      "error": null
+    },
+    {
+      "image_id": "sha256:8a49c20b54d8db349c265977d39a91949c1985125353de8cfb0f018fbb122d92",
+      "tags": [
+        "ghcr.io/scaleapi/swe-bench_pro-v2:instance_internetarchive__openlibrary-d109cc7e6e161170391f98f9a6fa1d02534c18e4-ve8c8d62a2b60610a3c4631f5f23ed866bada9818"
+      ],
+      "removed": true,
+      "reason": "Created/pulled by this batch, no container users, not baseline or selected shared runtime.",
+      "error": null
+    },
+    {
+      "image_id": "sha256:ed6004c1632836bd1ed7d02d0eb9422ab364ecda14a6eec082cbbaa70217a040",
+      "tags": [
+        "ghcr.io/scaleapi/swe-bench_pro-v2:instance_internetarchive__openlibrary-e8084193a895d8ee81200f49093389a3887479ce-ve8c8d62a2b60610a3c4631f5f23ed866bada9818"
+      ],
+      "removed": true,
+      "reason": "Created/pulled by this batch, no container users, not baseline or selected shared runtime.",
+      "error": null
+    },
+    {
+      "image_id": "sha256:774a83f5f7da4ce769a91111dfc5cef372716e503365cf996d1287aa0031fb86",
+      "tags": [
+        "ghcr.io/scaleapi/swe-bench_pro-v2:instance_internetarchive__openlibrary-7f6b722a10f822171501d027cad60afe53337732-ve8c8d62a2b60610a3c4631f5f23ed866bada9818"
+      ],
+      "removed": true,
+      "reason": "Created/pulled by this batch, no container users, not baseline or selected shared runtime.",
+      "error": null
+    },
+    {
+      "image_id": "sha256:dde528448f2884cae405605388c10afe5ea9cc14fef2cac3a4ac285a2e891024",
+      "tags": [
+        "ghcr.io/scaleapi/swe-bench_pro-v2:instance_flipt-io__flipt-967855b429f749c28c112b8cb1b15bc79157f973"
+      ],
+      "removed": true,
+      "reason": "Created/pulled by this batch, no container users, not baseline or selected shared runtime.",
+      "error": null
+    },
+    {
+      "image_id": "sha256:39cc925630f3643f539c608e89942a01a8d9c208f2d358fa9d36aee9b49017a3",
+      "tags": [
+        "ghcr.io/multimodal-art-projection/nl2repobench/schema:1.0"
+      ],
+      "removed": true,
+      "reason": "Created/pulled by this batch, no container users, not baseline or selected shared runtime.",
+      "error": null
+    },
+    {
+      "image_id": "sha256:9d1deaa58ac3e73dc8de4b8d3fdc5c574830637753d71e93ce5b5cdbad0c05fd",
+      "tags": [
+        "ghcr.io/multimodal-art-projection/nl2repobench/voluptuous:1.0"
+      ],
+      "removed": true,
+      "reason": "Created/pulled by this batch, no container users, not baseline or selected shared runtime.",
+      "error": null
+    },
+    {
+      "image_id": "sha256:7c9fd70a06c18ab0d5d3f806bbef2edd8484e7f6c01375033caecdb03d29468d",
+      "tags": [
+        "ghcr.io/multimodal-art-projection/nl2repobench/asteval:1.0"
+      ],
+      "removed": true,
+      "reason": "Created/pulled by this batch, no container users, not baseline or selected shared runtime.",
+      "error": null
+    },
+    {
+      "image_id": "sha256:18407d80e95c1a277a5e6fb66c1174b7f2b3699ec10125adc7d6e180f2f6a626",
+      "tags": [
+        "ghcr.io/multimodal-art-projection/nl2repobench/humanize:1.0"
+      ],
+      "removed": true,
+      "reason": "Created/pulled by this batch, no container users, not baseline or selected shared runtime.",
+      "error": null
+    },
+    {
+      "image_id": "sha256:403962b64fa09689196c6d29a82bf7a9525a95dbb4459f12cca4a920a056dc91",
+      "tags": [
+        "ghcr.io/multimodal-art-projection/nl2repobench/six:1.0"
+      ],
+      "removed": true,
+      "reason": "Created/pulled by this batch, no container users, not baseline or selected shared runtime.",
+      "error": null
+    },
+    {
+      "image_id": "sha256:fdc248879569aa72db0c14a15cafb5a57436879a530726d313de83b3c6061138",
+      "tags": [
+        "ghcr.io/multimodal-art-projection/nl2repobench/sqlparse:1.0"
+      ],
+      "removed": true,
+      "reason": "Created/pulled by this batch, no container users, not baseline or selected shared runtime.",
+      "error": null
+    },
+    {
+      "image_id": "sha256:03378b1619c4ddcfebb0f3941e8fd448fe2754cf9489f13594cb0b40551f5a2d",
+      "tags": [
+        "ghcr.io/multimodal-art-projection/nl2repobench/records:1.0"
+      ],
+      "removed": true,
+      "reason": "Created/pulled by this batch, no container users, not baseline or selected shared runtime.",
+      "error": null
+    },
+    {
+      "image_id": "sha256:d8de6dbe1756b785974c57baf2a033767a6fd0324ff2fd70c861940e6372cd2e",
+      "tags": [
+        "ghcr.io/multimodal-art-projection/nl2repobench/tenacity:1.0"
+      ],
+      "removed": true,
+      "reason": "Created/pulled by this batch, no container users, not baseline or selected shared runtime.",
+      "error": null
+    },
+    {
+      "image_id": "sha256:0a3d8823cb6c1e858a1ac102628af3f6d7c14029ab0933e91ab423963b485035",
+      "tags": [
+        "feature-pydantic__pydantic-e1dca__lp3mw4p__env-main:latest"
+      ],
+      "removed": true,
+      "reason": "Created/pulled by this batch, no container users, not baseline or selected shared runtime.",
+      "error": null
+    },
+    {
+      "image_id": "sha256:858dd13283d10c3a75d3674f98e29078d706c459f0473ba7ddfbcbb5d60301ee",
+      "tags": [
+        "feature-pydantic__pydantic-e1dca__nrks7vk__env-main:latest"
+      ],
+      "removed": true,
+      "reason": "Created/pulled by this batch, no container users, not baseline or selected shared runtime.",
+      "error": null
+    }
+  ],
+  "removed_paths": [
+    {
+      "path": "tasks/batch50/nl2-python-fsutil",
+      "logical_bytes": 63993,
+      "allocated_bytes": 98304,
+      "files": 13
+    },
+    {
+      "path": "tasks/batch50/evo-pydantic__pydantic_v2.7.0_v2.7.1",
+      "logical_bytes": 844253,
+      "allocated_bytes": 884736,
+      "files": 15
+    },
+    {
+      "path": "tasks/batch50/longcli-61810_fs",
+      "logical_bytes": 125311,
+      "allocated_bytes": 172032,
+      "files": 17
+    },
+    {
+      "path": "tasks/batch50/longcli-61810_lock",
+      "logical_bytes": 136634,
+      "allocated_bytes": 180224,
+      "files": 17
+    },
+    {
+      "path": "tasks/batch50/nl2-python-dotenv",
+      "logical_bytes": 55164,
+      "allocated_bytes": 90112,
+      "files": 13
+    },
+    {
+      "path": "tasks/batch50/nl2-funcy",
+      "logical_bytes": 80409,
+      "allocated_bytes": 118784,
+      "files": 13
+    },
+    {
+      "path": "tasks/batch50/feature-pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1",
+      "logical_bytes": 282638,
+      "allocated_bytes": 323584,
+      "files": 15
+    },
+    {
+      "path": "tasks/batch50/longcli-61810_mmap",
+      "logical_bytes": 124177,
+      "allocated_bytes": 167936,
+      "files": 17
+    },
+    {
+      "path": "tasks/batch50/nl2-box",
+      "logical_bytes": 88497,
+      "allocated_bytes": 126976,
+      "files": 13
+    },
+    {
+      "path": "tasks/batch50/feature-pypa__hatch.ff4b4040.test_config.38d2ef18.lv1",
+      "logical_bytes": 219577,
+      "allocated_bytes": 262144,
+      "files": 15
+    },
+    {
+      "path": "tasks/batch50/longcli-cs61_fa24_cats",
+      "logical_bytes": 6329502,
+      "allocated_bytes": 6402048,
+      "files": 30
+    },
+    {
+      "path": "tasks/batch50/nl2-python-slugify",
+      "logical_bytes": 43718,
+      "allocated_bytes": 81920,
+      "files": 13
+    },
+    {
+      "path": "tasks/batch50/nl2-freezegun",
+      "logical_bytes": 78288,
+      "allocated_bytes": 118784,
+      "files": 13
+    },
+    {
+      "path": "tasks/batch50/nl2-markupsafe",
+      "logical_bytes": 35128,
+      "allocated_bytes": 77824,
+      "files": 13
+    },
+    {
+      "path": "tasks/batch50/nl2-schema",
+      "logical_bytes": 32672,
+      "allocated_bytes": 40960,
+      "files": 3
+    },
+    {
+      "path": "tasks/batch50/evo-dask__dask_2023.6.1_2023.7.0",
+      "logical_bytes": 622715,
+      "allocated_bytes": 663552,
+      "files": 15
+    },
+    {
+      "path": "tasks/batch50/evo-dask__dask_2023.8.0_2023.8.1",
+      "logical_bytes": 1057415,
+      "allocated_bytes": 1097728,
+      "files": 15
+    },
+    {
+      "path": "resources/batch50/dask__dask-ca4d1d5830a2",
+      "logical_bytes": 8542621,
+      "allocated_bytes": 8548352,
+      "files": 2
+    },
+    {
+      "path": "resources/batch50/dask__dask-85c99bc20abc",
+      "logical_bytes": 8531068,
+      "allocated_bytes": 8536064,
+      "files": 2
+    },
+    {
+      "path": "resources/batch50/sympy__sympy-c1097516c793",
+      "logical_bytes": 0,
+      "allocated_bytes": 0,
+      "files": 0
+    },
+    {
+      "path": "resources/batch50/runtime-hatch",
+      "logical_bytes": 1574,
+      "allocated_bytes": 8192,
+      "files": 2
+    },
+    {
+      "path": "resources/batch50/pypa__hatch-ff4b4040fe84",
+      "logical_bytes": 5292370,
+      "allocated_bytes": 5300224,
+      "files": 2
+    },
+    {
+      "path": "resources/batch50/runtime-evo-dask",
+      "logical_bytes": 1661,
+      "allocated_bytes": 8192,
+      "files": 2
+    },
+    {
+      "path": "resources/batch50/pydantic__pydantic-7af856a10984",
+      "logical_bytes": 2748382,
+      "allocated_bytes": 2752512,
+      "files": 2
+    },
+    {
+      "path": "resources/batch50/runtime-evo-pydantic-2.18.1",
+      "logical_bytes": 1110,
+      "allocated_bytes": 8192,
+      "files": 2
+    },
+    {
+      "path": "configs/batch50/cache-current.json",
+      "logical_bytes": 399928,
+      "allocated_bytes": 401408,
+      "files": 1
+    },
+    {
+      "path": "configs/batch50/cache-filter-probe.json",
+      "logical_bytes": 165,
+      "allocated_bytes": 4096,
+      "files": 1
+    },
+    {
+      "path": "configs/batch50/cache-regex-probe.json",
+      "logical_bytes": 1088,
+      "allocated_bytes": 4096,
+      "files": 1
+    },
+    {
+      "path": "configs/batch50/cache-cleanup-candidates.json",
+      "logical_bytes": 42381,
+      "allocated_bytes": 45056,
+      "files": 1
+    },
+    {
+      "path": "configs/batch50/catalogue-summary.txt",
+      "logical_bytes": 4219,
+      "allocated_bytes": 8192,
+      "files": 1
+    },
+    {
+      "path": "/private/tmp/agent-loop-50-work",
+      "logical_bytes": 121649710,
+      "allocated_bytes": 139677696,
+      "files": 7404
+    },
+    {
+      "path": "/private/tmp/agent-loop-50-work",
+      "logical_bytes": 0,
+      "allocated_bytes": 0,
+      "files": 2
+    }
+  ],
+  "baseline_preserved": true,
+  "no_global_prune": true,
+  "unused_complete_packages_removed": 16,
+  "partial_import_removed": 1,
+  "model_calls": 0
+}

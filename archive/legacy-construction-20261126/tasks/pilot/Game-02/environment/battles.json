@@ -1,0 +1,30 @@
+{
+  "battles": [
+    {
+      "id": "crossing",
+      "title": "Crossing",
+      "width": 4,
+      "height": 3,
+      "blocked": [
+        {
+          "q": 1,
+          "r": 1
+        }
+      ],
+      "cores": [
+        {
+          "id": "a-core",
+          "side": "A",
+          "q": 0,
+          "r": 1
+        },
+        {
+          "id": "b-core",
+          "side": "B",
+          "q": 3,
+          "r": 0
+        }
+      ]
+    }
+  ]
+}

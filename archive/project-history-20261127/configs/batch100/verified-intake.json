@@ -1,0 +1,25 @@
+{
+  "old_integrity": "PASS:50 frozen Harbor packages, native controls, zero solver calls",
+  "new_verified": 50,
+  "combined": 100,
+  "new_source_counts": {
+    "FeatureBench V1.1": 15,
+    "SWE-bench Pro V2": 1,
+    "SciCode": 7,
+    "NL2RepoBench": 24,
+    "SWE-Marathon": 2,
+    "LongCLI-Bench": 1
+  },
+  "new_difficulty_counts": {
+    "hard": 20,
+    "easy": 8,
+    "medium": 22
+  },
+  "new_evidence_counts": {
+    "A": 19,
+    "B": 31
+  },
+  "locked_sample_size": 10,
+  "deep_review_verified": false,
+  "additional_model_calls": 0
+}

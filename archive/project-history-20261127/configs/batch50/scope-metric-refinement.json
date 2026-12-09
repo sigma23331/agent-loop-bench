@@ -1,0 +1,486 @@
+{
+  "reason": "Apply source-code exclusion lessons uniformly before final selection; no model results used.",
+  "changes": [
+    {
+      "benchmark": "FeatureBench V1.1",
+      "instance_id": "sympy__sympy.c1097516.test_puiseux.cd575f09.lv1",
+      "before": "hard",
+      "after": "medium",
+      "authored_lines": 1166,
+      "excluded": {
+        "tests_docs": 2,
+        "bundled_vendor": 0,
+        "dependency_metadata": 0,
+        "generated": 0
+      }
+    },
+    {
+      "benchmark": "SWE-EVO",
+      "instance_id": "modin-project__modin_0.24.0_0.24.1",
+      "before": "medium",
+      "after": "easy",
+      "authored_lines": 42,
+      "excluded": {
+        "tests_docs": 4,
+        "bundled_vendor": 0,
+        "dependency_metadata": 0,
+        "generated": 0
+      }
+    },
+    {
+      "benchmark": "SWE-EVO",
+      "instance_id": "scikit-learn__scikit-learn_0.20.1_0.20.2",
+      "before": "hard",
+      "after": "medium",
+      "authored_lines": 92,
+      "excluded": {
+        "tests_docs": 535,
+        "bundled_vendor": 0,
+        "dependency_metadata": 0,
+        "generated": 0
+      }
+    },
+    {
+      "benchmark": "SWE-bench Pro V2",
+      "instance_id": "instance_ansible__ansible-34db57a47f875d11c4068567b9ec7ace174ec4cf-v1055803c3a812189a1133297f7f5468579283f86",
+      "before": "medium",
+      "after": "easy",
+      "authored_lines": 25,
+      "excluded": {
+        "tests_docs": 4,
+        "bundled_vendor": 0,
+        "dependency_metadata": 0,
+        "generated": 0
+      }
+    },
+    {
+      "benchmark": "SWE-bench Pro V2",
+      "instance_id": "instance_ansible__ansible-3db08adbb1cc6aa9941be5e0fc810132c6e1fa4b-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+      "before": "medium",
+      "after": "easy",
+      "authored_lines": 34,
+      "excluded": {
+        "tests_docs": 12,
+        "bundled_vendor": 0,
+        "dependency_metadata": 0,
+        "generated": 0
+      }
+    },
+    {
+      "benchmark": "SWE-bench Pro V2",
+      "instance_id": "instance_ansible__ansible-de01db08d00c8d2438e1ba5989c313ba16a145b0-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+      "before": "medium",
+      "after": "easy",
+      "authored_lines": 50,
+      "excluded": {
+        "tests_docs": 1,
+        "bundled_vendor": 0,
+        "dependency_metadata": 0,
+        "generated": 0
+      }
+    },
+    {
+      "benchmark": "SWE-bench Pro V2",
+      "instance_id": "instance_ansible__ansible-fb144c44144f8bd3542e71f5db62b6d322c7bd85-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+      "before": "medium",
+      "after": "easy",
+      "authored_lines": 51,
+      "excluded": {
+        "tests_docs": 16,
+        "bundled_vendor": 0,
+        "dependency_metadata": 0,
+        "generated": 0
+      }
+    },
+    {
+      "benchmark": "SWE-bench Pro V2",
+      "instance_id": "instance_flipt-io__flipt-0fd09def402258834b9d6c0eaa6d3b4ab93b4446",
+      "before": "medium",
+      "after": "easy",
+      "authored_lines": 69,
+      "excluded": {
+        "tests_docs": 12,
+        "bundled_vendor": 0,
+        "dependency_metadata": 0,
+        "generated": 287
+      }
+    },
+    {
+      "benchmark": "SWE-bench Pro V2",
+      "instance_id": "instance_flipt-io__flipt-72d06db14d58692bfb4d07b1aa745a37b35956f3",
+      "before": "medium",
+      "after": "easy",
+      "authored_lines": 55,
+      "excluded": {
+        "tests_docs": 4,
+        "bundled_vendor": 0,
+        "dependency_metadata": 0,
+        "generated": 0
+      }
+    },
+    {
+      "benchmark": "SWE-bench Pro V2",
+      "instance_id": "instance_flipt-io__flipt-967855b429f749c28c112b8cb1b15bc79157f973",
+      "before": "hard",
+      "after": "medium",
+      "authored_lines": 38,
+      "excluded": {
+        "tests_docs": 4,
+        "bundled_vendor": 0,
+        "dependency_metadata": 0,
+        "generated": 1440
+      }
+    },
+    {
+      "benchmark": "SWE-bench Pro V2",
+      "instance_id": "instance_flipt-io__flipt-9d25c18b79bc7829a6fb08ec9e8793d5d17e2868",
+      "before": "hard",
+      "after": "medium",
+      "authored_lines": 343,
+      "excluded": {
+        "tests_docs": 0,
+        "bundled_vendor": 0,
+        "dependency_metadata": 0,
+        "generated": 538
+      }
+    },
+    {
+      "benchmark": "SWE-bench Pro V2",
+      "instance_id": "instance_flipt-io__flipt-b2170346dc37cf42fda1386cd630f24821ad2ac5",
+      "before": "medium",
+      "after": "easy",
+      "authored_lines": 29,
+      "excluded": {
+        "tests_docs": 1,
+        "bundled_vendor": 0,
+        "dependency_metadata": 0,
+        "generated": 0
+      }
+    },
+    {
+      "benchmark": "SWE-bench Pro V2",
+      "instance_id": "instance_flipt-io__flipt-cf06f4ebfab7fa21eed3e5838592e8e44566957f",
+      "before": "hard",
+      "after": "medium",
+      "authored_lines": 11,
+      "excluded": {
+        "tests_docs": 0,
+        "bundled_vendor": 0,
+        "dependency_metadata": 0,
+        "generated": 1314
+      }
+    },
+    {
+      "benchmark": "SWE-bench Pro V2",
+      "instance_id": "instance_flipt-io__flipt-e50808c03e4b9d25a6a78af9c61a3b1616ea356b",
+      "before": "hard",
+      "after": "medium",
+      "authored_lines": 536,
+      "excluded": {
+        "tests_docs": 50,
+        "bundled_vendor": 0,
+        "dependency_metadata": 2,
+        "generated": 0
+      }
+    },
+    {
+      "benchmark": "SWE-bench Pro V2",
+      "instance_id": "instance_flipt-io__flipt-e88e93990e3ec1e7697754b423decc510d5dd5fe",
+      "before": "medium",
+      "after": "easy",
+      "authored_lines": 6,
+      "excluded": {
+        "tests_docs": 0,
+        "bundled_vendor": 0,
+        "dependency_metadata": 0,
+        "generated": 175
+      }
+    },
+    {
+      "benchmark": "SWE-bench Pro V2",
+      "instance_id": "instance_flipt-io__flipt-e91615cf07966da41756017a7d571f9fc0fdbe80",
+      "before": "hard",
+      "after": "medium",
+      "authored_lines": 675,
+      "excluded": {
+        "tests_docs": 103,
+        "bundled_vendor": 0,
+        "dependency_metadata": 0,
+        "generated": 0
+      }
+    },
+    {
+      "benchmark": "SWE-bench Pro V2",
+      "instance_id": "instance_future-architect__vuls-8659668177f1feb65963db7a967347a79c5f9c40",
+      "before": "medium",
+      "after": "easy",
+      "authored_lines": 69,
+      "excluded": {
+        "tests_docs": 0,
+        "bundled_vendor": 0,
+        "dependency_metadata": 35,
+        "generated": 0
+      }
+    },
+    {
+      "benchmark": "SWE-bench Pro V2",
+      "instance_id": "instance_future-architect__vuls-a76302c11174ca081f656c63a000ffa746e350af",
+      "before": "medium",
+      "after": "easy",
+      "authored_lines": 32,
+      "excluded": {
+        "tests_docs": 0,
+        "bundled_vendor": 0,
+        "dependency_metadata": 20,
+        "generated": 0
+      }
+    },
+    {
+      "benchmark": "SWE-bench Pro V2",
+      "instance_id": "instance_future-architect__vuls-ad2edbb8448e2c41a097f1c0b52696c0f6c5924d",
+      "before": "hard",
+      "after": "medium",
+      "authored_lines": 689,
+      "excluded": {
+        "tests_docs": 0,
+        "bundled_vendor": 0,
+        "dependency_metadata": 515,
+        "generated": 0
+      }
+    },
+    {
+      "benchmark": "SWE-bench Pro V2",
+      "instance_id": "instance_gravitational__teleport-288c5519ce0dec9622361a5e5d6cd36aa2d9e348",
+      "before": "hard",
+      "after": "medium",
+      "authored_lines": 39,
+      "excluded": {
+        "tests_docs": 3,
+        "bundled_vendor": 0,
+        "dependency_metadata": 0,
+        "generated": 1081
+      }
+    },
+    {
+      "benchmark": "SWE-bench Pro V2",
+      "instance_id": "instance_gravitational__teleport-3587cca7840f636489449113969a5066025dd5bf",
+      "before": "hard",
+      "after": "easy",
+      "authored_lines": 65,
+      "excluded": {
+        "tests_docs": 25,
+        "bundled_vendor": 1259,
+        "dependency_metadata": 3,
+        "generated": 0
+      }
+    },
+    {
+      "benchmark": "SWE-bench Pro V2",
+      "instance_id": "instance_protonmail__webclients-0d0267c4438cf378bda90bc85eed3a3615871ac4",
+      "before": "medium",
+      "after": "hard",
+      "authored_lines": 798,
+      "excluded": {
+        "tests_docs": 0,
+        "bundled_vendor": 0,
+        "dependency_metadata": 0,
+        "generated": 0
+      }
+    },
+    {
+      "benchmark": "SWE-bench Pro V2",
+      "instance_id": "instance_qutebrowser__qutebrowser-0aa57e4f7243024fa4bba8853306691b5dbd77b3-v5149fcda2a9a6fe1d35dfed1bade1444a11ef271",
+      "before": "medium",
+      "after": "easy",
+      "authored_lines": 49,
+      "excluded": {
+        "tests_docs": 10,
+        "bundled_vendor": 0,
+        "dependency_metadata": 0,
+        "generated": 0
+      }
+    },
+    {
+      "benchmark": "SWE-bench Pro V2",
+      "instance_id": "instance_qutebrowser__qutebrowser-16de05407111ddd82fa12e54389d532362489da9-v363c8a7e5ccdf6968fc7ab84a2053ac78036691d",
+      "before": "medium",
+      "after": "easy",
+      "authored_lines": 83,
+      "excluded": {
+        "tests_docs": 19,
+        "bundled_vendor": 0,
+        "dependency_metadata": 0,
+        "generated": 0
+      }
+    },
+    {
+      "benchmark": "SWE-bench Pro V2",
+      "instance_id": "instance_qutebrowser__qutebrowser-305e7c96d5e2fdb3b248b27dfb21042fb2b7e0b8-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+      "before": "medium",
+      "after": "easy",
+      "authored_lines": 27,
+      "excluded": {
+        "tests_docs": 1,
+        "bundled_vendor": 0,
+        "dependency_metadata": 0,
+        "generated": 0
+      }
+    },
+    {
+      "benchmark": "SWE-bench Pro V2",
+      "instance_id": "instance_qutebrowser__qutebrowser-473a15f7908f2bb6d670b0e908ab34a28d8cf7e2-v363c8a7e5ccdf6968fc7ab84a2053ac78036691d",
+      "before": "medium",
+      "after": "easy",
+      "authored_lines": 83,
+      "excluded": {
+        "tests_docs": 19,
+        "bundled_vendor": 0,
+        "dependency_metadata": 0,
+        "generated": 0
+      }
+    },
+    {
+      "benchmark": "SWE-bench Pro V2",
+      "instance_id": "instance_qutebrowser__qutebrowser-52708364b5f91e198defb022d1a5b4b3ebd9b563-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+      "before": "medium",
+      "after": "easy",
+      "authored_lines": 49,
+      "excluded": {
+        "tests_docs": 6,
+        "bundled_vendor": 0,
+        "dependency_metadata": 0,
+        "generated": 0
+      }
+    },
+    {
+      "benchmark": "SWE-bench Pro V2",
+      "instance_id": "instance_qutebrowser__qutebrowser-7f9713b20f623fc40473b7167a082d6db0f0fd40-va0fd88aac89cde702ec1ba84877234da33adce8a",
+      "before": "medium",
+      "after": "easy",
+      "authored_lines": 61,
+      "excluded": {
+        "tests_docs": 2,
+        "bundled_vendor": 0,
+        "dependency_metadata": 0,
+        "generated": 0
+      }
+    },
+    {
+      "benchmark": "SWE-bench Pro V2",
+      "instance_id": "instance_qutebrowser__qutebrowser-85b867fe8d4378c8e371f055c70452f546055854-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+      "before": "medium",
+      "after": "easy",
+      "authored_lines": 93,
+      "excluded": {
+        "tests_docs": 13,
+        "bundled_vendor": 0,
+        "dependency_metadata": 0,
+        "generated": 0
+      }
+    },
+    {
+      "benchmark": "SWE-bench Pro V2",
+      "instance_id": "instance_qutebrowser__qutebrowser-8cd06741bb56cdca49f5cdc0542da97681154315-v5149fcda2a9a6fe1d35dfed1bade1444a11ef271",
+      "before": "medium",
+      "after": "easy",
+      "authored_lines": 50,
+      "excluded": {
+        "tests_docs": 9,
+        "bundled_vendor": 0,
+        "dependency_metadata": 0,
+        "generated": 0
+      }
+    },
+    {
+      "benchmark": "SWE-bench Pro V2",
+      "instance_id": "instance_qutebrowser__qutebrowser-99029144b5109bb1b2a53964a7c129e009980cd9-va0fd88aac89cde702ec1ba84877234da33adce8a",
+      "before": "medium",
+      "after": "easy",
+      "authored_lines": 72,
+      "excluded": {
+        "tests_docs": 5,
+        "bundled_vendor": 0,
+        "dependency_metadata": 0,
+        "generated": 0
+      }
+    },
+    {
+      "benchmark": "SWE-bench Pro V2",
+      "instance_id": "instance_qutebrowser__qutebrowser-9b71c1ea67a9e7eb70dd83214d881c2031db6541-v363c8a7e5ccdf6968fc7ab84a2053ac78036691d",
+      "before": "medium",
+      "after": "easy",
+      "authored_lines": 83,
+      "excluded": {
+        "tests_docs": 19,
+        "bundled_vendor": 0,
+        "dependency_metadata": 0,
+        "generated": 0
+      }
+    },
+    {
+      "benchmark": "SWE-bench Pro V2",
+      "instance_id": "instance_qutebrowser__qutebrowser-e15d26630934d0b6415ed2295ac42fd570a57620-va0fd88aac89cde702ec1ba84877234da33adce8a",
+      "before": "medium",
+      "after": "easy",
+      "authored_lines": 27,
+      "excluded": {
+        "tests_docs": 5,
+        "bundled_vendor": 0,
+        "dependency_metadata": 0,
+        "generated": 0
+      }
+    },
+    {
+      "benchmark": "SWE-bench Pro V2",
+      "instance_id": "instance_qutebrowser__qutebrowser-ec2dcfce9eee9f808efc17a1b99e227fc4421dea-v5149fcda2a9a6fe1d35dfed1bade1444a11ef271",
+      "before": "medium",
+      "after": "easy",
+      "authored_lines": 70,
+      "excluded": {
+        "tests_docs": 26,
+        "bundled_vendor": 0,
+        "dependency_metadata": 0,
+        "generated": 0
+      }
+    },
+    {
+      "benchmark": "SWE-bench Pro V2",
+      "instance_id": "instance_qutebrowser__qutebrowser-ed19d7f58b2664bb310c7cb6b52c5b9a06ea60b2-v059c6fdc75567943479b23ebca7c07b5e9a7f34c",
+      "before": "medium",
+      "after": "easy",
+      "authored_lines": 29,
+      "excluded": {
+        "tests_docs": 5,
+        "bundled_vendor": 0,
+        "dependency_metadata": 0,
+        "generated": 0
+      }
+    },
+    {
+      "benchmark": "SWE-bench Pro V2",
+      "instance_id": "instance_qutebrowser__qutebrowser-ef5ba1a0360b39f9eff027fbdc57f363597c3c3b-v363c8a7e5ccdf6968fc7ab84a2053ac78036691d",
+      "before": "medium",
+      "after": "easy",
+      "authored_lines": 83,
+      "excluded": {
+        "tests_docs": 19,
+        "bundled_vendor": 0,
+        "dependency_metadata": 0,
+        "generated": 0
+      }
+    },
+    {
+      "benchmark": "SWE-bench Pro V2",
+      "instance_id": "instance_qutebrowser__qutebrowser-ff1c025ad3210506fc76e1f604d8c8c27637d88e-v363c8a7e5ccdf6968fc7ab84a2053ac78036691d",
+      "before": "medium",
+      "after": "easy",
+      "authored_lines": 93,
+      "excluded": {
+        "tests_docs": 2,
+        "bundled_vendor": 0,
+        "dependency_metadata": 0,
+        "generated": 0
+      }
+    }
+  ]
+}

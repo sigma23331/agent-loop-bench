@@ -1,0 +1,226 @@
+[
+  {
+    "source": "nl2",
+    "instance_id": "jsonlines"
+  },
+  {
+    "source": "nl2",
+    "instance_id": "retrying"
+  },
+  {
+    "source": "evo",
+    "instance_id": "pydantic__pydantic_v2.7.1_v2.7.2"
+  },
+  {
+    "source": "feature",
+    "instance_id": "pypa__packaging.013f3b03.test_metadata.e00b5801.lv1"
+  },
+  {
+    "source": "nl2",
+    "instance_id": "deslib"
+  },
+  {
+    "source": "feature",
+    "instance_id": "mwaskom__seaborn.7001ebe7.test_scales.d9dcdef6.lv1"
+  },
+  {
+    "source": "feature",
+    "instance_id": "mwaskom__seaborn.7001ebe7.test_statistics.0f2ae277.lv1"
+  },
+  {
+    "source": "feature",
+    "instance_id": "mwaskom__seaborn.7001ebe7.test_distributions.f700676d.lv1"
+  },
+  {
+    "source": "feature",
+    "instance_id": "mwaskom__seaborn.7001ebe7.test_line.25304a8b.lv1"
+  },
+  {
+    "source": "feature",
+    "instance_id": "mwaskom__seaborn.7001ebe7.test_bar.123ed709.lv1"
+  },
+  {
+    "source": "nl2",
+    "instance_id": "pytorch-grad-cam"
+  },
+  {
+    "source": "nl2",
+    "instance_id": "stable-baselines3"
+  },
+  {
+    "source": "nl2",
+    "instance_id": "more-Itertools"
+  },
+  {
+    "source": "feature",
+    "instance_id": "mwaskom__seaborn.7001ebe7.test_relational.f23eb542.lv1"
+  },
+  {
+    "source": "feature",
+    "instance_id": "mwaskom__seaborn.7001ebe7.test_plot.b645d353.lv1"
+  },
+  {
+    "source": "feature",
+    "instance_id": "mwaskom__seaborn.7001ebe7.test_algorithms.1f0181c2.lv1"
+  },
+  {
+    "source": "scicode",
+    "instance_id": "9"
+  },
+  {
+    "source": "scicode",
+    "instance_id": "16"
+  },
+  {
+    "source": "scicode",
+    "instance_id": "23"
+  },
+  {
+    "source": "scicode",
+    "instance_id": "31"
+  },
+  {
+    "source": "scicode",
+    "instance_id": "45"
+  },
+  {
+    "source": "scicode",
+    "instance_id": "57"
+  },
+  {
+    "source": "scicode",
+    "instance_id": "8"
+  },
+  {
+    "source": "nl2",
+    "instance_id": "sortedcontainers"
+  },
+  {
+    "source": "nl2",
+    "instance_id": "tsfresh"
+  },
+  {
+    "source": "nl2",
+    "instance_id": "flask-restful"
+  },
+  {
+    "source": "nl2",
+    "instance_id": "databases"
+  },
+  {
+    "source": "evo",
+    "instance_id": "iterative__dvc_3.43.1_3.44.0"
+  },
+  {
+    "source": "evo",
+    "instance_id": "modin-project__modin_0.27.0_0.27.1"
+  },
+  {
+    "source": "feature",
+    "instance_id": "sphinx-doc__sphinx.e347e59c.test_ext_doctest.530dec5f.lv1"
+  },
+  {
+    "source": "feature",
+    "instance_id": "Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1"
+  },
+  {
+    "source": "feature",
+    "instance_id": "mlflow__mlflow.93dab383.test_numpy_dataset.1beaad57.lv1"
+  },
+  {
+    "source": "feature",
+    "instance_id": "pydata__xarray.97f3a746.test_treenode.aa8ba777.lv1"
+  },
+  {
+    "source": "nl2",
+    "instance_id": "deepdiff"
+  },
+  {
+    "source": "nl2",
+    "instance_id": "pandarallel"
+  },
+  {
+    "source": "nl2",
+    "instance_id": "tablib"
+  },
+  {
+    "source": "nl2",
+    "instance_id": "xlrd"
+  },
+  {
+    "source": "nl2",
+    "instance_id": "cachier"
+  },
+  {
+    "source": "nl2",
+    "instance_id": "ydata-profiling"
+  },
+  {
+    "source": "nl2",
+    "instance_id": "graphneuralnetwork"
+  },
+  {
+    "source": "nl2",
+    "instance_id": "pytz"
+  },
+  {
+    "source": "evo",
+    "instance_id": "dask__dask_2024.3.1_2024.4.0"
+  },
+  {
+    "source": "evo",
+    "instance_id": "iterative__dvc_3.15.0_3.15.1"
+  },
+  {
+    "source": "longcli",
+    "instance_id": "ap1400_2_hw26"
+  },
+  {
+    "source": "longcli",
+    "instance_id": "cmu15_445_p0"
+  },
+  {
+    "source": "feature",
+    "instance_id": "pydata__xarray.97f3a746.test_range_index.7b95ba66.lv1"
+  },
+  {
+    "source": "feature",
+    "instance_id": "pydata__xarray.97f3a746.test_backends_chunks.fa55f68a.lv1"
+  },
+  {
+    "source": "feature",
+    "instance_id": "mlflow__mlflow.93dab383.test_trace_manager.bb95fbcd.lv1"
+  },
+  {
+    "source": "feature",
+    "instance_id": "mlflow__mlflow.93dab383.test_file_store_logged_model.a9596c54.lv1"
+  },
+  {
+    "source": "feature",
+    "instance_id": "mlflow__mlflow.93dab383.test_dependencies_schema.7019486f.lv1"
+  },
+  {
+    "source": "pro",
+    "instance_id": "instance_NodeBB__NodeBB-76c6e30282906ac664f2c9278fc90999b27b1f48-vd59a5728dfc977f44533186ace531248c2917516"
+  },
+  {
+    "source": "pro",
+    "instance_id": "instance_navidrome__navidrome-0130c6dc13438b48cf0fdfab08a89e357b5517c9"
+  },
+  {
+    "source": "pro",
+    "instance_id": "instance_internetarchive__openlibrary-0a90f9f0256e4f933523e9842799e39f95ae29ce-v76304ecdb3a5954fcf13feb710e8c40fcf24b73c"
+  },
+  {
+    "source": "pro",
+    "instance_id": "instance_element-hq__element-web-33e8edb3d508d6eefb354819ca693b7accc695e7"
+  },
+  {
+    "source": "pro",
+    "instance_id": "instance_flipt-io__flipt-292fdaca9be39e6a921aaa8874c011d0fdd3e874"
+  },
+  {
+    "source": "pro",
+    "instance_id": "instance_navidrome__navidrome-27875ba2dd1673ddf8affca526b0664c12c3b98b"
+  }
+]

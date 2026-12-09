@@ -1,0 +1,27 @@
+{
+  "image_id": "sha256:3bab2a3b7a93d9cfe85af44dffeeedc876e77720b821963e9dca0f75d17a86fa",
+  "architecture": "amd64",
+  "repo_digests": [
+    "reference-bench-audit-evo-requests@sha256:3bab2a3b7a93d9cfe85af44dffeeedc876e77720b821963e9dca0f75d17a86fa"
+  ],
+  "python": "/opt/miniconda3/envs/testbed/bin/python",
+  "source_image": "reference-bench-audit-evo-requests:20261126",
+  "dependencies": [
+    "certifi==2024.8.30",
+    "charset-normalizer==2.0.12",
+    "exceptiongroup @ file:///croot/exceptiongroup_1706031385326/work",
+    "idna==3.10",
+    "iniconfig @ file:///home/linux1/recipes/ci/iniconfig_1610983019677/work",
+    "packaging @ file:///croot/packaging_1720101850331/work",
+    "pluggy @ file:///tmp/build/80754af9/pluggy_1648024445381/work",
+    "pytest @ file:///croot/pytest_1717793244625/work",
+    "pytest-mock==3.14.0",
+    "requests @ file:///testbed",
+    "tomli @ file:///opt/conda/conda-bld/tomli_1657175507142/work",
+    "urllib3==1.26.20"
+  ],
+  "pip_freeze_exit_code": 0,
+  "runner_sha256": "5ae08c821e086a04251316f08a4c7c0e7fdcac2a6a39b2156f5e869d1538626c",
+  "task_prompt_sha256": "520a74dd2bfc5a9e5166012168968d36dd87344d6571ca2f6051179d48c3d184",
+  "note": "Exact local image fingerprint retained; reconstructed environments must pass controls again after rebuilding."
+}

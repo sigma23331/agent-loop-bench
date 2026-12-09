@@ -1,0 +1,21 @@
+{
+  "checked_at": "2026-11-27T08:42:15.789978+00:00",
+  "reason": "50 frozen; stop scheduling reserves and drain active checks",
+  "actions": [
+    {
+      "pid": 53315,
+      "state": "stop_new_work_requested",
+      "queue": "configs/batch100/additional-queue.json"
+    },
+    {
+      "pid": 32088,
+      "state": "stop_new_work_requested",
+      "queue": "configs/batch100/wave3.json"
+    }
+  ],
+  "active_at_request": [
+    "nl2-emoji",
+    "pro-instance_navidrome__navidrome-0130c6dc13438b48cf0fdfab08a89e357b5517c9",
+    "pro-instance_NodeBB__NodeBB-76c6e30282906ac664f2c9278fc90999b27b1f48-vd59a5728dfc977f44533186ace531248c2917516"
+  ]
+}

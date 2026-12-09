@@ -1,0 +1,178 @@
+[
+  {
+    "task_id": "nl2-markdownify",
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/markdownify:1.0",
+    "image_id": "sha256:65c016ba9b1503f1c33cb01a732dc877fb43ed1a65e700f5cbab721bb06c499b",
+    "removed": true,
+    "reason": "Per-task official image can be re-pulled; local task and original tests retained.",
+    "observed_free_bytes_delta": 8192
+  },
+  {
+    "task_id": "nl2-tinydb",
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/tinydb:1.0",
+    "image_id": "sha256:3db19fe6b19b93ed836def4c78e351fc95454018a3978057ffdf99e3bb2ff1cc",
+    "removed": true,
+    "reason": "Per-task official image can be re-pulled; local task and original tests retained.",
+    "observed_free_bytes_delta": -8192
+  },
+  {
+    "task_id": "nl2-parse",
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/parse:1.0",
+    "image_id": "sha256:b62739aff75c836823bf0140ae6db4d329beb74cf79cdb170ed5adb85966ee18",
+    "removed": true,
+    "reason": "Per-task official image can be re-pulled; local task and original tests retained.",
+    "observed_free_bytes_delta": -53248
+  },
+  {
+    "task_id": "nl2-justext",
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/justext:1.0",
+    "image_id": "sha256:8f5f01415624b39a05c64ea288f714f8be74ea4d58c2e0149dc02b148da67082",
+    "removed": true,
+    "reason": "Per-task official image can be re-pulled; local task and original tests retained.",
+    "observed_free_bytes_delta": -36864
+  },
+  {
+    "task_id": "nl2-unidecode",
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/unidecode:1.0",
+    "image_id": "sha256:941e1824c14fd13d4d67c457badbd2eaf2ed39459ee75582e9f9bf31f340a795",
+    "removed": true,
+    "reason": "Per-task official image can be re-pulled; local task and original tests retained.",
+    "observed_free_bytes_delta": -32768
+  },
+  {
+    "task_id": "nl2-python-slugify",
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/python-slugify:1.0",
+    "image_id": "sha256:a5124fec018d540e2201a687ee16d5748be5ac9c38981cb7a9e746b0dc76a83c",
+    "removed": true,
+    "reason": "Per-task official image can be re-pulled; local task and original tests retained.",
+    "observed_free_bytes_delta": -3436544
+  },
+  {
+    "task_id": "nl2-markupsafe",
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/markupsafe:1.0",
+    "image_id": "sha256:9a385b240fa9430e853999c19e0bfe3a648287dd19f5c41e3d16ff18d3407d76",
+    "removed": true,
+    "reason": "Per-task official image can be re-pulled; local task and original tests retained.",
+    "observed_free_bytes_delta": -4096
+  },
+  {
+    "task_id": "nl2-python-fsutil",
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/python-fsutil:1.0",
+    "image_id": "sha256:3094bacae5c910e6bdc2d72d76346bbef8d5fbbbc3e1b45594a0a708227e85b6",
+    "removed": true,
+    "reason": "Per-task official image can be re-pulled; local task and original tests retained.",
+    "observed_free_bytes_delta": -2682880
+  },
+  {
+    "task_id": "pro-ansible__ansible-a20a52701402a12f91396549df04ac55809f68e9-v1055803c3a812189a1133297f7f5468579283f86",
+    "image": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_ansible__ansible-a20a52701402a12f91396549df04ac55809f68e9-v1055803c3a812189a1133297f7f5468579283f86",
+    "image_id": "sha256:def3f762805c27b2b2df593411725e7c71b74c8ff67663cd6d69b51756afeabf",
+    "removed": true,
+    "reason": "Per-task official image can be re-pulled; local task and original tests retained.",
+    "observed_free_bytes_delta": -1495040
+  },
+  {
+    "task_id": "nl2-schedule-master",
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/schedule-master:1.0",
+    "image_id": "sha256:903e864b08437cacb1dbf4305f6ecc1443d09c6af7a714e2d81c4c5fee2d6677",
+    "removed": true,
+    "reason": "Per-task official image can be re-pulled; local task and original tests retained.",
+    "observed_free_bytes_delta": -7651328
+  },
+  {
+    "task_id": "nl2-python-dotenv",
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/python-dotenv:1.0",
+    "image_id": "sha256:f604ad8f1f95679d3d78463ca6c23be1a4ca92f6a55769c2f5d60f4031dae0a0",
+    "removed": true,
+    "reason": "Per-task official image can be re-pulled; local task and original tests retained.",
+    "observed_free_bytes_delta": -4612096
+  },
+  {
+    "task_id": "nl2-funcy",
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/funcy:1.0",
+    "image_id": "sha256:76ebd62df511fa695050585d0d4a8222d742ba1a451349e683857815d0aa5189",
+    "removed": true,
+    "reason": "Per-task official image can be re-pulled; local task and original tests retained.",
+    "observed_free_bytes_delta": -4063232
+  },
+  {
+    "task_id": "nl2-frontmatter",
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/frontmatter:1.0",
+    "image_id": "sha256:5e9697f2e453edaf6ba058444547515d11c17e2d7079e4e1d9c42851b8fed0b5",
+    "removed": true,
+    "reason": "Per-task official image can be re-pulled; local task and original tests retained.",
+    "observed_free_bytes_delta": -2408448
+  },
+  {
+    "task_id": "nl2-cerberus",
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/cerberus:1.0",
+    "image_id": "sha256:b097a72dfc814cc9cd26a418a4a413e2ea6bafafbef6e567413976ed70fba946",
+    "removed": true,
+    "reason": "Per-task official image can be re-pulled; local task and original tests retained.",
+    "observed_free_bytes_delta": -1007616
+  },
+  {
+    "task_id": "nl2-fuzzywuzzy",
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/fuzzywuzzy:1.0",
+    "image_id": "sha256:108be49ca52d07b24d49566a517556f906c6de4e3674f30fb992452efdd7c563",
+    "removed": true,
+    "reason": "Per-task official image can be re-pulled; local task and original tests retained.",
+    "observed_free_bytes_delta": -430080
+  },
+  {
+    "task_id": "nl2-box",
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/box:1.0",
+    "image_id": "sha256:216814b130e1822af7721203bc14c3aa0bcc100a643659db6d29ec07f9b3bd3f",
+    "removed": true,
+    "reason": "Per-task official image can be re-pulled; local task and original tests retained.",
+    "observed_free_bytes_delta": -1433600
+  },
+  {
+    "task_id": "nl2-math-verify",
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/math-verify:1.0",
+    "image_id": "sha256:09eeca141f24aa13c6b33dae1c255f086b4916f41cbd8cb99ca0541d7c63ce02",
+    "removed": true,
+    "reason": "Per-task official image can be re-pulled; local task and original tests retained.",
+    "observed_free_bytes_delta": -1232896
+  },
+  {
+    "task_id": "nl2-freezegun",
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/freezegun:1.0",
+    "image_id": "sha256:c3525ea5c356aea4bd8e2ebef5f44db9fe9e1fbe40173ae270057d8c7641e3d5",
+    "removed": true,
+    "reason": "Per-task official image can be re-pulled; local task and original tests retained.",
+    "observed_free_bytes_delta": -3620864
+  },
+  {
+    "task_id": "nl2-python-pathspec",
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/python-pathspec:1.0",
+    "image_id": "sha256:8e05b4044ed04d3c6a39dd4a468be773baaed5fb06ce8fe6dd861d30198dcb43",
+    "removed": true,
+    "reason": "Per-task official image can be re-pulled; local task and original tests retained.",
+    "observed_free_bytes_delta": -1077248
+  },
+  {
+    "task_id": "pro-ansible__ansible-3889ddeb4b780ab4bac9ca2e75f8c1991bcabe83-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "image": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_ansible__ansible-3889ddeb4b780ab4bac9ca2e75f8c1991bcabe83-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "image_id": "sha256:5c8bdf5e74e55a3826319d098749112a5698f935617ec95c3d614031f6e5bee0",
+    "removed": true,
+    "reason": "Per-task official image can be re-pulled; local task and original tests retained.",
+    "observed_free_bytes_delta": -724992
+  },
+  {
+    "task_id": "pro-ansible__ansible-c616e54a6e23fa5616a1d56d243f69576164ef9b-v1055803c3a812189a1133297f7f5468579283f86",
+    "image": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_ansible__ansible-c616e54a6e23fa5616a1d56d243f69576164ef9b-v1055803c3a812189a1133297f7f5468579283f86",
+    "image_id": "sha256:5dcfd958ed7d0de1c6c8b5d8e226d11288c2228bf2e3bf1db807ad5db6a02a7f",
+    "removed": true,
+    "reason": "Per-task official image can be re-pulled; local task and original tests retained.",
+    "observed_free_bytes_delta": -1196032
+  },
+  {
+    "task_id": "nl2-aiofiles",
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/aiofiles:1.0",
+    "image_id": "sha256:c2c5990b82801b434d40d0be1fb21ae8b914a2336ff2486ebc7ea622924e4e7a",
+    "removed": true,
+    "reason": "Per-task official image can be re-pulled; local task and original tests retained.",
+    "observed_free_bytes_delta": -909312
+  }
+]

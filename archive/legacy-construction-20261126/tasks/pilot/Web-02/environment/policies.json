@@ -1,0 +1,62 @@
+{
+  "policies": [
+    {
+      "id": "air",
+      "title": "Air Quality",
+      "type": "Environment",
+      "published": "2025-01-10",
+      "relevance": 80,
+      "summary": "Air inspection rules",
+      "body": "Inspect emissions each month.",
+      "observations": [
+        {
+          "month": "2025-01",
+          "assessed": 100,
+          "compliant": 80
+        },
+        {
+          "month": "2025-02",
+          "assessed": 100,
+          "compliant": 90
+        }
+      ]
+    },
+    {
+      "id": "bank",
+      "title": "Bank Reporting",
+      "type": "Finance",
+      "published": "2025-02-01",
+      "relevance": 90,
+      "summary": "Quarterly bank reports",
+      "body": "Submit complete reports.",
+      "observations": [
+        {
+          "month": "2025-01",
+          "assessed": 100,
+          "compliant": 50
+        },
+        {
+          "month": "2025-02",
+          "assessed": 100,
+          "compliant": 70
+        }
+      ]
+    },
+    {
+      "id": "site",
+      "title": "Site Safety",
+      "type": "Safety",
+      "published": "2024-12-01",
+      "relevance": 70,
+      "summary": "Workplace inspection rules",
+      "body": "Record safety inspections.",
+      "observations": [
+        {
+          "month": "2025-01",
+          "assessed": 100,
+          "compliant": 90
+        }
+      ]
+    }
+  ]
+}

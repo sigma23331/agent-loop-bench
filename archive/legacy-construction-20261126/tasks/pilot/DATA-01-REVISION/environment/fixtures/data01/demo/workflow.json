@@ -1,0 +1,42 @@
+{
+  "jobs": [
+    {
+      "name": "merge",
+      "deps": [
+        "left",
+        "right"
+      ],
+      "inputs": [],
+      "argv": [
+        "/fixtures/data01/worker",
+        "merge",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "name": "right",
+      "deps": [],
+      "inputs": [
+        "inputs/right.txt"
+      ],
+      "argv": [
+        "/fixtures/data01/worker",
+        "copy",
+        "inputs/right.txt"
+      ]
+    },
+    {
+      "name": "left",
+      "deps": [],
+      "inputs": [
+        "inputs/left.txt"
+      ],
+      "argv": [
+        "/fixtures/data01/worker",
+        "copy",
+        "inputs/left.txt"
+      ]
+    }
+  ]
+}

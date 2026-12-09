@@ -1,0 +1,12 @@
+PREPARED 66 ELIGIBLE 57
+BY_SOURCE {'SWE-EVO': 2, 'FeatureBench V1.1': 10, 'LongCLI-Bench': 9, 'NL2RepoBench': 26, 'SWE-bench Pro V2': 10}
+BY_TIER {'easy': 11, 'medium': 30, 'hard': 16}
+PENDING evo-dask__dask_2023.6.1_2023.7.0 Reference did not pass
+PENDING evo-dask__dask_2023.8.0_2023.8.1 Reference did not pass
+PENDING evo-pydantic__pydantic_v2.7.0_v2.7.1 Reference did not pass
+PENDING feature-pypa__hatch.ff4b4040.test_config.38d2ef18.lv1 Reference did not pass
+PENDING feature-pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1 Reference did not pass
+PENDING longcli-61810_fs Original starter fails P2P regression/integrity checks
+PENDING longcli-61810_lock nop: verifier did not produce a scored result; Original starter fails P2P regression/integrity checks
+PENDING longcli-61810_mmap Original starter fails P2P regression/integrity checks
+PENDING longcli-cs61_fa24_cats Original starter fails P2P regression/integrity checks

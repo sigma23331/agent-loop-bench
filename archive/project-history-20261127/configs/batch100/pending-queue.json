@@ -1,0 +1,124 @@
+[
+  {
+    "source": "nl2",
+    "instance_id": "retrying",
+    "selection_reason": "补领域或分散仓库家族。公开题提供空仓库起点和原验收。",
+    "benchmark": "NL2RepoBench",
+    "repository": "retrying",
+    "task_form": "from_scratch",
+    "difficulty": "medium",
+    "metrics": {
+      "explicit_api_definitions": 43,
+      "declared_test_cases": 23,
+      "prompt_characters": 30106,
+      "production_code_lines": 0
+    },
+    "reference_kind": "unavailable",
+    "status": "catalogued",
+    "difficulty_confidence": "low",
+    "static_only": true,
+    "previous_project_domain": "通用工具、配置与数据结构",
+    "previous_software_form": "Python 库 / SDK",
+    "selection_hash": "862f89d1c55c52196c958e734867cd6d58ae0b710d2359e7f89b304933e3b7ee",
+    "old_reserve": false,
+    "old_repository_peers": [],
+    "rank": 71
+  },
+  {
+    "source": "nl2",
+    "instance_id": "cachier",
+    "selection_reason": "补领域或分散仓库家族。公开题提供空仓库起点和原验收。",
+    "benchmark": "NL2RepoBench",
+    "repository": "cachier",
+    "task_form": "from_scratch",
+    "difficulty": "hard",
+    "metrics": {
+      "explicit_api_definitions": 143,
+      "declared_test_cases": 180,
+      "prompt_characters": 112995,
+      "production_code_lines": 0
+    },
+    "reference_kind": "unavailable",
+    "status": "catalogued",
+    "difficulty_confidence": "low",
+    "static_only": true,
+    "previous_project_domain": "通用工具、配置与数据结构",
+    "previous_software_form": "Python 库 / SDK",
+    "selection_hash": "49ab23af95a3984ae5af8ffe76a376a0661eb435d225ecea6b2910623f0b144e",
+    "old_reserve": false,
+    "old_repository_peers": [],
+    "rank": 72
+  },
+  {
+    "source": "marathon",
+    "instance_id": "jax-pytorch-rewrite",
+    "selection_reason": "P1 原生 Harbor 实现题；首题跑通后才考虑引入更多。",
+    "benchmark": "SWE-Marathon",
+    "difficulty": "unclassified",
+    "rank": 73,
+    "selection_hash": "d586d50685780ff5ed45298a84910fcb04227071699bcd4d9f524e1ef16095c9"
+  },
+  {
+    "source": "scicode",
+    "instance_id": "9",
+    "selection_reason": "P1 科学编码；须交付函数，使用发布版输入与数值断言。",
+    "benchmark": "SciCode",
+    "difficulty": "unclassified",
+    "rank": 74,
+    "selection_hash": "348d33665af11a0b872d4691c46f4faebfdbb090e74245c6981dd8d927ad0c2c"
+  },
+  {
+    "source": "scicode",
+    "instance_id": "16",
+    "selection_reason": "P1 科学编码；须交付函数，使用发布版输入与数值断言。",
+    "benchmark": "SciCode",
+    "difficulty": "unclassified",
+    "rank": 75,
+    "selection_hash": "affa70113e04cdd8f41e425bfc26544cedaedcd9ad26a0a16ec6699f1cb8bcbb"
+  },
+  {
+    "source": "scicode",
+    "instance_id": "23",
+    "selection_reason": "P1 科学编码；须交付函数，使用发布版输入与数值断言。",
+    "benchmark": "SciCode",
+    "difficulty": "unclassified",
+    "rank": 76,
+    "selection_hash": "74361e5d78d452a82fa1df70c4a9bf9e95c84a2c917898f3d0d4ff174a1af186"
+  },
+  {
+    "source": "scicode",
+    "instance_id": "31",
+    "selection_reason": "P1 科学编码；须交付函数，使用发布版输入与数值断言。",
+    "benchmark": "SciCode",
+    "difficulty": "unclassified",
+    "rank": 77,
+    "selection_hash": "528f91c42c35f5879571f1838a1a21188b0168507c97183dbef2bcc2d0303e59"
+  },
+  {
+    "source": "scicode",
+    "instance_id": "45",
+    "selection_reason": "P1 科学编码；须交付函数，使用发布版输入与数值断言。",
+    "benchmark": "SciCode",
+    "difficulty": "unclassified",
+    "rank": 78,
+    "selection_hash": "6398fef2b3ae15bf7a10572acb2ca703acfb7b77274a7e479a4f481ce013abb0"
+  },
+  {
+    "source": "scicode",
+    "instance_id": "57",
+    "selection_reason": "P1 科学编码；须交付函数，使用发布版输入与数值断言。",
+    "benchmark": "SciCode",
+    "difficulty": "unclassified",
+    "rank": 79,
+    "selection_hash": "b0ce544cba126129f3929d5a81eda56a07e16ac02f0bedbc435cac708224d242"
+  },
+  {
+    "source": "scicode",
+    "instance_id": "8",
+    "selection_reason": "P1 科学编码；须交付函数，使用发布版输入与数值断言。",
+    "benchmark": "SciCode",
+    "difficulty": "unclassified",
+    "rank": 80,
+    "selection_hash": "194c336d69ca4c4a6e601a8befe9f89df13f1567ba5d2b5e17585fc95ca7b635"
+  }
+]

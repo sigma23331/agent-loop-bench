@@ -1,0 +1,66 @@
+--- a/pkg/api/souin.go
++++ b/pkg/api/souin.go
+@@ -212,6 +212,7 @@
+ 
+ // HandleRequest will handle the request
+ func (s *SouinAPI) HandleRequest(w http.ResponseWriter, r *http.Request) {
++	if r.URL.Path == "/souin-api/souin/invalidate" || strings.HasSuffix(r.URL.Path, s.GetBasePath()+"/invalidate") { s.batchInvalidate(w,r); return }
+ 	res := []byte{}
+ 	compile := regexp.MustCompile(s.GetBasePath()+"/.+").FindString(r.RequestURI) != ""
+ 	switch r.Method {
+--- a/pkg/middleware/middleware.go
++++ b/pkg/middleware/middleware.go
+@@ -388,6 +388,7 @@
+ 						hn := strings.Split(hname, ":")
+ 						vhs.Set(hn[0], rq.Header.Get(hn[0]))
+ 					}
++					storage.PublishFill(rq, s.Storers, variedKey, providers.ResponseGroups(s.SurrogateKeyStorer, res.Header), func() {
+ 					if upstreamStorerTarget := res.Header.Get("X-Souin-Storer"); upstreamStorerTarget != "" {
+ 						res.Header.Del("X-Souin-Storer")
+ 
+@@ -438,9 +439,7 @@
+ 					wg.Wait()
+ 					if len(fails) < s.storersLen {
+ 						if !s.Configuration.IsSurrogateDisabled() {
+-							go func(rs http.Response, key string) {
+-								_ = s.SurrogateKeyStorer.Store(&rs, key, uri)
+-							}(res, variedKey)
++							_ = s.SurrogateKeyStorer.Store(&res, variedKey, uri)
+ 						}
+ 
+ 						status += "; stored"
+@@ -449,6 +448,7 @@
+ 					if len(fails) > 0 {
+ 						status += strings.Join(fails, "")
+ 					}
++					})
+ 				}
+ 			}
+ 
+@@ -498,7 +498,7 @@
+ 		}
+ 	}()
+ 
+-	singleflightCacheKey := cachedKey
++	singleflightCacheKey := fmt.Sprintf("%s@%d", cachedKey, storage.FillGeneration(rq))
+ 	if s.Configuration.GetDefaultCache().IsCoalescingDisable() || disableCoalescing {
+ 		singleflightCacheKey += uuid.NewString()
+ 	}
+@@ -580,7 +580,7 @@
+ 	s.Configuration.GetLogger().Debug("Revalidate the request with the upstream server")
+ 	prometheus.Increment(prometheus.RequestRevalidationCounter)
+ 
+-	singleflightCacheKey := cachedKey
++	singleflightCacheKey := fmt.Sprintf("%s@%d", cachedKey, storage.FillGeneration(rq))
+ 	if s.Configuration.GetDefaultCache().IsCoalescingDisable() {
+ 		singleflightCacheKey += uuid.NewString()
+ 	}
+@@ -734,6 +734,8 @@
+ 		return nil
+ 	}
+ 
++	rq, finishFill := storage.BeginFill(rq, s.Storers)
++	defer finishFill()
+ 	req := s.context.SetBaseContext(rq)
+ 	cacheName := req.Context().Value(context.CacheName).(string)
+ 

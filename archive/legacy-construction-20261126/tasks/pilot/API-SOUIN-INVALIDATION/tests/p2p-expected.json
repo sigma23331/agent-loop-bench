@@ -1,0 +1,160 @@
+{
+  ".": [
+    "github.com/darkweak/souin/context::Test_CacheContext_SetContext",
+    "github.com/darkweak/souin/context::Test_CacheContext_SetupContext",
+    "github.com/darkweak/souin/context::Test_Context_Init",
+    "github.com/darkweak/souin/context::Test_Context_SetBaseContext",
+    "github.com/darkweak/souin/context::Test_Context_SetContext",
+    "github.com/darkweak/souin/context::Test_GetContext",
+    "github.com/darkweak/souin/context::Test_GraphQLContext_SetContext",
+    "github.com/darkweak/souin/context::Test_GraphQLContext_SetupContext",
+    "github.com/darkweak/souin/context::Test_KeyContext_SetContext",
+    "github.com/darkweak/souin/context::Test_KeyContext_SetupContext",
+    "github.com/darkweak/souin/context::Test_MethodContext_SetContext",
+    "github.com/darkweak/souin/context::Test_MethodContext_SetupContext",
+    "github.com/darkweak/souin/context::Test_ModeContext_SetupContext",
+    "github.com/darkweak/souin/context::Test_TimeoutContext_SetContext",
+    "github.com/darkweak/souin/context::Test_TimeoutContext_SetupContext",
+    "github.com/darkweak/souin/integration::TestBaselineAPIContracts",
+    "github.com/darkweak/souin/integration::TestBaselineAgeMetadataTrust",
+    "github.com/darkweak/souin/integration::TestBaselineBypassAndUncacheable",
+    "github.com/darkweak/souin/integration::TestBaselineCacheRoundTrip",
+    "github.com/darkweak/souin/integration::TestBaselineConfigurationRoundTrip",
+    "github.com/darkweak/souin/integration::TestBaselineOriginFailure",
+    "github.com/darkweak/souin/integration::TestBaselineRFCNegotiation",
+    "github.com/darkweak/souin/integration::TestBaselineStorageLifecycle",
+    "github.com/darkweak/souin/integration::TestBaselineVaryIsolation",
+    "github.com/darkweak/souin/integration::TestBaselineWriterProtocol",
+    "github.com/darkweak/souin/pkg/api/prometheus::Test_Add",
+    "github.com/darkweak/souin/pkg/api/prometheus::Test_Increment",
+    "github.com/darkweak/souin/pkg/api/prometheus::Test_Run",
+    "github.com/darkweak/souin/pkg/api/prometheus::Test_push",
+    "github.com/darkweak/souin/pkg/rfc::TestGetCacheKeyFromCtx",
+    "github.com/darkweak/souin/pkg/rfc::TestHitStaleCache",
+    "github.com/darkweak/souin/pkg/rfc::TestSetRequestCacheStatus",
+    "github.com/darkweak/souin/pkg/rfc::TestValidateCacheControl",
+    "github.com/darkweak/souin/pkg/rfc::Test_ValidateMaxAgeCachedResponse",
+    "github.com/darkweak/souin/pkg/rfc::Test_ValidateMaxStaleCachedResponse",
+    "github.com/darkweak/souin/pkg/surrogate/providers::TestBaseStorage_ParseHeaders",
+    "github.com/darkweak/souin/pkg/surrogate/providers::TestBaseStorage_Purge",
+    "github.com/darkweak/souin/pkg/surrogate/providers::TestBaseStorage_Store",
+    "github.com/darkweak/souin/pkg/surrogate/providers::TestBaseStorage_Store_Load",
+    "github.com/darkweak/souin/pkg/surrogate/providers::TestSurrogateFactory"
+  ],
+  "plugins/beego": [
+    "github.com/darkweak/souin/plugins/beego::Test_NewHTTPCache",
+    "github.com/darkweak/souin/plugins/beego::Test_SouinBeegoPlugin_Middleware",
+    "github.com/darkweak/souin/plugins/beego::Test_SouinBeegoPlugin_Middleware_APIHandle",
+    "github.com/darkweak/souin/plugins/beego::Test_SouinBeegoPlugin_Middleware_CannotHandle"
+  ],
+  "plugins/caddy": [
+    "github.com/darkweak/souin/plugins/caddy::TestAPIPlatformInvalidation",
+    "github.com/darkweak/souin/plugins/caddy::TestAgeHeader",
+    "github.com/darkweak/souin/plugins/caddy::TestAllowedAdditionalStatusCode",
+    "github.com/darkweak/souin/plugins/caddy::TestAuthenticatedRoute",
+    "github.com/darkweak/souin/plugins/caddy::TestBypassWithExpiresAndRevalidate",
+    "github.com/darkweak/souin/plugins/caddy::TestCacheableStatusCode",
+    "github.com/darkweak/souin/plugins/caddy::TestCoalescing",
+    "github.com/darkweak/souin/plugins/caddy::TestComplexQuery",
+    "github.com/darkweak/souin/plugins/caddy::TestDisabledVaryHandler",
+    "github.com/darkweak/souin/plugins/caddy::TestESITags",
+    "github.com/darkweak/souin/plugins/caddy::TestExpires",
+    "github.com/darkweak/souin/plugins/caddy::TestHead",
+    "github.com/darkweak/souin/plugins/caddy::TestHugeMaxAgeHandler",
+    "github.com/darkweak/souin/plugins/caddy::TestKeyGeneration",
+    "github.com/darkweak/souin/plugins/caddy::TestMaxAge",
+    "github.com/darkweak/souin/plugins/caddy::TestMaxBodyByte",
+    "github.com/darkweak/souin/plugins/caddy::TestMaxStale",
+    "github.com/darkweak/souin/plugins/caddy::TestMinimal",
+    "github.com/darkweak/souin/plugins/caddy::TestMustRevalidate",
+    "github.com/darkweak/souin/plugins/caddy::TestNotHandledRoute",
+    "github.com/darkweak/souin/plugins/caddy::TestQueryString",
+    "github.com/darkweak/souin/plugins/caddy::TestRange",
+    "github.com/darkweak/souin/plugins/caddy::TestSMaxAge",
+    "github.com/darkweak/souin/plugins/caddy::TestSetCookieNotStored",
+    "github.com/darkweak/souin/plugins/caddy::TestStaleIfError",
+    "github.com/darkweak/souin/plugins/caddy::TestTimeout",
+    "github.com/darkweak/souin/plugins/caddy::TestVaryHandler",
+    "github.com/darkweak/souin/plugins/caddy::Test_ETags"
+  ],
+  "plugins/chi": [
+    "github.com/darkweak/souin/plugins/chi::Test_NewHTTPCache",
+    "github.com/darkweak/souin/plugins/chi::Test_SouinChiPlugin_Middleware",
+    "github.com/darkweak/souin/plugins/chi::Test_SouinChiPlugin_Middleware_APIHandle",
+    "github.com/darkweak/souin/plugins/chi::Test_SouinChiPlugin_Middleware_CannotHandle"
+  ],
+  "plugins/dotweb": [
+    "github.com/darkweak/souin/plugins/dotweb::Test_NewHTTPCache",
+    "github.com/darkweak/souin/plugins/dotweb::Test_SouinDotwebPlugin_Middleware",
+    "github.com/darkweak/souin/plugins/dotweb::Test_SouinDotwebPlugin_Middleware_APIHandle",
+    "github.com/darkweak/souin/plugins/dotweb::Test_SouinDotwebPlugin_Middleware_CannotHandle"
+  ],
+  "plugins/echo": [
+    "github.com/darkweak/souin/plugins/echo::Test_New",
+    "github.com/darkweak/souin/plugins/echo::Test_SouinEchoPlugin_Process",
+    "github.com/darkweak/souin/plugins/echo::Test_SouinEchoPlugin_Process_APIHandle",
+    "github.com/darkweak/souin/plugins/echo::Test_SouinEchoPlugin_Process_CannotHandle"
+  ],
+  "plugins/fiber": [
+    "github.com/darkweak/souin/plugins/fiber::Test_NewHTTPCache",
+    "github.com/darkweak/souin/plugins/fiber::Test_SouinFiberPlugin_Middleware",
+    "github.com/darkweak/souin/plugins/fiber::Test_SouinFiberPlugin_Middleware_APIHandle",
+    "github.com/darkweak/souin/plugins/fiber::Test_SouinFiberPlugin_Middleware_CannotHandle"
+  ],
+  "plugins/gin": [
+    "github.com/darkweak/souin/plugins/gin::Test_New",
+    "github.com/darkweak/souin/plugins/gin::Test_SouinGinPlugin_Process",
+    "github.com/darkweak/souin/plugins/gin::Test_SouinGinPlugin_Process_CannotHandle"
+  ],
+  "plugins/go-zero": [
+    "github.com/darkweak/souin/plugins/go-zero::Test_NewHTTPCache",
+    "github.com/darkweak/souin/plugins/go-zero::Test_SouinGoZeroPlugin_Middleware",
+    "github.com/darkweak/souin/plugins/go-zero::Test_SouinGoZeroPlugin_Middleware_APIHandle",
+    "github.com/darkweak/souin/plugins/go-zero::Test_SouinGoZeroPlugin_Middleware_CannotHandle"
+  ],
+  "plugins/goa": [
+    "github.com/darkweak/souin/plugins/goa::Test_NewHTTPCache",
+    "github.com/darkweak/souin/plugins/goa::Test_SouinGoaPlugin_Middleware",
+    "github.com/darkweak/souin/plugins/goa::Test_SouinGoaPlugin_Middleware_APIHandle",
+    "github.com/darkweak/souin/plugins/goa::Test_SouinGoaPlugin_Middleware_CannotHandle"
+  ],
+  "plugins/goyave": [
+    "github.com/darkweak/souin/plugins/goyave::TestHttpCacheMiddlewareTestSuite",
+    "github.com/darkweak/souin/plugins/goyave::Test_NewHTTPCache"
+  ],
+  "plugins/hertz": [
+    "github.com/darkweak/souin/plugins/hertz::TestAllowedMethodsRequest",
+    "github.com/darkweak/souin/plugins/hertz::TestGetDefaultRequest",
+    "github.com/darkweak/souin/plugins/hertz::TestGetExcludedRequest"
+  ],
+  "plugins/kratos": [
+    "github.com/darkweak/souin/plugins/kratos::Test_HttpcacheKratosPlugin_NewHTTPCacheFilter",
+    "github.com/darkweak/souin/plugins/kratos::Test_HttpcacheKratosPlugin_NewHTTPCacheFilterHandler",
+    "github.com/darkweak/souin/plugins/kratos::Test_HttpcacheKratosPlugin_NewHTTPCacheFilter_API",
+    "github.com/darkweak/souin/plugins/kratos::Test_HttpcacheKratosPlugin_NewHTTPCacheFilter_Excluded",
+    "github.com/darkweak/souin/plugins/kratos::Test_HttpcacheKratosPlugin_NewHTTPCacheFilter_Mutation",
+    "github.com/darkweak/souin/plugins/kratos::Test_ParseConfiguration"
+  ],
+  "plugins/roadrunner": [
+    "github.com/darkweak/souin/plugins/roadrunner::Test_ParseConfiguration",
+    "github.com/darkweak/souin/plugins/roadrunner::Test_Plugin_Init",
+    "github.com/darkweak/souin/plugins/roadrunner::Test_Plugin_Middleware",
+    "github.com/darkweak/souin/plugins/roadrunner::Test_Plugin_Middleware_API",
+    "github.com/darkweak/souin/plugins/roadrunner::Test_Plugin_Middleware_Excluded",
+    "github.com/darkweak/souin/plugins/roadrunner::Test_Plugin_Middleware_Mutation",
+    "github.com/darkweak/souin/plugins/roadrunner::Test_Plugin_Middleware_Stale"
+  ],
+  "plugins/souin": [
+    "github.com/darkweak/souin/plugins/souin/providers::TestCommonProvider_LoadFromConfigFile",
+    "github.com/darkweak/souin/plugins/souin/providers::TestCommonProvider_LoadFromConfigFile2",
+    "github.com/darkweak/souin/plugins/souin/providers::TestCommonProvider_LoadFromConfigFile3",
+    "github.com/darkweak/souin/plugins/souin/providers::TestCommonProvider_LoadFromConfigFile4",
+    "github.com/darkweak/souin/plugins/souin/providers::TestInitProviders"
+  ],
+  "plugins/webgo": [
+    "github.com/darkweak/souin/plugins/webgo::Test_NewHTTPCache",
+    "github.com/darkweak/souin/plugins/webgo::Test_SouinWebgoPlugin_Middleware",
+    "github.com/darkweak/souin/plugins/webgo::Test_SouinWebgoPlugin_Middleware_APIHandle",
+    "github.com/darkweak/souin/plugins/webgo::Test_SouinWebgoPlugin_Middleware_CannotHandle"
+  ]
+}

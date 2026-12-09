@@ -1,0 +1,103 @@
+[
+  {
+    "module": ".",
+    "packages": [
+      "./context",
+      "./integration",
+      "./pkg/api/prometheus",
+      "./pkg/rfc",
+      "./pkg/surrogate/providers"
+    ]
+  },
+  {
+    "module": "plugins/beego",
+    "packages": [
+      "./."
+    ]
+  },
+  {
+    "module": "plugins/caddy",
+    "packages": [
+      "./."
+    ]
+  },
+  {
+    "module": "plugins/chi",
+    "packages": [
+      "./."
+    ]
+  },
+  {
+    "module": "plugins/dotweb",
+    "packages": [
+      "./."
+    ]
+  },
+  {
+    "module": "plugins/echo",
+    "packages": [
+      "./."
+    ]
+  },
+  {
+    "module": "plugins/fiber",
+    "packages": [
+      "./."
+    ]
+  },
+  {
+    "module": "plugins/gin",
+    "packages": [
+      "./."
+    ]
+  },
+  {
+    "module": "plugins/go-zero",
+    "packages": [
+      "./."
+    ]
+  },
+  {
+    "module": "plugins/goa",
+    "packages": [
+      "./."
+    ]
+  },
+  {
+    "module": "plugins/goyave",
+    "packages": [
+      "./."
+    ]
+  },
+  {
+    "module": "plugins/hertz",
+    "packages": [
+      "./."
+    ]
+  },
+  {
+    "module": "plugins/kratos",
+    "packages": [
+      "./."
+    ]
+  },
+  {
+    "module": "plugins/roadrunner",
+    "packages": [
+      "./."
+    ]
+  },
+  {
+    "module": "plugins/souin",
+    "packages": [
+      "./.",
+      "./providers"
+    ]
+  },
+  {
+    "module": "plugins/webgo",
+    "packages": [
+      "./."
+    ]
+  }
+]

@@ -1,0 +1,30 @@
+#!/usr/bin/env python3
+import os
+from pathlib import Path
+import sys
+
+
+def main():
+    job = os.environ["JF_JOB"]
+    output = Path(os.environ["JF_OUTPUT"])
+    output_dir = Path(os.environ["JF_OUTPUT_DIR"])
+    if log := os.environ.get("FIXTURE_LOG"):
+        with open(log, "a", encoding="utf-8") as stream:
+            stream.write(job + "\n")
+
+    action, *arguments = sys.argv[1:]
+    if action == "copy":
+        data = Path(arguments[0]).read_bytes()
+        if job == "right" and data == b"FAIL\n":
+            output.write_bytes(b"PARTIAL\n")
+            return 7
+    elif action == "merge":
+        data = b"".join((output_dir / f"{dep}.txt").read_bytes() for dep in arguments)
+    else:
+        raise ValueError(f"unknown fixture action: {action}")
+    output.write_bytes(data)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

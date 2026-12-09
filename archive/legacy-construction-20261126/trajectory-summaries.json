@@ -1,0 +1,959 @@
+[
+  {
+    "path": "runs/20261122T033449Z-pilot-fixed-qb66ry46/Web-01/opencode/b8/jobs/trial/Web-01__JmBb8pL/agent/trajectory.json",
+    "sha256": "3a796a2d8530f9413e830aec89d72c53edd39d992a9aa0778abf5ab1838820df",
+    "complete_trajectory_retained": false,
+    "step_count": 8,
+    "tool_call_counts": {
+      "bash": 7,
+      "todowrite": 1,
+      "write": 4
+    },
+    "final_metrics": {
+      "total_prompt_tokens": 134601,
+      "total_completion_tokens": 7077,
+      "total_cached_tokens": 123904,
+      "total_cost_usd": 0.014909262,
+      "total_steps": 8
+    },
+    "metadata": null
+  },
+  {
+    "path": "runs/20261122T031444Z-pilot-fixed-_qgut2gy/DATA-01/claude-code/b4/jobs/trial/DATA-01__Cr62uHC/agent/trajectory.json",
+    "sha256": "b85affdf987265a44c933b893bc5656fc4f509f7b50b5a3f843a08f12325c69c",
+    "complete_trajectory_retained": false,
+    "step_count": 6,
+    "tool_call_counts": {
+      "Bash": 3,
+      "Write": 1
+    },
+    "final_metrics": {
+      "total_prompt_tokens": 55776,
+      "total_completion_tokens": 5048,
+      "total_cached_tokens": 42880,
+      "total_cost_usd": 0.21212000000000003,
+      "total_steps": 6,
+      "extra": {
+        "service_tiers": [
+          "standard"
+        ],
+        "total_cache_creation_input_tokens": 0,
+        "total_cache_read_input_tokens": 42880
+      }
+    },
+    "metadata": null
+  },
+  {
+    "path": "runs/20261122T073612Z-pilot-fixed-wj_nd2yr/Web-02/claude-code/b16/jobs/trial/Web-02__hpD4vKW/agent/trajectory.json",
+    "sha256": "483fab7df99686f5d179e8ef0f62a9a18a34d0aaea64089101229a46951c5f44",
+    "complete_trajectory_retained": false,
+    "step_count": 18,
+    "tool_call_counts": {
+      "Bash": 15,
+      "Write": 2,
+      "Edit": 2
+    },
+    "final_metrics": {
+      "total_prompt_tokens": 547337,
+      "total_completion_tokens": 32739,
+      "total_cached_tokens": 518656,
+      "total_cost_usd": 1.221208,
+      "total_steps": 18,
+      "extra": {
+        "service_tiers": [
+          "standard"
+        ],
+        "total_cache_creation_input_tokens": 0,
+        "total_cache_read_input_tokens": 518656
+      }
+    },
+    "metadata": null
+  },
+  {
+    "path": "runs/20261123T065022Z-pilot-fixed-mwm4rpn2/DATA-01-LONG/claude-code/b50/jobs/trial/DATA-01-LONG__hzo2jsq/agent/trajectory.json",
+    "sha256": "695e8ca2b7359991d54a19cd9b1e8396b1f11cf6fedd22f7bcfc045625179fec",
+    "complete_trajectory_retained": false,
+    "step_count": 18,
+    "tool_call_counts": {
+      "Bash": 12,
+      "Write": 3,
+      "Edit": 3
+    },
+    "final_metrics": {
+      "total_prompt_tokens": 738974,
+      "total_completion_tokens": 55463,
+      "total_cached_tokens": 719360,
+      "total_cost_usd": 1.844325,
+      "total_steps": 18,
+      "extra": {
+        "service_tiers": [
+          "standard"
+        ],
+        "total_cache_creation_input_tokens": 0,
+        "total_cache_read_input_tokens": 719360
+      }
+    },
+    "metadata": null
+  },
+  {
+    "path": "runs/20261121T080556Z-pilot-fixed-gox6r_3f/DATA-01/claude-code/b8/jobs/trial/DATA-01__wEUxAeN/agent/trajectory.json",
+    "sha256": "2a152264cf105898c9338f8a02a5aa2d3219ce12947140d440b115a199c349f5",
+    "complete_trajectory_retained": false,
+    "step_count": 9,
+    "tool_call_counts": {
+      "Bash": 6,
+      "Write": 1
+    },
+    "final_metrics": {
+      "total_prompt_tokens": 137953,
+      "total_completion_tokens": 7983,
+      "total_cached_tokens": 123776,
+      "total_cost_usd": 0.332348,
+      "total_steps": 9,
+      "extra": {
+        "service_tiers": [
+          "standard"
+        ],
+        "total_cache_creation_input_tokens": 0,
+        "total_cache_read_input_tokens": 123776
+      }
+    },
+    "metadata": null
+  },
+  {
+    "path": "runs/20261121T080556Z-pilot-fixed-gox6r_3f/API-01/claude-code/b8/jobs/trial/API-01__h9FQSKv/agent/trajectory.json",
+    "sha256": "3766f9b8b5d7287d53b4c9df1f800c2ca405a11fec9c4573f4488e0d0fb79251",
+    "complete_trajectory_retained": false,
+    "step_count": 10,
+    "tool_call_counts": {
+      "Bash": 8,
+      "Write": 1
+    },
+    "final_metrics": {
+      "total_prompt_tokens": 153961,
+      "total_completion_tokens": 9246,
+      "total_cached_tokens": 138112,
+      "total_cost_usd": 0.379451,
+      "total_steps": 10,
+      "extra": {
+        "service_tiers": [
+          "standard"
+        ],
+        "total_cache_creation_input_tokens": 0,
+        "total_cache_read_input_tokens": 138112
+      }
+    },
+    "metadata": null
+  },
+  {
+    "path": "runs/20261121T080556Z-pilot-fixed-gox6r_3f/TUI-01/claude-code/b8/jobs/trial/TUI-01__ZuQ62Mc/agent/trajectory.json",
+    "sha256": "18d3777e38c746a113f4946b81e7ecfedb77064643d026a4472b44a48a3b753d",
+    "complete_trajectory_retained": false,
+    "step_count": 10,
+    "tool_call_counts": {
+      "Bash": 7,
+      "Write": 1
+    },
+    "final_metrics": {
+      "total_prompt_tokens": 196207,
+      "total_completion_tokens": 19138,
+      "total_cached_tokens": 181760,
+      "total_cost_usd": 0.641565,
+      "total_steps": 10,
+      "extra": {
+        "service_tiers": [
+          "standard"
+        ],
+        "total_cache_creation_input_tokens": 0,
+        "total_cache_read_input_tokens": 181760
+      }
+    },
+    "metadata": null
+  },
+  {
+    "path": "runs/20261121T080556Z-pilot-fixed-gox6r_3f/DATA-02/claude-code/b8/jobs/trial/DATA-02__SEnE8P9/agent/trajectory.json",
+    "sha256": "37cb3a1832ce8daad67305c2755945c68590434b5299b88df1ec2871eb7dd9d2",
+    "complete_trajectory_retained": false,
+    "step_count": 10,
+    "tool_call_counts": {
+      "Bash": 6,
+      "Write": 2
+    },
+    "final_metrics": {
+      "total_prompt_tokens": 305317,
+      "total_completion_tokens": 33710,
+      "total_cached_tokens": 287488,
+      "total_cost_usd": 1.0756389999999998,
+      "total_steps": 10,
+      "extra": {
+        "service_tiers": [
+          "standard"
+        ],
+        "total_cache_creation_input_tokens": 0,
+        "total_cache_read_input_tokens": 287488
+      }
+    },
+    "metadata": null
+  },
+  {
+    "path": "runs/20261121T080556Z-pilot-fixed-gox6r_3f/API-02/claude-code/b8/jobs/trial/API-02__yhaBt6H/agent/trajectory.json",
+    "sha256": "1051375a38d3e3afedc2ed1bd1dce269096ba0f01a8777fa14e0af337d1f296c",
+    "complete_trajectory_retained": false,
+    "step_count": 10,
+    "tool_call_counts": {
+      "Bash": 7,
+      "Write": 1
+    },
+    "final_metrics": {
+      "total_prompt_tokens": 181998,
+      "total_completion_tokens": 18573,
+      "total_cached_tokens": 166400,
+      "total_cost_usd": 0.625515,
+      "total_steps": 10,
+      "extra": {
+        "service_tiers": [
+          "standard"
+        ],
+        "total_cache_creation_input_tokens": 0,
+        "total_cache_read_input_tokens": 166400
+      }
+    },
+    "metadata": null
+  },
+  {
+    "path": "runs/20261121T080556Z-pilot-fixed-gox6r_3f/TUI-02/claude-code/b8/jobs/trial/TUI-02__8Vcyjjk/agent/trajectory.json",
+    "sha256": "dfa5913dddb2b3a768c2a9e91770d458cc2db20b48d1a5188b7e0290fa205636",
+    "complete_trajectory_retained": false,
+    "step_count": 10,
+    "tool_call_counts": {
+      "Bash": 8
+    },
+    "final_metrics": {
+      "total_prompt_tokens": 178392,
+      "total_completion_tokens": 11139,
+      "total_cached_tokens": 156032,
+      "total_cost_usd": 0.468291,
+      "total_steps": 10,
+      "extra": {
+        "service_tiers": [
+          "standard"
+        ],
+        "total_cache_creation_input_tokens": 0,
+        "total_cache_read_input_tokens": 156032
+      }
+    },
+    "metadata": null
+  },
+  {
+    "path": "runs/long-horizon-pipeline-validation/20261123T134553Z-pilot-fixed-7dqk9avf/NL2R-SORTED-04/claude-code/b50/jobs/trial/NL2R-SORTED-04__tZ4orqv/agent/trajectory.json",
+    "sha256": "1c1f7f7778a332c704adca33f8d87b6f6615d50600a774112c7d29e9efe65298",
+    "complete_trajectory_retained": false,
+    "step_count": 52,
+    "tool_call_counts": {
+      "Bash": 40,
+      "Write": 12,
+      "Edit": 5
+    },
+    "final_metrics": {
+      "total_prompt_tokens": 4758466,
+      "total_completion_tokens": 114672,
+      "total_cached_tokens": 4728832,
+      "total_cost_usd": 5.379386000000001,
+      "total_steps": 52,
+      "extra": {
+        "service_tiers": [
+          "standard"
+        ],
+        "total_cache_creation_input_tokens": 0,
+        "total_cache_read_input_tokens": 4728832
+      }
+    },
+    "metadata": null
+  },
+  {
+    "path": "runs/long-horizon-pipeline-validation/20261123T135422Z-pilot-fixed-d0plc1yj/NL2R-VOLUP-02/claude-code/b50/jobs/trial/NL2R-VOLUP-02__UezhBxN/agent/trajectory.json",
+    "sha256": "ee172a9363a146a5c012a9a37e7334169410a89a40e3e3fdb0b9487516e4425e",
+    "complete_trajectory_retained": false,
+    "step_count": 52,
+    "tool_call_counts": {
+      "Bash": 21,
+      "Read": 4,
+      "Write": 12,
+      "Edit": 13
+    },
+    "final_metrics": {
+      "total_prompt_tokens": 7176898,
+      "total_completion_tokens": 188180,
+      "total_cached_tokens": 7135488,
+      "total_cost_usd": 8.479294,
+      "total_steps": 52,
+      "extra": {
+        "service_tiers": [
+          "standard"
+        ],
+        "total_cache_creation_input_tokens": 0,
+        "total_cache_read_input_tokens": 7135488
+      }
+    },
+    "metadata": null
+  },
+  {
+    "path": "runs/long-horizon-pipeline-validation/20261123T133319Z-pilot-fixed-yh6q4pml/NL2R-TINYDB-02/claude-code/b50/jobs/trial/NL2R-TINYDB-02__44KQgef/agent/trajectory.json",
+    "sha256": "68368c2c1df083301def62a1eb5d4331a1a085f1d96c81fa923043b6d86f0842",
+    "complete_trajectory_retained": false,
+    "step_count": 52,
+    "tool_call_counts": {
+      "Bash": 25,
+      "Write": 9,
+      "Edit": 13,
+      "Read": 3
+    },
+    "final_metrics": {
+      "total_prompt_tokens": 5621684,
+      "total_completion_tokens": 146524,
+      "total_cached_tokens": 5592576,
+      "total_cost_usd": 6.604927999999998,
+      "total_steps": 52,
+      "extra": {
+        "service_tiers": [
+          "standard"
+        ],
+        "total_cache_creation_input_tokens": 0,
+        "total_cache_read_input_tokens": 5592576
+      }
+    },
+    "metadata": null
+  },
+  {
+    "path": "runs/20261123T114541Z-pilot-fixed-ye909kud/Web-01-SINGLE/claude-code/unlimited/jobs/trial/Web-01-SINGLE__u6hV4Nj/agent/trajectory.json",
+    "sha256": "3ed557fbe1e1e5f56de8c10db3f9ca6d14e9ea50cd76017f678a42be3e789d90",
+    "complete_trajectory_retained": false,
+    "step_count": 65,
+    "tool_call_counts": {
+      "Bash": 35,
+      "Read": 9,
+      "Write": 5,
+      "Edit": 26
+    },
+    "final_metrics": {
+      "total_prompt_tokens": 8071785,
+      "total_completion_tokens": 199371,
+      "total_cached_tokens": 8020992,
+      "total_cost_usd": 9.248736000000003,
+      "total_steps": 65,
+      "extra": {
+        "service_tiers": [
+          "standard"
+        ],
+        "total_cache_creation_input_tokens": 0,
+        "total_cache_read_input_tokens": 8020992
+      }
+    },
+    "metadata": null
+  },
+  {
+    "path": "runs/20261123T074121Z-pilot-fixed-blsvujj2/Web-01-STAGED/claude-code/b50/jobs/trial/Web-01-STAGED__64bc5CN/agent/trajectory.json",
+    "sha256": "9d75dd857877f414e8753a78214ffa374b070ca6f53d0e9f2c075ea3d63420f1",
+    "complete_trajectory_retained": false,
+    "step_count": 56,
+    "tool_call_counts": {
+      "Bash": 47,
+      "Skill": 1,
+      "Write": 4,
+      "Read": 2
+    },
+    "final_metrics": {
+      "total_prompt_tokens": 4719178,
+      "total_completion_tokens": 144108,
+      "total_cached_tokens": 4654720,
+      "total_cost_usd": 6.252350000000001,
+      "total_steps": 56,
+      "extra": {
+        "service_tiers": [
+          "standard"
+        ],
+        "total_cache_creation_input_tokens": 0,
+        "total_cache_read_input_tokens": 4654720
+      }
+    },
+    "metadata": null
+  },
+  {
+    "path": "runs/20261122T032014Z-pilot-fixed-yi3q92ja/TUI-02/claude-code/b16/attempt-1/jobs/trial/TUI-02__GdUPyVf/agent/trajectory.json",
+    "sha256": "67b54cc2ee433e9c0888a5f8f9c2029416713a14c8e6a7b815031afa0345a73b",
+    "complete_trajectory_retained": false,
+    "step_count": 18,
+    "tool_call_counts": {
+      "Bash": 21
+    },
+    "final_metrics": {
+      "total_prompt_tokens": 482192,
+      "total_completion_tokens": 10634,
+      "total_cached_tokens": 451200,
+      "total_cost_usd": 0.64641,
+      "total_steps": 18,
+      "extra": {
+        "service_tiers": [
+          "standard"
+        ],
+        "total_cache_creation_input_tokens": 0,
+        "total_cache_read_input_tokens": 451200
+      }
+    },
+    "metadata": null
+  },
+  {
+    "path": "runs/20261122T032014Z-pilot-fixed-yi3q92ja/TUI-02/claude-code/b16/attempt-3/jobs/trial/TUI-02__e2fufB8/agent/trajectory.json",
+    "sha256": "7a903cb6ec57431213059c0dce677e116b86d9aa053d208cb60ea3f5a770e66c",
+    "complete_trajectory_retained": false,
+    "step_count": 18,
+    "tool_call_counts": {
+      "Bash": 17
+    },
+    "final_metrics": {
+      "total_prompt_tokens": 501474,
+      "total_completion_tokens": 21797,
+      "total_cached_tokens": 475648,
+      "total_cost_usd": 0.911879,
+      "total_steps": 18,
+      "extra": {
+        "service_tiers": [
+          "standard"
+        ],
+        "total_cache_creation_input_tokens": 0,
+        "total_cache_read_input_tokens": 475648
+      }
+    },
+    "metadata": null
+  },
+  {
+    "path": "runs/20261122T032014Z-pilot-fixed-yi3q92ja/TUI-02/claude-code/b16/attempt-2/jobs/trial/TUI-02__jBEB2kH/agent/trajectory.json",
+    "sha256": "9326b49e161ef8785aefd5437c58b3186416e1905e7dcf7d796db2147464dac8",
+    "complete_trajectory_retained": false,
+    "step_count": 18,
+    "tool_call_counts": {
+      "Bash": 16
+    },
+    "final_metrics": {
+      "total_prompt_tokens": 433531,
+      "total_completion_tokens": 19583,
+      "total_cached_tokens": 409344,
+      "total_cost_usd": 0.8151819999999999,
+      "total_steps": 18,
+      "extra": {
+        "service_tiers": [
+          "standard"
+        ],
+        "total_cache_creation_input_tokens": 0,
+        "total_cache_read_input_tokens": 409344
+      }
+    },
+    "metadata": null
+  },
+  {
+    "path": "runs/20261122T031525Z-pilot-fixed-mj5gxof6/TUI-02/claude-code/b8/attempt-1/jobs/trial/TUI-02__j8qUibr/agent/trajectory.json",
+    "sha256": "d3f76826bf09aba0478cc4b8fdf59fea4ea23b9c3caa9335bcf1d012e1f2b160",
+    "complete_trajectory_retained": false,
+    "step_count": 10,
+    "tool_call_counts": {
+      "Bash": 10,
+      "Read": 1
+    },
+    "final_metrics": {
+      "total_prompt_tokens": 161520,
+      "total_completion_tokens": 9432,
+      "total_cached_tokens": 138240,
+      "total_cost_usd": 0.42132000000000003,
+      "total_steps": 10,
+      "extra": {
+        "service_tiers": [
+          "standard"
+        ],
+        "total_cache_creation_input_tokens": 0,
+        "total_cache_read_input_tokens": 138240
+      }
+    },
+    "metadata": null
+  },
+  {
+    "path": "runs/20261122T031525Z-pilot-fixed-mj5gxof6/TUI-02/claude-code/b8/attempt-2/jobs/trial/TUI-02__MjAHC5U/agent/trajectory.json",
+    "sha256": "94b846fd049b283620ed28c618dcd53a7f1bdfc0234432a51649f391ddf431af",
+    "complete_trajectory_retained": false,
+    "step_count": 10,
+    "tool_call_counts": {
+      "Bash": 8
+    },
+    "final_metrics": {
+      "total_prompt_tokens": 221712,
+      "total_completion_tokens": 32001,
+      "total_cached_tokens": 205824,
+      "total_cost_usd": 0.982377,
+      "total_steps": 10,
+      "extra": {
+        "service_tiers": [
+          "standard"
+        ],
+        "total_cache_creation_input_tokens": 0,
+        "total_cache_read_input_tokens": 205824
+      }
+    },
+    "metadata": null
+  },
+  {
+    "path": "runs/20261123T070840Z-pilot-fixed-xbbey8ih/DATA-01-LONG/claude-code/b50/jobs/trial/DATA-01-LONG__FhwcJPd/agent/trajectory.json",
+    "sha256": "6b825001a4da0ecb08d44bc4d0e71b31b884e59d1d50141c7e4628a49227fc4c",
+    "complete_trajectory_retained": false,
+    "step_count": 23,
+    "tool_call_counts": {
+      "Bash": 18,
+      "Write": 1,
+      "Edit": 2
+    },
+    "final_metrics": {
+      "total_prompt_tokens": 848431,
+      "total_completion_tokens": 39479,
+      "total_cached_tokens": 829568,
+      "total_cost_usd": 1.4960740000000003,
+      "total_steps": 23,
+      "extra": {
+        "service_tiers": [
+          "standard"
+        ],
+        "total_cache_creation_input_tokens": 0,
+        "total_cache_read_input_tokens": 829568
+      }
+    },
+    "metadata": null
+  },
+  {
+    "path": "runs/20261122T033119Z-pilot-fixed-unt57zaq/Web-01/codex/b8/jobs/trial/Web-01__kYPxwdD/agent/trajectory.json",
+    "sha256": "d6ea98a55f217f0ffa7ed5b12e45b1ba57e87ca4fbde58e8961ef2ad8e53852b",
+    "complete_trajectory_retained": false,
+    "step_count": 11,
+    "tool_call_counts": {
+      "exec_command": 12
+    },
+    "final_metrics": {
+      "total_prompt_tokens": 199407,
+      "total_completion_tokens": 30199,
+      "total_cached_tokens": 194816,
+      "total_steps": 11,
+      "extra": {
+        "reasoning_output_tokens": 18081,
+        "total_tokens": 229606,
+        "last_token_usage": {
+          "input_tokens": 42047,
+          "cached_input_tokens": 41856,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 491,
+          "reasoning_output_tokens": 25,
+          "total_tokens": 42538
+        },
+        "total_cache_write_input_tokens": 0
+      }
+    },
+    "metadata": null
+  },
+  {
+    "path": "runs/20261123T114541Z-pilot-fixed-_jq8dbev/Web-01-SINGLE/claude-code/b50/jobs/trial/Web-01-SINGLE__CdgyzCB/agent/trajectory.json",
+    "sha256": "cbe31043955b80b3db69bd4df4ba717de35273089cd5f915cd661ff4b85e023b",
+    "complete_trajectory_retained": false,
+    "step_count": 41,
+    "tool_call_counts": {
+      "Bash": 33,
+      "Read": 6
+    },
+    "final_metrics": {
+      "total_prompt_tokens": 3777918,
+      "total_completion_tokens": 165551,
+      "total_cached_tokens": 3732352,
+      "total_cost_usd": 6.232781000000001,
+      "total_steps": 41,
+      "extra": {
+        "service_tiers": [
+          "standard"
+        ],
+        "total_cache_creation_input_tokens": 0,
+        "total_cache_read_input_tokens": 3732352
+      }
+    },
+    "metadata": null
+  },
+  {
+    "path": "runs/20261120T092908Z-encathpx/cli-csv-to-json/claude-code/b8/jobs/trial/cli-csv-to-json__hsuwGDa/agent/trajectory.json",
+    "sha256": "9b0919c6f58dac632fd81e072a8b2b019578f5241062bc6161c3d739b7fd7196",
+    "complete_trajectory_retained": false,
+    "step_count": 5,
+    "tool_call_counts": {
+      "Write": 1,
+      "Edit": 1,
+      "Bash": 1
+    },
+    "final_metrics": {
+      "total_prompt_tokens": 51397,
+      "total_completion_tokens": 1610,
+      "total_cached_tokens": 38528,
+      "total_cost_usd": 0.12385899999999998,
+      "total_steps": 5,
+      "extra": {
+        "service_tiers": [
+          "standard"
+        ],
+        "total_cache_creation_input_tokens": 0,
+        "total_cache_read_input_tokens": 38528
+      }
+    },
+    "metadata": null
+  },
+  {
+    "path": "runs/20261120T092908Z-encathpx/cli-csv-to-json/claude-code/b1/jobs/trial/cli-csv-to-json__o8aJ2Rf/agent/trajectory.json",
+    "sha256": "54b011d99f8286c44b3291f5b6e97a5b141f3d139a17823f506da10e94fe28e2",
+    "complete_trajectory_retained": false,
+    "step_count": 3,
+    "tool_call_counts": {
+      "Write": 1
+    },
+    "final_metrics": {
+      "total_prompt_tokens": 11989,
+      "total_completion_tokens": 257,
+      "total_cached_tokens": 0,
+      "total_cost_usd": 0.06637,
+      "total_steps": 3,
+      "extra": {
+        "service_tiers": [
+          "standard"
+        ],
+        "total_cache_creation_input_tokens": 0,
+        "total_cache_read_input_tokens": 0
+      }
+    },
+    "metadata": null
+  },
+  {
+    "path": "runs/20261120T092908Z-encathpx/cli-csv-to-json/codex/b8/jobs/trial/cli-csv-to-json__tgZmQaa/agent/trajectory.json",
+    "sha256": "c4e9a408680fd4f40215b73d4ba489c78af30d2ea3b7b568b11be3b966e49bee",
+    "complete_trajectory_retained": false,
+    "step_count": 8,
+    "tool_call_counts": {
+      "exec_command": 5
+    },
+    "final_metrics": {
+      "total_prompt_tokens": 51500,
+      "total_completion_tokens": 2139,
+      "total_cached_tokens": 50304,
+      "total_steps": 8,
+      "extra": {
+        "reasoning_output_tokens": 402,
+        "total_tokens": 53639,
+        "last_token_usage": {
+          "input_tokens": 11617,
+          "cached_input_tokens": 11392,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 124,
+          "reasoning_output_tokens": 26,
+          "total_tokens": 11741
+        },
+        "total_cache_write_input_tokens": 0
+      }
+    },
+    "metadata": null
+  },
+  {
+    "path": "runs/20261120T092908Z-encathpx/cli-csv-to-json/codex/b1/jobs/trial/cli-csv-to-json__FazsxFr/agent/trajectory.json",
+    "sha256": "77f8b3c146ca33223f569e2dfe633f83c06b5a1412ed53b82ddd8d19a3474963",
+    "complete_trajectory_retained": false,
+    "step_count": 4,
+    "tool_call_counts": {
+      "exec_command": 1
+    },
+    "final_metrics": {
+      "total_prompt_tokens": 8973,
+      "total_completion_tokens": 414,
+      "total_cached_tokens": 8832,
+      "total_steps": 4,
+      "extra": {
+        "reasoning_output_tokens": 185,
+        "total_tokens": 9387,
+        "last_token_usage": {
+          "input_tokens": 8973,
+          "cached_input_tokens": 8832,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 414,
+          "reasoning_output_tokens": 185,
+          "total_tokens": 9387
+        },
+        "total_cache_write_input_tokens": 0
+      }
+    },
+    "metadata": null
+  },
+  {
+    "path": "runs/20261120T092908Z-encathpx/cli-csv-to-json/opencode/b8/jobs/trial/cli-csv-to-json__DRabjFZ/agent/trajectory.json",
+    "sha256": "e340332b14333479c062f152f747ec823d096ed6390a8b96f3abd422577de388",
+    "complete_trajectory_retained": false,
+    "step_count": 5,
+    "tool_call_counts": {
+      "bash": 2,
+      "write": 1
+    },
+    "final_metrics": {
+      "total_prompt_tokens": 31740,
+      "total_completion_tokens": 424,
+      "total_cached_tokens": 30976,
+      "total_cost_usd": 0.0006713279999999999,
+      "total_steps": 5
+    },
+    "metadata": null
+  },
+  {
+    "path": "runs/20261120T092908Z-encathpx/web-save-and-reload/claude-code/b8/jobs/trial/web-save-and-reload__vNZC8wL/agent/trajectory.json",
+    "sha256": "4d425170b902afe69bb9ec959626db515203fade9776349eb186a7c7e56f606c",
+    "complete_trajectory_retained": false,
+    "step_count": 10,
+    "tool_call_counts": {
+      "Bash": 5,
+      "Read": 3,
+      "Edit": 2,
+      "Write": 1
+    },
+    "final_metrics": {
+      "total_prompt_tokens": 109465,
+      "total_completion_tokens": 3349,
+      "total_cached_tokens": 95360,
+      "total_cost_usd": 0.20192999999999997,
+      "total_steps": 10,
+      "extra": {
+        "service_tiers": [
+          "standard"
+        ],
+        "total_cache_creation_input_tokens": 0,
+        "total_cache_read_input_tokens": 95360
+      }
+    },
+    "metadata": null
+  },
+  {
+    "path": "runs/20261121T073221Z-g_qgwhx_/DATA-02/claude-code/b8/jobs/trial/DATA-02__bWaiNM9/agent/trajectory.json",
+    "sha256": "7ae0925a4447c6cb492186c7f3d816ad56c1d5f205b1bc7cc1d00e8f609ac57a",
+    "complete_trajectory_retained": false,
+    "step_count": 3,
+    "tool_call_counts": {
+      "Bash": 2
+    },
+    "final_metrics": {
+      "total_prompt_tokens": 42014,
+      "total_completion_tokens": 13097,
+      "total_cached_tokens": 27392,
+      "total_steps": 3,
+      "extra": {
+        "service_tiers": [
+          "standard"
+        ],
+        "total_cache_creation_input_tokens": 0,
+        "total_cache_read_input_tokens": 27392
+      }
+    },
+    "metadata": null
+  },
+  {
+    "path": "runs/20261121T073221Z-g_qgwhx_/TUI-02/claude-code/b8/jobs/trial/TUI-02__XSpp3qH/agent/trajectory.json",
+    "sha256": "35da5d79ef8e073d7b914606b2d8a95237ec56d4875f8c7b0495202a950262a2",
+    "complete_trajectory_retained": false,
+    "step_count": 2,
+    "tool_call_counts": {
+      "Bash": 2
+    },
+    "final_metrics": {
+      "total_prompt_tokens": 13618,
+      "total_completion_tokens": 8434,
+      "total_cached_tokens": 0,
+      "total_steps": 2,
+      "extra": {
+        "service_tiers": [
+          "standard"
+        ],
+        "total_cache_creation_input_tokens": 0,
+        "total_cache_read_input_tokens": 0
+      }
+    },
+    "metadata": null
+  },
+  {
+    "path": "runs/20261122T032608Z-pilot-fixed-cfyzd5h1/Game-02/claude-code/b8/jobs/trial/Game-02__nh4g4sx/agent/trajectory.json",
+    "sha256": "89a1bfc687ec1365510576b5f9eea99e61e9f65b1985f53227e55d700108e371",
+    "complete_trajectory_retained": false,
+    "step_count": 10,
+    "tool_call_counts": {
+      "Bash": 6,
+      "Write": 3,
+      "Edit": 5
+    },
+    "final_metrics": {
+      "total_prompt_tokens": 296185,
+      "total_completion_tokens": 54379,
+      "total_cached_tokens": 269696,
+      "total_cost_usd": 1.6267679999999998,
+      "total_steps": 10,
+      "extra": {
+        "service_tiers": [
+          "standard"
+        ],
+        "total_cache_creation_input_tokens": 0,
+        "total_cache_read_input_tokens": 269696
+      }
+    },
+    "metadata": null
+  },
+  {
+    "path": "runs/20261121T120627Z-pilot-fixed-6lpqyjsg/Game-02/claude-code/b8/jobs/trial/Game-02__ZeeakVr/agent/trajectory.json",
+    "sha256": "4fbececae3413690ed25b0e83917ce54bc590b338a8917997717daaecaab0082",
+    "complete_trajectory_retained": false,
+    "step_count": 8,
+    "tool_call_counts": {
+      "Bash": 4,
+      "Write": 3
+    },
+    "final_metrics": {
+      "total_prompt_tokens": 202461,
+      "total_completion_tokens": 49318,
+      "total_cached_tokens": 186368,
+      "total_steps": 8,
+      "extra": {
+        "service_tiers": [
+          "standard"
+        ],
+        "total_cache_creation_input_tokens": 0,
+        "total_cache_read_input_tokens": 186368
+      }
+    },
+    "metadata": null
+  },
+  {
+    "path": "runs/20261121T120627Z-pilot-fixed-6lpqyjsg/Web-02/claude-code/b8/jobs/trial/Web-02__u9973WY/agent/trajectory.json",
+    "sha256": "c8ace35c92ca5459258b638636cb85f7a35eaa47fddbe28648224f6dfd428303",
+    "complete_trajectory_retained": false,
+    "step_count": 10,
+    "tool_call_counts": {
+      "Bash": 6,
+      "Write": 2
+    },
+    "final_metrics": {
+      "total_prompt_tokens": 305890,
+      "total_completion_tokens": 37083,
+      "total_cached_tokens": 283520,
+      "total_cost_usd": 1.1806850000000002,
+      "total_steps": 10,
+      "extra": {
+        "service_tiers": [
+          "standard"
+        ],
+        "total_cache_creation_input_tokens": 0,
+        "total_cache_read_input_tokens": 283520
+      }
+    },
+    "metadata": null
+  },
+  {
+    "path": "runs/20261121T120627Z-pilot-fixed-6lpqyjsg/Game-01/claude-code/b8/jobs/trial/Game-01__6tQYcmc/agent/trajectory.json",
+    "sha256": "472a58386492a11bf6f5e3bc3b03fd89fa641ae2e9aec34c22575905ce88de61",
+    "complete_trajectory_retained": false,
+    "step_count": 10,
+    "tool_call_counts": {
+      "Bash": 6,
+      "Write": 3
+    },
+    "final_metrics": {
+      "total_prompt_tokens": 180673,
+      "total_completion_tokens": 18691,
+      "total_cached_tokens": 162688,
+      "total_cost_usd": 0.6385439999999999,
+      "total_steps": 10,
+      "extra": {
+        "service_tiers": [
+          "standard"
+        ],
+        "total_cache_creation_input_tokens": 0,
+        "total_cache_read_input_tokens": 162688
+      }
+    },
+    "metadata": null
+  },
+  {
+    "path": "runs/20261121T120627Z-pilot-fixed-6lpqyjsg/Web-01/claude-code/b8/jobs/trial/Web-01__9wHRADh/agent/trajectory.json",
+    "sha256": "e7afb37d912fba820790e851e32e8b7c4bad293f4d694a38b4b469110ba0fa29",
+    "complete_trajectory_retained": false,
+    "step_count": 10,
+    "tool_call_counts": {
+      "Bash": 8
+    },
+    "final_metrics": {
+      "total_prompt_tokens": 191289,
+      "total_completion_tokens": 24787,
+      "total_cached_tokens": 174848,
+      "total_cost_usd": 0.7893040000000001,
+      "total_steps": 10,
+      "extra": {
+        "service_tiers": [
+          "standard"
+        ],
+        "total_cache_creation_input_tokens": 0,
+        "total_cache_read_input_tokens": 174848
+      }
+    },
+    "metadata": null
+  },
+  {
+    "path": "runs/20261123T071244Z-pilot-fixed-g0o4a1b1/DATA-01-REVISION/claude-code/b50/jobs/trial/DATA-01-REVISION__ttNEoym/agent/trajectory.json",
+    "sha256": "b1876cf051c5a40ff8f73546db9a9bc9c39e9622aa3db90251de98bee799dbd9",
+    "complete_trajectory_retained": false,
+    "step_count": 21,
+    "tool_call_counts": {
+      "Bash": 13,
+      "Write": 2,
+      "Edit": 7,
+      "Read": 3
+    },
+    "final_metrics": {
+      "total_prompt_tokens": 918100,
+      "total_completion_tokens": 52623,
+      "total_cached_tokens": 886144,
+      "total_cost_usd": 1.918427,
+      "total_steps": 21,
+      "extra": {
+        "service_tiers": [
+          "standard"
+        ],
+        "total_cache_creation_input_tokens": 0,
+        "total_cache_read_input_tokens": 886144
+      }
+    },
+    "metadata": null
+  },
+  {
+    "path": "runs/coravel-pilot/b50/jobs/trial/API-CORAVEL-BATCH__Sm6yqCA/agent/trajectory.json.gz",
+    "sha256": "bd39155b8bcdbce50d6ce8b4a1200607b0e97d3e0af78eb83d26d9865eb5f5de",
+    "complete_trajectory_retained": false,
+    "step_count": 24,
+    "tool_call_counts": {
+      "Bash": 26,
+      "Write": 3,
+      "Edit": 1,
+      "Read": 1
+    },
+    "final_metrics": {
+      "total_prompt_tokens": 1580383,
+      "total_completion_tokens": 62676,
+      "total_cached_tokens": 1531904,
+      "total_cost_usd": 2.5752469999999996,
+      "total_steps": 24,
+      "extra": {
+        "service_tiers": [
+          "standard"
+        ],
+        "total_cache_creation_input_tokens": 0,
+        "total_cache_read_input_tokens": 1531904
+      }
+    },
+    "metadata": null
+  }
+]

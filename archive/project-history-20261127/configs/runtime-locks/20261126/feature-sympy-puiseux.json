@@ -1,0 +1,42 @@
+{
+  "image_id": "sha256:5e52a7fd61d66cece6812d07b02f86149ec5ad8bd736c1d5a922551d88dc88d8",
+  "architecture": "arm64",
+  "repo_digests": [
+    "agent-loop-real-sympy@sha256:5e52a7fd61d66cece6812d07b02f86149ec5ad8bd736c1d5a922551d88dc88d8"
+  ],
+  "python": "/opt/pytest-proj/.venv/bin/python",
+  "source_image": "agent-loop-real-sympy:20261126",
+  "dependencies": [
+    "coverage==7.16.2",
+    "exceptiongroup==1.3.2",
+    "execnet==2.1.2",
+    "flake8==7.4.1",
+    "flake8-comprehensions==3.17.0",
+    "flit_core==4.2.0",
+    "hypothesis==6.168.5",
+    "iniconfig==2.3.1",
+    "mccabe==0.7.0",
+    "mpmath==1.4.1",
+    "packaging==26.4",
+    "pluggy==1.7.0",
+    "pretend==1.0.9",
+    "pycodestyle==2.15.0",
+    "pyflakes==4.0.3",
+    "Pygments==2.21.0",
+    "pytest==8.4.1",
+    "pytest-cov==7.1.0",
+    "pytest-doctestplus==1.7.1",
+    "pytest-split==0.11.0",
+    "pytest-timeout==2.4.0",
+    "pytest-xdist==3.8.0",
+    "sortedcontainers==2.4.0",
+    "tomli==2.5.0",
+    "tomli_w==1.2.0",
+    "typing_extensions==4.16.0",
+    "uv==0.7.13"
+  ],
+  "pip_freeze_exit_code": 0,
+  "runner_sha256": "5ae08c821e086a04251316f08a4c7c0e7fdcac2a6a39b2156f5e869d1538626c",
+  "task_prompt_sha256": "5c8b85b1e77ed8176785a6067b096f937feaa4e140b051ecc2564742431b69eb",
+  "note": "Exact local image fingerprint retained; reconstructed environments must pass controls again after rebuilding."
+}

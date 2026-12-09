@@ -1,0 +1,27 @@
+{
+  "version": "static-scope-v1",
+  "applies_before_preflight_selection": true,
+  "model_results_used": false,
+  "patch_scope": {
+    "easy": "provided diff<=100 lines, <=3 files, <=2 directories",
+    "hard": "provided diff>=1000 lines and >=3 files, or >=500 lines and >=12 files",
+    "medium": "other patch tasks"
+  },
+  "from_scratch": {
+    "easy": "<=10 explicit API definitions and <=100 declared cases and <50000 prompt chars",
+    "hard": ">=45 explicit API definitions and >=150 declared cases, or >=80 API definitions",
+    "medium": "other from-scratch tasks"
+  },
+  "longcli": {
+    "easy": "1–5 implementation placeholders; zero means unclassified",
+    "hard": ">=20 implementation placeholders and >=3 source files containing placeholders",
+    "medium": "other project-completion tasks"
+  },
+  "limitations": [
+    "Relative static workload proxies, not model-verified difficulty.",
+    "Patch counts describe provided mask/reference diff, not minimum required solution.",
+    "Declared tests and prompt detail vary by source; retain raw dimensions.",
+    "No rescaling to meet quotas after observing preflight outcomes."
+  ],
+  "fallback_annotation": "Missing placeholders remain unclassified until instruction-scope annotation. Systems tiers use explicit cross-component mechanisms/state invariants; evidence, method and low confidence recorded; no model outcomes used."
+}

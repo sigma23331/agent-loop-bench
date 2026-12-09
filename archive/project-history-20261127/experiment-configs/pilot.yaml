@@ -1,0 +1,3 @@
+# New task registry. Old pilot definitions are archived and are not run by default.
+model_id: deepseek-flash
+tasks: []

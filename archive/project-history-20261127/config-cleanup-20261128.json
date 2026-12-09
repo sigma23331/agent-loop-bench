@@ -1,0 +1,278 @@
+{
+  "before_allocated_kib": {
+    "config_directory_kib": 10784,
+    "project_kib": 419008
+  },
+  "config_files_before": 72,
+  "config_files_after_before_new_index": 44,
+  "archived_files": {
+    "configs/batch100/additional-queue.json": {
+      "location": "archive/project-history-20261127/configs/batch100/additional-queue.json",
+      "sha256": "3519e01a93b8df23992871d0c54d23170d8e4067fc91fb7bff3004dd09a57d3d",
+      "bytes": 38887,
+      "mode": 420,
+      "mtime_ns": 1795767971849799224
+    },
+    "configs/batch100/docker-cache-first-observation.jsonl": {
+      "location": "archive/project-history-20261127/configs/batch100/docker-cache-first-observation.jsonl",
+      "sha256": "02bf8e6070d73afce16af7af017348712e2d404d010a6c39696a76a5d461600c",
+      "bytes": 208129,
+      "mode": 420,
+      "mtime_ns": 1795760977066252046
+    },
+    "configs/batch100/docker-containers-before.txt": {
+      "location": "archive/project-history-20261127/configs/batch100/docker-containers-before.txt",
+      "sha256": "88db625ef9065909c84c737852dd6e97f491157fb45c2fa0254026d3fd823220",
+      "bytes": 980,
+      "mode": 420,
+      "mtime_ns": 1795759811811548026
+    },
+    "configs/batch100/docker-images-before.txt": {
+      "location": "archive/project-history-20261127/configs/batch100/docker-images-before.txt",
+      "sha256": "262c8e1a8b43a278f6209545c9da042c972f1cf4c526c7d2069ab43049f5a4e2",
+      "bytes": 14147,
+      "mode": 420,
+      "mtime_ns": 1795759811766083287
+    },
+    "configs/batch100/docker-space-before.txt": {
+      "location": "archive/project-history-20261127/configs/batch100/docker-space-before.txt",
+      "sha256": "84c3380113e31d864709d8d9c92561f057ea4ef9ebc2440073bdf2d3f02bf916",
+      "bytes": 282,
+      "mode": 420,
+      "mtime_ns": 1795759812750790527
+    },
+    "configs/batch100/initial-queue.json": {
+      "location": "archive/project-history-20261127/configs/batch100/initial-queue.json",
+      "sha256": "fec25d9426422452f478ab280b1b332bb0d9fefc4252c1ae6d233c1843231aae",
+      "bytes": 132990,
+      "mode": 420,
+      "mtime_ns": 1795760450937075004
+    },
+    "configs/batch100/pending-queue.json": {
+      "location": "archive/project-history-20261127/configs/batch100/pending-queue.json",
+      "sha256": "7e3aff4d1bc50130b61b1fd27ce3d6ccc177a268b80f813b3a46d385b7dc04af",
+      "bytes": 4374,
+      "mode": 420,
+      "mtime_ns": 1795760450937213671
+    },
+    "configs/batch100/preflight-cutoff.json": {
+      "location": "archive/project-history-20261127/configs/batch100/preflight-cutoff.json",
+      "sha256": "000c676aaaa0061e1d035f92224576d0a75ad4aada44892917a4f7cd0d0e4f8a",
+      "bytes": 646,
+      "mode": 384,
+      "mtime_ns": 1795768935791286435
+    },
+    "configs/batch100/progress.json": {
+      "location": "archive/project-history-20261127/configs/batch100/progress.json",
+      "sha256": "90a89437d1b18fa9a0d309fc807328527238b32d965adec1ad22a4c330c321d0",
+      "bytes": 2681,
+      "mode": 384,
+      "mtime_ns": 1795771463058448439
+    },
+    "configs/batch100/verified-intake.json": {
+      "location": "archive/project-history-20261127/configs/batch100/verified-intake.json",
+      "sha256": "e37f85f0571c4d97f2d685cdbc1f8f25aa4fba00c5e55a478b3dca9d4910534d",
+      "bytes": 538,
+      "mode": 384,
+      "mtime_ns": 1795768292361016192
+    },
+    "configs/batch100/wave3.json": {
+      "location": "archive/project-history-20261127/configs/batch100/wave3.json",
+      "sha256": "6ebf55d09650b0f9e34a9d0b2779af9525120e28882d525756103e7c11053f08",
+      "bytes": 4877,
+      "mode": 420,
+      "mtime_ns": 1795763042471096583
+    },
+    "configs/batch50/cache-cleanup-history.json": {
+      "location": "archive/project-history-20261127/configs/batch50/cache-cleanup-history.json",
+      "sha256": "01e595e0cada392ef1b6ec022c554b33d108e6b505f171acbbd003ec71d114a5",
+      "bytes": 41250,
+      "mode": 420,
+      "mtime_ns": 1795710980849491651
+    },
+    "configs/batch50/difficulty-policy-v1.json": {
+      "location": "archive/project-history-20261127/configs/batch50/difficulty-policy-v1.json",
+      "sha256": "edaf2ad8c521fdf8c04f40e6d3046b069cecef7eda8698401e5c41fb6579d874",
+      "bytes": 1395,
+      "mode": 420,
+      "mtime_ns": 1795709372700835321
+    },
+    "configs/batch50/final-cleanup.json": {
+      "location": "archive/project-history-20261127/configs/batch50/final-cleanup.json",
+      "sha256": "bd632bf6ce5d9cbdc4f2067492792030109c771e93b4e853a9c1fe8d2beea734",
+      "bytes": 15700,
+      "mode": 420,
+      "mtime_ns": 1795711362969631752
+    },
+    "configs/batch50/last-audit.txt": {
+      "location": "archive/project-history-20261127/configs/batch50/last-audit.txt",
+      "sha256": "b9b4d55be18de027834f35f2801d01025b627c6cd99e2db97ce525ecf57749b4",
+      "bytes": 925,
+      "mode": 420,
+      "mtime_ns": 1795709930605966555
+    },
+    "configs/batch50/last-image-cleanup.json": {
+      "location": "archive/project-history-20261127/configs/batch50/last-image-cleanup.json",
+      "sha256": "a18ebd8b9ae8303ef1de003f6362633ba1e9e811ee8c1e128f5e03ccb2c69d44",
+      "bytes": 5655,
+      "mode": 420,
+      "mtime_ns": 1795706563317598022
+    },
+    "configs/batch50/resource-cleanup.json": {
+      "location": "archive/project-history-20261127/configs/batch50/resource-cleanup.json",
+      "sha256": "1d297540086003ef4222f788ce78390230d347c81d934b7e9dbb52ee4969254e",
+      "bytes": 8686,
+      "mode": 420,
+      "mtime_ns": 1795706563316363435
+    },
+    "configs/batch50/scope-metric-refinement.json": {
+      "location": "archive/project-history-20261127/configs/batch50/scope-metric-refinement.json",
+      "sha256": "721d5e23a70f0057554a24b1e266e3a64133119bd4c8f6c7ca682af448894344",
+      "bytes": 14308,
+      "mode": 420,
+      "mtime_ns": 1795709372972919672
+    },
+    "configs/batch50/storage-before.json": {
+      "location": "archive/project-history-20261127/configs/batch50/storage-before.json",
+      "sha256": "de0874363705e2e10f9df6cb41a7c2443dd095952581e5fdb73592d8b9fad22d",
+      "bytes": 38404,
+      "mode": 420,
+      "mtime_ns": 1795704050519093757
+    },
+    "configs/runtime-locks/20261126/evo-requests.json": {
+      "location": "archive/project-history-20261127/configs/runtime-locks/20261126/evo-requests.json",
+      "sha256": "09a6fa79a3d422b40188321032c74f12620cdc41e62c4e097abd35a54675b402",
+      "bytes": 1301,
+      "mode": 420,
+      "mtime_ns": 1795682910987614607
+    },
+    "configs/runtime-locks/20261126/feature-fastapi.json": {
+      "location": "archive/project-history-20261127/configs/runtime-locks/20261126/feature-fastapi.json",
+      "sha256": "6fde8277cb223e573c2ea8e07a0254d91a501779ba0a53581692d74247669c59",
+      "bytes": 2859,
+      "mode": 420,
+      "mtime_ns": 1795682912812988369
+    },
+    "configs/runtime-locks/20261126/feature-packaging.json": {
+      "location": "archive/project-history-20261127/configs/runtime-locks/20261126/feature-packaging.json",
+      "sha256": "b7e37b65c2d5ce841555d3536471a95b74d4c2966a3eb8d28568298dc7dc4f1e",
+      "bytes": 1093,
+      "mode": 420,
+      "mtime_ns": 1795682910559479112
+    },
+    "configs/runtime-locks/20261126/feature-sympy-inverse.json": {
+      "location": "archive/project-history-20261127/configs/runtime-locks/20261126/feature-sympy-inverse.json",
+      "sha256": "826ee4fbd667749ae03d95ef8b2bf1c2100cf4b66482d1887d22671acd216829",
+      "bytes": 1377,
+      "mode": 420,
+      "mtime_ns": 1795682911674110152
+    },
+    "configs/runtime-locks/20261126/feature-sympy-nullspace.json": {
+      "location": "archive/project-history-20261127/configs/runtime-locks/20261126/feature-sympy-nullspace.json",
+      "sha256": "8465dd170630c3a452fdace3ff195fdaf8a00940e01e8a5a2229e735ea5537a7",
+      "bytes": 1377,
+      "mode": 420,
+      "mtime_ns": 1795682911333140260
+    },
+    "configs/runtime-locks/20261126/feature-sympy-puiseux.json": {
+      "location": "archive/project-history-20261127/configs/runtime-locks/20261126/feature-sympy-puiseux.json",
+      "sha256": "da3ba6d8a61fadf1a62bf952287631b303f9bd6f89b968c83dfd651a59241139",
+      "bytes": 1377,
+      "mode": 420,
+      "mtime_ns": 1795682912065794028
+    },
+    "configs/runtime-locks/20261126/feature-sympy-smtlib.json": {
+      "location": "archive/project-history-20261127/configs/runtime-locks/20261126/feature-sympy-smtlib.json",
+      "sha256": "efe65e4389c410ad1ed0b94c8e45302f595bcfa9cd2db144d40638e25c285ecc",
+      "bytes": 1377,
+      "mode": 420,
+      "mtime_ns": 1795682912424074249
+    },
+    "configs/runtime-locks/20261126/nl2-jsonlines.json": {
+      "location": "archive/project-history-20261127/configs/runtime-locks/20261126/nl2-jsonlines.json",
+      "sha256": "2fb0b5c24ecea9c5d633fd1b0f695faeac6859fa07f2af5fc23eb0f8f32c355e",
+      "bytes": 1892,
+      "mode": 420,
+      "mtime_ns": 1795682909561002070
+    },
+    "configs/runtime-locks/20261126/nl2-retrying.json": {
+      "location": "archive/project-history-20261127/configs/runtime-locks/20261126/nl2-retrying.json",
+      "sha256": "28505dbfce0bf2638ff8dfc40f377ef6d8a543d7c39a8a38cc0eb123eefc4af2",
+      "bytes": 965,
+      "mode": 420,
+      "mtime_ns": 1795682910193856292
+    }
+  },
+  "frozen_baseline_entries_checked": 27,
+  "frozen_baseline_archived_paths": [
+    "configs/batch50/cache-cleanup-history.json",
+    "configs/batch50/difficulty-policy-v1.json",
+    "configs/batch50/final-cleanup.json",
+    "configs/batch50/last-audit.txt",
+    "configs/batch50/last-image-cleanup.json",
+    "configs/batch50/resource-cleanup.json",
+    "configs/batch50/scope-metric-refinement.json",
+    "configs/batch50/storage-before.json"
+  ],
+  "remaining_files_sha256": {
+    "configs/batch100/audit-findings.json": "7095957d2d2aba95f97e56934d852d862992a9e5bb7c47b8e5ffacbe7dd9dcc3",
+    "configs/batch100/audit-sample.json": "1a48dbfc076359b4cff1cd0f6b7dcb274ec709a7264ecef084f2392a6c3d4342",
+    "configs/batch100/candidate-ledger.json": "4de05e8f67769c54a657b49f13754754029ebba91d4de0432ba0118f7f963fa5",
+    "configs/batch100/cohort-substitutions.json": "261640f5d40d53b7176c9a20a1e31a0d28d1346228eae0c1f0428cdf992b74f2",
+    "configs/batch100/combined-index.json": "5b6413906790c7228d73bbff358f6de2f19cb50e3274611e35f4bc9a86010af0",
+    "configs/batch100/excluded-from-freeze.json": "b8a7bde5a4f9a36818f1e05b0bcf562a84c195e29698210ef98018a1c10fea6b",
+    "configs/batch100/final-manifest.json": "3ea5d0bd8cdc87765a60add2898a0d09e46bafbd3d2294bdf1ba2824538afd24",
+    "configs/batch100/old-baseline.json": "7d930526fd3199ec447ebaa4d8f698df277281f70f63a56ca828cc503e4a71a6",
+    "configs/batch100/reference-review.json": "580cffc1f9ed5a0f4c13121203189d7c59993620beda732b917119c31099ec31",
+    "configs/batch100/reference-trusted-test-overlap.json": "c15dde0fdd11be30a82b2e453b51f7e02fcfa09d8bc3d4da3c7e10d51c78604a",
+    "configs/batch100/reference-upstream-lock.json": "f20aaf5db1513c659ee2efbbfc7b2b7948c776cf73b4adf5b4bfe64e397c3f24",
+    "configs/batch100/selection.json": "aace46d94e3a0454f32d54e1820d2a5fdafa536a2fca43e47aaee442f5dc2b1e",
+    "configs/batch100/source-probes.json": "8b7a11343986e5bd4c7dde96b7630db560755b19a3b270bdbacf0bf2979e9978",
+    "configs/batch100/storage-final.json": "8412184db5c617da07842da62a146a2769d6617842c739ad7b1ac1dba715e582",
+    "configs/batch100/taxonomy.json": "a5611d8c91bb0e35069958ed0c6da195c7007c4727d10b0bd0b5055d6bdaaa69",
+    "configs/batch100/verified-final.json": "833a05bcbd3dd68725649bf513df013b9141753f76f1ea0922061e54b39fd6ac",
+    "configs/batch50/background-metrics.json": "72995979ae3f7fafe8c6dfc487cbaa8dd42595b8759a02e512201afc522da3a0",
+    "configs/batch50/candidate-ledger.json": "1e262ab2309dc3d7c5f6371cad9356390121f667d46e9dd8fc838141fbbd2015",
+    "configs/batch50/catalogue.json": "0bfd07a48f7a5469421c099fffeb740186599d69377fd1e8711a5ec5b6d2d59e",
+    "configs/batch50/completion-audit.json": "d277056c29d2e8041eeea8fd327768dfe65f0ed4e5dc959941ab7594a7004ed1",
+    "configs/batch50/difficulty-policy.json": "84741aa0c0f7b1ce52c46c12877a2f57748f83f87b9c7a684300dc780dff2940",
+    "configs/batch50/domain-annotations.json": "c261e435ff70cf941c1a1aa177a83bfc0e69e6732f0f8482253a8f53036e3c59",
+    "configs/batch50/final-manifest.json": "4db7b81b1d9c51e45ee72c596e16dc9af22bd13f4a1f944f10b8ab8b8166b671",
+    "configs/batch50/final-validation.json": "dd815f8f7bd006e1cc073b0dfb8d4280a719efc6f5ca29bd6824e57f2c92862d",
+    "configs/batch50/freeze-revisions.json": "1b9a96299a7de641ce95ecab4560983cec16a254bc254575ecfb9179e925f4d9",
+    "configs/batch50/policy.json": "4aa14e71c263a7e3fc20005ea0c90d90ce62a08d57a7880aa17c0fe5cc4f7ef6",
+    "configs/batch50/runtime-lock.json": "28aa208b25d037b6a1b6862a4bf1b720daf634024f01dd2583d8128b668a2fd6",
+    "configs/batch50/scope-annotations.json": "070c9534a0b14b2e4f334547b43d620997f295c7895257093e779ab0be335471",
+    "configs/batch50/selection.json": "1b90ae3229eac9e29634f92807af6df2deab0d2c8b035913824cddd0b733791f",
+    "configs/batch50/source-links.json": "1ff8ba94f1148f783af8191588386b02eadd1bbde82f849ea2d59e84066c6c87",
+    "configs/batch50/source-rows.json.gz": "0030128bb808f3f25155e1c0cdc4823a397f8321454112af29a85830f55175b1",
+    "configs/batch50/storage-after.json": "de429fea3172923571d8e814bd26da17b788bfa68451d95608906543e2185f59",
+    "configs/batch50/taxonomy.json": "764e07dd1a13e9a2e04280f6ab51d90581f03217cda35b2fdeec3d10826b0b43",
+    "configs/experiments/README.md": "a940795a6ecda871040cd8af59815ebede374a3176b9c60b0ade52adc0fb3c5b",
+    "configs/experiments/batch50-sample10-20261127.json": "d4645276f2ca9ddaa4f65517fa62e406344847e4b4c113eab0ab8aed2d33bf75",
+    "configs/experiments/batch50-sample10-execution-20261127.json": "0c2a180461c30df6aa953892c1ee8f4023a2b33a5323898cdd1abd97bd078eef",
+    "configs/experiments/gpt-pilot-20261126.json": "b4dd8fd8116084dac8ea8ab51998c5c195af281ad651b468f1120426f5826e5e",
+    "configs/experiments/harbor-controls.json": "143ab4357fe58d3ac114599d5795fd83bb63a1220b4ec9ee23f1b194200df1bb",
+    "configs/experiments/harbor-quality-review.json": "51a4d9154d7bbec51ab19fa9e9389150733e35719d3efa4b9321f8e48cb42a62",
+    "configs/experiments/multimodel/paired-tasks.json": "5a91f9d5ca0765e35ca28398d6b59c997c0cce48f1b7f7a1fe240548416ec69f",
+    "configs/experiments/multimodel/paired.json": "96f9d7d38e80b32d75d1ce27b3de88f53913b536fae5add4a50ebc8c77696bd9",
+    "configs/experiments/real-tasks-20261126.json": "6a14028d04b1edb2b75a1d9439266981945b28115b0fc0cf04601bee4a9770df",
+    "configs/experiments/smoke.yaml": "11a0d55a6aa2cfd68d049ba8822e0bbdbd34c0e0a9987142be8550b7bb21138e",
+    "configs/experiments/task-quality-20261126.json": "8d91627614981531b573ba8b074eb53e3ce3614577268c44cf4bf3dc3ecdc0dc"
+  },
+  "history_material_deleted": 0,
+  "verification": {
+    "frozen_100_validator": "passed",
+    "catalogue_check": "passed",
+    "config_files_documented": 43,
+    "document_links_verified": 301,
+    "historical_candidate_queue_records_read": 109,
+    "default_multimodel_preview_tasks": 3,
+    "real_model_calls": 0
+  },
+  "after_allocated_kib": {
+    "config_directory_kib": 10184,
+    "project_kib": 419032
+  },
+  "net_project_kib": 24
+}

@@ -1,0 +1,7 @@
+{
+  "jobs": [
+    {"name": "publish", "deps": ["check"]},
+    {"name": "check", "deps": ["fetch"]},
+    {"name": "fetch"}
+  ]
+}
