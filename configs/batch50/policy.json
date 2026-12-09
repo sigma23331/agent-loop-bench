@@ -1,0 +1,31 @@
+{
+  "version": "batch50-static-v1",
+  "created_at": "2026-11-26T14:40:49.038967+00:00",
+  "target_count_after_preflight": 50,
+  "difficulty_target": {
+    "easy": 10,
+    "medium": 25,
+    "hard": 15
+  },
+  "hard_quota_soft": true,
+  "source_targets_soft": {
+    "NL2RepoBench": 10,
+    "FeatureBench V1.1": 10,
+    "SWE-EVO": 10,
+    "LongCLI-Bench": 10,
+    "SWE-bench Pro V2": 10
+  },
+  "model_calls_allowed": 0,
+  "generate_reference_implementations": false,
+  "task_semantic_changes_allowed": false,
+  "original_tests_preserved": true,
+  "harbor_version": "0.26.0",
+  "random_seed": 20261126,
+  "free_space_floor_gib": 100,
+  "new_disk_soft_limit_gib": 20,
+  "task_preflight_timeout_sec": 1200,
+  "parallel_controls_max": 2,
+  "infrastructure_retries_max": 1,
+  "final50_definition": "Runnable native Harbor candidates, not model-calibrated or fully quality-certified. Reference availability and evidence remain separate. Known scope conflicts excluded.",
+  "difficulty_method": "Static proxy based on task form, implementation scope, integration breadth, behavioral requirements and background size; no historical model scores in selection."
+}

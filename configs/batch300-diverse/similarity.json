@@ -1,0 +1,1237 @@
+{
+  "method": "TF-IDF, log TF and smooth IDF fixed on base 1000, first 512 English content tokens, cosine top-3. TV=half L1; JS divergence in bits. Difficulty: 3 random tasks in each of 20 source/batch strata, equal inclusion probability, static model review.",
+  "n_train_base": 1000,
+  "n_added": 84,
+  "train_leave_one_repository_out_cosine": {
+    "median": 0.183,
+    "p10": 0.1235,
+    "p90": 0.2939,
+    "mean": 0.1986
+  },
+  "frozen100": {
+    "before": {
+      "benchmark": {
+        "test": {
+          "NL2RepoBench": 0.42,
+          "SWE-EVO": 0.02,
+          "SWE-bench Pro V2": 0.12,
+          "FeatureBench V1.1": 0.25,
+          "LongCLI-Bench": 0.1,
+          "SciCode": 0.07,
+          "SWE-Marathon": 0.02
+        },
+        "train": {
+          "DeNovoSWE": 0.5,
+          "SWE-smith": 0.5
+        },
+        "TV": 1.0,
+        "JS_bits": 1.0
+      },
+      "form": {
+        "test": {
+          "package": 0.42,
+          "release evolution": 0.02,
+          "repair": 0.07,
+          "feature/change": 0.3,
+          "course project": 0.1,
+          "science function": 0.07,
+          "systems project": 0.02
+        },
+        "train": {
+          "package": 0.5,
+          "repair": 0.5
+        },
+        "TV": 0.51,
+        "JS_bits": 0.3894
+      },
+      "difficulty_estimate": {
+        "test": {
+          "easy": 0.18,
+          "medium": 0.48,
+          "hard": 0.34
+        },
+        "train_estimate": {
+          "easy": 0.25,
+          "medium": 0.4,
+          "hard": 0.35
+        },
+        "bootstrap_TV_95": [
+          0.02,
+          0.18
+        ],
+        "joint_form_difficulty": {
+          "test": {
+            "package/easy": 0.05,
+            "release evolution/easy": 0.01,
+            "repair/easy": 0.04,
+            "feature/change/easy": 0.01,
+            "feature/change/medium": 0.18,
+            "course project/medium": 0.04,
+            "package/medium": 0.23,
+            "release evolution/medium": 0.01,
+            "repair/medium": 0.01,
+            "feature/change/hard": 0.11,
+            "course project/hard": 0.05,
+            "package/hard": 0.14,
+            "repair/hard": 0.02,
+            "science function/easy": 0.06,
+            "systems project/hard": 0.02,
+            "course project/easy": 0.01,
+            "science function/medium": 0.01
+          },
+          "train_estimate": {
+            "package/hard": 0.35000000000000003,
+            "repair/easy": 0.24999999999999994,
+            "repair/medium": 0.24999999999999994,
+            "package/medium": 0.15
+          },
+          "TV": 0.66,
+          "JS_bits": 0.4902
+        },
+        "TV": 0.08,
+        "JS_bits": 0.0068
+      },
+      "nearest_cosine": {
+        "median": 0.1319,
+        "p10": 0.0913,
+        "p90": 0.1916,
+        "mean": 0.1355
+      },
+      "nearest_by_benchmark": {
+        "FeatureBench V1.1": {
+          "median": 0.1462,
+          "p10": 0.1122,
+          "p90": 0.1951,
+          "mean": 0.1489
+        },
+        "LongCLI-Bench": {
+          "median": 0.1005,
+          "p10": 0.0803,
+          "p90": 0.156,
+          "mean": 0.1078
+        },
+        "NL2RepoBench": {
+          "median": 0.1452,
+          "p10": 0.1069,
+          "p90": 0.195,
+          "mean": 0.1474
+        },
+        "SWE-EVO": {
+          "median": 0.091,
+          "p10": 0.0829,
+          "p90": 0.099,
+          "mean": 0.091
+        },
+        "SWE-Marathon": {
+          "median": 0.0865,
+          "p10": 0.0847,
+          "p90": 0.0883,
+          "mean": 0.0865
+        },
+        "SWE-bench Pro V2": {
+          "median": 0.1256,
+          "p10": 0.1036,
+          "p90": 0.1527,
+          "mean": 0.1269
+        },
+        "SciCode": {
+          "median": 0.1046,
+          "p10": 0.0783,
+          "p90": 0.1129,
+          "mean": 0.0981
+        }
+      }
+    },
+    "after": {
+      "benchmark": {
+        "test": {
+          "NL2RepoBench": 0.42,
+          "SWE-EVO": 0.02,
+          "SWE-bench Pro V2": 0.12,
+          "FeatureBench V1.1": 0.25,
+          "LongCLI-Bench": 0.1,
+          "SciCode": 0.07,
+          "SWE-Marathon": 0.02
+        },
+        "train": {
+          "DeNovoSWE": 0.4612546125461255,
+          "SWE-smith": 0.4612546125461255,
+          "NL2RepoBench": 0.007380073800738007,
+          "SciCode": 0.00922509225092251,
+          "SWE-bench Pro V2": 0.016605166051660517,
+          "SWE-EVO": 0.01937269372693727,
+          "FeatureBench V1.1": 0.024907749077490774
+        },
+        "TV": 0.9225,
+        "JS_bits": 0.8361
+      },
+      "form": {
+        "test": {
+          "package": 0.42,
+          "release evolution": 0.02,
+          "repair": 0.07,
+          "feature/change": 0.3,
+          "course project": 0.1,
+          "science function": 0.07,
+          "systems project": 0.02
+        },
+        "train": {
+          "package": 0.46863468634686345,
+          "repair": 0.4677121771217712,
+          "science function": 0.00922509225092251,
+          "feature/change": 0.03505535055350553,
+          "release evolution": 0.01937269372693727
+        },
+        "TV": 0.4463,
+        "JS_bits": 0.2854
+      },
+      "difficulty_estimate": {
+        "test": {
+          "easy": 0.18,
+          "medium": 0.48,
+          "hard": 0.34
+        },
+        "train_estimate": {
+          "easy": 0.23985239852398524,
+          "medium": 0.4003690036900369,
+          "hard": 0.35977859778597787
+        },
+        "bootstrap_TV_95": [
+          0.0181,
+          0.1719
+        ],
+        "joint_form_difficulty": {
+          "test": {
+            "package/easy": 0.05,
+            "release evolution/easy": 0.01,
+            "repair/easy": 0.04,
+            "feature/change/easy": 0.01,
+            "feature/change/medium": 0.18,
+            "course project/medium": 0.04,
+            "package/medium": 0.23,
+            "release evolution/medium": 0.01,
+            "repair/medium": 0.01,
+            "feature/change/hard": 0.11,
+            "course project/hard": 0.05,
+            "package/hard": 0.14,
+            "repair/hard": 0.02,
+            "science function/easy": 0.06,
+            "systems project/hard": 0.02,
+            "course project/easy": 0.01,
+            "science function/medium": 0.01
+          },
+          "train_estimate": {
+            "package/hard": 0.32749077490774914,
+            "repair/easy": 0.2306273062730627,
+            "repair/medium": 0.23431734317343167,
+            "package/medium": 0.1411439114391144,
+            "science function/medium": 0.0018450184501845018,
+            "science function/hard": 0.007380073800738007,
+            "repair/hard": 0.0027675276752767526,
+            "feature/change/easy": 0.005535055350553505,
+            "feature/change/medium": 0.015682656826568265,
+            "feature/change/hard": 0.013837638376383764,
+            "release evolution/hard": 0.008302583025830259,
+            "release evolution/medium": 0.007380073800738007,
+            "release evolution/easy": 0.0036900369003690036
+          },
+          "TV": 0.6181,
+          "JS_bits": 0.4024
+        },
+        "TV": 0.0796,
+        "JS_bits": 0.0059
+      },
+      "nearest_cosine": {
+        "median": 0.2389,
+        "p10": 0.1103,
+        "p90": 0.3942,
+        "mean": 0.2488
+      },
+      "nearest_by_benchmark": {
+        "FeatureBench V1.1": {
+          "median": 0.3884,
+          "p10": 0.324,
+          "p90": 0.4394,
+          "mean": 0.3854
+        },
+        "LongCLI-Bench": {
+          "median": 0.1037,
+          "p10": 0.0896,
+          "p90": 0.156,
+          "mean": 0.1114
+        },
+        "NL2RepoBench": {
+          "median": 0.2444,
+          "p10": 0.2066,
+          "p90": 0.2915,
+          "mean": 0.2482
+        },
+        "SWE-EVO": {
+          "median": 0.1221,
+          "p10": 0.1078,
+          "p90": 0.1363,
+          "mean": 0.1221
+        },
+        "SWE-Marathon": {
+          "median": 0.0865,
+          "p10": 0.0847,
+          "p90": 0.0883,
+          "mean": 0.0865
+        },
+        "SWE-bench Pro V2": {
+          "median": 0.1723,
+          "p10": 0.1318,
+          "p90": 0.2382,
+          "mean": 0.1791
+        },
+        "SciCode": {
+          "median": 0.1787,
+          "p10": 0.1113,
+          "p90": 0.1895,
+          "mean": 0.1629
+        }
+      }
+    }
+  },
+  "previous300": {
+    "before": {
+      "benchmark": {
+        "test": {
+          "NL2RepoBench": 0.14,
+          "SWE-EVO": 0.006666666666666667,
+          "SWE-bench Pro V2": 0.04,
+          "FeatureBench V1.1": 0.08333333333333333,
+          "LongCLI-Bench": 0.03333333333333333,
+          "SciCode": 0.023333333333333334,
+          "SWE-Marathon": 0.006666666666666667,
+          "DeNovoSWE": 0.27666666666666667,
+          "SWE-smith": 0.39
+        },
+        "train": {
+          "DeNovoSWE": 0.5,
+          "SWE-smith": 0.5
+        },
+        "TV": 0.3333,
+        "JS_bits": 0.1951
+      },
+      "form": {
+        "test": {
+          "package": 0.4166666666666667,
+          "release evolution": 0.006666666666666667,
+          "repair": 0.41333333333333333,
+          "feature/change": 0.1,
+          "course project": 0.03333333333333333,
+          "science function": 0.023333333333333334,
+          "systems project": 0.006666666666666667
+        },
+        "train": {
+          "package": 0.5,
+          "repair": 0.5
+        },
+        "TV": 0.17,
+        "JS_bits": 0.0907
+      },
+      "difficulty_estimate": {
+        "test": {
+          "easy": 0.29333333333333333,
+          "medium": 0.44,
+          "hard": 0.26666666666666666
+        },
+        "train_estimate": {
+          "easy": 0.25,
+          "medium": 0.4,
+          "hard": 0.35
+        },
+        "bootstrap_TV_95": [
+          0.0333,
+          0.1567
+        ],
+        "joint_form_difficulty": {
+          "test": {
+            "package/easy": 0.056666666666666664,
+            "release evolution/easy": 0.0033333333333333335,
+            "repair/easy": 0.20666666666666667,
+            "feature/change/easy": 0.0033333333333333335,
+            "feature/change/medium": 0.06,
+            "course project/medium": 0.013333333333333334,
+            "package/medium": 0.18,
+            "release evolution/medium": 0.0033333333333333335,
+            "repair/medium": 0.18,
+            "feature/change/hard": 0.03666666666666667,
+            "course project/hard": 0.016666666666666666,
+            "package/hard": 0.18,
+            "repair/hard": 0.02666666666666667,
+            "science function/easy": 0.02,
+            "systems project/hard": 0.006666666666666667,
+            "course project/easy": 0.0033333333333333335,
+            "science function/medium": 0.0033333333333333335
+          },
+          "train_estimate": {
+            "package/hard": 0.35000000000000003,
+            "repair/easy": 0.24999999999999994,
+            "repair/medium": 0.24999999999999994,
+            "package/medium": 0.15
+          },
+          "TV": 0.2833,
+          "JS_bits": 0.1533
+        },
+        "TV": 0.0833,
+        "JS_bits": 0.006
+      },
+      "nearest_cosine": {
+        "median": 0.1419,
+        "p10": 0.096,
+        "p90": 0.2062,
+        "mean": 0.1477
+      },
+      "nearest_by_benchmark": {
+        "DeNovoSWE": {
+          "median": 0.1807,
+          "p10": 0.1267,
+          "p90": 0.2438,
+          "mean": 0.1805
+        },
+        "FeatureBench V1.1": {
+          "median": 0.1462,
+          "p10": 0.1122,
+          "p90": 0.1951,
+          "mean": 0.1489
+        },
+        "LongCLI-Bench": {
+          "median": 0.1005,
+          "p10": 0.0803,
+          "p90": 0.156,
+          "mean": 0.1078
+        },
+        "NL2RepoBench": {
+          "median": 0.1452,
+          "p10": 0.1069,
+          "p90": 0.195,
+          "mean": 0.1474
+        },
+        "SWE-EVO": {
+          "median": 0.091,
+          "p10": 0.0829,
+          "p90": 0.099,
+          "mean": 0.091
+        },
+        "SWE-Marathon": {
+          "median": 0.0865,
+          "p10": 0.0847,
+          "p90": 0.0883,
+          "mean": 0.0865
+        },
+        "SWE-bench Pro V2": {
+          "median": 0.1256,
+          "p10": 0.1036,
+          "p90": 0.1527,
+          "mean": 0.1269
+        },
+        "SWE-smith": {
+          "median": 0.1274,
+          "p10": 0.0921,
+          "p90": 0.1892,
+          "mean": 0.1348
+        },
+        "SciCode": {
+          "median": 0.1046,
+          "p10": 0.0783,
+          "p90": 0.1129,
+          "mean": 0.0981
+        }
+      }
+    },
+    "after": {
+      "benchmark": {
+        "test": {
+          "NL2RepoBench": 0.14,
+          "SWE-EVO": 0.006666666666666667,
+          "SWE-bench Pro V2": 0.04,
+          "FeatureBench V1.1": 0.08333333333333333,
+          "LongCLI-Bench": 0.03333333333333333,
+          "SciCode": 0.023333333333333334,
+          "SWE-Marathon": 0.006666666666666667,
+          "DeNovoSWE": 0.27666666666666667,
+          "SWE-smith": 0.39
+        },
+        "train": {
+          "DeNovoSWE": 0.4612546125461255,
+          "SWE-smith": 0.4612546125461255,
+          "NL2RepoBench": 0.007380073800738007,
+          "SciCode": 0.00922509225092251,
+          "SWE-bench Pro V2": 0.016605166051660517,
+          "SWE-EVO": 0.01937269372693727,
+          "FeatureBench V1.1": 0.024907749077490774
+        },
+        "TV": 0.2685,
+        "JS_bits": 0.1118
+      },
+      "form": {
+        "test": {
+          "package": 0.4166666666666667,
+          "release evolution": 0.006666666666666667,
+          "repair": 0.41333333333333333,
+          "feature/change": 0.1,
+          "course project": 0.03333333333333333,
+          "science function": 0.023333333333333334,
+          "systems project": 0.006666666666666667
+        },
+        "train": {
+          "package": 0.46863468634686345,
+          "repair": 0.4677121771217712,
+          "science function": 0.00922509225092251,
+          "feature/change": 0.03505535055350553,
+          "release evolution": 0.01937269372693727
+        },
+        "TV": 0.1191,
+        "JS_bits": 0.0387
+      },
+      "difficulty_estimate": {
+        "test": {
+          "easy": 0.29333333333333333,
+          "medium": 0.44,
+          "hard": 0.26666666666666666
+        },
+        "train_estimate": {
+          "easy": 0.23985239852398524,
+          "medium": 0.4003690036900369,
+          "hard": 0.35977859778597787
+        },
+        "bootstrap_TV_95": [
+          0.047,
+          0.1546
+        ],
+        "joint_form_difficulty": {
+          "test": {
+            "package/easy": 0.056666666666666664,
+            "release evolution/easy": 0.0033333333333333335,
+            "repair/easy": 0.20666666666666667,
+            "feature/change/easy": 0.0033333333333333335,
+            "feature/change/medium": 0.06,
+            "course project/medium": 0.013333333333333334,
+            "package/medium": 0.18,
+            "release evolution/medium": 0.0033333333333333335,
+            "repair/medium": 0.18,
+            "feature/change/hard": 0.03666666666666667,
+            "course project/hard": 0.016666666666666666,
+            "package/hard": 0.18,
+            "repair/hard": 0.02666666666666667,
+            "science function/easy": 0.02,
+            "systems project/hard": 0.006666666666666667,
+            "course project/easy": 0.0033333333333333335,
+            "science function/medium": 0.0033333333333333335
+          },
+          "train_estimate": {
+            "package/hard": 0.32749077490774914,
+            "repair/easy": 0.2306273062730627,
+            "repair/medium": 0.23431734317343167,
+            "package/medium": 0.1411439114391144,
+            "science function/medium": 0.0018450184501845018,
+            "science function/hard": 0.007380073800738007,
+            "repair/hard": 0.0027675276752767526,
+            "feature/change/easy": 0.005535055350553505,
+            "feature/change/medium": 0.015682656826568265,
+            "feature/change/hard": 0.013837638376383764,
+            "release evolution/hard": 0.008302583025830259,
+            "release evolution/medium": 0.007380073800738007,
+            "release evolution/easy": 0.0036900369003690036
+          },
+          "TV": 0.2481,
+          "JS_bits": 0.1095
+        },
+        "TV": 0.0931,
+        "JS_bits": 0.0076
+      },
+      "nearest_cosine": {
+        "median": 0.1687,
+        "p10": 0.1028,
+        "p90": 0.2901,
+        "mean": 0.1862
+      },
+      "nearest_by_benchmark": {
+        "DeNovoSWE": {
+          "median": 0.1807,
+          "p10": 0.1267,
+          "p90": 0.2438,
+          "mean": 0.1808
+        },
+        "FeatureBench V1.1": {
+          "median": 0.3884,
+          "p10": 0.324,
+          "p90": 0.4394,
+          "mean": 0.3854
+        },
+        "LongCLI-Bench": {
+          "median": 0.1037,
+          "p10": 0.0896,
+          "p90": 0.156,
+          "mean": 0.1114
+        },
+        "NL2RepoBench": {
+          "median": 0.2444,
+          "p10": 0.2066,
+          "p90": 0.2915,
+          "mean": 0.2482
+        },
+        "SWE-EVO": {
+          "median": 0.1221,
+          "p10": 0.1078,
+          "p90": 0.1363,
+          "mean": 0.1221
+        },
+        "SWE-Marathon": {
+          "median": 0.0865,
+          "p10": 0.0847,
+          "p90": 0.0883,
+          "mean": 0.0865
+        },
+        "SWE-bench Pro V2": {
+          "median": 0.1723,
+          "p10": 0.1318,
+          "p90": 0.2382,
+          "mean": 0.1791
+        },
+        "SWE-smith": {
+          "median": 0.1284,
+          "p10": 0.0937,
+          "p90": 0.1892,
+          "mean": 0.1366
+        },
+        "SciCode": {
+          "median": 0.1787,
+          "p10": 0.1113,
+          "p90": 0.1895,
+          "mean": 0.1629
+        }
+      }
+    }
+  },
+  "new200": {
+    "before": {
+      "benchmark": {
+        "test": {
+          "FeatureBench V1.1": 0.24,
+          "DeNovoSWE": 0.095,
+          "SWE-smith": 0.095,
+          "LongCLI-Bench": 0.05,
+          "NL2RepoBench": 0.16,
+          "SWE-EVO": 0.025,
+          "SWE-Marathon": 0.015,
+          "SWE-bench Pro V2": 0.28,
+          "SciCode": 0.04
+        },
+        "train": {
+          "DeNovoSWE": 0.5,
+          "SWE-smith": 0.5
+        },
+        "TV": 0.81,
+        "JS_bits": 0.6231
+      },
+      "form": {
+        "test": {
+          "feature/change": 0.36,
+          "package": 0.255,
+          "repair": 0.255,
+          "course project": 0.05,
+          "release evolution": 0.025,
+          "systems project": 0.015,
+          "science function": 0.04
+        },
+        "train": {
+          "package": 0.5,
+          "repair": 0.5
+        },
+        "TV": 0.49,
+        "JS_bits": 0.3034
+      },
+      "difficulty_estimate": {
+        "test": {
+          "hard": 0.38,
+          "medium": 0.465,
+          "easy": 0.155
+        },
+        "train_estimate": {
+          "easy": 0.25,
+          "medium": 0.4,
+          "hard": 0.35
+        },
+        "bootstrap_TV_95": [
+          0.0317,
+          0.1783
+        ],
+        "joint_form_difficulty": {
+          "test": {
+            "feature/change/hard": 0.14,
+            "package/medium": 0.135,
+            "feature/change/medium": 0.18,
+            "feature/change/easy": 0.04,
+            "package/easy": 0.035,
+            "repair/hard": 0.06,
+            "repair/medium": 0.115,
+            "course project/hard": 0.04,
+            "package/hard": 0.085,
+            "course project/medium": 0.01,
+            "repair/easy": 0.08,
+            "release evolution/medium": 0.01,
+            "release evolution/hard": 0.015,
+            "systems project/hard": 0.015,
+            "science function/medium": 0.015,
+            "science function/hard": 0.025
+          },
+          "train_estimate": {
+            "package/hard": 0.35000000000000003,
+            "repair/easy": 0.24999999999999994,
+            "repair/medium": 0.24999999999999994,
+            "package/medium": 0.15
+          },
+          "TV": 0.585,
+          "JS_bits": 0.4069
+        },
+        "TV": 0.095,
+        "JS_bits": 0.0103
+      },
+      "nearest_cosine": {
+        "median": 0.1317,
+        "p10": 0.087,
+        "p90": 0.1875,
+        "mean": 0.1344
+      },
+      "nearest_by_benchmark": {
+        "DeNovoSWE": {
+          "median": 0.1943,
+          "p10": 0.1493,
+          "p90": 0.2431,
+          "mean": 0.1908
+        },
+        "FeatureBench V1.1": {
+          "median": 0.1318,
+          "p10": 0.0957,
+          "p90": 0.1775,
+          "mean": 0.136
+        },
+        "LongCLI-Bench": {
+          "median": 0.0813,
+          "p10": 0.0725,
+          "p90": 0.1187,
+          "mean": 0.089
+        },
+        "NL2RepoBench": {
+          "median": 0.1426,
+          "p10": 0.1066,
+          "p90": 0.1903,
+          "mean": 0.1462
+        },
+        "SWE-EVO": {
+          "median": 0.0988,
+          "p10": 0.0742,
+          "p90": 0.1224,
+          "mean": 0.0981
+        },
+        "SWE-Marathon": {
+          "median": 0.0903,
+          "p10": 0.0668,
+          "p90": 0.1078,
+          "mean": 0.0878
+        },
+        "SWE-bench Pro V2": {
+          "median": 0.1281,
+          "p10": 0.0888,
+          "p90": 0.1569,
+          "mean": 0.1238
+        },
+        "SWE-smith": {
+          "median": 0.1276,
+          "p10": 0.0943,
+          "p90": 0.2167,
+          "mean": 0.1429
+        },
+        "SciCode": {
+          "median": 0.0977,
+          "p10": 0.0636,
+          "p90": 0.122,
+          "mean": 0.0953
+        }
+      }
+    },
+    "after": {
+      "benchmark": {
+        "test": {
+          "FeatureBench V1.1": 0.24,
+          "DeNovoSWE": 0.095,
+          "SWE-smith": 0.095,
+          "LongCLI-Bench": 0.05,
+          "NL2RepoBench": 0.16,
+          "SWE-EVO": 0.025,
+          "SWE-Marathon": 0.015,
+          "SWE-bench Pro V2": 0.28,
+          "SciCode": 0.04
+        },
+        "train": {
+          "DeNovoSWE": 0.4612546125461255,
+          "SWE-smith": 0.4612546125461255,
+          "NL2RepoBench": 0.007380073800738007,
+          "SciCode": 0.00922509225092251,
+          "SWE-bench Pro V2": 0.016605166051660517,
+          "SWE-EVO": 0.01937269372693727,
+          "FeatureBench V1.1": 0.024907749077490774
+        },
+        "TV": 0.7325,
+        "JS_bits": 0.4665
+      },
+      "form": {
+        "test": {
+          "feature/change": 0.36,
+          "package": 0.255,
+          "repair": 0.255,
+          "course project": 0.05,
+          "release evolution": 0.025,
+          "systems project": 0.015,
+          "science function": 0.04
+        },
+        "train": {
+          "package": 0.46863468634686345,
+          "repair": 0.4677121771217712,
+          "science function": 0.00922509225092251,
+          "feature/change": 0.03505535055350553,
+          "release evolution": 0.01937269372693727
+        },
+        "TV": 0.4263,
+        "JS_bits": 0.1984
+      },
+      "difficulty_estimate": {
+        "test": {
+          "hard": 0.38,
+          "medium": 0.465,
+          "easy": 0.155
+        },
+        "train_estimate": {
+          "easy": 0.23985239852398524,
+          "medium": 0.4003690036900369,
+          "hard": 0.35977859778597787
+        },
+        "bootstrap_TV_95": [
+          0.0339,
+          0.1617
+        ],
+        "joint_form_difficulty": {
+          "test": {
+            "feature/change/hard": 0.14,
+            "package/medium": 0.135,
+            "feature/change/medium": 0.18,
+            "feature/change/easy": 0.04,
+            "package/easy": 0.035,
+            "repair/hard": 0.06,
+            "repair/medium": 0.115,
+            "course project/hard": 0.04,
+            "package/hard": 0.085,
+            "course project/medium": 0.01,
+            "repair/easy": 0.08,
+            "release evolution/medium": 0.01,
+            "release evolution/hard": 0.015,
+            "systems project/hard": 0.015,
+            "science function/medium": 0.015,
+            "science function/hard": 0.025
+          },
+          "train_estimate": {
+            "package/hard": 0.32749077490774914,
+            "repair/easy": 0.2306273062730627,
+            "repair/medium": 0.23431734317343167,
+            "package/medium": 0.1411439114391144,
+            "science function/medium": 0.0018450184501845018,
+            "science function/hard": 0.007380073800738007,
+            "repair/hard": 0.0027675276752767526,
+            "feature/change/easy": 0.005535055350553505,
+            "feature/change/medium": 0.015682656826568265,
+            "feature/change/hard": 0.013837638376383764,
+            "release evolution/hard": 0.008302583025830259,
+            "release evolution/medium": 0.007380073800738007,
+            "release evolution/easy": 0.0036900369003690036
+          },
+          "TV": 0.5223,
+          "JS_bits": 0.2936
+        },
+        "TV": 0.0849,
+        "JS_bits": 0.0086
+      },
+      "nearest_cosine": {
+        "median": 0.2045,
+        "p10": 0.1158,
+        "p90": 0.3942,
+        "mean": 0.2244
+      },
+      "nearest_by_benchmark": {
+        "DeNovoSWE": {
+          "median": 0.1943,
+          "p10": 0.1493,
+          "p90": 0.2431,
+          "mean": 0.1908
+        },
+        "FeatureBench V1.1": {
+          "median": 0.3825,
+          "p10": 0.2657,
+          "p90": 0.4402,
+          "mean": 0.3665
+        },
+        "LongCLI-Bench": {
+          "median": 0.0829,
+          "p10": 0.0731,
+          "p90": 0.1187,
+          "mean": 0.09
+        },
+        "NL2RepoBench": {
+          "median": 0.2443,
+          "p10": 0.2009,
+          "p90": 0.2868,
+          "mean": 0.2422
+        },
+        "SWE-EVO": {
+          "median": 0.1096,
+          "p10": 0.0892,
+          "p90": 0.1596,
+          "mean": 0.1202
+        },
+        "SWE-Marathon": {
+          "median": 0.0903,
+          "p10": 0.0668,
+          "p90": 0.1078,
+          "mean": 0.0878
+        },
+        "SWE-bench Pro V2": {
+          "median": 0.1733,
+          "p10": 0.1351,
+          "p90": 0.2252,
+          "mean": 0.1769
+        },
+        "SWE-smith": {
+          "median": 0.134,
+          "p10": 0.0943,
+          "p90": 0.2167,
+          "mean": 0.147
+        },
+        "SciCode": {
+          "median": 0.1908,
+          "p10": 0.1349,
+          "p90": 0.2126,
+          "mean": 0.1806
+        }
+      }
+    }
+  },
+  "final300": {
+    "before": {
+      "benchmark": {
+        "test": {
+          "NL2RepoBench": 0.24666666666666667,
+          "SWE-EVO": 0.023333333333333334,
+          "SWE-bench Pro V2": 0.22666666666666666,
+          "FeatureBench V1.1": 0.24333333333333335,
+          "LongCLI-Bench": 0.06666666666666667,
+          "SciCode": 0.05,
+          "SWE-Marathon": 0.016666666666666666,
+          "DeNovoSWE": 0.06333333333333334,
+          "SWE-smith": 0.06333333333333334
+        },
+        "train": {
+          "DeNovoSWE": 0.5,
+          "SWE-smith": 0.5
+        },
+        "TV": 0.8733,
+        "JS_bits": 0.7143
+      },
+      "form": {
+        "test": {
+          "package": 0.31,
+          "release evolution": 0.023333333333333334,
+          "repair": 0.19333333333333333,
+          "feature/change": 0.34,
+          "course project": 0.06666666666666667,
+          "science function": 0.05,
+          "systems project": 0.016666666666666666
+        },
+        "train": {
+          "package": 0.5,
+          "repair": 0.5
+        },
+        "TV": 0.4967,
+        "JS_bits": 0.3152
+      },
+      "difficulty_estimate": {
+        "test": {
+          "easy": 0.16333333333333333,
+          "medium": 0.47,
+          "hard": 0.36666666666666664
+        },
+        "train_estimate": {
+          "easy": 0.25,
+          "medium": 0.4,
+          "hard": 0.35
+        },
+        "bootstrap_TV_95": [
+          0.0333,
+          0.17
+        ],
+        "joint_form_difficulty": {
+          "test": {
+            "package/easy": 0.04,
+            "release evolution/easy": 0.0033333333333333335,
+            "repair/easy": 0.06666666666666667,
+            "feature/change/easy": 0.03,
+            "feature/change/medium": 0.18,
+            "course project/medium": 0.02,
+            "package/medium": 0.16666666666666666,
+            "release evolution/medium": 0.01,
+            "repair/medium": 0.08,
+            "feature/change/hard": 0.13,
+            "course project/hard": 0.043333333333333335,
+            "package/hard": 0.10333333333333333,
+            "repair/hard": 0.04666666666666667,
+            "science function/easy": 0.02,
+            "systems project/hard": 0.016666666666666666,
+            "course project/easy": 0.0033333333333333335,
+            "science function/medium": 0.013333333333333334,
+            "release evolution/hard": 0.01,
+            "science function/hard": 0.016666666666666666
+          },
+          "train_estimate": {
+            "package/hard": 0.35000000000000003,
+            "repair/easy": 0.24999999999999994,
+            "repair/medium": 0.24999999999999994,
+            "package/medium": 0.15
+          },
+          "TV": 0.6,
+          "JS_bits": 0.417
+        },
+        "TV": 0.0867,
+        "JS_bits": 0.0088
+      },
+      "nearest_cosine": {
+        "median": 0.1319,
+        "p10": 0.0887,
+        "p90": 0.1894,
+        "mean": 0.1348
+      },
+      "nearest_by_benchmark": {
+        "DeNovoSWE": {
+          "median": 0.1943,
+          "p10": 0.1493,
+          "p90": 0.2431,
+          "mean": 0.1908
+        },
+        "FeatureBench V1.1": {
+          "median": 0.1325,
+          "p10": 0.0962,
+          "p90": 0.1866,
+          "mean": 0.1404
+        },
+        "LongCLI-Bench": {
+          "median": 0.0898,
+          "p10": 0.074,
+          "p90": 0.1441,
+          "mean": 0.0984
+        },
+        "NL2RepoBench": {
+          "median": 0.1437,
+          "p10": 0.1061,
+          "p90": 0.1945,
+          "mean": 0.1469
+        },
+        "SWE-EVO": {
+          "median": 0.0988,
+          "p10": 0.0759,
+          "p90": 0.1181,
+          "mean": 0.0961
+        },
+        "SWE-Marathon": {
+          "median": 0.0888,
+          "p10": 0.0703,
+          "p90": 0.1034,
+          "mean": 0.0873
+        },
+        "SWE-bench Pro V2": {
+          "median": 0.1268,
+          "p10": 0.0906,
+          "p90": 0.1559,
+          "mean": 0.1243
+        },
+        "SWE-smith": {
+          "median": 0.1276,
+          "p10": 0.0943,
+          "p90": 0.2167,
+          "mean": 0.1429
+        },
+        "SciCode": {
+          "median": 0.0984,
+          "p10": 0.0625,
+          "p90": 0.1172,
+          "mean": 0.0966
+        }
+      }
+    },
+    "after": {
+      "benchmark": {
+        "test": {
+          "NL2RepoBench": 0.24666666666666667,
+          "SWE-EVO": 0.023333333333333334,
+          "SWE-bench Pro V2": 0.22666666666666666,
+          "FeatureBench V1.1": 0.24333333333333335,
+          "LongCLI-Bench": 0.06666666666666667,
+          "SciCode": 0.05,
+          "SWE-Marathon": 0.016666666666666666,
+          "DeNovoSWE": 0.06333333333333334,
+          "SWE-smith": 0.06333333333333334
+        },
+        "train": {
+          "DeNovoSWE": 0.4612546125461255,
+          "SWE-smith": 0.4612546125461255,
+          "NL2RepoBench": 0.007380073800738007,
+          "SciCode": 0.00922509225092251,
+          "SWE-bench Pro V2": 0.016605166051660517,
+          "SWE-EVO": 0.01937269372693727,
+          "FeatureBench V1.1": 0.024907749077490774
+        },
+        "TV": 0.7958,
+        "JS_bits": 0.5539
+      },
+      "form": {
+        "test": {
+          "package": 0.31,
+          "release evolution": 0.023333333333333334,
+          "repair": 0.19333333333333333,
+          "feature/change": 0.34,
+          "course project": 0.06666666666666667,
+          "science function": 0.05,
+          "systems project": 0.016666666666666666
+        },
+        "train": {
+          "package": 0.46863468634686345,
+          "repair": 0.4677121771217712,
+          "science function": 0.00922509225092251,
+          "feature/change": 0.03505535055350553,
+          "release evolution": 0.01937269372693727
+        },
+        "TV": 0.433,
+        "JS_bits": 0.2105
+      },
+      "difficulty_estimate": {
+        "test": {
+          "easy": 0.16333333333333333,
+          "medium": 0.47,
+          "hard": 0.36666666666666664
+        },
+        "train_estimate": {
+          "easy": 0.23985239852398524,
+          "medium": 0.4003690036900369,
+          "hard": 0.35977859778597787
+        },
+        "bootstrap_TV_95": [
+          0.0235,
+          0.1619
+        ],
+        "joint_form_difficulty": {
+          "test": {
+            "package/easy": 0.04,
+            "release evolution/easy": 0.0033333333333333335,
+            "repair/easy": 0.06666666666666667,
+            "feature/change/easy": 0.03,
+            "feature/change/medium": 0.18,
+            "course project/medium": 0.02,
+            "package/medium": 0.16666666666666666,
+            "release evolution/medium": 0.01,
+            "repair/medium": 0.08,
+            "feature/change/hard": 0.13,
+            "course project/hard": 0.043333333333333335,
+            "package/hard": 0.10333333333333333,
+            "repair/hard": 0.04666666666666667,
+            "science function/easy": 0.02,
+            "systems project/hard": 0.016666666666666666,
+            "course project/easy": 0.0033333333333333335,
+            "science function/medium": 0.013333333333333334,
+            "release evolution/hard": 0.01,
+            "science function/hard": 0.016666666666666666
+          },
+          "train_estimate": {
+            "package/hard": 0.32749077490774914,
+            "repair/easy": 0.2306273062730627,
+            "repair/medium": 0.23431734317343167,
+            "package/medium": 0.1411439114391144,
+            "science function/medium": 0.0018450184501845018,
+            "science function/hard": 0.007380073800738007,
+            "repair/hard": 0.0027675276752767526,
+            "feature/change/easy": 0.005535055350553505,
+            "feature/change/medium": 0.015682656826568265,
+            "feature/change/hard": 0.013837638376383764,
+            "release evolution/hard": 0.008302583025830259,
+            "release evolution/medium": 0.007380073800738007,
+            "release evolution/easy": 0.0036900369003690036
+          },
+          "TV": 0.5428,
+          "JS_bits": 0.306
+        },
+        "TV": 0.0765,
+        "JS_bits": 0.0073
+      },
+      "nearest_cosine": {
+        "median": 0.2154,
+        "p10": 0.1125,
+        "p90": 0.3942,
+        "mean": 0.2325
+      },
+      "nearest_by_benchmark": {
+        "DeNovoSWE": {
+          "median": 0.1943,
+          "p10": 0.1493,
+          "p90": 0.2431,
+          "mean": 0.1908
+        },
+        "FeatureBench V1.1": {
+          "median": 0.3884,
+          "p10": 0.2788,
+          "p90": 0.4423,
+          "mean": 0.373
+        },
+        "LongCLI-Bench": {
+          "median": 0.0931,
+          "p10": 0.0768,
+          "p90": 0.1441,
+          "mean": 0.1007
+        },
+        "NL2RepoBench": {
+          "median": 0.2443,
+          "p10": 0.2031,
+          "p90": 0.2912,
+          "mean": 0.2456
+        },
+        "SWE-EVO": {
+          "median": 0.1096,
+          "p10": 0.0924,
+          "p90": 0.1554,
+          "mean": 0.1207
+        },
+        "SWE-Marathon": {
+          "median": 0.0888,
+          "p10": 0.0703,
+          "p90": 0.1034,
+          "mean": 0.0873
+        },
+        "SWE-bench Pro V2": {
+          "median": 0.1733,
+          "p10": 0.1346,
+          "p90": 0.232,
+          "mean": 0.1773
+        },
+        "SWE-smith": {
+          "median": 0.134,
+          "p10": 0.0943,
+          "p90": 0.2167,
+          "mean": 0.147
+        },
+        "SciCode": {
+          "median": 0.1814,
+          "p10": 0.1111,
+          "p90": 0.2051,
+          "mean": 0.1724
+        }
+      }
+    }
+  }
+}

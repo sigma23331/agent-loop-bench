@@ -1,0 +1,22 @@
+{
+  "validated_at": "2026-11-26T16:31:32.210568+00:00",
+  "status": "passed",
+  "task_count": 50,
+  "difficulty_counts": {
+    "easy": 10,
+    "medium": 25,
+    "hard": 15
+  },
+  "source_counts": {
+    "NL2RepoBench": 19,
+    "SWE-EVO": 2,
+    "SWE-bench Pro V2": 10,
+    "FeatureBench V1.1": 10,
+    "LongCLI-Bench": 9
+  },
+  "reference_positive_controls": 22,
+  "nop_controls": 50,
+  "all_original_prompts_and_tests_unchanged": true,
+  "model_calls": 0,
+  "scope": "Harbor schema, retained native lifecycle evidence, original prompt/test SHA256, frozen inputs and local shared source resolution. This is not empirical difficulty calibration."
+}

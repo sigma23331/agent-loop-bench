@@ -1,0 +1,8 @@
+8	SCI.expressions.array_computation	medium	实现多类局部空间滤波器	需要处理滤波核与边界条件，交付步骤和接口范围明确
+17	SCI.expressions.linear_algebra	medium	实现四面体划分上的数值积分工具	插值与权重组合需要严谨约定，步骤仅为两个
+18	SCI.expressions.spatial_models	medium	实现 NURBS 曲线的数值求值	基函数递推、节点及权重约定要同时满足
+24	SCI.expressions.differential_equations	hard	构造 Burgers 方程仿真与时间演化	离散空间通量、时间积分与边界稳定性互相约束
+45	SCI.expressions.differential_equations	hard	实现热方程的有限差分数值求解	网格、初边值与多步离散相互依赖
+54	SCI.expressions.differential_equations	hard	实现流线迎风稳定化的有限元方法	有限元组装、稳定化项、网格与边界处理联动
+55	SCI.expressions.differential_equations	hard	实现 Swift–Hohenberg 方程的图样演化程序	谱离散、更新和初始条件处理等多个步骤须保持一致
+58	SCI.expressions.differential_equations	hard	从状态方程求解托尔曼–奥本海默–沃尔科夫恒星模型	输入插值、耦合常微分方程积分与表面终止条件互相约束

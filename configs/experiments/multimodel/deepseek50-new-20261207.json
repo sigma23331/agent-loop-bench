@@ -1,0 +1,20 @@
+{
+  "task_file": "configs/experiments/multimodel/deepseek50-new-tasks-20261207.json",
+  "output": "runs/20261207-deepseek50-new",
+  "budget": 50,
+  "repeats": 1,
+  "retain_trajectory": true,
+  "stop_on_provider_errors": 2,
+  "models": [
+    {
+      "id": "deepseek",
+      "provider": "Shared API gateway",
+      "model": "deepseek-v4.1-flash",
+      "protocol": "anthropic-messages",
+      "base_url": "http://115.120.58.214:8084",
+      "auth": "bearer",
+      "key_env": "BENCH_CUSTOM_API_KEY",
+      "inference": {}
+    }
+  ]
+}

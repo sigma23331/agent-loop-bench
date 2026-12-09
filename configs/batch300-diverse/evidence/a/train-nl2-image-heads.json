@@ -1,0 +1,66 @@
+{
+  "flasky": {
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/flasky:1.0",
+    "status": "200",
+    "content_type": "application/vnd.docker.distribution.manifest.v2+json",
+    "registry_date": "Tue, 08 Dec 2026 09:23:12 GMT",
+    "digest": "sha256:dd7c1ab35038eb22f5637d7fb8d210d2a6bf080d65ca72c89b4ac31af3e0c342",
+    "pinned": "ghcr.io/multimodal-art-projection/nl2repobench/flasky@sha256:dd7c1ab35038eb22f5637d7fb8d210d2a6bf080d65ca72c89b4ac31af3e0c342"
+  },
+  "synthetic": {
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/synthetic:1.0",
+    "status": "200",
+    "content_type": "application/vnd.docker.distribution.manifest.v2+json",
+    "registry_date": "Tue, 08 Dec 2026 09:57:36 GMT",
+    "digest": "sha256:14e77546f0cfa817f1a01914bc4027ad6c82d7f09e45542a93b014012e1bdaaf",
+    "pinned": "ghcr.io/multimodal-art-projection/nl2repobench/synthetic@sha256:14e77546f0cfa817f1a01914bc4027ad6c82d7f09e45542a93b014012e1bdaaf"
+  },
+  "more-Itertools": {
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/more-itertools:1.0",
+    "status": "200",
+    "content_type": "application/vnd.docker.distribution.manifest.v2+json",
+    "registry_date": "Tue, 08 Dec 2026 09:23:13 GMT",
+    "digest": "sha256:a63479c4938b00cc4bc2ec636eed5c392325ac98dc11ce2f4212f9213b57dfde",
+    "pinned": "ghcr.io/multimodal-art-projection/nl2repobench/more-itertools@sha256:a63479c4938b00cc4bc2ec636eed5c392325ac98dc11ce2f4212f9213b57dfde"
+  },
+  "verifiers": {
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/verifiers:1.0",
+    "status": "200",
+    "content_type": "application/vnd.docker.distribution.manifest.v2+json",
+    "registry_date": "Tue, 08 Dec 2026 09:57:36 GMT",
+    "digest": "sha256:5ddcda0b6a45293828ebb24688a848d90abbb1f54e76b40fd3c1f53065f00e17",
+    "pinned": "ghcr.io/multimodal-art-projection/nl2repobench/verifiers@sha256:5ddcda0b6a45293828ebb24688a848d90abbb1f54e76b40fd3c1f53065f00e17"
+  },
+  "arxiv-mcp-server": {
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/arxiv-mcp-server:1.0",
+    "status": "200",
+    "content_type": "application/vnd.docker.distribution.manifest.v2+json",
+    "registry_date": "Tue, 08 Dec 2026 09:23:07 GMT",
+    "digest": "sha256:1e8074506767811ba7445749212b1f4eece516b003766112ce76b07c4fc2f3c8",
+    "pinned": "ghcr.io/multimodal-art-projection/nl2repobench/arxiv-mcp-server@sha256:1e8074506767811ba7445749212b1f4eece516b003766112ce76b07c4fc2f3c8"
+  },
+  "mootdx": {
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/mootdx:1.0",
+    "status": "200",
+    "content_type": "application/vnd.docker.distribution.manifest.v2+json",
+    "registry_date": "Tue, 08 Dec 2026 09:23:13 GMT",
+    "digest": "sha256:3250e7d6ef515f288f6307957d93b05a4d66889dbb2b3de3844f612f9457ddaf",
+    "pinned": "ghcr.io/multimodal-art-projection/nl2repobench/mootdx@sha256:3250e7d6ef515f288f6307957d93b05a4d66889dbb2b3de3844f612f9457ddaf"
+  },
+  "autojump": {
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/autojump:1.0",
+    "status": "200",
+    "content_type": "application/vnd.docker.distribution.manifest.v2+json",
+    "registry_date": "Tue, 08 Dec 2026 09:23:08 GMT",
+    "digest": "sha256:85f4553300641c5771c1853dcf827857a7cde366f391383ba682d809f826a4e5",
+    "pinned": "ghcr.io/multimodal-art-projection/nl2repobench/autojump@sha256:85f4553300641c5771c1853dcf827857a7cde366f391383ba682d809f826a4e5"
+  },
+  "gitingest": {
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/gitingest:1.0",
+    "status": "200",
+    "content_type": "application/vnd.docker.distribution.manifest.v2+json",
+    "registry_date": "Tue, 08 Dec 2026 09:23:10 GMT",
+    "digest": "sha256:bbd145dbf70464c96b4f085af13911b53e599ab79ca46e5c9c9a25a159a093a2",
+    "pinned": "ghcr.io/multimodal-art-projection/nl2repobench/gitingest@sha256:bbd145dbf70464c96b4f085af13911b53e599ab79ca46e5c9c9a25a159a093a2"
+  }
+}

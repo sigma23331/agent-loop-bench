@@ -1,0 +1,2802 @@
+[
+  {
+    "display_id": "T101",
+    "instance_id": "posthog_drf-exceptions-hog_pr39",
+    "anchor_id": "jpadilla_django-rest-framework-xml_pr23",
+    "anchor_repository": "jpadilla/django-rest-framework-xml",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 46381,
+      "offset": 2060555695,
+      "sha256": "7b26d96da62c1232c275ddec3513195f5069832e589ad0c76af9697a7c5d6432"
+    },
+    "basis": "同为 DRF 的数据表示扩展；锚处理 XML，本题处理异常语义",
+    "difficulty_basis": "递归展开嵌套校验错误、保持状态码、支持独立报告回调"
+  },
+  {
+    "display_id": "T102",
+    "instance_id": "kevin1024_pytest-httpbin_pr80",
+    "anchor_id": "getsentry_pytest-responses_pr13",
+    "anchor_repository": "getsentry/pytest-responses",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 26762,
+      "offset": 1925977860,
+      "sha256": "da4772a3a0024be23d3702a8de1cc65ba3c6f978e0b2b5c84ee958b40b9d92c8"
+    },
+    "basis": "同为 pytest 资源扩展；锚管理 HTTP mock，本题启动真实本地服务",
+    "difficulty_basis": "协同服务线程、证书、端口、pytest 生命周期与清理"
+  },
+  {
+    "display_id": "T103",
+    "instance_id": "ludeeus_awesomeversion_pr423",
+    "anchor_id": "dephell_dephell_specifier_pr-1",
+    "anchor_repository": "dephell/dephell_specifier",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 99666,
+      "offset": 1923523501,
+      "sha256": "36a4910d448cfc52c1939649bdc2d9d001cddc2ef72d0b038a6f6dc8f7a7f742"
+    },
+    "basis": "锚分析依赖版本规格，候选比较更宽的版本类型",
+    "difficulty_basis": "多个版本方言、正规化、比较、有效性与差异分类需保持一致"
+  },
+  {
+    "display_id": "T104",
+    "instance_id": "nosarthur_gita_pr288",
+    "anchor_id": "joecummings_gitmine_pr-1",
+    "anchor_repository": "joecummings/gitmine",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 75725,
+      "offset": 3681403882,
+      "sha256": "41f61aa49ebcfa9d00b9b1667f41635c720dd762993099ec0f3a247055607d10"
+    },
+    "basis": "锚也解析仓库信息，候选还处理多仓库配置和执行",
+    "difficulty_basis": "多仓库配置、状态解析和命令调度必须一致"
+  },
+  {
+    "display_id": "T105",
+    "instance_id": "cknd__stackprinter.219fcc52.combine_file__md7w9ci8",
+    "anchor_id": "agronholm__exceptiongroup.0b4f4937.func_pm_remove_cond__hlnpnnyh",
+    "anchor_repository": "agronholm/exceptiongroup",
+    "anchor_location": {
+      "file": "data/train-00001-of-00011.parquet",
+      "rg": 1,
+      "row": 488,
+      "sha256": "c6c64431a3a72b79f61c33b5a20ec1c238c79ab90a483de19feb67a143df27b9"
+    },
+    "basis": "同为既有仓库维护，均需核对既有异常处理在多种异常输入下维持传递或分派。候选目标为“让 stackprinter 正确格式化栈帧及异常信息元组”，训练锚针对嵌套 ExceptionGroup 拆分。",
+    "difficulty_basis": "题面明确分派的输入类型，现有空值和元组分支均要保留"
+  },
+  {
+    "display_id": "T106",
+    "instance_id": "cknd__stackprinter.219fcc52.func_pm_remove_cond__jzvgpr4p",
+    "anchor_id": "tobymao__sqlglot.036601ba.func_pm_ctrl_shuffle__jz2nbize",
+    "anchor_repository": "tobymao/sqlglot",
+    "anchor_location": {
+      "file": "data/train-00005-of-00011.parquet",
+      "rg": 2,
+      "row": 172,
+      "sha256": "cfa15f6cc6e9a0d34696bef7d175eea9a3d97bafcc8c59de6c4426d569534508"
+    },
+    "basis": "同为既有仓库维护，均需核对词元扫描及边界的既有契约与上游调用。候选目标为“恢复源码注解，保留词元之间的空白与注释”，训练锚针对SQL 词法分析。",
+    "difficulty_basis": "已点名 annotate，重建文本须与原行一致，帧和异常格式亦依赖注解"
+  },
+  {
+    "display_id": "T107",
+    "instance_id": "ofek_binary_pr13",
+    "anchor_id": "slightlynybbled_engineering_notation_pr26",
+    "anchor_repository": "slightlynybbled/engineering_notation",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 63569,
+      "offset": 37558775,
+      "sha256": "d7d7fdedb2b1d4877876fb38957b435ef9c5bd725eaef90187d914f7e6dcb9b2"
+    },
+    "basis": "锚也处理数值单位格式，候选涉及 IEC/SI 两套字节前缀",
+    "difficulty_basis": "算法范围明确，按基数、前缀和精度规则处理边界"
+  },
+  {
+    "display_id": "T108",
+    "instance_id": "Instagram__MonkeyType.70c3acf6.func_pm_remove_cond__5t7d91sk",
+    "anchor_id": "pyutils__line_profiler.a646bf0f.func_pm_op_swap__2qoauf50",
+    "anchor_repository": "pyutils/line_profiler",
+    "anchor_location": {
+      "file": "data/train-00007-of-00011.parquet",
+      "rg": 5,
+      "row": 476,
+      "sha256": "593bf235ea11d811d91780f9262eb0aef1da7de592840eee16eaead55b2d7d7b"
+    },
+    "basis": "同为既有仓库维护，均需核对面向开发者的格式化输出及调用者可见契约。候选目标为“恢复 get_diff 输出真实存根差异文本”，训练锚针对line_profiler 文本报告。",
+    "difficulty_basis": "题面定位字符串为空的单一输出契约，回归测试范围较广"
+  },
+  {
+    "display_id": "T109",
+    "instance_id": "HIPS__autograd.ac044f0d.lm_rewrite__ha6ddk9p",
+    "anchor_id": "rubik__radon.54b88e58.func_pm_ctrl_shuffle__ohfeo0v6",
+    "anchor_repository": "rubik/radon",
+    "anchor_location": {
+      "file": "data/train-00005-of-00011.parquet",
+      "rg": 3,
+      "row": 3,
+      "sha256": "79b8a64d91eedd6f91fa4bd768597eb5ea13fcebcaed68e4563b27cd79d56f2c"
+    },
+    "basis": "同为既有仓库维护，均需核对现有统计规则须对不同输入形状或聚合范围给出正确数字。候选目标为“修复方差计算对轴和 ddof 边界的处理”，训练锚针对Radon 复杂度均值统计。",
+    "difficulty_basis": "参数组合影响统计值及梯度契约，目标用例聚焦方差"
+  },
+  {
+    "display_id": "T110",
+    "instance_id": "silx-kit_h5grove_pr105",
+    "anchor_id": "carbonplan_xarray-schema_pr38",
+    "anchor_repository": "carbonplan/xarray-schema",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 67896,
+      "offset": 254013480,
+      "sha256": "35d6fba85d0f7021fae28837a48af79c8ee2e2596717793a6bb13009d2bd1f03"
+    },
+    "basis": "锚也面向多维科学数据结构，候选将 HDF5 查询和多格式响应连成服务接口",
+    "difficulty_basis": "数据路径、元数据、多维切片、编码和服务层错误相互影响"
+  },
+  {
+    "display_id": "T111",
+    "instance_id": "facebookresearch__fvcore.a491d5b9.lm_rewrite__mynbot4f",
+    "anchor_id": "tkrajina__gpxpy.09fc46b3.func_pm_remove_assign__tgwjf969",
+    "anchor_repository": "tkrajina/gpxpy",
+    "anchor_location": {
+      "file": "data/train-00006-of-00011.parquet",
+      "rg": 5,
+      "row": 187,
+      "sha256": "f292734608f7833a8e63d52d150c3a8c5bfb8759242195ddeb6f33e225e8d71a"
+    },
+    "basis": "同为既有仓库维护，均需核对由数组或原坐标值形成可供下游消费的边界。候选目标为“修复 to_numpy，使图像和分割图变换获得正确数组”，训练锚针对GPX 轨迹边界计算。",
+    "difficulty_basis": "转换在两条缩放路径共用，必须保持形状和 dtype"
+  },
+  {
+    "display_id": "T112",
+    "instance_id": "Instagram__MonkeyType.70c3acf6.func_pm_remove_assign__2h68nc6b",
+    "anchor_id": "prettytable__prettytable.ca90b055.func_pm_ctrl_invert_if__43pobfxy",
+    "anchor_repository": "prettytable/prettytable",
+    "anchor_location": {
+      "file": "data/train-00004-of-00011.parquet",
+      "rg": 2,
+      "row": 353,
+      "sha256": "8ea1e25df172285a23ae1e90d93ef2d26de8b1a04d090ded433d7e05faa9ac13"
+    },
+    "basis": "同为既有仓库维护，均需核对从内部数据映射整理名称、字段与公开返回值。候选目标为“修复 shrink_types 合并字典类型时的未定义变量”，训练锚针对表格的筛选 JSON 字段输出。",
+    "difficulty_basis": "控制流汇聚在字典键和值的类型归并，运行时存根验收广"
+  },
+  {
+    "display_id": "T113",
+    "instance_id": "maximtrp_scikit-posthocs_pr72",
+    "anchor_id": "mthh_jenkspy_pr17",
+    "anchor_repository": "mthh/jenkspy",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 86475,
+      "offset": 2351921413,
+      "sha256": "7485650d94074fa7e8070cffd38acf6bd89ec2b95f9e3b84a5fe26924ba356da"
+    },
+    "basis": "锚也实现数值数据分组算法，候选比较多组统计检验和结果",
+    "difficulty_basis": "不同检验的排序、样本形状、多重比较修正和输出表同时制约"
+  },
+  {
+    "display_id": "T114",
+    "instance_id": "gruns__furl.da386f68.func_basic__d8jvbpx9",
+    "anchor_id": "prettytable__prettytable.ca90b055.func_pm_ctrl_invert_if__43pobfxy",
+    "anchor_repository": "prettytable/prettytable",
+    "anchor_location": {
+      "file": "data/train-00004-of-00011.parquet",
+      "rg": 2,
+      "row": 353,
+      "sha256": "8ea1e25df172285a23ae1e90d93ef2d26de8b1a04d090ded433d7e05faa9ac13"
+    },
+    "basis": "同为既有仓库维护，均需核对从内部数据映射整理名称、字段与公开返回值。候选目标为“修复 omdict1D.set 将键和值交换的问题”，训练锚针对表格的筛选 JSON 字段输出。",
+    "difficulty_basis": "入参顺序及设置操作有直接用例，区别于链式返回"
+  },
+  {
+    "display_id": "T115",
+    "instance_id": "gruns__icecream.f76fef56.func_pm_ctrl_shuffle__z95tfg9w",
+    "anchor_id": "pyutils__line_profiler.a646bf0f.func_pm_op_swap__2qoauf50",
+    "anchor_repository": "pyutils/line_profiler",
+    "anchor_location": {
+      "file": "data/train-00007-of-00011.parquet",
+      "rg": 5,
+      "row": 476,
+      "sha256": "593bf235ea11d811d91780f9262eb0aef1da7de592840eee16eaead55b2d7d7b"
+    },
+    "basis": "同为既有仓库维护，均需核对面向开发者的格式化输出及调用者可见契约。候选目标为“修复 ic 识别字符串类型时未初始化 looksLikeAString”，训练锚针对line_profiler 文本报告。",
+    "difficulty_basis": "单个输出判断的局部错误，多类参数都从同一判断经过"
+  },
+  {
+    "display_id": "T116",
+    "instance_id": "peterbe_premailer_pr261",
+    "anchor_id": "pgijsbers_admonitions_pr-1",
+    "anchor_repository": "pgijsbers/admonitions",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 40236,
+      "offset": 3683712769,
+      "sha256": "e4dfbfe80f9a9ba3e7369804ba1cc1ac8dc59e5837fc8097a713209baf2530fa"
+    },
+    "basis": "锚也变换标记文档，候选实现 CSS 规则内联",
+    "difficulty_basis": "选择器优先级、HTML 文档序列化和外部资源匹配需协调"
+  },
+  {
+    "display_id": "T117",
+    "instance_id": "Instagram__MonkeyType.70c3acf6.func_pm_remove_cond__33cu9hhr",
+    "anchor_id": "agronholm__typeguard.b6a7e438.func_pm_remove_wrapper__q7zhg0en",
+    "anchor_repository": "agronholm/typeguard",
+    "anchor_location": {
+      "file": "data/train-00000-of-00011.parquet",
+      "rg": 1,
+      "row": 933,
+      "sha256": "d9339f48fb8b5c2b37ea0ca9e0b18ef91587e2254f37552a515f308350a87b9d"
+    },
+    "basis": "同为既有仓库维护，均需核对给定输入类型后选择匹配分支并维持回退行为。候选目标为“实现 CallTraceRow 的有效相等性比较”，训练锚针对Typeguard 的 Union 类型检查。",
+    "difficulty_basis": "一个对象比较入口，题面明确错误返回值"
+  },
+  {
+    "display_id": "T118",
+    "instance_id": "sphinx-toolbox_sphinx-pyproject_pr36",
+    "anchor_id": "kalekundert_autoclasstoc_pr40",
+    "anchor_repository": "kalekundert/autoclasstoc",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 124510,
+      "offset": 211189188,
+      "sha256": "f4f0a6488ba6947bf7ec8570918dd4af7f56835bee93d6f32cde2955297e970f"
+    },
+    "basis": "锚也集成 Sphinx 文档构建，候选从包配置引入元数据",
+    "difficulty_basis": "配置优先级、Sphinx 集成和类型转换需配合"
+  },
+  {
+    "display_id": "T119",
+    "instance_id": "gruns__furl.da386f68.func_basic__huo0f0sq",
+    "anchor_id": "mido__mido.a0158ff9.func_pm_ctrl_shuffle__cyg5oo56",
+    "anchor_repository": "mido/mido",
+    "anchor_location": {
+      "file": "data/train-00007-of-00011.parquet",
+      "rg": 1,
+      "row": 369,
+      "sha256": "896267680739caa6146c3ccaba185d3e3707ab3b407851fa2fdf6278ddee8c1c"
+    },
+    "basis": "同为既有仓库维护，均需核对Python 对象在复制或返回时保留形状和内容。候选目标为“让 omdict1D._set 返回自身以支持链式操作”，训练锚针对MIDI 消息的生成器参数复制。",
+    "difficulty_basis": "返回身份明确，需保留映射更新功能"
+  },
+  {
+    "display_id": "T120",
+    "instance_id": "cool-RR__PySnooper.57472b46.combine_file__w5y22mlp",
+    "anchor_id": "pyutils__line_profiler.a646bf0f.func_pm_op_swap__2qoauf50",
+    "anchor_repository": "pyutils/line_profiler",
+    "anchor_location": {
+      "file": "data/train-00007-of-00011.parquet",
+      "rg": 5,
+      "row": 476,
+      "sha256": "593bf235ea11d811d91780f9262eb0aef1da7de592840eee16eaead55b2d7d7b"
+    },
+    "basis": "同为既有仓库维护，均需核对面向开发者的格式化输出及调用者可见契约。候选目标为“让 get_shortish_repr 在 repr 出错时提供回退展示”，训练锚针对line_profiler 文本报告。",
+    "difficulty_basis": "一个异常边界，原跟踪流程在展示对象失败时仍能完成"
+  },
+  {
+    "display_id": "T121",
+    "instance_id": "cool-RR__PySnooper.57472b46.lm_rewrite__o1z20wzv",
+    "anchor_id": "pylint-dev__astroid.b114f6b5.func_pm_remove_loop__56lapppy",
+    "anchor_repository": "pylint-dev/astroid",
+    "anchor_location": {
+      "file": "data/train-00006-of-00011.parquet",
+      "rg": 4,
+      "row": 298,
+      "sha256": "76152d67b10991a25e5f0e2c89530e90be24af0f48c3842b5adab4e7e3e12845"
+    },
+    "basis": "同为既有仓库维护，均需核对既有调度层把控制流和参数传给注册处理器。候选目标为“恢复 snoop 装饰器对函数、生成器和边界调用的包装”，训练锚针对Astroid 失败导入 hook 分派。",
+    "difficulty_basis": "装饰器选择与可跟踪对象种类有关，需核对多种包装形式"
+  },
+  {
+    "display_id": "T122",
+    "instance_id": "cool-RR__PySnooper.57472b46.combine_file__5j6vnmkc",
+    "anchor_id": "agronholm__typeguard.b6a7e438.func_pm_remove_wrapper__q7zhg0en",
+    "anchor_repository": "agronholm/typeguard",
+    "anchor_location": {
+      "file": "data/train-00000-of-00011.parquet",
+      "rg": 1,
+      "row": 933,
+      "sha256": "d9339f48fb8b5c2b37ea0ca9e0b18ef91587e2254f37552a515f308350a87b9d"
+    },
+    "basis": "同为既有仓库维护，均需核对给定输入类型后选择匹配分支并维持回退行为。候选目标为“修复 WritableStream 对输出对象的子类判断”，训练锚针对Typeguard 的 Union 类型检查。",
+    "difficulty_basis": "单协议测试决定接受哪些输出类型，影响多种跟踪入口"
+  },
+  {
+    "display_id": "T123",
+    "instance_id": "neovim_python-client_pr589",
+    "anchor_id": "palantir_python-jsonrpc-server_pr-1",
+    "anchor_repository": "palantir/python-jsonrpc-server",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 71711,
+      "offset": 2106096707,
+      "sha256": "ff7cb4145e735490161133f09d8f12c96fb973aa58803c773c2e1fa61730bcc3"
+    },
+    "basis": "锚也处理 RPC 分发，候选耦合编辑器插件宿主和远程调用接口",
+    "difficulty_basis": "消息协议、多个客户端入口、插件发现与同步和异步流程同时约束"
+  },
+  {
+    "display_id": "T124",
+    "instance_id": "rustedpy_result_pr185",
+    "anchor_id": "antonagestam_abcattrs_pr-1",
+    "anchor_repository": "antonagestam/abcattrs",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 34609,
+      "offset": 3415676662,
+      "sha256": "c6be0875aefe73d4c7b66e696981c441df7b82e01e65b4370681cbd656e20976"
+    },
+    "basis": "锚是 Python 类型接口工具，候选实现可组合结果类型",
+    "difficulty_basis": "值包装、映射、解包和异常行为组合窄"
+  },
+  {
+    "display_id": "T125",
+    "instance_id": "polm_cutlet_pr66",
+    "anchor_id": "ikegami-yukino_jaconv_pr25",
+    "anchor_repository": "ikegami-yukino/jaconv",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 51165,
+      "offset": 497529703,
+      "sha256": "3012cbf3bce350aa87d4f757177b208686f3b646d9e5254bc6bb7bd7585f7dfe"
+    },
+    "basis": "锚也转换日语书写形式，候选实现分词驱动转写",
+    "difficulty_basis": "分词、不同拼写约定和混合字符文本协调处理"
+  },
+  {
+    "display_id": "T126",
+    "instance_id": "facebookresearch__fvcore.a491d5b9.lm_rewrite__gr7ocm8u",
+    "anchor_id": "rubik__radon.54b88e58.func_pm_ctrl_shuffle__ohfeo0v6",
+    "anchor_repository": "rubik/radon",
+    "anchor_location": {
+      "file": "data/train-00005-of-00011.parquet",
+      "rg": 3,
+      "row": 3,
+      "sha256": "79b8a64d91eedd6f91fa4bd768597eb5ea13fcebcaed68e4563b27cd79d56f2c"
+    },
+    "basis": "同为既有仓库维护，均需核对现有统计规则须对不同输入形状或聚合范围给出正确数字。候选目标为“恢复 JIT 模型追踪、模块作用域和统计分解”，训练锚针对Radon 复杂度均值统计。",
+    "difficulty_basis": "题面指出多处子系统同时失效，按模块和操作的统计需联动"
+  },
+  {
+    "display_id": "T127",
+    "instance_id": "cool-RR__PySnooper.57472b46.func_basic__34cpun9d",
+    "anchor_id": "pyutils__line_profiler.a646bf0f.func_pm_op_swap__2qoauf50",
+    "anchor_repository": "pyutils/line_profiler",
+    "anchor_location": {
+      "file": "data/train-00007-of-00011.parquet",
+      "rg": 5,
+      "row": 476,
+      "sha256": "593bf235ea11d811d91780f9262eb0aef1da7de592840eee16eaead55b2d7d7b"
+    },
+    "basis": "同为既有仓库维护，均需核对面向开发者的格式化输出及调用者可见契约。候选目标为“修复嵌套函数调用的跟踪缩进”，训练锚针对line_profiler 文本报告。",
+    "difficulty_basis": "单缩进规则，经嵌套调用专门测试"
+  },
+  {
+    "display_id": "T128",
+    "instance_id": "cknd__stackprinter.219fcc52.lm_rewrite__3mnfhdq1",
+    "anchor_id": "pylint-dev__astroid.b114f6b5.func_pm_remove_assign__07n9cz9h",
+    "anchor_repository": "pylint-dev/astroid",
+    "anchor_location": {
+      "file": "data/train-00006-of-00011.parquet",
+      "rg": 4,
+      "row": 153,
+      "sha256": "efc5970a41546f8993f4f0b34225f60cb5322deaeb2122db04c0d7c5a526f1d4"
+    },
+    "basis": "同为既有仓库维护，均需核对源码或运行状态检查对局部变量和赋值作用域的依赖。候选目标为“恢复栈帧分析对源码变量赋值位置的识别”，训练锚针对Astroid 函数签名检查的局部变量。",
+    "difficulty_basis": "需要追踪 token 识别到帧信息，验收目标集中于 frameinfo"
+  },
+  {
+    "display_id": "T129",
+    "instance_id": "coqui-ai_coqpit_pr19",
+    "anchor_id": "malte-soe_dataclass-cli_pr-1",
+    "anchor_repository": "malte-soe/dataclass-cli",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 49292,
+      "offset": 3641546473,
+      "sha256": "79b7fe4ef730f9c550e56bccec044a9bcb31efc29c5999f76033b636d3bef332"
+    },
+    "basis": "锚也从 dataclass 推导 CLI，候选合并多来源配置",
+    "difficulty_basis": "配置更新、嵌套结构、序列化和命令行覆盖需要协调"
+  },
+  {
+    "display_id": "T130",
+    "instance_id": "gruns__furl.da386f68.func_basic__uint31vs",
+    "anchor_id": "tobymao__sqlglot.036601ba.func_pm_ctrl_shuffle__uv0y7xl7",
+    "anchor_repository": "tobymao/sqlglot",
+    "anchor_location": {
+      "file": "data/train-00005-of-00011.parquet",
+      "rg": 2,
+      "row": 242,
+      "sha256": "d73d550aa666b02a87bef693d279d63fe76204bb279027bf85866efe9a809db8"
+    },
+    "basis": "同为既有仓库维护，均需核对保持现有组合语法、解析顺序和输出结构。候选目标为“修复 URL 片段内绝对路径的表示”，训练锚针对PRQL 方言解析顺序。",
+    "difficulty_basis": "片段路径要维护绝对性、等价性及编码后的分隔符"
+  },
+  {
+    "display_id": "T131",
+    "instance_id": "openqasm_oqpy_pr103",
+    "anchor_id": "ami-iit_liecasadi_pr-1",
+    "anchor_repository": "ami-iit/liecasadi",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 91705,
+      "offset": 3632971659,
+      "sha256": "1c320f96ac3aa30126bb5f9257af88c66d5fcd332a63d29a455badca8ce1fe09"
+    },
+    "basis": "锚也用 DSL 对科学数学对象建模，候选构造量子程序 AST",
+    "difficulty_basis": "量子与经典类型、作用域、控制流、时间和脉冲语句需合成有效程序"
+  },
+  {
+    "display_id": "T132",
+    "instance_id": "cool-RR__PySnooper.57472b46.combine_file__wbzfwl4w",
+    "anchor_id": "google__textfsm.c31b6007.func_pm_remove_loop__a94fupsa",
+    "anchor_repository": "google/textfsm",
+    "anchor_location": {
+      "file": "data/train-00002-of-00011.parquet",
+      "rg": 2,
+      "row": 629,
+      "sha256": "05df3c1533616436aa362d5f96b5f4a07dfe39c51b8af7cfb645a9935d744005"
+    },
+    "basis": "同为既有仓库维护，均需核对已有的文字换行、宽度和格式化输出约束。候选目标为“修复按 max_length 截断跟踪输出的字符串”，训练锚针对TextFSM LineWrap。",
+    "difficulty_basis": "同一长度规则被多个变量及输出情形复用"
+  },
+  {
+    "display_id": "T133",
+    "instance_id": "developmentseed_geojson-pydantic_pr175",
+    "anchor_id": "mapbox_pygeobuf_pr50",
+    "anchor_repository": "mapbox/pygeobuf",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 169640,
+      "offset": 424034511,
+      "sha256": "c1441abceddaaf08257358ee55e7086d5bccc80c7c533a9f82378be37c173191"
+    },
+    "basis": "锚也处理 GeoJSON 数据，候选校验数据模型",
+    "difficulty_basis": "坐标嵌套、几何联合类型和模型验证约束并行"
+  },
+  {
+    "display_id": "T134",
+    "instance_id": "HIPS__autograd.ac044f0d.lm_rewrite__cy12xl6n",
+    "anchor_id": "life4__textdistance.c3aca916.func_pm_ctrl_shuffle__1vccrmac",
+    "anchor_repository": "life4/textdistance",
+    "anchor_location": {
+      "file": "data/train-00005-of-00011.parquet",
+      "rg": 3,
+      "row": 501,
+      "sha256": "cfa33fd59e9ac04655dfec5f10cad9c96c26bbfa81f1ec382253c72d96cf91b6"
+    },
+    "basis": "同为既有仓库维护，均需核对数值或序列算法对空输入及退化情况的处理。候选目标为“恢复 value_and_grad 同时返回函数值和梯度”，训练锚针对LCSSeq 的空序列递归。",
+    "difficulty_basis": "双返回结构和多输入梯度消费需要协调"
+  },
+  {
+    "display_id": "T135",
+    "instance_id": "HIPS__autograd.ac044f0d.lm_rewrite__zmt92fhi",
+    "anchor_id": "life4__textdistance.c3aca916.func_pm_ctrl_shuffle__1vccrmac",
+    "anchor_repository": "life4/textdistance",
+    "anchor_location": {
+      "file": "data/train-00005-of-00011.parquet",
+      "rg": 3,
+      "row": 501,
+      "sha256": "cfa33fd59e9ac04655dfec5f10cad9c96c26bbfa81f1ec382253c72d96cf91b6"
+    },
+    "basis": "同为既有仓库维护，均需核对数值或序列算法对空输入及退化情况的处理。候选目标为“修复 defvjp 为操作注册反向导数时的 TypeError”，训练锚针对LCSSeq 的空序列递归。",
+    "difficulty_basis": "基础分派影响多个数学操作，需对照原始函数、导数与参数契约"
+  },
+  {
+    "display_id": "T136",
+    "instance_id": "facebookresearch__fvcore.a491d5b9.combine_file__lkhvv373",
+    "anchor_id": "rubik__radon.54b88e58.func_pm_ctrl_shuffle__ohfeo0v6",
+    "anchor_repository": "rubik/radon",
+    "anchor_location": {
+      "file": "data/train-00005-of-00011.parquet",
+      "rg": 3,
+      "row": 3,
+      "sha256": "79b8a64d91eedd6f91fa4bd768597eb5ea13fcebcaed68e4563b27cd79d56f2c"
+    },
+    "basis": "同为既有仓库维护，均需核对现有统计规则须对不同输入形状或聚合范围给出正确数字。候选目标为“恢复常量和多项式学习率调度曲线”，训练锚针对Radon 复杂度均值统计。",
+    "difficulty_basis": "同一调度接口下需判断两种策略的边界与终点行为"
+  },
+  {
+    "display_id": "T137",
+    "instance_id": "westerndigitalcorporation_pyvcd_pr18",
+    "anchor_id": "penlect_line-protocol-parser_pr9",
+    "anchor_repository": "Penlect/line-protocol-parser",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 61905,
+      "offset": 2114185483,
+      "sha256": "380b39fe6145280c03230925cfe211d526efeb8a607137ea1a8d7055aecce3ec"
+    },
+    "basis": "锚也处理规定语法的流式文本，候选格式是仿真波形",
+    "difficulty_basis": "命名变量、时间戳、类型和流式读写需保持一致"
+  },
+  {
+    "display_id": "T138",
+    "instance_id": "makinacorpus_django-safedelete_pr243",
+    "anchor_id": "bhomnick_django-nonrelated-inlines_pr2",
+    "anchor_repository": "bhomnick/django-nonrelated-inlines",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 53730,
+      "offset": 1981413061,
+      "sha256": "7db3021d0d3680d7ab6468f1e7443b4b7099eff4f373c52e536afa136b32433b"
+    },
+    "basis": "锚也修改 Django ORM 的表现，候选关注对象生命周期",
+    "difficulty_basis": "软删除标记、关联对象、管理器和恢复行为要保持一致"
+  },
+  {
+    "display_id": "T139",
+    "instance_id": "Instagram__MonkeyType.70c3acf6.pr_172",
+    "anchor_id": "agronholm__typeguard.b6a7e438.func_pm_remove_wrapper__q7zhg0en",
+    "anchor_repository": "agronholm/typeguard",
+    "anchor_location": {
+      "file": "data/train-00000-of-00011.parquet",
+      "rg": 1,
+      "row": 933,
+      "sha256": "d9339f48fb8b5c2b37ea0ca9e0b18ef91587e2254f37552a515f308350a87b9d"
+    },
+    "basis": "同为既有仓库维护，均需核对给定输入类型后选择匹配分支并维持回退行为。候选目标为“递归渲染泛型中嵌套的 Optional 和 None 注解”，训练锚针对Typeguard 的 Union 类型检查。",
+    "difficulty_basis": "跨注解渲染与存根重应用，嵌套代换、导入及版本形式需协调"
+  },
+  {
+    "display_id": "T140",
+    "instance_id": "geomet_geomet_pr103",
+    "anchor_id": "mapbox_pygeobuf_pr50",
+    "anchor_repository": "mapbox/pygeobuf",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 169640,
+      "offset": 424034511,
+      "sha256": "c1441abceddaaf08257358ee55e7086d5bccc80c7c533a9f82378be37c173191"
+    },
+    "basis": "锚也是地理数据编解码，候选要求多个 GIS 文件格式",
+    "difficulty_basis": "多种几何层级、维度、端序和往返一致性互相约束"
+  },
+  {
+    "display_id": "T141",
+    "instance_id": "realpython_codetiming_pr50",
+    "anchor_id": "jwodder_pytest-fail-slow_pr11",
+    "anchor_repository": "jwodder/pytest-fail-slow",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 97621,
+      "offset": 1917275125,
+      "sha256": "f5c3b971944be92d3295db771e34047567dba422a5d1c52e2f92c8b32c71a835"
+    },
+    "basis": "锚也测量代码运行时间，候选提供通用装饰器和上下文",
+    "difficulty_basis": "装饰器、上下文管理和输出格式仅需协调少量规则"
+  },
+  {
+    "display_id": "T142",
+    "instance_id": "facebookresearch_clusterscope_pr143",
+    "anchor_id": "jupyterhub_simpervisor_pr19",
+    "anchor_repository": "jupyterhub/simpervisor",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 54039,
+      "offset": 284773850,
+      "sha256": "6ea0812582e52e3bacbb9c3135ff7abc172037edef483bf2d027ce3e2cc2a066"
+    },
+    "basis": "锚也读取或管理运行环境状态，候选重点为集群级资源探查",
+    "difficulty_basis": "解析 Slurm 集群环境、单节点配置和资源层次，并进行约束校验"
+  },
+  {
+    "display_id": "T143",
+    "instance_id": "gruns__furl.da386f68.func_basic__ofw6qkh3",
+    "anchor_id": "agronholm__typeguard.b6a7e438.func_pm_remove_wrapper__q7zhg0en",
+    "anchor_repository": "agronholm/typeguard",
+    "anchor_location": {
+      "file": "data/train-00000-of-00011.parquet",
+      "rg": 1,
+      "row": 933,
+      "sha256": "d9339f48fb8b5c2b37ea0ca9e0b18ef91587e2254f37552a515f308350a87b9d"
+    },
+    "basis": "同为既有仓库维护，均需核对给定输入类型后选择匹配分支并维持回退行为。候选目标为“让 is_iterable_but_not_string 区分字符串和其他可迭代值”，训练锚针对Typeguard 的 Union 类型检查。",
+    "difficulty_basis": "谓词约定明确，多种请求参数处理从该判断经过"
+  },
+  {
+    "display_id": "T144",
+    "instance_id": "serge-sans-paille_beniget_pr142",
+    "anchor_id": "asottile_astpretty_pr100",
+    "anchor_repository": "asottile/astpretty",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 57168,
+      "offset": 213698746,
+      "sha256": "7dac301aa3545be3f6cbaeb85a27618e3c3c664b382f2e1ac1b514b1203c045d"
+    },
+    "basis": "锚也处理 Python AST，候选追踪语义依赖而非格式输出",
+    "difficulty_basis": "语法作用域、分支与引用关系贯穿多个 visitor 阶段"
+  },
+  {
+    "display_id": "T145",
+    "instance_id": "HIPS__autograd.ac044f0d.lm_rewrite__bkyi80j0",
+    "anchor_id": "life4__textdistance.c3aca916.func_pm_ctrl_shuffle__1vccrmac",
+    "anchor_repository": "life4/textdistance",
+    "anchor_location": {
+      "file": "data/train-00005-of-00011.parquet",
+      "rg": 3,
+      "row": 501,
+      "sha256": "cfa33fd59e9ac04655dfec5f10cad9c96c26bbfa81f1ec382253c72d96cf91b6"
+    },
+    "basis": "同为既有仓库维护，均需核对数值或序列算法对空输入及退化情况的处理。候选目标为“恢复自动微分对目标形状的广播”，训练锚针对LCSSeq 的空序列递归。",
+    "difficulty_basis": "需保持广播后的数值、维度和多种算子的梯度"
+  },
+  {
+    "display_id": "T146",
+    "instance_id": "pyparsing__pyparsing.533adf47.combine_file__cej27pp2",
+    "anchor_id": "pytest-dev__iniconfig.16793ead.func_pm_op_swap__2aefcxl0",
+    "anchor_repository": "pytest-dev/iniconfig",
+    "anchor_location": {
+      "file": "data/train-00000-of-00011.parquet",
+      "rg": 1,
+      "row": 23,
+      "sha256": "56f98935b67f153239468c0e715713adb410ea80d6040d4bf83155c1631cc615"
+    },
+    "basis": "同为既有仓库维护，均需核对已有解析器把错误和上下文格式化成稳定反馈。候选目标为“使 ParseBaseException 的字符串表示返回错误文本”，训练锚针对INI 解析错误文本。",
+    "difficulty_basis": "题面点明方法对象泄漏，多个语法调用共用正确错误展示"
+  },
+  {
+    "display_id": "T147",
+    "instance_id": "scrapy__scrapy.35212ec5.lm_rewrite__sdwcoseh",
+    "anchor_id": "pandas-dev__pandas.95280573.func_pm_ctrl_shuffle__j5qxd3ph",
+    "anchor_repository": "pandas-dev/pandas",
+    "anchor_location": {
+      "file": "data/train-00004-of-00011.parquet",
+      "rg": 0,
+      "row": 751,
+      "sha256": "592ab397b110c795d23e45b5e6e92b5d4dbdc1655fb0ea7b450f9f9b18140c20"
+    },
+    "basis": "同为既有仓库维护，均需核对配置和状态更新后的可观察效果须传给后续调用。候选目标为“让 SpiderState 扩展还原保存的爬虫状态属性”，训练锚针对Pandas Styler 样式状态应用。",
+    "difficulty_basis": "题面明确状态恢复时机，F2P 聚焦 state 属性"
+  },
+  {
+    "display_id": "T148",
+    "instance_id": "clemense_yourdfpy_pr51",
+    "anchor_id": "ami-iit_liecasadi_pr-1",
+    "anchor_repository": "ami-iit/liecasadi",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 91705,
+      "offset": 3632971659,
+      "sha256": "1c320f96ac3aa30126bb5f9257af88c66d5fcd332a63d29a455badca8ce1fe09"
+    },
+    "basis": "锚同为机器人学数学接口，候选主要处理民用机器人描述格式和模型关系",
+    "difficulty_basis": "链接和关节拓扑、坐标变换与资源路径解析需保持图结构一致"
+  },
+  {
+    "display_id": "T149",
+    "instance_id": "gruns__icecream.f76fef56.lm_rewrite__erunlraa",
+    "anchor_id": "facebookresearch__hydra.0f03eb60.func_pm_remove_cond__u5bb7kvg",
+    "anchor_repository": "facebookresearch/hydra",
+    "anchor_location": {
+      "file": "data/train-00009-of-00011.parquet",
+      "rg": 4,
+      "row": 580,
+      "sha256": "8ec480890f23c3e566a19966e724e0386defb948e492c06b3b0b2ce410dace3e"
+    },
+    "basis": "同为既有仓库维护，均需核对配置选项解析后应作用于既有执行路径。候选目标为“修复无参数调用 IceCreamDebugger.configureOutput”，训练锚针对Hydra 字符串或列表日志配置。",
+    "difficulty_basis": "唯一参数边界，现有配置应继续生效"
+  },
+  {
+    "display_id": "T150",
+    "instance_id": "mrbin99_django-vite_pr160",
+    "anchor_id": "mikeckennedy_jinja_partials_pr6",
+    "anchor_repository": "mikeckennedy/jinja_partials",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 68102,
+      "offset": 1932984926,
+      "sha256": "440334aacdf9d028e4fb591d2d377317b136a1bf82eacb904154b0fdd1055717"
+    },
+    "basis": "锚也扩展 Web 模板环境，候选加载 Vite 前端资源",
+    "difficulty_basis": "开发/生产资源管理、依赖清单和模板接口需要协调"
+  },
+  {
+    "display_id": "T151",
+    "instance_id": "cool-RR__PySnooper.57472b46.func_basic__yv7g4o9e",
+    "anchor_id": "pylint-dev__astroid.b114f6b5.func_pm_remove_loop__56lapppy",
+    "anchor_repository": "pylint-dev/astroid",
+    "anchor_location": {
+      "file": "data/train-00006-of-00011.parquet",
+      "rg": 4,
+      "row": 298,
+      "sha256": "76152d67b10991a25e5f0e2c89530e90be24af0f48c3842b5adab4e7e3e12845"
+    },
+    "basis": "同为既有仓库维护，均需核对既有调度层把控制流和参数传给注册处理器。候选目标为“恢复 PySnooper 跟踪生成器收到异常时的控制流”，训练锚针对Astroid 失败导入 hook 分派。",
+    "difficulty_basis": "生成器收发与异常传播要穿过跟踪包装，现有用例覆盖完整生成器"
+  },
+  {
+    "display_id": "T152",
+    "instance_id": "gorakhargosh_watchdog_pr1102",
+    "anchor_id": "kennethreitz_delegator_pr68",
+    "anchor_repository": "kennethreitz/delegator",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 43354,
+      "offset": 1858662749,
+      "sha256": "a7084215ccf16a989723beed235baf902ac4af8057153b2a9db3d66e9d250654"
+    },
+    "basis": "锚也包装系统级交互；候选维护文件事件流和平台后端",
+    "difficulty_basis": "事件生产、线程调度、目录过滤、平台差异共同约束多个模块"
+  },
+  {
+    "display_id": "T153",
+    "instance_id": "gruns__furl.da386f68.func_pm_ctrl_shuffle__3opgaxjl",
+    "anchor_id": "prettytable__prettytable.ca90b055.func_pm_ctrl_invert_if__43pobfxy",
+    "anchor_repository": "prettytable/prettytable",
+    "anchor_location": {
+      "file": "data/train-00004-of-00011.parquet",
+      "rg": 2,
+      "row": 353,
+      "sha256": "8ea1e25df172285a23ae1e90d93ef2d26de8b1a04d090ded433d7e05faa9ac13"
+    },
+    "basis": "同为既有仓库维护，均需核对从内部数据映射整理名称、字段与公开返回值。候选目标为“修复 Query.remove 删除单键时引用未初始化变量”，训练锚针对表格的筛选 JSON 字段输出。",
+    "difficulty_basis": "单个删除入口，题面给出了特定输入与异常"
+  },
+  {
+    "display_id": "T154",
+    "instance_id": "niedakh_pqdm_pr179",
+    "anchor_id": "alex-sherman_unsync_pr41",
+    "anchor_repository": "alex-sherman/unsync",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 78165,
+      "offset": 440239539,
+      "sha256": "4aec88b509dd8fce7889f0979e73a8657f4e065e3ce2e432e5b7e6c901ecddbe"
+    },
+    "basis": "锚也编排异步/并行任务，候选同步报告执行进度",
+    "difficulty_basis": "线程/进程选择、任务顺序、异常传播和进度报告协调"
+  },
+  {
+    "display_id": "T155",
+    "instance_id": "idlesign_vininfo_pr30",
+    "anchor_id": "coddingtonbear_python-measurement_pr60",
+    "anchor_repository": "coddingtonbear/python-measurement",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 98113,
+      "offset": 1027552235,
+      "sha256": "089952b4d5e8a356d3c83db70f362810efea00cad518a15db07f2f83dfb202e8"
+    },
+    "basis": "锚也把输入转成领域模型，候选解码固定编码顺序",
+    "difficulty_basis": "固定位置与地区码映射直接受规格约束"
+  },
+  {
+    "display_id": "T156",
+    "instance_id": "scrapy__scrapy.35212ec5.combine_file__w9rinl5f",
+    "anchor_id": "prettytable__prettytable.ca90b055.func_pm_remove_cond__zfsjpyzp",
+    "anchor_repository": "prettytable/prettytable",
+    "anchor_location": {
+      "file": "data/train-00004-of-00011.parquet",
+      "rg": 2,
+      "row": 426,
+      "sha256": "02900c49a21f12efe025a7fa0559b412703cae9087cd2761004134a89138fc9d"
+    },
+    "basis": "同为既有仓库维护，均需核对对多个输入或格式保持统一的导出与字段序列。候选目标为“恢复导出器对字典、普通项目和嵌套字段的序列化”，训练锚针对PrettyTable 文本、JSON 和 CSV 格式。",
+    "difficulty_basis": "多个导出类型和字段配置共用入口，需确认数据选择与编码"
+  },
+  {
+    "display_id": "T157",
+    "instance_id": "cool-RR__PySnooper.57472b46.lm_rewrite__xxcs25kj",
+    "anchor_id": "pyutils__line_profiler.a646bf0f.func_pm_op_swap__2qoauf50",
+    "anchor_repository": "pyutils/line_profiler",
+    "anchor_location": {
+      "file": "data/train-00007-of-00011.parquet",
+      "rg": 5,
+      "row": 476,
+      "sha256": "593bf235ea11d811d91780f9262eb0aef1da7de592840eee16eaead55b2d7d7b"
+    },
+    "basis": "同为既有仓库维护，均需核对面向开发者的格式化输出及调用者可见契约。候选目标为“支持单一类型与表示函数组成的自定义 repr 规则”，训练锚针对line_profiler 文本报告。",
+    "difficulty_basis": "明确输入形态，验收集中在单规则"
+  },
+  {
+    "display_id": "T158",
+    "instance_id": "python-poetry_cleo_pr512",
+    "anchor_id": "clarkperkins_click-shell_pr41",
+    "anchor_repository": "clarkperkins/click-shell",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 70355,
+      "offset": 329982426,
+      "sha256": "813d12320bb31d63a42fccbab5504a08fad64c344350ea50beb71b7a74edc9a8"
+    },
+    "basis": "锚也处理交互式 CLI，候选提供完整框架",
+    "difficulty_basis": "命令树、选项参数、补全及交互界面共同构成应用生命周期"
+  },
+  {
+    "display_id": "T159",
+    "instance_id": "maximkulkin_lollipop_pr73",
+    "anchor_id": "fuhrysteve_marshmallow-jsonschema_pr176",
+    "anchor_repository": "fuhrysteve/marshmallow-jsonschema",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 109050,
+      "offset": 497580868,
+      "sha256": "c7d29b9d4e499abaa4dc226dafa0f6ae112e0bd332eb2217d81fb49c40583b5c"
+    },
+    "basis": "锚也基于模式定义数据，候选实现完整的字段体系",
+    "difficulty_basis": "大量类型与嵌套规则须联动，兼顾错误和数据往返"
+  },
+  {
+    "display_id": "T160",
+    "instance_id": "rasahq_rasa-sdk_pr105",
+    "anchor_id": "beautyyuyanli_tooluser_pr-1",
+    "anchor_repository": "beautyyuyanli/tooluser",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 97157,
+      "offset": 3247424813,
+      "sha256": "8b42aa951b100b86578ee420cdb083e125a1680a8a2b39377d0ccd7680d0c867"
+    },
+    "basis": "锚同为调用工具的语言任务接口，候选是完整对话动作 SDK",
+    "difficulty_basis": "动作、tracker、事件发射、响应格式和服务器端点交错"
+  },
+  {
+    "display_id": "T161",
+    "instance_id": "facebookresearch__fvcore.a491d5b9.combine_file__0e71vue2",
+    "anchor_id": "rubik__radon.54b88e58.func_pm_ctrl_shuffle__0t0oj57w",
+    "anchor_repository": "rubik/radon",
+    "anchor_location": {
+      "file": "data/train-00005-of-00011.parquet",
+      "rg": 2,
+      "row": 991,
+      "sha256": "1a1b889bd0a7cdcc4f66e476fb825564d1031032479b3adff7f57ea898ac61d1"
+    },
+    "basis": "同为既有仓库维护，均需核对现有表格管道将匹配结果、字段或统计量组织为表格。候选目标为“修复模型统计打印及 FLOP 文本和表格格式”，训练锚针对Radon Markdown 表格生成。",
+    "difficulty_basis": "模型参数表、FLOP 文本以及对齐格式须兼容"
+  },
+  {
+    "display_id": "T162",
+    "instance_id": "masaccio_compact-json_pr30",
+    "anchor_id": "cobaltine_json-fingerprint_pr-1",
+    "anchor_repository": "cobaltine/json-fingerprint",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 129757,
+      "offset": 3211321925,
+      "sha256": "8ea47a64dadadcf0ea7be53e0336c623261efb787bb9c69e505cfe99b77367bf"
+    },
+    "basis": "锚也处理 JSON 表示，本题按可读性和行宽格式化",
+    "difficulty_basis": "小型输出 API，主要约束为缩进和换行规则"
+  },
+  {
+    "display_id": "T163",
+    "instance_id": "scrapy__scrapy.35212ec5.func_pm_remove_assign__c7swzjwm",
+    "anchor_id": "agronholm__typeguard.b6a7e438.func_pm_remove_wrapper__q7zhg0en",
+    "anchor_repository": "agronholm/typeguard",
+    "anchor_location": {
+      "file": "data/train-00000-of-00011.parquet",
+      "rg": 1,
+      "row": 933,
+      "sha256": "d9339f48fb8b5c2b37ea0ca9e0b18ef91587e2254f37552a515f308350a87b9d"
+    },
+    "basis": "同为既有仓库维护，均需核对给定输入类型后选择匹配分支并维持回退行为。候选目标为“修复从 Scrapy response 初始化 Selector 的未定义变量”，训练锚针对Typeguard 的 Union 类型检查。",
+    "difficulty_basis": "选择器构造依赖响应类型、编码、根 URL 与 fallback"
+  },
+  {
+    "display_id": "T164",
+    "instance_id": "aio-libs_aioodbc_pr289",
+    "anchor_id": "narendrans_sqlalchemy_dremio_pr55",
+    "anchor_repository": "narendrans/sqlalchemy_dremio",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 75650,
+      "offset": 2435337308,
+      "sha256": "35a4cf29ba42be1b772f812aa1995f90b936331f85392ce8a94e528afae1265f"
+    },
+    "basis": "锚也实现数据库驱动适配，候选增加异步资源生命周期",
+    "difficulty_basis": "跨线程同步驱动调用、事务、连接池和异步清理需协调"
+  },
+  {
+    "display_id": "T165",
+    "instance_id": "facebookresearch__fvcore.a491d5b9.lm_rewrite__pcccevul",
+    "anchor_id": "rubik__radon.54b88e58.func_pm_ctrl_shuffle__ohfeo0v6",
+    "anchor_repository": "rubik/radon",
+    "anchor_location": {
+      "file": "data/train-00005-of-00011.parquet",
+      "rg": 3,
+      "row": 3,
+      "sha256": "79b8a64d91eedd6f91fa4bd768597eb5ea13fcebcaed68e4563b27cd79d56f2c"
+    },
+    "basis": "同为既有仓库维护，均需核对现有统计规则须对不同输入形状或聚合范围给出正确数字。候选目标为“恢复 parameter_count 对模块层级的参数统计”，训练锚针对Radon 复杂度均值统计。",
+    "difficulty_basis": "递归模块计数需反映在统计字符串，输入是层次化模块"
+  },
+  {
+    "display_id": "T166",
+    "instance_id": "singer-io_singer-python_pr183",
+    "anchor_id": "dcbaker_jsonstreams_pr-1",
+    "anchor_repository": "dcbaker/jsonstreams",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 122364,
+      "offset": 3272131026,
+      "sha256": "c282ee1d49d52542f8039ba2c82edacf5952ea8e1ca22813eda771a56bc54b15"
+    },
+    "basis": "锚也构建流式 JSON 数据接口，本题同时管理同步状态和消息协议",
+    "difficulty_basis": "在 schema、状态书签、序列化、消息流和抽取 CLI 之间保持一致"
+  },
+  {
+    "display_id": "T167",
+    "instance_id": "josheppinette_python-logfmter_pr55",
+    "anchor_id": "metwork-framework_mflog_pr-1",
+    "anchor_repository": "metwork-framework/mflog",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 111934,
+      "offset": 3611909164,
+      "sha256": "b0ca8cd869e06baeda18a730bc5f4ee8cedacd72460872d71fe502f4664fd830"
+    },
+    "basis": "锚也构建日志输出工具，候选专门实现 logfmt",
+    "difficulty_basis": "键值转义、日志字段和异常文本的格式窄且明确"
+  },
+  {
+    "display_id": "T168",
+    "instance_id": "jwodder_click-loglevel_pr17",
+    "anchor_id": "click-contrib_click-help-colors_pr22",
+    "anchor_repository": "click-contrib/click-help-colors",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 64512,
+      "offset": 222800375,
+      "sha256": "64ee513444c35615249be04d9aac1acd651435015af129bc4eabff3225c14892"
+    },
+    "basis": "锚也扩展 Click CLI 选项和输出，候选聚焦日志级别",
+    "difficulty_basis": "将少量 CLI 参数转换为日志级别并正确提示"
+  },
+  {
+    "display_id": "T169",
+    "instance_id": "facebookresearch__fvcore.a491d5b9.lm_rewrite__hb5qu7fn",
+    "anchor_id": "rubik__radon.54b88e58.func_pm_ctrl_shuffle__ohfeo0v6",
+    "anchor_repository": "rubik/radon",
+    "anchor_location": {
+      "file": "data/train-00005-of-00011.parquet",
+      "rg": 3,
+      "row": 3,
+      "sha256": "79b8a64d91eedd6f91fa4bd768597eb5ea13fcebcaed68e4563b27cd79d56f2c"
+    },
+    "basis": "同为既有仓库维护，均需核对现有统计规则须对不同输入形状或聚合范围给出正确数字。候选目标为“恢复卷积和线性层的 c2_msra_fill 初始化”，训练锚针对Radon 复杂度均值统计。",
+    "difficulty_basis": "同一初始化 API 与明确的两类层，目标边界局部"
+  },
+  {
+    "display_id": "T170",
+    "instance_id": "jsvine__pdfplumber.02ff4313.func_pm_remove_assign__cl8sxf3o",
+    "anchor_id": "pdfminer__pdfminer.six.1a8bd2f7.func_pm_remove_loop__q0fmi7se",
+    "anchor_repository": "pdfminer/pdfminer",
+    "anchor_location": {
+      "file": "data/train-00000-of-00011.parquet",
+      "rg": 2,
+      "row": 569,
+      "sha256": "b843e0de899c9d9b9ad677d36d5e02408819eee10858781e9bc85fdac054bfe1"
+    },
+    "basis": "同为既有仓库维护，均需核对PDF 页面中从布局对象提取可读文字。候选目标为“修复词提取时 chars_share_line 的未初始化坐标”，训练锚针对PDF 页级文字提取遍历。",
+    "difficulty_basis": "词／行划分被公共调用广泛使用，题面已点名具体方法和两个变量"
+  },
+  {
+    "display_id": "T171",
+    "instance_id": "facebookresearch__fvcore.a491d5b9.func_basic__a9ngsm4u",
+    "anchor_id": "facebookresearch__hydra.0f03eb60.func_pm_remove_cond__u5bb7kvg",
+    "anchor_repository": "facebookresearch/hydra",
+    "anchor_location": {
+      "file": "data/train-00009-of-00011.parquet",
+      "rg": 4,
+      "row": 580,
+      "sha256": "8ec480890f23c3e566a19966e724e0386defb948e492c06b3b0b2ce410dace3e"
+    },
+    "basis": "同为既有仓库维护，均需核对配置选项解析后应作用于既有执行路径。候选目标为“修复 JitModelAnalysis.disable_warnings 的反向语义”，训练锚针对Hydra 字符串或列表日志配置。",
+    "difficulty_basis": "给出明确布尔配置，须验证副本继承设置"
+  },
+  {
+    "display_id": "T172",
+    "instance_id": "pyparsing__pyparsing.533adf47.func_basic__az7126ma",
+    "anchor_id": "tobymao__sqlglot.036601ba.func_pm_ctrl_shuffle__uv0y7xl7",
+    "anchor_repository": "tobymao/sqlglot",
+    "anchor_location": {
+      "file": "data/train-00005-of-00011.parquet",
+      "rg": 2,
+      "row": 242,
+      "sha256": "d73d550aa666b02a87bef693d279d63fe76204bb279027bf85866efe9a809db8"
+    },
+    "basis": "同为既有仓库维护，均需核对保持现有组合语法、解析顺序和输出结构。候选目标为“修复 SkipTo 的匹配结果顺序和跳过边界”，训练锚针对PRQL 方言解析顺序。",
+    "difficulty_basis": "需同时核对忽略表达式、停止符及是否纳入结束项"
+  },
+  {
+    "display_id": "T173",
+    "instance_id": "jsvine__pdfplumber.02ff4313.func_pm_ctrl_shuffle__otk4qa8j",
+    "anchor_id": "pylint-dev__astroid.b114f6b5.func_pm_remove_assign__07n9cz9h",
+    "anchor_repository": "pylint-dev/astroid",
+    "anchor_location": {
+      "file": "data/train-00006-of-00011.parquet",
+      "rg": 4,
+      "row": 153,
+      "sha256": "efc5970a41546f8993f4f0b34225f60cb5322deaeb2122db04c0d7c5a526f1d4"
+    },
+    "basis": "同为既有仓库维护，均需核对源码或运行状态检查对局部变量和赋值作用域的依赖。候选目标为“修复 PDF 页面对象读取时访问未初始化键”，训练锚针对Astroid 函数签名检查的局部变量。",
+    "difficulty_basis": "影响字符、矩形和文本的共同对象层，题面给出精确错误变量"
+  },
+  {
+    "display_id": "T174",
+    "instance_id": "gruns__furl.da386f68.func_basic__71sxm6ak",
+    "anchor_id": "agronholm__typeguard.b6a7e438.func_pm_remove_wrapper__q7zhg0en",
+    "anchor_repository": "agronholm/typeguard",
+    "anchor_location": {
+      "file": "data/train-00000-of-00011.parquet",
+      "rg": 1,
+      "row": 933,
+      "sha256": "d9339f48fb8b5c2b37ea0ca9e0b18ef91587e2254f37552a515f308350a87b9d"
+    },
+    "basis": "同为既有仓库维护，均需核对给定输入类型后选择匹配分支并维持回退行为。候选目标为“修正 furl.__ne__ 反映不同地址的比较”，训练锚针对Typeguard 的 Union 类型检查。",
+    "difficulty_basis": "一个比较入口，须与相等性保持一致"
+  },
+  {
+    "display_id": "T175",
+    "instance_id": "treasure-data_td-client-python_pr145",
+    "anchor_id": "humio_python-humio_pr29",
+    "anchor_repository": "humio/python-humio",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 149588,
+      "offset": 1862386874,
+      "sha256": "bdc70c7ea1e40abfcabc873d1cdbe574966d95caf0093af556b5413938be59e0"
+    },
+    "basis": "锚也是查询平台 SDK，本题加入持久表和作业生命周期",
+    "difficulty_basis": "网络客户端、作业状态、结果流和数据库/表 API 互相依赖"
+  },
+  {
+    "display_id": "T176",
+    "instance_id": "facebookresearch__fvcore.a491d5b9.lm_rewrite__7t369tsx",
+    "anchor_id": "agronholm__typeguard.b6a7e438.func_pm_ctrl_shuffle__qr98o5at",
+    "anchor_repository": "agronholm/typeguard",
+    "anchor_location": {
+      "file": "data/train-00000-of-00011.parquet",
+      "rg": 1,
+      "row": 872,
+      "sha256": "4d9cf1e2c915af43ae60f2f6418961dafdadc232903d9a5501740a0008554fa1"
+    },
+    "basis": "同为既有仓库维护，均需核对类型／名称注册和后续引用解析的既有顺序。候选目标为“校验 Transform.register_type 接收函数的签名”，训练锚针对Typeguard 引用解析。",
+    "difficulty_basis": "定位单个类型注册方法，F2P 集中在注册和错误反馈"
+  },
+  {
+    "display_id": "T177",
+    "instance_id": "matan1008_pykdebugparser_pr20",
+    "anchor_id": "microsoft_cmd-call-graph_pr-1",
+    "anchor_repository": "microsoft/cmd-call-graph",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 103138,
+      "offset": 3328409872,
+      "sha256": "a9020e0239fc83eb1512994200e5bed24b5b2030c251e37dff04f280c020f0bc"
+    },
+    "basis": "锚也从工具数据重建执行结构，候选解析已记录的系统跟踪",
+    "difficulty_basis": "二进制记录布局、事件 ID映射、线程和时间戳跨多个阶段合成"
+  },
+  {
+    "display_id": "T178",
+    "instance_id": "pyparsing__pyparsing.533adf47.func_basic__b0k09noy",
+    "anchor_id": "prettytable__prettytable.ca90b055.func_pm_ctrl_shuffle__uk1fz1qm",
+    "anchor_repository": "prettytable/prettytable",
+    "anchor_location": {
+      "file": "data/train-00004-of-00011.parquet",
+      "rg": 2,
+      "row": 385,
+      "sha256": "686a3a5680cc76cfb329d39dfc87a24d98935d8fc3975cf6d23754b74264771e"
+    },
+    "basis": "同为既有仓库维护，均需核对容器状态变化后按原接口正确读取或导出当前内容。候选目标为“修复 _UnboundedCache 对缓存键和值的保存”，训练锚针对PrettyTable JSON 数据读取。",
+    "difficulty_basis": "单容器方法，调试输出测试覆盖读回"
+  },
+  {
+    "display_id": "T179",
+    "instance_id": "Instagram__MonkeyType.70c3acf6.pr_106",
+    "anchor_id": "pallets__click.fde47b4b.func_pm_ctrl_invert_if__zv0n3x8u",
+    "anchor_repository": "pallets/click",
+    "anchor_location": {
+      "file": "data/train-00007-of-00011.parquet",
+      "rg": 4,
+      "row": 188,
+      "sha256": "61beefbdcf210c553d59d3a6ab03836cb9781e53f5939a119330ee02fda8fd7d"
+    },
+    "basis": "同为既有仓库维护，均需核对CLI 命令分派、参数或帮助的公开行为。候选目标为“让 list-modules 无结果时遵循正常的标准输出及错误约定”，训练锚针对Click 链式命令组帮助。",
+    "difficulty_basis": "一个命令的空结果与输出流行为已有定点测试"
+  },
+  {
+    "display_id": "T180",
+    "instance_id": "cool-RR__PySnooper.57472b46.combine_file__271yh19z",
+    "anchor_id": "pyutils__line_profiler.a646bf0f.func_pm_op_swap__2qoauf50",
+    "anchor_repository": "pyutils/line_profiler",
+    "anchor_location": {
+      "file": "data/train-00007-of-00011.parquet",
+      "rg": 5,
+      "row": 476,
+      "sha256": "593bf235ea11d811d91780f9262eb0aef1da7de592840eee16eaead55b2d7d7b"
+    },
+    "basis": "同为既有仓库维护，均需核对面向开发者的格式化输出及调用者可见契约。候选目标为“恢复跟踪器对自定义 repr 函数的分派”，训练锚针对line_profiler 文本报告。",
+    "difficulty_basis": "需核对跟踪对象、自定义函数及常规展示回退"
+  },
+  {
+    "display_id": "T181",
+    "instance_id": "tortoise_aerich_pr7",
+    "anchor_id": "narendrans_sqlalchemy_dremio_pr55",
+    "anchor_repository": "narendrans/sqlalchemy_dremio",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 75650,
+      "offset": 2435337308,
+      "sha256": "35a4cf29ba42be1b772f812aa1995f90b936331f85392ce8a94e528afae1265f"
+    },
+    "basis": "锚扩展 ORM 的数据库接口，候选管理迁移生命周期",
+    "difficulty_basis": "模式差分、迁移图、状态恢复和 CLI 相互制约"
+  },
+  {
+    "display_id": "T182",
+    "instance_id": "scrapy__scrapy.35212ec5.func_pm_ctrl_shuffle__bj0nw9w4",
+    "anchor_id": "facelessuser__soupsieve.a8080d97.func_pm_remove_cond__bngk6koh",
+    "anchor_repository": "facelessuser/soupsieve",
+    "anchor_location": {
+      "file": "data/train-00007-of-00011.parquet",
+      "rg": 6,
+      "row": 812,
+      "sha256": "6a4dcfdd795e40d6ea2bf5ab7a435f4d0a7b3c72079cb6e3355c25f7b3124066"
+    },
+    "basis": "同为既有仓库维护，均需核对基于条件从结构化文档选择匹配对象。候选目标为“恢复 LxmlLinkExtractor 提取普通和受限 HTML 链接”，训练锚针对Soup Sieve 时间范围选择器。",
+    "difficulty_basis": "需对照标签、属性、相对地址及 XPath 过滤后的规范化"
+  },
+  {
+    "display_id": "T183",
+    "instance_id": "cknd__stackprinter.219fcc52.combine_file__ari1pvlw",
+    "anchor_id": "pyutils__line_profiler.a646bf0f.func_pm_op_swap__2qoauf50",
+    "anchor_repository": "pyutils/line_profiler",
+    "anchor_location": {
+      "file": "data/train-00007-of-00011.parquet",
+      "rg": 5,
+      "row": 476,
+      "sha256": "593bf235ea11d811d91780f9262eb0aef1da7de592840eee16eaead55b2d7d7b"
+    },
+    "basis": "同为既有仓库维护，均需核对面向开发者的格式化输出及调用者可见契约。候选目标为“修复 stackprinter 显示栈帧中变量值的格式”，训练锚针对line_profiler 文本报告。",
+    "difficulty_basis": "输出一处修复需兼顾帧值与异常呈现，题面线索以打印结果为主"
+  },
+  {
+    "display_id": "T184",
+    "instance_id": "pyparsing__pyparsing.533adf47.combine_file__w6db3qz4",
+    "anchor_id": "tobymao__sqlglot.036601ba.func_pm_ctrl_shuffle__jz2nbize",
+    "anchor_repository": "tobymao/sqlglot",
+    "anchor_location": {
+      "file": "data/train-00005-of-00011.parquet",
+      "rg": 2,
+      "row": 172,
+      "sha256": "cfa15f6cc6e9a0d34696bef7d175eea9a3d97bafcc8c59de6c4426d569534508"
+    },
+    "basis": "同为既有仓库维护，均需核对词元扫描及边界的既有契约与上游调用。候选目标为“修复 Unicode 可打印字符集合与空白排除”，训练锚针对SQL 词法分析。",
+    "difficulty_basis": "单个字符集合契约，词法识别用例检查可观察差异"
+  },
+  {
+    "display_id": "T185",
+    "instance_id": "HIPS__autograd.ac044f0d.lm_rewrite__kx535eel",
+    "anchor_id": "life4__textdistance.c3aca916.func_pm_ctrl_shuffle__1vccrmac",
+    "anchor_repository": "life4/textdistance",
+    "anchor_location": {
+      "file": "data/train-00005-of-00011.parquet",
+      "rg": 3,
+      "row": 501,
+      "sha256": "cfa33fd59e9ac04655dfec5f10cad9c96c26bbfa81f1ec382253c72d96cf91b6"
+    },
+    "basis": "同为既有仓库维护，均需核对数值或序列算法对空输入及退化情况的处理。候选目标为“修复 Autograd 对不同维度输入的形状扩充”，训练锚针对LCSSeq 的空序列递归。",
+    "difficulty_basis": "一、二、三维扩充和纵向拼接依赖形状规则，仍须保持可微"
+  },
+  {
+    "display_id": "T186",
+    "instance_id": "janusassetallocation_loman_pr86",
+    "anchor_id": "precice-forschungsprojekt_config-graph_pr-1",
+    "anchor_repository": "precice-forschungsprojekt/config-graph",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 136547,
+      "offset": 4035498606,
+      "sha256": "bcfc4e85adf793e0bd9c89250ef0372bd1f2a631dc9e8950dcee7489815b9536"
+    },
+    "basis": "锚也构建依赖图，候选执行图上计算并更新状态",
+    "difficulty_basis": "节点更新、优先顺序、状态传播与图重写共同决定行为"
+  },
+  {
+    "display_id": "T187",
+    "instance_id": "facebookresearch__fvcore.a491d5b9.func_basic__22og2iis",
+    "anchor_id": "tkrajina__gpxpy.09fc46b3.func_pm_remove_assign__tgwjf969",
+    "anchor_repository": "tkrajina/gpxpy",
+    "anchor_location": {
+      "file": "data/train-00006-of-00011.parquet",
+      "rg": 5,
+      "row": 187,
+      "sha256": "f292734608f7833a8e63d52d150c3a8c5bfb8759242195ddeb6f33e225e8d71a"
+    },
+    "basis": "同为既有仓库维护，均需核对由数组或原坐标值形成可供下游消费的边界。候选目标为“修复 to_float_tensor 的图像维度排列”，训练锚针对GPX 轨迹边界计算。",
+    "difficulty_basis": "图像、分割图缩放及网格采样依赖正确维度"
+  },
+  {
+    "display_id": "T188",
+    "instance_id": "HIPS__autograd.ac044f0d.lm_rewrite__xavwbpqa",
+    "anchor_id": "rubik__radon.54b88e58.func_pm_ctrl_shuffle__ohfeo0v6",
+    "anchor_repository": "rubik/radon",
+    "anchor_location": {
+      "file": "data/train-00005-of-00011.parquet",
+      "rg": 3,
+      "row": 3,
+      "sha256": "79b8a64d91eedd6f91fa4bd768597eb5ea13fcebcaed68e4563b27cd79d56f2c"
+    },
+    "basis": "同为既有仓库维护，均需核对现有统计规则须对不同输入形状或聚合范围给出正确数字。候选目标为“修复 Sylvester 方程求解的反向导数”，训练锚针对Radon 复杂度均值统计。",
+    "difficulty_basis": "单一函数却需推导矩阵梯度约束并对数值形状验证"
+  },
+  {
+    "display_id": "T189",
+    "instance_id": "scrapy__scrapy.35212ec5.lm_rewrite__u614y6h5",
+    "anchor_id": "pylint-dev__astroid.b114f6b5.func_pm_remove_loop__56lapppy",
+    "anchor_repository": "pylint-dev/astroid",
+    "anchor_location": {
+      "file": "data/train-00006-of-00011.parquet",
+      "rg": 4,
+      "row": 298,
+      "sha256": "76152d67b10991a25e5f0e2c89530e90be24af0f48c3842b5adab4e7e3e12845"
+    },
+    "basis": "同为既有仓库维护，均需核对既有调度层把控制流和参数传给注册处理器。候选目标为“恢复 MailSender 调试模式下回调接收的消息数据”，训练锚针对Astroid 失败导入 hook 分派。",
+    "difficulty_basis": "题面明确回调行为，需同时照顾 HTML、附件及 UTF-8 内容"
+  },
+  {
+    "display_id": "T190",
+    "instance_id": "cool-RR__PySnooper.57472b46.pr_240",
+    "anchor_id": "facelessuser__soupsieve.a8080d97.func_pm_ctrl_invert_if__yzlxpvf7",
+    "anchor_repository": "facelessuser/soupsieve",
+    "anchor_location": {
+      "file": "data/train-00007-of-00011.parquet",
+      "rg": 6,
+      "row": 760,
+      "sha256": "7dcff27af57733e0d1ac68ae9c49204849b21850a0850a9618408487ce0ab006"
+    },
+    "basis": "同为既有仓库维护，均需核对现有模式分类或识别在边界输入下的分支语义。候选目标为“修复跟踪 Notebook 源文件名时未定义的匹配模式”，训练锚针对Soup Sieve 预发行版本匹配分支。",
+    "difficulty_basis": "题面圈定 ipykernel 文件匹配名称，随后用于既有调用场景"
+  },
+  {
+    "display_id": "T191",
+    "instance_id": "timofurrer_observable_pr12",
+    "anchor_id": "matthewwardrop_interface_meta_pr2",
+    "anchor_repository": "matthewwardrop/interface_meta",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 83354,
+      "offset": 1874540456,
+      "sha256": "6a97a261b79c1b4ee102d68ec7339c182c3277d61426362620d7aeb212ad1645"
+    },
+    "basis": "锚同为 Python 接口机制，候选实现事件订阅关系",
+    "difficulty_basis": "交付主要为有限的订阅接口与调用顺序"
+  },
+  {
+    "display_id": "T192",
+    "instance_id": "ultrabug_uhashring_pr14",
+    "anchor_id": "buyalsky_ordered-hash-set_pr-1",
+    "anchor_repository": "buyalsky/ordered-hash-set",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 48381,
+      "offset": 1952322158,
+      "sha256": "b2b4907db45e62b9264af6b9e467aa33715c5dd854bf1c800c70cf2c0c78c231"
+    },
+    "basis": "锚也是哈希容器，候选目标是稳定的分布节点路由",
+    "difficulty_basis": "虚拟节点、增删节点和哈希策略需要分布一致"
+  },
+  {
+    "display_id": "T193",
+    "instance_id": "scrapy__scrapy.35212ec5.combine_module__v2ktsxkg",
+    "anchor_id": "pallets__click.fde47b4b.func_pm_ctrl_invert_if__zv0n3x8u",
+    "anchor_repository": "pallets/click",
+    "anchor_location": {
+      "file": "data/train-00007-of-00011.parquet",
+      "rg": 4,
+      "row": 188,
+      "sha256": "61beefbdcf210c553d59d3a6ab03836cb9781e53f5939a119330ee02fda8fd7d"
+    },
+    "basis": "同为既有仓库维护，均需核对CLI 命令分派、参数或帮助的公开行为。候选目标为“修复 genspider 生成及 runspider 启动流程”，训练锚针对Click 链式命令组帮助。",
+    "difficulty_basis": "题面涉及两条分别有文件生成、导入和配置依赖的命令路径"
+  },
+  {
+    "display_id": "T194",
+    "instance_id": "Instagram__MonkeyType.70c3acf6.func_pm_remove_assign__yrpocwq5",
+    "anchor_id": "facebookresearch__hydra.0f03eb60.func_pm_remove_cond__u5bb7kvg",
+    "anchor_repository": "facebookresearch/hydra",
+    "anchor_location": {
+      "file": "data/train-00009-of-00011.parquet",
+      "rg": 4,
+      "row": 580,
+      "sha256": "8ec480890f23c3e566a19966e724e0386defb948e492c06b3b0b2ce410dace3e"
+    },
+    "basis": "同为既有仓库维护，均需核对配置选项解析后应作用于既有执行路径。候选目标为“修复 MonkeyType 配置路径省略括号时访问未定义 should_call”，训练锚针对Hydra 字符串或列表日志配置。",
+    "difficulty_basis": "输入形式与错误变量明确，需保留显式调用路径"
+  },
+  {
+    "display_id": "T195",
+    "instance_id": "nickstenning_honcho_pr190",
+    "anchor_id": "jupyterhub_simpervisor_pr19",
+    "anchor_repository": "jupyterhub/simpervisor",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 54039,
+      "offset": 284773850,
+      "sha256": "6ea0812582e52e3bacbb9c3135ff7abc172037edef483bf2d027ce3e2cc2a066"
+    },
+    "basis": "锚也是进程监督，候选增加 Procfile 与并行日志",
+    "difficulty_basis": "进程启停、退出码传播、日志分发和环境载入协同"
+  },
+  {
+    "display_id": "T196",
+    "instance_id": "warpnet_salt-lint_pr236",
+    "anchor_id": "melevir_flake8-functions-names_pr-1",
+    "anchor_repository": "melevir/flake8-functions-names",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 76825,
+      "offset": 3640079211,
+      "sha256": "35495fc41276c5ae4677ce27afd05b5fea85cf2a3f1f0995e2cb3fabae310bfe"
+    },
+    "basis": "锚也按规则静态检查文件，候选面向 Salt 配置格式",
+    "difficulty_basis": "配置解析、内置检查和严重级别输出须协调"
+  },
+  {
+    "display_id": "T197",
+    "instance_id": "formencode_formencode_pr184",
+    "anchor_id": "allrod5_parameters-validation_pr-1",
+    "anchor_repository": "allrod5/parameters-validation",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 84890,
+      "offset": 1895194928,
+      "sha256": "8781960139c1595f5e89b1f5c463f7cf5312f82ba622eecd33d94f5dc55fcbb3"
+    },
+    "basis": "锚也校验应用参数，候选包含完整双向表单转换框架",
+    "difficulty_basis": "多个验证器、结构化输入组合、往返转换和错误表示互相约束"
+  },
+  {
+    "display_id": "T198",
+    "instance_id": "HIPS__autograd.ac044f0d.lm_rewrite__2qr2vvm9",
+    "anchor_id": "rubik__radon.54b88e58.func_pm_ctrl_shuffle__ohfeo0v6",
+    "anchor_repository": "rubik/radon",
+    "anchor_location": {
+      "file": "data/train-00005-of-00011.parquet",
+      "rg": 3,
+      "row": 3,
+      "sha256": "79b8a64d91eedd6f91fa4bd768597eb5ea13fcebcaed68e4563b27cd79d56f2c"
+    },
+    "basis": "同为既有仓库维护，均需核对现有统计规则须对不同输入形状或聚合范围给出正确数字。候选目标为“修复 gradient 在 axis=None 时的梯度处理”，训练锚针对Radon 复杂度均值统计。",
+    "difficulty_basis": "轴默认值与数组形状约束需同时核对，F2P 聚焦梯度"
+  },
+  {
+    "display_id": "T199",
+    "instance_id": "jakobgm_patito_pr121",
+    "anchor_id": "carbonplan_xarray-schema_pr38",
+    "anchor_repository": "carbonplan/xarray-schema",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 67896,
+      "offset": 254013480,
+      "sha256": "35d6fba85d0f7021fae28837a48af79c8ee2e2596717793a6bb13009d2bd1f03"
+    },
+    "basis": "锚也协调数组数据与模式，候选处理 Polars 表格",
+    "difficulty_basis": "类型表达式、数据模型、校验、惰性表和报错联动"
+  },
+  {
+    "display_id": "T200",
+    "instance_id": "Instagram__MonkeyType.70c3acf6.func_pm_op_swap__g308uqre",
+    "anchor_id": "pylint-dev__astroid.b114f6b5.func_pm_remove_loop__56lapppy",
+    "anchor_repository": "pylint-dev/astroid",
+    "anchor_location": {
+      "file": "data/train-00006-of-00011.parquet",
+      "rg": 4,
+      "row": 298,
+      "sha256": "76152d67b10991a25e5f0e2c89530e90be24af0f48c3842b5adab4e7e3e12845"
+    },
+    "basis": "同为既有仓库维护，均需核对既有调度层把控制流和参数传给注册处理器。候选目标为“修复采样率为零时 CallTracer 的除零异常”，训练锚针对Astroid 失败导入 hook 分派。",
+    "difficulty_basis": "单一采样分支输入明确，实际验收多为共享调用追踪"
+  },
+  {
+    "display_id": "T201",
+    "instance_id": "awslabs_aws-embedded-metrics-python_pr113",
+    "anchor_id": "benhoyt_graphyte_pr18",
+    "anchor_repository": "benhoyt/graphyte",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 59589,
+      "offset": 346961603,
+      "sha256": "2b766437cf2a63b472fae74c0b04303fb9629751e3711f436675c5d53ba6ab09"
+    },
+    "basis": "锚也发送指标，候选输出 CloudWatch 指定的日志格式",
+    "difficulty_basis": "指标、维度、上下文、异步清理和序列化要一致"
+  },
+  {
+    "display_id": "T202",
+    "instance_id": "cknd__stackprinter.219fcc52.func_pm_remove_assign__p1ymybka",
+    "anchor_id": "pylint-dev__astroid.b114f6b5.func_pm_remove_assign__07n9cz9h",
+    "anchor_repository": "pylint-dev/astroid",
+    "anchor_location": {
+      "file": "data/train-00006-of-00011.parquet",
+      "rg": 4,
+      "row": 153,
+      "sha256": "efc5970a41546f8993f4f0b34225f60cb5322deaeb2122db04c0d7c5a526f1d4"
+    },
+    "basis": "同为既有仓库维护，均需核对源码或运行状态检查对局部变量和赋值作用域的依赖。候选目标为“修复 source_inspection 清理变量后引用未定义名称”，训练锚针对Astroid 函数签名检查的局部变量。",
+    "difficulty_basis": "具体模块与错误类别已明，帧格式和源码注解共享提取流程"
+  },
+  {
+    "display_id": "T203",
+    "instance_id": "wolverdude_genson_pr58",
+    "anchor_id": "aviramha_ormsgpack_pr456",
+    "anchor_repository": "aviramha/ormsgpack",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 274006,
+      "offset": 3030735349,
+      "sha256": "5afb38c9ef068462e62be51f42e394dabc517863da292d8677312220a1d7ea22"
+    },
+    "basis": "锚编码结构化数据，本题从观测样本推导结构约束",
+    "difficulty_basis": "统计多份输入的字段规则、合并类型及嵌套结构"
+  },
+  {
+    "display_id": "T204",
+    "instance_id": "breuleux_ovld_pr3",
+    "anchor_id": "matthewwardrop_interface_meta_pr2",
+    "anchor_repository": "matthewwardrop/interface_meta",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 83354,
+      "offset": 1874540456,
+      "sha256": "6a97a261b79c1b4ee102d68ec7339c182c3277d61426362620d7aeb212ad1645"
+    },
+    "basis": "锚使用 Python 元类管理接口规则，候选实现动态分派",
+    "difficulty_basis": "类型关系、重载分辨、缓存与方法描述符相互制约"
+  },
+  {
+    "display_id": "T205",
+    "instance_id": "Instagram__MonkeyType.70c3acf6.pr_127",
+    "anchor_id": "agronholm__typeguard.b6a7e438.func_pm_remove_wrapper__q7zhg0en",
+    "anchor_repository": "agronholm/typeguard",
+    "anchor_location": {
+      "file": "data/train-00000-of-00011.parquet",
+      "rg": 1,
+      "row": 933,
+      "sha256": "d9339f48fb8b5c2b37ea0ca9e0b18ef91587e2254f37552a515f308350a87b9d"
+    },
+    "basis": "同为既有仓库维护，均需核对给定输入类型后选择匹配分支并维持回退行为。候选目标为“恢复 is_forward_ref 引用，使存根能渲染前向注解”，训练锚针对Typeguard 的 Union 类型检查。",
+    "difficulty_basis": "未导入名称和目标函数均明确，多个 CLI 路径依赖该函数"
+  },
+  {
+    "display_id": "T206",
+    "instance_id": "scikit-hep_hepunits_pr3",
+    "anchor_id": "coddingtonbear_python-measurement_pr60",
+    "anchor_repository": "coddingtonbear/python-measurement",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 98113,
+      "offset": 1027552235,
+      "sha256": "089952b4d5e8a356d3c83db70f362810efea00cad518a15db07f2f83dfb202e8"
+    },
+    "basis": "锚也处理度量换算，候选构建科学单位常量与转换体系",
+    "difficulty_basis": "换算及常量关系明确，重点是兼容导入与数值一致"
+  },
+  {
+    "display_id": "T207",
+    "instance_id": "cknd__stackprinter.219fcc52.func_pm_ctrl_shuffle__n3tlukn5",
+    "anchor_id": "pylint-dev__astroid.b114f6b5.func_pm_remove_assign__07n9cz9h",
+    "anchor_repository": "pylint-dev/astroid",
+    "anchor_location": {
+      "file": "data/train-00006-of-00011.parquet",
+      "rg": 4,
+      "row": 153,
+      "sha256": "efc5970a41546f8993f4f0b34225f60cb5322deaeb2122db04c0d7c5a526f1d4"
+    },
+    "basis": "同为既有仓库维护，均需核对源码或运行状态检查对局部变量和赋值作用域的依赖。候选目标为“修复 stackprinter.format 的 get_vars 未初始化 assignments”，训练锚针对Astroid 函数签名检查的局部变量。",
+    "difficulty_basis": "具体变量和方法均已披露，帧及异常显示由同一变量提取支持"
+  },
+  {
+    "display_id": "T208",
+    "instance_id": "capitalone_datacompy_pr450",
+    "anchor_id": "machow_databackend_pr4",
+    "anchor_repository": "machow/databackend",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 55685,
+      "offset": 1899438557,
+      "sha256": "be9fcc189d6def35fe263d189a11b11d49750be0e3e645461a90db86125d7b04"
+    },
+    "basis": "锚也整合多个表格后端，候选进行比较报告",
+    "difficulty_basis": "对齐键列、容差、差异报告及不同后端行为需保持一致"
+  },
+  {
+    "display_id": "T209",
+    "instance_id": "facebookresearch__fvcore.a491d5b9.func_pm_ctrl_shuffle__kd43vy4l",
+    "anchor_id": "rubik__radon.54b88e58.func_pm_ctrl_shuffle__ohfeo0v6",
+    "anchor_repository": "rubik/radon",
+    "anchor_location": {
+      "file": "data/train-00005-of-00011.parquet",
+      "rg": 3,
+      "row": 3,
+      "sha256": "79b8a64d91eedd6f91fa4bd768597eb5ea13fcebcaed68e4563b27cd79d56f2c"
+    },
+    "basis": "同为既有仓库维护，均需核对现有统计规则须对不同输入形状或聚合范围给出正确数字。候选目标为“修复 matmul_flop_jit 对矩阵乘及广播形状的计算”，训练锚针对Radon 复杂度均值统计。",
+    "difficulty_basis": "已给出未定义标识符，验收还覆盖不同形状与 torch.mm"
+  },
+  {
+    "display_id": "T210",
+    "instance_id": "bambinos_formulae_pr115",
+    "anchor_id": "iris-hep_qastle_pr-1",
+    "anchor_repository": "iris-hep/qastle",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 115539,
+      "offset": 1984983425,
+      "sha256": "14d6c6bbb6deb7b712394f728a49757bae2e8d1f739349faa6992375e2fb99f8"
+    },
+    "basis": "锚也处理科学计算查询 AST，候选把统计公式映射为设计矩阵",
+    "difficulty_basis": "表达式解析、交互项、类别编码和混合效应结构需在矩阵中保持一致"
+  },
+  {
+    "display_id": "T211",
+    "instance_id": "gruns__icecream.f76fef56.lm_rewrite__wqro9g2d",
+    "anchor_id": "tobymao__sqlglot.036601ba.func_pm_ctrl_shuffle__jz2nbize",
+    "anchor_repository": "tobymao/sqlglot",
+    "anchor_location": {
+      "file": "data/train-00005-of-00011.parquet",
+      "rg": 2,
+      "row": 172,
+      "sha256": "cfa15f6cc6e9a0d34696bef7d175eea9a3d97bafcc8c59de6c4426d569534508"
+    },
+    "basis": "同为既有仓库维护，均需核对词元扫描及边界的既有契约与上游调用。候选目标为“修复 Source 取得带缩进的源代码时访问错误属性”，训练锚针对SQL 词法分析。",
+    "difficulty_basis": "点名 get_text_with_indentation，验证不同参数表达式传入时的缩进"
+  },
+  {
+    "display_id": "T212",
+    "instance_id": "grokzen_pykwalify_pr188",
+    "anchor_id": "carbonplan_xarray-schema_pr38",
+    "anchor_repository": "carbonplan/xarray-schema",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 67896,
+      "offset": 254013480,
+      "sha256": "35d6fba85d0f7021fae28837a48af79c8ee2e2596717793a6bb13009d2bd1f03"
+    },
+    "basis": "锚也按 schema 校验数据，候选针对通用 YAML 规则语言",
+    "difficulty_basis": "嵌套序列、正则规则、自定义约束和错误定位交织"
+  },
+  {
+    "display_id": "T213",
+    "instance_id": "feldroy_air_pr273",
+    "anchor_id": "edmondchuc_flask-htmx_pr30",
+    "anchor_repository": "edmondchuc/flask-htmx",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 47602,
+      "offset": 201083123,
+      "sha256": "febd0971caad20dfd355759bb7aa2f5174e46fae5b475362503899e820226c07"
+    },
+    "basis": "锚将 HTMX 约定接入 Flask，本题包含 HTML 构建和框架入口",
+    "difficulty_basis": "路由、模板标签、响应和页面组合跨多个接口"
+  },
+  {
+    "display_id": "T214",
+    "instance_id": "gruns__furl.da386f68.func_pm_ctrl_invert_if__dwkux7wb",
+    "anchor_id": "prettytable__prettytable.ca90b055.func_pm_remove_cond__zfsjpyzp",
+    "anchor_repository": "prettytable/prettytable",
+    "anchor_location": {
+      "file": "data/train-00004-of-00011.parquet",
+      "rg": 2,
+      "row": 426,
+      "sha256": "02900c49a21f12efe025a7fa0559b412703cae9087cd2761004134a89138fc9d"
+    },
+    "basis": "同为既有仓库维护，均需核对对多个输入或格式保持统一的导出与字段序列。候选目标为“修复布尔 query_dont_quote 对 URL 查询编码的控制”，训练锚针对PrettyTable 文本、JSON 和 CSV 格式。",
+    "difficulty_basis": "具体参数与序列化测试唯一，普通引号行为须保持"
+  },
+  {
+    "display_id": "T215",
+    "instance_id": "Instagram__MonkeyType.70c3acf6.pr_304",
+    "anchor_id": "pylint-dev__astroid.b114f6b5.func_pm_remove_loop__56lapppy",
+    "anchor_repository": "pylint-dev/astroid",
+    "anchor_location": {
+      "file": "data/train-00006-of-00011.parquet",
+      "rg": 4,
+      "row": 298,
+      "sha256": "76152d67b10991a25e5f0e2c89530e90be24af0f48c3842b5adab4e7e3e12845"
+    },
+    "basis": "同为既有仓库维护，均需核对既有调度层把控制流和参数传给注册处理器。候选目标为“记录函数调用中的仅限关键字参数”，训练锚针对Astroid 失败导入 hook 分派。",
+    "difficulty_basis": "具体函数签名分支，F2P 定位到 kw_only_arg"
+  },
+  {
+    "display_id": "T216",
+    "instance_id": "cool-RR__PySnooper.57472b46.lm_rewrite__mbpu9f4n",
+    "anchor_id": "pylint-dev__astroid.b114f6b5.func_pm_remove_loop__56lapppy",
+    "anchor_repository": "pylint-dev/astroid",
+    "anchor_location": {
+      "file": "data/train-00006-of-00011.parquet",
+      "rg": 4,
+      "row": 298,
+      "sha256": "76152d67b10991a25e5f0e2c89530e90be24af0f48c3842b5adab4e7e3e12845"
+    },
+    "basis": "同为既有仓库维护，均需核对既有调度层把控制流和参数传给注册处理器。候选目标为“恢复 Tracer 收集调用和变量变化事件”，训练锚针对Astroid 失败导入 hook 分派。",
+    "difficulty_basis": "追踪后端与多种输出、线程及文件场景联动，题面没有给具体失效分支"
+  },
+  {
+    "display_id": "T217",
+    "instance_id": "gruns__furl.da386f68.func_basic__jvkgvrku",
+    "anchor_id": "tobymao__sqlglot.036601ba.func_pm_ctrl_shuffle__uv0y7xl7",
+    "anchor_repository": "tobymao/sqlglot",
+    "anchor_location": {
+      "file": "data/train-00005-of-00011.parquet",
+      "rg": 2,
+      "row": 242,
+      "sha256": "d73d550aa666b02a87bef693d279d63fe76204bb279027bf85866efe9a809db8"
+    },
+    "basis": "同为既有仓库维护，均需核对保持现有组合语法、解析顺序和输出结构。候选目标为“修复 Path.normalize 的路径段归一化”，训练锚针对PRQL 方言解析顺序。",
+    "difficulty_basis": "单方法和对应测试，须恢复规范路径的段结构"
+  },
+  {
+    "display_id": "T218",
+    "instance_id": "mtkennerly_dunamai_pr54",
+    "anchor_id": "di_calver_pr-1",
+    "anchor_repository": "di/calver",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 35318,
+      "offset": 3327158208,
+      "sha256": "39eb4d7ca4a8c3480541aaf453608c31829038155116bc78cbdf4e4f5d9e4da7"
+    },
+    "basis": "锚只定义日历版本，候选从版本控制历史派生版本",
+    "difficulty_basis": "多个 VCS 后端的标签、分支状态和字符串序列化需要协调"
+  },
+  {
+    "display_id": "T219",
+    "instance_id": "HIPS__autograd.ac044f0d.lm_rewrite__q4i5w13g",
+    "anchor_id": "life4__textdistance.c3aca916.func_pm_ctrl_shuffle__1vccrmac",
+    "anchor_repository": "life4/textdistance",
+    "anchor_location": {
+      "file": "data/train-00005-of-00011.parquet",
+      "rg": 3,
+      "row": 501,
+      "sha256": "cfa33fd59e9ac04655dfec5f10cad9c96c26bbfa81f1ec382253c72d96cf91b6"
+    },
+    "basis": "同为既有仓库维护，均需核对数值或序列算法对空输入及退化情况的处理。候选目标为“修复 JVPNode 和 VJPNode 的构造参数”，训练锚针对LCSSeq 的空序列递归。",
+    "difficulty_basis": "两个节点位于正反向图入口，多个具体数值操作复用"
+  },
+  {
+    "display_id": "T220",
+    "instance_id": "gruns__icecream.f76fef56.func_pm_ctrl_invert_if__7iujb6a9",
+    "anchor_id": "mido__mido.a0158ff9.func_pm_ctrl_shuffle__cyg5oo56",
+    "anchor_repository": "mido/mido",
+    "anchor_location": {
+      "file": "data/train-00007-of-00011.parquet",
+      "rg": 1,
+      "row": 369,
+      "sha256": "896267680739caa6146c3ccaba185d3e3707ab3b407851fa2fdf6278ddee8c1c"
+    },
+    "basis": "同为既有仓库维护，均需核对Python 对象在复制或返回时保留形状和内容。候选目标为“让 ic 对单参数返回原值，对多个参数返回元组”，训练锚针对MIDI 消息的生成器参数复制。",
+    "difficulty_basis": "题面直接给两种返回契约，单一返回语义测试"
+  },
+  {
+    "display_id": "T221",
+    "instance_id": "thesimj_envyaml_pr36",
+    "anchor_id": "jeking3_tempenv_pr22",
+    "anchor_repository": "jeking3/tempenv",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 48240,
+      "offset": 222024792,
+      "sha256": "2342f968a425d15b30c45ea69063deb4a7a843cd4d52f85c59e296467f7ad401"
+    },
+    "basis": "锚设置临时环境变量，候选在 YAML 配置中解释环境值",
+    "difficulty_basis": "加载和路径取值行为明确，重点是变量替换和缺省规则"
+  },
+  {
+    "display_id": "T222",
+    "instance_id": "scrapy__scrapy.35212ec5.combine_file__vrp5gh0x",
+    "anchor_id": "pallets__click.fde47b4b.func_pm_ctrl_invert_if__zv0n3x8u",
+    "anchor_repository": "pallets/click",
+    "anchor_location": {
+      "file": "data/train-00007-of-00011.parquet",
+      "rg": 4,
+      "row": 188,
+      "sha256": "61beefbdcf210c553d59d3a6ab03836cb9781e53f5939a119330ee02fda8fd7d"
+    },
+    "basis": "同为既有仓库维护，均需核对CLI 命令分派、参数或帮助的公开行为。候选目标为“恢复 startproject 对目标目录和模板的处理”，训练锚针对Click 链式命令组帮助。",
+    "difficulty_basis": "需保留新建和已有目录以及权限失败反馈"
+  },
+  {
+    "display_id": "T223",
+    "instance_id": "gruns__icecream.f76fef56.func_pm_remove_assign__0qxyj4dh",
+    "anchor_id": "facebookresearch__hydra.0f03eb60.func_pm_remove_cond__u5bb7kvg",
+    "anchor_repository": "facebookresearch/hydra",
+    "anchor_location": {
+      "file": "data/train-00009-of-00011.parquet",
+      "rg": 4,
+      "row": 580,
+      "sha256": "8ec480890f23c3e566a19966e724e0386defb948e492c06b3b0b2ce410dace3e"
+    },
+    "basis": "同为既有仓库维护，均需核对配置选项解析后应作用于既有执行路径。候选目标为“让 configureOutput 应用传入的调试输出配置”，训练锚针对Hydra 字符串或列表日志配置。",
+    "difficulty_basis": "要核对输出格式和自定义函数传播，准备多项参数组合"
+  },
+  {
+    "display_id": "T224",
+    "instance_id": "jsvine__pdfplumber.02ff4313.lm_rewrite__dbfvmo3i",
+    "anchor_id": "tkrajina__gpxpy.09fc46b3.func_pm_op_break_chains__v2tkfcqn",
+    "anchor_repository": "tkrajina/gpxpy",
+    "anchor_location": {
+      "file": "data/train-00006-of-00011.parquet",
+      "rg": 5,
+      "row": 77,
+      "sha256": "c87ee356d9702119d1784ce50cdeb83505d00d241d1f08e24ea0c2675cfbfa01"
+    },
+    "basis": "同为既有仓库维护，均需核对几何对象、坐标或边线变换后的形状契约。候选目标为“恢复 PDF 曲线按顶点转换为表格边线”，训练锚针对GPX 折线几何简化。",
+    "difficulty_basis": "几何转换需兼顾对象属性和下游表格识别"
+  },
+  {
+    "display_id": "T225",
+    "instance_id": "jsvine__pdfplumber.02ff4313.func_pm_op_swap__gz6m4u6a",
+    "anchor_id": "tkrajina__gpxpy.09fc46b3.func_pm_op_break_chains__v2tkfcqn",
+    "anchor_repository": "tkrajina/gpxpy",
+    "anchor_location": {
+      "file": "data/train-00006-of-00011.parquet",
+      "rg": 5,
+      "row": 77,
+      "sha256": "c87ee356d9702119d1784ce50cdeb83505d00d241d1f08e24ea0c2675cfbfa01"
+    },
+    "basis": "同为既有仓库维护，均需核对几何对象、坐标或边线变换后的形状契约。候选目标为“修复 WordExtractor 的旋转字符方向参数”，训练锚针对GPX 折线几何简化。",
+    "difficulty_basis": "题面指向具体参数映射，旋转文字和版式需同时保留"
+  },
+  {
+    "display_id": "T226",
+    "instance_id": "jsvine__pdfplumber.02ff4313.func_pm_remove_cond__04bap4sh",
+    "anchor_id": "benoitc__gunicorn.bacbf8aa.func_pm_ctrl_shuffle__8k08gmp5",
+    "anchor_repository": "benoitc/gunicorn",
+    "anchor_location": {
+      "file": "data/train-00007-of-00011.parquet",
+      "rg": 2,
+      "row": 44,
+      "sha256": "374b2bf3614e2d9962a4dea99d1525182b6e085826e664ac7eb25743eb6338d7"
+    },
+    "basis": "同为既有仓库维护，均需核对既有入口对显式参数执行输入校验。候选目标为“恢复 filter_edges 对方向参数的校验”，训练锚针对Gunicorn 正整数配置校验。",
+    "difficulty_basis": "题面明确边处理 API 与无效参数行为"
+  },
+  {
+    "display_id": "T227",
+    "instance_id": "virtuslab_git-machete_pr839",
+    "anchor_id": "joecummings_gitmine_pr-1",
+    "anchor_repository": "joecummings/gitmine",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 75725,
+      "offset": 3681403882,
+      "sha256": "41f61aa49ebcfa9d00b9b1667f41635c720dd762993099ec0f3a247055607d10"
+    },
+    "basis": "锚也分析仓库状态，候选维护分支依赖树和同步操作",
+    "difficulty_basis": "分支图、上游状态、修复动作和 CLI 输出由实际 Git 状态协同决定"
+  },
+  {
+    "display_id": "T228",
+    "instance_id": "cknd__stackprinter.219fcc52.func_pm_op_break_chains__zw6byg6p",
+    "anchor_id": "pylint-dev__astroid.b114f6b5.func_pm_op_change__nidbl98m",
+    "anchor_repository": "pylint-dev/astroid",
+    "anchor_location": {
+      "file": "data/train-00006-of-00011.parquet",
+      "rg": 4,
+      "row": 142,
+      "sha256": "83a045e08c3f8ef8012122eda14a5463cdba601489052685233184df248606cc"
+    },
+    "basis": "同为既有仓库维护，均需核对语法／源码定位中的起始位置与偏移传递。候选目标为“修复 head_e 指定时源码注解的头部行数”，训练锚针对Astroid 类及函数节点位置。",
+    "difficulty_basis": "单个区间计算参数，源码注解直接验收"
+  },
+  {
+    "display_id": "T229",
+    "instance_id": "gmr_pamqp_pr52",
+    "anchor_id": "penlect_line-protocol-parser_pr9",
+    "anchor_repository": "Penlect/line-protocol-parser",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 61905,
+      "offset": 2114185483,
+      "sha256": "380b39fe6145280c03230925cfe211d526efeb8a607137ea1a8d7055aecce3ec"
+    },
+    "basis": "锚同为线协议解析，本题目标为 AMQP 二进制帧",
+    "difficulty_basis": "位级类型映射、帧格式、并发通道与增量编解码约束密集"
+  },
+  {
+    "display_id": "T230",
+    "instance_id": "jsvine__pdfplumber.02ff4313.func_pm_ctrl_invert_if__2sl4zapi",
+    "anchor_id": "facelessuser__soupsieve.a8080d97.func_pm_ctrl_invert_if__yzlxpvf7",
+    "anchor_repository": "facelessuser/soupsieve",
+    "anchor_location": {
+      "file": "data/train-00007-of-00011.parquet",
+      "rg": 6,
+      "row": 760,
+      "sha256": "7dcff27af57733e0d1ac68ae9c49204849b21850a0850a9618408487ce0ab006"
+    },
+    "basis": "同为既有仓库维护，均需核对现有模式分类或识别在边界输入下的分支语义。候选目标为“修复 PDF 结构树 find_all 对正则的匹配”，训练锚针对Soup Sieve 预发行版本匹配分支。",
+    "difficulty_basis": "触发点是结构树选择器，一个方法需同时兼容正则对象与普通匹配"
+  },
+  {
+    "display_id": "T231",
+    "instance_id": "HIPS__autograd.ac044f0d.lm_rewrite__pdkg065d",
+    "anchor_id": "rubik__radon.54b88e58.func_pm_ctrl_shuffle__ohfeo0v6",
+    "anchor_repository": "rubik/radon",
+    "anchor_location": {
+      "file": "data/train-00005-of-00011.parquet",
+      "rg": 3,
+      "row": 3,
+      "sha256": "79b8a64d91eedd6f91fa4bd768597eb5ea13fcebcaed68e4563b27cd79d56f2c"
+    },
+    "basis": "同为既有仓库维护，均需核对现有统计规则须对不同输入形状或聚合范围给出正确数字。候选目标为“恢复 scipy.signal 卷积及其梯度行为”，训练锚针对Radon 复杂度均值统计。",
+    "difficulty_basis": "一维与二维、忽略轴和 dot 属性均参与同一数学契约"
+  },
+  {
+    "display_id": "T232",
+    "instance_id": "cknd__stackprinter.219fcc52.combine_file__jydt6akr",
+    "anchor_id": "pyutils__line_profiler.a646bf0f.func_pm_op_swap__2qoauf50",
+    "anchor_repository": "pyutils/line_profiler",
+    "anchor_location": {
+      "file": "data/train-00007-of-00011.parquet",
+      "rg": 5,
+      "row": 476,
+      "sha256": "593bf235ea11d811d91780f9262eb0aef1da7de592840eee16eaead55b2d7d7b"
+    },
+    "basis": "同为既有仓库维护，均需核对面向开发者的格式化输出及调用者可见契约。候选目标为“让 trim_source 返回格式化所需的有序源码片段”，训练锚针对line_profiler 文本报告。",
+    "difficulty_basis": "题面点名一个 API，调用方要求保留有序映射并传给异常及帧格式化"
+  },
+  {
+    "display_id": "T233",
+    "instance_id": "scrapy__scrapy.35212ec5.func_pm_remove_cond__pjogstll",
+    "anchor_id": "agronholm__typeguard.b6a7e438.func_pm_remove_wrapper__q7zhg0en",
+    "anchor_repository": "agronholm/typeguard",
+    "anchor_location": {
+      "file": "data/train-00000-of-00011.parquet",
+      "rg": 1,
+      "row": 933,
+      "sha256": "d9339f48fb8b5c2b37ea0ca9e0b18ef91587e2254f37552a515f308350a87b9d"
+    },
+    "basis": "同为既有仓库维护，均需核对给定输入类型后选择匹配分支并维持回退行为。候选目标为“让 ResponseTypes.from_args 按 URL 推断响应类型”，训练锚针对Typeguard 的 Union 类型检查。",
+    "difficulty_basis": "一个推断入口，须保持显式输入的优先顺序"
+  },
+  {
+    "display_id": "T234",
+    "instance_id": "cknd__stackprinter.219fcc52.func_pm_ctrl_invert_if__i0y1rkni",
+    "anchor_id": "agronholm__exceptiongroup.0b4f4937.func_pm_remove_cond__hlnpnnyh",
+    "anchor_repository": "agronholm/exceptiongroup",
+    "anchor_location": {
+      "file": "data/train-00001-of-00011.parquet",
+      "rg": 1,
+      "row": 488,
+      "sha256": "c6c64431a3a72b79f61c33b5a20ec1c238c79ab90a483de19feb67a143df27b9"
+    },
+    "basis": "同为既有仓库维护，均需核对既有异常处理在多种异常输入下维持传递或分派。候选目标为“让纯文本异常格式化避免访问颜色方案专属属性”，训练锚针对嵌套 ExceptionGroup 拆分。",
+    "difficulty_basis": "输入、风格和异常分支明确，确认普通异常及空值类型"
+  },
+  {
+    "display_id": "T235",
+    "instance_id": "jsvine__pdfplumber.02ff4313.func_pm_op_change__oz0byeuv",
+    "anchor_id": "rubik__radon.54b88e58.func_pm_ctrl_shuffle__0t0oj57w",
+    "anchor_repository": "rubik/radon",
+    "anchor_location": {
+      "file": "data/train-00005-of-00011.parquet",
+      "rg": 2,
+      "row": 991,
+      "sha256": "1a1b889bd0a7cdcc4f66e476fb825564d1031032479b3adff7f57ea898ac61d1"
+    },
+    "basis": "同为既有仓库维护，均需核对现有表格管道将匹配结果、字段或统计量组织为表格。候选目标为“修复表格查找阶段的字符串运算类型错误”，训练锚针对Radon Markdown 表格生成。",
+    "difficulty_basis": "题面有精确 TypeError，多个表格场景共用该拼接路径"
+  },
+  {
+    "display_id": "T236",
+    "instance_id": "pyparsing__pyparsing.533adf47.combine_file__dsi7jva0",
+    "anchor_id": "rubik__radon.54b88e58.func_pm_class_rm_funcs__59ri2pk0",
+    "anchor_repository": "rubik/radon",
+    "anchor_location": {
+      "file": "data/train-00005-of-00011.parquet",
+      "rg": 2,
+      "row": 982,
+      "sha256": "0687777ee490ea9528f81d6003d7dc8f4d1b0476214c49ba57d96c8f93d2eeaf"
+    },
+    "basis": "同为既有仓库维护，均需核对开发工具的检查入口、参数或结果契约由多种调用消费。候选目标为“恢复 pyparsing 测试辅助工具的断言和结果检查”，训练锚针对Radon 复杂度检查入口。",
+    "difficulty_basis": "既有辅助入口作用于多套语法，需核对结果与字典比较的契约"
+  },
+  {
+    "display_id": "T237",
+    "instance_id": "contentful_contentful-management.py_pr119",
+    "anchor_id": "disqus_python-phabricator_pr-1",
+    "anchor_repository": "disqus/python-phabricator",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 61578,
+      "offset": 1874623810,
+      "sha256": "9052ae41372b9ed9f0ca961c04e443c4343c2b8a79eaac25f17deaf62323c391"
+    },
+    "basis": "锚也是应用服务客户端，候选管理维度更多的内容资源和版本",
+    "difficulty_basis": "空间、环境、内容模型和嵌套资源的状态与 API 层相互制约"
+  },
+  {
+    "display_id": "T238",
+    "instance_id": "HIPS__autograd.ac044f0d.lm_rewrite__rvw481ak",
+    "anchor_id": "life4__textdistance.c3aca916.func_pm_ctrl_shuffle__1vccrmac",
+    "anchor_repository": "life4/textdistance",
+    "anchor_location": {
+      "file": "data/train-00005-of-00011.parquet",
+      "rg": 3,
+      "row": 501,
+      "sha256": "cfa33fd59e9ac04655dfec5f10cad9c96c26bbfa81f1ec382253c72d96cf91b6"
+    },
+    "basis": "同为既有仓库维护，均需核对数值或序列算法对空输入及退化情况的处理。候选目标为“修复 Box 构造时的参数不匹配”，训练锚针对LCSSeq 的空序列递归。",
+    "difficulty_basis": "Box 是多条自动微分路径的共同数据表示，需追踪构造的类型和形状"
+  },
+  {
+    "display_id": "T239",
+    "instance_id": "reportportal_agent-python-robotframework_pr120",
+    "anchor_id": "carsongee_pytest-pylint_pr193",
+    "anchor_repository": "carsongee/pytest-pylint",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 86618,
+      "offset": 1893420337,
+      "sha256": "18a072423db6495257af67a0d10a73987bfcf5a36d31d34c1827effe6769a65b"
+    },
+    "basis": "锚也连接测试框架与外部结果，本题处理 Robot Framework 事件",
+    "difficulty_basis": "事件顺序、测试树与日志汇报要在监听生命周期保持一致"
+  },
+  {
+    "display_id": "T240",
+    "instance_id": "gruns__furl.da386f68.func_basic__zmv8p84h",
+    "anchor_id": "agronholm__typeguard.b6a7e438.func_pm_remove_wrapper__q7zhg0en",
+    "anchor_repository": "agronholm/typeguard",
+    "anchor_location": {
+      "file": "data/train-00000-of-00011.parquet",
+      "rg": 1,
+      "row": 933,
+      "sha256": "d9339f48fb8b5c2b37ea0ca9e0b18ef91587e2254f37552a515f308350a87b9d"
+    },
+    "basis": "同为既有仓库维护，均需核对给定输入类型后选择匹配分支并维持回退行为。候选目标为“修复 Fragment 只含路径或查询时的真假判断”，训练锚针对Typeguard 的 Union 类型检查。",
+    "difficulty_basis": "两个真假条件及单接口测试明确"
+  },
+  {
+    "display_id": "T241",
+    "instance_id": "HIPS__autograd.ac044f0d.lm_rewrite__itqin8qh",
+    "anchor_id": "rubik__radon.54b88e58.func_pm_ctrl_shuffle__ohfeo0v6",
+    "anchor_repository": "rubik/radon",
+    "anchor_location": {
+      "file": "data/train-00005-of-00011.parquet",
+      "rg": 3,
+      "row": 3,
+      "sha256": "79b8a64d91eedd6f91fa4bd768597eb5ea13fcebcaed68e4563b27cd79d56f2c"
+    },
+    "basis": "同为既有仓库维护，均需核对现有统计规则须对不同输入形状或聚合范围给出正确数字。候选目标为“修复 eigh 对特征值和特征向量的梯度计算”，训练锚针对Radon 复杂度均值统计。",
+    "difficulty_basis": "需维护矩阵方向、批广播与特征分解的反向传播约束"
+  },
+  {
+    "display_id": "T242",
+    "instance_id": "pyparsing__pyparsing.533adf47.func_basic__9fc57jao",
+    "anchor_id": "pylint-dev__astroid.b114f6b5.func_pm_op_change__nidbl98m",
+    "anchor_repository": "pylint-dev/astroid",
+    "anchor_location": {
+      "file": "data/train-00006-of-00011.parquet",
+      "rg": 4,
+      "row": 142,
+      "sha256": "83a045e08c3f8ef8012122eda14a5463cdba601489052685233184df248606cc"
+    },
+    "basis": "同为既有仓库维护，均需核对语法／源码定位中的起始位置与偏移传递。候选目标为“修复 Located 表达式的起止位置和结果形状”，训练锚针对Astroid 类及函数节点位置。",
+    "difficulty_basis": "一个组合解析器须同时维护 token 值和起止偏移，题面给复现"
+  },
+  {
+    "display_id": "T243",
+    "instance_id": "gruns__icecream.f76fef56.lm_rewrite__qcka30da",
+    "anchor_id": "pyutils__line_profiler.a646bf0f.func_pm_op_swap__2qoauf50",
+    "anchor_repository": "pyutils/line_profiler",
+    "anchor_location": {
+      "file": "data/train-00007-of-00011.parquet",
+      "rg": 5,
+      "row": 476,
+      "sha256": "593bf235ea11d811d91780f9262eb0aef1da7de592840eee16eaead55b2d7d7b"
+    },
+    "basis": "同为既有仓库维护，均需核对面向开发者的格式化输出及调用者可见契约。候选目标为“统一 IceCreamDebugger._formatArgs 的参数展示行为”，训练锚针对line_profiler 文本报告。",
+    "difficulty_basis": "多种参数表示与上下文输出共用格式化，题面定位具体方法"
+  },
+  {
+    "display_id": "T244",
+    "instance_id": "asottile_tokenize-rt_pr155",
+    "anchor_id": "fcurella_jsx-lexer_pr20",
+    "anchor_repository": "fcurella/jsx-lexer",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 63057,
+      "offset": 1953978688,
+      "sha256": "f1e7c6bbb6b1be634b4a9bf96547afcbb3c94109150817674c763ed2f7abcc52"
+    },
+    "basis": "锚也产生词法 token，候选要求往返保持 Python 源码",
+    "difficulty_basis": "token 类型、行列偏移和可逆源码表示同时保持"
+  },
+  {
+    "display_id": "T245",
+    "instance_id": "goodmami_wn_pr288",
+    "anchor_id": "diaoul_babelfish_pr-1",
+    "anchor_repository": "diaoul/babelfish",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 85785,
+      "offset": 1932654114,
+      "sha256": "4004ed7fc13637aaead8da5df93cfd980dc8d62666e9970d1ef3693deedaea95"
+    },
+    "basis": "锚提供语言标识转换，候选查询多语词汇图",
+    "difficulty_basis": "数据索引、语义关系、查询、I/O 和数据库生命周期共同影响结果"
+  },
+  {
+    "display_id": "T246",
+    "instance_id": "syrusakbary_promise_pr76",
+    "anchor_id": "alex-sherman_unsync_pr41",
+    "anchor_repository": "alex-sherman/unsync",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 78165,
+      "offset": 440239539,
+      "sha256": "4aec88b509dd8fce7889f0979e73a8657f4e065e3ce2e432e5b7e6c901ecddbe"
+    },
+    "basis": "锚也组合异步计算，候选实现 promise 履约和错误链",
+    "difficulty_basis": "状态迁移、异常传播、回调调度和组合操作语义相互制约"
+  },
+  {
+    "display_id": "T247",
+    "instance_id": "cknd__stackprinter.219fcc52.func_pm_op_change__r4mb61ew",
+    "anchor_id": "tobymao__sqlglot.036601ba.func_pm_ctrl_shuffle__jz2nbize",
+    "anchor_repository": "tobymao/sqlglot",
+    "anchor_location": {
+      "file": "data/train-00005-of-00011.parquet",
+      "rg": 2,
+      "row": 172,
+      "sha256": "cfa15f6cc6e9a0d34696bef7d175eea9a3d97bafcc8c59de6c4426d569534508"
+    },
+    "basis": "同为既有仓库维护，均需核对词元扫描及边界的既有契约与上游调用。候选目标为“修复属性访问中变量名的词元边界”，训练锚针对SQL 词法分析。",
+    "difficulty_basis": "题面给点号访问样例，边界结果通过变量检查和帧格式观察"
+  },
+  {
+    "display_id": "T248",
+    "instance_id": "pre-commit_pre-commit-hooks_pr1202",
+    "anchor_id": "pre-commit_pre-commit-mirror-maker_pr-1",
+    "anchor_repository": "pre-commit/pre-commit-mirror-maker",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 64875,
+      "offset": 2112482920,
+      "sha256": "2d135658074fdb089063fc74bbe72058bdf0628f1084759f4fad3040ec119137"
+    },
+    "basis": "锚也使用 pre-commit 工具链，候选交付完整检查器集合",
+    "difficulty_basis": "各入口拥有不同文件处理和退出约定，还需一致整合 hook 配置"
+  },
+  {
+    "display_id": "T249",
+    "instance_id": "scrapy__scrapy.35212ec5.pr_5760",
+    "anchor_id": "pylint-dev__astroid.b114f6b5.func_pm_remove_loop__56lapppy",
+    "anchor_repository": "pylint-dev/astroid",
+    "anchor_location": {
+      "file": "data/train-00006-of-00011.parquet",
+      "rg": 4,
+      "row": 298,
+      "sha256": "76152d67b10991a25e5f0e2c89530e90be24af0f48c3842b5adab4e7e3e12845"
+    },
+    "basis": "同为既有仓库维护，均需核对既有调度层把控制流和参数传给注册处理器。候选目标为“恢复 Scrapy shell 调用 fetch 时的异步响应”，训练锚针对Astroid 失败导入 hook 分派。",
+    "difficulty_basis": "真实 PR 题面简短，F2P 定位异步 shell，涉及命令环境与 deferred 调用"
+  },
+  {
+    "display_id": "T250",
+    "instance_id": "HIPS__autograd.ac044f0d.lm_rewrite__62xrpn0x",
+    "anchor_id": "life4__textdistance.c3aca916.func_pm_ctrl_shuffle__1vccrmac",
+    "anchor_repository": "life4/textdistance",
+    "anchor_location": {
+      "file": "data/train-00005-of-00011.parquet",
+      "rg": 3,
+      "row": 501,
+      "sha256": "cfa33fd59e9ac04655dfec5f10cad9c96c26bbfa81f1ec382253c72d96cf91b6"
+    },
+    "basis": "同为既有仓库维护，均需核对数值或序列算法对空输入及退化情况的处理。候选目标为“修复排序在多维数组上的轴处理”，训练锚针对LCSSeq 的空序列递归。",
+    "difficulty_basis": "同一排序 API 需同时遵守轴维度和梯度对应关系"
+  },
+  {
+    "display_id": "T251",
+    "instance_id": "scrapy__scrapy.35212ec5.func_pm_class_rm_funcs__ljdcisko",
+    "anchor_id": "dask__dask.5f61e423.func_pm_op_swap__8riwm22r",
+    "anchor_repository": "dask/dask",
+    "anchor_location": {
+      "file": "data/train-00009-of-00011.parquet",
+      "rg": 0,
+      "row": 954,
+      "sha256": "3b910c8c5f6c9f93a49673b6fc9a9c8d754d390120ceb7958977e07264eee2e3"
+    },
+    "basis": "同为既有仓库维护，均需核对已有执行路径传递任务或请求时保留顺序和负载。候选目标为“恢复 Scheduler 的队列入列方法”，训练锚针对Dask 惰性任务元组顺序。",
+    "difficulty_basis": "明确目标方法，仍需兼容不同优先级和队列长度"
+  },
+  {
+    "display_id": "T252",
+    "instance_id": "pyparsing__pyparsing.533adf47.combine_file__b756s2rd",
+    "anchor_id": "pytest-dev__iniconfig.16793ead.func_pm_op_swap__2aefcxl0",
+    "anchor_repository": "pytest-dev/iniconfig",
+    "anchor_location": {
+      "file": "data/train-00000-of-00011.parquet",
+      "rg": 1,
+      "row": 23,
+      "sha256": "56f98935b67f153239468c0e715713adb410ea80d6040d4bf83155c1631cc615"
+    },
+    "basis": "同为既有仓库维护，均需核对已有解析器把错误和上下文格式化成稳定反馈。候选目标为“修复 ParseException 构造参数的顺序和错误定位”，训练锚针对INI 解析错误文本。",
+    "difficulty_basis": "一个构造约定，保持普通错误与 fatal parser path 的报告位置"
+  },
+  {
+    "display_id": "T253",
+    "instance_id": "cbornet_blockbuster_pr39",
+    "anchor_id": "bluetooth-devices_async_interrupt_pr13",
+    "anchor_repository": "bluetooth-devices/async_interrupt",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 44386,
+      "offset": 1967139447,
+      "sha256": "3b01800bcd0cc0b9d17aad3d1deb5ac916006f94689abdd688ec2d326b7e3423"
+    },
+    "basis": "锚也维护异步调用状态，候选检查同步阻塞",
+    "difficulty_basis": "包装器、异常报告、事件循环范围和还原状态共同影响行为"
+  },
+  {
+    "display_id": "T254",
+    "instance_id": "pyparsing__pyparsing.533adf47.func_basic__9bbztdlc",
+    "anchor_id": "tobymao__sqlglot.036601ba.func_pm_ctrl_shuffle__uv0y7xl7",
+    "anchor_repository": "tobymao/sqlglot",
+    "anchor_location": {
+      "file": "data/train-00005-of-00011.parquet",
+      "rg": 2,
+      "row": 242,
+      "sha256": "d73d550aa666b02a87bef693d279d63fe76204bb279027bf85866efe9a809db8"
+    },
+    "basis": "同为既有仓库维护，均需核对保持现有组合语法、解析顺序和输出结构。候选目标为“修复 And._ErrorStop 构造时的 TypeError”，训练锚针对PRQL 方言解析顺序。",
+    "difficulty_basis": "定位具体内部类，错误停止语义需在组合 grammar 中仍有效"
+  },
+  {
+    "display_id": "T255",
+    "instance_id": "pyapp-kit_pyconify_pr31",
+    "anchor_id": "mnooner256_pyqrcode_pr42",
+    "anchor_repository": "mnooner256/pyqrcode",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 119082,
+      "offset": 1982119446,
+      "sha256": "0e51a8749a5d5168f1d3a2390e0e5044e064ed9599553ad27e8c19aa4bb7c12d"
+    },
+    "basis": "锚也生成图形输出，候选基于远程图标集",
+    "difficulty_basis": "图标 ID、网络数据载入、SVG 输出和缓存需配合"
+  },
+  {
+    "display_id": "T256",
+    "instance_id": "sceptre_sceptre-file-resolver_pr5",
+    "anchor_id": "en0_dnry-config_pr-1",
+    "anchor_repository": "en0/dnry-config",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 58479,
+      "offset": 1881782012,
+      "sha256": "0149cc1248d48f03479e19c33b096f97e65a11f9277c2f121d8bb81620340785"
+    },
+    "basis": "锚也做配置数据解析，本题从本地文件取配置",
+    "difficulty_basis": "插件注册、路径解析和返回内容的边界明确"
+  },
+  {
+    "display_id": "T257",
+    "instance_id": "tolomea_django-auto-prefetch_pr3",
+    "anchor_id": "denisorehovsky_django-rest-polymorphic_pr38",
+    "anchor_repository": "denisorehovsky/django-rest-polymorphic",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 79555,
+      "offset": 345607248,
+      "sha256": "fae1d0c865ee8e61289afd7c448008026ce15e90668b03c41a8805851a3e810d"
+    },
+    "basis": "锚扩展 Django 模型在 DRF 的表现，候选优化 ORM 关系预取",
+    "difficulty_basis": "描述符、实例缓存及前向和反向关系都需兼容"
+  },
+  {
+    "display_id": "T258",
+    "instance_id": "reagento_adaptix_pr8",
+    "anchor_id": "clarkduvall_serpy_pr57",
+    "anchor_repository": "clarkduvall/serpy",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 78659,
+      "offset": 221728980,
+      "sha256": "0c4128ee56722544fc90fe1a98c4b4eeb6f5e0722940b4951edbccc0c615f7f4"
+    },
+    "basis": "同为 Python 对象转换；锚的序列化较窄，本题构建可组合双向转换",
+    "difficulty_basis": "类型图、递归结构、配方和 provider 组合影响多个入口"
+  },
+  {
+    "display_id": "T259",
+    "instance_id": "gruns__icecream.f76fef56.lm_rewrite__8crq4shx",
+    "anchor_id": "google__textfsm.c31b6007.func_pm_remove_loop__a94fupsa",
+    "anchor_repository": "google/textfsm",
+    "anchor_location": {
+      "file": "data/train-00002-of-00011.parquet",
+      "rg": 2,
+      "row": 629,
+      "sha256": "05df3c1533616436aa362d5f96b5f4a07dfe39c51b8af7cfb645a9935d744005"
+    },
+    "basis": "同为既有仓库维护，均需核对已有的文字换行、宽度和格式化输出约束。候选目标为“修复 ic 对多行文本和长参数列表的换行和缩进”，训练锚针对TextFSM LineWrap。",
+    "difficulty_basis": "验收覆盖上下文、容器、换行缩进和长度决策"
+  },
+  {
+    "display_id": "T260",
+    "instance_id": "googleapis_proto-plus-python_pr519",
+    "anchor_id": "aviramha_ormsgpack_pr456",
+    "anchor_repository": "aviramha/ormsgpack",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 274006,
+      "offset": 3030735349,
+      "sha256": "5afb38c9ef068462e62be51f42e394dabc517863da292d8677312220a1d7ea22"
+    },
+    "basis": "锚也构建 Python 到二进制结构的映射，候选包装 protobuf",
+    "difficulty_basis": "类型转换、元类、集合字段和 proto 类型表示联动"
+  },
+  {
+    "display_id": "T261",
+    "instance_id": "bczsalba_pytermgui_pr122",
+    "anchor_id": "addisonelliott_pyqt5ac_pr-1",
+    "anchor_repository": "addisonelliott/pyqt5ac",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 84242,
+      "offset": 2069106338,
+      "sha256": "b609d45debe1815ee990d88e35ee0c7c223d9fa09291cc6c8871ff5ea2b4e3eb"
+    },
+    "basis": "锚也从配置或描述生成交互 UI，候选环境是全套文本终端组件",
+    "difficulty_basis": "终端控制、事件输入、布局、通知和可组合组件寿命互相约束"
+  },
+  {
+    "display_id": "T262",
+    "instance_id": "jsvine__pdfplumber.02ff4313.func_pm_ctrl_invert_if__ngsgk4s9",
+    "anchor_id": "google__textfsm.c31b6007.func_pm_ctrl_shuffle__hjtsbxdc",
+    "anchor_repository": "google/textfsm",
+    "anchor_location": {
+      "file": "data/train-00002-of-00011.parquet",
+      "rg": 2,
+      "row": 624,
+      "sha256": "624fb10da247a68523433073b9418fe881a26c5a15d418b71aa3c823bb182872"
+    },
+    "basis": "同为既有仓库维护，均需核对有序集合的更新、分组或下游顺序。候选目标为“修复 cluster_list 按容差对 PDF 坐标聚类”，训练锚针对文本表排序。",
+    "difficulty_basis": "容差如何传播到边合并与文本顺序须对下游验收"
+  },
+  {
+    "display_id": "T263",
+    "instance_id": "gruns__icecream.f76fef56.lm_rewrite__t4ny5zfz",
+    "anchor_id": "pyutils__line_profiler.a646bf0f.func_pm_op_swap__2qoauf50",
+    "anchor_repository": "pyutils/line_profiler",
+    "anchor_location": {
+      "file": "data/train-00007-of-00011.parquet",
+      "rg": 5,
+      "row": 476,
+      "sha256": "593bf235ea11d811d91780f9262eb0aef1da7de592840eee16eaead55b2d7d7b"
+    },
+    "basis": "同为既有仓库维护，均需核对面向开发者的格式化输出及调用者可见契约。候选目标为“恢复 ic 输出的文件、位置及调用上下文”，训练锚针对line_profiler 文本报告。",
+    "difficulty_basis": "参数、注释、嵌套和无参调用的上下文展示要协调"
+  },
+  {
+    "display_id": "T264",
+    "instance_id": "facebookresearch__fvcore.a491d5b9.func_pm_class_rm_base__zq9xtdri",
+    "anchor_id": "facebookresearch__hydra.0f03eb60.func_pm_remove_cond__u5bb7kvg",
+    "anchor_repository": "facebookresearch/hydra",
+    "anchor_location": {
+      "file": "data/train-00009-of-00011.parquet",
+      "rg": 4,
+      "row": 580,
+      "sha256": "8ec480890f23c3e566a19966e724e0386defb948e492c06b3b0b2ce410dace3e"
+    },
+    "basis": "同为既有仓库维护，均需核对配置选项解析后应作用于既有执行路径。候选目标为“恢复 CfgNode 与基类的配置合并和属性契约”，训练锚针对Hydra 字符串或列表日志配置。",
+    "difficulty_basis": "继承关系虽被点名，文件、列表配置及属性写入需同测"
+  },
+  {
+    "display_id": "T265",
+    "instance_id": "sarugaku_plette_pr57",
+    "anchor_id": "pypa_dependency-groups_pr27",
+    "anchor_repository": "pypa/dependency-groups",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 74166,
+      "offset": 8796978,
+      "sha256": "b58ec40bdc57aee123499e67ce7c9b265d0bbd0ea58deca8e6a0a91449380607"
+    },
+    "basis": "锚也维护依赖描述，候选交付 Pipfile 数据模型",
+    "difficulty_basis": "依赖源、环境标记、哈希和读写格式应可往返"
+  },
+  {
+    "display_id": "T266",
+    "instance_id": "pyparsing__pyparsing.533adf47.func_basic__a2bscwf4",
+    "anchor_id": "pytest-dev__iniconfig.16793ead.func_pm_op_swap__2aefcxl0",
+    "anchor_repository": "pytest-dev/iniconfig",
+    "anchor_location": {
+      "file": "data/train-00000-of-00011.parquet",
+      "rg": 1,
+      "row": 23,
+      "sha256": "56f98935b67f153239468c0e715713adb410ea80d6040d4bf83155c1631cc615"
+    },
+    "basis": "同为既有仓库维护，均需核对已有解析器把错误和上下文格式化成稳定反馈。候选目标为“使日期转换解析动作在失败时抛出 ParseException”，训练锚针对INI 解析错误文本。",
+    "difficulty_basis": "单动作错误契约且已有有效／无效输入示例"
+  },
+  {
+    "display_id": "T267",
+    "instance_id": "connorferster_handcalcs_pr210",
+    "anchor_id": "pnkraemer_tueplots_pr154",
+    "anchor_repository": "pnkraemer/tueplots",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 113564,
+      "offset": 306724635,
+      "sha256": "a554b4f71871aa2e1925aaac64e3abb8976a1a7fc69ec4a810a663406cafc192"
+    },
+    "basis": "锚提供科学演示排版配置，本题从语言结构生成公式",
+    "difficulty_basis": "AST 分类、数值和符号转换、环境格式与用户配置相互作用"
+  },
+  {
+    "display_id": "T268",
+    "instance_id": "jsvine__pdfplumber.02ff4313.func_pm_ctrl_shuffle__ndkceq3f",
+    "anchor_id": "tkrajina__gpxpy.09fc46b3.func_pm_op_break_chains__v2tkfcqn",
+    "anchor_repository": "tkrajina/gpxpy",
+    "anchor_location": {
+      "file": "data/train-00006-of-00011.parquet",
+      "rg": 5,
+      "row": 77,
+      "sha256": "c87ee356d9702119d1784ce50cdeb83505d00d241d1f08e24ea0c2675cfbfa01"
+    },
+    "basis": "同为既有仓库维护，均需核对几何对象、坐标或边线变换后的形状契约。候选目标为“修复旋转 PDF 页面读取批注时的未初始化变量”，训练锚针对GPX 折线几何简化。",
+    "difficulty_basis": "annots 明确且可复现，回归需保留裁剪、旋转和 CSV 消费方"
+  },
+  {
+    "display_id": "T269",
+    "instance_id": "gruns__furl.da386f68.func_basic__ng6rzcst",
+    "anchor_id": "prettytable__prettytable.ca90b055.func_pm_ctrl_invert_if__43pobfxy",
+    "anchor_repository": "prettytable/prettytable",
+    "anchor_location": {
+      "file": "data/train-00004-of-00011.parquet",
+      "rg": 2,
+      "row": 353,
+      "sha256": "8ea1e25df172285a23ae1e90d93ef2d26de8b1a04d090ded433d7e05faa9ac13"
+    },
+    "basis": "同为既有仓库维护，均需核对从内部数据映射整理名称、字段与公开返回值。候选目标为“让 Query.params 返回预期的参数集合类型”，训练锚针对表格的筛选 JSON 字段输出。",
+    "difficulty_basis": "需保留参数集合的访问、序列化和突变语义"
+  },
+  {
+    "display_id": "T270",
+    "instance_id": "Instagram__MonkeyType.70c3acf6.pr_148",
+    "anchor_id": "agronholm__typeguard.b6a7e438.func_pm_remove_wrapper__q7zhg0en",
+    "anchor_repository": "agronholm/typeguard",
+    "anchor_location": {
+      "file": "data/train-00000-of-00011.parquet",
+      "rg": 1,
+      "row": 933,
+      "sha256": "d9339f48fb8b5c2b37ea0ca9e0b18ef91587e2254f37552a515f308350a87b9d"
+    },
+    "basis": "同为既有仓库维护，均需核对给定输入类型后选择匹配分支并维持回退行为。候选目标为“使 MonkeyType 正确渲染 future annotations 的字符串注解”，训练锚针对Typeguard 的 Union 类型检查。",
+    "difficulty_basis": "真实 PR 处理版本语义与存根再应用，验收定位注解渲染"
+  },
+  {
+    "display_id": "T271",
+    "instance_id": "wwrechard_pydlm_pr82",
+    "anchor_id": "maki-nage_distogram_pr6",
+    "anchor_repository": "maki-nage/distogram",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 4591554,
+      "offset": 1988578105,
+      "sha256": "bc0f0681e104823b0b5d9ea23550ef260b478ff9365896d37d0ac8265cc33760"
+    },
+    "basis": "锚也维护可增量更新的统计模型，本题要求时间序列状态估计",
+    "difficulty_basis": "贝叶斯更新、时间序列组件和预测索引跨多个步骤"
+  },
+  {
+    "display_id": "T272",
+    "instance_id": "scrapy__scrapy.35212ec5.func_pm_ctrl_invert_if__g163t06r",
+    "anchor_id": "pylint-dev__astroid.b114f6b5.func_pm_remove_loop__56lapppy",
+    "anchor_repository": "pylint-dev/astroid",
+    "anchor_location": {
+      "file": "data/train-00006-of-00011.parquet",
+      "rg": 4,
+      "row": 298,
+      "sha256": "76152d67b10991a25e5f0e2c89530e90be24af0f48c3842b5adab4e7e3e12845"
+    },
+    "basis": "同为既有仓库维护，均需核对既有调度层把控制流和参数传给注册处理器。候选目标为“按配置正确安装 Twisted reactor，并保留默认路径”，训练锚针对Astroid 失败导入 hook 分派。",
+    "difficulty_basis": "配置已有复现，影响启动和原有异步设置组合"
+  },
+  {
+    "display_id": "T273",
+    "instance_id": "cool-RR__PySnooper.57472b46.lm_rewrite__g0pq8oow",
+    "anchor_id": "pyutils__line_profiler.a646bf0f.func_pm_op_swap__2qoauf50",
+    "anchor_repository": "pyutils/line_profiler",
+    "anchor_location": {
+      "file": "data/train-00007-of-00011.parquet",
+      "rg": 5,
+      "row": 476,
+      "sha256": "593bf235ea11d811d91780f9262eb0aef1da7de592840eee16eaead55b2d7d7b"
+    },
+    "basis": "同为既有仓库维护，均需核对面向开发者的格式化输出及调用者可见契约。候选目标为“支持自定义 repr 的条件和处理器配对”，训练锚针对line_profiler 文本报告。",
+    "difficulty_basis": "覆盖单规则及条件迭代，优先保留有更完整覆盖的变体"
+  },
+  {
+    "display_id": "T274",
+    "instance_id": "robotools_fontmath_pr177",
+    "anchor_id": "manimcommunity_manimpango_pr-1",
+    "anchor_repository": "manimcommunity/manimpango",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 5530788,
+      "offset": 3672295881,
+      "sha256": "3f2b70513f85b5bacdd1e52bcc7260a042bf998fbe2dd81bdb5ccef0c6e9ad9c"
+    },
+    "basis": "锚也处理字体工具链，候选以设计空间中的字体算术为目标",
+    "difficulty_basis": "字形、锚点、变换、字距和字体元数据同时保持数值一致"
+  },
+  {
+    "display_id": "T275",
+    "instance_id": "zalmane_copybook_pr19",
+    "anchor_id": "brendanarnold_py-fortranformat_pr31",
+    "anchor_repository": "brendanarnold/py-fortranformat",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 176212075,
+      "offset": 2159895504,
+      "sha256": "230e473e0597a37f72b3f689975fe2ebd51c4547458f66dd777c947978da6c48"
+    },
+    "basis": "锚也解析固定宽度格式，候选从 copybook 读取布局",
+    "difficulty_basis": "数据类型、层级、长度与固定宽度字段需要同时匹配"
+  },
+  {
+    "display_id": "T276",
+    "instance_id": "pyparsing__pyparsing.533adf47.combine_file__qjk539ms",
+    "anchor_id": "pandas-dev__pandas.95280573.func_pm_ctrl_shuffle__j5qxd3ph",
+    "anchor_repository": "pandas-dev/pandas",
+    "anchor_location": {
+      "file": "data/train-00004-of-00011.parquet",
+      "rg": 0,
+      "row": 751,
+      "sha256": "592ab397b110c795d23e45b5e6e92b5d4dbdc1655fb0ea7b450f9f9b18140c20"
+    },
+    "basis": "同为既有仓库维护，均需核对配置和状态更新后的可观察效果须传给后续调用。候选目标为“让 OnlyOnce.reset 清除一次性解析动作状态”，训练锚针对Pandas Styler 样式状态应用。",
+    "difficulty_basis": "已命名的状态重置入口，需验证重置前后可重复调用"
+  },
+  {
+    "display_id": "T277",
+    "instance_id": "jsvine__pdfplumber.02ff4313.func_pm_ctrl_invert_if__w7c4tpz4",
+    "anchor_id": "pdfminer__pdfminer.six.1a8bd2f7.func_pm_remove_loop__q0fmi7se",
+    "anchor_repository": "pdfminer/pdfminer",
+    "anchor_location": {
+      "file": "data/train-00000-of-00011.parquet",
+      "rg": 2,
+      "row": 569,
+      "sha256": "b843e0de899c9d9b9ad677d36d5e02408819eee10858781e9bc85fdac054bfe1"
+    },
+    "basis": "同为既有仓库维护，均需核对PDF 页面中从布局对象提取可读文字。候选目标为“修复 PDF 词边界判定中的字符间距容差”，训练锚针对PDF 页级文字提取遍历。",
+    "difficulty_basis": "与未初始化行坐标不同，需同时分析错误拆分和合并"
+  },
+  {
+    "display_id": "T278",
+    "instance_id": "cknd__stackprinter.219fcc52.combine_file__eusfx4hz",
+    "anchor_id": "pyutils__line_profiler.a646bf0f.func_pm_op_swap__2qoauf50",
+    "anchor_repository": "pyutils/line_profiler",
+    "anchor_location": {
+      "file": "data/train-00007-of-00011.parquet",
+      "rg": 5,
+      "row": 476,
+      "sha256": "593bf235ea11d811d91780f9262eb0aef1da7de592840eee16eaead55b2d7d7b"
+    },
+    "basis": "同为既有仓库维护，均需核对面向开发者的格式化输出及调用者可见契约。候选目标为“保留栈帧格式中的空字符串和有意义的空格”，训练锚针对line_profiler 文本报告。",
+    "difficulty_basis": "题面指向局部字符串输出，直接帧格式可核对"
+  },
+  {
+    "display_id": "T279",
+    "instance_id": "HIPS__autograd.ac044f0d.lm_rewrite__x43lsuap",
+    "anchor_id": "life4__textdistance.c3aca916.func_pm_ctrl_shuffle__1vccrmac",
+    "anchor_repository": "life4/textdistance",
+    "anchor_location": {
+      "file": "data/train-00005-of-00011.parquet",
+      "rg": 3,
+      "row": 501,
+      "sha256": "cfa33fd59e9ac04655dfec5f10cad9c96c26bbfa81f1ec382253c72d96cf91b6"
+    },
+    "basis": "同为既有仓库维护，均需核对数值或序列算法对空输入及退化情况的处理。候选目标为“修复 make_vjp 返回值解包与反向导数结果”，训练锚针对LCSSeq 的空序列递归。",
+    "difficulty_basis": "底层向量雅可比乘共享多个算子，需保持追踪结果和梯度结构"
+  },
+  {
+    "display_id": "T280",
+    "instance_id": "evergreen-ci_evergreen.py_pr138",
+    "anchor_id": "levlaz_circleci.py_pr-1",
+    "anchor_repository": "levlaz/circleci.py",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 254606,
+      "offset": 1979852321,
+      "sha256": "e4824e5eb997960f4fdbd310832a7d79b462b9dc12590134f5cac8471d73197a"
+    },
+    "basis": "锚也包装持续集成服务 API，本题有 Evergreen 任务及项目生命周期",
+    "difficulty_basis": "同时维持构建/任务/项目模型、分页和 CLI 状态"
+  },
+  {
+    "display_id": "T281",
+    "instance_id": "ofek_msgspec-click_pr3",
+    "anchor_id": "malte-soe_dataclass-cli_pr-1",
+    "anchor_repository": "malte-soe/dataclass-cli",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 49292,
+      "offset": 3641546473,
+      "sha256": "79b7fe4ef730f9c550e56bccec044a9bcb31efc29c5999f76033b636d3bef332"
+    },
+    "basis": "锚用 dataclass 构造 CLI，候选支持 msgspec/Click",
+    "difficulty_basis": "结构类型与 CLI 选择、默认值和运行时转换联动"
+  },
+  {
+    "display_id": "T282",
+    "instance_id": "python-lsp_pylsp-mypy_pr108",
+    "anchor_id": "asottile_flake8-typing-imports_pr179",
+    "anchor_repository": "asottile/flake8-typing-imports",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 60725,
+      "offset": 438619369,
+      "sha256": "38bf444910dd3c1679069abdcdf30f10c147c3e1465aa0182bf98d33d03ad41d"
+    },
+    "basis": "锚也检查 Python 类型相关信息，候选串接 LSP 类型诊断",
+    "difficulty_basis": "不同检查模式、结果转换和编辑器事件相互约束"
+  },
+  {
+    "display_id": "T283",
+    "instance_id": "gruns__furl.da386f68.func_basic__3r8o0mph",
+    "anchor_id": "agronholm__typeguard.b6a7e438.func_pm_remove_wrapper__q7zhg0en",
+    "anchor_repository": "agronholm/typeguard",
+    "anchor_location": {
+      "file": "data/train-00000-of-00011.parquet",
+      "rg": 1,
+      "row": 933,
+      "sha256": "d9339f48fb8b5c2b37ea0ca9e0b18ef91587e2254f37552a515f308350a87b9d"
+    },
+    "basis": "同为既有仓库维护，均需核对给定输入类型后选择匹配分支并维持回退行为。候选目标为“让 callable_attr 对不存在的属性返回 False”，训练锚针对Typeguard 的 Union 类型检查。",
+    "difficulty_basis": "单谓词的缺失属性行为明确，须保留可调用对象判断"
+  },
+  {
+    "display_id": "T284",
+    "instance_id": "pyparsing__pyparsing.533adf47.func_basic__2bzkfgau",
+    "anchor_id": "tobymao__sqlglot.036601ba.func_pm_ctrl_shuffle__uv0y7xl7",
+    "anchor_repository": "tobymao/sqlglot",
+    "anchor_location": {
+      "file": "data/train-00005-of-00011.parquet",
+      "rg": 2,
+      "row": 242,
+      "sha256": "d73d550aa666b02a87bef693d279d63fe76204bb279027bf85866efe9a809db8"
+    },
+    "basis": "同为既有仓库维护，均需核对保持现有组合语法、解析顺序和输出结构。候选目标为“修复 condition_as_parse_action 的参数顺序及返回类型”，训练锚针对PRQL 方言解析顺序。",
+    "difficulty_basis": "既有 callback 需兼容多签名及条件失败，关联多套解析场景"
+  },
+  {
+    "display_id": "T285",
+    "instance_id": "gruns__furl.da386f68.func_basic__affh6me1",
+    "anchor_id": "tobymao__sqlglot.036601ba.func_pm_ctrl_shuffle__uv0y7xl7",
+    "anchor_repository": "tobymao/sqlglot",
+    "anchor_location": {
+      "file": "data/train-00005-of-00011.parquet",
+      "rg": 2,
+      "row": 242,
+      "sha256": "d73d550aa666b02a87bef693d279d63fe76204bb279027bf85866efe9a809db8"
+    },
+    "basis": "同为既有仓库维护，均需核对保持现有组合语法、解析顺序和输出结构。候选目标为“修复 URL 片段在存在等号时区分查询和路径”，训练锚针对PRQL 方言解析顺序。",
+    "difficulty_basis": "明确给两类输入，解析结果需继续兼容移除、连接和编码"
+  },
+  {
+    "display_id": "T286",
+    "instance_id": "aws-samples_amazon-textract-response-parser_pr181",
+    "anchor_id": "cneud_alto-tools_pr-1",
+    "anchor_repository": "cneud/alto-tools",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 134835,
+      "offset": 1923388666,
+      "sha256": "8642dddf8cced3fd9516b4e6d4f4754b270d4f8b9daca6312454278dd8a48837"
+    },
+    "basis": "锚也解析页面版面和 OCR 数据结构，候选针对 Textract 的关系块",
+    "difficulty_basis": "维护页面、布局、文字、表格和块关系的多阶段映射，同时支持不同入口"
+  },
+  {
+    "display_id": "T287",
+    "instance_id": "jsvine__pdfplumber.02ff4313.lm_rewrite__yr6s42or",
+    "anchor_id": "python-openxml__python-docx.0cf6d71f.func_pm_ctrl_shuffle__z6689b9m",
+    "anchor_repository": "python-openxml/python-docx",
+    "anchor_location": {
+      "file": "data/train-00003-of-00011.parquet",
+      "rg": 3,
+      "row": 272,
+      "sha256": "2ee9eea3db8c30c15e2adfe168fa244de60cad4bce47819e0f7d0f3646630ae8"
+    },
+    "basis": "同为既有仓库维护，均需核对由文档对象模型向外提供正确遍历、结构或序列。候选目标为“恢复 PDF 文档元数据提取”，训练锚针对DOCX 包关系迭代。",
+    "difficulty_basis": "元数据及结构树存在共同验收，需确认修复范围覆盖不同文档"
+  },
+  {
+    "display_id": "T288",
+    "instance_id": "cknd__stackprinter.219fcc52.func_pm_remove_cond__tbtz9a36",
+    "anchor_id": "pylint-dev__astroid.b114f6b5.func_pm_remove_assign__07n9cz9h",
+    "anchor_repository": "pylint-dev/astroid",
+    "anchor_location": {
+      "file": "data/train-00006-of-00011.parquet",
+      "rg": 4,
+      "row": 153,
+      "sha256": "efc5970a41546f8993f4f0b34225f60cb5322deaeb2122db04c0d7c5a526f1d4"
+    },
+    "basis": "同为既有仓库维护，均需核对源码或运行状态检查对局部变量和赋值作用域的依赖。候选目标为“修复 get_info 处理 frame 对象时的未初始化变量”，训练锚针对Astroid 函数签名检查的局部变量。",
+    "difficulty_basis": "帧输入和目标方法明确，局部变量契约"
+  },
+  {
+    "display_id": "T289",
+    "instance_id": "scrapy__scrapy.35212ec5.pr_6542",
+    "anchor_id": "agronholm__exceptiongroup.0b4f4937.func_pm_remove_cond__hlnpnnyh",
+    "anchor_repository": "agronholm/exceptiongroup",
+    "anchor_location": {
+      "file": "data/train-00001-of-00011.parquet",
+      "rg": 1,
+      "row": 488,
+      "sha256": "c6c64431a3a72b79f61c33b5a20ec1c238c79ab90a483de19feb67a143df27b9"
+    },
+    "basis": "同为既有仓库维护，均需核对既有异常处理在多种异常输入下维持传递或分派。候选目标为“恢复 Scrapy 合约钩子传播 KeyboardInterrupt 等异常”，训练锚针对嵌套 ExceptionGroup 拆分。",
+    "difficulty_basis": "真实修复有前后两处钩子，须保持正常返回及异常传递"
+  },
+  {
+    "display_id": "T290",
+    "instance_id": "mivek_python-metar-taf-parser_pr73",
+    "anchor_id": "NOAA-ORR-ERD_lat_lon_parser_pr10",
+    "anchor_repository": "NOAA-ORR-ERD/lat_lon_parser",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 66592,
+      "offset": 346129333,
+      "sha256": "4b8248f1f163c527c163f68b29e2bb30a0267712d07dbff4799b540a6ab08cb0"
+    },
+    "basis": "锚解析地理坐标文本，候选解析结构更复杂的天气报告",
+    "difficulty_basis": "分组 token、时间和天气单位及错误处理相互关联"
+  },
+  {
+    "display_id": "T291",
+    "instance_id": "pyparsing__pyparsing.533adf47.func_basic__5issabxs",
+    "anchor_id": "prettytable__prettytable.ca90b055.func_pm_ctrl_invert_if__43pobfxy",
+    "anchor_repository": "prettytable/prettytable",
+    "anchor_location": {
+      "file": "data/train-00004-of-00011.parquet",
+      "rg": 2,
+      "row": 353,
+      "sha256": "8ea1e25df172285a23ae1e90d93ef2d26de8b1a04d090ded433d7e05faa9ac13"
+    },
+    "basis": "同为既有仓库维护，均需核对从内部数据映射整理名称、字段与公开返回值。候选目标为“修复 ParseResults 按名称和按下标访问的结果”，训练锚针对表格的筛选 JSON 字段输出。",
+    "difficulty_basis": "两个访问契约由同一个容器实现，多个 grammar 依赖它"
+  },
+  {
+    "display_id": "T292",
+    "instance_id": "kludex_mangum_pr280",
+    "anchor_id": "hde_python-lambda-local_pr82",
+    "anchor_repository": "HDE/python-lambda-local",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 64876,
+      "offset": 2018832732,
+      "sha256": "03865c7983811e72cecebea5a3d260cf17b0f6257a024fedd2912bbd9bf4e413"
+    },
+    "basis": "锚也运行 Lambda 接口，本题把真实网关协议和 ASGI 生命周期对接",
+    "difficulty_basis": "兼容多种网关事件结构、二进制响应与 ASGI lifecycle"
+  },
+  {
+    "display_id": "T293",
+    "instance_id": "Instagram__MonkeyType.70c3acf6.pr_217",
+    "anchor_id": "agronholm__typeguard.b6a7e438.func_pm_remove_wrapper__q7zhg0en",
+    "anchor_repository": "agronholm/typeguard",
+    "anchor_location": {
+      "file": "data/train-00000-of-00011.parquet",
+      "rg": 1,
+      "row": 933,
+      "sha256": "d9339f48fb8b5c2b37ea0ca9e0b18ef91587e2254f37552a515f308350a87b9d"
+    },
+    "basis": "同为既有仓库维护，均需核对给定输入类型后选择匹配分支并维持回退行为。候选目标为“恢复 Python 3.9 下对类型限定名称的支持”，训练锚针对Typeguard 的 Union 类型检查。",
+    "difficulty_basis": "跨版本类型反射与序列化往返必须兼容"
+  },
+  {
+    "display_id": "T294",
+    "instance_id": "fohrloop_wakepy_pr479",
+    "anchor_id": "jupyterhub_simpervisor_pr19",
+    "anchor_repository": "jupyterhub/simpervisor",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 54039,
+      "offset": 284773850,
+      "sha256": "6ea0812582e52e3bacbb9c3135ff7abc172037edef483bf2d027ce3e2cc2a066"
+    },
+    "basis": "锚也控制平台进程状态，候选控制电源管理生命周期",
+    "difficulty_basis": "模式切换、平台后端和上下文清理相互配合"
+  },
+  {
+    "display_id": "T295",
+    "instance_id": "Instagram__MonkeyType.70c3acf6.func_pm_op_change_const__zg2496rz",
+    "anchor_id": "pyutils__line_profiler.a646bf0f.func_pm_op_swap__2qoauf50",
+    "anchor_repository": "pyutils/line_profiler",
+    "anchor_location": {
+      "file": "data/train-00007-of-00011.parquet",
+      "rg": 5,
+      "row": 476,
+      "sha256": "593bf235ea11d811d91780f9262eb0aef1da7de592840eee16eaead55b2d7d7b"
+    },
+    "basis": "同为既有仓库维护，均需核对面向开发者的格式化输出及调用者可见契约。候选目标为“修复函数存根签名的行长边界计算”，训练锚针对line_profiler 文本报告。",
+    "difficulty_basis": "题面提供临界长度，局部展示应只在适当时换行"
+  },
+  {
+    "display_id": "T296",
+    "instance_id": "jsvine__pdfplumber.02ff4313.lm_rewrite__ufb03gh2",
+    "anchor_id": "pdfminer__pdfminer.six.1a8bd2f7.func_pm_remove_loop__q0fmi7se",
+    "anchor_repository": "pdfminer/pdfminer",
+    "anchor_location": {
+      "file": "data/train-00000-of-00011.parquet",
+      "rg": 2,
+      "row": 569,
+      "sha256": "b843e0de899c9d9b9ad677d36d5e02408819eee10858781e9bc85fdac054bfe1"
+    },
+    "basis": "同为既有仓库维护，均需核对PDF 页面中从布局对象提取可读文字。候选目标为“修复 dedupe_chars 的字符去重匹配”，训练锚针对PDF 页级文字提取遍历。",
+    "difficulty_basis": "在字形、坐标和属性约束下去重，测试通过词提取观察结果"
+  },
+  {
+    "display_id": "T297",
+    "instance_id": "Instagram__MonkeyType.70c3acf6.func_pm_op_change__hi4uofav",
+    "anchor_id": "pyutils__line_profiler.a646bf0f.func_pm_op_swap__2qoauf50",
+    "anchor_repository": "pyutils/line_profiler",
+    "anchor_location": {
+      "file": "data/train-00007-of-00011.parquet",
+      "rg": 5,
+      "row": 476,
+      "sha256": "593bf235ea11d811d91780f9262eb0aef1da7de592840eee16eaead55b2d7d7b"
+    },
+    "basis": "同为既有仓库维护，均需核对面向开发者的格式化输出及调用者可见契约。候选目标为“修复渲染 classmethod 存根时的字符串类型错误”，训练锚针对line_profiler 文本报告。",
+    "difficulty_basis": "点名 FunctionStub.render 和 CLASS 分支，实际 F2P 覆盖上层生成工作流"
+  },
+  {
+    "display_id": "T298",
+    "instance_id": "kpfleming_jinjanator-plugins_pr29",
+    "anchor_id": "mikeckennedy_jinja_partials_pr6",
+    "anchor_repository": "mikeckennedy/jinja_partials",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 68102,
+      "offset": 1932984926,
+      "sha256": "440334aacdf9d028e4fb591d2d377317b136a1bf82eacb904154b0fdd1055717"
+    },
+    "basis": "锚也扩展 Jinja 的渲染机制，本题提供多个插件能力",
+    "difficulty_basis": "插件发现、协议数据模型与模板集成需要分别兼容"
+  },
+  {
+    "display_id": "T299",
+    "instance_id": "dhatim_python-license-check_pr125",
+    "anchor_id": "lord63_choosealicense-cli_pr-1",
+    "anchor_repository": "lord63/choosealicense-cli",
+    "anchor_location": {
+      "file": "denovoswe_public.jsonl",
+      "length": 296249,
+      "offset": 3835870759,
+      "sha256": "ca4d3ab1e233804a0600f8ad2ab6288704ea4a2dc2a9bac17c0f8dc6351c0a75"
+    },
+    "basis": "锚也处理软件许可证，候选自动检查依赖元数据",
+    "difficulty_basis": "读取包元数据、识别许可证与简单报告"
+  },
+  {
+    "display_id": "T300",
+    "instance_id": "facebookresearch__fvcore.a491d5b9.lm_rewrite__xf1uoaqp",
+    "anchor_id": "life4__textdistance.c3aca916.func_pm_ctrl_shuffle__1vccrmac",
+    "anchor_repository": "life4/textdistance",
+    "anchor_location": {
+      "file": "data/train-00005-of-00011.parquet",
+      "rg": 3,
+      "row": 501,
+      "sha256": "cfa33fd59e9ac04655dfec5f10cad9c96c26bbfa81f1ec382253c72d96cf91b6"
+    },
+    "basis": "同为既有仓库维护，均需核对数值或序列算法对空输入及退化情况的处理。候选目标为“让 smooth_l1_loss 支持空张量”，训练锚针对LCSSeq 的空序列递归。",
+    "difficulty_basis": "单接口异常边界，须满足 reduction 预期并维持张量返回"
+  }
+]

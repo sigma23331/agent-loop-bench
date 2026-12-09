@@ -1,0 +1,94 @@
+{
+  "original_source": "https://drive.google.com/file/d/17G_k65N_6yFFZ2O-jQH00Lh6iaw3z-AW/view",
+  "official_full_file_size": 1049345865,
+  "official_sha256_previous_batch100_lock": "48b0272a88b17dbd29777c217e1b4fb2b019b92e11cc2add847409db9541b890",
+  "full_file_sha256_verified_this_run": false,
+  "http_range_probe": {
+    "range": "bytes 0-4095/1049345865",
+    "sha256": "75993112f2189ef4600c041e09a25af8fb88272214add7eb3dd398e8f8e3d1fa"
+  },
+  "construction": "Original HDF5 groups copied via range reader which enforced HTTP 206 and the exact byte range for each request; the extraction completed all retained groups before an interrupted later candidate. No entire source copy retained. Each retained fixture was independently opened and every dataset read.",
+  "verified_fixtures": {
+    "8": {
+      "groups": {
+        "8.1": 4
+      },
+      "datasets_read": 7,
+      "sha256": "6786f9bf5399395aae02c79f51aad70af5abb877567c1e47ccf6a0fabf9f5e66",
+      "file_bytes": 30728353
+    },
+    "17": {
+      "groups": {
+        "17.1": 3,
+        "17.2": 5
+      },
+      "datasets_read": 155,
+      "sha256": "9f6350d24728aff9376f72277301058e919b7f1d81f5cb925d9749a83314a513",
+      "file_bytes": 52200
+    },
+    "18": {
+      "groups": {
+        "18.1": 3,
+        "18.2": 3
+      },
+      "datasets_read": 6,
+      "sha256": "b6efdc6b84e90b478b73d7d5fa229bea15196b563ecefab1dbeb2dc393355171",
+      "file_bytes": 12120
+    },
+    "24": {
+      "groups": {
+        "24.1": 3,
+        "24.2": 3,
+        "24.3": 3
+      },
+      "datasets_read": 9,
+      "sha256": "c74457c2bdf466580408900dfd46e40bf5727fe3f37cfe146dcf905fea4bc116",
+      "file_bytes": 16664
+    },
+    "45": {
+      "groups": {
+        "45.1": 3,
+        "45.2": 3,
+        "45.3": 3,
+        "45.4": 3
+      },
+      "datasets_read": 15,
+      "sha256": "116bf684b8ff4247957ff3a859a693eb9dbf34114664e8a615a8b1dda943a49b",
+      "file_bytes": 40880
+    },
+    "54": {
+      "groups": {
+        "54.1": 3,
+        "54.2": 3,
+        "54.3": 3,
+        "54.4": 6
+      },
+      "datasets_read": 21,
+      "sha256": "5197f90a3411c2e9e83c8b6805b29f5c7b99f234b600f040b62a7e808f322442",
+      "file_bytes": 41824
+    },
+    "55": {
+      "groups": {
+        "55.1": 3,
+        "55.2": 3,
+        "55.3": 3,
+        "55.4": 6
+      },
+      "datasets_read": 42,
+      "sha256": "3b47bc72f310681bf6bae0618b987ec6b68c5bbea6aee65e6de69b6d8b554976",
+      "file_bytes": 2473688
+    },
+    "58": {
+      "groups": {
+        "58.1": 3,
+        "58.2": 3,
+        "58.3": 3,
+        "58.4": 3,
+        "58.5": 4
+      },
+      "datasets_read": 20,
+      "sha256": "2b7bd13e8f690b5efcd61aa661dd09717f098cff7b2eeaa09eb274ebf86279b0",
+      "file_bytes": 27136
+    }
+  }
+}

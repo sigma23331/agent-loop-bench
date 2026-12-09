@@ -1,0 +1,8256 @@
+[
+  {
+    "id": "T101",
+    "highest_by_collection": {
+      "train": {
+        "id": "erikrose__parsimonious.0d3f5f93.func_pm_ctrl_invert_if__ctuc3dwn",
+        "weighted_jaccard": 0.0217
+      },
+      "old": {
+        "id": "T11",
+        "weighted_jaccard": 0.3692
+      },
+      "new": {
+        "id": "T105",
+        "weighted_jaccard": 0.3787
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T103"
+      ],
+      [
+        "new",
+        "T104"
+      ],
+      [
+        "new",
+        "T105"
+      ]
+    ]
+  },
+  {
+    "id": "T102",
+    "highest_by_collection": {
+      "train": {
+        "id": "benoitc__gunicorn.bacbf8aa.func_pm_remove_cond__5qrutbg4",
+        "weighted_jaccard": 0.0173
+      },
+      "old": {
+        "id": "T06",
+        "weighted_jaccard": 0.0688
+      },
+      "new": {
+        "id": "T286",
+        "weighted_jaccard": 0.2463
+      }
+    },
+    "same_repository_leaf": []
+  },
+  {
+    "id": "T103",
+    "highest_by_collection": {
+      "train": {
+        "id": "Project-MONAI__MONAI.a09c1f08.pr_6147",
+        "weighted_jaccard": 0.0168
+      },
+      "old": {
+        "id": "T13",
+        "weighted_jaccard": 0.2233
+      },
+      "new": {
+        "id": "T138",
+        "weighted_jaccard": 0.228
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T101"
+      ],
+      [
+        "new",
+        "T104"
+      ],
+      [
+        "new",
+        "T105"
+      ]
+    ]
+  },
+  {
+    "id": "T104",
+    "highest_by_collection": {
+      "train": {
+        "id": "prettytable__prettytable.ca90b055.func_pm_remove_cond__zfsjpyzp",
+        "weighted_jaccard": 0.0199
+      },
+      "old": {
+        "id": "T11",
+        "weighted_jaccard": 0.3903
+      },
+      "new": {
+        "id": "T134",
+        "weighted_jaccard": 0.4175
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T101"
+      ],
+      [
+        "new",
+        "T103"
+      ],
+      [
+        "new",
+        "T105"
+      ]
+    ]
+  },
+  {
+    "id": "T105",
+    "highest_by_collection": {
+      "train": {
+        "id": "rubik__radon.54b88e58.func_pm_ctrl_shuffle__hlx1zipr",
+        "weighted_jaccard": 0.0216
+      },
+      "old": {
+        "id": "T57",
+        "weighted_jaccard": 0.426
+      },
+      "new": {
+        "id": "T134",
+        "weighted_jaccard": 0.396
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T101"
+      ],
+      [
+        "new",
+        "T103"
+      ],
+      [
+        "new",
+        "T104"
+      ]
+    ]
+  },
+  {
+    "id": "T106",
+    "highest_by_collection": {
+      "train": {
+        "id": "kayak__pypika.1c9646f0.func_pm_ctrl_shuffle__vumemcns",
+        "weighted_jaccard": 0.0148
+      },
+      "old": {
+        "id": "T60",
+        "weighted_jaccard": 0.207
+      },
+      "new": {
+        "id": "T135",
+        "weighted_jaccard": 0.2309
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T107"
+      ],
+      [
+        "new",
+        "T108"
+      ],
+      [
+        "new",
+        "T109"
+      ],
+      [
+        "new",
+        "T110"
+      ],
+      [
+        "new",
+        "T111"
+      ],
+      [
+        "new",
+        "T112"
+      ],
+      [
+        "new",
+        "T113"
+      ],
+      [
+        "new",
+        "T114"
+      ],
+      [
+        "new",
+        "T115"
+      ],
+      [
+        "new",
+        "T116"
+      ],
+      [
+        "new",
+        "T117"
+      ],
+      [
+        "new",
+        "T119"
+      ]
+    ]
+  },
+  {
+    "id": "T107",
+    "highest_by_collection": {
+      "train": {
+        "id": "google__textfsm.c31b6007.func_pm_ctrl_shuffle__xxvu3vpk",
+        "weighted_jaccard": 0.0249
+      },
+      "old": {
+        "id": "T79",
+        "weighted_jaccard": 0.2372
+      },
+      "new": {
+        "id": "T113",
+        "weighted_jaccard": 0.2827
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T106"
+      ],
+      [
+        "new",
+        "T108"
+      ],
+      [
+        "new",
+        "T109"
+      ],
+      [
+        "new",
+        "T110"
+      ],
+      [
+        "new",
+        "T111"
+      ],
+      [
+        "new",
+        "T112"
+      ],
+      [
+        "new",
+        "T113"
+      ],
+      [
+        "new",
+        "T114"
+      ],
+      [
+        "new",
+        "T115"
+      ],
+      [
+        "new",
+        "T116"
+      ],
+      [
+        "new",
+        "T117"
+      ],
+      [
+        "new",
+        "T119"
+      ]
+    ]
+  },
+  {
+    "id": "T108",
+    "highest_by_collection": {
+      "train": {
+        "id": "prettytable__prettytable.ca90b055.func_pm_remove_cond__zfsjpyzp",
+        "weighted_jaccard": 0.0292
+      },
+      "old": {
+        "id": "T14",
+        "weighted_jaccard": 0.4186
+      },
+      "new": {
+        "id": "T116",
+        "weighted_jaccard": 0.4806
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T106"
+      ],
+      [
+        "new",
+        "T107"
+      ],
+      [
+        "new",
+        "T109"
+      ],
+      [
+        "new",
+        "T110"
+      ],
+      [
+        "new",
+        "T111"
+      ],
+      [
+        "new",
+        "T112"
+      ],
+      [
+        "new",
+        "T113"
+      ],
+      [
+        "new",
+        "T114"
+      ],
+      [
+        "new",
+        "T115"
+      ],
+      [
+        "new",
+        "T116"
+      ],
+      [
+        "new",
+        "T117"
+      ],
+      [
+        "new",
+        "T119"
+      ]
+    ]
+  },
+  {
+    "id": "T109",
+    "highest_by_collection": {
+      "train": {
+        "id": "aws-samples_sample-python-helper-aws-appconfig_pr-1",
+        "weighted_jaccard": 0.0266
+      },
+      "old": {
+        "id": "T15",
+        "weighted_jaccard": 0.4269
+      },
+      "new": {
+        "id": "T110",
+        "weighted_jaccard": 0.5435
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T106"
+      ],
+      [
+        "new",
+        "T107"
+      ],
+      [
+        "new",
+        "T108"
+      ],
+      [
+        "new",
+        "T110"
+      ],
+      [
+        "new",
+        "T111"
+      ],
+      [
+        "new",
+        "T112"
+      ],
+      [
+        "new",
+        "T113"
+      ],
+      [
+        "new",
+        "T114"
+      ],
+      [
+        "new",
+        "T115"
+      ],
+      [
+        "new",
+        "T116"
+      ],
+      [
+        "new",
+        "T117"
+      ],
+      [
+        "new",
+        "T119"
+      ]
+    ]
+  },
+  {
+    "id": "T110",
+    "highest_by_collection": {
+      "train": {
+        "id": "modin-project__modin.8c7799fd.func_pm_remove_assign__eierb5tm",
+        "weighted_jaccard": 0.0216
+      },
+      "old": {
+        "id": "T60",
+        "weighted_jaccard": 0.3974
+      },
+      "new": {
+        "id": "T109",
+        "weighted_jaccard": 0.5435
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T106"
+      ],
+      [
+        "new",
+        "T107"
+      ],
+      [
+        "new",
+        "T108"
+      ],
+      [
+        "new",
+        "T109"
+      ],
+      [
+        "new",
+        "T111"
+      ],
+      [
+        "new",
+        "T112"
+      ],
+      [
+        "new",
+        "T113"
+      ],
+      [
+        "new",
+        "T114"
+      ],
+      [
+        "new",
+        "T115"
+      ],
+      [
+        "new",
+        "T116"
+      ],
+      [
+        "new",
+        "T117"
+      ],
+      [
+        "new",
+        "T119"
+      ]
+    ]
+  },
+  {
+    "id": "T111",
+    "highest_by_collection": {
+      "train": {
+        "id": "pydicom__pydicom.7d361b3d.func_pm_remove_cond__xkr4prjf",
+        "weighted_jaccard": 0.0247
+      },
+      "old": {
+        "id": "T14",
+        "weighted_jaccard": 0.3974
+      },
+      "new": {
+        "id": "T117",
+        "weighted_jaccard": 0.4757
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T106"
+      ],
+      [
+        "new",
+        "T107"
+      ],
+      [
+        "new",
+        "T108"
+      ],
+      [
+        "new",
+        "T109"
+      ],
+      [
+        "new",
+        "T110"
+      ],
+      [
+        "new",
+        "T112"
+      ],
+      [
+        "new",
+        "T113"
+      ],
+      [
+        "new",
+        "T114"
+      ],
+      [
+        "new",
+        "T115"
+      ],
+      [
+        "new",
+        "T116"
+      ],
+      [
+        "new",
+        "T117"
+      ],
+      [
+        "new",
+        "T119"
+      ]
+    ]
+  },
+  {
+    "id": "T112",
+    "highest_by_collection": {
+      "train": {
+        "id": "django-money__django-money.835c1ab8.func_pm_remove_cond__18r2n6y7",
+        "weighted_jaccard": 0.0287
+      },
+      "old": {
+        "id": "T12",
+        "weighted_jaccard": 0.4106
+      },
+      "new": {
+        "id": "T114",
+        "weighted_jaccard": 0.5543
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T106"
+      ],
+      [
+        "new",
+        "T107"
+      ],
+      [
+        "new",
+        "T108"
+      ],
+      [
+        "new",
+        "T109"
+      ],
+      [
+        "new",
+        "T110"
+      ],
+      [
+        "new",
+        "T111"
+      ],
+      [
+        "new",
+        "T113"
+      ],
+      [
+        "new",
+        "T114"
+      ],
+      [
+        "new",
+        "T115"
+      ],
+      [
+        "new",
+        "T116"
+      ],
+      [
+        "new",
+        "T117"
+      ],
+      [
+        "new",
+        "T119"
+      ]
+    ]
+  },
+  {
+    "id": "T113",
+    "highest_by_collection": {
+      "train": {
+        "id": "python-jsonschema__jsonschema.93e0caa5.func_pm_ctrl_shuffle__tv11r45q",
+        "weighted_jaccard": 0.0342
+      },
+      "old": {
+        "id": "T75",
+        "weighted_jaccard": 0.2547
+      },
+      "new": {
+        "id": "T107",
+        "weighted_jaccard": 0.2827
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T106"
+      ],
+      [
+        "new",
+        "T107"
+      ],
+      [
+        "new",
+        "T108"
+      ],
+      [
+        "new",
+        "T109"
+      ],
+      [
+        "new",
+        "T110"
+      ],
+      [
+        "new",
+        "T111"
+      ],
+      [
+        "new",
+        "T112"
+      ],
+      [
+        "new",
+        "T114"
+      ],
+      [
+        "new",
+        "T115"
+      ],
+      [
+        "new",
+        "T116"
+      ],
+      [
+        "new",
+        "T117"
+      ],
+      [
+        "new",
+        "T119"
+      ]
+    ]
+  },
+  {
+    "id": "T114",
+    "highest_by_collection": {
+      "train": {
+        "id": "scanny__python-pptx.278b47b1.func_pm_ctrl_shuffle__8u5gz5v4",
+        "weighted_jaccard": 0.0324
+      },
+      "old": {
+        "id": "T51",
+        "weighted_jaccard": 0.4211
+      },
+      "new": {
+        "id": "T112",
+        "weighted_jaccard": 0.5543
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T106"
+      ],
+      [
+        "new",
+        "T107"
+      ],
+      [
+        "new",
+        "T108"
+      ],
+      [
+        "new",
+        "T109"
+      ],
+      [
+        "new",
+        "T110"
+      ],
+      [
+        "new",
+        "T111"
+      ],
+      [
+        "new",
+        "T112"
+      ],
+      [
+        "new",
+        "T113"
+      ],
+      [
+        "new",
+        "T115"
+      ],
+      [
+        "new",
+        "T116"
+      ],
+      [
+        "new",
+        "T117"
+      ],
+      [
+        "new",
+        "T119"
+      ]
+    ]
+  },
+  {
+    "id": "T115",
+    "highest_by_collection": {
+      "train": {
+        "id": "astropy_pytest-astropy-header_pr34",
+        "weighted_jaccard": 0.0257
+      },
+      "old": {
+        "id": "T11",
+        "weighted_jaccard": 0.3195
+      },
+      "new": {
+        "id": "T116",
+        "weighted_jaccard": 0.3564
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T106"
+      ],
+      [
+        "new",
+        "T107"
+      ],
+      [
+        "new",
+        "T108"
+      ],
+      [
+        "new",
+        "T109"
+      ],
+      [
+        "new",
+        "T110"
+      ],
+      [
+        "new",
+        "T111"
+      ],
+      [
+        "new",
+        "T112"
+      ],
+      [
+        "new",
+        "T113"
+      ],
+      [
+        "new",
+        "T114"
+      ],
+      [
+        "new",
+        "T116"
+      ],
+      [
+        "new",
+        "T117"
+      ],
+      [
+        "new",
+        "T119"
+      ]
+    ]
+  },
+  {
+    "id": "T116",
+    "highest_by_collection": {
+      "train": {
+        "id": "prettytable__prettytable.ca90b055.func_pm_remove_cond__zfsjpyzp",
+        "weighted_jaccard": 0.0275
+      },
+      "old": {
+        "id": "T11",
+        "weighted_jaccard": 0.4104
+      },
+      "new": {
+        "id": "T108",
+        "weighted_jaccard": 0.4806
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T106"
+      ],
+      [
+        "new",
+        "T107"
+      ],
+      [
+        "new",
+        "T108"
+      ],
+      [
+        "new",
+        "T109"
+      ],
+      [
+        "new",
+        "T110"
+      ],
+      [
+        "new",
+        "T111"
+      ],
+      [
+        "new",
+        "T112"
+      ],
+      [
+        "new",
+        "T113"
+      ],
+      [
+        "new",
+        "T114"
+      ],
+      [
+        "new",
+        "T115"
+      ],
+      [
+        "new",
+        "T117"
+      ],
+      [
+        "new",
+        "T119"
+      ]
+    ]
+  },
+  {
+    "id": "T117",
+    "highest_by_collection": {
+      "train": {
+        "id": "prettytable__prettytable.ca90b055.func_pm_remove_cond__zfsjpyzp",
+        "weighted_jaccard": 0.0299
+      },
+      "old": {
+        "id": "T14",
+        "weighted_jaccard": 0.4587
+      },
+      "new": {
+        "id": "T111",
+        "weighted_jaccard": 0.4757
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T106"
+      ],
+      [
+        "new",
+        "T107"
+      ],
+      [
+        "new",
+        "T108"
+      ],
+      [
+        "new",
+        "T109"
+      ],
+      [
+        "new",
+        "T110"
+      ],
+      [
+        "new",
+        "T111"
+      ],
+      [
+        "new",
+        "T112"
+      ],
+      [
+        "new",
+        "T113"
+      ],
+      [
+        "new",
+        "T114"
+      ],
+      [
+        "new",
+        "T115"
+      ],
+      [
+        "new",
+        "T116"
+      ],
+      [
+        "new",
+        "T119"
+      ]
+    ]
+  },
+  {
+    "id": "T118",
+    "highest_by_collection": {
+      "train": {
+        "id": "python-trio__trio.cfbbe2c1.func_pm_remove_assign__fy86ex9q",
+        "weighted_jaccard": 0.0148
+      },
+      "old": {
+        "id": "T36",
+        "weighted_jaccard": 0.0835
+      },
+      "new": {
+        "id": "T129",
+        "weighted_jaccard": 0.2908
+      }
+    },
+    "same_repository_leaf": []
+  },
+  {
+    "id": "T119",
+    "highest_by_collection": {
+      "train": {
+        "id": "kayak__pypika.1c9646f0.func_pm_ctrl_shuffle__vumemcns",
+        "weighted_jaccard": 0.0259
+      },
+      "old": {
+        "id": "T51",
+        "weighted_jaccard": 0.4261
+      },
+      "new": {
+        "id": "T114",
+        "weighted_jaccard": 0.4852
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T106"
+      ],
+      [
+        "new",
+        "T107"
+      ],
+      [
+        "new",
+        "T108"
+      ],
+      [
+        "new",
+        "T109"
+      ],
+      [
+        "new",
+        "T110"
+      ],
+      [
+        "new",
+        "T111"
+      ],
+      [
+        "new",
+        "T112"
+      ],
+      [
+        "new",
+        "T113"
+      ],
+      [
+        "new",
+        "T114"
+      ],
+      [
+        "new",
+        "T115"
+      ],
+      [
+        "new",
+        "T116"
+      ],
+      [
+        "new",
+        "T117"
+      ]
+    ]
+  },
+  {
+    "id": "T120",
+    "highest_by_collection": {
+      "train": {
+        "id": "prettytable__prettytable.ca90b055.func_pm_remove_cond__zfsjpyzp",
+        "weighted_jaccard": 0.0204
+      },
+      "old": {
+        "id": "T75",
+        "weighted_jaccard": 0.4011
+      },
+      "new": {
+        "id": "T130",
+        "weighted_jaccard": 0.4526
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T121"
+      ],
+      [
+        "new",
+        "T122"
+      ],
+      [
+        "new",
+        "T123"
+      ],
+      [
+        "new",
+        "T127"
+      ],
+      [
+        "new",
+        "T128"
+      ],
+      [
+        "new",
+        "T130"
+      ],
+      [
+        "new",
+        "T131"
+      ],
+      [
+        "new",
+        "T132"
+      ],
+      [
+        "new",
+        "T134"
+      ],
+      [
+        "new",
+        "T135"
+      ],
+      [
+        "new",
+        "T136"
+      ],
+      [
+        "new",
+        "T137"
+      ],
+      [
+        "new",
+        "T138"
+      ],
+      [
+        "new",
+        "T140"
+      ],
+      [
+        "new",
+        "T141"
+      ],
+      [
+        "new",
+        "T142"
+      ]
+    ]
+  },
+  {
+    "id": "T121",
+    "highest_by_collection": {
+      "train": {
+        "id": "keleshev__schema.24a30457.func_pm_ctrl_shuffle__t2num235",
+        "weighted_jaccard": 0.0377
+      },
+      "old": {
+        "id": "T75",
+        "weighted_jaccard": 0.397
+      },
+      "new": {
+        "id": "T130",
+        "weighted_jaccard": 0.41
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T120"
+      ],
+      [
+        "new",
+        "T122"
+      ],
+      [
+        "new",
+        "T123"
+      ],
+      [
+        "new",
+        "T127"
+      ],
+      [
+        "new",
+        "T128"
+      ],
+      [
+        "new",
+        "T130"
+      ],
+      [
+        "new",
+        "T131"
+      ],
+      [
+        "new",
+        "T132"
+      ],
+      [
+        "new",
+        "T134"
+      ],
+      [
+        "new",
+        "T135"
+      ],
+      [
+        "new",
+        "T136"
+      ],
+      [
+        "new",
+        "T137"
+      ],
+      [
+        "new",
+        "T138"
+      ],
+      [
+        "new",
+        "T140"
+      ],
+      [
+        "new",
+        "T141"
+      ],
+      [
+        "new",
+        "T142"
+      ]
+    ]
+  },
+  {
+    "id": "T122",
+    "highest_by_collection": {
+      "train": {
+        "id": "prettytable__prettytable.ca90b055.func_pm_remove_cond__zfsjpyzp",
+        "weighted_jaccard": 0.021
+      },
+      "old": {
+        "id": "T51",
+        "weighted_jaccard": 0.3926
+      },
+      "new": {
+        "id": "T130",
+        "weighted_jaccard": 0.5182
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T120"
+      ],
+      [
+        "new",
+        "T121"
+      ],
+      [
+        "new",
+        "T123"
+      ],
+      [
+        "new",
+        "T127"
+      ],
+      [
+        "new",
+        "T128"
+      ],
+      [
+        "new",
+        "T130"
+      ],
+      [
+        "new",
+        "T131"
+      ],
+      [
+        "new",
+        "T132"
+      ],
+      [
+        "new",
+        "T134"
+      ],
+      [
+        "new",
+        "T135"
+      ],
+      [
+        "new",
+        "T136"
+      ],
+      [
+        "new",
+        "T137"
+      ],
+      [
+        "new",
+        "T138"
+      ],
+      [
+        "new",
+        "T140"
+      ],
+      [
+        "new",
+        "T141"
+      ],
+      [
+        "new",
+        "T142"
+      ]
+    ]
+  },
+  {
+    "id": "T123",
+    "highest_by_collection": {
+      "train": {
+        "id": "marshmallow-code__apispec.8b421526.func_pm_remove_cond__9anrixde",
+        "weighted_jaccard": 0.0213
+      },
+      "old": {
+        "id": "T11",
+        "weighted_jaccard": 0.4022
+      },
+      "new": {
+        "id": "T134",
+        "weighted_jaccard": 0.4766
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T120"
+      ],
+      [
+        "new",
+        "T121"
+      ],
+      [
+        "new",
+        "T122"
+      ],
+      [
+        "new",
+        "T127"
+      ],
+      [
+        "new",
+        "T128"
+      ],
+      [
+        "new",
+        "T130"
+      ],
+      [
+        "new",
+        "T131"
+      ],
+      [
+        "new",
+        "T132"
+      ],
+      [
+        "new",
+        "T134"
+      ],
+      [
+        "new",
+        "T135"
+      ],
+      [
+        "new",
+        "T136"
+      ],
+      [
+        "new",
+        "T137"
+      ],
+      [
+        "new",
+        "T138"
+      ],
+      [
+        "new",
+        "T140"
+      ],
+      [
+        "new",
+        "T141"
+      ],
+      [
+        "new",
+        "T142"
+      ]
+    ]
+  },
+  {
+    "id": "T124",
+    "highest_by_collection": {
+      "train": {
+        "id": "mido__mido.a0158ff9.func_pm_ctrl_shuffle__cyg5oo56",
+        "weighted_jaccard": 0.0187
+      },
+      "old": {
+        "id": "T18",
+        "weighted_jaccard": 0.0694
+      },
+      "new": {
+        "id": "T118",
+        "weighted_jaccard": 0.2386
+      }
+    },
+    "same_repository_leaf": []
+  },
+  {
+    "id": "T125",
+    "highest_by_collection": {
+      "train": {
+        "id": "chardet__chardet.9630f238.func_pm_op_change__0yhdolul",
+        "weighted_jaccard": 0.0194
+      },
+      "old": {
+        "id": "T79",
+        "weighted_jaccard": 0.0649
+      },
+      "new": {
+        "id": "T133",
+        "weighted_jaccard": 0.2296
+      }
+    },
+    "same_repository_leaf": []
+  },
+  {
+    "id": "T126",
+    "highest_by_collection": {
+      "train": {
+        "id": "tox-dev__pipdeptree.c31b6418.func_pm_ctrl_invert_if__0qedlj6j",
+        "weighted_jaccard": 0.0289
+      },
+      "old": {
+        "id": "T37",
+        "weighted_jaccard": 0.0805
+      },
+      "new": {
+        "id": "T171",
+        "weighted_jaccard": 0.2017
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T171"
+      ]
+    ]
+  },
+  {
+    "id": "T127",
+    "highest_by_collection": {
+      "train": {
+        "id": "prettytable__prettytable.ca90b055.func_pm_remove_cond__zfsjpyzp",
+        "weighted_jaccard": 0.0224
+      },
+      "old": {
+        "id": "T11",
+        "weighted_jaccard": 0.4297
+      },
+      "new": {
+        "id": "T134",
+        "weighted_jaccard": 0.6747
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T120"
+      ],
+      [
+        "new",
+        "T121"
+      ],
+      [
+        "new",
+        "T122"
+      ],
+      [
+        "new",
+        "T123"
+      ],
+      [
+        "new",
+        "T128"
+      ],
+      [
+        "new",
+        "T130"
+      ],
+      [
+        "new",
+        "T131"
+      ],
+      [
+        "new",
+        "T132"
+      ],
+      [
+        "new",
+        "T134"
+      ],
+      [
+        "new",
+        "T135"
+      ],
+      [
+        "new",
+        "T136"
+      ],
+      [
+        "new",
+        "T137"
+      ],
+      [
+        "new",
+        "T138"
+      ],
+      [
+        "new",
+        "T140"
+      ],
+      [
+        "new",
+        "T141"
+      ],
+      [
+        "new",
+        "T142"
+      ]
+    ]
+  },
+  {
+    "id": "T128",
+    "highest_by_collection": {
+      "train": {
+        "id": "prettytable__prettytable.ca90b055.func_pm_remove_cond__zfsjpyzp",
+        "weighted_jaccard": 0.0214
+      },
+      "old": {
+        "id": "T14",
+        "weighted_jaccard": 0.4083
+      },
+      "new": {
+        "id": "T130",
+        "weighted_jaccard": 0.4791
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T120"
+      ],
+      [
+        "new",
+        "T121"
+      ],
+      [
+        "new",
+        "T122"
+      ],
+      [
+        "new",
+        "T123"
+      ],
+      [
+        "new",
+        "T127"
+      ],
+      [
+        "new",
+        "T130"
+      ],
+      [
+        "new",
+        "T131"
+      ],
+      [
+        "new",
+        "T132"
+      ],
+      [
+        "new",
+        "T134"
+      ],
+      [
+        "new",
+        "T135"
+      ],
+      [
+        "new",
+        "T136"
+      ],
+      [
+        "new",
+        "T137"
+      ],
+      [
+        "new",
+        "T138"
+      ],
+      [
+        "new",
+        "T140"
+      ],
+      [
+        "new",
+        "T141"
+      ],
+      [
+        "new",
+        "T142"
+      ]
+    ]
+  },
+  {
+    "id": "T129",
+    "highest_by_collection": {
+      "train": {
+        "id": "encode__starlette.db5063c2.func_pm_ctrl_shuffle__ie8l55b1",
+        "weighted_jaccard": 0.0197
+      },
+      "old": {
+        "id": "T18",
+        "weighted_jaccard": 0.1149
+      },
+      "new": {
+        "id": "T118",
+        "weighted_jaccard": 0.2908
+      }
+    },
+    "same_repository_leaf": []
+  },
+  {
+    "id": "T130",
+    "highest_by_collection": {
+      "train": {
+        "id": "sqlfluff__sqlfluff.50a1c4b6.func_pm_op_break_chains__nvxiwtk6",
+        "weighted_jaccard": 0.0245
+      },
+      "old": {
+        "id": "T14",
+        "weighted_jaccard": 0.4548
+      },
+      "new": {
+        "id": "T134",
+        "weighted_jaccard": 0.5461
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T120"
+      ],
+      [
+        "new",
+        "T121"
+      ],
+      [
+        "new",
+        "T122"
+      ],
+      [
+        "new",
+        "T123"
+      ],
+      [
+        "new",
+        "T127"
+      ],
+      [
+        "new",
+        "T128"
+      ],
+      [
+        "new",
+        "T131"
+      ],
+      [
+        "new",
+        "T132"
+      ],
+      [
+        "new",
+        "T134"
+      ],
+      [
+        "new",
+        "T135"
+      ],
+      [
+        "new",
+        "T136"
+      ],
+      [
+        "new",
+        "T137"
+      ],
+      [
+        "new",
+        "T138"
+      ],
+      [
+        "new",
+        "T140"
+      ],
+      [
+        "new",
+        "T141"
+      ],
+      [
+        "new",
+        "T142"
+      ]
+    ]
+  },
+  {
+    "id": "T131",
+    "highest_by_collection": {
+      "train": {
+        "id": "madzak__python-json-logger.5f85723f.func_pm_ctrl_shuffle__4yuom8ha",
+        "weighted_jaccard": 0.0256
+      },
+      "old": {
+        "id": "T75",
+        "weighted_jaccard": 0.3152
+      },
+      "new": {
+        "id": "T122",
+        "weighted_jaccard": 0.3269
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T120"
+      ],
+      [
+        "new",
+        "T121"
+      ],
+      [
+        "new",
+        "T122"
+      ],
+      [
+        "new",
+        "T123"
+      ],
+      [
+        "new",
+        "T127"
+      ],
+      [
+        "new",
+        "T128"
+      ],
+      [
+        "new",
+        "T130"
+      ],
+      [
+        "new",
+        "T132"
+      ],
+      [
+        "new",
+        "T134"
+      ],
+      [
+        "new",
+        "T135"
+      ],
+      [
+        "new",
+        "T136"
+      ],
+      [
+        "new",
+        "T137"
+      ],
+      [
+        "new",
+        "T138"
+      ],
+      [
+        "new",
+        "T140"
+      ],
+      [
+        "new",
+        "T141"
+      ],
+      [
+        "new",
+        "T142"
+      ]
+    ]
+  },
+  {
+    "id": "T132",
+    "highest_by_collection": {
+      "train": {
+        "id": "prettytable__prettytable.ca90b055.func_pm_remove_cond__zfsjpyzp",
+        "weighted_jaccard": 0.0213
+      },
+      "old": {
+        "id": "T11",
+        "weighted_jaccard": 0.4076
+      },
+      "new": {
+        "id": "T134",
+        "weighted_jaccard": 0.5211
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T120"
+      ],
+      [
+        "new",
+        "T121"
+      ],
+      [
+        "new",
+        "T122"
+      ],
+      [
+        "new",
+        "T123"
+      ],
+      [
+        "new",
+        "T127"
+      ],
+      [
+        "new",
+        "T128"
+      ],
+      [
+        "new",
+        "T130"
+      ],
+      [
+        "new",
+        "T131"
+      ],
+      [
+        "new",
+        "T134"
+      ],
+      [
+        "new",
+        "T135"
+      ],
+      [
+        "new",
+        "T136"
+      ],
+      [
+        "new",
+        "T137"
+      ],
+      [
+        "new",
+        "T138"
+      ],
+      [
+        "new",
+        "T140"
+      ],
+      [
+        "new",
+        "T141"
+      ],
+      [
+        "new",
+        "T142"
+      ]
+    ]
+  },
+  {
+    "id": "T133",
+    "highest_by_collection": {
+      "train": {
+        "id": "modin-project__modin.8c7799fd.func_pm_remove_assign__eierb5tm",
+        "weighted_jaccard": 0.0187
+      },
+      "old": {
+        "id": "T79",
+        "weighted_jaccard": 0.0952
+      },
+      "new": {
+        "id": "T286",
+        "weighted_jaccard": 0.2859
+      }
+    },
+    "same_repository_leaf": []
+  },
+  {
+    "id": "T134",
+    "highest_by_collection": {
+      "train": {
+        "id": "prettytable__prettytable.ca90b055.func_pm_remove_cond__zfsjpyzp",
+        "weighted_jaccard": 0.025
+      },
+      "old": {
+        "id": "T14",
+        "weighted_jaccard": 0.4368
+      },
+      "new": {
+        "id": "T127",
+        "weighted_jaccard": 0.6747
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T120"
+      ],
+      [
+        "new",
+        "T121"
+      ],
+      [
+        "new",
+        "T122"
+      ],
+      [
+        "new",
+        "T123"
+      ],
+      [
+        "new",
+        "T127"
+      ],
+      [
+        "new",
+        "T128"
+      ],
+      [
+        "new",
+        "T130"
+      ],
+      [
+        "new",
+        "T131"
+      ],
+      [
+        "new",
+        "T132"
+      ],
+      [
+        "new",
+        "T135"
+      ],
+      [
+        "new",
+        "T136"
+      ],
+      [
+        "new",
+        "T137"
+      ],
+      [
+        "new",
+        "T138"
+      ],
+      [
+        "new",
+        "T140"
+      ],
+      [
+        "new",
+        "T141"
+      ],
+      [
+        "new",
+        "T142"
+      ]
+    ]
+  },
+  {
+    "id": "T135",
+    "highest_by_collection": {
+      "train": {
+        "id": "dask__dask.5f61e423.func_pm_ctrl_invert_if__syqymm6m",
+        "weighted_jaccard": 0.0188
+      },
+      "old": {
+        "id": "T57",
+        "weighted_jaccard": 0.3298
+      },
+      "new": {
+        "id": "T136",
+        "weighted_jaccard": 0.4803
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T120"
+      ],
+      [
+        "new",
+        "T121"
+      ],
+      [
+        "new",
+        "T122"
+      ],
+      [
+        "new",
+        "T123"
+      ],
+      [
+        "new",
+        "T127"
+      ],
+      [
+        "new",
+        "T128"
+      ],
+      [
+        "new",
+        "T130"
+      ],
+      [
+        "new",
+        "T131"
+      ],
+      [
+        "new",
+        "T132"
+      ],
+      [
+        "new",
+        "T134"
+      ],
+      [
+        "new",
+        "T136"
+      ],
+      [
+        "new",
+        "T137"
+      ],
+      [
+        "new",
+        "T138"
+      ],
+      [
+        "new",
+        "T140"
+      ],
+      [
+        "new",
+        "T141"
+      ],
+      [
+        "new",
+        "T142"
+      ]
+    ]
+  },
+  {
+    "id": "T136",
+    "highest_by_collection": {
+      "train": {
+        "id": "django-money__django-money.835c1ab8.func_pm_remove_cond__18r2n6y7",
+        "weighted_jaccard": 0.0196
+      },
+      "old": {
+        "id": "T51",
+        "weighted_jaccard": 0.3251
+      },
+      "new": {
+        "id": "T135",
+        "weighted_jaccard": 0.4803
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T120"
+      ],
+      [
+        "new",
+        "T121"
+      ],
+      [
+        "new",
+        "T122"
+      ],
+      [
+        "new",
+        "T123"
+      ],
+      [
+        "new",
+        "T127"
+      ],
+      [
+        "new",
+        "T128"
+      ],
+      [
+        "new",
+        "T130"
+      ],
+      [
+        "new",
+        "T131"
+      ],
+      [
+        "new",
+        "T132"
+      ],
+      [
+        "new",
+        "T134"
+      ],
+      [
+        "new",
+        "T135"
+      ],
+      [
+        "new",
+        "T137"
+      ],
+      [
+        "new",
+        "T138"
+      ],
+      [
+        "new",
+        "T140"
+      ],
+      [
+        "new",
+        "T141"
+      ],
+      [
+        "new",
+        "T142"
+      ]
+    ]
+  },
+  {
+    "id": "T137",
+    "highest_by_collection": {
+      "train": {
+        "id": "tox-dev__pipdeptree.c31b6418.func_pm_op_swap__658r9qmj",
+        "weighted_jaccard": 0.0352
+      },
+      "old": {
+        "id": "T14",
+        "weighted_jaccard": 0.3864
+      },
+      "new": {
+        "id": "T134",
+        "weighted_jaccard": 0.4493
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T120"
+      ],
+      [
+        "new",
+        "T121"
+      ],
+      [
+        "new",
+        "T122"
+      ],
+      [
+        "new",
+        "T123"
+      ],
+      [
+        "new",
+        "T127"
+      ],
+      [
+        "new",
+        "T128"
+      ],
+      [
+        "new",
+        "T130"
+      ],
+      [
+        "new",
+        "T131"
+      ],
+      [
+        "new",
+        "T132"
+      ],
+      [
+        "new",
+        "T134"
+      ],
+      [
+        "new",
+        "T135"
+      ],
+      [
+        "new",
+        "T136"
+      ],
+      [
+        "new",
+        "T138"
+      ],
+      [
+        "new",
+        "T140"
+      ],
+      [
+        "new",
+        "T141"
+      ],
+      [
+        "new",
+        "T142"
+      ]
+    ]
+  },
+  {
+    "id": "T138",
+    "highest_by_collection": {
+      "train": {
+        "id": "prettytable__prettytable.ca90b055.func_pm_remove_cond__zfsjpyzp",
+        "weighted_jaccard": 0.02
+      },
+      "old": {
+        "id": "T79",
+        "weighted_jaccard": 0.237
+      },
+      "new": {
+        "id": "T143",
+        "weighted_jaccard": 0.2747
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T120"
+      ],
+      [
+        "new",
+        "T121"
+      ],
+      [
+        "new",
+        "T122"
+      ],
+      [
+        "new",
+        "T123"
+      ],
+      [
+        "new",
+        "T127"
+      ],
+      [
+        "new",
+        "T128"
+      ],
+      [
+        "new",
+        "T130"
+      ],
+      [
+        "new",
+        "T131"
+      ],
+      [
+        "new",
+        "T132"
+      ],
+      [
+        "new",
+        "T134"
+      ],
+      [
+        "new",
+        "T135"
+      ],
+      [
+        "new",
+        "T136"
+      ],
+      [
+        "new",
+        "T137"
+      ],
+      [
+        "new",
+        "T140"
+      ],
+      [
+        "new",
+        "T141"
+      ],
+      [
+        "new",
+        "T142"
+      ]
+    ]
+  },
+  {
+    "id": "T139",
+    "highest_by_collection": {
+      "train": {
+        "id": "agronholm__typeguard.b6a7e438.func_pm_remove_wrapper__q7zhg0en",
+        "weighted_jaccard": 0.0243
+      },
+      "old": {
+        "id": "T34",
+        "weighted_jaccard": 0.0607
+      },
+      "new": {
+        "id": "T180",
+        "weighted_jaccard": 0.1165
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T194"
+      ]
+    ]
+  },
+  {
+    "id": "T140",
+    "highest_by_collection": {
+      "train": {
+        "id": "Knio__dominate.9082227e.func_pm_remove_cond__inf10y4j",
+        "weighted_jaccard": 0.0196
+      },
+      "old": {
+        "id": "T81",
+        "weighted_jaccard": 0.1808
+      },
+      "new": {
+        "id": "T153",
+        "weighted_jaccard": 0.1685
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T120"
+      ],
+      [
+        "new",
+        "T121"
+      ],
+      [
+        "new",
+        "T122"
+      ],
+      [
+        "new",
+        "T123"
+      ],
+      [
+        "new",
+        "T127"
+      ],
+      [
+        "new",
+        "T128"
+      ],
+      [
+        "new",
+        "T130"
+      ],
+      [
+        "new",
+        "T131"
+      ],
+      [
+        "new",
+        "T132"
+      ],
+      [
+        "new",
+        "T134"
+      ],
+      [
+        "new",
+        "T135"
+      ],
+      [
+        "new",
+        "T136"
+      ],
+      [
+        "new",
+        "T137"
+      ],
+      [
+        "new",
+        "T138"
+      ],
+      [
+        "new",
+        "T141"
+      ],
+      [
+        "new",
+        "T142"
+      ]
+    ]
+  },
+  {
+    "id": "T141",
+    "highest_by_collection": {
+      "train": {
+        "id": "prettytable__prettytable.ca90b055.func_pm_remove_cond__zfsjpyzp",
+        "weighted_jaccard": 0.029
+      },
+      "old": {
+        "id": "T51",
+        "weighted_jaccard": 0.4204
+      },
+      "new": {
+        "id": "T134",
+        "weighted_jaccard": 0.4799
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T120"
+      ],
+      [
+        "new",
+        "T121"
+      ],
+      [
+        "new",
+        "T122"
+      ],
+      [
+        "new",
+        "T123"
+      ],
+      [
+        "new",
+        "T127"
+      ],
+      [
+        "new",
+        "T128"
+      ],
+      [
+        "new",
+        "T130"
+      ],
+      [
+        "new",
+        "T131"
+      ],
+      [
+        "new",
+        "T132"
+      ],
+      [
+        "new",
+        "T134"
+      ],
+      [
+        "new",
+        "T135"
+      ],
+      [
+        "new",
+        "T136"
+      ],
+      [
+        "new",
+        "T137"
+      ],
+      [
+        "new",
+        "T138"
+      ],
+      [
+        "new",
+        "T140"
+      ],
+      [
+        "new",
+        "T142"
+      ]
+    ]
+  },
+  {
+    "id": "T142",
+    "highest_by_collection": {
+      "train": {
+        "id": "prettytable__prettytable.ca90b055.func_pm_remove_cond__zfsjpyzp",
+        "weighted_jaccard": 0.0254
+      },
+      "old": {
+        "id": "T14",
+        "weighted_jaccard": 0.3874
+      },
+      "new": {
+        "id": "T130",
+        "weighted_jaccard": 0.4173
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T120"
+      ],
+      [
+        "new",
+        "T121"
+      ],
+      [
+        "new",
+        "T122"
+      ],
+      [
+        "new",
+        "T123"
+      ],
+      [
+        "new",
+        "T127"
+      ],
+      [
+        "new",
+        "T128"
+      ],
+      [
+        "new",
+        "T130"
+      ],
+      [
+        "new",
+        "T131"
+      ],
+      [
+        "new",
+        "T132"
+      ],
+      [
+        "new",
+        "T134"
+      ],
+      [
+        "new",
+        "T135"
+      ],
+      [
+        "new",
+        "T136"
+      ],
+      [
+        "new",
+        "T137"
+      ],
+      [
+        "new",
+        "T138"
+      ],
+      [
+        "new",
+        "T140"
+      ],
+      [
+        "new",
+        "T141"
+      ]
+    ]
+  },
+  {
+    "id": "T143",
+    "highest_by_collection": {
+      "train": {
+        "id": "prettytable__prettytable.ca90b055.func_pm_remove_cond__zfsjpyzp",
+        "weighted_jaccard": 0.0183
+      },
+      "old": {
+        "id": "T79",
+        "weighted_jaccard": 0.2727
+      },
+      "new": {
+        "id": "T138",
+        "weighted_jaccard": 0.2747
+      }
+    },
+    "same_repository_leaf": []
+  },
+  {
+    "id": "T144",
+    "highest_by_collection": {
+      "train": {
+        "id": "PyCQA__flake8.cf1542ce.func_pm_ctrl_invert_if__zlbk1yct",
+        "weighted_jaccard": 0.0212
+      },
+      "old": {
+        "id": "T60",
+        "weighted_jaccard": 0.3912
+      },
+      "new": {
+        "id": "T147",
+        "weighted_jaccard": 0.409
+      }
+    },
+    "same_repository_leaf": []
+  },
+  {
+    "id": "T145",
+    "highest_by_collection": {
+      "train": {
+        "id": "cookiecutter__cookiecutter.b4451231.pr_1981",
+        "weighted_jaccard": 0.0279
+      },
+      "old": {
+        "id": "T79",
+        "weighted_jaccard": 0.3345
+      },
+      "new": {
+        "id": "T153",
+        "weighted_jaccard": 0.2744
+      }
+    },
+    "same_repository_leaf": []
+  },
+  {
+    "id": "T146",
+    "highest_by_collection": {
+      "train": {
+        "id": "kayak__pypika.1c9646f0.func_pm_ctrl_shuffle__vumemcns",
+        "weighted_jaccard": 0.0224
+      },
+      "old": {
+        "id": "T75",
+        "weighted_jaccard": 0.2884
+      },
+      "new": {
+        "id": "T153",
+        "weighted_jaccard": 0.3253
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T147"
+      ],
+      [
+        "new",
+        "T148"
+      ],
+      [
+        "new",
+        "T149"
+      ]
+    ]
+  },
+  {
+    "id": "T147",
+    "highest_by_collection": {
+      "train": {
+        "id": "prettytable__prettytable.ca90b055.func_pm_remove_cond__zfsjpyzp",
+        "weighted_jaccard": 0.0237
+      },
+      "old": {
+        "id": "T16",
+        "weighted_jaccard": 0.4384
+      },
+      "new": {
+        "id": "T134",
+        "weighted_jaccard": 0.4777
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T146"
+      ],
+      [
+        "new",
+        "T148"
+      ],
+      [
+        "new",
+        "T149"
+      ]
+    ]
+  },
+  {
+    "id": "T148",
+    "highest_by_collection": {
+      "train": {
+        "id": "dask__dask.5f61e423.func_pm_remove_assign__u7218v2c",
+        "weighted_jaccard": 0.0359
+      },
+      "old": {
+        "id": "T79",
+        "weighted_jaccard": 0.1866
+      },
+      "new": {
+        "id": "T146",
+        "weighted_jaccard": 0.2014
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T146"
+      ],
+      [
+        "new",
+        "T147"
+      ],
+      [
+        "new",
+        "T149"
+      ]
+    ]
+  },
+  {
+    "id": "T149",
+    "highest_by_collection": {
+      "train": {
+        "id": "tox-dev__pipdeptree.c31b6418.func_pm_ctrl_invert_if__0qedlj6j",
+        "weighted_jaccard": 0.0216
+      },
+      "old": {
+        "id": "T51",
+        "weighted_jaccard": 0.3967
+      },
+      "new": {
+        "id": "T147",
+        "weighted_jaccard": 0.4402
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T146"
+      ],
+      [
+        "new",
+        "T147"
+      ],
+      [
+        "new",
+        "T148"
+      ]
+    ]
+  },
+  {
+    "id": "T150",
+    "highest_by_collection": {
+      "train": {
+        "id": "pypa_pyproject-hooks_pr-1",
+        "weighted_jaccard": 0.024
+      },
+      "old": {
+        "id": "T11",
+        "weighted_jaccard": 0.4458
+      },
+      "new": {
+        "id": "T147",
+        "weighted_jaccard": 0.4616
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T152"
+      ]
+    ]
+  },
+  {
+    "id": "T151",
+    "highest_by_collection": {
+      "train": {
+        "id": "marshmallow-code__apispec.8b421526.func_pm_remove_cond__9anrixde",
+        "weighted_jaccard": 0.0312
+      },
+      "old": {
+        "id": "T07",
+        "weighted_jaccard": 0.0782
+      },
+      "new": {
+        "id": "T180",
+        "weighted_jaccard": 0.1587
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T180"
+      ]
+    ]
+  },
+  {
+    "id": "T152",
+    "highest_by_collection": {
+      "train": {
+        "id": "prettytable__prettytable.ca90b055.func_pm_remove_cond__zfsjpyzp",
+        "weighted_jaccard": 0.0221
+      },
+      "old": {
+        "id": "T11",
+        "weighted_jaccard": 0.4137
+      },
+      "new": {
+        "id": "T134",
+        "weighted_jaccard": 0.4708
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T150"
+      ]
+    ]
+  },
+  {
+    "id": "T153",
+    "highest_by_collection": {
+      "train": {
+        "id": "pypa_pyproject-hooks_pr-1",
+        "weighted_jaccard": 0.0226
+      },
+      "old": {
+        "id": "T75",
+        "weighted_jaccard": 0.3517
+      },
+      "new": {
+        "id": "T152",
+        "weighted_jaccard": 0.3735
+      }
+    },
+    "same_repository_leaf": []
+  },
+  {
+    "id": "T154",
+    "highest_by_collection": {
+      "train": {
+        "id": "prettytable__prettytable.ca90b055.func_pm_remove_cond__zfsjpyzp",
+        "weighted_jaccard": 0.0268
+      },
+      "old": {
+        "id": "T11",
+        "weighted_jaccard": 0.414
+      },
+      "new": {
+        "id": "T134",
+        "weighted_jaccard": 0.4248
+      }
+    },
+    "same_repository_leaf": []
+  },
+  {
+    "id": "T155",
+    "highest_by_collection": {
+      "train": {
+        "id": "gawel__pyquery.811cd048.func_pm_remove_loop__73lvqqkh",
+        "weighted_jaccard": 0.0159
+      },
+      "old": {
+        "id": "T79",
+        "weighted_jaccard": 0.0664
+      },
+      "new": {
+        "id": "T133",
+        "weighted_jaccard": 0.2271
+      }
+    },
+    "same_repository_leaf": []
+  },
+  {
+    "id": "T156",
+    "highest_by_collection": {
+      "train": {
+        "id": "madzak__python-json-logger.5f85723f.func_pm_class_rm_base__57l62wq9",
+        "weighted_jaccard": 0.0435
+      },
+      "old": {
+        "id": "T07",
+        "weighted_jaccard": 0.0479
+      },
+      "new": {
+        "id": "T287",
+        "weighted_jaccard": 0.1759
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T193"
+      ]
+    ]
+  },
+  {
+    "id": "T157",
+    "highest_by_collection": {
+      "train": {
+        "id": "prettytable__prettytable.ca90b055.func_pm_remove_cond__zfsjpyzp",
+        "weighted_jaccard": 0.02
+      },
+      "old": {
+        "id": "T14",
+        "weighted_jaccard": 0.4019
+      },
+      "new": {
+        "id": "T109",
+        "weighted_jaccard": 0.415
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T158"
+      ],
+      [
+        "new",
+        "T159"
+      ],
+      [
+        "new",
+        "T217"
+      ],
+      [
+        "new",
+        "T218"
+      ]
+    ]
+  },
+  {
+    "id": "T158",
+    "highest_by_collection": {
+      "train": {
+        "id": "cphyc_matplotlib-label-lines_pr153",
+        "weighted_jaccard": 0.0204
+      },
+      "old": {
+        "id": "T14",
+        "weighted_jaccard": 0.3378
+      },
+      "new": {
+        "id": "T134",
+        "weighted_jaccard": 0.3475
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T157"
+      ],
+      [
+        "new",
+        "T159"
+      ],
+      [
+        "new",
+        "T217"
+      ],
+      [
+        "new",
+        "T218"
+      ]
+    ]
+  },
+  {
+    "id": "T159",
+    "highest_by_collection": {
+      "train": {
+        "id": "luozhouyang__python-string-similarity.115acaac.func_pm_remove_cond__gch4emzr",
+        "weighted_jaccard": 0.0212
+      },
+      "old": {
+        "id": "T11",
+        "weighted_jaccard": 0.3824
+      },
+      "new": {
+        "id": "T130",
+        "weighted_jaccard": 0.4128
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T157"
+      ],
+      [
+        "new",
+        "T158"
+      ],
+      [
+        "new",
+        "T217"
+      ],
+      [
+        "new",
+        "T218"
+      ]
+    ]
+  },
+  {
+    "id": "T160",
+    "highest_by_collection": {
+      "train": {
+        "id": "prettytable__prettytable.ca90b055.func_pm_remove_cond__zfsjpyzp",
+        "weighted_jaccard": 0.0149
+      },
+      "old": {
+        "id": "T20",
+        "weighted_jaccard": 0.1088
+      },
+      "new": {
+        "id": "T161",
+        "weighted_jaccard": 0.0761
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T161"
+      ],
+      [
+        "new",
+        "T163"
+      ],
+      [
+        "new",
+        "T165"
+      ]
+    ]
+  },
+  {
+    "id": "T161",
+    "highest_by_collection": {
+      "train": {
+        "id": "django__daphne.32ac73e1.func_pm_ctrl_shuffle__suj4gnfr",
+        "weighted_jaccard": 0.02
+      },
+      "old": {
+        "id": "T42",
+        "weighted_jaccard": 0.0988
+      },
+      "new": {
+        "id": "T160",
+        "weighted_jaccard": 0.0761
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T160"
+      ],
+      [
+        "new",
+        "T163"
+      ],
+      [
+        "new",
+        "T165"
+      ]
+    ]
+  },
+  {
+    "id": "T162",
+    "highest_by_collection": {
+      "train": {
+        "id": "prettytable__prettytable.ca90b055.func_pm_remove_cond__zfsjpyzp",
+        "weighted_jaccard": 0.0186
+      },
+      "old": {
+        "id": "T13",
+        "weighted_jaccard": 0.0665
+      },
+      "new": {
+        "id": "T267",
+        "weighted_jaccard": 0.2275
+      }
+    },
+    "same_repository_leaf": []
+  },
+  {
+    "id": "T163",
+    "highest_by_collection": {
+      "train": {
+        "id": "kayak__pypika.1c9646f0.func_pm_ctrl_shuffle__vumemcns",
+        "weighted_jaccard": 0.0232
+      },
+      "old": {
+        "id": "T42",
+        "weighted_jaccard": 0.1072
+      },
+      "new": {
+        "id": "T161",
+        "weighted_jaccard": 0.0674
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T160"
+      ],
+      [
+        "new",
+        "T161"
+      ],
+      [
+        "new",
+        "T165"
+      ]
+    ]
+  },
+  {
+    "id": "T164",
+    "highest_by_collection": {
+      "train": {
+        "id": "python-trio__trio.cfbbe2c1.func_pm_class_rm_base__gran9i8f",
+        "weighted_jaccard": 0.0196
+      },
+      "old": {
+        "id": "T83",
+        "weighted_jaccard": 0.1012
+      },
+      "new": {
+        "id": "T286",
+        "weighted_jaccard": 0.2325
+      }
+    },
+    "same_repository_leaf": []
+  },
+  {
+    "id": "T165",
+    "highest_by_collection": {
+      "train": {
+        "id": "cloudpipe__cloudpickle.6220b0ce.func_pm_op_swap__cif6nxws",
+        "weighted_jaccard": 0.0154
+      },
+      "old": {
+        "id": "T42",
+        "weighted_jaccard": 0.0682
+      },
+      "new": {
+        "id": "T115",
+        "weighted_jaccard": 0.0487
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T160"
+      ],
+      [
+        "new",
+        "T161"
+      ],
+      [
+        "new",
+        "T163"
+      ]
+    ]
+  },
+  {
+    "id": "T166",
+    "highest_by_collection": {
+      "train": {
+        "id": "chardet__chardet.9630f238.func_pm_op_change__0yhdolul",
+        "weighted_jaccard": 0.0247
+      },
+      "old": {
+        "id": "T13",
+        "weighted_jaccard": 0.0522
+      },
+      "new": {
+        "id": "T167",
+        "weighted_jaccard": 0.3973
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T167"
+      ]
+    ]
+  },
+  {
+    "id": "T167",
+    "highest_by_collection": {
+      "train": {
+        "id": "Mimino666__langdetect.a1598f1a.func_pm_ctrl_invert_if__zrbixrik",
+        "weighted_jaccard": 0.0387
+      },
+      "old": {
+        "id": "T14",
+        "weighted_jaccard": 0.0502
+      },
+      "new": {
+        "id": "T166",
+        "weighted_jaccard": 0.3973
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T166"
+      ]
+    ]
+  },
+  {
+    "id": "T168",
+    "highest_by_collection": {
+      "train": {
+        "id": "artificial-life-lab_population-dynamics_pr-1",
+        "weighted_jaccard": 0.0451
+      },
+      "old": {
+        "id": "T58",
+        "weighted_jaccard": 0.0307
+      },
+      "new": {
+        "id": "T169",
+        "weighted_jaccard": 0.5272
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T169"
+      ],
+      [
+        "new",
+        "T170"
+      ]
+    ]
+  },
+  {
+    "id": "T169",
+    "highest_by_collection": {
+      "train": {
+        "id": "pydicom__pydicom.7d361b3d.func_pm_class_rm_funcs__w29zlq7y",
+        "weighted_jaccard": 0.0578
+      },
+      "old": {
+        "id": "T46",
+        "weighted_jaccard": 0.0404
+      },
+      "new": {
+        "id": "T168",
+        "weighted_jaccard": 0.5272
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T168"
+      ],
+      [
+        "new",
+        "T170"
+      ]
+    ]
+  },
+  {
+    "id": "T170",
+    "highest_by_collection": {
+      "train": {
+        "id": "pandas-dev__pandas.95280573.func_pm_ctrl_invert_if__9w09hk9s",
+        "weighted_jaccard": 0.0571
+      },
+      "old": {
+        "id": "T16",
+        "weighted_jaccard": 0.0541
+      },
+      "new": {
+        "id": "T168",
+        "weighted_jaccard": 0.4004
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T168"
+      ],
+      [
+        "new",
+        "T169"
+      ]
+    ]
+  },
+  {
+    "id": "T171",
+    "highest_by_collection": {
+      "train": {
+        "id": "pallets__jinja.ada0a9a6.func_pm_ctrl_shuffle__e4m0j3v3",
+        "weighted_jaccard": 0.034
+      },
+      "old": {
+        "id": "T07",
+        "weighted_jaccard": 0.0539
+      },
+      "new": {
+        "id": "T126",
+        "weighted_jaccard": 0.2017
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T126"
+      ]
+    ]
+  },
+  {
+    "id": "T172",
+    "highest_by_collection": {
+      "train": {
+        "id": "luozhouyang__python-string-similarity.115acaac.func_pm_remove_cond__gch4emzr",
+        "weighted_jaccard": 0.0226
+      },
+      "old": {
+        "id": "T39",
+        "weighted_jaccard": 0.2192
+      },
+      "new": {
+        "id": "T234",
+        "weighted_jaccard": 0.0714
+      }
+    },
+    "same_repository_leaf": []
+  },
+  {
+    "id": "T173",
+    "highest_by_collection": {
+      "train": {
+        "id": "marshmallow-code__apispec.8b421526.func_pm_ctrl_invert_if__sfjed7bx",
+        "weighted_jaccard": 0.0192
+      },
+      "old": {
+        "id": "T97",
+        "weighted_jaccard": 0.1791
+      },
+      "new": {
+        "id": "T182",
+        "weighted_jaccard": 0.293
+      }
+    },
+    "same_repository_leaf": []
+  },
+  {
+    "id": "T174",
+    "highest_by_collection": {
+      "train": {
+        "id": "pallets__click.fde47b4b.func_pm_ctrl_invert_if__zv0n3x8u",
+        "weighted_jaccard": 0.0291
+      },
+      "old": {
+        "id": "T47",
+        "weighted_jaccard": 0.1487
+      },
+      "new": {
+        "id": "T196",
+        "weighted_jaccard": 0.1475
+      }
+    },
+    "same_repository_leaf": []
+  },
+  {
+    "id": "T175",
+    "highest_by_collection": {
+      "train": {
+        "id": "kayak__pypika.1c9646f0.func_pm_class_rm_funcs__muwfrdsf",
+        "weighted_jaccard": 0.0155
+      },
+      "old": {
+        "id": "T23",
+        "weighted_jaccard": 0.1733
+      },
+      "new": {
+        "id": "T179",
+        "weighted_jaccard": 0.1578
+      }
+    },
+    "same_repository_leaf": []
+  },
+  {
+    "id": "T176",
+    "highest_by_collection": {
+      "train": {
+        "id": "prettytable__prettytable.ca90b055.func_pm_remove_cond__zfsjpyzp",
+        "weighted_jaccard": 0.0267
+      },
+      "old": {
+        "id": "T86",
+        "weighted_jaccard": 0.1405
+      },
+      "new": {
+        "id": "T207",
+        "weighted_jaccard": 0.1257
+      }
+    },
+    "same_repository_leaf": []
+  },
+  {
+    "id": "T177",
+    "highest_by_collection": {
+      "train": {
+        "id": "click-contrib_click-help-colors_pr22",
+        "weighted_jaccard": 0.0224
+      },
+      "old": {
+        "id": "T97",
+        "weighted_jaccard": 0.1365
+      },
+      "new": {
+        "id": "T199",
+        "weighted_jaccard": 0.1549
+      }
+    },
+    "same_repository_leaf": []
+  },
+  {
+    "id": "T178",
+    "highest_by_collection": {
+      "train": {
+        "id": "pandas-dev__pandas.95280573.func_pm_ctrl_invert_if__9w09hk9s",
+        "weighted_jaccard": 0.031
+      },
+      "old": {
+        "id": "T56",
+        "weighted_jaccard": 0.0476
+      },
+      "new": {
+        "id": "T236",
+        "weighted_jaccard": 0.1779
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T236"
+      ]
+    ]
+  },
+  {
+    "id": "T179",
+    "highest_by_collection": {
+      "train": {
+        "id": "benoitc__gunicorn.bacbf8aa.func_pm_ctrl_shuffle__j32i8tbl",
+        "weighted_jaccard": 0.0293
+      },
+      "old": {
+        "id": "T84",
+        "weighted_jaccard": 0.145
+      },
+      "new": {
+        "id": "T181",
+        "weighted_jaccard": 0.1689
+      }
+    },
+    "same_repository_leaf": []
+  },
+  {
+    "id": "T180",
+    "highest_by_collection": {
+      "train": {
+        "id": "pytest-dev__iniconfig.16793ead.func_pm_op_swap__2aefcxl0",
+        "weighted_jaccard": 0.0593
+      },
+      "old": {
+        "id": "T15",
+        "weighted_jaccard": 0.0558
+      },
+      "new": {
+        "id": "T232",
+        "weighted_jaccard": 0.2091
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T151"
+      ]
+    ]
+  },
+  {
+    "id": "T181",
+    "highest_by_collection": {
+      "train": {
+        "id": "kurtmckee__feedparser.cad965a3.func_pm_op_change_const__qlj7fe1z",
+        "weighted_jaccard": 0.0198
+      },
+      "old": {
+        "id": "T86",
+        "weighted_jaccard": 0.1743
+      },
+      "new": {
+        "id": "T179",
+        "weighted_jaccard": 0.1689
+      }
+    },
+    "same_repository_leaf": []
+  },
+  {
+    "id": "T182",
+    "highest_by_collection": {
+      "train": {
+        "id": "jawah__charset_normalizer.1fdd6463.func_pm_remove_wrapper__oumjyo2c",
+        "weighted_jaccard": 0.0263
+      },
+      "old": {
+        "id": "T47",
+        "weighted_jaccard": 0.139
+      },
+      "new": {
+        "id": "T173",
+        "weighted_jaccard": 0.293
+      }
+    },
+    "same_repository_leaf": []
+  },
+  {
+    "id": "T183",
+    "highest_by_collection": {
+      "train": {
+        "id": "erikrose__parsimonious.0d3f5f93.func_pm_remove_cond__faplhgmw",
+        "weighted_jaccard": 0.0477
+      },
+      "old": {
+        "id": "T79",
+        "weighted_jaccard": 0.0626
+      },
+      "new": {
+        "id": "T232",
+        "weighted_jaccard": 0.174
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T232"
+      ]
+    ]
+  },
+  {
+    "id": "T184",
+    "highest_by_collection": {
+      "train": {
+        "id": "hukkin__tomli.443a0c1b.func_pm_op_change_const__3i3m0f7m",
+        "weighted_jaccard": 0.026
+      },
+      "old": {
+        "id": "T24",
+        "weighted_jaccard": 0.1478
+      },
+      "new": {
+        "id": "T182",
+        "weighted_jaccard": 0.1393
+      }
+    },
+    "same_repository_leaf": []
+  },
+  {
+    "id": "T185",
+    "highest_by_collection": {
+      "train": {
+        "id": "Project-MONAI__MONAI.a09c1f08.pr_6147",
+        "weighted_jaccard": 0.0248
+      },
+      "old": {
+        "id": "T91",
+        "weighted_jaccard": 0.1121
+      },
+      "new": {
+        "id": "T207",
+        "weighted_jaccard": 0.1528
+      }
+    },
+    "same_repository_leaf": []
+  },
+  {
+    "id": "T186",
+    "highest_by_collection": {
+      "train": {
+        "id": "rsalmei__alive-progress.35853799.func_pm_op_swap__xwj5sltd",
+        "weighted_jaccard": 0.0313
+      },
+      "old": {
+        "id": "T47",
+        "weighted_jaccard": 0.1706
+      },
+      "new": {
+        "id": "T173",
+        "weighted_jaccard": 0.1312
+      }
+    },
+    "same_repository_leaf": []
+  },
+  {
+    "id": "T187",
+    "highest_by_collection": {
+      "train": {
+        "id": "bottlepy__bottle.a8dfef30.func_pm_ctrl_invert_if__rsfvwrzq",
+        "weighted_jaccard": 0.0194
+      },
+      "old": {
+        "id": "T26",
+        "weighted_jaccard": 0.1421
+      },
+      "new": {
+        "id": "T195",
+        "weighted_jaccard": 0.1185
+      }
+    },
+    "same_repository_leaf": []
+  },
+  {
+    "id": "T188",
+    "highest_by_collection": {
+      "train": {
+        "id": "weaveworks__grafanalib.5c3b17ed.func_pm_remove_loop__nopdbhmj",
+        "weighted_jaccard": 0.0304
+      },
+      "old": {
+        "id": "T74",
+        "weighted_jaccard": 0.0623
+      },
+      "new": {
+        "id": "T231",
+        "weighted_jaccard": 0.2272
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T231"
+      ],
+      [
+        "new",
+        "T241"
+      ]
+    ]
+  },
+  {
+    "id": "T189",
+    "highest_by_collection": {
+      "train": {
+        "id": "pyutils__line_profiler.a646bf0f.func_pm_op_change__bz89aveq",
+        "weighted_jaccard": 0.0263
+      },
+      "old": {
+        "id": "T91",
+        "weighted_jaccard": 0.1519
+      },
+      "new": {
+        "id": "T204",
+        "weighted_jaccard": 0.1185
+      }
+    },
+    "same_repository_leaf": []
+  },
+  {
+    "id": "T190",
+    "highest_by_collection": {
+      "train": {
+        "id": "pdfminer__pdfminer.six.1a8bd2f7.func_pm_remove_assign__jeg94vb0",
+        "weighted_jaccard": 0.0317
+      },
+      "old": {
+        "id": "T47",
+        "weighted_jaccard": 0.1468
+      },
+      "new": {
+        "id": "T187",
+        "weighted_jaccard": 0.1177
+      }
+    },
+    "same_repository_leaf": []
+  },
+  {
+    "id": "T191",
+    "highest_by_collection": {
+      "train": {
+        "id": "john-kurkowski__tldextract.3d1bf184.func_pm_remove_assign__sbpjbtx7",
+        "weighted_jaccard": 0.023
+      },
+      "old": {
+        "id": "T97",
+        "weighted_jaccard": 0.1399
+      },
+      "new": {
+        "id": "T182",
+        "weighted_jaccard": 0.1742
+      }
+    },
+    "same_repository_leaf": []
+  },
+  {
+    "id": "T192",
+    "highest_by_collection": {
+      "train": {
+        "id": "PyCQA__flake8.cf1542ce.func_pm_ctrl_shuffle__ypch9g8g",
+        "weighted_jaccard": 0.0251
+      },
+      "old": {
+        "id": "T28",
+        "weighted_jaccard": 0.1765
+      },
+      "new": {
+        "id": "T203",
+        "weighted_jaccard": 0.1349
+      }
+    },
+    "same_repository_leaf": []
+  },
+  {
+    "id": "T193",
+    "highest_by_collection": {
+      "train": {
+        "id": "google__textfsm.c31b6007.func_pm_ctrl_shuffle__81t1uwal",
+        "weighted_jaccard": 0.0419
+      },
+      "old": {
+        "id": "T19",
+        "weighted_jaccard": 0.0599
+      },
+      "new": {
+        "id": "T194",
+        "weighted_jaccard": 0.1636
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T156"
+      ]
+    ]
+  },
+  {
+    "id": "T194",
+    "highest_by_collection": {
+      "train": {
+        "id": "cloudpipe__cloudpickle.6220b0ce.func_pm_remove_wrapper__6h2csdo6",
+        "weighted_jaccard": 0.0819
+      },
+      "old": {
+        "id": "T31",
+        "weighted_jaccard": 0.0443
+      },
+      "new": {
+        "id": "T287",
+        "weighted_jaccard": 0.1778
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T139"
+      ]
+    ]
+  },
+  {
+    "id": "T195",
+    "highest_by_collection": {
+      "train": {
+        "id": "pndurette__gTTS.dbcda4f3.pr_394",
+        "weighted_jaccard": 0.0139
+      },
+      "old": {
+        "id": "T23",
+        "weighted_jaccard": 0.1483
+      },
+      "new": {
+        "id": "T197",
+        "weighted_jaccard": 0.1604
+      }
+    },
+    "same_repository_leaf": []
+  },
+  {
+    "id": "T196",
+    "highest_by_collection": {
+      "train": {
+        "id": "hukkin__tomli.443a0c1b.func_pm_op_change_const__kq0aa43b",
+        "weighted_jaccard": 0.0235
+      },
+      "old": {
+        "id": "T29",
+        "weighted_jaccard": 0.1625
+      },
+      "new": {
+        "id": "T174",
+        "weighted_jaccard": 0.1475
+      }
+    },
+    "same_repository_leaf": []
+  },
+  {
+    "id": "T197",
+    "highest_by_collection": {
+      "train": {
+        "id": "pallets__click.fde47b4b.func_pm_ctrl_invert_if__zv0n3x8u",
+        "weighted_jaccard": 0.0253
+      },
+      "old": {
+        "id": "T29",
+        "weighted_jaccard": 0.1378
+      },
+      "new": {
+        "id": "T195",
+        "weighted_jaccard": 0.1604
+      }
+    },
+    "same_repository_leaf": []
+  },
+  {
+    "id": "T198",
+    "highest_by_collection": {
+      "train": {
+        "id": "prettytable__prettytable.ca90b055.func_pm_remove_cond__zfsjpyzp",
+        "weighted_jaccard": 0.0239
+      },
+      "old": {
+        "id": "T23",
+        "weighted_jaccard": 0.1557
+      },
+      "new": {
+        "id": "T195",
+        "weighted_jaccard": 0.1101
+      }
+    },
+    "same_repository_leaf": []
+  },
+  {
+    "id": "T199",
+    "highest_by_collection": {
+      "train": {
+        "id": "prettytable__prettytable.ca90b055.func_pm_remove_cond__zfsjpyzp",
+        "weighted_jaccard": 0.0346
+      },
+      "old": {
+        "id": "T24",
+        "weighted_jaccard": 0.1398
+      },
+      "new": {
+        "id": "T177",
+        "weighted_jaccard": 0.1549
+      }
+    },
+    "same_repository_leaf": []
+  },
+  {
+    "id": "T200",
+    "highest_by_collection": {
+      "train": {
+        "id": "hukkin__tomli.443a0c1b.func_pm_op_change_const__kq0aa43b",
+        "weighted_jaccard": 0.0209
+      },
+      "old": {
+        "id": "T97",
+        "weighted_jaccard": 0.1133
+      },
+      "new": {
+        "id": "T182",
+        "weighted_jaccard": 0.1141
+      }
+    },
+    "same_repository_leaf": []
+  },
+  {
+    "id": "T201",
+    "highest_by_collection": {
+      "train": {
+        "id": "benoitc__gunicorn.bacbf8aa.func_pm_ctrl_invert_if__vsxey1ea",
+        "weighted_jaccard": 0.0168
+      },
+      "old": {
+        "id": "T13",
+        "weighted_jaccard": 0.0628
+      },
+      "new": {
+        "id": "T102",
+        "weighted_jaccard": 0.2386
+      }
+    },
+    "same_repository_leaf": []
+  },
+  {
+    "id": "T202",
+    "highest_by_collection": {
+      "train": {
+        "id": "python-openxml__python-docx.0cf6d71f.func_pm_ctrl_shuffle__nlra9e5p",
+        "weighted_jaccard": 0.0143
+      },
+      "old": {
+        "id": "T89",
+        "weighted_jaccard": 0.0986
+      },
+      "new": {
+        "id": "T182",
+        "weighted_jaccard": 0.1241
+      }
+    },
+    "same_repository_leaf": []
+  },
+  {
+    "id": "T203",
+    "highest_by_collection": {
+      "train": {
+        "id": "scanny__python-pptx.278b47b1.func_pm_remove_cond__76e9bzou",
+        "weighted_jaccard": 0.0234
+      },
+      "old": {
+        "id": "T97",
+        "weighted_jaccard": 0.1512
+      },
+      "new": {
+        "id": "T177",
+        "weighted_jaccard": 0.1354
+      }
+    },
+    "same_repository_leaf": []
+  },
+  {
+    "id": "T204",
+    "highest_by_collection": {
+      "train": {
+        "id": "django-money__django-money.835c1ab8.func_pm_remove_cond__18r2n6y7",
+        "weighted_jaccard": 0.0344
+      },
+      "old": {
+        "id": "T91",
+        "weighted_jaccard": 0.1401
+      },
+      "new": {
+        "id": "T173",
+        "weighted_jaccard": 0.1316
+      }
+    },
+    "same_repository_leaf": []
+  },
+  {
+    "id": "T205",
+    "highest_by_collection": {
+      "train": {
+        "id": "hukkin__tomli.443a0c1b.func_pm_ctrl_invert_if__icyyrein",
+        "weighted_jaccard": 0.0402
+      },
+      "old": {
+        "id": "T24",
+        "weighted_jaccard": 0.1759
+      },
+      "new": {
+        "id": "T173",
+        "weighted_jaccard": 0.1266
+      }
+    },
+    "same_repository_leaf": []
+  },
+  {
+    "id": "T206",
+    "highest_by_collection": {
+      "train": {
+        "id": "click-contrib_click-help-colors_pr22",
+        "weighted_jaccard": 0.0273
+      },
+      "old": {
+        "id": "T03",
+        "weighted_jaccard": 0.1539
+      },
+      "new": {
+        "id": "T196",
+        "weighted_jaccard": 0.146
+      }
+    },
+    "same_repository_leaf": []
+  },
+  {
+    "id": "T207",
+    "highest_by_collection": {
+      "train": {
+        "id": "sunpy__sunpy.f8edfd5c.func_pm_ctrl_shuffle__vgrkn0dl",
+        "weighted_jaccard": 0.0177
+      },
+      "old": {
+        "id": "T87",
+        "weighted_jaccard": 0.1277
+      },
+      "new": {
+        "id": "T185",
+        "weighted_jaccard": 0.1528
+      }
+    },
+    "same_repository_leaf": []
+  },
+  {
+    "id": "T208",
+    "highest_by_collection": {
+      "train": {
+        "id": "cookiecutter__cookiecutter.b4451231.pr_1981",
+        "weighted_jaccard": 0.0223
+      },
+      "old": {
+        "id": "T86",
+        "weighted_jaccard": 0.1366
+      },
+      "new": {
+        "id": "T196",
+        "weighted_jaccard": 0.1334
+      }
+    },
+    "same_repository_leaf": []
+  },
+  {
+    "id": "T209",
+    "highest_by_collection": {
+      "train": {
+        "id": "facelessuser__soupsieve.a8080d97.func_pm_ctrl_invert_if__3t3labi9",
+        "weighted_jaccard": 0.0235
+      },
+      "old": {
+        "id": "T25",
+        "weighted_jaccard": 0.1579
+      },
+      "new": {
+        "id": "T179",
+        "weighted_jaccard": 0.1465
+      }
+    },
+    "same_repository_leaf": []
+  },
+  {
+    "id": "T210",
+    "highest_by_collection": {
+      "train": {
+        "id": "PyCQA__flake8.cf1542ce.func_pm_ctrl_invert_if__zlbk1yct",
+        "weighted_jaccard": 0.0161
+      },
+      "old": {
+        "id": "T18",
+        "weighted_jaccard": 0.0761
+      },
+      "new": {
+        "id": "T286",
+        "weighted_jaccard": 0.2649
+      }
+    },
+    "same_repository_leaf": []
+  },
+  {
+    "id": "T211",
+    "highest_by_collection": {
+      "train": {
+        "id": "prettytable__prettytable.ca90b055.func_pm_remove_cond__zfsjpyzp",
+        "weighted_jaccard": 0.026
+      },
+      "old": {
+        "id": "T100",
+        "weighted_jaccard": 0.1543
+      },
+      "new": {
+        "id": "T181",
+        "weighted_jaccard": 0.1107
+      }
+    },
+    "same_repository_leaf": []
+  },
+  {
+    "id": "T212",
+    "highest_by_collection": {
+      "train": {
+        "id": "weaveworks__grafanalib.5c3b17ed.func_pm_remove_loop__nopdbhmj",
+        "weighted_jaccard": 0.0129
+      },
+      "old": {
+        "id": "T89",
+        "weighted_jaccard": 0.1014
+      },
+      "new": {
+        "id": "T176",
+        "weighted_jaccard": 0.0925
+      }
+    },
+    "same_repository_leaf": []
+  },
+  {
+    "id": "T213",
+    "highest_by_collection": {
+      "train": {
+        "id": "lincolnloop__python-qrcode.456b01d4.func_pm_ctrl_shuffle__fgb5wowf",
+        "weighted_jaccard": 0.0157
+      },
+      "old": {
+        "id": "T86",
+        "weighted_jaccard": 0.0695
+      },
+      "new": {
+        "id": "T286",
+        "weighted_jaccard": 0.2721
+      }
+    },
+    "same_repository_leaf": []
+  },
+  {
+    "id": "T214",
+    "highest_by_collection": {
+      "train": {
+        "id": "benoitc__gunicorn.bacbf8aa.func_pm_remove_cond__5qrutbg4",
+        "weighted_jaccard": 0.0447
+      },
+      "old": {
+        "id": "T05",
+        "weighted_jaccard": 0.0612
+      },
+      "new": {
+        "id": "T215",
+        "weighted_jaccard": 0.0847
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "old",
+        "T05"
+      ],
+      [
+        "new",
+        "T215"
+      ]
+    ]
+  },
+  {
+    "id": "T215",
+    "highest_by_collection": {
+      "train": {
+        "id": "kurtmckee__feedparser.cad965a3.func_pm_op_change_const__qlj7fe1z",
+        "weighted_jaccard": 0.0496
+      },
+      "old": {
+        "id": "T05",
+        "weighted_jaccard": 0.0685
+      },
+      "new": {
+        "id": "T214",
+        "weighted_jaccard": 0.0847
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "old",
+        "T05"
+      ],
+      [
+        "new",
+        "T214"
+      ]
+    ]
+  },
+  {
+    "id": "T216",
+    "highest_by_collection": {
+      "train": {
+        "id": "django__daphne.32ac73e1.func_pm_class_rm_funcs__6x31bppa",
+        "weighted_jaccard": 0.0222
+      },
+      "old": {
+        "id": "T32",
+        "weighted_jaccard": 0.1258
+      },
+      "new": {
+        "id": "T153",
+        "weighted_jaccard": 0.0451
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "old",
+        "T13"
+      ],
+      [
+        "old",
+        "T14"
+      ],
+      [
+        "old",
+        "T18"
+      ],
+      [
+        "old",
+        "T32"
+      ],
+      [
+        "old",
+        "T37"
+      ],
+      [
+        "old",
+        "T75"
+      ]
+    ]
+  },
+  {
+    "id": "T217",
+    "highest_by_collection": {
+      "train": {
+        "id": "facelessuser__soupsieve.a8080d97.func_pm_ctrl_invert_if__yzlxpvf7",
+        "weighted_jaccard": 0.0277
+      },
+      "old": {
+        "id": "T19",
+        "weighted_jaccard": 0.0357
+      },
+      "new": {
+        "id": "T218",
+        "weighted_jaccard": 0.1045
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T157"
+      ],
+      [
+        "new",
+        "T158"
+      ],
+      [
+        "new",
+        "T159"
+      ],
+      [
+        "new",
+        "T218"
+      ]
+    ]
+  },
+  {
+    "id": "T218",
+    "highest_by_collection": {
+      "train": {
+        "id": "Mimino666__langdetect.a1598f1a.func_pm_ctrl_shuffle__qy0ywgtr",
+        "weighted_jaccard": 0.0243
+      },
+      "old": {
+        "id": "T53",
+        "weighted_jaccard": 0.0439
+      },
+      "new": {
+        "id": "T217",
+        "weighted_jaccard": 0.1045
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T157"
+      ],
+      [
+        "new",
+        "T158"
+      ],
+      [
+        "new",
+        "T159"
+      ],
+      [
+        "new",
+        "T217"
+      ]
+    ]
+  },
+  {
+    "id": "T219",
+    "highest_by_collection": {
+      "train": {
+        "id": "agronholm__typeguard.b6a7e438.func_pm_remove_wrapper__q7zhg0en",
+        "weighted_jaccard": 0.0209
+      },
+      "old": {
+        "id": "T70",
+        "weighted_jaccard": 0.0544
+      },
+      "new": {
+        "id": "T220",
+        "weighted_jaccard": 0.1222
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "old",
+        "T55"
+      ],
+      [
+        "old",
+        "T78"
+      ],
+      [
+        "new",
+        "T220"
+      ],
+      [
+        "new",
+        "T221"
+      ]
+    ]
+  },
+  {
+    "id": "T220",
+    "highest_by_collection": {
+      "train": {
+        "id": "python-hyper__h11.bed0dd4a.func_pm_remove_cond__pxkz8swe",
+        "weighted_jaccard": 0.0272
+      },
+      "old": {
+        "id": "T55",
+        "weighted_jaccard": 0.0494
+      },
+      "new": {
+        "id": "T219",
+        "weighted_jaccard": 0.1222
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "old",
+        "T55"
+      ],
+      [
+        "old",
+        "T78"
+      ],
+      [
+        "new",
+        "T219"
+      ],
+      [
+        "new",
+        "T221"
+      ]
+    ]
+  },
+  {
+    "id": "T221",
+    "highest_by_collection": {
+      "train": {
+        "id": "getmoto__moto.694ce1f4.func_pm_ctrl_invert_if__s3yti340",
+        "weighted_jaccard": 0.0172
+      },
+      "old": {
+        "id": "T11",
+        "weighted_jaccard": 0.0633
+      },
+      "new": {
+        "id": "T108",
+        "weighted_jaccard": 0.0646
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "old",
+        "T55"
+      ],
+      [
+        "old",
+        "T78"
+      ],
+      [
+        "new",
+        "T219"
+      ],
+      [
+        "new",
+        "T220"
+      ]
+    ]
+  },
+  {
+    "id": "T222",
+    "highest_by_collection": {
+      "train": {
+        "id": "python-hyper__h11.bed0dd4a.func_pm_remove_cond__b8kwnnug",
+        "weighted_jaccard": 0.0186
+      },
+      "old": {
+        "id": "T35",
+        "weighted_jaccard": 0.0629
+      },
+      "new": {
+        "id": "T223",
+        "weighted_jaccard": 0.1411
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "old",
+        "T09"
+      ],
+      [
+        "old",
+        "T10"
+      ],
+      [
+        "old",
+        "T34"
+      ],
+      [
+        "old",
+        "T49"
+      ],
+      [
+        "new",
+        "T223"
+      ],
+      [
+        "new",
+        "T224"
+      ],
+      [
+        "new",
+        "T225"
+      ],
+      [
+        "new",
+        "T226"
+      ],
+      [
+        "new",
+        "T227"
+      ],
+      [
+        "new",
+        "T228"
+      ],
+      [
+        "new",
+        "T229"
+      ]
+    ]
+  },
+  {
+    "id": "T223",
+    "highest_by_collection": {
+      "train": {
+        "id": "python-jsonschema__jsonschema.93e0caa5.func_pm_ctrl_shuffle__u7g3dhtp",
+        "weighted_jaccard": 0.0207
+      },
+      "old": {
+        "id": "T37",
+        "weighted_jaccard": 0.0468
+      },
+      "new": {
+        "id": "T226",
+        "weighted_jaccard": 0.1507
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "old",
+        "T09"
+      ],
+      [
+        "old",
+        "T10"
+      ],
+      [
+        "old",
+        "T34"
+      ],
+      [
+        "old",
+        "T49"
+      ],
+      [
+        "new",
+        "T222"
+      ],
+      [
+        "new",
+        "T224"
+      ],
+      [
+        "new",
+        "T225"
+      ],
+      [
+        "new",
+        "T226"
+      ],
+      [
+        "new",
+        "T227"
+      ],
+      [
+        "new",
+        "T228"
+      ],
+      [
+        "new",
+        "T229"
+      ]
+    ]
+  },
+  {
+    "id": "T224",
+    "highest_by_collection": {
+      "train": {
+        "id": "encode__starlette.db5063c2.func_pm_ctrl_shuffle__ie8l55b1",
+        "weighted_jaccard": 0.0422
+      },
+      "old": {
+        "id": "T90",
+        "weighted_jaccard": 0.0722
+      },
+      "new": {
+        "id": "T247",
+        "weighted_jaccard": 0.089
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "old",
+        "T09"
+      ],
+      [
+        "old",
+        "T10"
+      ],
+      [
+        "old",
+        "T34"
+      ],
+      [
+        "old",
+        "T49"
+      ],
+      [
+        "new",
+        "T222"
+      ],
+      [
+        "new",
+        "T223"
+      ],
+      [
+        "new",
+        "T225"
+      ],
+      [
+        "new",
+        "T226"
+      ],
+      [
+        "new",
+        "T227"
+      ],
+      [
+        "new",
+        "T228"
+      ],
+      [
+        "new",
+        "T229"
+      ]
+    ]
+  },
+  {
+    "id": "T225",
+    "highest_by_collection": {
+      "train": {
+        "id": "iterative__dvc.1d6ea681.func_pm_remove_cond__9ws17iey",
+        "weighted_jaccard": 0.0234
+      },
+      "old": {
+        "id": "T10",
+        "weighted_jaccard": 0.119
+      },
+      "new": {
+        "id": "T276",
+        "weighted_jaccard": 0.0969
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "old",
+        "T09"
+      ],
+      [
+        "old",
+        "T10"
+      ],
+      [
+        "old",
+        "T34"
+      ],
+      [
+        "old",
+        "T49"
+      ],
+      [
+        "new",
+        "T222"
+      ],
+      [
+        "new",
+        "T223"
+      ],
+      [
+        "new",
+        "T224"
+      ],
+      [
+        "new",
+        "T226"
+      ],
+      [
+        "new",
+        "T227"
+      ],
+      [
+        "new",
+        "T228"
+      ],
+      [
+        "new",
+        "T229"
+      ]
+    ]
+  },
+  {
+    "id": "T226",
+    "highest_by_collection": {
+      "train": {
+        "id": "jawah__charset_normalizer.1fdd6463.func_pm_remove_wrapper__oumjyo2c",
+        "weighted_jaccard": 0.0153
+      },
+      "old": {
+        "id": "T75",
+        "weighted_jaccard": 0.067
+      },
+      "new": {
+        "id": "T223",
+        "weighted_jaccard": 0.1507
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "old",
+        "T09"
+      ],
+      [
+        "old",
+        "T10"
+      ],
+      [
+        "old",
+        "T34"
+      ],
+      [
+        "old",
+        "T49"
+      ],
+      [
+        "new",
+        "T222"
+      ],
+      [
+        "new",
+        "T223"
+      ],
+      [
+        "new",
+        "T224"
+      ],
+      [
+        "new",
+        "T225"
+      ],
+      [
+        "new",
+        "T227"
+      ],
+      [
+        "new",
+        "T228"
+      ],
+      [
+        "new",
+        "T229"
+      ]
+    ]
+  },
+  {
+    "id": "T227",
+    "highest_by_collection": {
+      "train": {
+        "id": "hukkin__tomli.443a0c1b.func_pm_remove_cond__52dp1bok",
+        "weighted_jaccard": 0.0293
+      },
+      "old": {
+        "id": "T08",
+        "weighted_jaccard": 0.0538
+      },
+      "new": {
+        "id": "T281",
+        "weighted_jaccard": 0.0859
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "old",
+        "T09"
+      ],
+      [
+        "old",
+        "T10"
+      ],
+      [
+        "old",
+        "T34"
+      ],
+      [
+        "old",
+        "T49"
+      ],
+      [
+        "new",
+        "T222"
+      ],
+      [
+        "new",
+        "T223"
+      ],
+      [
+        "new",
+        "T224"
+      ],
+      [
+        "new",
+        "T225"
+      ],
+      [
+        "new",
+        "T226"
+      ],
+      [
+        "new",
+        "T228"
+      ],
+      [
+        "new",
+        "T229"
+      ]
+    ]
+  },
+  {
+    "id": "T228",
+    "highest_by_collection": {
+      "train": {
+        "id": "PyCQA__flake8.cf1542ce.func_pm_ctrl_invert_if__zlbk1yct",
+        "weighted_jaccard": 0.0239
+      },
+      "old": {
+        "id": "T49",
+        "weighted_jaccard": 0.0853
+      },
+      "new": {
+        "id": "T276",
+        "weighted_jaccard": 0.1228
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "old",
+        "T09"
+      ],
+      [
+        "old",
+        "T10"
+      ],
+      [
+        "old",
+        "T34"
+      ],
+      [
+        "old",
+        "T49"
+      ],
+      [
+        "new",
+        "T222"
+      ],
+      [
+        "new",
+        "T223"
+      ],
+      [
+        "new",
+        "T224"
+      ],
+      [
+        "new",
+        "T225"
+      ],
+      [
+        "new",
+        "T226"
+      ],
+      [
+        "new",
+        "T227"
+      ],
+      [
+        "new",
+        "T229"
+      ]
+    ]
+  },
+  {
+    "id": "T229",
+    "highest_by_collection": {
+      "train": {
+        "id": "copier-org_copier-template-extensions_pr12",
+        "weighted_jaccard": 0.0221
+      },
+      "old": {
+        "id": "T43",
+        "weighted_jaccard": 0.0407
+      },
+      "new": {
+        "id": "T224",
+        "weighted_jaccard": 0.0721
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "old",
+        "T09"
+      ],
+      [
+        "old",
+        "T10"
+      ],
+      [
+        "old",
+        "T34"
+      ],
+      [
+        "old",
+        "T49"
+      ],
+      [
+        "new",
+        "T222"
+      ],
+      [
+        "new",
+        "T223"
+      ],
+      [
+        "new",
+        "T224"
+      ],
+      [
+        "new",
+        "T225"
+      ],
+      [
+        "new",
+        "T226"
+      ],
+      [
+        "new",
+        "T227"
+      ],
+      [
+        "new",
+        "T228"
+      ]
+    ]
+  },
+  {
+    "id": "T230",
+    "highest_by_collection": {
+      "train": {
+        "id": "pylint-dev__astroid.b114f6b5.func_pm_op_change__nidbl98m",
+        "weighted_jaccard": 0.0273
+      },
+      "old": {
+        "id": "T37",
+        "weighted_jaccard": 0.0656
+      },
+      "new": {
+        "id": "T264",
+        "weighted_jaccard": 0.0924
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T233"
+      ],
+      [
+        "new",
+        "T234"
+      ],
+      [
+        "new",
+        "T235"
+      ],
+      [
+        "new",
+        "T238"
+      ],
+      [
+        "new",
+        "T239"
+      ],
+      [
+        "new",
+        "T240"
+      ],
+      [
+        "new",
+        "T242"
+      ]
+    ]
+  },
+  {
+    "id": "T231",
+    "highest_by_collection": {
+      "train": {
+        "id": "pexpect__ptyprocess.1067dbda.func_pm_remove_assign__117v6cvw",
+        "weighted_jaccard": 0.0338
+      },
+      "old": {
+        "id": "T37",
+        "weighted_jaccard": 0.0602
+      },
+      "new": {
+        "id": "T188",
+        "weighted_jaccard": 0.2272
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T188"
+      ],
+      [
+        "new",
+        "T241"
+      ]
+    ]
+  },
+  {
+    "id": "T232",
+    "highest_by_collection": {
+      "train": {
+        "id": "pexpect__ptyprocess.1067dbda.func_pm_op_swap__s2gwmv8x",
+        "weighted_jaccard": 0.0509
+      },
+      "old": {
+        "id": "T07",
+        "weighted_jaccard": 0.056
+      },
+      "new": {
+        "id": "T180",
+        "weighted_jaccard": 0.2091
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T183"
+      ]
+    ]
+  },
+  {
+    "id": "T233",
+    "highest_by_collection": {
+      "train": {
+        "id": "mido__mido.a0158ff9.func_pm_ctrl_shuffle__xpwp2rug",
+        "weighted_jaccard": 0.0133
+      },
+      "old": {
+        "id": "T92",
+        "weighted_jaccard": 0.0484
+      },
+      "new": {
+        "id": "T271",
+        "weighted_jaccard": 0.0828
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T230"
+      ],
+      [
+        "new",
+        "T234"
+      ],
+      [
+        "new",
+        "T235"
+      ],
+      [
+        "new",
+        "T238"
+      ],
+      [
+        "new",
+        "T239"
+      ],
+      [
+        "new",
+        "T240"
+      ],
+      [
+        "new",
+        "T242"
+      ]
+    ]
+  },
+  {
+    "id": "T234",
+    "highest_by_collection": {
+      "train": {
+        "id": "iterative__dvc.1d6ea681.func_pm_remove_cond__d45mhs9f",
+        "weighted_jaccard": 0.0183
+      },
+      "old": {
+        "id": "T39",
+        "weighted_jaccard": 0.0752
+      },
+      "new": {
+        "id": "T276",
+        "weighted_jaccard": 0.1261
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T230"
+      ],
+      [
+        "new",
+        "T233"
+      ],
+      [
+        "new",
+        "T235"
+      ],
+      [
+        "new",
+        "T238"
+      ],
+      [
+        "new",
+        "T239"
+      ],
+      [
+        "new",
+        "T240"
+      ],
+      [
+        "new",
+        "T242"
+      ]
+    ]
+  },
+  {
+    "id": "T235",
+    "highest_by_collection": {
+      "train": {
+        "id": "arrow-py__arrow.1d70d009.func_pm_ctrl_shuffle__w2wwhvze",
+        "weighted_jaccard": 0.0186
+      },
+      "old": {
+        "id": "T34",
+        "weighted_jaccard": 0.0534
+      },
+      "new": {
+        "id": "T251",
+        "weighted_jaccard": 0.0838
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T230"
+      ],
+      [
+        "new",
+        "T233"
+      ],
+      [
+        "new",
+        "T234"
+      ],
+      [
+        "new",
+        "T238"
+      ],
+      [
+        "new",
+        "T239"
+      ],
+      [
+        "new",
+        "T240"
+      ],
+      [
+        "new",
+        "T242"
+      ]
+    ]
+  },
+  {
+    "id": "T236",
+    "highest_by_collection": {
+      "train": {
+        "id": "madzak__python-json-logger.5f85723f.func_pm_class_rm_base__57l62wq9",
+        "weighted_jaccard": 0.0404
+      },
+      "old": {
+        "id": "T11",
+        "weighted_jaccard": 0.0416
+      },
+      "new": {
+        "id": "T178",
+        "weighted_jaccard": 0.1779
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T178"
+      ]
+    ]
+  },
+  {
+    "id": "T237",
+    "highest_by_collection": {
+      "train": {
+        "id": "marshmallow-code__webargs.dbde72fe.func_pm_ctrl_shuffle__fd8s3l36",
+        "weighted_jaccard": 0.0165
+      },
+      "old": {
+        "id": "T13",
+        "weighted_jaccard": 0.0701
+      },
+      "new": {
+        "id": "T286",
+        "weighted_jaccard": 0.255
+      }
+    },
+    "same_repository_leaf": []
+  },
+  {
+    "id": "T238",
+    "highest_by_collection": {
+      "train": {
+        "id": "getmoto__moto.694ce1f4.func_pm_ctrl_invert_if__s3yti340",
+        "weighted_jaccard": 0.021
+      },
+      "old": {
+        "id": "T07",
+        "weighted_jaccard": 0.0808
+      },
+      "new": {
+        "id": "T259",
+        "weighted_jaccard": 0.0966
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T230"
+      ],
+      [
+        "new",
+        "T233"
+      ],
+      [
+        "new",
+        "T234"
+      ],
+      [
+        "new",
+        "T235"
+      ],
+      [
+        "new",
+        "T239"
+      ],
+      [
+        "new",
+        "T240"
+      ],
+      [
+        "new",
+        "T242"
+      ]
+    ]
+  },
+  {
+    "id": "T239",
+    "highest_by_collection": {
+      "train": {
+        "id": "python-hyper__h11.bed0dd4a.func_pm_remove_cond__dg2tmvcp",
+        "weighted_jaccard": 0.0204
+      },
+      "old": {
+        "id": "T10",
+        "weighted_jaccard": 0.0601
+      },
+      "new": {
+        "id": "T234",
+        "weighted_jaccard": 0.1023
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T230"
+      ],
+      [
+        "new",
+        "T233"
+      ],
+      [
+        "new",
+        "T234"
+      ],
+      [
+        "new",
+        "T235"
+      ],
+      [
+        "new",
+        "T238"
+      ],
+      [
+        "new",
+        "T240"
+      ],
+      [
+        "new",
+        "T242"
+      ]
+    ]
+  },
+  {
+    "id": "T240",
+    "highest_by_collection": {
+      "train": {
+        "id": "python__mypy.e93f06ce.pr_10424",
+        "weighted_jaccard": 0.0232
+      },
+      "old": {
+        "id": "T56",
+        "weighted_jaccard": 0.0589
+      },
+      "new": {
+        "id": "T273",
+        "weighted_jaccard": 0.0909
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T230"
+      ],
+      [
+        "new",
+        "T233"
+      ],
+      [
+        "new",
+        "T234"
+      ],
+      [
+        "new",
+        "T235"
+      ],
+      [
+        "new",
+        "T238"
+      ],
+      [
+        "new",
+        "T239"
+      ],
+      [
+        "new",
+        "T242"
+      ]
+    ]
+  },
+  {
+    "id": "T241",
+    "highest_by_collection": {
+      "train": {
+        "id": "life4__textdistance.c3aca916.func_pm_ctrl_shuffle__xxd63ulb",
+        "weighted_jaccard": 0.0295
+      },
+      "old": {
+        "id": "T69",
+        "weighted_jaccard": 0.0592
+      },
+      "new": {
+        "id": "T188",
+        "weighted_jaccard": 0.2187
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T188"
+      ],
+      [
+        "new",
+        "T231"
+      ]
+    ]
+  },
+  {
+    "id": "T242",
+    "highest_by_collection": {
+      "train": {
+        "id": "gawel__pyquery.811cd048.func_pm_remove_loop__73lvqqkh",
+        "weighted_jaccard": 0.0176
+      },
+      "old": {
+        "id": "T19",
+        "weighted_jaccard": 0.0583
+      },
+      "new": {
+        "id": "T271",
+        "weighted_jaccard": 0.1005
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T230"
+      ],
+      [
+        "new",
+        "T233"
+      ],
+      [
+        "new",
+        "T234"
+      ],
+      [
+        "new",
+        "T235"
+      ],
+      [
+        "new",
+        "T238"
+      ],
+      [
+        "new",
+        "T239"
+      ],
+      [
+        "new",
+        "T240"
+      ]
+    ]
+  },
+  {
+    "id": "T243",
+    "highest_by_collection": {
+      "train": {
+        "id": "keleshev__schema.24a30457.func_pm_op_swap__k4ah7qnc",
+        "weighted_jaccard": 0.0273
+      },
+      "old": {
+        "id": "T35",
+        "weighted_jaccard": 0.1739
+      },
+      "new": {
+        "id": "T247",
+        "weighted_jaccard": 0.1909
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "old",
+        "T35"
+      ],
+      [
+        "old",
+        "T52"
+      ],
+      [
+        "new",
+        "T245"
+      ],
+      [
+        "new",
+        "T246"
+      ],
+      [
+        "new",
+        "T247"
+      ],
+      [
+        "new",
+        "T248"
+      ],
+      [
+        "new",
+        "T249"
+      ],
+      [
+        "new",
+        "T250"
+      ],
+      [
+        "new",
+        "T251"
+      ]
+    ]
+  },
+  {
+    "id": "T244",
+    "highest_by_collection": {
+      "train": {
+        "id": "buriy__python-readability.40256f40.func_pm_op_change__b1q3e0b7",
+        "weighted_jaccard": 0.0156
+      },
+      "old": {
+        "id": "T25",
+        "weighted_jaccard": 0.0593
+      },
+      "new": {
+        "id": "T164",
+        "weighted_jaccard": 0.2254
+      }
+    },
+    "same_repository_leaf": []
+  },
+  {
+    "id": "T245",
+    "highest_by_collection": {
+      "train": {
+        "id": "weaveworks__grafanalib.5c3b17ed.func_pm_remove_loop__nopdbhmj",
+        "weighted_jaccard": 0.0341
+      },
+      "old": {
+        "id": "T33",
+        "weighted_jaccard": 0.0694
+      },
+      "new": {
+        "id": "T249",
+        "weighted_jaccard": 0.1114
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "old",
+        "T35"
+      ],
+      [
+        "old",
+        "T52"
+      ],
+      [
+        "new",
+        "T243"
+      ],
+      [
+        "new",
+        "T246"
+      ],
+      [
+        "new",
+        "T247"
+      ],
+      [
+        "new",
+        "T248"
+      ],
+      [
+        "new",
+        "T249"
+      ],
+      [
+        "new",
+        "T250"
+      ],
+      [
+        "new",
+        "T251"
+      ]
+    ]
+  },
+  {
+    "id": "T246",
+    "highest_by_collection": {
+      "train": {
+        "id": "encode__starlette.db5063c2.func_pm_ctrl_shuffle__ie8l55b1",
+        "weighted_jaccard": 0.0376
+      },
+      "old": {
+        "id": "T06",
+        "weighted_jaccard": 0.0701
+      },
+      "new": {
+        "id": "T259",
+        "weighted_jaccard": 0.1063
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "old",
+        "T35"
+      ],
+      [
+        "old",
+        "T52"
+      ],
+      [
+        "new",
+        "T243"
+      ],
+      [
+        "new",
+        "T245"
+      ],
+      [
+        "new",
+        "T247"
+      ],
+      [
+        "new",
+        "T248"
+      ],
+      [
+        "new",
+        "T249"
+      ],
+      [
+        "new",
+        "T250"
+      ],
+      [
+        "new",
+        "T251"
+      ]
+    ]
+  },
+  {
+    "id": "T247",
+    "highest_by_collection": {
+      "train": {
+        "id": "iterative__dvc.1d6ea681.func_pm_remove_cond__d45mhs9f",
+        "weighted_jaccard": 0.0356
+      },
+      "old": {
+        "id": "T07",
+        "weighted_jaccard": 0.1644
+      },
+      "new": {
+        "id": "T243",
+        "weighted_jaccard": 0.1909
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "old",
+        "T35"
+      ],
+      [
+        "old",
+        "T52"
+      ],
+      [
+        "new",
+        "T243"
+      ],
+      [
+        "new",
+        "T245"
+      ],
+      [
+        "new",
+        "T246"
+      ],
+      [
+        "new",
+        "T248"
+      ],
+      [
+        "new",
+        "T249"
+      ],
+      [
+        "new",
+        "T250"
+      ],
+      [
+        "new",
+        "T251"
+      ]
+    ]
+  },
+  {
+    "id": "T248",
+    "highest_by_collection": {
+      "train": {
+        "id": "getmoto__moto.694ce1f4.func_pm_ctrl_invert_if__s3yti340",
+        "weighted_jaccard": 0.021
+      },
+      "old": {
+        "id": "T35",
+        "weighted_jaccard": 0.073
+      },
+      "new": {
+        "id": "T280",
+        "weighted_jaccard": 0.0992
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "old",
+        "T35"
+      ],
+      [
+        "old",
+        "T52"
+      ],
+      [
+        "new",
+        "T243"
+      ],
+      [
+        "new",
+        "T245"
+      ],
+      [
+        "new",
+        "T246"
+      ],
+      [
+        "new",
+        "T247"
+      ],
+      [
+        "new",
+        "T249"
+      ],
+      [
+        "new",
+        "T250"
+      ],
+      [
+        "new",
+        "T251"
+      ]
+    ]
+  },
+  {
+    "id": "T249",
+    "highest_by_collection": {
+      "train": {
+        "id": "keleshev__schema.24a30457.func_pm_ctrl_shuffle__t2num235",
+        "weighted_jaccard": 0.024
+      },
+      "old": {
+        "id": "T37",
+        "weighted_jaccard": 0.0678
+      },
+      "new": {
+        "id": "T251",
+        "weighted_jaccard": 0.151
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "old",
+        "T35"
+      ],
+      [
+        "old",
+        "T52"
+      ],
+      [
+        "new",
+        "T243"
+      ],
+      [
+        "new",
+        "T245"
+      ],
+      [
+        "new",
+        "T246"
+      ],
+      [
+        "new",
+        "T247"
+      ],
+      [
+        "new",
+        "T248"
+      ],
+      [
+        "new",
+        "T250"
+      ],
+      [
+        "new",
+        "T251"
+      ]
+    ]
+  },
+  {
+    "id": "T250",
+    "highest_by_collection": {
+      "train": {
+        "id": "hukkin__tomli.443a0c1b.func_pm_op_change_const__kq0aa43b",
+        "weighted_jaccard": 0.0342
+      },
+      "old": {
+        "id": "T35",
+        "weighted_jaccard": 0.0751
+      },
+      "new": {
+        "id": "T243",
+        "weighted_jaccard": 0.1138
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "old",
+        "T35"
+      ],
+      [
+        "old",
+        "T52"
+      ],
+      [
+        "new",
+        "T243"
+      ],
+      [
+        "new",
+        "T245"
+      ],
+      [
+        "new",
+        "T246"
+      ],
+      [
+        "new",
+        "T247"
+      ],
+      [
+        "new",
+        "T248"
+      ],
+      [
+        "new",
+        "T249"
+      ],
+      [
+        "new",
+        "T251"
+      ]
+    ]
+  },
+  {
+    "id": "T251",
+    "highest_by_collection": {
+      "train": {
+        "id": "marshmallow-code__marshmallow.9716fc62.func_pm_ctrl_shuffle__ig827qbg",
+        "weighted_jaccard": 0.0318
+      },
+      "old": {
+        "id": "T18",
+        "weighted_jaccard": 0.085
+      },
+      "new": {
+        "id": "T249",
+        "weighted_jaccard": 0.151
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "old",
+        "T35"
+      ],
+      [
+        "old",
+        "T52"
+      ],
+      [
+        "new",
+        "T243"
+      ],
+      [
+        "new",
+        "T245"
+      ],
+      [
+        "new",
+        "T246"
+      ],
+      [
+        "new",
+        "T247"
+      ],
+      [
+        "new",
+        "T248"
+      ],
+      [
+        "new",
+        "T249"
+      ],
+      [
+        "new",
+        "T250"
+      ]
+    ]
+  },
+  {
+    "id": "T252",
+    "highest_by_collection": {
+      "train": {
+        "id": "marshmallow-code__marshmallow.9716fc62.func_pm_remove_wrapper__q330e8su",
+        "weighted_jaccard": 0.0328
+      },
+      "old": {
+        "id": "T08",
+        "weighted_jaccard": 0.0921
+      },
+      "new": {
+        "id": "T255",
+        "weighted_jaccard": 0.1542
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "old",
+        "T07"
+      ],
+      [
+        "old",
+        "T08"
+      ],
+      [
+        "old",
+        "T33"
+      ],
+      [
+        "old",
+        "T50"
+      ],
+      [
+        "new",
+        "T253"
+      ],
+      [
+        "new",
+        "T254"
+      ],
+      [
+        "new",
+        "T255"
+      ],
+      [
+        "new",
+        "T256"
+      ],
+      [
+        "new",
+        "T257"
+      ],
+      [
+        "new",
+        "T258"
+      ],
+      [
+        "new",
+        "T259"
+      ],
+      [
+        "new",
+        "T260"
+      ]
+    ]
+  },
+  {
+    "id": "T253",
+    "highest_by_collection": {
+      "train": {
+        "id": "getnikola__nikola.0f4c230e.func_pm_class_rm_funcs__loiwq6sx",
+        "weighted_jaccard": 0.0246
+      },
+      "old": {
+        "id": "T33",
+        "weighted_jaccard": 0.0707
+      },
+      "new": {
+        "id": "T259",
+        "weighted_jaccard": 0.1026
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "old",
+        "T07"
+      ],
+      [
+        "old",
+        "T08"
+      ],
+      [
+        "old",
+        "T33"
+      ],
+      [
+        "old",
+        "T50"
+      ],
+      [
+        "new",
+        "T252"
+      ],
+      [
+        "new",
+        "T254"
+      ],
+      [
+        "new",
+        "T255"
+      ],
+      [
+        "new",
+        "T256"
+      ],
+      [
+        "new",
+        "T257"
+      ],
+      [
+        "new",
+        "T258"
+      ],
+      [
+        "new",
+        "T259"
+      ],
+      [
+        "new",
+        "T260"
+      ]
+    ]
+  },
+  {
+    "id": "T254",
+    "highest_by_collection": {
+      "train": {
+        "id": "pallets__jinja.ada0a9a6.func_pm_ctrl_shuffle__e4m0j3v3",
+        "weighted_jaccard": 0.0232
+      },
+      "old": {
+        "id": "T66",
+        "weighted_jaccard": 0.0751
+      },
+      "new": {
+        "id": "T228",
+        "weighted_jaccard": 0.0988
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "old",
+        "T07"
+      ],
+      [
+        "old",
+        "T08"
+      ],
+      [
+        "old",
+        "T33"
+      ],
+      [
+        "old",
+        "T50"
+      ],
+      [
+        "new",
+        "T252"
+      ],
+      [
+        "new",
+        "T253"
+      ],
+      [
+        "new",
+        "T255"
+      ],
+      [
+        "new",
+        "T256"
+      ],
+      [
+        "new",
+        "T257"
+      ],
+      [
+        "new",
+        "T258"
+      ],
+      [
+        "new",
+        "T259"
+      ],
+      [
+        "new",
+        "T260"
+      ]
+    ]
+  },
+  {
+    "id": "T255",
+    "highest_by_collection": {
+      "train": {
+        "id": "adrienverge__yamllint.8513d9b9.pr_582",
+        "weighted_jaccard": 0.0189
+      },
+      "old": {
+        "id": "T08",
+        "weighted_jaccard": 0.1805
+      },
+      "new": {
+        "id": "T289",
+        "weighted_jaccard": 0.1752
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "old",
+        "T07"
+      ],
+      [
+        "old",
+        "T08"
+      ],
+      [
+        "old",
+        "T33"
+      ],
+      [
+        "old",
+        "T50"
+      ],
+      [
+        "new",
+        "T252"
+      ],
+      [
+        "new",
+        "T253"
+      ],
+      [
+        "new",
+        "T254"
+      ],
+      [
+        "new",
+        "T256"
+      ],
+      [
+        "new",
+        "T257"
+      ],
+      [
+        "new",
+        "T258"
+      ],
+      [
+        "new",
+        "T259"
+      ],
+      [
+        "new",
+        "T260"
+      ]
+    ]
+  },
+  {
+    "id": "T256",
+    "highest_by_collection": {
+      "train": {
+        "id": "iterative__dvc.1d6ea681.func_pm_remove_cond__9ws17iey",
+        "weighted_jaccard": 0.0228
+      },
+      "old": {
+        "id": "T35",
+        "weighted_jaccard": 0.0628
+      },
+      "new": {
+        "id": "T258",
+        "weighted_jaccard": 0.1424
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "old",
+        "T07"
+      ],
+      [
+        "old",
+        "T08"
+      ],
+      [
+        "old",
+        "T33"
+      ],
+      [
+        "old",
+        "T50"
+      ],
+      [
+        "new",
+        "T252"
+      ],
+      [
+        "new",
+        "T253"
+      ],
+      [
+        "new",
+        "T254"
+      ],
+      [
+        "new",
+        "T255"
+      ],
+      [
+        "new",
+        "T257"
+      ],
+      [
+        "new",
+        "T258"
+      ],
+      [
+        "new",
+        "T259"
+      ],
+      [
+        "new",
+        "T260"
+      ]
+    ]
+  },
+  {
+    "id": "T257",
+    "highest_by_collection": {
+      "train": {
+        "id": "jawah__charset_normalizer.1fdd6463.func_pm_remove_wrapper__oumjyo2c",
+        "weighted_jaccard": 0.03
+      },
+      "old": {
+        "id": "T07",
+        "weighted_jaccard": 0.1113
+      },
+      "new": {
+        "id": "T247",
+        "weighted_jaccard": 0.134
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "old",
+        "T07"
+      ],
+      [
+        "old",
+        "T08"
+      ],
+      [
+        "old",
+        "T33"
+      ],
+      [
+        "old",
+        "T50"
+      ],
+      [
+        "new",
+        "T252"
+      ],
+      [
+        "new",
+        "T253"
+      ],
+      [
+        "new",
+        "T254"
+      ],
+      [
+        "new",
+        "T255"
+      ],
+      [
+        "new",
+        "T256"
+      ],
+      [
+        "new",
+        "T258"
+      ],
+      [
+        "new",
+        "T259"
+      ],
+      [
+        "new",
+        "T260"
+      ]
+    ]
+  },
+  {
+    "id": "T258",
+    "highest_by_collection": {
+      "train": {
+        "id": "pexpect__ptyprocess.1067dbda.func_pm_op_swap__s2gwmv8x",
+        "weighted_jaccard": 0.021
+      },
+      "old": {
+        "id": "T07",
+        "weighted_jaccard": 0.1555
+      },
+      "new": {
+        "id": "T243",
+        "weighted_jaccard": 0.1649
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "old",
+        "T07"
+      ],
+      [
+        "old",
+        "T08"
+      ],
+      [
+        "old",
+        "T33"
+      ],
+      [
+        "old",
+        "T50"
+      ],
+      [
+        "new",
+        "T252"
+      ],
+      [
+        "new",
+        "T253"
+      ],
+      [
+        "new",
+        "T254"
+      ],
+      [
+        "new",
+        "T255"
+      ],
+      [
+        "new",
+        "T256"
+      ],
+      [
+        "new",
+        "T257"
+      ],
+      [
+        "new",
+        "T259"
+      ],
+      [
+        "new",
+        "T260"
+      ]
+    ]
+  },
+  {
+    "id": "T259",
+    "highest_by_collection": {
+      "train": {
+        "id": "marshmallow-code__apispec.8b421526.func_pm_ctrl_invert_if__sfjed7bx",
+        "weighted_jaccard": 0.0284
+      },
+      "old": {
+        "id": "T07",
+        "weighted_jaccard": 0.0829
+      },
+      "new": {
+        "id": "T243",
+        "weighted_jaccard": 0.1275
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "old",
+        "T07"
+      ],
+      [
+        "old",
+        "T08"
+      ],
+      [
+        "old",
+        "T33"
+      ],
+      [
+        "old",
+        "T50"
+      ],
+      [
+        "new",
+        "T252"
+      ],
+      [
+        "new",
+        "T253"
+      ],
+      [
+        "new",
+        "T254"
+      ],
+      [
+        "new",
+        "T255"
+      ],
+      [
+        "new",
+        "T256"
+      ],
+      [
+        "new",
+        "T257"
+      ],
+      [
+        "new",
+        "T258"
+      ],
+      [
+        "new",
+        "T260"
+      ]
+    ]
+  },
+  {
+    "id": "T260",
+    "highest_by_collection": {
+      "train": {
+        "id": "adrienverge__yamllint.8513d9b9.pr_582",
+        "weighted_jaccard": 0.0232
+      },
+      "old": {
+        "id": "T50",
+        "weighted_jaccard": 0.0704
+      },
+      "new": {
+        "id": "T259",
+        "weighted_jaccard": 0.1135
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "old",
+        "T07"
+      ],
+      [
+        "old",
+        "T08"
+      ],
+      [
+        "old",
+        "T33"
+      ],
+      [
+        "old",
+        "T50"
+      ],
+      [
+        "new",
+        "T252"
+      ],
+      [
+        "new",
+        "T253"
+      ],
+      [
+        "new",
+        "T254"
+      ],
+      [
+        "new",
+        "T255"
+      ],
+      [
+        "new",
+        "T256"
+      ],
+      [
+        "new",
+        "T257"
+      ],
+      [
+        "new",
+        "T258"
+      ],
+      [
+        "new",
+        "T259"
+      ]
+    ]
+  },
+  {
+    "id": "T261",
+    "highest_by_collection": {
+      "train": {
+        "id": "google__textfsm.c31b6007.func_pm_ctrl_shuffle__81t1uwal",
+        "weighted_jaccard": 0.0196
+      },
+      "old": {
+        "id": "T90",
+        "weighted_jaccard": 0.068
+      },
+      "new": {
+        "id": "T213",
+        "weighted_jaccard": 0.2548
+      }
+    },
+    "same_repository_leaf": []
+  },
+  {
+    "id": "T262",
+    "highest_by_collection": {
+      "train": {
+        "id": "pdfminer__pdfminer.six.1a8bd2f7.func_pm_remove_loop__q0fmi7se",
+        "weighted_jaccard": 0.0552
+      },
+      "old": {
+        "id": "T47",
+        "weighted_jaccard": 0.0491
+      },
+      "new": {
+        "id": "T287",
+        "weighted_jaccard": 0.2105
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T287"
+      ]
+    ]
+  },
+  {
+    "id": "T263",
+    "highest_by_collection": {
+      "train": {
+        "id": "cloudpipe__cloudpickle.6220b0ce.func_pm_remove_wrapper__6h2csdo6",
+        "weighted_jaccard": 0.023
+      },
+      "old": {
+        "id": "T76",
+        "weighted_jaccard": 0.0687
+      },
+      "new": {
+        "id": "T264",
+        "weighted_jaccard": 0.1277
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "old",
+        "T66"
+      ],
+      [
+        "new",
+        "T264"
+      ],
+      [
+        "new",
+        "T265"
+      ],
+      [
+        "new",
+        "T266"
+      ],
+      [
+        "new",
+        "T268"
+      ],
+      [
+        "new",
+        "T269"
+      ],
+      [
+        "new",
+        "T270"
+      ]
+    ]
+  },
+  {
+    "id": "T264",
+    "highest_by_collection": {
+      "train": {
+        "id": "chardet__chardet.9630f238.func_pm_op_change__0yhdolul",
+        "weighted_jaccard": 0.017
+      },
+      "old": {
+        "id": "T01",
+        "weighted_jaccard": 0.0628
+      },
+      "new": {
+        "id": "T263",
+        "weighted_jaccard": 0.1277
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "old",
+        "T66"
+      ],
+      [
+        "new",
+        "T263"
+      ],
+      [
+        "new",
+        "T265"
+      ],
+      [
+        "new",
+        "T266"
+      ],
+      [
+        "new",
+        "T268"
+      ],
+      [
+        "new",
+        "T269"
+      ],
+      [
+        "new",
+        "T270"
+      ]
+    ]
+  },
+  {
+    "id": "T265",
+    "highest_by_collection": {
+      "train": {
+        "id": "prettytable__prettytable.ca90b055.func_pm_remove_cond__zfsjpyzp",
+        "weighted_jaccard": 0.0288
+      },
+      "old": {
+        "id": "T08",
+        "weighted_jaccard": 0.0679
+      },
+      "new": {
+        "id": "T281",
+        "weighted_jaccard": 0.1197
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "old",
+        "T66"
+      ],
+      [
+        "new",
+        "T263"
+      ],
+      [
+        "new",
+        "T264"
+      ],
+      [
+        "new",
+        "T266"
+      ],
+      [
+        "new",
+        "T268"
+      ],
+      [
+        "new",
+        "T269"
+      ],
+      [
+        "new",
+        "T270"
+      ]
+    ]
+  },
+  {
+    "id": "T266",
+    "highest_by_collection": {
+      "train": {
+        "id": "marshmallow-code__apispec.8b421526.func_pm_remove_cond__9anrixde",
+        "weighted_jaccard": 0.0175
+      },
+      "old": {
+        "id": "T66",
+        "weighted_jaccard": 0.1015
+      },
+      "new": {
+        "id": "T265",
+        "weighted_jaccard": 0.0872
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "old",
+        "T66"
+      ],
+      [
+        "new",
+        "T263"
+      ],
+      [
+        "new",
+        "T264"
+      ],
+      [
+        "new",
+        "T265"
+      ],
+      [
+        "new",
+        "T268"
+      ],
+      [
+        "new",
+        "T269"
+      ],
+      [
+        "new",
+        "T270"
+      ]
+    ]
+  },
+  {
+    "id": "T267",
+    "highest_by_collection": {
+      "train": {
+        "id": "prettytable__prettytable.ca90b055.func_pm_remove_cond__zfsjpyzp",
+        "weighted_jaccard": 0.014
+      },
+      "old": {
+        "id": "T76",
+        "weighted_jaccard": 0.0711
+      },
+      "new": {
+        "id": "T286",
+        "weighted_jaccard": 0.2376
+      }
+    },
+    "same_repository_leaf": []
+  },
+  {
+    "id": "T268",
+    "highest_by_collection": {
+      "train": {
+        "id": "jaraco__inflect.c079a96a.func_pm_remove_cond__bu2jro1z",
+        "weighted_jaccard": 0.0193
+      },
+      "old": {
+        "id": "T66",
+        "weighted_jaccard": 0.0815
+      },
+      "new": {
+        "id": "T277",
+        "weighted_jaccard": 0.1121
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "old",
+        "T66"
+      ],
+      [
+        "new",
+        "T263"
+      ],
+      [
+        "new",
+        "T264"
+      ],
+      [
+        "new",
+        "T265"
+      ],
+      [
+        "new",
+        "T266"
+      ],
+      [
+        "new",
+        "T269"
+      ],
+      [
+        "new",
+        "T270"
+      ]
+    ]
+  },
+  {
+    "id": "T269",
+    "highest_by_collection": {
+      "train": {
+        "id": "arrow-py__arrow.1d70d009.func_pm_ctrl_shuffle__w2wwhvze",
+        "weighted_jaccard": 0.0166
+      },
+      "old": {
+        "id": "T66",
+        "weighted_jaccard": 0.0831
+      },
+      "new": {
+        "id": "T263",
+        "weighted_jaccard": 0.1109
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "old",
+        "T66"
+      ],
+      [
+        "new",
+        "T263"
+      ],
+      [
+        "new",
+        "T264"
+      ],
+      [
+        "new",
+        "T265"
+      ],
+      [
+        "new",
+        "T266"
+      ],
+      [
+        "new",
+        "T268"
+      ],
+      [
+        "new",
+        "T270"
+      ]
+    ]
+  },
+  {
+    "id": "T270",
+    "highest_by_collection": {
+      "train": {
+        "id": "marshmallow-code__apispec.8b421526.func_pm_ctrl_invert_if__sfjed7bx",
+        "weighted_jaccard": 0.0235
+      },
+      "old": {
+        "id": "T66",
+        "weighted_jaccard": 0.0854
+      },
+      "new": {
+        "id": "T268",
+        "weighted_jaccard": 0.1075
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "old",
+        "T66"
+      ],
+      [
+        "new",
+        "T263"
+      ],
+      [
+        "new",
+        "T264"
+      ],
+      [
+        "new",
+        "T265"
+      ],
+      [
+        "new",
+        "T266"
+      ],
+      [
+        "new",
+        "T268"
+      ],
+      [
+        "new",
+        "T269"
+      ]
+    ]
+  },
+  {
+    "id": "T271",
+    "highest_by_collection": {
+      "train": {
+        "id": "tox-dev__pipdeptree.c31b6418.func_pm_op_swap__658r9qmj",
+        "weighted_jaccard": 0.0195
+      },
+      "old": {
+        "id": "T10",
+        "weighted_jaccard": 0.097
+      },
+      "new": {
+        "id": "T289",
+        "weighted_jaccard": 0.1072
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T272"
+      ],
+      [
+        "new",
+        "T273"
+      ],
+      [
+        "new",
+        "T274"
+      ],
+      [
+        "new",
+        "T275"
+      ],
+      [
+        "new",
+        "T276"
+      ],
+      [
+        "new",
+        "T277"
+      ],
+      [
+        "new",
+        "T278"
+      ]
+    ]
+  },
+  {
+    "id": "T272",
+    "highest_by_collection": {
+      "train": {
+        "id": "tox-dev__pipdeptree.c31b6418.func_pm_op_swap__658r9qmj",
+        "weighted_jaccard": 0.014
+      },
+      "old": {
+        "id": "T66",
+        "weighted_jaccard": 0.0681
+      },
+      "new": {
+        "id": "T282",
+        "weighted_jaccard": 0.1006
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T271"
+      ],
+      [
+        "new",
+        "T273"
+      ],
+      [
+        "new",
+        "T274"
+      ],
+      [
+        "new",
+        "T275"
+      ],
+      [
+        "new",
+        "T276"
+      ],
+      [
+        "new",
+        "T277"
+      ],
+      [
+        "new",
+        "T278"
+      ]
+    ]
+  },
+  {
+    "id": "T273",
+    "highest_by_collection": {
+      "train": {
+        "id": "agronholm__exceptiongroup.0b4f4937.func_pm_remove_cond__hlnpnnyh",
+        "weighted_jaccard": 0.02
+      },
+      "old": {
+        "id": "T07",
+        "weighted_jaccard": 0.0835
+      },
+      "new": {
+        "id": "T255",
+        "weighted_jaccard": 0.113
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T271"
+      ],
+      [
+        "new",
+        "T272"
+      ],
+      [
+        "new",
+        "T274"
+      ],
+      [
+        "new",
+        "T275"
+      ],
+      [
+        "new",
+        "T276"
+      ],
+      [
+        "new",
+        "T277"
+      ],
+      [
+        "new",
+        "T278"
+      ]
+    ]
+  },
+  {
+    "id": "T274",
+    "highest_by_collection": {
+      "train": {
+        "id": "getmoto__moto.694ce1f4.func_pm_remove_assign__1pw2kzxz",
+        "weighted_jaccard": 0.0256
+      },
+      "old": {
+        "id": "T34",
+        "weighted_jaccard": 0.0679
+      },
+      "new": {
+        "id": "T263",
+        "weighted_jaccard": 0.0983
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T271"
+      ],
+      [
+        "new",
+        "T272"
+      ],
+      [
+        "new",
+        "T273"
+      ],
+      [
+        "new",
+        "T275"
+      ],
+      [
+        "new",
+        "T276"
+      ],
+      [
+        "new",
+        "T277"
+      ],
+      [
+        "new",
+        "T278"
+      ]
+    ]
+  },
+  {
+    "id": "T275",
+    "highest_by_collection": {
+      "train": {
+        "id": "cantools__cantools.0c6a7871.func_pm_remove_assign__7p6mzg0h",
+        "weighted_jaccard": 0.0228
+      },
+      "old": {
+        "id": "T10",
+        "weighted_jaccard": 0.0822
+      },
+      "new": {
+        "id": "T228",
+        "weighted_jaccard": 0.107
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T271"
+      ],
+      [
+        "new",
+        "T272"
+      ],
+      [
+        "new",
+        "T273"
+      ],
+      [
+        "new",
+        "T274"
+      ],
+      [
+        "new",
+        "T276"
+      ],
+      [
+        "new",
+        "T277"
+      ],
+      [
+        "new",
+        "T278"
+      ]
+    ]
+  },
+  {
+    "id": "T276",
+    "highest_by_collection": {
+      "train": {
+        "id": "marshmallow-code__apispec.8b421526.func_pm_ctrl_invert_if__sfjed7bx",
+        "weighted_jaccard": 0.0238
+      },
+      "old": {
+        "id": "T08",
+        "weighted_jaccard": 0.1556
+      },
+      "new": {
+        "id": "T243",
+        "weighted_jaccard": 0.1622
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T271"
+      ],
+      [
+        "new",
+        "T272"
+      ],
+      [
+        "new",
+        "T273"
+      ],
+      [
+        "new",
+        "T274"
+      ],
+      [
+        "new",
+        "T275"
+      ],
+      [
+        "new",
+        "T277"
+      ],
+      [
+        "new",
+        "T278"
+      ]
+    ]
+  },
+  {
+    "id": "T277",
+    "highest_by_collection": {
+      "train": {
+        "id": "john-kurkowski__tldextract.3d1bf184.func_pm_remove_cond__g83pi8sy",
+        "weighted_jaccard": 0.0232
+      },
+      "old": {
+        "id": "T34",
+        "weighted_jaccard": 0.0796
+      },
+      "new": {
+        "id": "T268",
+        "weighted_jaccard": 0.1121
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T271"
+      ],
+      [
+        "new",
+        "T272"
+      ],
+      [
+        "new",
+        "T273"
+      ],
+      [
+        "new",
+        "T274"
+      ],
+      [
+        "new",
+        "T275"
+      ],
+      [
+        "new",
+        "T276"
+      ],
+      [
+        "new",
+        "T278"
+      ]
+    ]
+  },
+  {
+    "id": "T278",
+    "highest_by_collection": {
+      "train": {
+        "id": "kurtmckee__feedparser.cad965a3.func_pm_op_change_const__qlj7fe1z",
+        "weighted_jaccard": 0.0328
+      },
+      "old": {
+        "id": "T07",
+        "weighted_jaccard": 0.0605
+      },
+      "new": {
+        "id": "T270",
+        "weighted_jaccard": 0.0901
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T271"
+      ],
+      [
+        "new",
+        "T272"
+      ],
+      [
+        "new",
+        "T273"
+      ],
+      [
+        "new",
+        "T274"
+      ],
+      [
+        "new",
+        "T275"
+      ],
+      [
+        "new",
+        "T276"
+      ],
+      [
+        "new",
+        "T277"
+      ]
+    ]
+  },
+  {
+    "id": "T279",
+    "highest_by_collection": {
+      "train": {
+        "id": "cookiecutter__cookiecutter.b4451231.pr_1981",
+        "weighted_jaccard": 0.0195
+      },
+      "old": {
+        "id": "T06",
+        "weighted_jaccard": 0.0737
+      },
+      "new": {
+        "id": "T234",
+        "weighted_jaccard": 0.1047
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "old",
+        "T06"
+      ],
+      [
+        "new",
+        "T280"
+      ],
+      [
+        "new",
+        "T281"
+      ],
+      [
+        "new",
+        "T282"
+      ],
+      [
+        "new",
+        "T284"
+      ],
+      [
+        "new",
+        "T288"
+      ],
+      [
+        "new",
+        "T289"
+      ]
+    ]
+  },
+  {
+    "id": "T280",
+    "highest_by_collection": {
+      "train": {
+        "id": "mozillazg__python-pinyin.e42dede5.func_pm_remove_cond__ifdvmg6l",
+        "weighted_jaccard": 0.0251
+      },
+      "old": {
+        "id": "T07",
+        "weighted_jaccard": 0.0716
+      },
+      "new": {
+        "id": "T259",
+        "weighted_jaccard": 0.1077
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "old",
+        "T06"
+      ],
+      [
+        "new",
+        "T279"
+      ],
+      [
+        "new",
+        "T281"
+      ],
+      [
+        "new",
+        "T282"
+      ],
+      [
+        "new",
+        "T284"
+      ],
+      [
+        "new",
+        "T288"
+      ],
+      [
+        "new",
+        "T289"
+      ]
+    ]
+  },
+  {
+    "id": "T281",
+    "highest_by_collection": {
+      "train": {
+        "id": "modin-project__modin.8c7799fd.func_pm_remove_assign__eierb5tm",
+        "weighted_jaccard": 0.0454
+      },
+      "old": {
+        "id": "T60",
+        "weighted_jaccard": 0.0661
+      },
+      "new": {
+        "id": "T265",
+        "weighted_jaccard": 0.1197
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "old",
+        "T06"
+      ],
+      [
+        "new",
+        "T279"
+      ],
+      [
+        "new",
+        "T280"
+      ],
+      [
+        "new",
+        "T282"
+      ],
+      [
+        "new",
+        "T284"
+      ],
+      [
+        "new",
+        "T288"
+      ],
+      [
+        "new",
+        "T289"
+      ]
+    ]
+  },
+  {
+    "id": "T282",
+    "highest_by_collection": {
+      "train": {
+        "id": "encode__starlette.db5063c2.func_pm_ctrl_shuffle__ie8l55b1",
+        "weighted_jaccard": 0.0247
+      },
+      "old": {
+        "id": "T06",
+        "weighted_jaccard": 0.0916
+      },
+      "new": {
+        "id": "T272",
+        "weighted_jaccard": 0.1006
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "old",
+        "T06"
+      ],
+      [
+        "new",
+        "T279"
+      ],
+      [
+        "new",
+        "T280"
+      ],
+      [
+        "new",
+        "T281"
+      ],
+      [
+        "new",
+        "T284"
+      ],
+      [
+        "new",
+        "T288"
+      ],
+      [
+        "new",
+        "T289"
+      ]
+    ]
+  },
+  {
+    "id": "T283",
+    "highest_by_collection": {
+      "train": {
+        "id": "pexpect__ptyprocess.1067dbda.func_pm_op_swap__s2gwmv8x",
+        "weighted_jaccard": 0.0396
+      },
+      "old": {
+        "id": "T57",
+        "weighted_jaccard": 0.0604
+      },
+      "new": {
+        "id": "T232",
+        "weighted_jaccard": 0.2079
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T285"
+      ]
+    ]
+  },
+  {
+    "id": "T284",
+    "highest_by_collection": {
+      "train": {
+        "id": "marshmallow-code__apispec.8b421526.func_pm_ctrl_shuffle__smncs4i8",
+        "weighted_jaccard": 0.0177
+      },
+      "old": {
+        "id": "T52",
+        "weighted_jaccard": 0.0531
+      },
+      "new": {
+        "id": "T279",
+        "weighted_jaccard": 0.0982
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "old",
+        "T06"
+      ],
+      [
+        "new",
+        "T279"
+      ],
+      [
+        "new",
+        "T280"
+      ],
+      [
+        "new",
+        "T281"
+      ],
+      [
+        "new",
+        "T282"
+      ],
+      [
+        "new",
+        "T288"
+      ],
+      [
+        "new",
+        "T289"
+      ]
+    ]
+  },
+  {
+    "id": "T285",
+    "highest_by_collection": {
+      "train": {
+        "id": "encode__starlette.db5063c2.func_pm_op_swap__phhbm20m",
+        "weighted_jaccard": 0.0384
+      },
+      "old": {
+        "id": "T11",
+        "weighted_jaccard": 0.0537
+      },
+      "new": {
+        "id": "T262",
+        "weighted_jaccard": 0.1953
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T283"
+      ]
+    ]
+  },
+  {
+    "id": "T286",
+    "highest_by_collection": {
+      "train": {
+        "id": "awslabs_amazon-kinesis-client-python_pr279",
+        "weighted_jaccard": 0.0179
+      },
+      "old": {
+        "id": "T36",
+        "weighted_jaccard": 0.0705
+      },
+      "new": {
+        "id": "T133",
+        "weighted_jaccard": 0.2859
+      }
+    },
+    "same_repository_leaf": []
+  },
+  {
+    "id": "T287",
+    "highest_by_collection": {
+      "train": {
+        "id": "pdfminer__pdfminer.six.1a8bd2f7.func_pm_remove_loop__q0fmi7se",
+        "weighted_jaccard": 0.0523
+      },
+      "old": {
+        "id": "T18",
+        "weighted_jaccard": 0.0556
+      },
+      "new": {
+        "id": "T262",
+        "weighted_jaccard": 0.2105
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "new",
+        "T262"
+      ]
+    ]
+  },
+  {
+    "id": "T288",
+    "highest_by_collection": {
+      "train": {
+        "id": "kayak__pypika.1c9646f0.func_pm_ctrl_shuffle__vumemcns",
+        "weighted_jaccard": 0.0242
+      },
+      "old": {
+        "id": "T52",
+        "weighted_jaccard": 0.0604
+      },
+      "new": {
+        "id": "T248",
+        "weighted_jaccard": 0.0928
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "old",
+        "T06"
+      ],
+      [
+        "new",
+        "T279"
+      ],
+      [
+        "new",
+        "T280"
+      ],
+      [
+        "new",
+        "T281"
+      ],
+      [
+        "new",
+        "T282"
+      ],
+      [
+        "new",
+        "T284"
+      ],
+      [
+        "new",
+        "T289"
+      ]
+    ]
+  },
+  {
+    "id": "T289",
+    "highest_by_collection": {
+      "train": {
+        "id": "adrienverge__yamllint.8513d9b9.pr_582",
+        "weighted_jaccard": 0.0218
+      },
+      "old": {
+        "id": "T08",
+        "weighted_jaccard": 0.1705
+      },
+      "new": {
+        "id": "T243",
+        "weighted_jaccard": 0.1872
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "old",
+        "T06"
+      ],
+      [
+        "new",
+        "T279"
+      ],
+      [
+        "new",
+        "T280"
+      ],
+      [
+        "new",
+        "T281"
+      ],
+      [
+        "new",
+        "T282"
+      ],
+      [
+        "new",
+        "T284"
+      ],
+      [
+        "new",
+        "T288"
+      ]
+    ]
+  },
+  {
+    "id": "T290",
+    "highest_by_collection": {
+      "train": {
+        "id": "iterative__dvc.1d6ea681.func_pm_remove_cond__d45mhs9f",
+        "weighted_jaccard": 0.0165
+      },
+      "old": {
+        "id": "T10",
+        "weighted_jaccard": 0.0928
+      },
+      "new": {
+        "id": "T228",
+        "weighted_jaccard": 0.1059
+      }
+    },
+    "same_repository_leaf": []
+  },
+  {
+    "id": "T291",
+    "highest_by_collection": {
+      "train": {
+        "id": "pydicom__pydicom.7d361b3d.func_pm_remove_cond__xkr4prjf",
+        "weighted_jaccard": 0.0123
+      },
+      "old": {
+        "id": "T99",
+        "weighted_jaccard": 0.1528
+      },
+      "new": {
+        "id": "T296",
+        "weighted_jaccard": 0.1275
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "old",
+        "T53"
+      ],
+      [
+        "old",
+        "T68"
+      ],
+      [
+        "old",
+        "T69"
+      ],
+      [
+        "old",
+        "T73"
+      ],
+      [
+        "old",
+        "T74"
+      ],
+      [
+        "old",
+        "T98"
+      ],
+      [
+        "old",
+        "T99"
+      ],
+      [
+        "new",
+        "T292"
+      ],
+      [
+        "new",
+        "T293"
+      ],
+      [
+        "new",
+        "T295"
+      ],
+      [
+        "new",
+        "T296"
+      ],
+      [
+        "new",
+        "T297"
+      ],
+      [
+        "new",
+        "T298"
+      ],
+      [
+        "new",
+        "T300"
+      ]
+    ]
+  },
+  {
+    "id": "T292",
+    "highest_by_collection": {
+      "train": {
+        "id": "python-hyper__h11.bed0dd4a.func_pm_remove_cond__dg2tmvcp",
+        "weighted_jaccard": 0.0171
+      },
+      "old": {
+        "id": "T74",
+        "weighted_jaccard": 0.1449
+      },
+      "new": {
+        "id": "T296",
+        "weighted_jaccard": 0.1388
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "old",
+        "T53"
+      ],
+      [
+        "old",
+        "T68"
+      ],
+      [
+        "old",
+        "T69"
+      ],
+      [
+        "old",
+        "T73"
+      ],
+      [
+        "old",
+        "T74"
+      ],
+      [
+        "old",
+        "T98"
+      ],
+      [
+        "old",
+        "T99"
+      ],
+      [
+        "new",
+        "T291"
+      ],
+      [
+        "new",
+        "T293"
+      ],
+      [
+        "new",
+        "T295"
+      ],
+      [
+        "new",
+        "T296"
+      ],
+      [
+        "new",
+        "T297"
+      ],
+      [
+        "new",
+        "T298"
+      ],
+      [
+        "new",
+        "T300"
+      ]
+    ]
+  },
+  {
+    "id": "T293",
+    "highest_by_collection": {
+      "train": {
+        "id": "pdfminer__pdfminer.six.1a8bd2f7.func_pm_op_break_chains__4i60d2xd",
+        "weighted_jaccard": 0.0167
+      },
+      "old": {
+        "id": "T68",
+        "weighted_jaccard": 0.1312
+      },
+      "new": {
+        "id": "T296",
+        "weighted_jaccard": 0.163
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "old",
+        "T53"
+      ],
+      [
+        "old",
+        "T68"
+      ],
+      [
+        "old",
+        "T69"
+      ],
+      [
+        "old",
+        "T73"
+      ],
+      [
+        "old",
+        "T74"
+      ],
+      [
+        "old",
+        "T98"
+      ],
+      [
+        "old",
+        "T99"
+      ],
+      [
+        "new",
+        "T291"
+      ],
+      [
+        "new",
+        "T292"
+      ],
+      [
+        "new",
+        "T295"
+      ],
+      [
+        "new",
+        "T296"
+      ],
+      [
+        "new",
+        "T297"
+      ],
+      [
+        "new",
+        "T298"
+      ],
+      [
+        "new",
+        "T300"
+      ]
+    ]
+  },
+  {
+    "id": "T294",
+    "highest_by_collection": {
+      "train": {
+        "id": "kayak__pypika.1c9646f0.func_pm_ctrl_shuffle__vumemcns",
+        "weighted_jaccard": 0.0176
+      },
+      "old": {
+        "id": "T72",
+        "weighted_jaccard": 0.0746
+      },
+      "new": {
+        "id": "T299",
+        "weighted_jaccard": 0.2519
+      }
+    },
+    "same_repository_leaf": []
+  },
+  {
+    "id": "T295",
+    "highest_by_collection": {
+      "train": {
+        "id": "scanny__python-pptx.278b47b1.func_pm_ctrl_shuffle__8u5gz5v4",
+        "weighted_jaccard": 0.0201
+      },
+      "old": {
+        "id": "T99",
+        "weighted_jaccard": 0.1507
+      },
+      "new": {
+        "id": "T293",
+        "weighted_jaccard": 0.143
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "old",
+        "T53"
+      ],
+      [
+        "old",
+        "T68"
+      ],
+      [
+        "old",
+        "T69"
+      ],
+      [
+        "old",
+        "T73"
+      ],
+      [
+        "old",
+        "T74"
+      ],
+      [
+        "old",
+        "T98"
+      ],
+      [
+        "old",
+        "T99"
+      ],
+      [
+        "new",
+        "T291"
+      ],
+      [
+        "new",
+        "T292"
+      ],
+      [
+        "new",
+        "T293"
+      ],
+      [
+        "new",
+        "T296"
+      ],
+      [
+        "new",
+        "T297"
+      ],
+      [
+        "new",
+        "T298"
+      ],
+      [
+        "new",
+        "T300"
+      ]
+    ]
+  },
+  {
+    "id": "T296",
+    "highest_by_collection": {
+      "train": {
+        "id": "pydicom__pydicom.7d361b3d.func_pm_remove_cond__xkr4prjf",
+        "weighted_jaccard": 0.0177
+      },
+      "old": {
+        "id": "T68",
+        "weighted_jaccard": 0.1316
+      },
+      "new": {
+        "id": "T293",
+        "weighted_jaccard": 0.163
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "old",
+        "T53"
+      ],
+      [
+        "old",
+        "T68"
+      ],
+      [
+        "old",
+        "T69"
+      ],
+      [
+        "old",
+        "T73"
+      ],
+      [
+        "old",
+        "T74"
+      ],
+      [
+        "old",
+        "T98"
+      ],
+      [
+        "old",
+        "T99"
+      ],
+      [
+        "new",
+        "T291"
+      ],
+      [
+        "new",
+        "T292"
+      ],
+      [
+        "new",
+        "T293"
+      ],
+      [
+        "new",
+        "T295"
+      ],
+      [
+        "new",
+        "T297"
+      ],
+      [
+        "new",
+        "T298"
+      ],
+      [
+        "new",
+        "T300"
+      ]
+    ]
+  },
+  {
+    "id": "T297",
+    "highest_by_collection": {
+      "train": {
+        "id": "django__channels.a144b4b8.func_pm_ctrl_invert_if__duxuc5zq",
+        "weighted_jaccard": 0.0161
+      },
+      "old": {
+        "id": "T99",
+        "weighted_jaccard": 0.065
+      },
+      "new": {
+        "id": "T293",
+        "weighted_jaccard": 0.0815
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "old",
+        "T53"
+      ],
+      [
+        "old",
+        "T68"
+      ],
+      [
+        "old",
+        "T69"
+      ],
+      [
+        "old",
+        "T73"
+      ],
+      [
+        "old",
+        "T74"
+      ],
+      [
+        "old",
+        "T98"
+      ],
+      [
+        "old",
+        "T99"
+      ],
+      [
+        "new",
+        "T291"
+      ],
+      [
+        "new",
+        "T292"
+      ],
+      [
+        "new",
+        "T293"
+      ],
+      [
+        "new",
+        "T295"
+      ],
+      [
+        "new",
+        "T296"
+      ],
+      [
+        "new",
+        "T298"
+      ],
+      [
+        "new",
+        "T300"
+      ]
+    ]
+  },
+  {
+    "id": "T298",
+    "highest_by_collection": {
+      "train": {
+        "id": "pydicom__pydicom.7d361b3d.func_pm_remove_cond__xkr4prjf",
+        "weighted_jaccard": 0.0138
+      },
+      "old": {
+        "id": "T99",
+        "weighted_jaccard": 0.159
+      },
+      "new": {
+        "id": "T293",
+        "weighted_jaccard": 0.1239
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "old",
+        "T53"
+      ],
+      [
+        "old",
+        "T68"
+      ],
+      [
+        "old",
+        "T69"
+      ],
+      [
+        "old",
+        "T73"
+      ],
+      [
+        "old",
+        "T74"
+      ],
+      [
+        "old",
+        "T98"
+      ],
+      [
+        "old",
+        "T99"
+      ],
+      [
+        "new",
+        "T291"
+      ],
+      [
+        "new",
+        "T292"
+      ],
+      [
+        "new",
+        "T293"
+      ],
+      [
+        "new",
+        "T295"
+      ],
+      [
+        "new",
+        "T296"
+      ],
+      [
+        "new",
+        "T297"
+      ],
+      [
+        "new",
+        "T300"
+      ]
+    ]
+  },
+  {
+    "id": "T299",
+    "highest_by_collection": {
+      "train": {
+        "id": "cantools__cantools.0c6a7871.func_pm_remove_assign__7lkcr6a8",
+        "weighted_jaccard": 0.0203
+      },
+      "old": {
+        "id": "T79",
+        "weighted_jaccard": 0.0781
+      },
+      "new": {
+        "id": "T118",
+        "weighted_jaccard": 0.2623
+      }
+    },
+    "same_repository_leaf": []
+  },
+  {
+    "id": "T300",
+    "highest_by_collection": {
+      "train": {
+        "id": "joke2k__faker.8b401a7d.func_pm_remove_assign__1m4ki321",
+        "weighted_jaccard": 0.0179
+      },
+      "old": {
+        "id": "T99",
+        "weighted_jaccard": 0.0994
+      },
+      "new": {
+        "id": "T298",
+        "weighted_jaccard": 0.094
+      }
+    },
+    "same_repository_leaf": [
+      [
+        "old",
+        "T53"
+      ],
+      [
+        "old",
+        "T68"
+      ],
+      [
+        "old",
+        "T69"
+      ],
+      [
+        "old",
+        "T73"
+      ],
+      [
+        "old",
+        "T74"
+      ],
+      [
+        "old",
+        "T98"
+      ],
+      [
+        "old",
+        "T99"
+      ],
+      [
+        "new",
+        "T291"
+      ],
+      [
+        "new",
+        "T292"
+      ],
+      [
+        "new",
+        "T293"
+      ],
+      [
+        "new",
+        "T295"
+      ],
+      [
+        "new",
+        "T296"
+      ],
+      [
+        "new",
+        "T297"
+      ],
+      [
+        "new",
+        "T298"
+      ]
+    ]
+  }
+]

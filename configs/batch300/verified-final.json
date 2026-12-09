@@ -1,0 +1,14 @@
+{
+  "total": 300,
+  "added": 200,
+  "harbor": "0.26.0",
+  "unchanged_old_files": 1588,
+  "original_manifest_hashes": 1588,
+  "static_task_parse": 200,
+  "sources": {
+    "DeNovoSWE": 83,
+    "SWE-smith": 117
+  },
+  "new_model_trials": 0,
+  "new_runtime_controls": 0
+}

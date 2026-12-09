@@ -1,0 +1,29 @@
+{
+  "单位": "KiB 按 1024 字节；项目及各目录分别独立运行 du -sk。",
+  "project_before_KiB": 584864,
+  "project_after_KiB": 625384,
+  "project_delta_KiB": 40520,
+  "project_delta_MiB": 39.57,
+  "new_directory_KiB": {
+    "tasks": 37980,
+    "configs": 2468,
+    "docs": 72
+  },
+  "workspace_before_KiB": 120,
+  "workspace_after_KiB": 120,
+  "volume_available_before_KiB": 195688932,
+  "volume_available_after_cleanup_KiB": 195639144,
+  "volume_note": "整卷可用空间受同期其他文件写入影响；本次交付增量采用项目目录差值。",
+  "docker_before_and_after": {
+    "images": 225,
+    "image_size_GB": 90.74,
+    "containers": 7,
+    "build_cache_entries": 955,
+    "build_cache_GB": 14.44
+  },
+  "image_layers_downloaded": 0,
+  "images_built_or_removed": 0,
+  "training_additions": 0,
+  "intermediate_paths_remaining": 0,
+  "cleanup_scope": "本轮缓存、候补题包、临时工作树及上轮本任务专用试筛缓存；共享 Docker 资源保留。"
+}

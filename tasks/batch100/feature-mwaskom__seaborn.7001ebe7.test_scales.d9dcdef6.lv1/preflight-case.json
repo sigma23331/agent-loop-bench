@@ -1,0 +1,15 @@
+{
+  "id": "feature-mwaskom__seaborn.7001ebe7.test_scales.d9dcdef6.lv1",
+  "path": "tasks/batch100/feature-mwaskom__seaborn.7001ebe7.test_scales.d9dcdef6.lv1",
+  "workspace": "/testbed",
+  "python": "/usr/local/bin/python",
+  "kind": "pytest",
+  "reference_available": true,
+  "base_image": "agent-loop-batch100-deps:seaborn",
+  "created_at": "2026-11-27T07:16:05.286941+00:00",
+  "model_calls": 0,
+  "global_target_modules": [
+    "seaborn"
+  ],
+  "base_image_id": "sha256:cce19c1e88c314f24529fbf10e99c1a164baea0ebe2c4943eb4e3ee1a6a27d0f"
+}

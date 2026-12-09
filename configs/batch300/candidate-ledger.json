@@ -1,0 +1,2585 @@
+[
+  {
+    "instance_id": "langchain-ai_langgraph-supervisor-py_pr184",
+    "source": "DeNovoSWE",
+    "repository": "langchain-ai/langgraph-supervisor-py",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "singer-io_singer-python_pr183",
+    "source": "DeNovoSWE",
+    "repository": "singer-io/singer-python",
+    "difficulty": "hard",
+    "status": "selected",
+    "display_id": "T166",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "kevin1024_pytest-httpbin_pr80",
+    "source": "DeNovoSWE",
+    "repository": "kevin1024/pytest-httpbin",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T102",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "posthog_drf-exceptions-hog_pr39",
+    "source": "DeNovoSWE",
+    "repository": "posthog/drf-exceptions-hog",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T101",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "blake-r_pytest-durations_pr36",
+    "source": "DeNovoSWE",
+    "repository": "blake-r/pytest-durations",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "mapbox_mercantile_pr130",
+    "source": "DeNovoSWE",
+    "repository": "mapbox/mercantile",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "pallets-eco_flask-pydantic_pr50",
+    "source": "DeNovoSWE",
+    "repository": "pallets-eco/flask-pydantic",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "simonw_csvs-to-sqlite_pr81",
+    "source": "DeNovoSWE",
+    "repository": "simonw/csvs-to-sqlite",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "hinthornw_dydantic_pr4",
+    "source": "DeNovoSWE",
+    "repository": "hinthornw/dydantic",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "alexis-benoist_eralchemy_pr120",
+    "source": "DeNovoSWE",
+    "repository": "alexis-benoist/eralchemy",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "wireservice_agate-sql_pr42",
+    "source": "DeNovoSWE",
+    "repository": "wireservice/agate-sql",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "reagento_adaptix_pr8",
+    "source": "DeNovoSWE",
+    "repository": "reagento/adaptix",
+    "difficulty": "hard",
+    "status": "selected",
+    "display_id": "T258",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "sceptre_sceptre-file-resolver_pr5",
+    "source": "DeNovoSWE",
+    "repository": "sceptre/sceptre-file-resolver",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T256",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "gorakhargosh_watchdog_pr1102",
+    "source": "DeNovoSWE",
+    "repository": "gorakhargosh/watchdog",
+    "difficulty": "hard",
+    "status": "selected",
+    "display_id": "T152",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "denisart_graphql-query_pr41",
+    "source": "DeNovoSWE",
+    "repository": "denisart/graphql-query",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "serge-sans-paille_beniget_pr142",
+    "source": "DeNovoSWE",
+    "repository": "serge-sans-paille/beniget",
+    "difficulty": "hard",
+    "status": "selected",
+    "display_id": "T144",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "thiagokokada_nix-alien_pr126",
+    "source": "DeNovoSWE",
+    "repository": "thiagokokada/nix-alien",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "piskvorky_sqlitedict_pr161",
+    "source": "DeNovoSWE",
+    "repository": "piskvorky/sqlitedict",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "masaccio_compact-json_pr30",
+    "source": "DeNovoSWE",
+    "repository": "masaccio/compact-json",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T162",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "zalmane_copybook_pr19",
+    "source": "DeNovoSWE",
+    "repository": "zalmane/copybook",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T275",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "home-assistant-libs_voluptuous-openapi_pr66",
+    "source": "DeNovoSWE",
+    "repository": "home-assistant-libs/voluptuous-openapi",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "kpfleming_jinjanator-plugins_pr29",
+    "source": "DeNovoSWE",
+    "repository": "kpfleming/jinjanator-plugins",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T298",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "wheerd_multiset_pr138",
+    "source": "DeNovoSWE",
+    "repository": "wheerd/multiset",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "jwodder_click-loglevel_pr17",
+    "source": "DeNovoSWE",
+    "repository": "jwodder/click-loglevel",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T168",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "s4v4g3_otel-extensions-python_pr7",
+    "source": "DeNovoSWE",
+    "repository": "s4v4g3/otel-extensions-python",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "tolomea_django-auto-prefetch_pr3",
+    "source": "DeNovoSWE",
+    "repository": "tolomea/django-auto-prefetch",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T257",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "stephenhillier_starlette_exporter_pr89",
+    "source": "DeNovoSWE",
+    "repository": "stephenhillier/starlette_exporter",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "scikit-hep_hepunits_pr3",
+    "source": "DeNovoSWE",
+    "repository": "scikit-hep/hepunits",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T206",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "wwrechard_pydlm_pr82",
+    "source": "DeNovoSWE",
+    "repository": "wwrechard/pydlm",
+    "difficulty": "hard",
+    "status": "selected",
+    "display_id": "T271",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "connorferster_handcalcs_pr210",
+    "source": "DeNovoSWE",
+    "repository": "connorferster/handcalcs",
+    "difficulty": "hard",
+    "status": "selected",
+    "display_id": "T267",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "evergreen-ci_evergreen.py_pr138",
+    "source": "DeNovoSWE",
+    "repository": "evergreen-ci/evergreen.py",
+    "difficulty": "hard",
+    "status": "selected",
+    "display_id": "T280",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "alex_rply_pr101",
+    "source": "DeNovoSWE",
+    "repository": "alex/rply",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "ofek_msgspec-click_pr3",
+    "source": "DeNovoSWE",
+    "repository": "ofek/msgspec-click",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T281",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "hynek_prometheus-async_pr85",
+    "source": "DeNovoSWE",
+    "repository": "hynek/prometheus-async",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "breuleux_ovld_pr3",
+    "source": "DeNovoSWE",
+    "repository": "breuleux/ovld",
+    "difficulty": "hard",
+    "status": "selected",
+    "display_id": "T204",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "warpnet_salt-lint_pr236",
+    "source": "DeNovoSWE",
+    "repository": "warpnet/salt-lint",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T196",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "pwwang_python-varname_pr105",
+    "source": "DeNovoSWE",
+    "repository": "pwwang/python-varname",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "ramonhagenaars_typish_pr27",
+    "source": "DeNovoSWE",
+    "repository": "ramonhagenaars/typish",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "janusassetallocation_loman_pr86",
+    "source": "DeNovoSWE",
+    "repository": "janusassetallocation/loman",
+    "difficulty": "hard",
+    "status": "selected",
+    "display_id": "T186",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "dbatten5_maison_pr377",
+    "source": "DeNovoSWE",
+    "repository": "dbatten5/maison",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "georgebv_drf-pydantic_pr43",
+    "source": "DeNovoSWE",
+    "repository": "georgebv/drf-pydantic",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "treasure-data_td-client-python_pr145",
+    "source": "DeNovoSWE",
+    "repository": "treasure-data/td-client-python",
+    "difficulty": "hard",
+    "status": "selected",
+    "display_id": "T175",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "reportportal_agent-python-robotframework_pr120",
+    "source": "DeNovoSWE",
+    "repository": "reportportal/agent-python-robotframework",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T239",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "da4089_simplefix_pr62",
+    "source": "DeNovoSWE",
+    "repository": "da4089/simplefix",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "crusaderky_recursive_diff_pr31",
+    "source": "DeNovoSWE",
+    "repository": "crusaderky/recursive_diff",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "coqui-ai_coqpit_pr19",
+    "source": "DeNovoSWE",
+    "repository": "coqui-ai/coqpit",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T129",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "asottile_tokenize-rt_pr155",
+    "source": "DeNovoSWE",
+    "repository": "asottile/tokenize-rt",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T244",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "sbtinstruments_asyncio-mqtt_pr285",
+    "source": "DeNovoSWE",
+    "repository": "sbtinstruments/asyncio-mqtt",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "feldroy_air_pr273",
+    "source": "DeNovoSWE",
+    "repository": "feldroy/air",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T213",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "kolonialno_django-api-decorator_pr41",
+    "source": "DeNovoSWE",
+    "repository": "kolonialno/django-api-decorator",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "nicklambourne_slackblocks_pr113",
+    "source": "DeNovoSWE",
+    "repository": "nicklambourne/slackblocks",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "mkdocstrings_autorefs_pr50",
+    "source": "DeNovoSWE",
+    "repository": "mkdocstrings/autorefs",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "mtkennerly_dunamai_pr54",
+    "source": "DeNovoSWE",
+    "repository": "mtkennerly/dunamai",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T218",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "localstack_plux_pr34",
+    "source": "DeNovoSWE",
+    "repository": "localstack/plux",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "avian2_jsonmerge_pr29",
+    "source": "DeNovoSWE",
+    "repository": "avian2/jsonmerge",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "gmr_pamqp_pr52",
+    "source": "DeNovoSWE",
+    "repository": "gmr/pamqp",
+    "difficulty": "hard",
+    "status": "selected",
+    "display_id": "T229",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "thesimj_envyaml_pr36",
+    "source": "DeNovoSWE",
+    "repository": "thesimj/envyaml",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T221",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "hakancelikdev_unimport_pr289",
+    "source": "DeNovoSWE",
+    "repository": "hakancelikdev/unimport",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "josheppinette_python-logfmter_pr55",
+    "source": "DeNovoSWE",
+    "repository": "josheppinette/python-logfmter",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T167",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "jwodder_interleave_pr12",
+    "source": "DeNovoSWE",
+    "repository": "jwodder/interleave",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "ionelmc_python-tblib_pr85",
+    "source": "DeNovoSWE",
+    "repository": "ionelmc/python-tblib",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "rasahq_rasa-sdk_pr105",
+    "source": "DeNovoSWE",
+    "repository": "rasahq/rasa-sdk",
+    "difficulty": "hard",
+    "status": "selected",
+    "display_id": "T160",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "wolverdude_genson_pr58",
+    "source": "DeNovoSWE",
+    "repository": "wolverdude/genson",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T203",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "idlesign_vininfo_pr30",
+    "source": "DeNovoSWE",
+    "repository": "idlesign/vininfo",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T155",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "grokzen_pykwalify_pr188",
+    "source": "DeNovoSWE",
+    "repository": "grokzen/pykwalify",
+    "difficulty": "hard",
+    "status": "selected",
+    "display_id": "T212",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "timofurrer_observable_pr12",
+    "source": "DeNovoSWE",
+    "repository": "timofurrer/observable",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T191",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "rustedpy_result_pr185",
+    "source": "DeNovoSWE",
+    "repository": "rustedpy/result",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T124",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "mivek_python-metar-taf-parser_pr73",
+    "source": "DeNovoSWE",
+    "repository": "mivek/python-metar-taf-parser",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T290",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "ludeeus_awesomeversion_pr423",
+    "source": "DeNovoSWE",
+    "repository": "ludeeus/awesomeversion",
+    "difficulty": "hard",
+    "status": "selected",
+    "display_id": "T103",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "bdraco_bluetooth-data-tools_pr155",
+    "source": "DeNovoSWE",
+    "repository": "bdraco/bluetooth-data-tools",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "ultrabug_uhashring_pr14",
+    "source": "DeNovoSWE",
+    "repository": "ultrabug/uhashring",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T192",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "mkdocs_mkdocs-click_pr90",
+    "source": "DeNovoSWE",
+    "repository": "mkdocs/mkdocs-click",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "commit-check_commit-check_pr322",
+    "source": "DeNovoSWE",
+    "repository": "commit-check/commit-check",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "googleapis_proto-plus-python_pr519",
+    "source": "DeNovoSWE",
+    "repository": "googleapis/proto-plus-python",
+    "difficulty": "hard",
+    "status": "selected",
+    "display_id": "T260",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "pytroll_donfig_pr63",
+    "source": "DeNovoSWE",
+    "repository": "pytroll/donfig",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "jakobgm_patito_pr121",
+    "source": "DeNovoSWE",
+    "repository": "jakobgm/patito",
+    "difficulty": "hard",
+    "status": "selected",
+    "display_id": "T199",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "nosarthur_gita_pr288",
+    "source": "DeNovoSWE",
+    "repository": "nosarthur/gita",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T104",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "shiphero_skippy-cov_pr15",
+    "source": "DeNovoSWE",
+    "repository": "shiphero/skippy-cov",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "pyapp-kit_pyconify_pr31",
+    "source": "DeNovoSWE",
+    "repository": "pyapp-kit/pyconify",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T255",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "ofek_binary_pr13",
+    "source": "DeNovoSWE",
+    "repository": "ofek/binary",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T107",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "makinacorpus_django-safedelete_pr243",
+    "source": "DeNovoSWE",
+    "repository": "makinacorpus/django-safedelete",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T138",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "xlwings_jsondiff_pr81",
+    "source": "DeNovoSWE",
+    "repository": "xlwings/jsondiff",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "tsv1_cabina_pr11",
+    "source": "DeNovoSWE",
+    "repository": "tsv1/cabina",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "sarugaku_plette_pr57",
+    "source": "DeNovoSWE",
+    "repository": "sarugaku/plette",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T265",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "rubik_xenon_pr56",
+    "source": "DeNovoSWE",
+    "repository": "rubik/xenon",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "click-contrib_click-option-group_pr50",
+    "source": "DeNovoSWE",
+    "repository": "click-contrib/click-option-group",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "polm_cutlet_pr66",
+    "source": "DeNovoSWE",
+    "repository": "polm/cutlet",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T125",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "matiasb_python-unidiff_pr110",
+    "source": "DeNovoSWE",
+    "repository": "matiasb/python-unidiff",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "fohrloop_wakepy_pr479",
+    "source": "DeNovoSWE",
+    "repository": "fohrloop/wakepy",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T294",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "python-parsy_parsy_pr81",
+    "source": "DeNovoSWE",
+    "repository": "python-parsy/parsy",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "capitalone_datacompy_pr450",
+    "source": "DeNovoSWE",
+    "repository": "capitalone/datacompy",
+    "difficulty": "hard",
+    "status": "selected",
+    "display_id": "T208",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "python-poetry_cleo_pr512",
+    "source": "DeNovoSWE",
+    "repository": "python-poetry/cleo",
+    "difficulty": "hard",
+    "status": "selected",
+    "display_id": "T158",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "python-lsp_pylsp-mypy_pr108",
+    "source": "DeNovoSWE",
+    "repository": "python-lsp/pylsp-mypy",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T282",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "peterbe_premailer_pr261",
+    "source": "DeNovoSWE",
+    "repository": "peterbe/premailer",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T116",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "bluetooth-devices_bleak-retry-connector_pr187",
+    "source": "DeNovoSWE",
+    "repository": "bluetooth-devices/bleak-retry-connector",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "dropbox_pyannotate_pr64",
+    "source": "DeNovoSWE",
+    "repository": "dropbox/pyannotate",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "rollbar_pyrollbar_pr479",
+    "source": "DeNovoSWE",
+    "repository": "rollbar/pyrollbar",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "cesbit_pyleri_pr24",
+    "source": "DeNovoSWE",
+    "repository": "cesbit/pyleri",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "dhatim_python-license-check_pr125",
+    "source": "DeNovoSWE",
+    "repository": "dhatim/python-license-check",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T299",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "shinichi-takii_ddlparse_pr70",
+    "source": "DeNovoSWE",
+    "repository": "shinichi-takii/ddlparse",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "ofek_hatch-vcs_pr95",
+    "source": "DeNovoSWE",
+    "repository": "ofek/hatch-vcs",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "cbornet_blockbuster_pr39",
+    "source": "DeNovoSWE",
+    "repository": "cbornet/blockbuster",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T253",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "facebookresearch_clusterscope_pr143",
+    "source": "DeNovoSWE",
+    "repository": "facebookresearch/clusterscope",
+    "difficulty": "hard",
+    "status": "selected",
+    "display_id": "T142",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "maximkulkin_lollipop_pr73",
+    "source": "DeNovoSWE",
+    "repository": "maximkulkin/lollipop",
+    "difficulty": "hard",
+    "status": "selected",
+    "display_id": "T159",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "scrapinghub_price-parser_pr72",
+    "source": "DeNovoSWE",
+    "repository": "scrapinghub/price-parser",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "xente_loki-logger-handler_pr43",
+    "source": "DeNovoSWE",
+    "repository": "xente/loki-logger-handler",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "neovim_python-client_pr589",
+    "source": "DeNovoSWE",
+    "repository": "neovim/python-client",
+    "difficulty": "hard",
+    "status": "selected",
+    "display_id": "T123",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "tortoise_aerich_pr7",
+    "source": "DeNovoSWE",
+    "repository": "tortoise/aerich",
+    "difficulty": "hard",
+    "status": "selected",
+    "display_id": "T181",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "sphinx-toolbox_sphinx-pyproject_pr36",
+    "source": "DeNovoSWE",
+    "repository": "sphinx-toolbox/sphinx-pyproject",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T118",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "mrbin99_django-vite_pr160",
+    "source": "DeNovoSWE",
+    "repository": "mrbin99/django-vite",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T150",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "cucumber_cucumber-expressions_pr288",
+    "source": "DeNovoSWE",
+    "repository": "cucumber/cucumber-expressions",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "olzhasar_pytest-watcher_pr29",
+    "source": "DeNovoSWE",
+    "repository": "olzhasar/pytest-watcher",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "durandtibo_minrecord_pr307",
+    "source": "DeNovoSWE",
+    "repository": "durandtibo/minrecord",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "bluetooth-devices_bluetooth-adapters_pr102",
+    "source": "DeNovoSWE",
+    "repository": "bluetooth-devices/bluetooth-adapters",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "gaogaotiantian_objprint_pr121",
+    "source": "DeNovoSWE",
+    "repository": "gaogaotiantian/objprint",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "nickstenning_honcho_pr190",
+    "source": "DeNovoSWE",
+    "repository": "nickstenning/honcho",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T195",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "goodmami_wn_pr288",
+    "source": "DeNovoSWE",
+    "repository": "goodmami/wn",
+    "difficulty": "hard",
+    "status": "selected",
+    "display_id": "T245",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "python-tap_tappy_pr163",
+    "source": "DeNovoSWE",
+    "repository": "python-tap/tappy",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "westerndigitalcorporation_pyvcd_pr18",
+    "source": "DeNovoSWE",
+    "repository": "westerndigitalcorporation/pyvcd",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T137",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "realpython_codetiming_pr50",
+    "source": "DeNovoSWE",
+    "repository": "realpython/codetiming",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T141",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "developmentseed_geojson-pydantic_pr175",
+    "source": "DeNovoSWE",
+    "repository": "developmentseed/geojson-pydantic",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T133",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "robotframework_pythonlibcore_pr150",
+    "source": "DeNovoSWE",
+    "repository": "robotframework/pythonlibcore",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "niedakh_pqdm_pr179",
+    "source": "DeNovoSWE",
+    "repository": "niedakh/pqdm",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T154",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "awslabs_aws-embedded-metrics-python_pr113",
+    "source": "DeNovoSWE",
+    "repository": "awslabs/aws-embedded-metrics-python",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T201",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "aws-samples_amazon-textract-response-parser_pr181",
+    "source": "DeNovoSWE",
+    "repository": "aws-samples/amazon-textract-response-parser",
+    "difficulty": "hard",
+    "status": "selected",
+    "display_id": "T286",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "contentful_contentful-management.py_pr119",
+    "source": "DeNovoSWE",
+    "repository": "contentful/contentful-management.py",
+    "difficulty": "hard",
+    "status": "selected",
+    "display_id": "T237",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "aio-libs_aioodbc_pr289",
+    "source": "DeNovoSWE",
+    "repository": "aio-libs/aioodbc",
+    "difficulty": "hard",
+    "status": "selected",
+    "display_id": "T164",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "silx-kit_h5grove_pr105",
+    "source": "DeNovoSWE",
+    "repository": "silx-kit/h5grove",
+    "difficulty": "hard",
+    "status": "selected",
+    "display_id": "T110",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "maximtrp_scikit-posthocs_pr72",
+    "source": "DeNovoSWE",
+    "repository": "maximtrp/scikit-posthocs",
+    "difficulty": "hard",
+    "status": "selected",
+    "display_id": "T113",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "openqasm_oqpy_pr103",
+    "source": "DeNovoSWE",
+    "repository": "openqasm/oqpy",
+    "difficulty": "hard",
+    "status": "selected",
+    "display_id": "T131",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "kludex_mangum_pr280",
+    "source": "DeNovoSWE",
+    "repository": "Kludex/mangum",
+    "difficulty": "hard",
+    "status": "selected",
+    "display_id": "T292",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "geomet_geomet_pr103",
+    "source": "DeNovoSWE",
+    "repository": "geomet/geomet",
+    "difficulty": "hard",
+    "status": "selected",
+    "display_id": "T140",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "bambinos_formulae_pr115",
+    "source": "DeNovoSWE",
+    "repository": "bambinos/formulae",
+    "difficulty": "hard",
+    "status": "selected",
+    "display_id": "T210",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "virtuslab_git-machete_pr839",
+    "source": "DeNovoSWE",
+    "repository": "virtuslab/git-machete",
+    "difficulty": "hard",
+    "status": "selected",
+    "display_id": "T227",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "matan1008_pykdebugparser_pr20",
+    "source": "DeNovoSWE",
+    "repository": "matan1008/pykdebugparser",
+    "difficulty": "hard",
+    "status": "selected",
+    "display_id": "T177",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "bczsalba_pytermgui_pr122",
+    "source": "DeNovoSWE",
+    "repository": "bczsalba/pytermgui",
+    "difficulty": "hard",
+    "status": "selected",
+    "display_id": "T261",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "formencode_formencode_pr184",
+    "source": "DeNovoSWE",
+    "repository": "formencode/formencode",
+    "difficulty": "hard",
+    "status": "selected",
+    "display_id": "T197",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "robotools_fontmath_pr177",
+    "source": "DeNovoSWE",
+    "repository": "robotools/fontmath",
+    "difficulty": "hard",
+    "status": "selected",
+    "display_id": "T274",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "assertpy_assertpy_pr152",
+    "source": "DeNovoSWE",
+    "repository": "assertpy/assertpy",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "syrusakbary_promise_pr76",
+    "source": "DeNovoSWE",
+    "repository": "syrusakbary/promise",
+    "difficulty": "hard",
+    "status": "selected",
+    "display_id": "T246",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "pre-commit_pre-commit-hooks_pr1202",
+    "source": "DeNovoSWE",
+    "repository": "pre-commit/pre-commit-hooks",
+    "difficulty": "hard",
+    "status": "selected",
+    "display_id": "T248",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "clemense_yourdfpy_pr51",
+    "source": "DeNovoSWE",
+    "repository": "clemense/yourdfpy",
+    "difficulty": "hard",
+    "status": "selected",
+    "display_id": "T148",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "cknd__stackprinter.219fcc52.func_pm_remove_cond__jzvgpr4p",
+    "source": "SWE-smith",
+    "repository": "cknd/stackprinter",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T106",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "cool-RR__PySnooper.57472b46.func_basic__yv7g4o9e",
+    "source": "SWE-smith",
+    "repository": "cool-rr/pysnooper",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T151",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "facebookresearch__fvcore.a491d5b9.combine_file__s4s6z0sh",
+    "source": "SWE-smith",
+    "repository": "facebookresearch/fvcore",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "gruns__furl.da386f68.func_pm_ctrl_shuffle__3opgaxjl",
+    "source": "SWE-smith",
+    "repository": "gruns/furl",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T153",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "gruns__icecream.f76fef56.func_pm_ctrl_invert_if__7iujb6a9",
+    "source": "SWE-smith",
+    "repository": "gruns/icecream",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T220",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "HIPS__autograd.ac044f0d.lm_rewrite__kx535eel",
+    "source": "SWE-smith",
+    "repository": "hips/autograd",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T185",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "Instagram__MonkeyType.70c3acf6.func_pm_op_change__hi4uofav",
+    "source": "SWE-smith",
+    "repository": "instagram/monkeytype",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T297",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "jsvine__pdfplumber.02ff4313.func_pm_remove_assign__cl8sxf3o",
+    "source": "SWE-smith",
+    "repository": "jsvine/pdfplumber",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T170",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "pyparsing__pyparsing.533adf47.func_basic__cjyrb40k",
+    "source": "SWE-smith",
+    "repository": "pyparsing/pyparsing",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "scrapy__scrapy.35212ec5.lm_rewrite__1mg9kzev",
+    "source": "SWE-smith",
+    "repository": "scrapy/scrapy",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "cknd__stackprinter.219fcc52.combine_file__9dca7cdg",
+    "source": "SWE-smith",
+    "repository": "cknd/stackprinter",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "cool-RR__PySnooper.57472b46.combine_file__wbzfwl4w",
+    "source": "SWE-smith",
+    "repository": "cool-rr/pysnooper",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T132",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "facebookresearch__fvcore.a491d5b9.func_basic__22og2iis",
+    "source": "SWE-smith",
+    "repository": "facebookresearch/fvcore",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T187",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "gruns__furl.da386f68.func_basic__huo0f0sq",
+    "source": "SWE-smith",
+    "repository": "gruns/furl",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T119",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "gruns__icecream.f76fef56.func_pm_ctrl_shuffle__3dkw6kmj",
+    "source": "SWE-smith",
+    "repository": "gruns/icecream",
+    "difficulty": "easy",
+    "status": "excluded_near_duplicate",
+    "display_id": null,
+    "reason": "IceCream 输出组装中的局部变量初始化缺陷，与另一同仓条目目标相近；降为替补。 对照 gruns__icecream.f76fef56.func_pm_ctrl_shuffle__z95tfg9w"
+  },
+  {
+    "instance_id": "HIPS__autograd.ac044f0d.lm_rewrite__zmt92fhi",
+    "source": "SWE-smith",
+    "repository": "hips/autograd",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T135",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "Instagram__MonkeyType.70c3acf6.func_pm_remove_assign__2h68nc6b",
+    "source": "SWE-smith",
+    "repository": "instagram/monkeytype",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T112",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "jsvine__pdfplumber.02ff4313.func_pm_ctrl_invert_if__2sl4zapi",
+    "source": "SWE-smith",
+    "repository": "jsvine/pdfplumber",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T230",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "pyparsing__pyparsing.533adf47.combine_file__8qpr32v3",
+    "source": "SWE-smith",
+    "repository": "pyparsing/pyparsing",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "scrapy__scrapy.35212ec5.func_pm_class_rm_funcs__ljdcisko",
+    "source": "SWE-smith",
+    "repository": "scrapy/scrapy",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T251",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "cknd__stackprinter.219fcc52.combine_file__ari1pvlw",
+    "source": "SWE-smith",
+    "repository": "cknd/stackprinter",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T183",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "cool-RR__PySnooper.57472b46.combine_file__ulha4ne4",
+    "source": "SWE-smith",
+    "repository": "cool-rr/pysnooper",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "facebookresearch__fvcore.a491d5b9.combine_file__lkhvv373",
+    "source": "SWE-smith",
+    "repository": "facebookresearch/fvcore",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T136",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "gruns__furl.da386f68.func_basic__ofw6qkh3",
+    "source": "SWE-smith",
+    "repository": "gruns/furl",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T143",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "gruns__icecream.f76fef56.lm_rewrite__t4ny5zfz",
+    "source": "SWE-smith",
+    "repository": "gruns/icecream",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T263",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "HIPS__autograd.ac044f0d.lm_rewrite__rvw481ak",
+    "source": "SWE-smith",
+    "repository": "hips/autograd",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T238",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "Instagram__MonkeyType.70c3acf6.pr_106",
+    "source": "SWE-smith",
+    "repository": "instagram/monkeytype",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T179",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "jsvine__pdfplumber.02ff4313.func_pm_ctrl_shuffle__ndkceq3f",
+    "source": "SWE-smith",
+    "repository": "jsvine/pdfplumber",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T268",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "pyparsing__pyparsing.533adf47.func_basic__9fc57jao",
+    "source": "SWE-smith",
+    "repository": "pyparsing/pyparsing",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T242",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "scrapy__scrapy.35212ec5.func_pm_ctrl_invert_if__g163t06r",
+    "source": "SWE-smith",
+    "repository": "scrapy/scrapy",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T272",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "cknd__stackprinter.219fcc52.combine_file__md7w9ci8",
+    "source": "SWE-smith",
+    "repository": "cknd/stackprinter",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T105",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "cool-RR__PySnooper.57472b46.combine_file__271yh19z",
+    "source": "SWE-smith",
+    "repository": "cool-rr/pysnooper",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T180",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "facebookresearch__fvcore.a491d5b9.lm_rewrite__xf1uoaqp",
+    "source": "SWE-smith",
+    "repository": "facebookresearch/fvcore",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T300",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "gruns__furl.da386f68.func_basic__3r8o0mph",
+    "source": "SWE-smith",
+    "repository": "gruns/furl",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T283",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "gruns__icecream.f76fef56.lm_rewrite__qcka30da",
+    "source": "SWE-smith",
+    "repository": "gruns/icecream",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T243",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "HIPS__autograd.ac044f0d.lm_rewrite__itqin8qh",
+    "source": "SWE-smith",
+    "repository": "hips/autograd",
+    "difficulty": "hard",
+    "status": "selected",
+    "display_id": "T241",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "Instagram__MonkeyType.70c3acf6.pr_304",
+    "source": "SWE-smith",
+    "repository": "instagram/monkeytype",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T215",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "jsvine__pdfplumber.02ff4313.lm_rewrite__fw6wobjn",
+    "source": "SWE-smith",
+    "repository": "jsvine/pdfplumber",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "pyparsing__pyparsing.533adf47.func_basic__a2bscwf4",
+    "source": "SWE-smith",
+    "repository": "pyparsing/pyparsing",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T266",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "scrapy__scrapy.35212ec5.lm_rewrite__sdwcoseh",
+    "source": "SWE-smith",
+    "repository": "scrapy/scrapy",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T147",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "cknd__stackprinter.219fcc52.func_basic__9xmxb33w",
+    "source": "SWE-smith",
+    "repository": "cknd/stackprinter",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "cool-RR__PySnooper.57472b46.lm_rewrite__mbpu9f4n",
+    "source": "SWE-smith",
+    "repository": "cool-rr/pysnooper",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T216",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "facebookresearch__fvcore.a491d5b9.lm_rewrite__mynbot4f",
+    "source": "SWE-smith",
+    "repository": "facebookresearch/fvcore",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T111",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "gruns__furl.da386f68.func_basic__d8jvbpx9",
+    "source": "SWE-smith",
+    "repository": "gruns/furl",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T114",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "gruns__icecream.f76fef56.lm_rewrite__8crq4shx",
+    "source": "SWE-smith",
+    "repository": "gruns/icecream",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T259",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "HIPS__autograd.ac044f0d.lm_rewrite__q4i5w13g",
+    "source": "SWE-smith",
+    "repository": "hips/autograd",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T219",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "Instagram__MonkeyType.70c3acf6.pr_61",
+    "source": "SWE-smith",
+    "repository": "instagram/monkeytype",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "jsvine__pdfplumber.02ff4313.func_pm_remove_cond__04bap4sh",
+    "source": "SWE-smith",
+    "repository": "jsvine/pdfplumber",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T226",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "pyparsing__pyparsing.533adf47.combine_file__cej27pp2",
+    "source": "SWE-smith",
+    "repository": "pyparsing/pyparsing",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T146",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "scrapy__scrapy.35212ec5.combine_file__vrp5gh0x",
+    "source": "SWE-smith",
+    "repository": "scrapy/scrapy",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T222",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "cknd__stackprinter.219fcc52.lm_rewrite__4yfvlq78",
+    "source": "SWE-smith",
+    "repository": "cknd/stackprinter",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "cool-RR__PySnooper.57472b46.pr_240",
+    "source": "SWE-smith",
+    "repository": "cool-rr/pysnooper",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T190",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "facebookresearch__fvcore.a491d5b9.func_pm_ctrl_shuffle__kd43vy4l",
+    "source": "SWE-smith",
+    "repository": "facebookresearch/fvcore",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T209",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "gruns__furl.da386f68.func_pm_ctrl_invert_if__dwkux7wb",
+    "source": "SWE-smith",
+    "repository": "gruns/furl",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T214",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "gruns__icecream.f76fef56.lm_rewrite__4ywd9pvr",
+    "source": "SWE-smith",
+    "repository": "gruns/icecream",
+    "difficulty": "medium",
+    "status": "excluded_near_duplicate",
+    "display_id": null,
+    "reason": "同仓近重复，已覆盖于 gruns__icecream.f76fef56.lm_rewrite__8crq4shx。和长参数变体共享输出终态及大量测试。F2P 交集 6，并集 8。"
+  },
+  {
+    "instance_id": "HIPS__autograd.ac044f0d.lm_rewrite__62xrpn0x",
+    "source": "SWE-smith",
+    "repository": "hips/autograd",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T250",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "Instagram__MonkeyType.70c3acf6.pr_172",
+    "source": "SWE-smith",
+    "repository": "instagram/monkeytype",
+    "difficulty": "hard",
+    "status": "selected",
+    "display_id": "T139",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "jsvine__pdfplumber.02ff4313.lm_rewrite__yr6s42or",
+    "source": "SWE-smith",
+    "repository": "jsvine/pdfplumber",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T287",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "pyparsing__pyparsing.533adf47.func_basic__b0k09noy",
+    "source": "SWE-smith",
+    "repository": "pyparsing/pyparsing",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T178",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "scrapy__scrapy.35212ec5.func_pm_remove_cond__pjogstll",
+    "source": "SWE-smith",
+    "repository": "scrapy/scrapy",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T233",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "cknd__stackprinter.219fcc52.func_pm_ctrl_shuffle__n3tlukn5",
+    "source": "SWE-smith",
+    "repository": "cknd/stackprinter",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T207",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "cool-RR__PySnooper.57472b46.lm_rewrite__o1z20wzv",
+    "source": "SWE-smith",
+    "repository": "cool-rr/pysnooper",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T121",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "facebookresearch__fvcore.a491d5b9.combine_file__0e71vue2",
+    "source": "SWE-smith",
+    "repository": "facebookresearch/fvcore",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T161",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "gruns__furl.da386f68.func_basic__uint31vs",
+    "source": "SWE-smith",
+    "repository": "gruns/furl",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T130",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "gruns__icecream.f76fef56.lm_rewrite__wqro9g2d",
+    "source": "SWE-smith",
+    "repository": "gruns/icecream",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T211",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "HIPS__autograd.ac044f0d.lm_rewrite__ha6ddk9p",
+    "source": "SWE-smith",
+    "repository": "hips/autograd",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T109",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "Instagram__MonkeyType.70c3acf6.func_pm_op_swap__g308uqre",
+    "source": "SWE-smith",
+    "repository": "instagram/monkeytype",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T200",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "jsvine__pdfplumber.02ff4313.func_pm_ctrl_shuffle__otk4qa8j",
+    "source": "SWE-smith",
+    "repository": "jsvine/pdfplumber",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T173",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "pyparsing__pyparsing.533adf47.combine_file__dsi7jva0",
+    "source": "SWE-smith",
+    "repository": "pyparsing/pyparsing",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T236",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "scrapy__scrapy.35212ec5.func_pm_remove_assign__c7swzjwm",
+    "source": "SWE-smith",
+    "repository": "scrapy/scrapy",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T163",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "cknd__stackprinter.219fcc52.func_pm_ctrl_invert_if__i0y1rkni",
+    "source": "SWE-smith",
+    "repository": "cknd/stackprinter",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T234",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "cool-RR__PySnooper.57472b46.lm_rewrite__uhr0jtpa",
+    "source": "SWE-smith",
+    "repository": "cool-rr/pysnooper",
+    "difficulty": "easy",
+    "status": "excluded_near_duplicate",
+    "display_id": null,
+    "reason": "同仓近重复，已覆盖于 cool-RR__PySnooper.57472b46.combine_file__wbzfwl4w。和 max_length 变体共享长度契约及直接截断场景。F2P 交集 10，并集 41。"
+  },
+  {
+    "instance_id": "facebookresearch__fvcore.a491d5b9.lm_rewrite__o8e26lfs",
+    "source": "SWE-smith",
+    "repository": "facebookresearch/fvcore",
+    "difficulty": "easy",
+    "status": "excluded_near_duplicate",
+    "display_id": null,
+    "reason": "同仓近重复，已覆盖于 facebookresearch__fvcore.a491d5b9.lm_rewrite__xf1uoaqp。空输入约束集中在一个损失 API，测试与 smooth_l1 不同，交付共享空张量边界。F2P 交集 0，并集 2。"
+  },
+  {
+    "instance_id": "gruns__furl.da386f68.func_basic__ng6rzcst",
+    "source": "SWE-smith",
+    "repository": "gruns/furl",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T269",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "gruns__icecream.f76fef56.func_pm_ctrl_shuffle__0559gjlc",
+    "source": "SWE-smith",
+    "repository": "gruns/icecream",
+    "difficulty": "easy",
+    "status": "excluded_near_duplicate",
+    "display_id": null,
+    "reason": "同仓近重复，已覆盖于 gruns__icecream.f76fef56.func_pm_ctrl_invert_if__7iujb6a9。同一个 __call__ 可观察返回契约，两份测试集不同且单／多参数交付相同。F2P 交集 1，并集 34。"
+  },
+  {
+    "instance_id": "HIPS__autograd.ac044f0d.lm_rewrite__xavwbpqa",
+    "source": "SWE-smith",
+    "repository": "hips/autograd",
+    "difficulty": "hard",
+    "status": "selected",
+    "display_id": "T188",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "Instagram__MonkeyType.70c3acf6.pr_217",
+    "source": "SWE-smith",
+    "repository": "instagram/monkeytype",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T293",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "jsvine__pdfplumber.02ff4313.func_pm_ctrl_invert_if__w7c4tpz4",
+    "source": "SWE-smith",
+    "repository": "jsvine/pdfplumber",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T277",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "pyparsing__pyparsing.533adf47.combine_file__b756s2rd",
+    "source": "SWE-smith",
+    "repository": "pyparsing/pyparsing",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T252",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "scrapy__scrapy.35212ec5.pr_5760",
+    "source": "SWE-smith",
+    "repository": "scrapy/scrapy",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T249",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "cknd__stackprinter.219fcc52.lm_rewrite__3mnfhdq1",
+    "source": "SWE-smith",
+    "repository": "cknd/stackprinter",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T128",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "cool-RR__PySnooper.57472b46.lm_rewrite__xxcs25kj",
+    "source": "SWE-smith",
+    "repository": "cool-rr/pysnooper",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T157",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "facebookresearch__fvcore.a491d5b9.func_basic__a9ngsm4u",
+    "source": "SWE-smith",
+    "repository": "facebookresearch/fvcore",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T171",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "gruns__furl.da386f68.func_basic__eoi40b3a",
+    "source": "SWE-smith",
+    "repository": "gruns/furl",
+    "difficulty": "easy",
+    "status": "excluded_near_duplicate",
+    "display_id": null,
+    "reason": "furl 中相同的返回自身以支持链式调用修复范式；虽目标类不同，本版降低共享解法密度。 对照 gruns__furl.da386f68.func_basic__huo0f0sq"
+  },
+  {
+    "instance_id": "gruns__icecream.f76fef56.func_pm_ctrl_shuffle__mych2umn",
+    "source": "SWE-smith",
+    "repository": "gruns/icecream",
+    "difficulty": "easy",
+    "status": "excluded_near_duplicate",
+    "display_id": null,
+    "reason": "同仓近重复，已覆盖于 gruns__icecream.f76fef56.lm_rewrite__t4ny5zfz。题面定位未绑定上下文，和另一变体同一可见上下文交付。F2P 交集 6，并集 32。"
+  },
+  {
+    "instance_id": "HIPS__autograd.ac044f0d.lm_rewrite__cy12xl6n",
+    "source": "SWE-smith",
+    "repository": "hips/autograd",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T134",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "Instagram__MonkeyType.70c3acf6.pr_151",
+    "source": "SWE-smith",
+    "repository": "instagram/monkeytype",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "jsvine__pdfplumber.02ff4313.lm_rewrite__ufb03gh2",
+    "source": "SWE-smith",
+    "repository": "jsvine/pdfplumber",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T296",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "pyparsing__pyparsing.533adf47.func_basic__9bbztdlc",
+    "source": "SWE-smith",
+    "repository": "pyparsing/pyparsing",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T254",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "scrapy__scrapy.35212ec5.lm_rewrite__u614y6h5",
+    "source": "SWE-smith",
+    "repository": "scrapy/scrapy",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T189",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "cknd__stackprinter.219fcc52.func_pm_op_break_chains__zw6byg6p",
+    "source": "SWE-smith",
+    "repository": "cknd/stackprinter",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T228",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "cool-RR__PySnooper.57472b46.combine_file__5j6vnmkc",
+    "source": "SWE-smith",
+    "repository": "cool-rr/pysnooper",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T122",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "facebookresearch__fvcore.a491d5b9.lm_rewrite__gr7ocm8u",
+    "source": "SWE-smith",
+    "repository": "facebookresearch/fvcore",
+    "difficulty": "hard",
+    "status": "selected",
+    "display_id": "T126",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "gruns__furl.da386f68.func_basic__affh6me1",
+    "source": "SWE-smith",
+    "repository": "gruns/furl",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T285",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "gruns__icecream.f76fef56.func_pm_remove_assign__0qxyj4dh",
+    "source": "SWE-smith",
+    "repository": "gruns/icecream",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T223",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "HIPS__autograd.ac044f0d.lm_rewrite__sdkm7hu2",
+    "source": "SWE-smith",
+    "repository": "hips/autograd",
+    "difficulty": "hard",
+    "status": "excluded_near_duplicate",
+    "display_id": null,
+    "reason": "同仓近重复，已覆盖于 HIPS__autograd.ac044f0d.lm_rewrite__itqin8qh。与 eigh 变体共享特征分解验收，另有重复数组约束。F2P 交集 6，并集 7。"
+  },
+  {
+    "instance_id": "Instagram__MonkeyType.70c3acf6.pr_148",
+    "source": "SWE-smith",
+    "repository": "instagram/monkeytype",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T270",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "jsvine__pdfplumber.02ff4313.func_pm_op_break_chains__azriwwu6",
+    "source": "SWE-smith",
+    "repository": "jsvine/pdfplumber",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "pyparsing__pyparsing.533adf47.combine_file__w6db3qz4",
+    "source": "SWE-smith",
+    "repository": "pyparsing/pyparsing",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T184",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "scrapy__scrapy.35212ec5.combine_module__v2ktsxkg",
+    "source": "SWE-smith",
+    "repository": "scrapy/scrapy",
+    "difficulty": "hard",
+    "status": "selected",
+    "display_id": "T193",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "cknd__stackprinter.219fcc52.func_pm_op_change__r4mb61ew",
+    "source": "SWE-smith",
+    "repository": "cknd/stackprinter",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T247",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "cool-RR__PySnooper.57472b46.lm_rewrite__g0pq8oow",
+    "source": "SWE-smith",
+    "repository": "cool-rr/pysnooper",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T273",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "facebookresearch__fvcore.a491d5b9.func_pm_class_rm_base__zq9xtdri",
+    "source": "SWE-smith",
+    "repository": "facebookresearch/fvcore",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T264",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "gruns__furl.da386f68.func_basic__jvkgvrku",
+    "source": "SWE-smith",
+    "repository": "gruns/furl",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T217",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "gruns__icecream.f76fef56.func_pm_ctrl_shuffle__z95tfg9w",
+    "source": "SWE-smith",
+    "repository": "gruns/icecream",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T115",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "HIPS__autograd.ac044f0d.lm_rewrite__x43lsuap",
+    "source": "SWE-smith",
+    "repository": "hips/autograd",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T279",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "Instagram__MonkeyType.70c3acf6.func_pm_remove_cond__5t7d91sk",
+    "source": "SWE-smith",
+    "repository": "instagram/monkeytype",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T108",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "jsvine__pdfplumber.02ff4313.func_pm_op_swap__gz6m4u6a",
+    "source": "SWE-smith",
+    "repository": "jsvine/pdfplumber",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T225",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "pyparsing__pyparsing.533adf47.func_basic__5issabxs",
+    "source": "SWE-smith",
+    "repository": "pyparsing/pyparsing",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T291",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "scrapy__scrapy.35212ec5.combine_file__w9rinl5f",
+    "source": "SWE-smith",
+    "repository": "scrapy/scrapy",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T156",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "cknd__stackprinter.219fcc52.combine_file__jydt6akr",
+    "source": "SWE-smith",
+    "repository": "cknd/stackprinter",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T232",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "cool-RR__PySnooper.57472b46.combine_file__hth94s14",
+    "source": "SWE-smith",
+    "repository": "cool-rr/pysnooper",
+    "difficulty": "medium",
+    "status": "excluded_near_duplicate",
+    "display_id": null,
+    "reason": "同仓近重复，已覆盖于 cool-RR__PySnooper.57472b46.combine_file__ulha4ne4。两类索引目标为更广变量追踪变体的子集。F2P 交集 4，并集 5。"
+  },
+  {
+    "instance_id": "facebookresearch__fvcore.a491d5b9.lm_rewrite__hb5qu7fn",
+    "source": "SWE-smith",
+    "repository": "facebookresearch/fvcore",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T169",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "gruns__furl.da386f68.func_basic__zmv8p84h",
+    "source": "SWE-smith",
+    "repository": "gruns/furl",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T240",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "gruns__icecream.f76fef56.func_pm_ctrl_invert_if__u55dm8je",
+    "source": "SWE-smith",
+    "repository": "gruns/icecream",
+    "difficulty": "medium",
+    "status": "excluded_near_duplicate",
+    "display_id": null,
+    "reason": "同仓近重复，已覆盖于 gruns__icecream.f76fef56.lm_rewrite__8crq4shx。与多行／长列表变体共用换行决策和多处 F2P。F2P 交集 6，并集 15。"
+  },
+  {
+    "instance_id": "HIPS__autograd.ac044f0d.lm_rewrite__pdkg065d",
+    "source": "SWE-smith",
+    "repository": "hips/autograd",
+    "difficulty": "hard",
+    "status": "selected",
+    "display_id": "T231",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "Instagram__MonkeyType.70c3acf6.func_pm_op_change_const__zg2496rz",
+    "source": "SWE-smith",
+    "repository": "instagram/monkeytype",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T295",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "jsvine__pdfplumber.02ff4313.lm_rewrite__dbfvmo3i",
+    "source": "SWE-smith",
+    "repository": "jsvine/pdfplumber",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T224",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "pyparsing__pyparsing.533adf47.combine_file__qjk539ms",
+    "source": "SWE-smith",
+    "repository": "pyparsing/pyparsing",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T276",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "scrapy__scrapy.35212ec5.pr_6542",
+    "source": "SWE-smith",
+    "repository": "scrapy/scrapy",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T289",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "cknd__stackprinter.219fcc52.combine_file__eusfx4hz",
+    "source": "SWE-smith",
+    "repository": "cknd/stackprinter",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T278",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "cool-RR__PySnooper.57472b46.combine_file__w5y22mlp",
+    "source": "SWE-smith",
+    "repository": "cool-rr/pysnooper",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T120",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "facebookresearch__fvcore.a491d5b9.lm_rewrite__7t369tsx",
+    "source": "SWE-smith",
+    "repository": "facebookresearch/fvcore",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T176",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "gruns__furl.da386f68.func_basic__71sxm6ak",
+    "source": "SWE-smith",
+    "repository": "gruns/furl",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T174",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "gruns__icecream.f76fef56.lm_rewrite__erunlraa",
+    "source": "SWE-smith",
+    "repository": "gruns/icecream",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T149",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "HIPS__autograd.ac044f0d.lm_rewrite__2qr2vvm9",
+    "source": "SWE-smith",
+    "repository": "hips/autograd",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T198",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "Instagram__MonkeyType.70c3acf6.func_pm_remove_assign__yrpocwq5",
+    "source": "SWE-smith",
+    "repository": "instagram/monkeytype",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T194",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "jsvine__pdfplumber.02ff4313.func_pm_op_change__oz0byeuv",
+    "source": "SWE-smith",
+    "repository": "jsvine/pdfplumber",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T235",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "pyparsing__pyparsing.533adf47.func_basic__2bzkfgau",
+    "source": "SWE-smith",
+    "repository": "pyparsing/pyparsing",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T284",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "scrapy__scrapy.35212ec5.func_pm_ctrl_shuffle__bj0nw9w4",
+    "source": "SWE-smith",
+    "repository": "scrapy/scrapy",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T182",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "cknd__stackprinter.219fcc52.func_pm_remove_assign__p1ymybka",
+    "source": "SWE-smith",
+    "repository": "cknd/stackprinter",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T202",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "cool-RR__PySnooper.57472b46.combine_file__o2g12nrt",
+    "source": "SWE-smith",
+    "repository": "cool-rr/pysnooper",
+    "difficulty": "medium",
+    "status": "excluded_near_duplicate",
+    "display_id": null,
+    "reason": "同仓 PySnooper 的表示规范化及截断任务覆盖相同 get_shortish_repr 路径；本版只留一个。 对照 cool-RR__PySnooper.57472b46.combine_file__wbzfwl4w"
+  },
+  {
+    "instance_id": "facebookresearch__fvcore.a491d5b9.lm_rewrite__pcccevul",
+    "source": "SWE-smith",
+    "repository": "facebookresearch/fvcore",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T165",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "gruns__furl.da386f68.func_pm_remove_cond__hexvhrsq",
+    "source": "SWE-smith",
+    "repository": "gruns/furl",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "HIPS__autograd.ac044f0d.lm_rewrite__i9oqhn25",
+    "source": "SWE-smith",
+    "repository": "hips/autograd",
+    "difficulty": "medium",
+    "status": "excluded_near_duplicate",
+    "display_id": null,
+    "reason": "同仓近重复，已覆盖于 HIPS__autograd.ac044f0d.lm_rewrite__x43lsuap。题面过宽且与多条核心反向传播变体共享大量验收。F2P 交集 169，并集 575。"
+  },
+  {
+    "instance_id": "Instagram__MonkeyType.70c3acf6.func_pm_remove_cond__33cu9hhr",
+    "source": "SWE-smith",
+    "repository": "instagram/monkeytype",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T117",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "jsvine__pdfplumber.02ff4313.func_pm_ctrl_invert_if__ngsgk4s9",
+    "source": "SWE-smith",
+    "repository": "jsvine/pdfplumber",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T262",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "pyparsing__pyparsing.533adf47.func_basic__az7126ma",
+    "source": "SWE-smith",
+    "repository": "pyparsing/pyparsing",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T172",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "scrapy__scrapy.35212ec5.combine_module__mymxyb3a",
+    "source": "SWE-smith",
+    "repository": "scrapy/scrapy",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "cknd__stackprinter.219fcc52.func_pm_remove_cond__tbtz9a36",
+    "source": "SWE-smith",
+    "repository": "cknd/stackprinter",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T288",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "cool-RR__PySnooper.57472b46.func_basic__34cpun9d",
+    "source": "SWE-smith",
+    "repository": "cool-rr/pysnooper",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T127",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "facebookresearch__fvcore.a491d5b9.combine_file__yitwlj3m",
+    "source": "SWE-smith",
+    "repository": "facebookresearch/fvcore",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "gruns__furl.da386f68.func_basic__ywuqjpzc",
+    "source": "SWE-smith",
+    "repository": "gruns/furl",
+    "difficulty": "medium",
+    "status": "reserve",
+    "display_id": null,
+    "reason": "本轮分层配额已满"
+  },
+  {
+    "instance_id": "HIPS__autograd.ac044f0d.lm_rewrite__bkyi80j0",
+    "source": "SWE-smith",
+    "repository": "hips/autograd",
+    "difficulty": "medium",
+    "status": "selected",
+    "display_id": "T145",
+    "reason": "分层及同层仓库覆盖抽取"
+  },
+  {
+    "instance_id": "Instagram__MonkeyType.70c3acf6.pr_127",
+    "source": "SWE-smith",
+    "repository": "instagram/monkeytype",
+    "difficulty": "easy",
+    "status": "selected",
+    "display_id": "T205",
+    "reason": "分层及同层仓库覆盖抽取"
+  }
+]

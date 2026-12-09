@@ -1,0 +1,46 @@
+{
+  "tasks": 50,
+  "model_calls": 0,
+  "task_executions": 0,
+  "image_layers_pulled": 0,
+  "source_rows": 200,
+  "source_archive_sha256": "0030128bb808f3f25155e1c0cdc4823a397f8321454112af29a85830f55175b1",
+  "cloud_revision": "e75473a9f458488772a4c9342e290f38c2456948",
+  "exact_or_repository_alias_overlap": 0,
+  "repo_counts": {
+    "huggingface/trl": 1,
+    "mesonbuild/meson": 1,
+    "Lightning-AI/pytorch-lightning": 4,
+    "pydata/xarray": 4,
+    "pypa/hatch": 2,
+    "pypa/setuptools": 1,
+    "pytest-dev/pytest": 1,
+    "astropy/astropy": 13,
+    "matplotlib/matplotlib": 1,
+    "scikit-learn/scikit-learn": 3,
+    "huggingface/transformers": 19
+  },
+  "static_difficulty_counts": {
+    "medium": 29,
+    "hard": 17,
+    "easy": 4
+  },
+  "functional_type_counts": {
+    "scientific_data_analysis": 40,
+    "developer_tools_languages": 6,
+    "text_document_codec": 2,
+    "application_network": 1,
+    "data_structures_validation_config": 1
+  },
+  "train_reserve": 9,
+  "train_trajectory_count": 0,
+  "runtime_pending": true,
+  "verified": [
+    "source row and original exact prompt",
+    "Harbor TOML and packaged file hashes",
+    "source-mask overlay and holdout exclusion",
+    "reference archive",
+    "official test paths and test payload hashes",
+    "publisher OCI distro and architecture metadata"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "selected": 27,
+  "repos": {
+    "mlflow/mlflow": 23,
+    "optuna/optuna": 1,
+    "linkedin/Liger-Kernel": 3
+  },
+  "difficulty": {
+    "medium": 13,
+    "hard": 10,
+    "easy": 4
+  },
+  "test_input_counts": {
+    "a": 44,
+    "b": 69,
+    "c": 50,
+    "prior_batch300": 300
+  },
+  "old100": 100,
+  "cloud_train": 1000,
+  "verified_holdout_blob_sha1": 27,
+  "gpu": 3,
+  "excluded_manual_shortlist": {},
+  "trajectory_entries": 0,
+  "task_runs": 0
+}

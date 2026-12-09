@@ -1,0 +1,12 @@
+{
+  "id": "feature-pypa__packaging.013f3b03.test_metadata.e00b5801.lv1",
+  "path": "tasks/batch100/feature-pypa__packaging.013f3b03.test_metadata.e00b5801.lv1",
+  "workspace": "/testbed",
+  "python": "/opt/pytest-proj/.venv/bin/python",
+  "kind": "pytest",
+  "reference_available": true,
+  "base_image": "reference-bench-audit-python:20261126",
+  "created_at": "2026-11-27T07:15:11.121605+00:00",
+  "model_calls": 0,
+  "base_image_id": "sha256:bc61aae258cfd93695d8f7317ec87f70ef86bef30153b5862feb5de33793c594"
+}

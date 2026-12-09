@@ -1,0 +1,992 @@
+[
+  {
+    "task_id": "nl2-arguably",
+    "benchmark": "NL2RepoBench",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "nl2-autopep8",
+    "benchmark": "NL2RepoBench",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "nl2-cachier",
+    "benchmark": "NL2RepoBench",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "nl2-cherry",
+    "benchmark": "NL2RepoBench",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "nl2-coverage_shield",
+    "benchmark": "NL2RepoBench",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "nl2-dbutils",
+    "benchmark": "NL2RepoBench",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "nl2-dictdatabase",
+    "benchmark": "NL2RepoBench",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "nl2-docopt-ng",
+    "benchmark": "NL2RepoBench",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "nl2-emoji",
+    "benchmark": "NL2RepoBench",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "nl2-graphneuralnetwork",
+    "benchmark": "NL2RepoBench",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "nl2-icecream",
+    "benchmark": "NL2RepoBench",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "nl2-mechanicalsoup",
+    "benchmark": "NL2RepoBench",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "nl2-pathlib2",
+    "benchmark": "NL2RepoBench",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "nl2-pdfplumber-stable",
+    "benchmark": "NL2RepoBench",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "nl2-plac",
+    "benchmark": "NL2RepoBench",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "nl2-pss",
+    "benchmark": "NL2RepoBench",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "nl2-pyautogui",
+    "benchmark": "NL2RepoBench",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "nl2-pylama",
+    "benchmark": "NL2RepoBench",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "nl2-pyperclip",
+    "benchmark": "NL2RepoBench",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "nl2-pysondb-v2",
+    "benchmark": "NL2RepoBench",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "nl2-pytest-cov",
+    "benchmark": "NL2RepoBench",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "nl2-pytestify",
+    "benchmark": "NL2RepoBench",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "nl2-python-patterns",
+    "benchmark": "NL2RepoBench",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "nl2-python-pytest-cases",
+    "benchmark": "NL2RepoBench",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "nl2-pythonprojecttemplate",
+    "benchmark": "NL2RepoBench",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "nl2-pytorch-grad-cam",
+    "benchmark": "NL2RepoBench",
+    "selected": false,
+    "reason": "上游环境可能含目标分发包"
+  },
+  {
+    "task_id": "nl2-pytz",
+    "benchmark": "NL2RepoBench",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "nl2-rich-click",
+    "benchmark": "NL2RepoBench",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "nl2-stable-baselines3",
+    "benchmark": "NL2RepoBench",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "nl2-structlog",
+    "benchmark": "NL2RepoBench",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "nl2-tqdm",
+    "benchmark": "NL2RepoBench",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "nl2-trimming",
+    "benchmark": "NL2RepoBench",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "nl2-tsfresh",
+    "benchmark": "NL2RepoBench",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "scicode-8",
+    "benchmark": "SciCode",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "scicode-17",
+    "benchmark": "SciCode",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "scicode-18",
+    "benchmark": "SciCode",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "scicode-24",
+    "benchmark": "SciCode",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "scicode-45",
+    "benchmark": "SciCode",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "scicode-54",
+    "benchmark": "SciCode",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "scicode-55",
+    "benchmark": "SciCode",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "scicode-58",
+    "benchmark": "SciCode",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "marathon-wasm-simd",
+    "benchmark": "SWE-Marathon",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "marathon-rust-java-lsp",
+    "benchmark": "SWE-Marathon",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "marathon-rust-c-compiler",
+    "benchmark": "SWE-Marathon",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "pro-ansible__ansible-5c225dc0f5bfa677addeac100a8018df3f3a9db1-v173091e2e36d38c978002990795f66cfc0af30ad",
+    "benchmark": "SWE-bench Pro V2",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "pro-element-hq__element-web-dae13ac8522fc6d41e64d1ac6e3174486fdcce0c-vnan",
+    "benchmark": "SWE-bench Pro V2",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "pro-flipt-io__flipt-5ffba3406a7993d97ced4cc13658bee66150fcca",
+    "benchmark": "SWE-bench Pro V2",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "pro-internetarchive__openlibrary-08ac40d050a64e1d2646ece4959af0c42bf6b7b5-v0f5aece3601a5b4419f7ccec1dbda2071be28ee4",
+    "benchmark": "SWE-bench Pro V2",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "pro-navidrome__navidrome-8383527aaba1ae8fa9765e995a71a86c129ef626",
+    "benchmark": "SWE-bench Pro V2",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "pro-protonmail__webclients-01ea5214d11e0df8b7170d91bafd34f23cb0f2b1",
+    "benchmark": "SWE-bench Pro V2",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "pro-qutebrowser__qutebrowser-0d2afd58f3d0e34af21cee7d8a3fc9d855594e9f-vnan",
+    "benchmark": "SWE-bench Pro V2",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "pro-tutao__tutanota-51818218c6ae33de00cbea3a4d30daac8c34142e-vc4e41fd0029957297843cb9dec4a25c7c756f029",
+    "benchmark": "SWE-bench Pro V2",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "pro-ansible__ansible-a6e671db25381ed111bbad0ab3e7d97366395d05-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "benchmark": "SWE-bench Pro V2",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "pro-element-hq__element-web-404c412bcb694f04ba0c4d5479541203d701bca0-vnan",
+    "benchmark": "SWE-bench Pro V2",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "pro-flipt-io__flipt-e594593dae52badf80ffd27878d2275c7f0b20e9",
+    "benchmark": "SWE-bench Pro V2",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "pro-internetarchive__openlibrary-3c48b4bb782189e0858e6c3fc7956046cf3e1cfb-v2d9a6c849c60ed19fd0858ce9e40b7cc8e097e59",
+    "benchmark": "SWE-bench Pro V2",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "pro-protonmail__webclients-b530a3db50cb33e5064464addbcbef1465856ce6",
+    "benchmark": "SWE-bench Pro V2",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "pro-qutebrowser__qutebrowser-8d05f0282a271bfd45e614238bd1b555c58b3fc1-v35616345bb8052ea303186706cec663146f0f184",
+    "benchmark": "SWE-bench Pro V2",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "pro-ansible__ansible-5e369604e1930b1a2e071fecd7ec5276ebd12cb1-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "benchmark": "SWE-bench Pro V2",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "pro-element-hq__element-web-71fe08ea0f159ccb707904d87f0a4aef205a167c-vnan",
+    "benchmark": "SWE-bench Pro V2",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "pro-flipt-io__flipt-b2393f07d893024ab1e47ea2081e0289e1f9d56f",
+    "benchmark": "SWE-bench Pro V2",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "pro-internetarchive__openlibrary-a48fd6ba9482c527602bc081491d9e8ae6e8226c-vfa6ff903cb27f336e17654595dd900fa943dcd91",
+    "benchmark": "SWE-bench Pro V2",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "pro-navidrome__navidrome-6b3b4d83ffcf273b01985709c8bc5df12bbb8286",
+    "benchmark": "SWE-bench Pro V2",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "pro-protonmail__webclients-1501eb765873b2884b6f1944fd242ecfc9d6b103",
+    "benchmark": "SWE-bench Pro V2",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "pro-ansible__ansible-be2c376ab87e3e872ca21697508f12c6909cf85a-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+    "benchmark": "SWE-bench Pro V2",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "pro-element-hq__element-web-27139ca68eb075a4438c18fca184887002a4ffbc-vnan",
+    "benchmark": "SWE-bench Pro V2",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "pro-flipt-io__flipt-29d3f9db40c83434d0e3cc082af8baec64c391a9",
+    "benchmark": "SWE-bench Pro V2",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "pro-internetarchive__openlibrary-72321288ea790a3ace9e36f1c05b68c93f7eec43-v0f5aece3601a5b4419f7ccec1dbda2071be28ee4",
+    "benchmark": "SWE-bench Pro V2",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "pro-navidrome__navidrome-8e640bb8580affb7e0ea6225c0bbe240186b6b08",
+    "benchmark": "SWE-bench Pro V2",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "pro-protonmail__webclients-cfd7571485186049c10c822f214d474f1edde8d1",
+    "benchmark": "SWE-bench Pro V2",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "pro-qutebrowser__qutebrowser-9b71c1ea67a9e7eb70dd83214d881c2031db6541-v363c8a7e5ccdf6968fc7ab84a2053ac78036691d",
+    "benchmark": "SWE-bench Pro V2",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "pro-ansible__ansible-e64c6c1ca50d7d26a8e7747d8eb87642e767cd74-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "benchmark": "SWE-bench Pro V2",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "pro-element-hq__element-web-ce554276db97b9969073369fefa4950ca8e54f84-vnan",
+    "benchmark": "SWE-bench Pro V2",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "pro-flipt-io__flipt-a0cbc0cb65ae601270bdbe3f5313e2dfd49c80e4",
+    "benchmark": "SWE-bench Pro V2",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "pro-internetarchive__openlibrary-89e4b4431fe7506c365a6f6eb6f6d048d04c044c-v08d8e8889ec945ab821fb156c04c7d2e2810debb",
+    "benchmark": "SWE-bench Pro V2",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "pro-navidrome__navidrome-56303cde23a4122d2447cbb266f942601a78d7e4",
+    "benchmark": "SWE-bench Pro V2",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "pro-protonmail__webclients-2f66db85455f4b22a47ffd853738f679b439593c",
+    "benchmark": "SWE-bench Pro V2",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "pro-qutebrowser__qutebrowser-96b997802e942937e81d2b8a32d08f00d3f4bc4e-v5fc38aaf22415ab0b70567368332beee7955b367",
+    "benchmark": "SWE-bench Pro V2",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "pro-ansible__ansible-7e1a347695c7987ae56ef1b6919156d9254010ad-v390e508d27db7a51eece36bb6d9698b63a5b638a",
+    "benchmark": "SWE-bench Pro V2",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "pro-element-hq__element-web-4fec436883b601a3cac2d4a58067e597f737b817-vnan",
+    "benchmark": "SWE-bench Pro V2",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "pro-flipt-io__flipt-f743945d599b178293e89e784b3b2374b1026430",
+    "benchmark": "SWE-bench Pro V2",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "pro-internetarchive__openlibrary-30bc73a1395fba2300087c7f307e54bb5372b60a-v76304ecdb3a5954fcf13feb710e8c40fcf24b73c",
+    "benchmark": "SWE-bench Pro V2",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "pro-navidrome__navidrome-3982ba725883e71d4e3e618c61d5140eeb8d850a",
+    "benchmark": "SWE-bench Pro V2",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "pro-protonmail__webclients-cba6ebbd0707caa524ffee51c62b197f6122c902",
+    "benchmark": "SWE-bench Pro V2",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "pro-qutebrowser__qutebrowser-c09e1439f145c66ee3af574386e277dd2388d094-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+    "benchmark": "SWE-bench Pro V2",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "pro-ansible__ansible-5f4e332e3762999d94af27746db29ff1729252c1-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "benchmark": "SWE-bench Pro V2",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "pro-flipt-io__flipt-5c7037ececb0bead0a8eb56054e224bcd7ac5922",
+    "benchmark": "SWE-bench Pro V2",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "pro-internetarchive__openlibrary-431442c92887a3aece3f8aa771dd029738a80eb1-v76304ecdb3a5954fcf13feb710e8c40fcf24b73c",
+    "benchmark": "SWE-bench Pro V2",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "pro-navidrome__navidrome-de90152a7173039677ac808f5bfb1e644d761336",
+    "benchmark": "SWE-bench Pro V2",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "pro-qutebrowser__qutebrowser-f91ace96223cac8161c16dd061907e138fe85111-v059c6fdc75567943479b23ebca7c07b5e9a7f34c",
+    "benchmark": "SWE-bench Pro V2",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "pro-ansible__ansible-8127abbc298cabf04aaa89a478fc5e5e3432a6fc-v30a923fb5c164d6cd18280c02422f75e611e8fb2",
+    "benchmark": "SWE-bench Pro V2",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "pro-element-hq__element-web-f14374a51c153f64f313243f2df6ea4971db4e15",
+    "benchmark": "SWE-bench Pro V2",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "pro-flipt-io__flipt-cd18e54a0371fa222304742c6312e9ac37ea86c1",
+    "benchmark": "SWE-bench Pro V2",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "evo-psf__requests_v2.12.2_v2.12.3",
+    "benchmark": "SWE-EVO",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "evo-psf__requests_v2.9.0_v2.9.1",
+    "benchmark": "SWE-EVO",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "evo-pydantic__pydantic_v2.7.0_v2.7.1",
+    "benchmark": "SWE-EVO",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "evo-scikit-learn__scikit-learn_0.20.1_0.20.2",
+    "benchmark": "SWE-EVO",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "evo-scikit-learn__scikit-learn_0.21.1_0.21.2",
+    "benchmark": "SWE-EVO",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "longcli-61810_fs",
+    "benchmark": "LongCLI-Bench",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "longcli-61810_lock",
+    "benchmark": "LongCLI-Bench",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "longcli-61810_mmap",
+    "benchmark": "LongCLI-Bench",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "longcli-61810_net",
+    "benchmark": "LongCLI-Bench",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "longcli-ap1400_2_hw26",
+    "benchmark": "LongCLI-Bench",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "longcli-ap1400_2_hw35",
+    "benchmark": "LongCLI-Bench",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "longcli-cmu15_445_p0",
+    "benchmark": "LongCLI-Bench",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "longcli-cmu15_445_p1",
+    "benchmark": "LongCLI-Bench",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "longcli-cmu15_445_p2",
+    "benchmark": "LongCLI-Bench",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "longcli-cs61_fa24_cats",
+    "benchmark": "LongCLI-Bench",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "pro-internetarchive__openlibrary-6afdb09df692223c3a31df65cfa92f15e5614c01-v08d8e8889ec945ab821fb156c04c7d2e2810debb",
+    "benchmark": "SWE-bench Pro V2",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "pro-protonmail__webclients-944adbfe06644be0789f59b78395bdd8567d8547",
+    "benchmark": "SWE-bench Pro V2",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "pro-qutebrowser__qutebrowser-fea33d607fde83cf505b228238cf365936437a63-v9f8e9d96c85c85a605e382f1510bd08563afc566",
+    "benchmark": "SWE-bench Pro V2",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "pro-element-hq__element-web-ca58617cee8aa91c93553449bfdf9b3465a5119b-vnan",
+    "benchmark": "SWE-bench Pro V2",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "pro-internetarchive__openlibrary-1351c59fd43689753de1fca32c78d539a116ffc1-v29f82c9cf21d57b242f8d8b0e541525d259e2d63",
+    "benchmark": "SWE-bench Pro V2",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "pro-navidrome__navidrome-55730514ea59d5f1d0b8e3f8745569c29bdbf7b4",
+    "benchmark": "SWE-bench Pro V2",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "pro-protonmail__webclients-f161c10cf7d31abf82e8d64d7a99c9fac5acfa18",
+    "benchmark": "SWE-bench Pro V2",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "feature-huggingface__trl.02a34777.test_data_utils.827a9d15.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "feature-mesonbuild__meson.f5d81d07.cargotests.8e49c2d0.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "feature-Lightning-AI__pytorch-lightning.126fa6f1.test_seed.1eaa1d46.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "feature-Lightning-AI__pytorch-lightning.126fa6f1.test_wrappers.d88ce6f6.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "feature-Lightning-AI__pytorch-lightning.126fa6f1.test_data.c8b292af.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "feature-Lightning-AI__pytorch-lightning.126fa6f1.test_data.12056068.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "feature-pydata__xarray.97f3a746.test_treenode.aa8ba777.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "feature-pydata__xarray.97f3a746.test_backends_chunks.fa55f68a.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "feature-pydata__xarray.97f3a746.test_coordinate_transform.6cacb660.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "feature-pydata__xarray.97f3a746.test_range_index.7b95ba66.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "feature-pypa__hatch.ff4b4040.test_config.38d2ef18.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "feature-pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "feature-pypa__setuptools.d198e86f.test_bdist_wheel.51482fc6.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "feature-pytest-dev__pytest.68016f0e.raises_group.c28bf36a.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "feature-astropy__astropy.b0db0daa.test_compression_failures.48dc420b.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "feature-astropy__astropy.b0db0daa.test_comparison.445d81a3.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "feature-astropy__astropy.b0db0daa.test_vo.8fd473ce.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "feature-astropy__astropy.b0db0daa.test_quantity_erfa_ufuncs.3fc54395.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "feature-astropy__astropy.b0db0daa.test_containers.6079987d.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "feature-astropy__astropy.b0db0daa.test_tiled_compression.a4fe298a.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "feature-astropy__astropy.b0db0daa.test_tree.261bac3c.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "feature-astropy__astropy.b0db0daa.test_realizations.5b9cf523.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "feature-astropy__astropy.b0db0daa.test_table.48eef659.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "feature-astropy__astropy.b0db0daa.test_basic_rgb.067e927c.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "feature-astropy__astropy.b0db0daa.test_lombscargle_multiband.78687278.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "feature-astropy__astropy.b0db0daa.test_functions.40530bf7.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "feature-astropy__astropy.b0db0daa.test_tilde_path.383d7c0c.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "feature-matplotlib__matplotlib.86a476d2.test_backend_registry.872ba384.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "feature-scikit-learn__scikit-learn.5741bac9.test_predict_error_display.11cc0c3a.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "feature-scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "feature-scikit-learn__scikit-learn.5741bac9.test_public_functions.28421aef.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "feature-huggingface__transformers.e2e8dbed.test_modeling_zoedepth.e19636d3.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "selected": false,
+    "reason": "与同仓已有配置恢复题机制过于相近"
+  },
+  {
+    "task_id": "feature-huggingface__transformers.e2e8dbed.test_tokenization_prophetnet.ca02e775.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "feature-huggingface__transformers.e2e8dbed.test_modeling_informer.de781186.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "feature-huggingface__transformers.e2e8dbed.test_modeling_speech_to_text.e53c8eb4.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "feature-huggingface__transformers.e2e8dbed.test_modeling_mimi.3118abde.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "feature-huggingface__transformers.e2e8dbed.test_modeling_vitmatte.2d342386.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "feature-huggingface__transformers.e2e8dbed.test_candidate_generator.bc0ea399.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "feature-huggingface__transformers.e2e8dbed.test_processing_owlvit.56ec5dc9.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "feature-huggingface__transformers.e2e8dbed.test_serve.4e7860c7.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "feature-huggingface__transformers.e2e8dbed.test_chat_template_utils.8c88f8ec.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "feature-huggingface__transformers.e2e8dbed.test_processing_samhq.7732c356.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "feature-huggingface__transformers.e2e8dbed.test_modeling_vitpose.30ffd86e.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "selected": false,
+    "reason": "与同仓已有配置恢复题机制过于相近"
+  },
+  {
+    "task_id": "feature-huggingface__transformers.e2e8dbed.test_modeling_swin2sr.f5cba486.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "feature-huggingface__transformers.e2e8dbed.test_modeling_seggpt.f9e83f60.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "feature-huggingface__transformers.e2e8dbed.test_tests_fetcher.e1abe0dd.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "feature-huggingface__transformers.e2e8dbed.test_modeling_speech_encoder_decoder.b0d78d76.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "feature-huggingface__transformers.e2e8dbed.test_tokenization_gpt_sw3.18420a43.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "feature-huggingface__transformers.e2e8dbed.test_modeling_prompt_depth_anything.2d54afdc.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "selected": true,
+    "reason": null
+  },
+  {
+    "task_id": "feature-huggingface__transformers.e2e8dbed.test_processing_git.7342da79.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "selected": true,
+    "reason": null
+  }
+]

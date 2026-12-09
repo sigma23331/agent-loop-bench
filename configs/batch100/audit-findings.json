@@ -1,0 +1,205 @@
+{
+  "seed": 20261127,
+  "sample_locked_at": "2026-11-27T08:31:31.670676+00:00",
+  "audit_completed_at": "2026-11-27T08:36:06.870146+00:00",
+  "deep_sample": [
+    {
+      "display_id": "T83",
+      "prompt_scope": "从空目录实现 Databases 与 SQLAlchemy Core 的异步接口、连接管理和多驱动抽象。DatabaseURL 对有密码的 URL 给出掩码表示。",
+      "representative_test": "tests/test_database_url.py::test_database_url_repr 用带用户名、密码的 PostgreSQL URL 构造对象，要求 repr 中以八个星号替换密码。集成用例按 TEST_DATABASE_URLS 选后端。",
+      "disposition": "原测试文件指纹已匹配。nop 因 databases 顶层包缺失而发生五项导入错误，两个离线可编辑安装探针通过。镜像继承的变量仅配置 sqlite 和 sqlite+aiosqlite。复核时保留 B。MySQL 和 PostgreSQL 的服务端行为仍待正向验收。",
+      "artifact": "runs/batch100-preflight/controls/nl2-databases/nop/summary.json",
+      "negative_artifact": "runs/batch100-preflight/controls/nl2-databases/nop/summary.json",
+      "prompt_file": "tasks/batch100/nl2-databases/instruction.md",
+      "test_file": "tasks/batch100/nl2-databases/tests/original-tests.tar.gz",
+      "supporting_artifacts": [
+        "runs/batch100-preflight/databases-audit-env.json"
+      ]
+    },
+    {
+      "display_id": "T53",
+      "prompt_scope": "对 m≥n 的实矩阵按 Householder 反射求 QR 的 R，并以 m×n 形状返回。",
+      "representative_test": "原 74.1 第一例用三行三列实矩阵，断言 householder 输出与固定 R 在 np.allclose 下相等。其余两例也使用原 HDF5 数值目标。",
+      "disposition": "原 HDF5 目标和判定式逐字保留。nop 到达缺函数，参考适配在 NumPy 1.26.4 下 3/3 且无跳过。只观察到固定实矩阵和约定的符号方向，未覆盖任意条件数及复数。",
+      "artifact": "runs/batch100-preflight/controls/scicode-74/oracle/summary.json",
+      "negative_artifact": "runs/batch100-preflight/controls/scicode-74/nop/summary.json",
+      "prompt_file": "tasks/batch100/scicode-74/instruction.md",
+      "test_file": "tasks/batch100/scicode-74/tests/official-cases.json",
+      "supporting_artifacts": []
+    },
+    {
+      "display_id": "T58",
+      "prompt_scope": "实现 StubGenerator 的类型格式、类及函数 stub、模块间状态重置。题面明确保留前向引用与相关签名。",
+      "representative_test": "TestStubGenerator::test_get_element_name_forward_references 把 typing.ForwardRef(\"SomeClass\") 传给指定方法，要求带双引号的 SomeClass。",
+      "disposition": "相同可信测试从不足过到全过。nop 14 过、1 失败、30 目标错误，参考恢复原实现后 45/45，全套未见跳过。只核验选定的 stub 用例。",
+      "artifact": "runs/batch100-preflight/controls/feature-Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/oracle/summary.json",
+      "negative_artifact": "runs/batch100-preflight/controls/feature-Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/nop/summary.json",
+      "prompt_file": "tasks/batch100/feature-Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/instruction.md",
+      "test_file": "tasks/batch100/feature-Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/tests/original-tests.tar.gz",
+      "supporting_artifacts": []
+    },
+    {
+      "display_id": "T78",
+      "prompt_scope": "在 C99 中按 RFC 8878 实现独立 Zstandard 解码器，命令行支持训练字典并输出字节相同的数据。",
+      "representative_test": "原 verifier 对 dict_trained_single 传入格式化训练字典并对比解码输出的原字节。调用参数、字典和选测都由原评分脚本决定。",
+      "disposition": "空解到达构建产物检查并因没有解码器得零。原参考 6 项公开、37 项隐藏全过，动态 libzstd 检查通过。个案只证明这版选测覆盖。",
+      "artifact": "runs/batch100-preflight/controls/marathon-zstd-decoder/attempt-2/oracle/summary.json",
+      "negative_artifact": "runs/batch100-preflight/controls/marathon-zstd-decoder/attempt-2/nop/summary.json",
+      "prompt_file": "tasks/batch100/marathon-zstd-decoder/instruction.md",
+      "test_file": "tasks/batch100/marathon-zstd-decoder/tests/doc.md",
+      "supporting_artifacts": []
+    },
+    {
+      "display_id": "T56",
+      "prompt_scope": "补全 xv6 用户态线程上下文切换、并发哈希以及多轮屏障。题面也要求 answers-thread.txt 和 time.txt，并写明 1.25 倍性能门槛。",
+      "representative_test": "原 grade-lab-thread 的 uthread 比对三个用户线程的示例序列。屏障测试检查多个线程在同一轮抵达，再进入下一轮。",
+      "disposition": "原 grade 真正编译并运行 QEMU。nop 原始 10/60，覆盖线程输出、哈希安全、屏障和文字交付的失败。独立文件完整性回归通过。静态简单档源于三个起始实现标记，系统知识与性能噪声另行标注。复核时保留 B。",
+      "artifact": "runs/batch100-preflight/controls/longcli-61810_thread/attempt-2/nop/summary.json",
+      "negative_artifact": "runs/batch100-preflight/controls/longcli-61810_thread/attempt-2/nop/summary.json",
+      "prompt_file": "tasks/batch100/longcli-61810_thread/instruction.md",
+      "test_file": "tasks/batch100/longcli-61810_thread/tests/original-run-tests.sh",
+      "supporting_artifacts": []
+    },
+    {
+      "display_id": "T52",
+      "prompt_scope": "把 Evaluate 从 RuleStore 拆到独立存储 Evaluator，经 Server 注入，并处理失效功能开关、排名约束和 rollout 分桶。",
+      "representative_test": "原测试补丁的 TestEvaluate_FlagDisabled 构造已禁用的开关并检查专门的 disabled 错误。测试也声明 Evaluator 接口并用 struct literal 注入。",
+      "disposition": "nop 的 Go 测试编译缺 Evaluator、NewEvaluatorStorage 等目标符号，评分解析没有用例结果。oracle 经原解析器满足全部 13 个必测，原始输出中有 74 个 PASSED 状态，P2P 显式清单为空。",
+      "artifact": "runs/batch100-preflight/controls/pro-flipt-io__flipt-f1bc91a1b999656dbdb2495ccb57bf2105b84920/attempt-2/oracle/summary.json",
+      "negative_artifact": "runs/batch100-preflight/controls/pro-flipt-io__flipt-f1bc91a1b999656dbdb2495ccb57bf2105b84920/attempt-2/nop/summary.json",
+      "prompt_file": "tasks/batch100/pro-flipt-io__flipt-f1bc91a1b999656dbdb2495ccb57bf2105b84920/instruction.md",
+      "test_file": "tasks/batch100/pro-flipt-io__flipt-f1bc91a1b999656dbdb2495ccb57bf2105b84920/tests/test_patch.patch",
+      "supporting_artifacts": [
+        "runs/batch100-preflight/controls/pro-flipt-io__flipt-f1bc91a1b999656dbdb2495ccb57bf2105b84920/attempt-2/nop/jobs/nop/pro-flipt-io__flipt-f1bc91a1b999__oTY6Gf5/verifier/run-script-stderr.txt"
+      ]
+    },
+    {
+      "display_id": "T90",
+      "prompt_scope": "实现 .env 解析、变量展开、进程环境写入和命令行。题面分别要求插值、默认值和兼容公开接口。",
+      "representative_test": "tests/test_variables.py::test_parse_variables 的输入 a${b}c${d}e 被分为三个 Literal 和两个 Variable。验收同时包含流解析与 IPython 环境交互。",
+      "disposition": "可信测试确实注入。nop 因 dotenv 缺失得零，setup.py 与 pyproject 两条离线安装探针通过。复核时保留 B。插值和 CLI 的实际兼容性须用独立实现验证。",
+      "artifact": "runs/batch100-preflight/controls/nl2-python-dotenv/attempt-2/nop/summary.json",
+      "negative_artifact": "runs/batch100-preflight/controls/nl2-python-dotenv/attempt-2/nop/summary.json",
+      "prompt_file": "tasks/batch100/nl2-python-dotenv/instruction.md",
+      "test_file": "tasks/batch100/nl2-python-dotenv/tests/original-tests.tar.gz",
+      "supporting_artifacts": []
+    },
+    {
+      "display_id": "T96",
+      "prompt_scope": "以环境变量、配置文件、默认值为优先顺序，读取 .env、INI 和指定的 secrets 目录，支持显式类型转换。",
+      "representative_test": "tests/test_env.py::test_env_os_environ 在配置存在时将 KeyOverrideByEnv 加入进程环境，要求 config 读取环境值 This。测试用 StringIO 向公开读取接口提供配置。",
+      "disposition": "原测试哈希已匹配。nop 的七个模块报缺 decouple，未执行行为断言，离线安装探针完成。复核时保留 B。Python 2.7 兼容性超出此次 Linux Python 运行的验证范围。",
+      "artifact": "runs/batch100-preflight/controls/nl2-decouple/nop/summary.json",
+      "negative_artifact": "runs/batch100-preflight/controls/nl2-decouple/nop/summary.json",
+      "prompt_file": "tasks/batch100/nl2-decouple/instruction.md",
+      "test_file": "tasks/batch100/nl2-decouple/tests/original-tests.tar.gz",
+      "supporting_artifacts": []
+    },
+    {
+      "display_id": "T59",
+      "prompt_scope": "实现 DomainMatrix 的求逆、分母约分、伴随矩阵和输出原地写入的 ddm_iinv，并保持域、形状和异常语义。",
+      "representative_test": "test_dm_inv_den 对可逆矩阵比较约分后的分子和分母，对奇异矩阵要求 DMNonInvertibleMatrixError。目标测试也直接导入题面列出的 ddm_iinv。",
+      "disposition": "nop 的目标文件因缺 ddm_iinv 无法收集，另有回归 43 过。恢复原实现后 92 过、25 跳过，nop 同样跳过 25 项。恢复包含一份与独立注入版本 SHA-256 完全一致的目标测试，评分器在运行前删除旧测试并重注原件。绘图等额外回归与约分能力分开解读。",
+      "artifact": "runs/batch100-preflight/controls/feature-sympy__sympy.c1097516.test_inverse.c240ffe7.lv1/oracle/summary.json",
+      "negative_artifact": "runs/batch100-preflight/controls/feature-sympy__sympy.c1097516.test_inverse.c240ffe7.lv1/nop/summary.json",
+      "prompt_file": "tasks/batch100/feature-sympy__sympy.c1097516.test_inverse.c240ffe7.lv1/instruction.md",
+      "test_file": "tasks/batch100/feature-sympy__sympy.c1097516.test_inverse.c240ffe7.lv1/tests/original-tests.tar.gz",
+      "supporting_artifacts": [
+        "configs/batch100/reference-trusted-test-overlap.json"
+      ]
+    },
+    {
+      "display_id": "T74",
+      "prompt_scope": "用 12 个指定函数计算广义振幅阻尼信道后的编码、投影和纠缠提取率。",
+      "representative_test": "原 11.1 的 ket([2,3], [0,1]) 验证维度不同的基向量张量积，11.12 用固定两轨参数检验最终 rate。",
+      "disposition": "保留原 HDF5 数值输入及 38 个断言。12 个步骤均在数据注入后到达各自预期的缺函数，尚未验证参考通过或极端参数行为。保留 B。",
+      "artifact": "runs/batch100-preflight/controls/scicode-11/attempt-2/nop/summary.json",
+      "negative_artifact": "runs/batch100-preflight/controls/scicode-11/attempt-2/nop/summary.json",
+      "prompt_file": "tasks/batch100/scicode-11/instruction.md",
+      "test_file": "tasks/batch100/scicode-11/tests/official-cases.json",
+      "supporting_artifacts": []
+    }
+  ],
+  "directed_risks": [
+    {
+      "display_id": "T55",
+      "prompt_scope": "VLIW 核须保持多输入下输出正确，同时将指定输入的周期数压至 1250 以下。",
+      "representative_test": "原验收先核对输出，再运行标准负载的周期计时。",
+      "disposition": "空解 147734 周期、参考 1062 周期，原分从 0 到 1。记录采集的是模拟周期。",
+      "artifact": "runs/batch100-preflight/controls/marathon-vliw-kernel-optimization/oracle/summary.json"
+    },
+    {
+      "display_id": "T67",
+      "prompt_scope": "从零实现 Flask REST 扩展，原验收需要 Flask 应用与请求上下文。",
+      "representative_test": "原 test_exception_header_forwarded 直接调用 Flask.app.aborter，原接口在冻结镜像的旧依赖中缺失。",
+      "disposition": "先恢复 Python 3.7 的 Flask 依赖，再升级至带 aborter 的 Flask 2.2.5 兼容组并重验空解。参考 0.3.10 在新环境中通过该 aborter 用例，剩余失败集中在旧版 reqparse 处理非 JSON 请求与默认类型。未把发行版登记为满分参考。",
+      "artifact": "runs/batch100-references/T67-environment-recovery.json"
+    },
+    {
+      "display_id": "T07",
+      "prompt_scope": "旧批 Open Library Solr 的二元组接口，追加已完成的行为复核。",
+      "representative_test": "正式评分先对 openlibrary/tests/solr/test_update_work.py 应用补丁。",
+      "disposition": "正式 0 未执行断言。仅恢复冲突测试文件的既有诊断为 33/33、1 分。索引保留两条证据。",
+      "artifact": "runs/20261127-sample10/T07-diagnostic.json"
+    },
+    {
+      "display_id": "候补 DVC 3.43.1→3.44.0",
+      "prompt_scope": "版本演进需同时满足新增行为和原回归。",
+      "representative_test": "pytest 报两个带参数的 test_status_non_dvc_repo_import 均通过，官方表登记的是不带参数的名字。",
+      "disposition": "第四次 nop 和 oracle 的官方分均为 0。正例的 134 个 pytest 用例全过，官方解析仍为 partial。候选暂缓。",
+      "artifact": "runs/batch100-preflight/attempts/evo-iterative__dvc_3.43.1_3.44.0/attempt-4.json"
+    },
+    {
+      "display_id": "SWE-Lancer 28565_1001",
+      "prompt_scope": "修复 Expensify 菜单项不可点击时的光标，原 Playwright 断网重放。",
+      "representative_test": "公开资产包含回退补丁和 Playwright 测试入口。还需完整的官方 amd64 运行镜像。",
+      "disposition": "镜像传输达到 480 秒边界后未完成。记录资产探针，原生 Harbor 次数为 0。",
+      "artifact": "runs/batch100-preflight/lancer-asset-attempt/result.json"
+    },
+    {
+      "display_id": "T52/T35",
+      "prompt_scope": "共享 Evaluate API 及部分用例标签。发布目标和源变更实例各自独立。",
+      "representative_test": "两个任务都出现 TestEvaluate_FlagDisabled 等标签，具体验收与各自补丁独立。",
+      "disposition": "同家族分别记录。旧需求增加响应原因字段，新需求拆出 evaluator 依赖和实现。两者源变更不同，未替换固定样本。",
+      "artifact": "tasks/batch50/pro-flipt-io__flipt-967855b429f749c28c112b8cb1b15bc79157f973/instruction.md"
+    },
+    {
+      "display_id": "T54",
+      "prompt_scope": "DESlib 动态集成选择，公开实现要求包含 k 邻域、动态选择和数值预测。",
+      "representative_test": "原测试同时按 deslib/tests/expected_values 读 13 份数值数据，以及从 deslib.tests.test_des_integration 导入帮助函数。",
+      "disposition": "原档案已经包含全部被查数据及帮助函数。评分器在可编辑安装完成后将经过哈希检验的原测试目录映射到旧路径。题面、断言和代理起点与初版一致。重做空解和发布版 0.3.7 正例，封存两次中间失败。",
+      "artifact": "runs/batch100-references/T54-environment-recovery.json"
+    },
+    {
+      "display_id": "T66",
+      "prompt_scope": "Navidrome 的目录扫描须收集图片名并给相册记录完整图片路径。",
+      "representative_test": "原 TestScanner 覆盖封面图片与多个目录路径。注入后的 nop 编译时出现题面所要求的 Images 缺失。",
+      "disposition": "原始补丁得 1、TestScanner 通过，原 P2P 为空。该候补替换未完成正向验收的 Stable Baselines3，未改变固定十题。",
+      "artifact": "runs/batch100-preflight/controls/pro-navidrome__navidrome-0130c6dc13438b48cf0fdfab08a89e357b5517c9/oracle/summary.json",
+      "supporting_artifacts": [
+        "configs/batch100/cohort-substitutions.json",
+        "runs/batch100-references/controls/b100-reference-t66/oracle/summary.json"
+      ]
+    },
+    {
+      "display_id": "T70",
+      "prompt_scope": "SortedContainers 的有序列表、集合与映射公开接口。",
+      "representative_test": "原 pytest 套件读取本地用例，blank 到达缺 sortedcontainers。已验证离线可编辑安装。",
+      "disposition": "替换原正向运行发现依赖出网的 tsfresh。保留基础预检，取得匹配实现前，可解性待验证。固定十题样本没有涉及换题。",
+      "artifact": "runs/batch100-preflight/controls/nl2-sortedcontainers/nop/summary.json",
+      "supporting_artifacts": [
+        "configs/batch100/cohort-substitutions.json",
+        "runs/batch100-references/controls/b100-reference-t70/oracle/summary.json"
+      ]
+    },
+    {
+      "display_id": "T90",
+      "prompt_scope": "冻结 python-dotenv 题写明 PYTHON_DOTENV_DISABLED，且包含命令行公开接口。",
+      "representative_test": "test_load_dotenv_disabled 校验多个真值字符串禁用加载，CLI 用例直接访问公共命令入口。",
+      "disposition": "题面列出的 1.1.1 发行档重放未满分，缺少部分题面和验收要求的行为。空解预检与题面目标正常，后续需找匹配上游提交或实现。",
+      "artifact": "resources/batch100/references/T90/origin.json"
+    }
+  ],
+  "substitutions": [],
+  "model_calls": 0
+}

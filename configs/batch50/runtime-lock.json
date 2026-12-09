@@ -1,0 +1,238 @@
+{
+  "created_at": "2026-11-26T16:31:31.677581+00:00",
+  "images": {
+    "ghcr.io/multimodal-art-projection/nl2repobench/records:1.0": {
+      "original": "ghcr.io/multimodal-art-projection/nl2repobench/records:1.0",
+      "content_id": "sha256:03378b1619c4ddcfebb0f3941e8fd448fe2754cf9489f13594cb0b40551f5a2d",
+      "public": true,
+      "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+    },
+    "ghcr.io/multimodal-art-projection/nl2repobench/unidecode:1.0": {
+      "original": "ghcr.io/multimodal-art-projection/nl2repobench/unidecode:1.0",
+      "content_id": "sha256:941e1824c14fd13d4d67c457badbd2eaf2ed39459ee75582e9f9bf31f340a795",
+      "public": true,
+      "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+    },
+    "agent-loop-batch50-nl2-markdownify-deps:20261126": {
+      "original": "agent-loop-batch50-nl2-markdownify-deps:20261126",
+      "locked": "agent-loop-batch50-lock:9ea90c7ae55f108d",
+      "content_id": "sha256:9ea90c7ae55f108d8dd03696b23b34ba404c07a61721c8d3dbae04792469d9f9",
+      "created": "2026-11-26T15:51:26.820986172Z",
+      "platform": "linux/amd64",
+      "public": false
+    },
+    "ghcr.io/multimodal-art-projection/nl2repobench/justext:1.0": {
+      "original": "ghcr.io/multimodal-art-projection/nl2repobench/justext:1.0",
+      "content_id": "sha256:8f5f01415624b39a05c64ea288f714f8be74ea4d58c2e0149dc02b148da67082",
+      "public": true,
+      "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+    },
+    "reference-bench-audit-evo-requests:20261126": {
+      "original": "reference-bench-audit-evo-requests:20261126",
+      "locked": "agent-loop-batch50-lock:3bab2a3b7a93d9cf",
+      "content_id": "sha256:3bab2a3b7a93d9cfe85af44dffeeedc876e77720b821963e9dca0f75d17a86fa",
+      "created": "2026-11-26T03:48:38.315562262Z",
+      "platform": "linux/amd64",
+      "public": false
+    },
+    "ghcr.io/scaleapi/swe-bench_pro-v2:instance_qutebrowser__qutebrowser-1a9e74bfaf9a9db2a510dc14572d33ded6040a57-v2ef375ac784985212b1805e1d0431dc8f1b3c171": {
+      "original": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_qutebrowser__qutebrowser-1a9e74bfaf9a9db2a510dc14572d33ded6040a57-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+      "content_id": "sha256:59254c0b571b4a30fd3746913470f0e92be33b7af52a9b085a7c89910fb7f743",
+      "public": true,
+      "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+    },
+    "ghcr.io/scaleapi/swe-bench_pro-v2:instance_internetarchive__openlibrary-b4f7c185ae5f1824ac7f3a18e8adf6a4b468459c-v08d8e8889ec945ab821fb156c04c7d2e2810debb": {
+      "original": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_internetarchive__openlibrary-b4f7c185ae5f1824ac7f3a18e8adf6a4b468459c-v08d8e8889ec945ab821fb156c04c7d2e2810debb",
+      "content_id": "sha256:a529b1b23aec4f633ea9c1e3b8718eaf197d44a441c19060d7d45b778e12f492",
+      "public": true,
+      "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+    },
+    "ghcr.io/scaleapi/swe-bench_pro-v2:instance_internetarchive__openlibrary-e8084193a895d8ee81200f49093389a3887479ce-ve8c8d62a2b60610a3c4631f5f23ed866bada9818": {
+      "original": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_internetarchive__openlibrary-e8084193a895d8ee81200f49093389a3887479ce-ve8c8d62a2b60610a3c4631f5f23ed866bada9818",
+      "content_id": "sha256:ed6004c1632836bd1ed7d02d0eb9422ab364ecda14a6eec082cbbaa70217a040",
+      "public": true,
+      "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+    },
+    "ghcr.io/scaleapi/swe-bench_pro-v2:instance_ansible__ansible-a20a52701402a12f91396549df04ac55809f68e9-v1055803c3a812189a1133297f7f5468579283f86": {
+      "original": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_ansible__ansible-a20a52701402a12f91396549df04ac55809f68e9-v1055803c3a812189a1133297f7f5468579283f86",
+      "content_id": "sha256:def3f762805c27b2b2df593411725e7c71b74c8ff67663cd6d69b51756afeabf",
+      "public": true,
+      "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+    },
+    "ghcr.io/scaleapi/swe-bench_pro-v2:instance_ansible__ansible-3889ddeb4b780ab4bac9ca2e75f8c1991bcabe83-v0f01c69f1e2528b935359cfe578530722bca2c59": {
+      "original": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_ansible__ansible-3889ddeb4b780ab4bac9ca2e75f8c1991bcabe83-v0f01c69f1e2528b935359cfe578530722bca2c59",
+      "content_id": "sha256:5c8bdf5e74e55a3826319d098749112a5698f935617ec95c3d614031f6e5bee0",
+      "public": true,
+      "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+    },
+    "agent-loop-harbor-sympy-deps:20261126-batch8": {
+      "original": "agent-loop-harbor-sympy-deps:20261126-batch8",
+      "locked": "agent-loop-batch50-lock:c305bde1713b6caa",
+      "content_id": "sha256:c305bde1713b6caaddea9fd5fcbaa50682494dee9d6b0e849699bfefe666e1f7",
+      "created": "2026-11-26T12:39:00.964468054Z",
+      "platform": "linux/arm64",
+      "public": false
+    },
+    "agent-loop-batch50-sphinx-deps:20261126": {
+      "original": "agent-loop-batch50-sphinx-deps:20261126",
+      "locked": "agent-loop-batch50-lock:d84006757ffe46eb",
+      "content_id": "sha256:d84006757ffe46eb70af78d53ef0556de27711b457c2d11eec4dd9f873e2b82f",
+      "created": "2026-11-26T14:54:44.532527917Z",
+      "platform": "linux/arm64",
+      "public": false
+    },
+    "agent-loop-batch50-pydantic-deps:20261126": {
+      "original": "agent-loop-batch50-pydantic-deps:20261126",
+      "locked": "agent-loop-batch50-lock:41de9c518e12ec34",
+      "content_id": "sha256:41de9c518e12ec34f2fc9e78e9b97d8495c67568166cb147b0cb8396a4330376",
+      "created": "2026-11-26T15:00:00.710460883Z",
+      "platform": "linux/arm64",
+      "public": false
+    },
+    "reference-bench-audit-python:20261126": {
+      "original": "reference-bench-audit-python:20261126",
+      "locked": "agent-loop-batch50-lock:bc61aae258cfd936",
+      "content_id": "sha256:bc61aae258cfd93695d8f7317ec87f70ef86bef30153b5862feb5de33793c594",
+      "created": "2026-11-26T03:44:38.764399429Z",
+      "platform": "linux/arm64",
+      "public": false
+    },
+    "agent-loop-batch50-riscv-deps:20261126": {
+      "original": "agent-loop-batch50-riscv-deps:20261126",
+      "locked": "agent-loop-batch50-lock:44a7ff6d2934d496",
+      "content_id": "sha256:44a7ff6d2934d496e17e276e01feca218f9dfe4ebccee3ac8546d299a437781f",
+      "created": "2026-11-26T15:10:06.131612052Z",
+      "platform": "linux/arm64",
+      "public": false
+    },
+    "ghcr.io/multimodal-art-projection/nl2repobench/tinydb:1.0": {
+      "original": "ghcr.io/multimodal-art-projection/nl2repobench/tinydb:1.0",
+      "content_id": "sha256:3db19fe6b19b93ed836def4c78e351fc95454018a3978057ffdf99e3bb2ff1cc",
+      "public": true,
+      "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+    },
+    "ghcr.io/multimodal-art-projection/nl2repobench/parse:1.0": {
+      "original": "ghcr.io/multimodal-art-projection/nl2repobench/parse:1.0",
+      "content_id": "sha256:b62739aff75c836823bf0140ae6db4d329beb74cf79cdb170ed5adb85966ee18",
+      "public": true,
+      "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+    },
+    "ghcr.io/multimodal-art-projection/nl2repobench/fuzzywuzzy:1.0": {
+      "original": "ghcr.io/multimodal-art-projection/nl2repobench/fuzzywuzzy:1.0",
+      "content_id": "sha256:108be49ca52d07b24d49566a517556f906c6de4e3674f30fb992452efdd7c563",
+      "public": true,
+      "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+    },
+    "ghcr.io/multimodal-art-projection/nl2repobench/math-verify:1.0": {
+      "original": "ghcr.io/multimodal-art-projection/nl2repobench/math-verify:1.0",
+      "content_id": "sha256:09eeca141f24aa13c6b33dae1c255f086b4916f41cbd8cb99ca0541d7c63ce02",
+      "public": true,
+      "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+    },
+    "ghcr.io/multimodal-art-projection/nl2repobench/six:1.0": {
+      "original": "ghcr.io/multimodal-art-projection/nl2repobench/six:1.0",
+      "content_id": "sha256:403962b64fa09689196c6d29a82bf7a9525a95dbb4459f12cca4a920a056dc91",
+      "public": true,
+      "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+    },
+    "ghcr.io/multimodal-art-projection/nl2repobench/python-pathspec:1.0": {
+      "original": "ghcr.io/multimodal-art-projection/nl2repobench/python-pathspec:1.0",
+      "content_id": "sha256:8e05b4044ed04d3c6a39dd4a468be773baaed5fb06ce8fe6dd861d30198dcb43",
+      "public": true,
+      "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+    },
+    "ghcr.io/multimodal-art-projection/nl2repobench/frontmatter:1.0": {
+      "original": "ghcr.io/multimodal-art-projection/nl2repobench/frontmatter:1.0",
+      "content_id": "sha256:5e9697f2e453edaf6ba058444547515d11c17e2d7079e4e1d9c42851b8fed0b5",
+      "public": true,
+      "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+    },
+    "ghcr.io/multimodal-art-projection/nl2repobench/humanize:1.0": {
+      "original": "ghcr.io/multimodal-art-projection/nl2repobench/humanize:1.0",
+      "content_id": "sha256:18407d80e95c1a277a5e6fb66c1174b7f2b3699ec10125adc7d6e180f2f6a626",
+      "public": true,
+      "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+    },
+    "ghcr.io/multimodal-art-projection/nl2repobench/schedule-master:1.0": {
+      "original": "ghcr.io/multimodal-art-projection/nl2repobench/schedule-master:1.0",
+      "content_id": "sha256:903e864b08437cacb1dbf4305f6ecc1443d09c6af7a714e2d81c4c5fee2d6677",
+      "public": true,
+      "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+    },
+    "agent-loop-batch50-evo-pydantic:2.16.1": {
+      "original": "agent-loop-batch50-evo-pydantic:2.16.1",
+      "locked": "agent-loop-batch50-lock:f16894a315dd7dfb",
+      "content_id": "sha256:f16894a315dd7dfb3d146392c4a9e6aed42d337cf90ee632d77b1329b1089d92",
+      "created": "2026-11-26T14:55:59.635078883Z",
+      "platform": "linux/arm64",
+      "public": false
+    },
+    "ghcr.io/scaleapi/swe-bench_pro-v2:instance_internetarchive__openlibrary-d109cc7e6e161170391f98f9a6fa1d02534c18e4-ve8c8d62a2b60610a3c4631f5f23ed866bada9818": {
+      "original": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_internetarchive__openlibrary-d109cc7e6e161170391f98f9a6fa1d02534c18e4-ve8c8d62a2b60610a3c4631f5f23ed866bada9818",
+      "content_id": "sha256:8a49c20b54d8db349c265977d39a91949c1985125353de8cfb0f018fbb122d92",
+      "public": true,
+      "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+    },
+    "ghcr.io/scaleapi/swe-bench_pro-v2:instance_ansible__ansible-40ade1f84b8bb10a63576b0ac320c13f57c87d34-v6382ea168a93d80a64aab1fbd8c4f02dc5ada5bf": {
+      "original": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_ansible__ansible-40ade1f84b8bb10a63576b0ac320c13f57c87d34-v6382ea168a93d80a64aab1fbd8c4f02dc5ada5bf",
+      "content_id": "sha256:e0647aadaaeede17b1740922affcbe3dc4932f346a7aa4337b3ab248c2fe777a",
+      "public": true,
+      "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+    },
+    "ghcr.io/scaleapi/swe-bench_pro-v2:instance_flipt-io__flipt-967855b429f749c28c112b8cb1b15bc79157f973": {
+      "original": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_flipt-io__flipt-967855b429f749c28c112b8cb1b15bc79157f973",
+      "content_id": "sha256:dde528448f2884cae405605388c10afe5ea9cc14fef2cac3a4ac285a2e891024",
+      "public": true,
+      "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+    },
+    "ghcr.io/multimodal-art-projection/nl2repobench/asteval:1.0": {
+      "original": "ghcr.io/multimodal-art-projection/nl2repobench/asteval:1.0",
+      "content_id": "sha256:7c9fd70a06c18ab0d5d3f806bbef2edd8484e7f6c01375033caecdb03d29468d",
+      "public": true,
+      "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+    },
+    "ghcr.io/multimodal-art-projection/nl2repobench/cerberus:1.0": {
+      "original": "ghcr.io/multimodal-art-projection/nl2repobench/cerberus:1.0",
+      "content_id": "sha256:b097a72dfc814cc9cd26a418a4a413e2ea6bafafbef6e567413976ed70fba946",
+      "public": true,
+      "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+    },
+    "ghcr.io/multimodal-art-projection/nl2repobench/voluptuous:1.0": {
+      "original": "ghcr.io/multimodal-art-projection/nl2repobench/voluptuous:1.0",
+      "content_id": "sha256:9d1deaa58ac3e73dc8de4b8d3fdc5c574830637753d71e93ce5b5cdbad0c05fd",
+      "public": true,
+      "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+    },
+    "ghcr.io/multimodal-art-projection/nl2repobench/aiofiles:1.0": {
+      "original": "ghcr.io/multimodal-art-projection/nl2repobench/aiofiles:1.0",
+      "content_id": "sha256:c2c5990b82801b434d40d0be1fb21ae8b914a2336ff2486ebc7ea622924e4e7a",
+      "public": true,
+      "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+    },
+    "ghcr.io/multimodal-art-projection/nl2repobench/sqlparse:1.0": {
+      "original": "ghcr.io/multimodal-art-projection/nl2repobench/sqlparse:1.0",
+      "content_id": "sha256:fdc248879569aa72db0c14a15cafb5a57436879a530726d313de83b3c6061138",
+      "public": true,
+      "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+    },
+    "ghcr.io/multimodal-art-projection/nl2repobench/tenacity:1.0": {
+      "original": "ghcr.io/multimodal-art-projection/nl2repobench/tenacity:1.0",
+      "content_id": "sha256:d8de6dbe1756b785974c57baf2a033767a6fd0324ff2fd70c861940e6372cd2e",
+      "public": true,
+      "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+    },
+    "ghcr.io/scaleapi/swe-bench_pro-v2:instance_ansible__ansible-c616e54a6e23fa5616a1d56d243f69576164ef9b-v1055803c3a812189a1133297f7f5468579283f86": {
+      "original": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_ansible__ansible-c616e54a6e23fa5616a1d56d243f69576164ef9b-v1055803c3a812189a1133297f7f5468579283f86",
+      "content_id": "sha256:5dcfd958ed7d0de1c6c8b5d8e226d11288c2228bf2e3bf1db807ad5db6a02a7f",
+      "public": true,
+      "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+    },
+    "ghcr.io/scaleapi/swe-bench_pro-v2:instance_internetarchive__openlibrary-7f6b722a10f822171501d027cad60afe53337732-ve8c8d62a2b60610a3c4631f5f23ed866bada9818": {
+      "original": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_internetarchive__openlibrary-7f6b722a10f822171501d027cad60afe53337732-ve8c8d62a2b60610a3c4631f5f23ed866bada9818",
+      "content_id": "sha256:774a83f5f7da4ce769a91111dfc5cef372716e503365cf996d1287aa0031fb86",
+      "public": true,
+      "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+    }
+  },
+  "note": "Local names include exact content hash; aliases do not change tested base layers. Public tags retain observed IDs. Rebuild recipes are aids, not byte-identical guarantees."
+}

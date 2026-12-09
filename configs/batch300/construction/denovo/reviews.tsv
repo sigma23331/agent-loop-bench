@@ -1,0 +1,188 @@
+3	DEV	medium	getsentry_pytest-responses_pr13	实现 pytest 的本地 HTTP/HTTPS 测试服务及会话 fixture	协同服务线程、证书、端口、pytest 生命周期与清理	同为 pytest 资源扩展；锚管理 HTTP mock，本题启动真实本地服务
+4	NET	medium	jpadilla_django-rest-framework-xml_pr23	实现 DRF 异常分类、格式化和报告扩展	递归展开嵌套校验错误、保持状态码、支持独立报告回调	同为 DRF 的数据表示扩展；锚处理 XML，本题处理异常语义
+1	ML	medium	manimozaffar_aioclock_pr-1	实现 LangGraph 的主管代理和工作代理编排	多代理消息转交与工具调用需要在图状态、消息历史和返回模式之间保持一致	锚以异步任务调度为主，本题由图状态驱动代理转交
+2	DATA	hard	dcbaker_jsonstreams_pr-1	实现 Singer 数据同步协议库	在 schema、状态书签、序列化、消息流和抽取 CLI 之间保持一致	锚也构建流式 JSON 数据接口，本题同时管理同步状态和消息协议
+6	DEV	medium	jwodder_pytest-fail-slow_pr11	实现 pytest 测试阶段耗时跟踪和报告插件	在 pytest 钩子、阶段统计、历史记录和 CLI 输出间协调计时	锚以 pytest 慢测试为条件判定；本题聚合阶段和报告耗时
+8	SCI	medium	mierune_japan-mesh-tool_pr-1	实现 Web Mercator 地图瓦片的坐标与边界转换	跨坐标系和瓦片层级的边界处理，兼顾 CLI 和异常输入	锚也处理分级地理网格换算，本题目标是 Mercator 瓦片
+9	NET	easy	psincraian_pepy_pr202	实现 PyPI JSON 元数据的查询与对象包装	API 查询和轻量元数据模型边界明确	都读取 PyPI 元数据，锚与候选的 API 模型、CLI 和异常行为不同
+11	NET	medium	fischerfredl_flask-expects-json_pr-1	实现 Flask/Pydantic 请求校验集成	装饰器行为、查询和请求体转换、错误响应须符合框架约定	锚在 Flask 中做 JSON schema 检查，本题用 Pydantic 模型处理请求
+12	APP	hard	addisonelliott_pyqt5ac_pr-1	实现具有 Vim 式编辑流程的 Python 编辑器	同步命令模式、缓冲区、终端布局和键位绑定状态	锚实现编辑和界面集成工具，本题还需维护多模式交互状态
+13	DATA	medium	machow_databackend_pr4	实现把 CSV 数据集转换到 SQLite 的命令与库	输入类型推断、文件映射、模式选择和写入命令需要一致	锚做表格的数据后端操作，本题转换文件并持久化
+14	UTIL	medium	allrod5_parameters-validation_pr-1	实现由 JSON Schema 动态生成 Pydantic 模型的工具	需要递归映射 schema 约束与类型，动态构造模型后保留校验行为	锚也做参数验证，本题以动态 Pydantic 模型为基础
+15	DEV	medium	pre-commit_pre-commit-mirror-maker_pr-1	实现 GitHub CODEOWNERS 文件的规则解析与路径匹配	路径语法、多类所有者和规则优先级需要联合遵守	锚也读取仓库工具的配置输入，本题交付路径匹配器
+17	DATA	medium	markdrago_pgsanity_pr16	实现数据库实体关系图提取和渲染工具	协调模式提取、关系图构建和输出后端	锚的工具理解数据库语法，本题重点是结构提取和图表示
+19	DATA	medium	machow_databackend_pr4	实现 agate 表格与 SQL 数据库的读写接口	类型转换、列模式和不同接口的连接管理须一致	锚也交付表格后端，本题做双向 SQL 和 agate 转换
+22	DATA	hard	clarkduvall_serpy_pr57	实现 dataclass_factory 的类型驱动对象装载、转储与转换框架	类型图、递归结构、配方和 provider 组合影响多个入口	同为 Python 对象转换；锚的序列化较窄，本题构建可组合双向转换
+23	OPS	easy	en0_dnry-config_pr-1	实现 Sceptre 本地文件解析器扩展	插件注册、路径解析和返回内容的边界明确	锚也做配置数据解析，本题从本地文件取配置
+24	SYS	hard	kennethreitz_delegator_pr68	实现跨平台文件系统事件监控和分发	事件生产、线程调度、目录过滤、平台差异共同约束多个模块	锚也包装系统级交互；候选维护文件事件流和平台后端
+25	NET	medium	prodigyeducation_python-graphql-client_pr57	实现 Python GraphQL 查询表达与构造库	递归选择、变量、片段与渲染语法相互约束	锚提供 GraphQL 调用客户端，候选从对象构造查询文本
+27	DEV	hard	asottile_astpretty_pr100	实现 Python AST 定义与依赖链分析	语法作用域、分支与引用关系贯穿多个 visitor 阶段	锚也处理 Python AST，候选追踪语义依赖而非格式输出
+28	OPS	medium	fzakaria_nix-auto-follow_pr-1	实现识别外部二进制并生成 Nix 环境配置的 CLI	输入扫描、依赖识别、配置和调用工具链贯通	锚使用 Nix 锁配置，候选面向二进制依赖诊断
+37	NET	easy	kyoto7250_mdpd_pr-1	实现 SendGrid 风格的 HTTP 客户端和响应对象	构造请求、动态路径和包装响应，交付面窄	锚也有客户端式网络数据入口，候选聚焦通用 HTTP 请求包装
+40	DEV	hard	alysivji_finite-state-machine_pr-1	实现声明式 Python 状态机和事件转移框架	元数据、转移守卫、回调顺序、同步与异步执行互相影响	锚也实现状态机，候选增加生命周期、类声明和异步接口
+42	DATA	medium	amitdev_lru-dict_pr74	实现基于 SQLite 持久化的字典接口	映射与事务、键序列化、并发写入需要协调	同为 Python 映射接口，锚是内存逐出，本题是 SQLite 持久化
+44	DATA	easy	cobaltine_json-fingerprint_pr-1	实现保留结构且控制换行的紧凑 JSON 格式器	小型输出 API，主要约束为缩进和换行规则	锚也处理 JSON 表示，本题按可读性和行宽格式化
+48	DATA	medium	brendanarnold_py-fortranformat_pr31	实现 COBOL copybook 字段及记录布局解析	数据类型、层级、长度与固定宽度字段需要同时匹配	锚也解析固定宽度格式，候选从 copybook 读取布局
+49	DATA	medium	fuhrysteve_marshmallow-jsonschema_pr176	实现 Voluptuous 规则到 OpenAPI 模式的转换	递归处理嵌套验证器与组合规则并映射类型	锚将 Marshmallow 转成 JSON Schema，本题转 Voluptuous 到 OpenAPI
+52	DEV	medium	mikeckennedy_jinja_partials_pr6	实现 Jinjanator 构建插件的接口与加载约定	插件发现、协议数据模型与模板集成需要分别兼容	锚也扩展 Jinja 的渲染机制，本题提供多个插件能力
+56	UTIL	medium	amitdev_lru-dict_pr74	实现 Python 多重集合的可变和不可变代数	集合运算、计数、迭代和返回类型须兼容多类输入	锚也实现容器行为，候选核心为重复元素的计数代数
+58	DEV	easy	click-contrib_click-help-colors_pr22	实现 Click 命令日志级别选项	将少量 CLI 参数转换为日志级别并正确提示	锚也扩展 Click CLI 选项和输出，候选聚焦日志级别
+61	OPS	medium	opentracing_basictracer-python_pr43	实现 OpenTelemetry 的 Python 辅助扩展	追踪工具、上下文和集成行为共同覆盖多个调用场景	锚也编排链路追踪组件，候选构建 OpenTelemetry 扩展
+65	DATA	medium	denisorehovsky_django-rest-polymorphic_pr38	实现 Django ORM 自动预取的模型和查询扩展	描述符、实例缓存及前向和反向关系都需兼容	锚扩展 Django 模型在 DRF 的表现，候选优化 ORM 关系预取
+70	OPS	medium	cdayz_blacksheep-prometheus_pr-1	实现 Starlette 应用的 Prometheus 指标中间件	匹配路由、状态码、排除规则和指标生命周期	同为 Web 框架 Prometheus 指标扩展，锚目标是 BlackSheep
+71	SCI	easy	coddingtonbear_python-measurement_pr60	实现高能物理单位、前缀和换算常量接口	换算及常量关系明确，重点是兼容导入与数值一致	锚也处理度量换算，候选构建科学单位常量与转换体系
+72	SCI	hard	maki-nage_distogram_pr6	实现动态线性模型的拟合与预测工具	贝叶斯更新、时间序列组件和预测索引跨多个步骤	锚也维护可增量更新的统计模型，本题要求时间序列状态估计
+73	SCI	hard	pnkraemer_tueplots_pr154	实现将 Python 数学计算渲染成 LaTeX 的工具	AST 分类、数值和符号转换、环境格式与用户配置相互作用	锚提供科学演示排版配置，本题从语言结构生成公式
+80	DEV	medium	asottile_onigurumacffi_pr24	实现 Python 的词法/语法生成与分析库	语法声明、token 流、分析器表和错误行为相互制约	锚构建文本模式工具，本题构建显式词法与 LR 分析流程
+81	DEV	medium	malte-soe_dataclass-cli_pr-1	实现 msgspec 数据结构到 Click 参数的集成	结构类型与 CLI 选择、默认值和运行时转换联动	锚用 dataclass 构造 CLI，候选支持 msgspec/Click
+86	OPS	medium	hde_python-lambda-local_pr82	实现 AWS Serverless 应用仓库的 Python 客户端与命令接口	应用打包、模板、请求封装和输出联动	锚辅助本地 Lambda 操作，本题处理应用仓库与发布流程
+88	NET	hard	jsbronder_asyncio-dgram_pr14	实现与传输无关的 WebSocket 协议状态机	握手、增量帧处理、分片与连接状态需严格一致	锚也构造异步网络接口，本题针对 WebSocket 字节协议
+90	OPS	medium	kpetremann_mqtt-exporter_pr-1	实现 asyncio/Twisted 等异步框架下的 Prometheus 指标工具	并发模型、指标包装和服务器生命周期联动	锚也输出 Prometheus 指标，候选覆盖异步操作与框架适配
+91	DEV	hard	matthewwardrop_interface_meta_pr2	实现 Python 函数方法的类型驱动多重派发	类型关系、重载分辨、缓存与方法描述符相互制约	锚使用 Python 元类管理接口规则，候选实现动态分派
+92	DEV	medium	melevir_flake8-functions-names_pr-1	实现 Salt 配置文件的规则检查和 CLI 报告	配置解析、内置检查和严重级别输出须协调	锚也按规则静态检查文件，候选面向 Salt 配置格式
+93	DEV	medium	jeanralphaviles_comment_parser_pr39	实现检测 Python 调用位置、变量名和参数表达式的工具	调用栈与 AST 定位必须在不同上下文保留语义	锚进行语法来源抽取，候选结合实时调用上下文解析
+94	UTIL	medium	antonagestam_abcattrs_pr-1	实现 Python 类型检查和运行时类型辅助 API	联合类型、可迭代类型和运行时类型层级覆盖多个入口	锚也以运行时类型约束为中心，本题实现类型识别工具
+95	OPS	hard	mariusvniekerk_condax_pr-1	实现 Python CLI 工具的隔离安装和运行管理器	入口点、虚拟环境、版本管理和文件系统操作须配合	锚隔离执行命令行工具，候选基于 Python 包安装生命周期
+98	SCI	hard	precice-forschungsprojekt_config-graph_pr-1	实现基于依赖计算图的 Python 工作流库	节点更新、优先顺序、状态传播与图重写共同决定行为	锚也构建依赖图，候选执行图上计算并更新状态
+99	UTIL	medium	pilosus_piny_pr-1	实现应用配置的查找、读取与合并	多格式解析、父目录遍历与优先级合并需一致	锚也加载应用配置，候选统一多种配置来源
+100	NET	medium	jpadilla_django-rest-framework-yaml_pr13	实现 Pydantic 模型和 DRF 序列化器之间的适配	保留类型、嵌套字段和错误含义，兼容 DRF 生命周期	锚也扩展 DRF 序列化；候选改用 Pydantic 字段模型
+101	DEV	medium	adamchainz_pip-lock_pr-1	实现多个 pip 输入文件的编译与同步命令	依赖文件之间的关系、更新策略和输出命令须一致	锚也是锁定 Python 依赖，本题支持多组依赖文件
+102	DEV	medium	ddelange_retrie_pr-1	实现 Python 函数源代码的文本补丁应用工具	补丁定位、函数源码替换和重复应用受显式约束	锚处理文本模式替换，候选还维护函数源码到运行对象的映射
+105	DATA	hard	humio_python-humio_pr29	实现 Treasure Data 的 Python 查询和表操作客户端	网络客户端、作业状态、结果流和数据库/表 API 互相依赖	锚也是查询平台 SDK，本题加入持久表和作业生命周期
+107	DEV	medium	carsongee_pytest-pylint_pr193	实现 Robot Framework 测试结果到 ReportPortal 的监听器	事件顺序、测试树与日志汇报要在监听生命周期保持一致	锚也连接测试框架与外部结果，本题处理 Robot Framework 事件
+108	NET	medium	penlect_line-protocol-parser_pr9	实现 FIX 金融消息的编码和增量解析工具	标签顺序、校验和、分隔符与中断消息都需处理	锚也解析网络线协议，候选针对 FIX 消息和增量输入
+110	DATA	medium	cobaltine_json-fingerprint_pr-1	实现数组和嵌套容器的递归差异表示	在不同数组/表格类型间保持路径、容差、对齐和输出格式一致	锚也归一结构化数据，候选标出递归差异而非生成指纹
+111	UTIL	medium	malte-soe_dataclass-cli_pr-1	实现以 dataclass 表达分层应用配置的库	配置更新、嵌套结构、序列化和命令行覆盖需要协调	锚也从 dataclass 推导 CLI，候选合并多来源配置
+112	DEV	medium	fcurella_jsx-lexer_pr20	实现 Python token 的无损转换与定位工具	token 类型、行列偏移和可逆源码表示同时保持	锚也产生词法 token，候选要求往返保持 Python 源码
+114	NET	medium	kpetremann_mqtt-exporter_pr-1	实现 asyncio 的 MQTT 客户端和消息迭代接口	连接状态、订阅、转发队列、断开恢复需要协同	锚同样连接 MQTT，候选交付通用异步 MQTT 客户端
+115	NET	medium	edmondchuc_flask-htmx_pr30	实现 Python 的轻量 Web 及 HTML 组件框架	路由、模板标签、响应和页面组合跨多个接口	锚将 HTMX 约定接入 Flask，本题包含 HTML 构建和框架入口
+117	DEV	easy	edaniszewski_pylint-quotes_pr19	实现检查 Python 字符串引号风格的 Flake8 扩展	token 上下文及几个引号场景由规则直接规定	锚也检查字符串引号；测试侧使用另一插件框架和细分样式选项
+118	NET	medium	jpadilla_django-rest-framework-xml_pr23	实现基于 Django 视图装饰器的 API 响应转换	装饰器、响应格式、错误处理需要维持 Django 视图约定	锚实现 Django REST 渲染，本题从装饰器调用转换
+119	APP	medium	bearyinnovative_bearychat.py_pr-1	实现 Slack Block Kit 消息结构构建器	大量嵌套组件需匹配必填字段、验证与序列化约定	锚也构造消息平台内容，候选重点在组件数据模型
+120	DEV	medium	oprypin_mkdocs-gen-files_pr23	实现 MkDocs 自动跨文件引用解析扩展	链接发现、锚点、回退方案和插件的多阶段生命周期相互约束	锚也扩展 MkDocs 构建过程，候选解析跨文件引用
+121	DEV	medium	di_calver_pr-1	实现从版本控制状态计算动态版本的工具	多个 VCS 后端的标签、分支状态和字符串序列化需要协调	锚只定义日历版本，候选从版本控制历史派生版本
+122	DEV	medium	joseph-roitman_pytest-snapshot_pr56	实现 Behave 结果报告的 ReportPortal 集成	场景、步骤、事件与日志须按有序生命周期汇报	锚也处理测试输出，候选按 Behave 事件发送外部报告
+123	NET	hard	etianen_aiohttp-wsgi_pr23	实现面向 ASGI 的 Responder Web 框架	路由、中间件、请求体、响应和后台执行需要协同	锚连接两个 Web 应用接口，候选提供整套 ASGI 框架抽象
+125	TEXT	easy	chrisdoherty4_python-case-converter_pr-1	实现 Python 对象键名的 camel case 转换	字符规则与嵌套对象遍历形态明确	锚也实现字符命名样式转换，候选同时支持结构化键
+128	DEV	medium	ivankorobkov_python-inject_pr71	实现 Python 插件发现、入口注册和加载机制	发现机制、包元数据和插件生命周期联动	锚处理依赖注入，候选从分发入口组织插件
+129	DATA	medium	fuhrysteve_marshmallow-jsonschema_pr176	实现 Voluptuous 验证模式的可序列化表示	递归验证器、默认值、可选键与转换器组合需要覆盖	锚转换 Marshmallow 模式，候选面向 Voluptuous 序列化
+130	DATA	medium	cmungall_json-flattener_pr6	实现 JSON 数据的可配置扁平化与规范化	嵌套字典、序列、路径选取与输出结构应一致	锚同样处理 JSON 扁平化，候选还需规则驱动的规范化
+136	DATA	medium	dcbaker_jsonstreams_pr-1	实现基于 schema 的 JSON 递归合并策略	数组身份、合并策略、对象层级和结果元数据需协调	锚也处理 JSON 流，本题用模式驱动多文档合并
+137	NET	hard	penlect_line-protocol-parser_pr9	实现 AMQP 数据类型和帧的 Python 编解码	位级类型映射、帧格式、并发通道与增量编解码约束密集	锚同为线协议解析，本题目标为 AMQP 二进制帧
+141	DATA	medium	narendrans_sqlalchemy_dremio_pr55	实现 CrateDB 的 DB-API 客户端和 SQLAlchemy 适配	连接、SQL 类型、错误转换和游标行为跨多个接口	锚也实现 SQLAlchemy 数据库方言，候选还需 DB-API 客户端
+145	UTIL	easy	jeking3_tempenv_pr22	实现可展开环境变量的 YAML 配置读取器	加载和路径取值行为明确，重点是变量替换和缺省规则	锚设置临时环境变量，候选在 YAML 配置中解释环境值
+146	DEV	medium	adamchainz_flake8-tidy-imports_pr505	实现定位和删除未使用 Python 导入的命令	导入别名、作用域、源代码修改与退出状态需统一	锚也检查导入组织，候选要定位并改写未用导入
+151	OPS	easy	metwork-framework_mflog_pr-1	实现 Python logging 的 logfmt 格式器	键值转义、日志字段和异常文本的格式窄且明确	锚也构建日志输出工具，候选专门实现 logfmt
+156	UTIL	medium	jwodder_permutation_pr5	实现并发读取多个迭代器并按可用次序交错输出	并发调度各迭代器、结束与异常传播需要一致	锚也产生迭代序列变换，候选根据多来源流交错
+161	DEV	medium	fluxth_endec_pr60	实现 Python traceback 和异常对象的跨进程序列化	堆栈、异常链、原类型与 pickle 表示都需保存	锚以编解码接口为中心，候选保留 Python 异常链语义
+163	ML	hard	beautyyuyanli_tooluser_pr-1	实现 Rasa 动作服务器 SDK 和执行约定	动作、tracker、事件发射、响应格式和服务器端点交错	锚同为调用工具的语言任务接口，候选是完整对话动作 SDK
+164	DATA	medium	aviramha_ormsgpack_pr456	实现根据 JSON 样本生成模式的工具	统计多份输入的字段规则、合并类型及嵌套结构	锚编码结构化数据，本题从观测样本推导结构约束
+165	DEV	hard	dephell_dephell_specifier_pr-1	实现 Node semver 的 Python 兼容解析与范围比较	预发布版本、逻辑联合与比较操作形成多个互相约束的规则	锚也实现软件版本约束，候选兼容 Node 语义
+167	DATA	easy	coddingtonbear_python-measurement_pr60	实现车辆 VIN 字段解释与格式验证工具	固定位置与地区码映射直接受规格约束	锚也把输入转成领域模型，候选解码固定编码顺序
+169	DATA	hard	carbonplan_xarray-schema_pr38	实现 YAML/JSON 的规则驱动结构校验器	嵌套序列、正则规则、自定义约束和错误定位交织	锚也按 schema 校验数据，候选针对通用 YAML 规则语言
+173	UTIL	easy	matthewwardrop_interface_meta_pr2	实现 Python 观察者的注册、移除和事件通知组件	交付主要为有限的订阅接口与调用顺序	锚同为 Python 接口机制，候选实现事件订阅关系
+174	UTIL	easy	oittaa_uuid6-python_pr211	实现短 UUID 的生成、编码和转换 API	确定的字符表、输入识别和往返转换范围较窄	锚也实现 UUID 处理，候选要求缩短表示
+175	UTIL	easy	antonagestam_abcattrs_pr-1	实现 Python Result 数据类型及 Ok/Err 流转	值包装、映射、解包和异常行为组合窄	锚是 Python 类型接口工具，候选实现可组合结果类型
+176	DATA	hard	fuhrysteve_marshmallow-jsonschema_pr176	实现从 Python 类型注解和 dataclass 生成 Avro schema	递归类型反射、模式命名及逻辑类型兼容性约束较多	锚也生成结构化模式，候选输出 Avro 并处理 Python 类型注释
+177	SCI	medium	NOAA-ORR-ERD_lat_lon_parser_pr10	实现 METAR/TAF 航空天气文本解码和数据模型	分组 token、时间和天气单位及错误处理相互关联	锚解析地理坐标文本，候选解析结构更复杂的天气报告
+180	DATA	medium	fuhrysteve_marshmallow-jsonschema_pr176	实现 Lollipop 对象模式到 JSON Schema 的转换	多类字段、容器嵌套和模式约束元数据须递归合成	锚也校验 JSON 结构，候选转换另一模式体系的描述
+181	DEV	hard	dephell_dephell_specifier_pr-1	实现跨格式版本比较和分类工具	多个版本方言、正规化、比较、有效性与差异分类需保持一致	锚分析依赖版本规格，候选比较更宽的版本类型
+183	SYS	medium	bluetooth-devices_usb-devices_pr10	实现蓝牙广播数据解析和格式辅助工具	解析多个广播数据字段，并转换地址和 UUID 表示	锚也解析硬件描述数据，候选针对蓝牙广播有效载荷
+184	UTIL	medium	buyalsky_ordered-hash-set_pr-1	实现 Python 一致性哈希环和节点选择	虚拟节点、增删节点和哈希策略需要分布一致	锚也是哈希容器，候选目标是稳定的分布节点路由
+185	NET	medium	bigbag_starlette-request-id_pr1	实现 Starlette 请求上下文和中间件插件	请求上下文传播、生命周期和插件异常行为互相影响	锚也实现 Starlette 请求中间件，候选扩展多种上下文字段
+186	DEV	medium	kalekundert_autoclasstoc_pr40	实现将 Click 命令定义转换成 MkDocs 页面内容的扩展	命令树递归、参数元数据和文档渲染链接相互配合	锚也从代码元数据生成文档，候选专门面向 Click 命令树
+190	DEV	easy	di_calver_pr-1	实现 VCS 标签驱动的 Python 版本信息工具	确定规则是读取版本控制元数据并生成包版本	锚也生成版本字符串，候选依赖 VCS 标记
+191	DEV	medium	agencyenterprise_docstring-auditor_pr-1	实现 Python 翻译字符串提取和国际化工作流工具	源码分析、翻译目录与命令输出有多个协调步骤	锚也提取 Python 工程信息，候选服务于翻译目录
+192	DEV	medium	espressif_conventional-precommit-linter_pr-1	实现 Git 提交规范和仓库工作流的 CLI 检查	校验作者、提交和分支配置并按规则报告	锚也检查提交文本，候选支持更广的仓库检查策略
+193	DATA	hard	aviramha_ormsgpack_pr456	实现 Python 类对 protobuf 消息的高层包装	类型转换、元类、集合字段和 proto 类型表示联动	锚也构建 Python 到二进制结构的映射，候选包装 protobuf
+196	UTIL	medium	en0_dnry-config_pr-1	实现分层配置及其默认值、更新和查找接口	跨多层配置形成查找优先级并支持对象式访问	锚也交付配置载入工具，候选强调分层合并和运行时读取
+197	DATA	hard	carbonplan_xarray-schema_pr38	实现 Polars 表格验证及 Pydantic 模型约束	类型表达式、数据模型、校验、惰性表和报错联动	锚也协调数组数据与模式，候选处理 Polars 表格
+200	DEV	medium	joecummings_gitmine_pr-1	实现批量查看和管理 Git 工作区的交互式 CLI	多仓库配置、状态解析和命令调度必须一致	锚也解析仓库信息，候选还处理多仓库配置和执行
+201	DEV	medium	nedbat_django_coverage_plugin_pr83	实现覆盖率结果和 pytest 跳过标记之间的插件逻辑	覆盖率数据、pytest 标记和条件切换跨两类工具	锚也是覆盖率插件，候选关注按覆盖率选测
+203	APP	medium	mnooner256_pyqrcode_pr42	实现 Iconify 图标的请求与渲染辅助库	图标 ID、网络数据载入、SVG 输出和缓存需配合	锚也生成图形输出，候选基于远程图标集
+204	UTIL	easy	slightlynybbled_engineering_notation_pr26	实现 IEC 和 SI 字节大小单位之间的换算与格式化	算法范围明确，按基数、前缀和精度规则处理边界	锚也处理数值单位格式，候选涉及 IEC/SI 两套字节前缀
+205	DATA	hard	astropenguin_pandas-dataclasses_pr-1	实现 Python 类型和 dataclass 的递归转换工厂	类型图、序列化策略、字段别名和转换器依赖互相制约	锚也用 dataclass 建模，候选转换一般 Python 数据结构
+206	DATA	medium	bhomnick_django-nonrelated-inlines_pr2	实现 Django 模型软删除策略与查询 API	软删除标记、关联对象、管理器和恢复行为要保持一致	锚也修改 Django ORM 的表现，候选关注对象生命周期
+207	DATA	medium	cobaltine_json-fingerprint_pr-1	实现 JSON 的结构化差异、补丁应用及反转工具	依赖对象和列表差异、符号模式、补丁应用和反向重建一致	锚计算 JSON 内容指纹，候选返回可解释差异
+208	UTIL	medium	en0_dnry-config_pr-1	实现以具名类和字段声明环境变量配置的库	环境变量、缺省值、字段优先级和类型联动	锚也处理外部应用配置，候选通过类字段绑定环境变量
+209	DEV	medium	pypa_dependency-groups_pr27	实现 Pipfile 和锁文件的 Python 数据模型	依赖源、环境标记、哈希和读写格式应可往返	锚也维护依赖描述，候选交付 Pipfile 数据模型
+210	DEV	medium	carsongee_pytest-pylint_pr193	实现 Python 代码复杂度阈值检查的 CLI	文件遍历、分类规则、过滤和状态输出组成分析流程	锚也运用静态指标检查代码，候选聚焦复杂度阈值
+212	DEV	medium	click-contrib_click-help-colors_pr22	实现 Click 命令选项分组和互斥约束	命令装饰器、组选项、帮助输出与参数验证相互关联	锚也扩展 Click，候选增加选项分组和约束
+215	TEXT	medium	ikegami-yukino_jaconv_pr25	实现日语文本罗马字转写工具	分词、不同拼写约定和混合字符文本协调处理	锚也转换日语书写形式，候选实现分词驱动转写
+216	DATA	medium	cmungall_json-flattener_pr6	实现结构化容器的递归合并策略库	异构类型、优先策略与嵌套容器的返回语义需统一	锚也变换嵌套结构，候选合并而非压平
+217	SCI	hard	casabre_pyvisa-proxy_pr-1	实现 PyVISA 的仪器仿真后端和配置行为	命令路由、资源配置、状态切换和应答协议共同影响仿真	锚也实现 VISA 后端连接，候选用模拟状态替代真实仪器
+218	DEV	medium	ddelange_retrie_pr-1	实现 Git 风格统一 diff 文本的对象解析	文件头、变更块、行号与格式保持相互约束	锚也解析和匹配文本，候选专门处理统一 diff 结构
+219	SYS	medium	jupyterhub_simpervisor_pr19	实现跨平台保持 CPU 或屏幕唤醒的 Python 上下文 API	模式切换、平台后端和上下文清理相互配合	锚也控制平台进程状态，候选控制电源管理生命周期
+221	DEV	medium	havok2063_boolean_parser_pr-1	实现可组合的 Python 解析器 API	基本组合、递归文法、失败回溯和错误位置需要一致	锚解析专门的布尔文法，候选实现通用组合式基础
+222	DATA	medium	astropenguin_pandas-dataclasses_pr-1	实现把 Python 数据字典映射为 dataclass 的工具	处理字段别名、嵌套类型、严格模式和联合类型	锚也把类型字段映射到外部表示，候选从通用字典构造对象
+223	DATA	hard	machow_databackend_pr4	实现多个 DataFrame 后端的数据比较与报告工具	对齐键列、容差、差异报告及不同后端行为需保持一致	锚也整合多个表格后端，候选进行比较报告
+224	DEV	hard	clarkperkins_click-shell_pr41	实现 Cleo 命令框架的解析、输入输出和交互工具	命令树、选项参数、补全及交互界面共同构成应用生命周期	锚也处理交互式 CLI，候选提供完整框架
+225	DEV	medium	asottile_flake8-typing-imports_pr179	实现 Python LSP 与 mypy 的诊断适配插件	不同检查模式、结果转换和编辑器事件相互约束	锚也检查 Python 类型相关信息，候选串接 LSP 类型诊断
+228	TEXT	medium	pgijsbers_admonitions_pr-1	实现把 CSS 样式自动内联到 HTML 文档的工具	选择器优先级、HTML 文档序列化和外部资源匹配需协调	锚也变换标记文档，候选实现 CSS 规则内联
+230	DEV	hard	mariusvniekerk_condax_pr-1	实现 Python wheel 的底层安装基础库	打包元数据、安装 scheme、脚本生成与 RECORD 记录相互制约	锚也管理隔离安装，候选实现 wheel 文件底层解包安装
+234	SYS	medium	bluetooth-devices_async_interrupt_pr13	实现 BLE 连接重试与断开处理	设备状态、异常分类、退避和异步事件协同	锚也处理蓝牙异步事件，候选专注连接生命周期
+235	UTIL	medium	ponty_easyprocess_pr20	实现文件、路径、进程调用和并行辅助工具	跨平台路径、环境、异步任务及错误转换形成组合要求	锚也包装进程操作，候选扩展文件和并行计算子模块
+237	TEXT	easy	njvack_markdown-to-json_pr18	实现 RTF 控制词和转义文本的纯文本提取	控制词、转义及字符集处理范围较清晰	锚同为文档解析，候选输出 RTF 純文本
+238	DEV	medium	agencyenterprise_docstring-auditor_pr-1	实现 Python 运行时类型采样与注释生成工具	收集函数类型、汇总并产生可应用的注释，跨多个阶段	锚也检查代码类型元信息，候选从运行轨迹生成类型注释
+241	NET	medium	andrewgodwin_urlman_pr12	实现 URL 的解析、组成和不可变编辑工具	组成字段、查询参数和标准化需要一致的 API	锚也提供结构化 URL 接口，候选专注不可变 URL 组合
+249	UTIL	easy	DreamLab_memoize_pr37	实现 Python 对象的惰性属性计算与缓存	首次访问计算，后续缓存和清理规则有限	锚也涉及延迟计算结果复用，候选绑定到描述符与实例
+250	OPS	medium	kiwicom_structlog-sentry_pr109	实现 Python 错误与日志到 Rollbar 的报告 SDK	异常采集、传输、日志集成和上下文数据需要协作	锚也把结构化日志发到错误报告平台，候选使用 Rollbar
+254	DEV	medium	havok2063_boolean_parser_pr-1	实现 Python 的语法规则组合与解析工具	文法元素、选择、重复与 parse 诊断需按规则一致	锚实现特定逻辑文法，候选交付组合文法解析工具
+257	DEV	easy	lord63_choosealicense-cli_pr-1	实现 Python 项目许可证元数据检查命令	读取包元数据、识别许可证与简单报告	锚也处理软件许可证，候选自动检查依赖元数据
+260	DATA	medium	markdrago_pgsanity_pr16	实现 SQL DDL 到表模式的解析器	多类 SQL 类型、约束和转义规则需映射成结构	锚也分析 SQL 输入，候选输出 DDL 的表和列元数据
+261	NET	easy	psincraian_pepy_pr202	实现 PyPI JSON API 请求与元数据对象	限定范围为查询响应、字段模型和客户端错误	锚也查询 PyPI 的包数据，候选包装核心 JSON API
+262	DEV	medium	jupyterlab_hatch-nodejs-version_pr-1	实现 Hatch 从 VCS 推导版本并更新构建元数据的插件	Hatch 插件契约、版本读取与构建阶段更新需协同	锚也实现 Hatch 版本源，候选从 VCS 计算版本
+263	DEV	medium	bluetooth-devices_async_interrupt_pr13	实现 asyncio 阻塞调用检测辅助工具	包装器、异常报告、事件循环范围和还原状态共同影响行为	锚也维护异步调用状态，候选检查同步阻塞
+273	TEXT	easy	lzakharov_csv2md_pr-1	实现从字典列表生成 Markdown 表格的格式化库	只需要确定的列排列、常规对齐和输出清理	锚也生成 Markdown 表格，输入格式和格式化规则不同
+276	DATA	hard	fuhrysteve_marshmallow-jsonschema_pr176	实现 Python 对象模式、字段处理和转换框架	大量类型与嵌套规则须联动，兼顾错误和数据往返	锚也基于模式定义数据，候选实现完整的字段体系
+277	TEXT	medium	allo-media_text2num_pr-1	实现从自然语言价格字符串解析数额和货币	处理不同货币符号、地区格式、分隔符和异常文本	锚也从文本中提取数值，候选增加价格和货币语义
+278	DEV	medium	omarkohl_pytest-datafiles_pr21	实现用于数据工作流 notebook 的测试接口和报告	测试发现、资源管理、用例序列及报告对接	锚也管理测试资源，候选是 notebook 运行和测试的集成
+283	OPS	medium	keeprocking_pygelf_pr12	实现 Python logging 到 Loki 的输出处理器	标签、JSON 负载、日志记录和网络发送行为需联合正确	锚也交付 Python 日志发送器，候选面向 Loki 协议
+285	OPS	medium	bigbag_starlette-request-id_pr1	实现 Django REST API 请求和响应的跟踪记录	请求数据清理、异常路径、响应状态和日志模型联动	锚记录请求 ID，候选持久化更丰富的 DRF 事件
+286	DATA	hard	narendrans_sqlalchemy_dremio_pr55	实现 Tortoise ORM 的数据库迁移生成与应用工具	模式差分、迁移图、状态恢复和 CLI 相互制约	锚扩展 ORM 的数据库接口，候选管理迁移生命周期
+288	DEV	medium	kalekundert_autoclasstoc_pr40	实现 Sphinx 从 pyproject 读取文档构建配置的适配扩展	配置优先级、Sphinx 集成和类型转换需配合	锚也集成 Sphinx 文档构建，候选从包配置引入元数据
+291	NET	medium	amorey_starlette-wtf_pr-1	实现 FastAPI 应用的路由和任务辅助工具	框架启动事件、周期调度与装饰器绑定相互作用	锚也给 ASGI 应用增加扩展，候选侧重任务和路由
+296	NET	medium	mikeckennedy_jinja_partials_pr6	实现 Django 与 Vite 静态资产服务配置集成	开发/生产资源管理、依赖清单和模板接口需要协调	锚也扩展 Web 模板环境，候选加载 Vite 前端资源
+298	DEV	medium	codedawi_pytest-schema_pr2	实现 Cucumber 表达式的匹配、参数和语法工具	包括自定义参数类型、可选片段和匹配组处理	锚也抽象测试期的输入校验，候选匹配 BDD 步骤文本
+303	DATA	hard	jpadilla_django-rest-framework-xml_pr23	实现 XML 树差异算法和补丁格式化工具	节点匹配、编辑序列、命名空间和往返重建相互约束	锚使用 XML 输入输出，候选比较并重建文档结构
+304	DEV	easy	carsongee_pytest-pylint_pr193	实现 pytest 的 isort 检查集成	主要是 pytest 收集文件、运行检查及格式化结果	锚也在 pytest 集成静态工具，候选接 isort
+307	DEV	medium	jbasko_pytest-random-order_pr56	实现监控文件变化并重新运行 pytest 的工具	文件监听、重触发、配置和测试子进程需要同步	锚在 pytest 编排测试顺序，候选管理文件触发的重跑
+308	ML	medium	matthiasdiener_constantdict_pr-1	实现跟踪迭代过程中的命名指标、最近值与最佳值的工具	指标分组、记录顺序、历史查询以及极值汇总需保持一致	锚同为自定义 Python 容器，候选实现轻量字段记录
+309	UTIL	medium	jwodder_pytest-fail-slow_pr11	实现可用于上下文和迭代过程的 Python 计时工具	计时器范围、回调、格式化和不同调用表面相互关联	锚也环绕 Python 操作计时，候选交付通用计时 API
+311	SYS	medium	bluetooth-devices_usb-devices_pr10	实现本机蓝牙适配器检测和信息汇总	多平台设备信息、地址和适配器状态须映射到一致模型	锚解析 USB 设备，候选聚焦蓝牙适配器
+313	DEV	medium	liran-funaro_objsize_pr9	实现 Python 对象递归格式化和调试输出	类型分派、循环引用、深度截断和输出配置联动	锚也递归遍历对象图，候选生成调试文本
+314	SYS	medium	jupyterhub_simpervisor_pr19	实现按 Procfile 并行管理多个子进程的 CLI	进程启停、退出码传播、日志分发和环境载入协同	锚也是进程监督，候选增加 Procfile 与并行日志
+315	TEXT	hard	diaoul_babelfish_pr-1	实现从 WordNet 格式加载并查询词汇关系的工具	数据索引、语义关系、查询、I/O 和数据库生命周期共同影响结果	锚提供语言标识转换，候选查询多语词汇图
+316	DEV	medium	joseph-roitman_pytest-snapshot_pr56	实现 TAP 测试报告的解析、汇总和 CLI	状态、跳过指令、测试编号和异常报告组成约定	锚也处理测试结果，候选解析 TAP 外部报告格式
+317	APP	hard	disqus_python-phabricator_pr-1	实现 Strava API 的对象模型和 Python 客户端	大量端点、模型解析、分页和数据单位贯穿交付	锚也是应用 API SDK，候选覆盖运动数据模型和端点
+319	DATA	medium	penlect_line-protocol-parser_pr9	实现 VCD 仿真波形数据的增量写入和 token 解析工具	命名变量、时间戳、类型和流式读写需保持一致	锚也处理规定语法的流式文本，候选格式是仿真波形
+320	DEV	hard	jupyterlab-contrib_jupyter-archive_pr118	实现 Jupyter 的路径、配置和命令发现公共工具	配置层级、运行目录、平台差异和 CLI 模块协同	锚也扩展 Jupyter 入口，候选交付公共基础能力
+323	OPS	medium	bigbag_starlette-request-id_pr1	实现 Django 的请求关联 ID 和日志上下文扩展	中间件传播、头部规则、响应和异步上下文需一致	锚为 Starlette 注入请求 ID，候选在 Django 加入上下文日志
+325	UTIL	easy	jwodder_pytest-fail-slow_pr11	实现 Python callable 和代码块计时 API	装饰器、上下文管理和输出格式仅需协调少量规则	锚也测量代码运行时间，候选提供通用装饰器和上下文
+327	SCI	medium	mapbox_pygeobuf_pr50	实现 GeoJSON 地理结构的 Pydantic 数据模型	坐标嵌套、几何联合类型和模型验证约束并行	锚也处理 GeoJSON 数据，候选校验数据模型
+328	DEV	medium	omarkohl_pytest-datafiles_pr21	实现 Robot Framework Python 库的组件与关键词注册	关键词发现、参数元数据和动态调用需要结合库生命周期	锚也扩展测试框架组件，候选面向 Robot Framework 库 API
+329	SYS	medium	alex-sherman_unsync_pr41	实现带进度条的并行映射工具	线程/进程选择、任务顺序、异常传播和进度报告协调	锚也编排异步/并行任务，候选同步报告执行进度
+331	OPS	medium	benhoyt_graphyte_pr18	实现 CloudWatch Embedded Metrics 的日志事件输出	指标、维度、上下文、异步清理和序列化要一致	锚也发送指标，候选输出 CloudWatch 指定的日志格式
+79	OPS	hard	levlaz_circleci.py_pr-1	实现 Evergreen 持续集成的 Python API 客户端和命令工具	同时维持构建/任务/项目模型、分页和 CLI 状态	锚也包装持续集成服务 API，本题有 Evergreen 任务及项目生命周期
+266	SYS	hard	jupyterhub_simpervisor_pr19	实现 HPC 集群与节点资源形状的 API 和命令	解析 Slurm 集群环境、单节点配置和资源层次，并进行约束校验	锚也读取或管理运行环境状态，候选重点为集群级资源探查
+284	DEV	hard	palantir_python-jsonrpc-server_pr-1	实现 Neovim Python 客户端和插件运行时	消息协议、多个客户端入口、插件发现与同步和异步流程同时约束	锚也处理 RPC 分发，候选耦合编辑器插件宿主和远程调用接口
+332	DATA	hard	cneud_alto-tools_pr-1	实现 Textract JSON 输出的文档对象与查询层	维护页面、布局、文字、表格和块关系的多阶段映射，同时支持不同入口	锚也解析页面版面和 OCR 数据结构，候选针对 Textract 的关系块
+335	APP	hard	disqus_python-phabricator_pr-1	实现 Contentful 内容管理 SDK 的 API 和对象资源生命周期	空间、环境、内容模型和嵌套资源的状态与 API 层相互制约	锚也是应用服务客户端，候选管理维度更多的内容资源和版本
+342	DATA	hard	narendrans_sqlalchemy_dremio_pr55	实现 asyncio ODBC 连接、游标和连接池接口	跨线程同步驱动调用、事务、连接池和异步清理需协调	锚也实现数据库驱动适配，候选增加异步资源生命周期
+349	SCI	hard	carbonplan_xarray-schema_pr38	实现从 HTTP 数据服务读取并表示 HDF5 文件内容的库	数据路径、元数据、多维切片、编码和服务层错误相互影响	锚也面向多维科学数据结构，候选将 HDF5 查询和多格式响应连成服务接口
+375	SCI	hard	mthh_jenkspy_pr17	实现事后统计检验和显著性结果比较工具	不同检验的排序、样本形状、多重比较修正和输出表同时制约	锚也实现数值数据分组算法，候选比较多组统计检验和结果
+379	SCI	hard	ami-iit_liecasadi_pr-1	实现从 Python 对象构造 OpenQASM 和 OpenPulse 的程序模型	量子与经典类型、作用域、控制流、时间和脉冲语句需合成有效程序	锚也用 DSL 对科学数学对象建模，候选构造量子程序 AST
+383	NET	hard	hde_python-lambda-local_pr82	实现 AWS Lambda 事件与 ASGI 请求响应之间的适配	兼容多种网关事件结构、二进制响应与 ASGI lifecycle	锚也运行 Lambda 接口，本题把真实网关协议和 ASGI 生命周期对接
+386	SCI	hard	mapbox_pygeobuf_pr50	实现地理几何在 GeoJSON、WKT 和 WKB 等表示间的转换	多种几何层级、维度、端序和往返一致性互相约束	锚也是地理数据编解码，候选要求多个 GIS 文件格式
+403	SCI	hard	iris-hep_qastle_pr-1	实现统计公式表达式解析及模型/设计矩阵生成	表达式解析、交互项、类别编码和混合效应结构需在矩阵中保持一致	锚也处理科学计算查询 AST，候选把统计公式映射为设计矩阵
+404	TEXT	hard	fla9ua_markdown_to_mrkdwn_pr22	实现 CSS 选择器编译和 ElementTree 元素匹配	CSS 语法、伪类匹配、命名空间和特异性排序需要贯通	锚也处理中间表示和标记文本，候选构建标准 CSS 树匹配器
+413	DEV	hard	joecummings_gitmine_pr-1	实现以依赖树表示堆叠 Git 分支的管理工具	分支图、上游状态、修复动作和 CLI 输出由实际 Git 状态协同决定	锚也分析仓库状态，候选维护分支依赖树和同步操作
+414	SYS	hard	microsoft_cmd-call-graph_pr-1	实现 Darwin kdebug 跟踪文件的离线解析器及 CLI	二进制记录布局、事件 ID映射、线程和时间戳跨多个阶段合成	锚也从工具数据重建执行结构，候选解析已记录的系统跟踪
+418	APP	hard	addisonelliott_pyqt5ac_pr-1	实现文本终端 UI 的布局、窗口和组件框架	终端控制、事件输入、布局、通知和可组合组件寿命互相约束	锚也从配置或描述生成交互 UI，候选环境是全套文本终端组件
+420	DATA	hard	allrod5_parameters-validation_pr-1	实现表单数据的结构化校验、转换及错误处理	多个验证器、结构化输入组合、往返转换和错误表示互相约束	锚也校验应用参数，候选包含完整双向表单转换框架
+426	SCI	medium	mapbox_pygeobuf_pr50	实现 OpenStreetMap Overpass 查询和响应对象 API	解析地理节点、路线、关联以及 JSON 和 XML 响应	锚也组织地理数据表示，候选需要 API 查询和实体关系
+432	SCI	hard	manimcommunity_manimpango_pr-1	实现 UFO 字体源的插值、缩放及差分工具	字形、锚点、变换、字距和字体元数据同时保持数值一致	锚也处理字体工具链，候选以设计空间中的字体算术为目标
+436	DEV	medium	aodag_eqassertions_pr-1	实现可流式调用的 Python 测试断言库	断言类别和错误消息较多，整体围绕统一可组合接口	锚也增强 Python 断言，候选需提供完整流式接口
+448	DEV	hard	alex-sherman_unsync_pr41	实现 Promises/A+ 风格的异步计算与组合	状态迁移、异常传播、回调调度和组合操作语义相互制约	锚也组合异步计算，候选实现 promise 履约和错误链
+452	DEV	hard	pre-commit_pre-commit-mirror-maker_pr-1	实现多个可独立运行的 Git pre-commit 检查程序	各入口拥有不同文件处理和退出约定，还需一致整合 hook 配置	锚也使用 pre-commit 工具链，候选交付完整检查器集合
+456	SCI	hard	ami-iit_liecasadi_pr-1	实现 URDF 描述载入、布局验证及模型序列化	链接和关节拓扑、坐标变换与资源路径解析需保持图结构一致	锚同为机器人学数学接口，候选主要处理民用机器人描述格式和模型关系

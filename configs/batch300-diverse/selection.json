@@ -1,0 +1,62 @@
+{
+  "old_count": 100,
+  "replaced": 162,
+  "retained": 38,
+  "retained_ids": [
+    "T102",
+    "T118",
+    "T124",
+    "T125",
+    "T126",
+    "T129",
+    "T133",
+    "T139",
+    "T151",
+    "T155",
+    "T156",
+    "T162",
+    "T164",
+    "T171",
+    "T178",
+    "T180",
+    "T183",
+    "T188",
+    "T193",
+    "T194",
+    "T201",
+    "T210",
+    "T213",
+    "T231",
+    "T232",
+    "T236",
+    "T237",
+    "T241",
+    "T244",
+    "T261",
+    "T262",
+    "T267",
+    "T283",
+    "T285",
+    "T286",
+    "T287",
+    "T294",
+    "T299"
+  ],
+  "not_selected": [
+    [
+      "NL2RepoBench",
+      "pytorch-grad-cam",
+      "outside selected functional scope"
+    ],
+    [
+      "FeatureBench V1.1",
+      "huggingface__transformers.e2e8dbed.test_modeling_zoedepth.e19636d3.lv1",
+      "outside selected functional scope"
+    ],
+    [
+      "FeatureBench V1.1",
+      "huggingface__transformers.e2e8dbed.test_modeling_vitpose.30ffd86e.lv1",
+      "outside selected functional scope"
+    ]
+  ]
+}

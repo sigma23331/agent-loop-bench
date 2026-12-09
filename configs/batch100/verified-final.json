@@ -1,0 +1,33 @@
+{
+  "old_integrity": "PASS:50 frozen Harbor packages, native controls, zero solver calls",
+  "new_verified": 50,
+  "combined": 100,
+  "new_source_counts": {
+    "FeatureBench V1.1": 15,
+    "SWE-bench Pro V2": 2,
+    "SciCode": 7,
+    "NL2RepoBench": 23,
+    "SWE-Marathon": 2,
+    "LongCLI-Bench": 1
+  },
+  "new_difficulty_counts": {
+    "hard": 19,
+    "easy": 8,
+    "medium": 23
+  },
+  "new_evidence_counts": {
+    "A": 20,
+    "B": 30
+  },
+  "locked_sample_size": 10,
+  "deep_review_verified": true,
+  "additional_model_calls": 0,
+  "historical_sample10": {
+    "tasks": 10,
+    "requests": 360,
+    "tool_events": 355,
+    "results_sha256": "25ae70b403926d91111f07804b476c9d48fc0c917c9e6669fa8685f70e9f4449"
+  },
+  "audit_findings_sha256": "7095957d2d2aba95f97e56934d852d862992a9e5bb7c47b8e5ffacbe7dd9dcc3",
+  "supplemental_verified": 51
+}

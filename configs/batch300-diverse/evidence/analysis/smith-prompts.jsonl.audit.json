@@ -1,0 +1,11 @@
+{
+  "owner_dataset": "SWE-bench/SWE-smith",
+  "dataset_revision": "ea6d7173829c7ec8fa16c22055699ff2e9188091",
+  "manifest_revision": "e75473a9f458488772a4c9342e290f38c2456948",
+  "source": "S",
+  "prompts": 500,
+  "raw_row_hashes_matched": 500,
+  "shards": 11,
+  "output_sha256": "e0d027c188c62d643db42cc01a9f7ff89c862f6972428040b92ab9291c2c1199",
+  "temporary_shards_removed": true
+}

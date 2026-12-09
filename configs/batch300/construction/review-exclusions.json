@@ -1,0 +1,5 @@
+{
+  "cool-RR__PySnooper.57472b46.combine_file__o2g12nrt": "同仓 PySnooper 的表示规范化及截断任务覆盖相同 get_shortish_repr 路径；本版只留一个。 对照 cool-RR__PySnooper.57472b46.combine_file__wbzfwl4w",
+  "gruns__icecream.f76fef56.func_pm_ctrl_shuffle__3dkw6kmj": "IceCream 输出组装中的局部变量初始化缺陷，与另一同仓条目目标相近；降为替补。 对照 gruns__icecream.f76fef56.func_pm_ctrl_shuffle__z95tfg9w",
+  "gruns__furl.da386f68.func_basic__eoi40b3a": "furl 中相同的返回自身以支持链式调用修复范式；虽目标类不同，本版降低共享解法密度。 对照 gruns__furl.da386f68.func_basic__huo0f0sq"
+}

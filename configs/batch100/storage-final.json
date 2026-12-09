@@ -1,0 +1,1652 @@
+{
+  "baseline": {
+    "project_initial_allocated_kib": 277300,
+    "host_initial_available_kib": 218128508,
+    "native_harbor": "0.26.0",
+    "docker": {
+      "version": "29.4.0",
+      "platform": "linux/arm64",
+      "images": "68 / 69.82 GB / 43.95 GB reclaimable",
+      "containers": "7 / 843.9 MB",
+      "build_cache": "550 / 35.26 GB / 5.966 GB reclaimable"
+    }
+  },
+  "before_cleanup": {
+    "sampled_at": "2026-11-27T09:25:15.980875+00:00",
+    "project_allocated_kib": 821056,
+    "host_available_bytes": 135881674752,
+    "docker_space": "TYPE            TOTAL     ACTIVE    SIZE      RECLAIMABLE\nImages          117       5         129.1GB   97.52GB (75%)\nContainers      7         0         843.9MB   843.9MB (100%)\nLocal Volumes   0         0         0B        0B\nBuild Cache     1419      0         58.25GB   9.223GB\n",
+    "image_tags": [
+      "sha256:c4f76ecedec58ee38eea44ef5e110835ab25db29bfb3211cf63c02cd3a70aca8 agent-loop-batch100-deps:publisher-ec5529447ac4-declared-deps 4.87GB",
+      "sha256:5e6a3f2e6e5df1e217f4cade7c2fc36d9e95198ffb39b13f8275c0c264f66215 agent-loop-batch100-deps:publisher-ec5529447ac4-release-deps 4.84GB",
+      "sha256:fc55d47a1a11dca242399c60fa1c539592f0acf7a435b94d9681a60159ffb425 agent-loop-batch100-deps:metaflow 509MB",
+      "sha256:0371e9405f6ecda35cd656b022eb9b7fd93124de9424b523abf9fe9b2854dc97 agent-loop-batch100-deps:evo-modin-0.27.1 664MB",
+      "sha256:f51604b247f7188502412ad64cd8106827b87901aa222f2a5dd2fa81cb02df2e agent-loop-batch100-deps:xarray-tests 1.44GB",
+      "sha256:ca0971bb041544feb1169cec1a825820277bbecc8ceb8b0de149cab1b8b6ccc2 agent-loop-batch100-deps:xarray-h5py 1.31GB",
+      "sha256:bd9eeaebdc3270ce36384ccfa1bfb0b64963e65727fec8a6010cd9b3ea25a3e5 agent-loop-batch100-deps:marathon-vliw 245MB",
+      "sha256:b4a3d10dfbca564e14b0ea2cf8f0c3d4fbcb666399ad295d07db33422e08a660 agent-loop-batch100-deps:xarray 1.29GB",
+      "sha256:31d233b59628d8202a5f3bd1bb895df7ccea95826fe55935207cc5b100e84fae agent-loop-batch100-deps:evo-pydantic-2.18.2-r3 343MB",
+      "sha256:1551134a2c6403c8da34d314fd2b35f6d60e91b2edd0d1c6131d9825c81ec005 agent-loop-batch100-deps:scicode-cpu 597MB",
+      "sha256:70708731dbba0789fc3836fb4f10dab47ac3f9e86bdcc35033b6898e72bfea51 agent-loop-batch100-deps:optuna 586MB",
+      "sha256:cce19c1e88c314f24529fbf10e99c1a164baea0ebe2c4943eb4e3ee1a6a27d0f agent-loop-batch100-deps:seaborn 885MB",
+      "sha256:79b9ce6b7b30c4956fdd2279c182a5d3d6fc9754cdfe8e0c4ab117283c64c903 agent-loop-batch100-deps:evo-pydantic-2.18.2 343MB",
+      "sha256:9ea90c7ae55f108d8dd03696b23b34ba404c07a61721c8d3dbae04792469d9f9 agent-loop-batch50-lock:9ea90c7ae55f108d 229MB",
+      "sha256:9ea90c7ae55f108d8dd03696b23b34ba404c07a61721c8d3dbae04792469d9f9 agent-loop-batch50-nl2-markdownify-deps:20261126 229MB",
+      "sha256:44a7ff6d2934d496e17e276e01feca218f9dfe4ebccee3ac8546d299a437781f agent-loop-batch50-lock:44a7ff6d2934d496 1.73GB",
+      "sha256:44a7ff6d2934d496e17e276e01feca218f9dfe4ebccee3ac8546d299a437781f agent-loop-batch50-riscv-deps:20261126 1.73GB",
+      "sha256:41de9c518e12ec34f2fc9e78e9b97d8495c67568166cb147b0cb8396a4330376 agent-loop-batch50-lock:41de9c518e12ec34 364MB",
+      "sha256:41de9c518e12ec34f2fc9e78e9b97d8495c67568166cb147b0cb8396a4330376 agent-loop-batch50-lock:pydantic-41de9c518e12 364MB",
+      "sha256:41de9c518e12ec34f2fc9e78e9b97d8495c67568166cb147b0cb8396a4330376 agent-loop-batch50-pydantic-deps:20261126 364MB",
+      "sha256:f16894a315dd7dfb3d146392c4a9e6aed42d337cf90ee632d77b1329b1089d92 agent-loop-batch50-evo-pydantic:2.16.1 307MB",
+      "sha256:f16894a315dd7dfb3d146392c4a9e6aed42d337cf90ee632d77b1329b1089d92 agent-loop-batch50-lock:f16894a315dd7dfb 307MB",
+      "sha256:d84006757ffe46eb70af78d53ef0556de27711b457c2d11eec4dd9f873e2b82f agent-loop-batch50-lock:d84006757ffe46eb 493MB",
+      "sha256:d84006757ffe46eb70af78d53ef0556de27711b457c2d11eec4dd9f873e2b82f agent-loop-batch50-sphinx-deps:20261126 493MB",
+      "sha256:140aaa88e30c77cf27701d384cccf17388bb7fc4cfdf69bb978a2d1bbe51c739 agent-loop-harbor-fastapi-deps:20261126-batch8 526MB",
+      "sha256:c305bde1713b6caaddea9fd5fcbaa50682494dee9d6b0e849699bfefe666e1f7 agent-loop-batch50-lock:c305bde1713b6caa 337MB",
+      "sha256:c305bde1713b6caaddea9fd5fcbaa50682494dee9d6b0e849699bfefe666e1f7 agent-loop-harbor-sympy-deps:20261126-batch8 337MB",
+      "sha256:3bab2a3b7a93d9cfe85af44dffeeedc876e77720b821963e9dca0f75d17a86fa agent-loop-batch50-lock:3bab2a3b7a93d9cf 2.68GB",
+      "sha256:3bab2a3b7a93d9cfe85af44dffeeedc876e77720b821963e9dca0f75d17a86fa reference-bench-audit-evo-requests:20261126 2.68GB",
+      "sha256:bc61aae258cfd93695d8f7317ec87f70ef86bef30153b5862feb5de33793c594 agent-loop-batch50-lock:bc61aae258cfd936 321MB",
+      "sha256:bc61aae258cfd93695d8f7317ec87f70ef86bef30153b5862feb5de33793c594 reference-bench-audit-python:20261126 321MB",
+      "sha256:7d186efb34f690395afd602f876ef9f69bc10019f1b41902e760044f488c4682 agent-loop-bench-api-coravel-batch-preflight:latest 9.72GB",
+      "sha256:7d186efb34f690395afd602f876ef9f69bc10019f1b41902e760044f488c4682 agent-loop-pilot-lock:7d186efb34f690395afd602f876ef9f69bc10019f1b41902e760044f488c4682 9.72GB",
+      "sha256:be89a40346ab3d79da4ec0158afc89da9e84b861289ab2d8a07ecf7875223bd8 coravel-baseline-coverage:latest 2.86GB",
+      "sha256:3273c6d493edb7799d5ffde6d996b4baa6fff2340f12880f523fc0339b7bee45 coravel-baseline-preflight:latest 2.85GB",
+      "sha256:36f90f5302feedca0fe35cc490c885ed06f48577fe790bb6dee8bfa61c702a69 agent-loop-bench-api-souin-invalidation-preflight:latest 7.68GB",
+      "sha256:36f90f5302feedca0fe35cc490c885ed06f48577fe790bb6dee8bfa61c702a69 agent-loop-pilot-lock:36f90f5302feedca0fe35cc490c885ed06f48577fe790bb6dee8bfa61c702a69 7.68GB",
+      "sha256:ea012ec059b5ec7650c75b889348d4d508cc20a795abeb3a12fd8493705223a8 agent-loop-pilot-lock:ea012ec059b5ec7650c75b889348d4d508cc20a795abeb3a12fd8493705223a8 7.65GB",
+      "sha256:74f0ce1bb87f2fd6ebb010d2305a4c1ae1c8be7af29979df668b623fdc7a762b agent-loop-pilot-lock:74f0ce1bb87f2fd6ebb010d2305a4c1ae1c8be7af29979df668b623fdc7a762b 7.53GB",
+      "sha256:4b2d1d5d723e72b415f6c1a513c1d81e86a7f4dd8e0bdb5dd1ae83cecda44a17 agent-loop-bench-api-abc-timberlake-v2-preflight:latest 1.88GB",
+      "sha256:4b2d1d5d723e72b415f6c1a513c1d81e86a7f4dd8e0bdb5dd1ae83cecda44a17 agent-loop-pilot-lock:4b2d1d5d723e72b415f6c1a513c1d81e86a7f4dd8e0bdb5dd1ae83cecda44a17 1.88GB",
+      "sha256:f1e5a4c61ad731a6e480fcce5e55ba5a0932ed8e3a94644f6ced3734206a890d agent-loop-bench-api-abc-timberlake-preflight:latest 1.88GB",
+      "sha256:f1e5a4c61ad731a6e480fcce5e55ba5a0932ed8e3a94644f6ced3734206a890d agent-loop-pilot-lock:f1e5a4c61ad731a6e480fcce5e55ba5a0932ed8e3a94644f6ced3734206a890d 1.88GB",
+      "sha256:aaeb0097f9a29adc47a4269dbdb97ea3df9eae3c48107e62c1302cf1804ba763 agent-loop-bench-api-tusd-preflight:latest 1.88GB",
+      "sha256:aaeb0097f9a29adc47a4269dbdb97ea3df9eae3c48107e62c1302cf1804ba763 agent-loop-bench-api-tusd-v3-preflight:latest 1.88GB",
+      "sha256:aaeb0097f9a29adc47a4269dbdb97ea3df9eae3c48107e62c1302cf1804ba763 agent-loop-pilot-lock:aaeb0097f9a29adc47a4269dbdb97ea3df9eae3c48107e62c1302cf1804ba763 1.88GB",
+      "sha256:514aa7ebae34f8e6a1af7a0932e3492a11c869cf2c74a30ccbf0262567166416 agent-loop-bench-nl2r-volup-02-preflight:latest 1.92GB",
+      "sha256:514aa7ebae34f8e6a1af7a0932e3492a11c869cf2c74a30ccbf0262567166416 agent-loop-pilot-lock:514aa7ebae34f8e6a1af7a0932e3492a11c869cf2c74a30ccbf0262567166416 1.92GB",
+      "sha256:560032191cd28b324144559d8283d4e23cbafbdb6df8ef46979087f64f754098 agent-loop-pilot-lock:560032191cd28b324144559d8283d4e23cbafbdb6df8ef46979087f64f754098 1.92GB",
+      "sha256:560032191cd28b324144559d8283d4e23cbafbdb6df8ef46979087f64f754098 agent-loop-bench-nl2r-sorted-04-preflight:latest 1.92GB",
+      "sha256:b6b460288564dcb8c5f35228c6527ec9467309c7dafe3ca0c84824937ba324a6 agent-loop-bench-nl2r-tinydb-02-preflight:latest 1.92GB",
+      "sha256:b6b460288564dcb8c5f35228c6527ec9467309c7dafe3ca0c84824937ba324a6 agent-loop-pilot-lock:b6b460288564dcb8c5f35228c6527ec9467309c7dafe3ca0c84824937ba324a6 1.92GB",
+      "sha256:b4f35e0566f41ece7e3f8bf14cf90a1bcb2c4f445c40cba9b783031f2e503730 agent-loop-bench-nl2r-sorted-03-preflight:latest 1.92GB",
+      "sha256:b4f35e0566f41ece7e3f8bf14cf90a1bcb2c4f445c40cba9b783031f2e503730 agent-loop-pilot-lock:b4f35e0566f41ece7e3f8bf14cf90a1bcb2c4f445c40cba9b783031f2e503730 1.92GB",
+      "sha256:55fff12933a96ab80ed9dd7d367d5dbcc1b89e0c4bdcf2a17044ccf87149352a agent-loop-bench-nl2r-volup-01-preflight:latest 1.92GB",
+      "sha256:55fff12933a96ab80ed9dd7d367d5dbcc1b89e0c4bdcf2a17044ccf87149352a agent-loop-pilot-lock:55fff12933a96ab80ed9dd7d367d5dbcc1b89e0c4bdcf2a17044ccf87149352a 1.92GB",
+      "sha256:eba873f63cbfd9a7c6806dc91c6e5e86d7c98e691c92387f904b87289039f73c agent-loop-bench-nl2r-tinydb-01-preflight:latest 1.92GB",
+      "sha256:eba873f63cbfd9a7c6806dc91c6e5e86d7c98e691c92387f904b87289039f73c agent-loop-pilot-lock:eba873f63cbfd9a7c6806dc91c6e5e86d7c98e691c92387f904b87289039f73c 1.92GB",
+      "sha256:99623ac9457da4d078aa68239d741b41c1db02674f63710a93b97d3975750b89 agent-loop-bench-nl2r-sorted-02-preflight:latest 1.92GB",
+      "sha256:99623ac9457da4d078aa68239d741b41c1db02674f63710a93b97d3975750b89 agent-loop-pilot-lock:99623ac9457da4d078aa68239d741b41c1db02674f63710a93b97d3975750b89 1.92GB",
+      "sha256:99623ac9457da4d078aa68239d741b41c1db02674f63710a93b97d3975750b89 agent-loop-bench-nl2r-sorted-01-preflight:latest 1.92GB",
+      "sha256:8908d4b06ec1dc3c29bbd206cf8b29deaa2a77d0685136bd6ffe022dfc614875 agent-loop-bench-web-01-single-preflight:latest 2.09GB",
+      "sha256:8908d4b06ec1dc3c29bbd206cf8b29deaa2a77d0685136bd6ffe022dfc614875 agent-loop-pilot-lock:8908d4b06ec1dc3c29bbd206cf8b29deaa2a77d0685136bd6ffe022dfc614875 2.09GB",
+      "sha256:060fbd5e1f4083fcbcce6ca90a2de2af5fd1b5e2d50b8c636bfca0e3d4078048 agent-loop-bench-web-01-staged-preflight:latest 2.09GB",
+      "sha256:060fbd5e1f4083fcbcce6ca90a2de2af5fd1b5e2d50b8c636bfca0e3d4078048 agent-loop-pilot-lock:060fbd5e1f4083fcbcce6ca90a2de2af5fd1b5e2d50b8c636bfca0e3d4078048 2.09GB",
+      "sha256:4d6e80da647750ab041695ae67da6f268b323aca1030e747244d548ecf6d2e4a agent-loop-pilot-lock:4d6e80da647750ab041695ae67da6f268b323aca1030e747244d548ecf6d2e4a 2.09GB",
+      "sha256:39710eeec65d853fc83e1a14eb2d16803dfc2912493a7de6e1a689c8259f57a3 agent-loop-pilot-lock:39710eeec65d853fc83e1a14eb2d16803dfc2912493a7de6e1a689c8259f57a3 1.88GB",
+      "sha256:39710eeec65d853fc83e1a14eb2d16803dfc2912493a7de6e1a689c8259f57a3 agent-loop-bench-data-01-long-preflight:latest 1.88GB",
+      "sha256:39710eeec65d853fc83e1a14eb2d16803dfc2912493a7de6e1a689c8259f57a3 agent-loop-bench-data-01-revision-preflight:latest 1.88GB",
+      "sha256:9e570cc6f6beb880ed4e9545526534e038f2cba336f936ff4404e57eed8118ef agent-loop-bench-web-01-cross-harness:latest 3GB",
+      "sha256:9e570cc6f6beb880ed4e9545526534e038f2cba336f936ff4404e57eed8118ef agent-loop-pilot-lock:9e570cc6f6beb880ed4e9545526534e038f2cba336f936ff4404e57eed8118ef 3GB",
+      "sha256:fbb123f154e23d40067291708bda090aacd4e795ab575b90a6586bd47c3adddf agent-loop-bench-game-02-preflight:latest 1.92GB",
+      "sha256:fbb123f154e23d40067291708bda090aacd4e795ab575b90a6586bd47c3adddf agent-loop-pilot-lock:fbb123f154e23d40067291708bda090aacd4e795ab575b90a6586bd47c3adddf 1.92GB",
+      "sha256:bae224a05686299a5d50a57d7a63bfa9da589d666c00d65769e35d225a6bb473 agent-loop-bench-game-01-preflight:latest 1.92GB",
+      "sha256:bae224a05686299a5d50a57d7a63bfa9da589d666c00d65769e35d225a6bb473 agent-loop-pilot-lock:bae224a05686299a5d50a57d7a63bfa9da589d666c00d65769e35d225a6bb473 1.92GB",
+      "sha256:3a4eec9b2387ec2021fbc5203f401922b33a4692f6bba07483c6b1396b148790 agent-loop-bench-web-02-preflight:latest 1.92GB",
+      "sha256:3a4eec9b2387ec2021fbc5203f401922b33a4692f6bba07483c6b1396b148790 agent-loop-pilot-lock:3a4eec9b2387ec2021fbc5203f401922b33a4692f6bba07483c6b1396b148790 1.92GB",
+      "sha256:5f01dd0a01c6e030da03545a358a1f721c0109819eacbe874e8a0a66d03ed7ba agent-loop-pilot-lock:5f01dd0a01c6e030da03545a358a1f721c0109819eacbe874e8a0a66d03ed7ba 2.09GB",
+      "sha256:5f01dd0a01c6e030da03545a358a1f721c0109819eacbe874e8a0a66d03ed7ba agent-loop-bench-web-01-preflight:latest 2.09GB",
+      "sha256:db4299a7d45e9bab9461e0ae52e541e7cc2e63b0b1635562e04e1edbe8521234 agent-loop-bench-data-01-preflight:latest 1.88GB",
+      "sha256:db4299a7d45e9bab9461e0ae52e541e7cc2e63b0b1635562e04e1edbe8521234 agent-loop-pilot-lock:db4299a7d45e9bab9461e0ae52e541e7cc2e63b0b1635562e04e1edbe8521234 1.88GB",
+      "sha256:9057703af607c6924d450f3d166700e6ba6d35f4e402485147d2ac1ce39caa8d agent-loop-pilot-lock:9057703af607c6924d450f3d166700e6ba6d35f4e402485147d2ac1ce39caa8d 2.01GB",
+      "sha256:9057703af607c6924d450f3d166700e6ba6d35f4e402485147d2ac1ce39caa8d agent-loop-bench-data-02-preflight:latest 2.01GB",
+      "sha256:9c12855449139d63114ab77e2ed78c6700f6b54882df5afd66737503701f759b agent-loop-bench-api-02-preflight:latest 1.88GB",
+      "sha256:9c12855449139d63114ab77e2ed78c6700f6b54882df5afd66737503701f759b agent-loop-pilot-lock:9c12855449139d63114ab77e2ed78c6700f6b54882df5afd66737503701f759b 1.88GB",
+      "sha256:6e0eb9d4acc0f622efbe57d7f9fd314d8256a16c7a001367dfc41f658875fa03 agent-loop-bench-api-01-preflight:latest 1.88GB",
+      "sha256:6e0eb9d4acc0f622efbe57d7f9fd314d8256a16c7a001367dfc41f658875fa03 agent-loop-pilot-lock:6e0eb9d4acc0f622efbe57d7f9fd314d8256a16c7a001367dfc41f658875fa03 1.88GB",
+      "sha256:700968d7a6ed55eab1014ec92e95b82911c2222d5005520081912ac32f4fc435 agent-loop-pilot-lock:700968d7a6ed55eab1014ec92e95b82911c2222d5005520081912ac32f4fc435 1.92GB",
+      "sha256:700968d7a6ed55eab1014ec92e95b82911c2222d5005520081912ac32f4fc435 agent-loop-bench-tui-02-preflight:latest 1.92GB",
+      "sha256:26e72270f5cfca18bff91f1a83a525952721bd6025cb29f29c9bf6d85a1c67df agent-loop-bench-tui-01-preflight:latest 1.92GB",
+      "sha256:26e72270f5cfca18bff91f1a83a525952721bd6025cb29f29c9bf6d85a1c67df agent-loop-pilot-lock:26e72270f5cfca18bff91f1a83a525952721bd6025cb29f29c9bf6d85a1c67df 1.92GB",
+      "sha256:bbfa79c341836f4af70cbd6512d5f65a2e41769cba8886eeaf4699d8e32e9587 agent-loop-cli-smoke:local 1.88GB",
+      "sha256:bbfa79c341836f4af70cbd6512d5f65a2e41769cba8886eeaf4699d8e32e9587 agent-loop-pilot-lock:bbfa79c341836f4af70cbd6512d5f65a2e41769cba8886eeaf4699d8e32e9587 1.88GB",
+      "sha256:9562e14da6cb387d375376e8e737dedfbb8ee2f6ecd51988b1cf35ac008ac97d evocode-jobforge-offline:local 905MB",
+      "sha256:6f8ccb80a23f325e39e13a3f4e7f0abfa4b7d3d41aed27292d4bd3039977c90f python-test-retrying_bo1_1df4cd88:latest 1.37GB",
+      "sha256:ceb15639b9a89f5cbe873bc68d66c1d044e918ae7e4d2f54c91583a6930025b4 python-test-retrying_bo1_9a430512:latest 1.37GB",
+      "sha256:4000f9ade1b441c858ec9bdfd886e8a1596a300a4742e67c787023cfdb462a32 nl2repo-retrying-runtime:0.56-offline 11.2GB",
+      "sha256:20482fc77e3ff53eb691e7dc846dcffc26864304ec0b05ae85ec21dae5366444 python-test-jsonlines_bo1_d67a0b48:latest 1.86GB",
+      "sha256:bdd0b9406fd32103b571a5ab12313091444cfa8043df7ce7957a21e7dccc8a60 nl2repo-jsonlines-runtime:0.56-offline 11.3GB",
+      "sha256:d61a5b5aa5e9db8395daafc410d2c40768bdec7de8d98ee0a9866e5cce1e4f67 python-test-jsonlines_bo1_25ef3698:latest 1.86GB",
+      "sha256:e9f565d32859f0cbfb52125eafe8be39390f24dac302dc3cdf566e8ba3ab21ee m.daocloud.io/docker.io/library/node:22-bookworm-slim 349MB",
+      "sha256:562111b88caa79c71391c0c4d3c2114a7d5c35915c20561fd893cb1e07929e6b ubuntu:24.04 141MB",
+      "sha256:1b955f179b02df4f0eb5fadedaa898cbe44d620a64aab52eec72c8e91d1355b5 mcr.microsoft.com/dotnet/sdk:8.0 1.29GB",
+      "sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b python:3.12-slim 205MB",
+      "sha256:cc3802bbb679abf22227279941ae39b4835f03f2f6b613f4f0d615c02158a0ce rate-gateway-mini-runner:1.0 2.05GB",
+      "sha256:af7b540e77b6aa5966bdc40c4effc3bbcfda3dbdf67902147feeb4a993051d47 rate-gateway-mini:1.0 1.13GB",
+      "sha256:5a50e9a01f3f042a8e5099da9c44214eadd7bac0e41a2be5b22088606d12dfd4 lease-dag-runner:1.0 1.99GB",
+      "sha256:23fc1bd43e7f884c6ba9ad83d22176a59cb5e7710a14ab679bd4b16116033516 lease-dag:1.0 1.14GB",
+      "sha256:70073895213a7fd298d5e17de4d9acfb358b0e482db0ff0fa49742d763156f97 ghcr.io/scaleapi/swe-bench_pro-v2:instance_navidrome__navidrome-0130c6dc13438b48cf0fdfab08a89e357b5517c9 4.08GB",
+      "sha256:775e343e8bbb4a7d9a882ae48f303b68a700017ee8f3a40ffb2492127facceec ghcr.io/scaleapi/swe-bench_pro-v2:instance_flipt-io__flipt-f1bc91a1b999656dbdb2495ccb57bf2105b84920 2.21GB",
+      "sha256:868d688847a0b1c1abd23df40803a7be14b568775856f9ae26b0bb6fc4080af8 ghcr.io/scaleapi/swe-bench_pro-v2:instance_NodeBB__NodeBB-76c6e30282906ac664f2c9278fc90999b27b1f48-vd59a5728dfc977f44533186ace531248c2917516 3.6GB",
+      "sha256:e0647aadaaeede17b1740922affcbe3dc4932f346a7aa4337b3ab248c2fe777a ghcr.io/scaleapi/swe-bench_pro-v2:instance_ansible__ansible-40ade1f84b8bb10a63576b0ac320c13f57c87d34-v6382ea168a93d80a64aab1fbd8c4f02dc5ada5bf 2.1GB",
+      "sha256:4706d17904f93399d7c82854f4aa3d436f9ffa1f6d6ab538f87714d7791e4b90 mind-island-frontend:test 91.9MB",
+      "sha256:0272e4604ed93c1792f03695a033a6e8546840f86e0de20a884bb17d2c924883 nginx:stable-alpine 92.7MB",
+      "sha256:5b10f432ef3da1b8d4c7eb6c487f2f5a8f096bc91145e68878dd4a5019afde11 alpine:<none> 13.6MB",
+      "sha256:6388582535fd9c56af5a69eef057a136c3ec4ae54ae26156b6db843286d62152 ghcr.io/multimodal-art-projection/nl2repobench/graphneuralnetwork:1.0 6.21GB",
+      "sha256:2cf01b4aff01af5c56515be0a24d3abfe07e4d1cbfebef19b8d7b18e0d3acd09 ghcr.io/multimodal-art-projection/nl2repobench/ipytest:1.0 1.58GB",
+      "sha256:53d4f953222214651e979d00d81b8b10af86adec9a24982be0ce95e5ece2c246 ghcr.io/multimodal-art-projection/nl2repobench/jsonlines:1.0 1.86GB",
+      "sha256:baa1353a886ceaea1c411d3b88abe66adcd1407619922c874498260a7a708c15 ghcr.io/multimodal-art-projection/nl2repobench/ydata-profiling:1.0 2.44GB",
+      "sha256:310c22efd29951e65bc94945448158fc8c79db716ae8954cbf0e5f1c3359d9cd ghcr.io/multimodal-art-projection/nl2repobench/cachier:1.0 2.83GB",
+      "sha256:4b7b1ef33001317d8ebc54a7467e2ad1688d7a6d3ac0672911de770098037d0b ghcr.io/multimodal-art-projection/nl2repobench/emoji:1.0 2.97GB",
+      "sha256:7b81cb54efc741a160aac403bdb672d6a724f0726cd9376d321d26efd4367afb ghcr.io/multimodal-art-projection/nl2repobench/ftfy:1.0 301MB",
+      "sha256:a770394bb31e568ee05a607a6daf8b5d0b96d89e5ab45eac9fb4f6d48c0716f8 ghcr.io/multimodal-art-projection/nl2repobench/deslib:1.0 2.37GB",
+      "sha256:3094bacae5c910e6bdc2d72d76346bbef8d5fbbbc3e1b45594a0a708227e85b6 ghcr.io/multimodal-art-projection/nl2repobench/python-fsutil:1.0 1.66GB",
+      "sha256:f099a531a115b93c5207db35ab49ff792f1c4e4d222a0991a41e19d0dc6b3295 ghcr.io/multimodal-art-projection/nl2repobench/stable-baselines3:1.0 4.73GB",
+      "sha256:dd74f0c7837985a4d6a122a9ddc7101f58cfdbc0114dd626a8a38ca841a12891 ghcr.io/multimodal-art-projection/nl2repobench/databases:1.0 1.92GB",
+      "sha256:e643e3d13892f4bd3494eec93faa93799b259e38bdae44f4d3f39794d3c65173 ghcr.io/multimodal-art-projection/nl2repobench/deepdiff:1.0 1.94GB",
+      "sha256:8f94130037f814033e7632fc4e3271b171e3c69b1d7fd795e7b3010ec477b950 ghcr.io/multimodal-art-projection/nl2repobench/tsfresh:1.0 3.04GB",
+      "sha256:caa59581e78ccd3f66d20d1edd160ccd6b41e60f85647c112e912fb49cda5b41 ghcr.io/multimodal-art-projection/nl2repobench/xlrd:1.0 1.31GB",
+      "sha256:a5124fec018d540e2201a687ee16d5748be5ac9c38981cb7a9e746b0dc76a83c ghcr.io/multimodal-art-projection/nl2repobench/python-slugify:1.0 1.43GB",
+      "sha256:79d845aef38ea77517f3d4e6f7b38440d06c717d1cce2c1869bedaabe3856237 ghcr.io/multimodal-art-projection/nl2repobench/flask-restful:1.0 1.35GB",
+      "sha256:81e913a848e28c5abbb5dab58aab8f8e163480b44dd369175026b45f4c4fe778 ghcr.io/all-hands-ai/runtime:0.56-nikolaik 11.1GB",
+      "sha256:74335237309a27b46c54a36c9a57d3564a239c2ad1155eb8f805435d2c54b316 ghcr.io/all-hands-ai/openhands:0.56 1.83GB",
+      "sha256:c331cc311b7112b55f66e0eaa505f6a6e63fc97a40e963c5a4b21900341477fc ghcr.io/multimodal-art-projection/nl2repobench/pytz:1.0 1.68GB",
+      "sha256:f604ad8f1f95679d3d78463ca6c23be1a4ca92f6a55769c2f5d60f4031dae0a0 ghcr.io/multimodal-art-projection/nl2repobench/python-dotenv:1.0 1.89GB",
+      "sha256:8f5f01415624b39a05c64ea288f714f8be74ea4d58c2e0149dc02b148da67082 ghcr.io/multimodal-art-projection/nl2repobench/justext:1.0 3.07GB",
+      "sha256:a63479c4938b00cc4bc2ec636eed5c392325ac98dc11ce2f4212f9213b57dfde ghcr.io/multimodal-art-projection/nl2repobench/more-itertools:1.0 1.89GB",
+      "sha256:6958cd0d6a2c6cf84e84f3638633a3fc70c9f9392fddfa9f6385a6d6de91517a ghcr.io/multimodal-art-projection/nl2repobench/sortedcontainers:1.0 2.44GB",
+      "sha256:03b7d18dbf1c726305b417964ad657cfd6d6a0817593cb0cb98c968f66e89f48 ghcr.io/multimodal-art-projection/nl2repobench/tablib:1.0 1.54GB",
+      "sha256:7d138cafb8b38642b53ab505c86e143ea257d808474314b41d7725bb9d259420 ghcr.io/multimodal-art-projection/nl2repobench/fastapi-users:1.0 1.63GB",
+      "sha256:d8de6dbe1756b785974c57baf2a033767a6fd0324ff2fd70c861940e6372cd2e ghcr.io/multimodal-art-projection/nl2repobench/tenacity:1.0 1.39GB",
+      "sha256:9a385b240fa9430e853999c19e0bfe3a648287dd19f5c41e3d16ff18d3407d76 ghcr.io/multimodal-art-projection/nl2repobench/markupsafe:1.0 1.37GB",
+      "sha256:76ebd62df511fa695050585d0d4a8222d742ba1a451349e683857815d0aa5189 ghcr.io/multimodal-art-projection/nl2repobench/funcy:1.0 1.5GB",
+      "sha256:216814b130e1822af7721203bc14c3aa0bcc100a643659db6d29ec07f9b3bd3f ghcr.io/multimodal-art-projection/nl2repobench/box:1.0 1.74GB",
+      "sha256:f25336a4bdcab50fb33ef2cb008c10634915e98e7dcbe167750a5190fc46ed38 ghcr.io/multimodal-art-projection/nl2repobench/pandarallel:1.0 2.15GB",
+      "sha256:fcc862e8f8ae0e6c279dc8075d4136f3713bdc72e5686626e284024e5259dacb ghcr.io/multimodal-art-projection/nl2repobench/unittest-parametrize:1.0 214MB",
+      "sha256:3db19fe6b19b93ed836def4c78e351fc95454018a3978057ffdf99e3bb2ff1cc ghcr.io/multimodal-art-projection/nl2repobench/tinydb:1.0 342MB",
+      "sha256:cb97d0b98c23641262708449c4de30d6294c90b139f7b01379c7e5b38ee553a6 ghcr.io/multimodal-art-projection/nl2repobench/decouple:1.0 1.71GB",
+      "sha256:1302235420db9d34955c42273ebaf23df8bbee31ceeaf3c336347f54b64146fe ghcr.io/multimodal-art-projection/nl2repobench/retrying:1.0 1.37GB",
+      "sha256:81dc45d05a7444ead8c92a389621fafabc8e40f8fd1a19d7e5df14e61e98bc1a golang:1.25.0-bookworm 1.2GB",
+      "sha256:c3525ea5c356aea4bd8e2ebef5f44db9fe9e1fbe40173ae270057d8c7641e3d5 ghcr.io/multimodal-art-projection/nl2repobench/freezegun:1.0 1.51GB",
+      "sha256:8d6421d663b4c28fd3ebc498332f249011d118945588d0a35cb9bc4b8ca09d9e node:18-alpine 180MB",
+      "sha256:da4dfbc89176657dad8fc82acf81580b7433484b47cfa08204b6c47b3514705d ghcr.io/epoch-research/swe-bench.eval.x86_64.psf__requests-6028:latest 2.68GB",
+      "sha256:ec5529447ac44ca5836d4b9fbf5a86eaa869dd5ca4c5e2601aaedffe89a4101b agent-loop-batch100-deps:publisher-ec5529447ac4 4.83GB",
+      "sha256:ec5529447ac44ca5836d4b9fbf5a86eaa869dd5ca4c5e2601aaedffe89a4101b xingyaoww/sweb.eval.x86_64.iterative_s_dvc-10277:latest 4.83GB",
+      "sha256:ec5529447ac44ca5836d4b9fbf5a86eaa869dd5ca4c5e2601aaedffe89a4101b xingyaoww/sweb.eval.x86_64.iterative_s_dvc-10277:latest 4.83GB",
+      "sha256:19fcd1bf268f02b60aca3bd30bd8a6d9a11759a430e32921833e65f16d87348a ubuntu:26.04 340MB"
+    ],
+    "container_inventory": [
+      "afe343836ffbc83bf578b1dde2576651f5bef61d33a69e4cf21c9d74d5d20466 nl2repo-retrying-runtime:0.56-offline openhands-runtime-e5a162ce-c4f5-47-bb2ba06d2a53099",
+      "d000f7e50bde831171b875f0057d362c0c3e0fbf6b4d810249635ea6ef669d1d nl2repo-retrying-runtime:0.56-offline openhands-runtime-54bc8341-aa58-44-a7cd80b7ef022cb",
+      "24d1554cbc1407b8284e38ac285a7dae8a9461bcd45aba53496c683c76e4d108 nl2repo-jsonlines-runtime:0.56-offline openhands-runtime-72969a84-484f-4f-49de51a3fb0fd8d",
+      "4d0fdb285aad25ce0e6742fbc28567fa86b995682703bdae64551b72aae341f7 nl2repo-jsonlines-runtime:0.56-offline openhands-runtime-7c783e9b-ac86-4e-94bdb33d4b78876",
+      "176f9e427c308f976a00f59d7def9242b7816dc05ab0aca544cb1b90f38c5b08 ghcr.io/all-hands-ai/runtime:0.56-nikolaik openhands-runtime-add67abb-e1ca-49-354ea02596d3d77",
+      "3af00e1fd5a0772aa0386867c52a399cdb550795ef73860d413b0b063290cc08 lease-dag-runner:1.0 lease-run",
+      "a18f9a514b19d6e70d3d9d2df8df26d53277ee91a02bdb25a74384f4caadbbd2 mind-island-frontend:test mind-island-web"
+    ]
+  },
+  "candidate_reserved_resources": [
+    [
+      "agent-loop-batch100-deps:evo-modin-0.27.1",
+      "sha256:0371e9405f6ecda35cd656b022eb9b7fd93124de9424b523abf9fe9b2854dc97"
+    ],
+    [
+      "agent-loop-batch100-deps:evo-pydantic-2.18.2",
+      "sha256:79b9ce6b7b30c4956fdd2279c182a5d3d6fc9754cdfe8e0c4ab117283c64c903"
+    ],
+    [
+      "agent-loop-batch100-deps:evo-pydantic-2.18.2-r3",
+      "sha256:31d233b59628d8202a5f3bd1bb895df7ccea95826fe55935207cc5b100e84fae"
+    ],
+    [
+      "agent-loop-batch100-deps:optuna",
+      "sha256:70708731dbba0789fc3836fb4f10dab47ac3f9e86bdcc35033b6898e72bfea51"
+    ],
+    [
+      "agent-loop-batch100-deps:publisher-ec5529447ac4",
+      "sha256:ec5529447ac44ca5836d4b9fbf5a86eaa869dd5ca4c5e2601aaedffe89a4101b"
+    ],
+    [
+      "agent-loop-batch100-deps:publisher-ec5529447ac4-declared-deps",
+      "sha256:c4f76ecedec58ee38eea44ef5e110835ab25db29bfb3211cf63c02cd3a70aca8"
+    ],
+    [
+      "agent-loop-batch100-deps:publisher-ec5529447ac4-release-deps",
+      "sha256:5e6a3f2e6e5df1e217f4cade7c2fc36d9e95198ffb39b13f8275c0c264f66215"
+    ],
+    [
+      "agent-loop-batch100-deps:xarray",
+      "sha256:b4a3d10dfbca564e14b0ea2cf8f0c3d4fbcb666399ad295d07db33422e08a660"
+    ],
+    [
+      "agent-loop-batch100-deps:xarray-h5py",
+      "sha256:ca0971bb041544feb1169cec1a825820277bbecc8ceb8b0de149cab1b8b6ccc2"
+    ],
+    [
+      "agent-loop-batch100-deps:xarray-tests",
+      "sha256:f51604b247f7188502412ad64cd8106827b87901aa222f2a5dd2fa81cb02df2e"
+    ],
+    [
+      "ghcr.io/multimodal-art-projection/nl2repobench/cachier:1.0",
+      "sha256:310c22efd29951e65bc94945448158fc8c79db716ae8954cbf0e5f1c3359d9cd"
+    ],
+    [
+      "ghcr.io/multimodal-art-projection/nl2repobench/emoji:1.0",
+      "sha256:4b7b1ef33001317d8ebc54a7467e2ad1688d7a6d3ac0672911de770098037d0b"
+    ],
+    [
+      "ghcr.io/multimodal-art-projection/nl2repobench/graphneuralnetwork:1.0",
+      "sha256:6388582535fd9c56af5a69eef057a136c3ec4ae54ae26156b6db843286d62152"
+    ],
+    [
+      "ghcr.io/multimodal-art-projection/nl2repobench/more-itertools:1.0",
+      "sha256:a63479c4938b00cc4bc2ec636eed5c392325ac98dc11ce2f4212f9213b57dfde"
+    ],
+    [
+      "ghcr.io/multimodal-art-projection/nl2repobench/pytz:1.0",
+      "sha256:c331cc311b7112b55f66e0eaa505f6a6e63fc97a40e963c5a4b21900341477fc"
+    ],
+    [
+      "ghcr.io/multimodal-art-projection/nl2repobench/stable-baselines3:1.0",
+      "sha256:f099a531a115b93c5207db35ab49ff792f1c4e4d222a0991a41e19d0dc6b3295"
+    ],
+    [
+      "ghcr.io/multimodal-art-projection/nl2repobench/tsfresh:1.0",
+      "sha256:8f94130037f814033e7632fc4e3271b171e3c69b1d7fd795e7b3010ec477b950"
+    ]
+  ],
+  "scratch_at_check": {
+    "logical_bytes": 15828870344,
+    "allocated_file_bytes": 15885713408
+  },
+  "native_trial_concurrency_limit": 2,
+  "released_candidate_dirs": [
+    {
+      "task_id": "evo-iterative__dvc_3.43.1_3.44.0",
+      "former_path": "tasks/batch100/evo-iterative__dvc_3.43.1_3.44.0",
+      "manifest_sha256": "5be6751bb8bb38c9d139c894a002b5fcc4ddaf941da17f742d50fedc076967e9",
+      "size": {
+        "logical_bytes": 381808,
+        "allocated_file_bytes": 430080
+      },
+      "prepared_case": {
+        "id": "evo-iterative__dvc_3.43.1_3.44.0",
+        "path": "tasks/batch100/evo-iterative__dvc_3.43.1_3.44.0",
+        "workspace": "/testbed",
+        "python": "/opt/miniconda3/envs/testbed/bin/python",
+        "kind": "pytest",
+        "reference_available": true,
+        "base_image": "agent-loop-batch100-deps:publisher-ec5529447ac4-declared-deps",
+        "created_at": "2026-11-27T08:16:24.493682+00:00",
+        "model_calls": 0,
+        "global_target_modules": [
+          "dvc"
+        ],
+        "base_image_id": "sha256:c4f76ecedec58ee38eea44ef5e110835ab25db29bfb3211cf63c02cd3a70aca8"
+      }
+    },
+    {
+      "task_id": "evo-modin-project__modin_0.27.0_0.27.1",
+      "former_path": "tasks/batch100/evo-modin-project__modin_0.27.0_0.27.1",
+      "manifest_sha256": "4929435f6d15a6a4db571c77daac7f747280fc8cc28ba586ce5252344d1e4647",
+      "size": {
+        "logical_bytes": 781880,
+        "allocated_file_bytes": 827392
+      },
+      "prepared_case": {
+        "id": "evo-modin-project__modin_0.27.0_0.27.1",
+        "path": "tasks/batch100/evo-modin-project__modin_0.27.0_0.27.1",
+        "workspace": "/testbed",
+        "python": "/usr/local/bin/python",
+        "kind": "pytest",
+        "reference_available": true,
+        "base_image": "agent-loop-batch100-deps:evo-modin-0.27.1",
+        "created_at": "2026-11-27T07:45:51.244768+00:00",
+        "model_calls": 0,
+        "global_target_modules": [
+          "modin"
+        ],
+        "base_image_id": "sha256:0371e9405f6ecda35cd656b022eb9b7fd93124de9424b523abf9fe9b2854dc97"
+      }
+    },
+    {
+      "task_id": "evo-psf__requests_v2.12.2_v2.12.3",
+      "former_path": "tasks/batch100/evo-psf__requests_v2.12.2_v2.12.3",
+      "manifest_sha256": "a5e00e44f6547cf604716657a3144a960e6a6f38e7746e050cf75f34e585e3a7",
+      "size": {
+        "logical_bytes": 98169,
+        "allocated_file_bytes": 143360
+      },
+      "prepared_case": {
+        "id": "evo-psf__requests_v2.12.2_v2.12.3",
+        "path": "tasks/batch100/evo-psf__requests_v2.12.2_v2.12.3",
+        "workspace": "/testbed",
+        "python": "/opt/miniconda3/envs/testbed/bin/python",
+        "kind": "pytest",
+        "reference_available": true,
+        "base_image": "reference-bench-audit-evo-requests:20261126",
+        "created_at": "2026-11-27T06:32:39.587486+00:00",
+        "model_calls": 0,
+        "global_target_modules": [
+          "requests"
+        ],
+        "base_image_id": "sha256:3bab2a3b7a93d9cfe85af44dffeeedc876e77720b821963e9dca0f75d17a86fa"
+      }
+    },
+    {
+      "task_id": "evo-psf__requests_v2.9.0_v2.9.1",
+      "former_path": "tasks/batch100/evo-psf__requests_v2.9.0_v2.9.1",
+      "manifest_sha256": "2e826cc929bb766a7feef477b5304a932a66aa95e9474a6c797c89c3627fbbc3",
+      "size": {
+        "logical_bytes": 87435,
+        "allocated_file_bytes": 135168
+      },
+      "prepared_case": {
+        "id": "evo-psf__requests_v2.9.0_v2.9.1",
+        "path": "tasks/batch100/evo-psf__requests_v2.9.0_v2.9.1",
+        "workspace": "/testbed",
+        "python": "/opt/miniconda3/envs/testbed/bin/python",
+        "kind": "pytest",
+        "reference_available": true,
+        "base_image": "reference-bench-audit-evo-requests:20261126",
+        "created_at": "2026-11-27T08:21:43.563317+00:00",
+        "model_calls": 0,
+        "global_target_modules": [
+          "requests"
+        ],
+        "base_image_id": "sha256:3bab2a3b7a93d9cfe85af44dffeeedc876e77720b821963e9dca0f75d17a86fa"
+      }
+    },
+    {
+      "task_id": "evo-pydantic__pydantic_v2.7.1_v2.7.2",
+      "former_path": "tasks/batch100/evo-pydantic__pydantic_v2.7.1_v2.7.2",
+      "manifest_sha256": "d6539aa29f3154bb89861fd178d16bab82e1932bba8178074eef23ded4298c2e",
+      "size": {
+        "logical_bytes": 1203352,
+        "allocated_file_bytes": 1249280
+      },
+      "prepared_case": {
+        "id": "evo-pydantic__pydantic_v2.7.1_v2.7.2",
+        "path": "tasks/batch100/evo-pydantic__pydantic_v2.7.1_v2.7.2",
+        "workspace": "/testbed",
+        "python": "/usr/local/bin/python",
+        "kind": "pytest",
+        "reference_available": true,
+        "base_image": "agent-loop-batch100-deps:evo-pydantic-2.18.2-r3",
+        "created_at": "2026-11-27T07:14:58.104413+00:00",
+        "model_calls": 0,
+        "global_target_modules": [
+          "pydantic"
+        ],
+        "base_image_id": "sha256:31d233b59628d8202a5f3bd1bb895df7ccea95826fe55935207cc5b100e84fae"
+      }
+    },
+    {
+      "task_id": "feature-mwaskom__seaborn.7001ebe7.test_algorithms.1f0181c2.lv1",
+      "former_path": "tasks/batch100/feature-mwaskom__seaborn.7001ebe7.test_algorithms.1f0181c2.lv1",
+      "manifest_sha256": "7c146e04cd569919a7535c686d19424efcf04ccc65387c19f718fc0c82d218d7",
+      "size": {
+        "logical_bytes": 169461,
+        "allocated_file_bytes": 212992
+      },
+      "prepared_case": {
+        "id": "feature-mwaskom__seaborn.7001ebe7.test_algorithms.1f0181c2.lv1",
+        "path": "tasks/batch100/feature-mwaskom__seaborn.7001ebe7.test_algorithms.1f0181c2.lv1",
+        "workspace": "/testbed",
+        "python": "/usr/local/bin/python",
+        "kind": "pytest",
+        "reference_available": true,
+        "base_image": "agent-loop-batch100-deps:seaborn",
+        "created_at": "2026-11-27T07:28:50.214046+00:00",
+        "model_calls": 0,
+        "global_target_modules": [
+          "seaborn"
+        ],
+        "base_image_id": "sha256:cce19c1e88c314f24529fbf10e99c1a164baea0ebe2c4943eb4e3ee1a6a27d0f"
+      }
+    },
+    {
+      "task_id": "feature-mwaskom__seaborn.7001ebe7.test_distributions.f700676d.lv1",
+      "former_path": "tasks/batch100/feature-mwaskom__seaborn.7001ebe7.test_distributions.f700676d.lv1",
+      "manifest_sha256": "411dbb7ebb9ac0b1eb1a92a298aea6c86a8007ad319902e624e9f22ae219074e",
+      "size": {
+        "logical_bytes": 407370,
+        "allocated_file_bytes": 450560
+      },
+      "prepared_case": {
+        "id": "feature-mwaskom__seaborn.7001ebe7.test_distributions.f700676d.lv1",
+        "path": "tasks/batch100/feature-mwaskom__seaborn.7001ebe7.test_distributions.f700676d.lv1",
+        "workspace": "/testbed",
+        "python": "/usr/local/bin/python",
+        "kind": "pytest",
+        "reference_available": true,
+        "base_image": "agent-loop-batch100-deps:seaborn",
+        "created_at": "2026-11-27T07:18:39.940694+00:00",
+        "model_calls": 0,
+        "global_target_modules": [
+          "seaborn"
+        ],
+        "base_image_id": "sha256:cce19c1e88c314f24529fbf10e99c1a164baea0ebe2c4943eb4e3ee1a6a27d0f"
+      }
+    },
+    {
+      "task_id": "feature-mwaskom__seaborn.7001ebe7.test_plot.b645d353.lv1",
+      "former_path": "tasks/batch100/feature-mwaskom__seaborn.7001ebe7.test_plot.b645d353.lv1",
+      "manifest_sha256": "bd1c558346afa8d80c4b289df5587ffd5dd1ef886947f1837211f06754253505",
+      "size": {
+        "logical_bytes": 215731,
+        "allocated_file_bytes": 262144
+      },
+      "prepared_case": {
+        "id": "feature-mwaskom__seaborn.7001ebe7.test_plot.b645d353.lv1",
+        "path": "tasks/batch100/feature-mwaskom__seaborn.7001ebe7.test_plot.b645d353.lv1",
+        "workspace": "/testbed",
+        "python": "/usr/local/bin/python",
+        "kind": "pytest",
+        "reference_available": true,
+        "base_image": "agent-loop-batch100-deps:seaborn",
+        "created_at": "2026-11-27T07:28:00.932500+00:00",
+        "model_calls": 0,
+        "global_target_modules": [
+          "seaborn"
+        ],
+        "base_image_id": "sha256:cce19c1e88c314f24529fbf10e99c1a164baea0ebe2c4943eb4e3ee1a6a27d0f"
+      }
+    },
+    {
+      "task_id": "feature-mwaskom__seaborn.7001ebe7.test_relational.f23eb542.lv1",
+      "former_path": "tasks/batch100/feature-mwaskom__seaborn.7001ebe7.test_relational.f23eb542.lv1",
+      "manifest_sha256": "d0e4e731a030cbff3ba4fd3583191bbe1fc0868363c465e7fdc3a92f60296e98",
+      "size": {
+        "logical_bytes": 344412,
+        "allocated_file_bytes": 389120
+      },
+      "prepared_case": {
+        "id": "feature-mwaskom__seaborn.7001ebe7.test_relational.f23eb542.lv1",
+        "path": "tasks/batch100/feature-mwaskom__seaborn.7001ebe7.test_relational.f23eb542.lv1",
+        "workspace": "/testbed",
+        "python": "/usr/local/bin/python",
+        "kind": "pytest",
+        "reference_available": true,
+        "base_image": "agent-loop-batch100-deps:seaborn",
+        "created_at": "2026-11-27T07:25:06.708415+00:00",
+        "model_calls": 0,
+        "global_target_modules": [
+          "seaborn"
+        ],
+        "base_image_id": "sha256:cce19c1e88c314f24529fbf10e99c1a164baea0ebe2c4943eb4e3ee1a6a27d0f"
+      }
+    },
+    {
+      "task_id": "feature-mwaskom__seaborn.7001ebe7.test_statistics.0f2ae277.lv1",
+      "former_path": "tasks/batch100/feature-mwaskom__seaborn.7001ebe7.test_statistics.0f2ae277.lv1",
+      "manifest_sha256": "add6d7f744e37b89775fda54529deddacdbcc9ae5c564df230fd4730d7e228e8",
+      "size": {
+        "logical_bytes": 167565,
+        "allocated_file_bytes": 212992
+      },
+      "prepared_case": {
+        "id": "feature-mwaskom__seaborn.7001ebe7.test_statistics.0f2ae277.lv1",
+        "path": "tasks/batch100/feature-mwaskom__seaborn.7001ebe7.test_statistics.0f2ae277.lv1",
+        "workspace": "/testbed",
+        "python": "/usr/local/bin/python",
+        "kind": "pytest",
+        "reference_available": true,
+        "base_image": "agent-loop-batch100-deps:seaborn",
+        "created_at": "2026-11-27T07:16:49.688101+00:00",
+        "model_calls": 0,
+        "global_target_modules": [
+          "seaborn"
+        ],
+        "base_image_id": "sha256:cce19c1e88c314f24529fbf10e99c1a164baea0ebe2c4943eb4e3ee1a6a27d0f"
+      }
+    },
+    {
+      "task_id": "feature-optuna__optuna.e7c6f1dd.test_heartbeat.5ad4d08f.lv1",
+      "former_path": "tasks/batch100/feature-optuna__optuna.e7c6f1dd.test_heartbeat.5ad4d08f.lv1",
+      "manifest_sha256": "67138f8428ac7ecd8217f0fa51cd88bc1afa7097f7e0c0aaf5124517423a6645",
+      "size": {
+        "logical_bytes": 312335,
+        "allocated_file_bytes": 356352
+      },
+      "prepared_case": {
+        "id": "feature-optuna__optuna.e7c6f1dd.test_heartbeat.5ad4d08f.lv1",
+        "path": "tasks/batch100/feature-optuna__optuna.e7c6f1dd.test_heartbeat.5ad4d08f.lv1",
+        "workspace": "/testbed",
+        "python": "/usr/local/bin/python",
+        "kind": "pytest",
+        "reference_available": true,
+        "base_image": "agent-loop-batch100-deps:optuna",
+        "created_at": "2026-11-27T06:52:04.872510+00:00",
+        "model_calls": 0,
+        "global_target_modules": [
+          "optuna"
+        ],
+        "base_image_id": "sha256:70708731dbba0789fc3836fb4f10dab47ac3f9e86bdcc35033b6898e72bfea51"
+      }
+    },
+    {
+      "task_id": "feature-pydata__xarray.97f3a746.test_backends_chunks.fa55f68a.lv1",
+      "former_path": "tasks/batch100/feature-pydata__xarray.97f3a746.test_backends_chunks.fa55f68a.lv1",
+      "manifest_sha256": "bb4e4666195903696f523d6ba1402e7999941054e77fc181798abf7693961921",
+      "size": {
+        "logical_bytes": 159928,
+        "allocated_file_bytes": 204800
+      },
+      "prepared_case": {
+        "id": "feature-pydata__xarray.97f3a746.test_backends_chunks.fa55f68a.lv1",
+        "path": "tasks/batch100/feature-pydata__xarray.97f3a746.test_backends_chunks.fa55f68a.lv1",
+        "workspace": "/testbed",
+        "python": "/usr/local/bin/python",
+        "kind": "pytest",
+        "reference_available": true,
+        "base_image": "agent-loop-batch100-deps:xarray",
+        "created_at": "2026-11-27T08:09:09.619113+00:00",
+        "model_calls": 0,
+        "global_target_modules": [
+          "xarray"
+        ],
+        "base_image_id": "sha256:b4a3d10dfbca564e14b0ea2cf8f0c3d4fbcb666399ad295d07db33422e08a660"
+      }
+    },
+    {
+      "task_id": "feature-pydata__xarray.97f3a746.test_coordinate_transform.6cacb660.lv1",
+      "former_path": "tasks/batch100/feature-pydata__xarray.97f3a746.test_coordinate_transform.6cacb660.lv1",
+      "manifest_sha256": "94274c742b41357db82ae32ad7cf4408150f8a9dfea7f72c1227ade9aef163b8",
+      "size": {
+        "logical_bytes": 838535,
+        "allocated_file_bytes": 880640
+      },
+      "prepared_case": {
+        "id": "feature-pydata__xarray.97f3a746.test_coordinate_transform.6cacb660.lv1",
+        "path": "tasks/batch100/feature-pydata__xarray.97f3a746.test_coordinate_transform.6cacb660.lv1",
+        "workspace": "/testbed",
+        "python": "/usr/local/bin/python",
+        "kind": "pytest",
+        "reference_available": true,
+        "base_image": "agent-loop-batch100-deps:xarray-tests",
+        "created_at": "2026-11-27T07:36:28.795943+00:00",
+        "model_calls": 0,
+        "global_target_modules": [
+          "xarray"
+        ],
+        "base_image_id": "sha256:f51604b247f7188502412ad64cd8106827b87901aa222f2a5dd2fa81cb02df2e"
+      }
+    },
+    {
+      "task_id": "feature-pydata__xarray.97f3a746.test_range_index.7b95ba66.lv1",
+      "former_path": "tasks/batch100/feature-pydata__xarray.97f3a746.test_range_index.7b95ba66.lv1",
+      "manifest_sha256": "cca6f325382c103e592da73a43c7fd8e3eb6ee3931f553109512f967cc24e90d",
+      "size": {
+        "logical_bytes": 820665,
+        "allocated_file_bytes": 868352
+      },
+      "prepared_case": {
+        "id": "feature-pydata__xarray.97f3a746.test_range_index.7b95ba66.lv1",
+        "path": "tasks/batch100/feature-pydata__xarray.97f3a746.test_range_index.7b95ba66.lv1",
+        "workspace": "/testbed",
+        "python": "/usr/local/bin/python",
+        "kind": "pytest",
+        "reference_available": true,
+        "base_image": "agent-loop-batch100-deps:xarray",
+        "created_at": "2026-11-27T08:08:40.386078+00:00",
+        "model_calls": 0,
+        "global_target_modules": [
+          "xarray"
+        ],
+        "base_image_id": "sha256:b4a3d10dfbca564e14b0ea2cf8f0c3d4fbcb666399ad295d07db33422e08a660"
+      }
+    },
+    {
+      "task_id": "feature-pydata__xarray.97f3a746.test_treenode.aa8ba777.lv1",
+      "former_path": "tasks/batch100/feature-pydata__xarray.97f3a746.test_treenode.aa8ba777.lv1",
+      "manifest_sha256": "646b1ed4c12421f3f882dd313a32b2924218d657897c63b95f6e0d66ab7cfc9e",
+      "size": {
+        "logical_bytes": 171973,
+        "allocated_file_bytes": 217088
+      },
+      "prepared_case": {
+        "id": "feature-pydata__xarray.97f3a746.test_treenode.aa8ba777.lv1",
+        "path": "tasks/batch100/feature-pydata__xarray.97f3a746.test_treenode.aa8ba777.lv1",
+        "workspace": "/testbed",
+        "python": "/usr/local/bin/python",
+        "kind": "pytest",
+        "reference_available": true,
+        "base_image": "agent-loop-batch100-deps:xarray",
+        "created_at": "2026-11-27T07:50:14.120428+00:00",
+        "model_calls": 0,
+        "global_target_modules": [
+          "xarray"
+        ],
+        "base_image_id": "sha256:b4a3d10dfbca564e14b0ea2cf8f0c3d4fbcb666399ad295d07db33422e08a660"
+      }
+    },
+    {
+      "task_id": "feature-sphinx-doc__sphinx.e347e59c.test_build_gettext.2721e644.lv1",
+      "former_path": "tasks/batch100/feature-sphinx-doc__sphinx.e347e59c.test_build_gettext.2721e644.lv1",
+      "manifest_sha256": "a6abc38512bbf14c573af8d319d096a00c7301f566ca152bcc226609f8720470",
+      "size": {
+        "logical_bytes": 3060279,
+        "allocated_file_bytes": 3104768
+      },
+      "prepared_case": {
+        "id": "feature-sphinx-doc__sphinx.e347e59c.test_build_gettext.2721e644.lv1",
+        "path": "tasks/batch100/feature-sphinx-doc__sphinx.e347e59c.test_build_gettext.2721e644.lv1",
+        "workspace": "/testbed",
+        "python": "/usr/local/bin/python",
+        "kind": "pytest",
+        "reference_available": true,
+        "base_image": "agent-loop-batch50-sphinx-deps:20261126",
+        "created_at": "2026-11-27T06:43:18.689148+00:00",
+        "model_calls": 0,
+        "global_target_modules": [
+          "sphinx"
+        ],
+        "base_image_id": "sha256:d84006757ffe46eb70af78d53ef0556de27711b457c2d11eec4dd9f873e2b82f"
+      }
+    },
+    {
+      "task_id": "longcli-61810_net",
+      "former_path": "tasks/batch100/longcli-61810_net",
+      "manifest_sha256": "f3604fdcc380b6516fb4f430327cdf49ded91d2c40a6b1957a480d0880433195",
+      "size": {
+        "logical_bytes": 140331,
+        "allocated_file_bytes": 188416
+      },
+      "prepared_case": {
+        "id": "longcli-61810_net",
+        "path": "tasks/batch100/longcli-61810_net",
+        "workspace": "/app",
+        "python": "/opt/pytest-proj/.venv/bin/python",
+        "kind": "longcli",
+        "reference_available": false,
+        "base_image": "agent-loop-batch50-riscv-deps:20261126",
+        "created_at": "2026-11-27T07:57:47.284713+00:00",
+        "model_calls": 0,
+        "base_image_id": "sha256:44a7ff6d2934d496e17e276e01feca218f9dfe4ebccee3ac8546d299a437781f"
+      }
+    },
+    {
+      "task_id": "longcli-ap1400_2_hw26",
+      "former_path": "tasks/batch100/longcli-ap1400_2_hw26",
+      "manifest_sha256": "1fa1bc259c170d786011ec3ca990ee82273bbab72f8ff543c12b61aadf70330e",
+      "size": {
+        "logical_bytes": 52357,
+        "allocated_file_bytes": 98304
+      },
+      "prepared_case": {
+        "id": "longcli-ap1400_2_hw26",
+        "path": "tasks/batch100/longcli-ap1400_2_hw26",
+        "workspace": "/app",
+        "python": "/opt/pytest-proj/.venv/bin/python",
+        "kind": "longcli",
+        "reference_available": false,
+        "base_image": "reference-bench-audit-python:20261126",
+        "created_at": "2026-11-27T08:08:07.246061+00:00",
+        "model_calls": 0,
+        "base_image_id": "sha256:bc61aae258cfd93695d8f7317ec87f70ef86bef30153b5862feb5de33793c594"
+      }
+    },
+    {
+      "task_id": "longcli-cmu15_445_p0",
+      "former_path": "tasks/batch100/longcli-cmu15_445_p0",
+      "manifest_sha256": "9e172056e7ec0f1697eec34ee7c01f96ee96143636cea131c1597aad4835a686",
+      "size": {
+        "logical_bytes": 6577513,
+        "allocated_file_bytes": 6840320
+      },
+      "prepared_case": {
+        "id": "longcli-cmu15_445_p0",
+        "path": "tasks/batch100/longcli-cmu15_445_p0",
+        "workspace": "/app",
+        "python": "/opt/pytest-proj/.venv/bin/python",
+        "kind": "longcli",
+        "reference_available": false,
+        "base_image": "reference-bench-audit-python:20261126",
+        "created_at": "2026-11-27T08:08:19.698480+00:00",
+        "model_calls": 0,
+        "base_image_id": "sha256:bc61aae258cfd93695d8f7317ec87f70ef86bef30153b5862feb5de33793c594"
+      }
+    },
+    {
+      "task_id": "nl2-cachier",
+      "former_path": "tasks/batch100/nl2-cachier",
+      "manifest_sha256": "fdf9a3dea05107b6e3c6c8d96e3d51f6c98fddef99211b50d8ba08d057b3be4f",
+      "size": {
+        "logical_bytes": 159661,
+        "allocated_file_bytes": 200704
+      },
+      "prepared_case": {
+        "id": "nl2-cachier",
+        "path": "tasks/batch100/nl2-cachier",
+        "workspace": "/workspace",
+        "python": "/usr/local/bin/python",
+        "kind": "pytest",
+        "reference_available": false,
+        "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/cachier:1.0",
+        "created_at": "2026-11-27T07:59:40.279148+00:00",
+        "model_calls": 0,
+        "target_modules": [
+          "cachier"
+        ],
+        "base_image_id": "sha256:310c22efd29951e65bc94945448158fc8c79db716ae8954cbf0e5f1c3359d9cd"
+      }
+    },
+    {
+      "task_id": "nl2-emoji",
+      "former_path": "tasks/batch100/nl2-emoji",
+      "manifest_sha256": "6e12a2539f6cb6c1bf72c5f3f2316f8d95c268e4cb67c59cd1509cc9641c8541",
+      "size": {
+        "logical_bytes": 114407,
+        "allocated_file_bytes": 159744
+      },
+      "prepared_case": {
+        "id": "nl2-emoji",
+        "path": "tasks/batch100/nl2-emoji",
+        "workspace": "/workspace",
+        "python": "/usr/local/bin/python",
+        "kind": "pytest",
+        "reference_available": false,
+        "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/emoji:1.0",
+        "created_at": "2026-11-27T08:29:07.123727+00:00",
+        "model_calls": 0,
+        "target_modules": [
+          "emoji"
+        ],
+        "base_image_id": "sha256:4b7b1ef33001317d8ebc54a7467e2ad1688d7a6d3ac0672911de770098037d0b"
+      }
+    },
+    {
+      "task_id": "nl2-graphneuralnetwork",
+      "former_path": "tasks/batch100/nl2-graphneuralnetwork",
+      "manifest_sha256": "8ba1eff50bfe1fe04b32536ef7403f0be7ea6b6be630d4f82b8d5541e1c4a9b8",
+      "size": {
+        "logical_bytes": 51840,
+        "allocated_file_bytes": 98304
+      },
+      "prepared_case": {
+        "id": "nl2-graphneuralnetwork",
+        "path": "tasks/batch100/nl2-graphneuralnetwork",
+        "workspace": "/workspace",
+        "python": "/usr/local/bin/python",
+        "kind": "pytest",
+        "reference_available": false,
+        "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/graphneuralnetwork:1.0",
+        "created_at": "2026-11-27T08:17:04.688525+00:00",
+        "model_calls": 0,
+        "target_modules": [
+          "graphneuralnetwork"
+        ],
+        "base_image_id": "sha256:6388582535fd9c56af5a69eef057a136c3ec4ae54ae26156b6db843286d62152"
+      }
+    },
+    {
+      "task_id": "nl2-more-Itertools",
+      "former_path": "tasks/batch100/nl2-more-Itertools",
+      "manifest_sha256": "8f5571107a56b7c56cc4bca31f4d4bbcc03a0d566829349295b4b3b2bea71b30",
+      "size": {
+        "logical_bytes": 247136,
+        "allocated_file_bytes": 294912
+      },
+      "prepared_case": {
+        "id": "nl2-more-Itertools",
+        "path": "tasks/batch100/nl2-more-Itertools",
+        "workspace": "/workspace",
+        "python": "/usr/local/bin/python",
+        "kind": "pytest",
+        "reference_available": false,
+        "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/more-itertools:1.0",
+        "created_at": "2026-11-27T07:24:38.499686+00:00",
+        "model_calls": 0,
+        "target_modules": [
+          "more_itertools"
+        ],
+        "base_image_id": "sha256:a63479c4938b00cc4bc2ec636eed5c392325ac98dc11ce2f4212f9213b57dfde"
+      }
+    },
+    {
+      "task_id": "nl2-pytz",
+      "former_path": "tasks/batch100/nl2-pytz",
+      "manifest_sha256": "66b695e4c7d17efc6e7a08f35e0b9558b4ec1a1527c2b845fe26309844d5f501",
+      "size": {
+        "logical_bytes": 28068,
+        "allocated_file_bytes": 36864
+      },
+      "prepared_case": null
+    },
+    {
+      "task_id": "nl2-stable-baselines3",
+      "former_path": "tasks/batch100/nl2-stable-baselines3",
+      "manifest_sha256": "3c72ebbe84414778059a4d796bab7fdff933df3add150f81c6f5c4caed3ecd1d",
+      "size": {
+        "logical_bytes": 451870,
+        "allocated_file_bytes": 495616
+      },
+      "prepared_case": {
+        "id": "nl2-stable-baselines3",
+        "path": "tasks/batch100/nl2-stable-baselines3",
+        "workspace": "/workspace",
+        "python": "/usr/local/bin/python",
+        "kind": "pytest",
+        "reference_available": false,
+        "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/stable-baselines3:1.0",
+        "created_at": "2026-11-27T07:23:48.760940+00:00",
+        "model_calls": 0,
+        "target_modules": [
+          "stable_baselines3"
+        ],
+        "base_image_id": "sha256:f099a531a115b93c5207db35ab49ff792f1c4e4d222a0991a41e19d0dc6b3295"
+      }
+    },
+    {
+      "task_id": "nl2-tsfresh",
+      "former_path": "tasks/batch100/nl2-tsfresh",
+      "manifest_sha256": "b886fd92620309a2a1dc76273db1753f63f8105782f4dcc2555f88e65346562c",
+      "size": {
+        "logical_bytes": 214351,
+        "allocated_file_bytes": 262144
+      },
+      "prepared_case": {
+        "id": "nl2-tsfresh",
+        "path": "tasks/batch100/nl2-tsfresh",
+        "workspace": "/workspace",
+        "python": "/usr/local/bin/python",
+        "kind": "pytest",
+        "reference_available": false,
+        "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/tsfresh:1.0",
+        "created_at": "2026-11-27T07:31:58.739253+00:00",
+        "model_calls": 0,
+        "target_modules": [
+          "tsfresh"
+        ],
+        "base_image_id": "sha256:8f94130037f814033e7632fc4e3271b171e3c69b1d7fd795e7b3010ec477b950"
+      }
+    },
+    {
+      "task_id": "pro-NodeBB__NodeBB-76c6e30282906ac664f2c9278fc90999b27b1f48-vd59a5728dfc977f44533186ace531248c2917516",
+      "former_path": "tasks/batch100/pro-NodeBB__NodeBB-76c6e30282906ac664f2c9278fc90999b27b1f48-vd59a5728dfc977f44533186ace531248c2917516",
+      "manifest_sha256": "ef0d55e40772a765d80169de522b60c2ce9c22e721dda27f92a36d4db50d3090",
+      "size": {
+        "logical_bytes": 677368,
+        "allocated_file_bytes": 716800
+      },
+      "prepared_case": {
+        "id": "pro-NodeBB__NodeBB-76c6e30282906ac664f2c9278fc90999b27b1f48-vd59a5728dfc977f44533186ace531248c2917516",
+        "path": "tasks/batch100/pro-NodeBB__NodeBB-76c6e30282906ac664f2c9278fc90999b27b1f48-vd59a5728dfc977f44533186ace531248c2917516",
+        "workspace": "/app",
+        "python": "/usr/bin/python3",
+        "kind": "official-pro",
+        "reference_available": true,
+        "base_image": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_NodeBB__NodeBB-76c6e30282906ac664f2c9278fc90999b27b1f48-vd59a5728dfc977f44533186ace531248c2917516",
+        "created_at": "2026-11-27T08:26:45.634920+00:00",
+        "model_calls": 0,
+        "base_image_id": "sha256:868d688847a0b1c1abd23df40803a7be14b568775856f9ae26b0bb6fc4080af8"
+      }
+    },
+    {
+      "task_id": "scicode-12",
+      "former_path": "tasks/batch100/scicode-12",
+      "manifest_sha256": "a4a28a9db6c5cf29c9bbe47fc31170758804ef2fc88d50ee064aaae0796cb41a",
+      "size": {
+        "logical_bytes": 751028,
+        "allocated_file_bytes": 786432
+      },
+      "prepared_case": {
+        "id": "scicode-12",
+        "path": "tasks/batch100/scicode-12",
+        "workspace": "/app",
+        "python": "/usr/local/bin/python",
+        "kind": "scicode",
+        "reference_available": false,
+        "base_image": "agent-loop-batch100-deps:scicode-cpu",
+        "created_at": "2026-11-27T08:26:57.954869+00:00",
+        "model_calls": 0,
+        "base_image_id": "sha256:1551134a2c6403c8da34d314fd2b35f6d60e91b2edd0d1c6131d9825c81ec005"
+      }
+    },
+    {
+      "task_id": "scicode-13",
+      "former_path": "tasks/batch100/scicode-13",
+      "manifest_sha256": "d0b767ac475a07f29d6968868b6c498dd7b0bacda8206770f9ce08fa1e062a03",
+      "size": {
+        "logical_bytes": 264029594,
+        "allocated_file_bytes": 264040448
+      },
+      "prepared_case": null
+    },
+    {
+      "task_id": "scicode-45",
+      "former_path": "tasks/batch100/scicode-45",
+      "manifest_sha256": "75323ddf7ad0bc6e35ed63ce549d863ea5cd12309d37c029b2c7ca809c99996d",
+      "size": {
+        "logical_bytes": 62525,
+        "allocated_file_bytes": 98304
+      },
+      "prepared_case": {
+        "id": "scicode-45",
+        "path": "tasks/batch100/scicode-45",
+        "workspace": "/app",
+        "python": "/usr/local/bin/python",
+        "kind": "scicode",
+        "reference_available": false,
+        "base_image": "agent-loop-batch100-deps:scicode-cpu",
+        "created_at": "2026-11-27T07:30:51.420163+00:00",
+        "model_calls": 0,
+        "base_image_id": "sha256:1551134a2c6403c8da34d314fd2b35f6d60e91b2edd0d1c6131d9825c81ec005"
+      }
+    },
+    {
+      "task_id": "scicode-77",
+      "former_path": "tasks/batch100/scicode-77",
+      "manifest_sha256": "44ee8f0064a0643e13fe857b036bca3b46c6533ee255dec910676ff83af55b28",
+      "size": {
+        "logical_bytes": 101477,
+        "allocated_file_bytes": 139264
+      },
+      "prepared_case": {
+        "id": "scicode-77",
+        "path": "tasks/batch100/scicode-77",
+        "workspace": "/app",
+        "python": "/usr/local/bin/python",
+        "kind": "scicode",
+        "reference_available": false,
+        "base_image": "agent-loop-batch100-deps:scicode-cpu",
+        "created_at": "2026-11-27T08:27:20.306606+00:00",
+        "model_calls": 0,
+        "base_image_id": "sha256:1551134a2c6403c8da34d314fd2b35f6d60e91b2edd0d1c6131d9825c81ec005"
+      }
+    },
+    {
+      "task_id": "scicode-8",
+      "former_path": "tasks/batch100/scicode-8",
+      "manifest_sha256": "c9e489ae9319ce78145cc6946a4ae5697a23314915fc7caa3c201394e70c28fe",
+      "size": {
+        "logical_bytes": 30742896,
+        "allocated_file_bytes": 30781440
+      },
+      "prepared_case": {
+        "id": "scicode-8",
+        "path": "tasks/batch100/scicode-8",
+        "workspace": "/app",
+        "python": "/usr/local/bin/python",
+        "kind": "scicode",
+        "reference_available": false,
+        "base_image": "agent-loop-batch100-deps:scicode-cpu",
+        "created_at": "2026-11-27T07:31:21.671289+00:00",
+        "model_calls": 0,
+        "base_image_id": "sha256:1551134a2c6403c8da34d314fd2b35f6d60e91b2edd0d1c6131d9825c81ec005"
+      }
+    }
+  ],
+  "released_candidate_source_contexts": [
+    {
+      "path": "resources/batch100/sources/dask__dask-f9310c440b66",
+      "sha256": {
+        "origin.json": "ee0b15a94bce647a38d8e669e5fd67f2583550e387ce85a6a933e189cdf525ff",
+        "source.tar.gz": "b022948831c897a3ddc372d06b1bd7809699b6a147aea3b88a91c11df2772285"
+      },
+      "size": {
+        "logical_bytes": 9346678,
+        "allocated_file_bytes": 9351168
+      }
+    },
+    {
+      "path": "resources/batch100/sources/iterative__dvc-84b2e685e25c",
+      "sha256": {
+        "origin.json": "1d1562102658268c42fad93537ae85198064200a3781fcfa2ce19e52240e10ae",
+        "source.tar.gz": "2ef6bd7a064ea59300ca37c482b94dfcd96b077bf3508ffd3c1f33e4fb1e7fff"
+      },
+      "size": {
+        "logical_bytes": 550913,
+        "allocated_file_bytes": 557056
+      }
+    },
+    {
+      "path": "resources/batch100/sources/iterative__dvc-a051b8b60f5c",
+      "sha256": {
+        "origin.json": "52b14766fbdca615526e0b722be89e9a90b7b2e36d9f84806067b4ae4e4e5341",
+        "source.tar.gz": "0428b6efa693ac08b3323c27143529dea3daf0d0d23d92608e3b702c8c3761a2"
+      },
+      "size": {
+        "logical_bytes": 529507,
+        "allocated_file_bytes": 536576
+      }
+    },
+    {
+      "path": "resources/batch100/sources/mlflow__mlflow-93dab383a1a3",
+      "sha256": {
+        "source.tar.partial": "6a4de926cdddb49fe572538d2278852a4458b304a065be1c66669a3bdea7c2fe"
+      },
+      "size": {
+        "logical_bytes": 81887847,
+        "allocated_file_bytes": 81891328
+      }
+    },
+    {
+      "path": "resources/batch100/sources/modin-project__modin-d54dcfd8e4cc",
+      "sha256": {
+        "origin.json": "77991d8c82c0ce3e893c1411babb4b07a475da7e97b1ca51badf8506079a339e",
+        "source.tar.gz": "9347c2e532d3ff77f482b9674cd2d6f34981c9e4d52dbea2f375bb6779e34dc4"
+      },
+      "size": {
+        "logical_bytes": 15323189,
+        "allocated_file_bytes": 15327232
+      }
+    },
+    {
+      "path": "resources/batch100/sources/optuna__optuna-e7c6f1dd7eec",
+      "sha256": {
+        "origin.json": "77a6565d3cff091c2b2832d5747f3e770242bb7fafa5afa54309322be9952a4c",
+        "source.tar.gz": "f94ec5381fe9fac681e548c39d2d5820c14322c367cba9efebf94181fbf5be5f"
+      },
+      "size": {
+        "logical_bytes": 753128,
+        "allocated_file_bytes": 757760
+      }
+    },
+    {
+      "path": "resources/batch100/sources/psf__requests-5f7a3a74aab1",
+      "sha256": {
+        "origin.json": "4f4eb846933b7c3847eecd43a5e237ec60e87b1f9d31eae5c6e915e526c20181",
+        "source.tar.gz": "801f72f33e9b0440145cb838ab4454f6d5f3e75621a89cc41357dfe829ebb323"
+      },
+      "size": {
+        "logical_bytes": 695434,
+        "allocated_file_bytes": 700416
+      }
+    },
+    {
+      "path": "resources/batch100/sources/psf__requests-ca15d4808734",
+      "sha256": {
+        "origin.json": "4781f77748553ee878ff3e4db842b8ddaa760bb2b3a119f6820a84e62fc273de",
+        "source.tar.gz": "a223b5d513a676a42c6933952f4f9e41d6fd277032b24853fe6a1a7db86b3980"
+      },
+      "size": {
+        "logical_bytes": 3333741,
+        "allocated_file_bytes": 3338240
+      }
+    },
+    {
+      "path": "resources/batch100/sources/pydantic__pydantic-26129479a069",
+      "sha256": {
+        "origin.json": "b440e49dffc87e0e9e3bad26857470dec66c7ac7c81b9a44f4fa6c360b4c288c",
+        "source.tar.gz": "a109b66d39ac3beb87b559f788e036638afe7c80f614212b3e259ead53795836"
+      },
+      "size": {
+        "logical_bytes": 2750920,
+        "allocated_file_bytes": 2756608
+      }
+    },
+    {
+      "path": "resources/batch100/sources/pydata__xarray-97f3a7465a66",
+      "sha256": {
+        "origin.json": "b619a12fc2d08a7df5a6c1549879c9534d33ef620ffff81853729aec25d7857d",
+        "source.tar.gz": "77517fc26cef125d2673a86351def3814e04ed7127b95b9843a0bdc778d3e6ea"
+      },
+      "size": {
+        "logical_bytes": 3060480,
+        "allocated_file_bytes": 3067904
+      }
+    }
+  ],
+  "docker_removals": [
+    {
+      "tag": "agent-loop-batch100-deps:evo-modin-0.27.1",
+      "image_id": "sha256:0371e9405f6ecda35cd656b022eb9b7fd93124de9424b523abf9fe9b2854dc97",
+      "removed": true,
+      "output": "Untagged: agent-loop-batch100-deps:evo-modin-0.27.1\nDeleted: sha256:0371e9405f6ecda35cd656b022eb9b7fd93124de9424b523abf9fe9b2854dc97"
+    },
+    {
+      "tag": "agent-loop-batch100-deps:evo-pydantic-2.18.2",
+      "image_id": "sha256:79b9ce6b7b30c4956fdd2279c182a5d3d6fc9754cdfe8e0c4ab117283c64c903",
+      "removed": true,
+      "output": "Untagged: agent-loop-batch100-deps:evo-pydantic-2.18.2\nDeleted: sha256:79b9ce6b7b30c4956fdd2279c182a5d3d6fc9754cdfe8e0c4ab117283c64c903"
+    },
+    {
+      "tag": "agent-loop-batch100-deps:evo-pydantic-2.18.2-r3",
+      "image_id": "sha256:31d233b59628d8202a5f3bd1bb895df7ccea95826fe55935207cc5b100e84fae",
+      "removed": true,
+      "output": "Untagged: agent-loop-batch100-deps:evo-pydantic-2.18.2-r3\nDeleted: sha256:31d233b59628d8202a5f3bd1bb895df7ccea95826fe55935207cc5b100e84fae"
+    },
+    {
+      "tag": "agent-loop-batch100-deps:optuna",
+      "image_id": "sha256:70708731dbba0789fc3836fb4f10dab47ac3f9e86bdcc35033b6898e72bfea51",
+      "removed": true,
+      "output": "Untagged: agent-loop-batch100-deps:optuna\nDeleted: sha256:70708731dbba0789fc3836fb4f10dab47ac3f9e86bdcc35033b6898e72bfea51"
+    },
+    {
+      "tag": "agent-loop-batch100-deps:publisher-ec5529447ac4",
+      "image_id": "sha256:ec5529447ac44ca5836d4b9fbf5a86eaa869dd5ca4c5e2601aaedffe89a4101b",
+      "removed": true,
+      "output": "Untagged: agent-loop-batch100-deps:publisher-ec5529447ac4\nUntagged: xingyaoww/sweb.eval.x86_64.iterative_s_dvc-10277:latest\nDeleted: sha256:ec5529447ac44ca5836d4b9fbf5a86eaa869dd5ca4c5e2601aaedffe89a4101b"
+    },
+    {
+      "tag": "agent-loop-batch100-deps:publisher-ec5529447ac4-declared-deps",
+      "image_id": "sha256:c4f76ecedec58ee38eea44ef5e110835ab25db29bfb3211cf63c02cd3a70aca8",
+      "removed": true,
+      "output": "Untagged: agent-loop-batch100-deps:publisher-ec5529447ac4-declared-deps\nDeleted: sha256:c4f76ecedec58ee38eea44ef5e110835ab25db29bfb3211cf63c02cd3a70aca8"
+    },
+    {
+      "tag": "agent-loop-batch100-deps:publisher-ec5529447ac4-release-deps",
+      "image_id": "sha256:5e6a3f2e6e5df1e217f4cade7c2fc36d9e95198ffb39b13f8275c0c264f66215",
+      "removed": true,
+      "output": "Untagged: agent-loop-batch100-deps:publisher-ec5529447ac4-release-deps\nDeleted: sha256:5e6a3f2e6e5df1e217f4cade7c2fc36d9e95198ffb39b13f8275c0c264f66215"
+    },
+    {
+      "tag": "agent-loop-batch100-deps:xarray",
+      "image_id": "sha256:b4a3d10dfbca564e14b0ea2cf8f0c3d4fbcb666399ad295d07db33422e08a660",
+      "removed": true,
+      "output": "Untagged: agent-loop-batch100-deps:xarray\nDeleted: sha256:b4a3d10dfbca564e14b0ea2cf8f0c3d4fbcb666399ad295d07db33422e08a660"
+    },
+    {
+      "tag": "agent-loop-batch100-deps:xarray-h5py",
+      "image_id": "sha256:ca0971bb041544feb1169cec1a825820277bbecc8ceb8b0de149cab1b8b6ccc2",
+      "removed": true,
+      "output": "Untagged: agent-loop-batch100-deps:xarray-h5py\nDeleted: sha256:ca0971bb041544feb1169cec1a825820277bbecc8ceb8b0de149cab1b8b6ccc2"
+    },
+    {
+      "tag": "agent-loop-batch100-deps:xarray-tests",
+      "image_id": "sha256:f51604b247f7188502412ad64cd8106827b87901aa222f2a5dd2fa81cb02df2e",
+      "removed": true,
+      "output": "Untagged: agent-loop-batch100-deps:xarray-tests\nDeleted: sha256:f51604b247f7188502412ad64cd8106827b87901aa222f2a5dd2fa81cb02df2e"
+    },
+    {
+      "tag": "ghcr.io/multimodal-art-projection/nl2repobench/cachier:1.0",
+      "image_id": "sha256:310c22efd29951e65bc94945448158fc8c79db716ae8954cbf0e5f1c3359d9cd",
+      "removed": true,
+      "output": "Untagged: ghcr.io/multimodal-art-projection/nl2repobench/cachier:1.0\nDeleted: sha256:310c22efd29951e65bc94945448158fc8c79db716ae8954cbf0e5f1c3359d9cd"
+    },
+    {
+      "tag": "ghcr.io/multimodal-art-projection/nl2repobench/emoji:1.0",
+      "image_id": "sha256:4b7b1ef33001317d8ebc54a7467e2ad1688d7a6d3ac0672911de770098037d0b",
+      "removed": true,
+      "output": "Untagged: ghcr.io/multimodal-art-projection/nl2repobench/emoji:1.0\nDeleted: sha256:4b7b1ef33001317d8ebc54a7467e2ad1688d7a6d3ac0672911de770098037d0b"
+    },
+    {
+      "tag": "ghcr.io/multimodal-art-projection/nl2repobench/graphneuralnetwork:1.0",
+      "image_id": "sha256:6388582535fd9c56af5a69eef057a136c3ec4ae54ae26156b6db843286d62152",
+      "removed": true,
+      "output": "Untagged: ghcr.io/multimodal-art-projection/nl2repobench/graphneuralnetwork:1.0\nDeleted: sha256:6388582535fd9c56af5a69eef057a136c3ec4ae54ae26156b6db843286d62152"
+    },
+    {
+      "tag": "ghcr.io/multimodal-art-projection/nl2repobench/more-itertools:1.0",
+      "image_id": "sha256:a63479c4938b00cc4bc2ec636eed5c392325ac98dc11ce2f4212f9213b57dfde",
+      "removed": true,
+      "output": "Untagged: ghcr.io/multimodal-art-projection/nl2repobench/more-itertools:1.0\nDeleted: sha256:a63479c4938b00cc4bc2ec636eed5c392325ac98dc11ce2f4212f9213b57dfde"
+    },
+    {
+      "tag": "ghcr.io/multimodal-art-projection/nl2repobench/pytz:1.0",
+      "image_id": "sha256:c331cc311b7112b55f66e0eaa505f6a6e63fc97a40e963c5a4b21900341477fc",
+      "removed": true,
+      "output": "Untagged: ghcr.io/multimodal-art-projection/nl2repobench/pytz:1.0\nDeleted: sha256:c331cc311b7112b55f66e0eaa505f6a6e63fc97a40e963c5a4b21900341477fc"
+    },
+    {
+      "tag": "ghcr.io/multimodal-art-projection/nl2repobench/stable-baselines3:1.0",
+      "image_id": "sha256:f099a531a115b93c5207db35ab49ff792f1c4e4d222a0991a41e19d0dc6b3295",
+      "removed": true,
+      "output": "Untagged: ghcr.io/multimodal-art-projection/nl2repobench/stable-baselines3:1.0\nDeleted: sha256:f099a531a115b93c5207db35ab49ff792f1c4e4d222a0991a41e19d0dc6b3295"
+    },
+    {
+      "tag": "ghcr.io/multimodal-art-projection/nl2repobench/tsfresh:1.0",
+      "image_id": "sha256:8f94130037f814033e7632fc4e3271b171e3c69b1d7fd795e7b3010ec477b950",
+      "removed": true,
+      "output": "Untagged: ghcr.io/multimodal-art-projection/nl2repobench/tsfresh:1.0\nDeleted: sha256:8f94130037f814033e7632fc4e3271b171e3c69b1d7fd795e7b3010ec477b950"
+    }
+  ],
+  "docker_build_cache_cleanup": {
+    "matched_unique_records": 15,
+    "actions": [
+      {
+        "matched": [
+          {
+            "CreatedAt": "2026-11-27 08:22:43.092728711 +0000 UTC",
+            "Description": "mount / from exec /bin/sh -c if /usr/local/bin/python -c \"import sys; assert sys.version_info >= (3,9)\"; then /usr/local/bin/python -c \"import setuptools.build_meta, wheel\" || /usr/local/bin/python -m pip install --no-deps --no-index --find-links=/tmp/packaging-tools setuptools==80.9.0 wheel==0.45.1; else /usr/local/bin/python -m pip install --no-deps --no-index --find-links=/tmp/packaging-tools pip==24.0 setuptools==67.8.0 wheel==0.42.0 importlib_metadata==6.7.0 zipp==3.15.0 typing_extensions==4.7.1; fi",
+            "ID": "zkknane0nsyrot89l7dftgzzd",
+            "LastUsedAt": "About an hour ago",
+            "Mutable": false,
+            "Parents": [
+              "kdkdgou33lm3tv4i2q4a5phao"
+            ],
+            "Reclaimable": true,
+            "Shared": true,
+            "Size": "1.249MB",
+            "Type": "regular",
+            "UsageCount": 1
+          },
+          {
+            "CreatedAt": "2026-11-27 09:21:15.956837921 +0000 UTC",
+            "Description": "mount / from exec /bin/sh -c /usr/local/bin/python -m pip install --no-index --no-deps --find-links=/tmp/packaging-tools --find-links=/tmp/flask-tools Flask==2.2.5 Werkzeug==2.2.3 Jinja2==3.1.6 itsdangerous==2.1.2 click==8.1.8 MarkupSafe==2.0.1",
+            "ID": "kvunkrovhrvm6of58cwgaxk8j",
+            "LastUsedAt": "4 minutes ago",
+            "Mutable": false,
+            "Parents": [
+              "eg9fr8igo3tqalmprbwg0e76i"
+            ],
+            "Reclaimable": true,
+            "Shared": false,
+            "Size": "1.267MB",
+            "Type": "regular",
+            "UsageCount": 1
+          },
+          {
+            "CreatedAt": "2026-11-27 08:26:02.321908512 +0000 UTC",
+            "Description": "mount / from exec /bin/sh -c if /usr/local/bin/python -c \"import sys; assert sys.version_info >= (3,9)\"; then /usr/local/bin/python -c \"import setuptools.build_meta, wheel\" || /usr/local/bin/python -m pip install --no-deps --no-index --find-links=/tmp/packaging-tools setuptools==80.9.0 wheel==0.45.1; else /usr/local/bin/python -m pip install --no-deps --no-index --find-links=/tmp/packaging-tools pip==24.0 setuptools==67.8.0 wheel==0.42.0 importlib_metadata==6.7.0 zipp==3.15.0 typing_extensions==4.7.1; fi",
+            "ID": "sfuvma73vdaooypgxh189fdhs",
+            "LastUsedAt": "59 minutes ago",
+            "Mutable": false,
+            "Parents": [
+              "ubbp44yt6oea6qrih0e5i360q"
+            ],
+            "Reclaimable": true,
+            "Shared": false,
+            "Size": "2.79MB",
+            "Type": "regular",
+            "UsageCount": 1
+          },
+          {
+            "CreatedAt": "2026-11-27 08:24:27.530080468 +0000 UTC",
+            "Description": "mount / from exec /bin/sh -c if /usr/local/bin/python -c \"import sys; assert sys.version_info >= (3,9)\"; then /usr/local/bin/python -c \"import setuptools.build_meta, wheel\" || /usr/local/bin/python -m pip install --no-deps --no-index --find-links=/tmp/packaging-tools setuptools==80.9.0 wheel==0.45.1; else /usr/local/bin/python -m pip install --no-deps --no-index --find-links=/tmp/packaging-tools pip==24.0 setuptools==67.8.0 wheel==0.42.0 importlib_metadata==6.7.0 zipp==3.15.0 typing_extensions==4.7.1; fi",
+            "ID": "yyoqfp2n01a8bvwy2gg2zzwet",
+            "LastUsedAt": "About an hour ago",
+            "Mutable": false,
+            "Parents": [
+              "te06rwsmdq1bqreqbjalw1adf"
+            ],
+            "Reclaimable": true,
+            "Shared": false,
+            "Size": "3.047MB",
+            "Type": "regular",
+            "UsageCount": 1
+          },
+          {
+            "CreatedAt": "2026-11-27 08:23:39.381740585 +0000 UTC",
+            "Description": "mount / from exec /bin/sh -c if /usr/local/bin/python -c \"import sys; assert sys.version_info >= (3,9)\"; then /usr/local/bin/python -c \"import setuptools.build_meta, wheel\" || /usr/local/bin/python -m pip install --no-deps --no-index --find-links=/tmp/packaging-tools setuptools==80.9.0 wheel==0.45.1; else /usr/local/bin/python -m pip install --no-deps --no-index --find-links=/tmp/packaging-tools pip==24.0 setuptools==67.8.0 wheel==0.42.0 importlib_metadata==6.7.0 zipp==3.15.0 typing_extensions==4.7.1; fi",
+            "ID": "w9yyintc50olwswe31v2z21yw",
+            "LastUsedAt": "About an hour ago",
+            "Mutable": false,
+            "Parents": [
+              "pzzhw2nls7xnr1do1m91wbbdf"
+            ],
+            "Reclaimable": true,
+            "Shared": false,
+            "Size": "3.051MB",
+            "Type": "regular",
+            "UsageCount": 1
+          },
+          {
+            "CreatedAt": "2026-11-27 08:43:21.595235132 +0000 UTC",
+            "Description": "mount / from exec /bin/sh -c if /usr/local/bin/python -c \"import sys; assert sys.version_info >= (3,9)\"; then /usr/local/bin/python -c \"import setuptools.build_meta, wheel\" || /usr/local/bin/python -m pip install --no-deps --no-index --find-links=/tmp/packaging-tools setuptools==80.9.0 wheel==0.45.1; else /usr/local/bin/python -m pip install --no-deps --no-index --find-links=/tmp/packaging-tools pip==24.0 setuptools==67.8.0 wheel==0.42.0 importlib_metadata==6.7.0 zipp==3.15.0 typing_extensions==4.7.1; fi",
+            "ID": "nbonqki8fr0vd4ii1bi2ici4n",
+            "LastUsedAt": "42 minutes ago",
+            "Mutable": false,
+            "Parents": [
+              "uut5ahzzs5hle65th03ffgx05"
+            ],
+            "Reclaimable": true,
+            "Shared": false,
+            "Size": "3.95MB",
+            "Type": "regular",
+            "UsageCount": 1
+          },
+          {
+            "CreatedAt": "2026-11-27 07:54:51.234618799 +0000 UTC",
+            "Description": "mount / from exec /bin/sh -c /usr/local/bin/python -m pip install --no-index --no-deps --find-links=/tmp/packaging-tools Flask==1.1.4 Werkzeug==1.0.1 Jinja2==2.11.3 itsdangerous==1.1.0 click==7.1.2 MarkupSafe==2.0.1",
+            "ID": "f2d67e2larhh2j9vtzglrdgk7",
+            "LastUsedAt": "2 hours ago",
+            "Mutable": false,
+            "Parents": [
+              "eg9fr8igo3tqalmprbwg0e76i"
+            ],
+            "Reclaimable": true,
+            "Shared": false,
+            "Size": "5.786MB",
+            "Type": "regular",
+            "UsageCount": 1
+          },
+          {
+            "CreatedAt": "2026-11-27 08:26:17.540922422 +0000 UTC",
+            "Description": "mount / from exec /bin/sh -c if /usr/local/bin/python -c \"import sys; assert sys.version_info >= (3,10)\"; then /usr/local/bin/python -c \"import setuptools.build_meta, wheel\" || /usr/local/bin/python -m pip install --no-deps --no-index --find-links=/tmp/packaging-tools setuptools==80.9.0 wheel==0.45.1; elif /usr/local/bin/python -c \"import sys; assert sys.version_info >= (3,8)\"; then /usr/local/bin/python -m pip install --no-deps --no-index --find-links=/tmp/packaging-tools setuptools==67.8.0 wheel==0.42.0 importlib_metadata==6.7.0 zipp==3.15.0 typing_extensions==4.7.1; else /usr/local/bin/python -m pip install --no-deps --no-index --find-links=/tmp/packaging-tools pip==24.0 setuptools==67.8.0 wheel==0.42.0 importlib_metadata==6.7.0 zipp==3.15.0 typing_extensions==4.7.1; fi",
+            "ID": "qq2o98trkqjjlroq118ptmdn9",
+            "LastUsedAt": "59 minutes ago",
+            "Mutable": false,
+            "Parents": [
+              "l00oq16x3kfb8mt0aa4x98wuj"
+            ],
+            "Reclaimable": true,
+            "Shared": false,
+            "Size": "9.91MB",
+            "Type": "regular",
+            "UsageCount": 1
+          },
+          {
+            "CreatedAt": "2026-11-27 07:15:57.375154719 +0000 UTC",
+            "Description": "mount / from exec /bin/sh -c /usr/local/bin/python -c \"import setuptools.build_meta, wheel\" || /usr/local/bin/python -m pip install --no-deps --no-index --find-links=/tmp/packaging-tools setuptools==80.9.0 wheel==0.45.1",
+            "ID": "pv2uz0tsx5z5fvuwqs6e9ne0q",
+            "LastUsedAt": "2 hours ago",
+            "Mutable": false,
+            "Parents": [
+              "glchpua57m846pp4bq3rndxkb"
+            ],
+            "Reclaimable": true,
+            "Shared": false,
+            "Size": "14.79MB",
+            "Type": "regular",
+            "UsageCount": 1
+          },
+          {
+            "CreatedAt": "2026-11-27 07:57:04.409965972 +0000 UTC",
+            "Description": "mount / from exec /bin/sh -c if /usr/local/bin/python -c \"import sys; assert sys.version_info >= (3,9)\"; then /usr/local/bin/python -c \"import setuptools.build_meta, wheel\" || /usr/local/bin/python -m pip install --no-deps --no-index --find-links=/tmp/packaging-tools setuptools==80.9.0 wheel==0.45.1; else /usr/local/bin/python -m pip install --no-deps --no-index --find-links=/tmp/packaging-tools pip==24.0 setuptools==67.8.0 wheel==0.42.0 importlib_metadata==6.7.0 zipp==3.15.0 typing_extensions==4.7.1; fi",
+            "ID": "5zav6du79q8bjia66vq2y0eer",
+            "LastUsedAt": "About an hour ago",
+            "Mutable": false,
+            "Parents": [
+              "7vkpu5foybkdp3pt9qsiqlvxx"
+            ],
+            "Reclaimable": true,
+            "Shared": false,
+            "Size": "14.82MB",
+            "Type": "regular",
+            "UsageCount": 1
+          },
+          {
+            "CreatedAt": "2026-11-27 07:57:32.909805554 +0000 UTC",
+            "Description": "mount / from exec /bin/sh -c if /usr/local/bin/python -c \"import sys; assert sys.version_info >= (3,9)\"; then /usr/local/bin/python -c \"import setuptools.build_meta, wheel\" || /usr/local/bin/python -m pip install --no-deps --no-index --find-links=/tmp/packaging-tools setuptools==80.9.0 wheel==0.45.1; else /usr/local/bin/python -m pip install --no-deps --no-index --find-links=/tmp/packaging-tools pip==24.0 setuptools==67.8.0 wheel==0.42.0 importlib_metadata==6.7.0 zipp==3.15.0 typing_extensions==4.7.1; fi",
+            "ID": "xaku2wyctztv8a9tk0dlicbnj",
+            "LastUsedAt": "About an hour ago",
+            "Mutable": false,
+            "Parents": [
+              "pmyx58bfajkzgayzwowkyqwr7"
+            ],
+            "Reclaimable": true,
+            "Shared": false,
+            "Size": "27.36MB",
+            "Type": "regular",
+            "UsageCount": 1
+          },
+          {
+            "CreatedAt": "2026-11-27 07:54:50.45764559 +0000 UTC",
+            "Description": "mount / from exec /bin/sh -c if /usr/local/bin/python -c \"import sys; assert sys.version_info >= (3,9)\"; then /usr/local/bin/python -c \"import setuptools.build_meta, wheel\" || /usr/local/bin/python -m pip install --no-deps --no-index --find-links=/tmp/packaging-tools setuptools==80.9.0 wheel==0.45.1; else /usr/local/bin/python -m pip install --no-deps --no-index --find-links=/tmp/packaging-tools pip==24.0 setuptools==67.8.0 wheel==0.42.0 importlib_metadata==6.7.0 zipp==3.15.0 typing_extensions==4.7.1; fi",
+            "ID": "eg9fr8igo3tqalmprbwg0e76i",
+            "LastUsedAt": "4 minutes ago",
+            "Mutable": false,
+            "Parents": [
+              "wq5vc4dpf403ocoqt3x0cp8p3"
+            ],
+            "Reclaimable": true,
+            "Shared": false,
+            "Size": "27.36MB",
+            "Type": "regular",
+            "UsageCount": 2
+          },
+          {
+            "CreatedAt": "2026-11-27 07:47:30.921097262 +0000 UTC",
+            "Description": "mount / from exec /bin/sh -c if /usr/local/bin/python -c \"import sys; assert sys.version_info >= (3,9)\"; then /usr/local/bin/python -c \"import setuptools.build_meta, wheel\" || /usr/local/bin/python -m pip install --no-deps --no-index --find-links=/tmp/packaging-tools setuptools==80.9.0 wheel==0.45.1; else /usr/local/bin/python -m pip install --no-deps --no-index --find-links=/tmp/packaging-tools pip==24.0 setuptools==67.8.0 wheel==0.42.0 importlib_metadata==6.7.0 zipp==3.15.0 typing_extensions==4.7.1; fi",
+            "ID": "wnturmqjxvtuuo7zxos0jfsv5",
+            "LastUsedAt": "2 hours ago",
+            "Mutable": false,
+            "Parents": [
+              "wq5vc4dpf403ocoqt3x0cp8p3"
+            ],
+            "Reclaimable": true,
+            "Shared": false,
+            "Size": "27.36MB",
+            "Type": "regular",
+            "UsageCount": 1
+          },
+          {
+            "CreatedAt": "2026-11-27 08:24:41.599754211 +0000 UTC",
+            "Description": "mount / from exec /bin/sh -c if /usr/local/bin/python -c \"import sys; assert sys.version_info >= (3,10)\"; then /usr/local/bin/python -c \"import setuptools.build_meta, wheel\" || /usr/local/bin/python -m pip install --no-deps --no-index --find-links=/tmp/packaging-tools setuptools==80.9.0 wheel==0.45.1; else /usr/local/bin/python -m pip install --no-deps --no-index --find-links=/tmp/packaging-tools pip==24.0 setuptools==67.8.0 wheel==0.42.0 importlib_metadata==6.7.0 zipp==3.15.0 typing_extensions==4.7.1; fi",
+            "ID": "4n7tranqc3jgh00xbvfh9qvln",
+            "LastUsedAt": "About an hour ago",
+            "Mutable": false,
+            "Parents": [
+              "l00oq16x3kfb8mt0aa4x98wuj"
+            ],
+            "Reclaimable": true,
+            "Shared": false,
+            "Size": "28.1MB",
+            "Type": "regular",
+            "UsageCount": 1
+          },
+          {
+            "CreatedAt": "2026-11-27 07:07:58.087807052 +0000 UTC",
+            "Description": "cached mount /root/.cache/pip from exec /bin/sh -c python -m pip install --retries 3 --timeout 35 numpy==1.26.4 scipy==1.13.1 h5py==3.12.1 sympy==1.13.3 with id \"/agent-loop-batch100-wheels\"",
+            "ID": "fyc15e56y635s6xbtmwqexgjr",
+            "LastUsedAt": "About an hour ago",
+            "Mutable": true,
+            "Parents": null,
+            "Reclaimable": true,
+            "Shared": false,
+            "Size": "420.9MB",
+            "Type": "exec.cachemount",
+            "UsageCount": 23
+          }
+        ],
+        "exit_code": 0,
+        "reported_reclamation": "ID\t\t\t\t\t\tRECLAIMABLE\tSIZE\t\tLAST ACCESSED\nfyc15e56y635s6xbtmwqexgjr*              \ttrue \t\t420.9MB   \tAbout an hour ago\nTotal:\t420.9MB\n",
+        "stderr": ""
+      }
+    ],
+    "method": "This batch’s known build steps and new creation times, exact IDs only."
+  },
+  "after_cleanup": {
+    "sampled_at": "2026-11-27T09:25:28.819393+00:00",
+    "project_allocated_kib": 397548,
+    "host_available_bytes": 154002210816,
+    "docker_space": "TYPE            TOTAL     ACTIVE    SIZE      RECLAIMABLE\nImages          100       5         121GB     76.69GB (63%)\nContainers      7         0         843.9MB   843.9MB (100%)\nLocal Volumes   0         0         0B        0B\nBuild Cache     1418      0         57.83GB   14.69GB\n",
+    "image_tags": [
+      "sha256:fc55d47a1a11dca242399c60fa1c539592f0acf7a435b94d9681a60159ffb425 agent-loop-batch100-deps:metaflow 509MB",
+      "sha256:bd9eeaebdc3270ce36384ccfa1bfb0b64963e65727fec8a6010cd9b3ea25a3e5 agent-loop-batch100-deps:marathon-vliw 245MB",
+      "sha256:1551134a2c6403c8da34d314fd2b35f6d60e91b2edd0d1c6131d9825c81ec005 agent-loop-batch100-deps:scicode-cpu 597MB",
+      "sha256:cce19c1e88c314f24529fbf10e99c1a164baea0ebe2c4943eb4e3ee1a6a27d0f agent-loop-batch100-deps:seaborn 885MB",
+      "sha256:9ea90c7ae55f108d8dd03696b23b34ba404c07a61721c8d3dbae04792469d9f9 agent-loop-batch50-nl2-markdownify-deps:20261126 229MB",
+      "sha256:9ea90c7ae55f108d8dd03696b23b34ba404c07a61721c8d3dbae04792469d9f9 agent-loop-batch50-lock:9ea90c7ae55f108d 229MB",
+      "sha256:44a7ff6d2934d496e17e276e01feca218f9dfe4ebccee3ac8546d299a437781f agent-loop-batch50-lock:44a7ff6d2934d496 1.73GB",
+      "sha256:44a7ff6d2934d496e17e276e01feca218f9dfe4ebccee3ac8546d299a437781f agent-loop-batch50-riscv-deps:20261126 1.73GB",
+      "sha256:41de9c518e12ec34f2fc9e78e9b97d8495c67568166cb147b0cb8396a4330376 agent-loop-batch50-pydantic-deps:20261126 364MB",
+      "sha256:41de9c518e12ec34f2fc9e78e9b97d8495c67568166cb147b0cb8396a4330376 agent-loop-batch50-lock:41de9c518e12ec34 364MB",
+      "sha256:41de9c518e12ec34f2fc9e78e9b97d8495c67568166cb147b0cb8396a4330376 agent-loop-batch50-lock:pydantic-41de9c518e12 364MB",
+      "sha256:f16894a315dd7dfb3d146392c4a9e6aed42d337cf90ee632d77b1329b1089d92 agent-loop-batch50-evo-pydantic:2.16.1 307MB",
+      "sha256:f16894a315dd7dfb3d146392c4a9e6aed42d337cf90ee632d77b1329b1089d92 agent-loop-batch50-lock:f16894a315dd7dfb 307MB",
+      "sha256:d84006757ffe46eb70af78d53ef0556de27711b457c2d11eec4dd9f873e2b82f agent-loop-batch50-lock:d84006757ffe46eb 493MB",
+      "sha256:d84006757ffe46eb70af78d53ef0556de27711b457c2d11eec4dd9f873e2b82f agent-loop-batch50-sphinx-deps:20261126 493MB",
+      "sha256:140aaa88e30c77cf27701d384cccf17388bb7fc4cfdf69bb978a2d1bbe51c739 agent-loop-harbor-fastapi-deps:20261126-batch8 526MB",
+      "sha256:c305bde1713b6caaddea9fd5fcbaa50682494dee9d6b0e849699bfefe666e1f7 agent-loop-harbor-sympy-deps:20261126-batch8 337MB",
+      "sha256:c305bde1713b6caaddea9fd5fcbaa50682494dee9d6b0e849699bfefe666e1f7 agent-loop-batch50-lock:c305bde1713b6caa 337MB",
+      "sha256:3bab2a3b7a93d9cfe85af44dffeeedc876e77720b821963e9dca0f75d17a86fa agent-loop-batch50-lock:3bab2a3b7a93d9cf 2.68GB",
+      "sha256:3bab2a3b7a93d9cfe85af44dffeeedc876e77720b821963e9dca0f75d17a86fa reference-bench-audit-evo-requests:20261126 2.68GB",
+      "sha256:bc61aae258cfd93695d8f7317ec87f70ef86bef30153b5862feb5de33793c594 agent-loop-batch50-lock:bc61aae258cfd936 321MB",
+      "sha256:bc61aae258cfd93695d8f7317ec87f70ef86bef30153b5862feb5de33793c594 reference-bench-audit-python:20261126 321MB",
+      "sha256:7d186efb34f690395afd602f876ef9f69bc10019f1b41902e760044f488c4682 agent-loop-bench-api-coravel-batch-preflight:latest 9.72GB",
+      "sha256:7d186efb34f690395afd602f876ef9f69bc10019f1b41902e760044f488c4682 agent-loop-pilot-lock:7d186efb34f690395afd602f876ef9f69bc10019f1b41902e760044f488c4682 9.72GB",
+      "sha256:be89a40346ab3d79da4ec0158afc89da9e84b861289ab2d8a07ecf7875223bd8 coravel-baseline-coverage:latest 2.86GB",
+      "sha256:3273c6d493edb7799d5ffde6d996b4baa6fff2340f12880f523fc0339b7bee45 coravel-baseline-preflight:latest 2.85GB",
+      "sha256:36f90f5302feedca0fe35cc490c885ed06f48577fe790bb6dee8bfa61c702a69 agent-loop-bench-api-souin-invalidation-preflight:latest 7.68GB",
+      "sha256:36f90f5302feedca0fe35cc490c885ed06f48577fe790bb6dee8bfa61c702a69 agent-loop-pilot-lock:36f90f5302feedca0fe35cc490c885ed06f48577fe790bb6dee8bfa61c702a69 7.68GB",
+      "sha256:ea012ec059b5ec7650c75b889348d4d508cc20a795abeb3a12fd8493705223a8 agent-loop-pilot-lock:ea012ec059b5ec7650c75b889348d4d508cc20a795abeb3a12fd8493705223a8 7.65GB",
+      "sha256:74f0ce1bb87f2fd6ebb010d2305a4c1ae1c8be7af29979df668b623fdc7a762b agent-loop-pilot-lock:74f0ce1bb87f2fd6ebb010d2305a4c1ae1c8be7af29979df668b623fdc7a762b 7.53GB",
+      "sha256:4b2d1d5d723e72b415f6c1a513c1d81e86a7f4dd8e0bdb5dd1ae83cecda44a17 agent-loop-bench-api-abc-timberlake-v2-preflight:latest 1.88GB",
+      "sha256:4b2d1d5d723e72b415f6c1a513c1d81e86a7f4dd8e0bdb5dd1ae83cecda44a17 agent-loop-pilot-lock:4b2d1d5d723e72b415f6c1a513c1d81e86a7f4dd8e0bdb5dd1ae83cecda44a17 1.88GB",
+      "sha256:f1e5a4c61ad731a6e480fcce5e55ba5a0932ed8e3a94644f6ced3734206a890d agent-loop-bench-api-abc-timberlake-preflight:latest 1.88GB",
+      "sha256:f1e5a4c61ad731a6e480fcce5e55ba5a0932ed8e3a94644f6ced3734206a890d agent-loop-pilot-lock:f1e5a4c61ad731a6e480fcce5e55ba5a0932ed8e3a94644f6ced3734206a890d 1.88GB",
+      "sha256:aaeb0097f9a29adc47a4269dbdb97ea3df9eae3c48107e62c1302cf1804ba763 agent-loop-bench-api-tusd-preflight:latest 1.88GB",
+      "sha256:aaeb0097f9a29adc47a4269dbdb97ea3df9eae3c48107e62c1302cf1804ba763 agent-loop-bench-api-tusd-v3-preflight:latest 1.88GB",
+      "sha256:aaeb0097f9a29adc47a4269dbdb97ea3df9eae3c48107e62c1302cf1804ba763 agent-loop-pilot-lock:aaeb0097f9a29adc47a4269dbdb97ea3df9eae3c48107e62c1302cf1804ba763 1.88GB",
+      "sha256:514aa7ebae34f8e6a1af7a0932e3492a11c869cf2c74a30ccbf0262567166416 agent-loop-bench-nl2r-volup-02-preflight:latest 1.92GB",
+      "sha256:514aa7ebae34f8e6a1af7a0932e3492a11c869cf2c74a30ccbf0262567166416 agent-loop-pilot-lock:514aa7ebae34f8e6a1af7a0932e3492a11c869cf2c74a30ccbf0262567166416 1.92GB",
+      "sha256:560032191cd28b324144559d8283d4e23cbafbdb6df8ef46979087f64f754098 agent-loop-bench-nl2r-sorted-04-preflight:latest 1.92GB",
+      "sha256:560032191cd28b324144559d8283d4e23cbafbdb6df8ef46979087f64f754098 agent-loop-pilot-lock:560032191cd28b324144559d8283d4e23cbafbdb6df8ef46979087f64f754098 1.92GB",
+      "sha256:b6b460288564dcb8c5f35228c6527ec9467309c7dafe3ca0c84824937ba324a6 agent-loop-bench-nl2r-tinydb-02-preflight:latest 1.92GB",
+      "sha256:b6b460288564dcb8c5f35228c6527ec9467309c7dafe3ca0c84824937ba324a6 agent-loop-pilot-lock:b6b460288564dcb8c5f35228c6527ec9467309c7dafe3ca0c84824937ba324a6 1.92GB",
+      "sha256:b4f35e0566f41ece7e3f8bf14cf90a1bcb2c4f445c40cba9b783031f2e503730 agent-loop-pilot-lock:b4f35e0566f41ece7e3f8bf14cf90a1bcb2c4f445c40cba9b783031f2e503730 1.92GB",
+      "sha256:b4f35e0566f41ece7e3f8bf14cf90a1bcb2c4f445c40cba9b783031f2e503730 agent-loop-bench-nl2r-sorted-03-preflight:latest 1.92GB",
+      "sha256:55fff12933a96ab80ed9dd7d367d5dbcc1b89e0c4bdcf2a17044ccf87149352a agent-loop-bench-nl2r-volup-01-preflight:latest 1.92GB",
+      "sha256:55fff12933a96ab80ed9dd7d367d5dbcc1b89e0c4bdcf2a17044ccf87149352a agent-loop-pilot-lock:55fff12933a96ab80ed9dd7d367d5dbcc1b89e0c4bdcf2a17044ccf87149352a 1.92GB",
+      "sha256:eba873f63cbfd9a7c6806dc91c6e5e86d7c98e691c92387f904b87289039f73c agent-loop-bench-nl2r-tinydb-01-preflight:latest 1.92GB",
+      "sha256:eba873f63cbfd9a7c6806dc91c6e5e86d7c98e691c92387f904b87289039f73c agent-loop-pilot-lock:eba873f63cbfd9a7c6806dc91c6e5e86d7c98e691c92387f904b87289039f73c 1.92GB",
+      "sha256:99623ac9457da4d078aa68239d741b41c1db02674f63710a93b97d3975750b89 agent-loop-bench-nl2r-sorted-01-preflight:latest 1.92GB",
+      "sha256:99623ac9457da4d078aa68239d741b41c1db02674f63710a93b97d3975750b89 agent-loop-bench-nl2r-sorted-02-preflight:latest 1.92GB",
+      "sha256:99623ac9457da4d078aa68239d741b41c1db02674f63710a93b97d3975750b89 agent-loop-pilot-lock:99623ac9457da4d078aa68239d741b41c1db02674f63710a93b97d3975750b89 1.92GB",
+      "sha256:8908d4b06ec1dc3c29bbd206cf8b29deaa2a77d0685136bd6ffe022dfc614875 agent-loop-bench-web-01-single-preflight:latest 2.09GB",
+      "sha256:8908d4b06ec1dc3c29bbd206cf8b29deaa2a77d0685136bd6ffe022dfc614875 agent-loop-pilot-lock:8908d4b06ec1dc3c29bbd206cf8b29deaa2a77d0685136bd6ffe022dfc614875 2.09GB",
+      "sha256:060fbd5e1f4083fcbcce6ca90a2de2af5fd1b5e2d50b8c636bfca0e3d4078048 agent-loop-bench-web-01-staged-preflight:latest 2.09GB",
+      "sha256:060fbd5e1f4083fcbcce6ca90a2de2af5fd1b5e2d50b8c636bfca0e3d4078048 agent-loop-pilot-lock:060fbd5e1f4083fcbcce6ca90a2de2af5fd1b5e2d50b8c636bfca0e3d4078048 2.09GB",
+      "sha256:4d6e80da647750ab041695ae67da6f268b323aca1030e747244d548ecf6d2e4a agent-loop-pilot-lock:4d6e80da647750ab041695ae67da6f268b323aca1030e747244d548ecf6d2e4a 2.09GB",
+      "sha256:39710eeec65d853fc83e1a14eb2d16803dfc2912493a7de6e1a689c8259f57a3 agent-loop-bench-data-01-long-preflight:latest 1.88GB",
+      "sha256:39710eeec65d853fc83e1a14eb2d16803dfc2912493a7de6e1a689c8259f57a3 agent-loop-bench-data-01-revision-preflight:latest 1.88GB",
+      "sha256:39710eeec65d853fc83e1a14eb2d16803dfc2912493a7de6e1a689c8259f57a3 agent-loop-pilot-lock:39710eeec65d853fc83e1a14eb2d16803dfc2912493a7de6e1a689c8259f57a3 1.88GB",
+      "sha256:9e570cc6f6beb880ed4e9545526534e038f2cba336f936ff4404e57eed8118ef agent-loop-bench-web-01-cross-harness:latest 3GB",
+      "sha256:9e570cc6f6beb880ed4e9545526534e038f2cba336f936ff4404e57eed8118ef agent-loop-pilot-lock:9e570cc6f6beb880ed4e9545526534e038f2cba336f936ff4404e57eed8118ef 3GB",
+      "sha256:fbb123f154e23d40067291708bda090aacd4e795ab575b90a6586bd47c3adddf agent-loop-bench-game-02-preflight:latest 1.92GB",
+      "sha256:fbb123f154e23d40067291708bda090aacd4e795ab575b90a6586bd47c3adddf agent-loop-pilot-lock:fbb123f154e23d40067291708bda090aacd4e795ab575b90a6586bd47c3adddf 1.92GB",
+      "sha256:bae224a05686299a5d50a57d7a63bfa9da589d666c00d65769e35d225a6bb473 agent-loop-bench-game-01-preflight:latest 1.92GB",
+      "sha256:bae224a05686299a5d50a57d7a63bfa9da589d666c00d65769e35d225a6bb473 agent-loop-pilot-lock:bae224a05686299a5d50a57d7a63bfa9da589d666c00d65769e35d225a6bb473 1.92GB",
+      "sha256:3a4eec9b2387ec2021fbc5203f401922b33a4692f6bba07483c6b1396b148790 agent-loop-bench-web-02-preflight:latest 1.92GB",
+      "sha256:3a4eec9b2387ec2021fbc5203f401922b33a4692f6bba07483c6b1396b148790 agent-loop-pilot-lock:3a4eec9b2387ec2021fbc5203f401922b33a4692f6bba07483c6b1396b148790 1.92GB",
+      "sha256:5f01dd0a01c6e030da03545a358a1f721c0109819eacbe874e8a0a66d03ed7ba agent-loop-bench-web-01-preflight:latest 2.09GB",
+      "sha256:5f01dd0a01c6e030da03545a358a1f721c0109819eacbe874e8a0a66d03ed7ba agent-loop-pilot-lock:5f01dd0a01c6e030da03545a358a1f721c0109819eacbe874e8a0a66d03ed7ba 2.09GB",
+      "sha256:db4299a7d45e9bab9461e0ae52e541e7cc2e63b0b1635562e04e1edbe8521234 agent-loop-bench-data-01-preflight:latest 1.88GB",
+      "sha256:db4299a7d45e9bab9461e0ae52e541e7cc2e63b0b1635562e04e1edbe8521234 agent-loop-pilot-lock:db4299a7d45e9bab9461e0ae52e541e7cc2e63b0b1635562e04e1edbe8521234 1.88GB",
+      "sha256:9057703af607c6924d450f3d166700e6ba6d35f4e402485147d2ac1ce39caa8d agent-loop-bench-data-02-preflight:latest 2.01GB",
+      "sha256:9057703af607c6924d450f3d166700e6ba6d35f4e402485147d2ac1ce39caa8d agent-loop-pilot-lock:9057703af607c6924d450f3d166700e6ba6d35f4e402485147d2ac1ce39caa8d 2.01GB",
+      "sha256:9c12855449139d63114ab77e2ed78c6700f6b54882df5afd66737503701f759b agent-loop-bench-api-02-preflight:latest 1.88GB",
+      "sha256:9c12855449139d63114ab77e2ed78c6700f6b54882df5afd66737503701f759b agent-loop-pilot-lock:9c12855449139d63114ab77e2ed78c6700f6b54882df5afd66737503701f759b 1.88GB",
+      "sha256:6e0eb9d4acc0f622efbe57d7f9fd314d8256a16c7a001367dfc41f658875fa03 agent-loop-bench-api-01-preflight:latest 1.88GB",
+      "sha256:6e0eb9d4acc0f622efbe57d7f9fd314d8256a16c7a001367dfc41f658875fa03 agent-loop-pilot-lock:6e0eb9d4acc0f622efbe57d7f9fd314d8256a16c7a001367dfc41f658875fa03 1.88GB",
+      "sha256:700968d7a6ed55eab1014ec92e95b82911c2222d5005520081912ac32f4fc435 agent-loop-bench-tui-02-preflight:latest 1.92GB",
+      "sha256:700968d7a6ed55eab1014ec92e95b82911c2222d5005520081912ac32f4fc435 agent-loop-pilot-lock:700968d7a6ed55eab1014ec92e95b82911c2222d5005520081912ac32f4fc435 1.92GB",
+      "sha256:26e72270f5cfca18bff91f1a83a525952721bd6025cb29f29c9bf6d85a1c67df agent-loop-bench-tui-01-preflight:latest 1.92GB",
+      "sha256:26e72270f5cfca18bff91f1a83a525952721bd6025cb29f29c9bf6d85a1c67df agent-loop-pilot-lock:26e72270f5cfca18bff91f1a83a525952721bd6025cb29f29c9bf6d85a1c67df 1.92GB",
+      "sha256:bbfa79c341836f4af70cbd6512d5f65a2e41769cba8886eeaf4699d8e32e9587 agent-loop-cli-smoke:local 1.88GB",
+      "sha256:bbfa79c341836f4af70cbd6512d5f65a2e41769cba8886eeaf4699d8e32e9587 agent-loop-pilot-lock:bbfa79c341836f4af70cbd6512d5f65a2e41769cba8886eeaf4699d8e32e9587 1.88GB",
+      "sha256:9562e14da6cb387d375376e8e737dedfbb8ee2f6ecd51988b1cf35ac008ac97d evocode-jobforge-offline:local 905MB",
+      "sha256:6f8ccb80a23f325e39e13a3f4e7f0abfa4b7d3d41aed27292d4bd3039977c90f python-test-retrying_bo1_1df4cd88:latest 1.37GB",
+      "sha256:ceb15639b9a89f5cbe873bc68d66c1d044e918ae7e4d2f54c91583a6930025b4 python-test-retrying_bo1_9a430512:latest 1.37GB",
+      "sha256:4000f9ade1b441c858ec9bdfd886e8a1596a300a4742e67c787023cfdb462a32 nl2repo-retrying-runtime:0.56-offline 11.2GB",
+      "sha256:20482fc77e3ff53eb691e7dc846dcffc26864304ec0b05ae85ec21dae5366444 python-test-jsonlines_bo1_d67a0b48:latest 1.86GB",
+      "sha256:bdd0b9406fd32103b571a5ab12313091444cfa8043df7ce7957a21e7dccc8a60 nl2repo-jsonlines-runtime:0.56-offline 11.3GB",
+      "sha256:d61a5b5aa5e9db8395daafc410d2c40768bdec7de8d98ee0a9866e5cce1e4f67 python-test-jsonlines_bo1_25ef3698:latest 1.86GB",
+      "sha256:e9f565d32859f0cbfb52125eafe8be39390f24dac302dc3cdf566e8ba3ab21ee m.daocloud.io/docker.io/library/node:22-bookworm-slim 349MB",
+      "sha256:562111b88caa79c71391c0c4d3c2114a7d5c35915c20561fd893cb1e07929e6b ubuntu:24.04 141MB",
+      "sha256:1b955f179b02df4f0eb5fadedaa898cbe44d620a64aab52eec72c8e91d1355b5 mcr.microsoft.com/dotnet/sdk:8.0 1.29GB",
+      "sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b python:3.12-slim 205MB",
+      "sha256:cc3802bbb679abf22227279941ae39b4835f03f2f6b613f4f0d615c02158a0ce rate-gateway-mini-runner:1.0 2.05GB",
+      "sha256:af7b540e77b6aa5966bdc40c4effc3bbcfda3dbdf67902147feeb4a993051d47 rate-gateway-mini:1.0 1.13GB",
+      "sha256:5a50e9a01f3f042a8e5099da9c44214eadd7bac0e41a2be5b22088606d12dfd4 lease-dag-runner:1.0 1.99GB",
+      "sha256:23fc1bd43e7f884c6ba9ad83d22176a59cb5e7710a14ab679bd4b16116033516 lease-dag:1.0 1.14GB",
+      "sha256:70073895213a7fd298d5e17de4d9acfb358b0e482db0ff0fa49742d763156f97 ghcr.io/scaleapi/swe-bench_pro-v2:instance_navidrome__navidrome-0130c6dc13438b48cf0fdfab08a89e357b5517c9 4.08GB",
+      "sha256:775e343e8bbb4a7d9a882ae48f303b68a700017ee8f3a40ffb2492127facceec ghcr.io/scaleapi/swe-bench_pro-v2:instance_flipt-io__flipt-f1bc91a1b999656dbdb2495ccb57bf2105b84920 2.21GB",
+      "sha256:868d688847a0b1c1abd23df40803a7be14b568775856f9ae26b0bb6fc4080af8 ghcr.io/scaleapi/swe-bench_pro-v2:instance_NodeBB__NodeBB-76c6e30282906ac664f2c9278fc90999b27b1f48-vd59a5728dfc977f44533186ace531248c2917516 3.6GB",
+      "sha256:e0647aadaaeede17b1740922affcbe3dc4932f346a7aa4337b3ab248c2fe777a ghcr.io/scaleapi/swe-bench_pro-v2:instance_ansible__ansible-40ade1f84b8bb10a63576b0ac320c13f57c87d34-v6382ea168a93d80a64aab1fbd8c4f02dc5ada5bf 2.1GB",
+      "sha256:4706d17904f93399d7c82854f4aa3d436f9ffa1f6d6ab538f87714d7791e4b90 mind-island-frontend:test 91.9MB",
+      "sha256:0272e4604ed93c1792f03695a033a6e8546840f86e0de20a884bb17d2c924883 nginx:stable-alpine 92.7MB",
+      "sha256:5b10f432ef3da1b8d4c7eb6c487f2f5a8f096bc91145e68878dd4a5019afde11 alpine:<none> 13.6MB",
+      "sha256:2cf01b4aff01af5c56515be0a24d3abfe07e4d1cbfebef19b8d7b18e0d3acd09 ghcr.io/multimodal-art-projection/nl2repobench/ipytest:1.0 1.58GB",
+      "sha256:53d4f953222214651e979d00d81b8b10af86adec9a24982be0ce95e5ece2c246 ghcr.io/multimodal-art-projection/nl2repobench/jsonlines:1.0 1.86GB",
+      "sha256:baa1353a886ceaea1c411d3b88abe66adcd1407619922c874498260a7a708c15 ghcr.io/multimodal-art-projection/nl2repobench/ydata-profiling:1.0 2.44GB",
+      "sha256:7b81cb54efc741a160aac403bdb672d6a724f0726cd9376d321d26efd4367afb ghcr.io/multimodal-art-projection/nl2repobench/ftfy:1.0 301MB",
+      "sha256:a770394bb31e568ee05a607a6daf8b5d0b96d89e5ab45eac9fb4f6d48c0716f8 ghcr.io/multimodal-art-projection/nl2repobench/deslib:1.0 2.37GB",
+      "sha256:3094bacae5c910e6bdc2d72d76346bbef8d5fbbbc3e1b45594a0a708227e85b6 ghcr.io/multimodal-art-projection/nl2repobench/python-fsutil:1.0 1.66GB",
+      "sha256:dd74f0c7837985a4d6a122a9ddc7101f58cfdbc0114dd626a8a38ca841a12891 ghcr.io/multimodal-art-projection/nl2repobench/databases:1.0 1.92GB",
+      "sha256:e643e3d13892f4bd3494eec93faa93799b259e38bdae44f4d3f39794d3c65173 ghcr.io/multimodal-art-projection/nl2repobench/deepdiff:1.0 1.94GB",
+      "sha256:caa59581e78ccd3f66d20d1edd160ccd6b41e60f85647c112e912fb49cda5b41 ghcr.io/multimodal-art-projection/nl2repobench/xlrd:1.0 1.31GB",
+      "sha256:a5124fec018d540e2201a687ee16d5748be5ac9c38981cb7a9e746b0dc76a83c ghcr.io/multimodal-art-projection/nl2repobench/python-slugify:1.0 1.43GB",
+      "sha256:79d845aef38ea77517f3d4e6f7b38440d06c717d1cce2c1869bedaabe3856237 ghcr.io/multimodal-art-projection/nl2repobench/flask-restful:1.0 1.35GB",
+      "sha256:81e913a848e28c5abbb5dab58aab8f8e163480b44dd369175026b45f4c4fe778 ghcr.io/all-hands-ai/runtime:0.56-nikolaik 11.1GB",
+      "sha256:74335237309a27b46c54a36c9a57d3564a239c2ad1155eb8f805435d2c54b316 ghcr.io/all-hands-ai/openhands:0.56 1.83GB",
+      "sha256:f604ad8f1f95679d3d78463ca6c23be1a4ca92f6a55769c2f5d60f4031dae0a0 ghcr.io/multimodal-art-projection/nl2repobench/python-dotenv:1.0 1.89GB",
+      "sha256:8f5f01415624b39a05c64ea288f714f8be74ea4d58c2e0149dc02b148da67082 ghcr.io/multimodal-art-projection/nl2repobench/justext:1.0 3.07GB",
+      "sha256:6958cd0d6a2c6cf84e84f3638633a3fc70c9f9392fddfa9f6385a6d6de91517a ghcr.io/multimodal-art-projection/nl2repobench/sortedcontainers:1.0 2.44GB",
+      "sha256:03b7d18dbf1c726305b417964ad657cfd6d6a0817593cb0cb98c968f66e89f48 ghcr.io/multimodal-art-projection/nl2repobench/tablib:1.0 1.54GB",
+      "sha256:7d138cafb8b38642b53ab505c86e143ea257d808474314b41d7725bb9d259420 ghcr.io/multimodal-art-projection/nl2repobench/fastapi-users:1.0 1.63GB",
+      "sha256:d8de6dbe1756b785974c57baf2a033767a6fd0324ff2fd70c861940e6372cd2e ghcr.io/multimodal-art-projection/nl2repobench/tenacity:1.0 1.39GB",
+      "sha256:9a385b240fa9430e853999c19e0bfe3a648287dd19f5c41e3d16ff18d3407d76 ghcr.io/multimodal-art-projection/nl2repobench/markupsafe:1.0 1.37GB",
+      "sha256:76ebd62df511fa695050585d0d4a8222d742ba1a451349e683857815d0aa5189 ghcr.io/multimodal-art-projection/nl2repobench/funcy:1.0 1.5GB",
+      "sha256:216814b130e1822af7721203bc14c3aa0bcc100a643659db6d29ec07f9b3bd3f ghcr.io/multimodal-art-projection/nl2repobench/box:1.0 1.74GB",
+      "sha256:f25336a4bdcab50fb33ef2cb008c10634915e98e7dcbe167750a5190fc46ed38 ghcr.io/multimodal-art-projection/nl2repobench/pandarallel:1.0 2.15GB",
+      "sha256:fcc862e8f8ae0e6c279dc8075d4136f3713bdc72e5686626e284024e5259dacb ghcr.io/multimodal-art-projection/nl2repobench/unittest-parametrize:1.0 214MB",
+      "sha256:3db19fe6b19b93ed836def4c78e351fc95454018a3978057ffdf99e3bb2ff1cc ghcr.io/multimodal-art-projection/nl2repobench/tinydb:1.0 342MB",
+      "sha256:cb97d0b98c23641262708449c4de30d6294c90b139f7b01379c7e5b38ee553a6 ghcr.io/multimodal-art-projection/nl2repobench/decouple:1.0 1.71GB",
+      "sha256:1302235420db9d34955c42273ebaf23df8bbee31ceeaf3c336347f54b64146fe ghcr.io/multimodal-art-projection/nl2repobench/retrying:1.0 1.37GB",
+      "sha256:81dc45d05a7444ead8c92a389621fafabc8e40f8fd1a19d7e5df14e61e98bc1a golang:1.25.0-bookworm 1.2GB",
+      "sha256:c3525ea5c356aea4bd8e2ebef5f44db9fe9e1fbe40173ae270057d8c7641e3d5 ghcr.io/multimodal-art-projection/nl2repobench/freezegun:1.0 1.51GB",
+      "sha256:8d6421d663b4c28fd3ebc498332f249011d118945588d0a35cb9bc4b8ca09d9e node:18-alpine 180MB",
+      "sha256:da4dfbc89176657dad8fc82acf81580b7433484b47cfa08204b6c47b3514705d ghcr.io/epoch-research/swe-bench.eval.x86_64.psf__requests-6028:latest 2.68GB",
+      "sha256:19fcd1bf268f02b60aca3bd30bd8a6d9a11759a430e32921833e65f16d87348a ubuntu:26.04 340MB"
+    ],
+    "container_inventory": [
+      "afe343836ffbc83bf578b1dde2576651f5bef61d33a69e4cf21c9d74d5d20466 nl2repo-retrying-runtime:0.56-offline openhands-runtime-e5a162ce-c4f5-47-bb2ba06d2a53099",
+      "d000f7e50bde831171b875f0057d362c0c3e0fbf6b4d810249635ea6ef669d1d nl2repo-retrying-runtime:0.56-offline openhands-runtime-54bc8341-aa58-44-a7cd80b7ef022cb",
+      "24d1554cbc1407b8284e38ac285a7dae8a9461bcd45aba53496c683c76e4d108 nl2repo-jsonlines-runtime:0.56-offline openhands-runtime-72969a84-484f-4f-49de51a3fb0fd8d",
+      "4d0fdb285aad25ce0e6742fbc28567fa86b995682703bdae64551b72aae341f7 nl2repo-jsonlines-runtime:0.56-offline openhands-runtime-7c783e9b-ac86-4e-94bdb33d4b78876",
+      "176f9e427c308f976a00f59d7def9242b7816dc05ab0aca544cb1b90f38c5b08 ghcr.io/all-hands-ai/runtime:0.56-nikolaik openhands-runtime-add67abb-e1ca-49-354ea02596d3d77",
+      "3af00e1fd5a0772aa0386867c52a399cdb550795ef73860d413b0b063290cc08 lease-dag-runner:1.0 lease-run",
+      "a18f9a514b19d6e70d3d9d2df8df26d53277ee91a02bdb25a74384f4caadbbd2 mind-island-frontend:test mind-island-web"
+    ]
+  },
+  "original_inventory": {
+    "image_tag_records": 106,
+    "container_count": 7,
+    "missing_or_retagged_images": [],
+    "missing_containers": []
+  },
+  "host_available_change_during_cleanup_bytes": 18120536064,
+  "new_task_packages": {
+    "logical_bytes": 34948494,
+    "allocated_file_bytes": 37253120
+  },
+  "combined_task_packages": {
+    "logical_bytes": 81811313,
+    "allocated_file_bytes": 86175744
+  },
+  "retained_evidence": {
+    "logical_bytes": 43902137,
+    "allocated_file_bytes": 53288960
+  },
+  "independent_reference_payloads": {
+    "logical_bytes": 3126343,
+    "allocated_file_bytes": 3436544
+  },
+  "validated_independent_solution_payloads": {
+    "logical_bytes": 2860649,
+    "allocated_file_bytes": 3055616
+  },
+  "retained_reference_replay_evidence": {
+    "logical_bytes": 6593544,
+    "allocated_file_bytes": 9031680
+  },
+  "other_new_resources": {
+    "logical_bytes": 26966448,
+    "allocated_file_bytes": 27230208
+  },
+  "observed_trial_memory": {
+    "interval_seconds": 10,
+    "samples": 574,
+    "max_parallel_trial_containers": 2,
+    "peak_individual_sample": {
+      "at": "2026-11-27T09:13:20.225259+00:00",
+      "container": "e38e5f0d4868",
+      "task": "reference-T66",
+      "bytes": 3027951944,
+      "simultaneous_trial_containers": 1
+    },
+    "peak_sampled_sum_bytes": 3027951944,
+    "notes": "Snapshot observations for batch100 trials sampled after sampler startup."
+  },
+  "post_recheck": {
+    "sampled_at": "2026-11-27T09:28:06.323768+00:00",
+    "project_allocated_kib": 397848,
+    "host_available_bytes": 154412523520,
+    "docker_space": "TYPE            TOTAL     ACTIVE    SIZE      RECLAIMABLE\nImages          100       5         121GB     76.69GB (63%)\nContainers      7         0         843.9MB   843.9MB (100%)\nLocal Volumes   0         0         0B        0B\nBuild Cache     1423      0         57.84GB   14.69GB\n",
+    "retained_evidence": {
+      "logical_bytes": 44002270,
+      "allocated_file_bytes": 53485568
+    },
+    "retained_reference_replay_evidence": {
+      "logical_bytes": 6693677,
+      "allocated_file_bytes": 9228288
+    },
+    "receipt": "runs/batch100-references/rechecks/T96/attempt-2.json",
+    "reference_control_count": 52
+  }
+}

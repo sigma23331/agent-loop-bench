@@ -1,0 +1,938 @@
+{
+  "version": "coding-domain-tree-v1",
+  "classification_unit": "Task requested functionality, not whole-repository identity.",
+  "primary_path_count_per_task": 1,
+  "auxiliary_tags_allowed": true,
+  "note": "前9类沿用用户图片；为LongCLI内核任务增加SYS大类，避免把系统代码硬归入业务应用。来源、软件形态、任务动作和难度分别记录。",
+  "nodes": [
+    {
+      "id": "APP",
+      "label": "产品与业务应用",
+      "children": [
+        {
+          "id": "APP.games",
+          "label": "游戏与交互应用",
+          "children": [
+            {
+              "id": "APP.games.tower_defense",
+              "label": "塔防游戏逻辑"
+            },
+            {
+              "id": "APP.games.typing",
+              "label": "打字游戏逻辑"
+            },
+            {
+              "id": "APP.games.dice",
+              "label": "骰子游戏规则"
+            }
+          ]
+        },
+        {
+          "id": "APP.content",
+          "label": "内容与业务平台",
+          "children": [
+            {
+              "id": "APP.content.list_model",
+              "label": "书单数据模型"
+            },
+            {
+              "id": "APP.content.music_library",
+              "label": "音乐库服务"
+            },
+            {
+              "id": "APP.content.interface_components",
+              "label": "界面与消息组件",
+              "introduced_in": "batch300"
+            },
+            {
+              "id": "APP.content.content_management",
+              "label": "内容管理与资源接口",
+              "introduced_in": "batch300"
+            }
+          ]
+        },
+        {
+          "id": "APP.desktop",
+          "label": "桌面与跨平台应用",
+          "children": [
+            {
+              "id": "APP.desktop.browser_flags",
+              "label": "浏览器启动参数"
+            },
+            {
+              "id": "APP.desktop.terminal_ui",
+              "label": "终端界面与交互组件",
+              "introduced_in": "batch300"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ML",
+      "label": "机器学习／AI软件",
+      "children": [
+        {
+          "id": "ML.evaluation",
+          "label": "模型评测与答案验证",
+          "children": [
+            {
+              "id": "ML.evaluation.math_answers",
+              "label": "数学答案验证"
+            }
+          ]
+        },
+        {
+          "id": "ML.training",
+          "label": "训练与优化",
+          "children": [
+            {
+              "id": "ML.training.stub_generator",
+              "label": "机器学习开发与实验／stub_generator"
+            },
+            {
+              "id": "ML.training.model_instrumentation",
+              "label": "模型统计与训练状态",
+              "introduced_in": "batch300"
+            }
+          ]
+        },
+        {
+          "id": "ML.inference",
+          "label": "推理与模型工具",
+          "children": [
+            {
+              "id": "ML.inference.dynamic_selection",
+              "label": "动态集成选择"
+            },
+            {
+              "id": "ML.inference.agent_workflows",
+              "label": "智能代理编排与接口",
+              "introduced_in": "batch300"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SCI",
+      "label": "科学计算、数据分析与处理",
+      "children": [
+        {
+          "id": "SCI.symbolic",
+          "label": "符号计算",
+          "children": [
+            {
+              "id": "SCI.symbolic.series",
+              "label": "有理指数级数"
+            },
+            {
+              "id": "SCI.symbolic.nullspace",
+              "label": "多项式矩阵零空间"
+            },
+            {
+              "id": "SCI.symbolic.inverse",
+              "label": "符号矩阵逆"
+            },
+            {
+              "id": "SCI.symbolic.smtlib",
+              "label": "SMT-LIB 表达式"
+            }
+          ]
+        },
+        {
+          "id": "SCI.dataframe",
+          "label": "数据处理",
+          "children": [
+            {
+              "id": "SCI.dataframe.distributed_processing",
+              "label": "数据处理系统演进"
+            },
+            {
+              "id": "SCI.dataframe.visualization_regression",
+              "label": "统计绘图／regression"
+            },
+            {
+              "id": "SCI.dataframe.visualization_scales",
+              "label": "统计绘图／scales"
+            },
+            {
+              "id": "SCI.dataframe.visualization_line",
+              "label": "统计绘图／line"
+            },
+            {
+              "id": "SCI.dataframe.visualization_bar",
+              "label": "统计绘图／bar"
+            },
+            {
+              "id": "SCI.dataframe.exploratory_reports",
+              "label": "探索性分析报告"
+            },
+            {
+              "id": "SCI.dataframe.parallel_operations",
+              "label": "数据帧并行运算"
+            },
+            {
+              "id": "SCI.dataframe.analysis",
+              "label": "统计建模与数据比较",
+              "introduced_in": "batch300"
+            }
+          ]
+        },
+        {
+          "id": "SCI.expressions",
+          "label": "数值表达式与计算",
+          "children": [
+            {
+              "id": "SCI.expressions.interpreter",
+              "label": "表达式解释器"
+            },
+            {
+              "id": "SCI.expressions.numerical_method_74",
+              "label": "Householder_QR"
+            },
+            {
+              "id": "SCI.expressions.numerical_method_9",
+              "label": "Weighted_Jacobi"
+            },
+            {
+              "id": "SCI.expressions.numerical_method_16",
+              "label": "Davidson_method"
+            },
+            {
+              "id": "SCI.expressions.numerical_method_23",
+              "label": "Blahut_Arimoto"
+            },
+            {
+              "id": "SCI.expressions.numerical_method_31",
+              "label": "independent_component_analysis"
+            },
+            {
+              "id": "SCI.expressions.numerical_method_57",
+              "label": "1D_harmonic_oscillator_numerov_shooting"
+            },
+            {
+              "id": "SCI.expressions.numerical_method_11",
+              "label": "GADC_entanglement"
+            },
+            {
+              "id": "SCI.expressions.array_computation",
+              "label": "数值运算、数组与微分",
+              "introduced_in": "batch300"
+            },
+            {
+              "id": "SCI.expressions.spatial_models",
+              "label": "空间几何与模型",
+              "introduced_in": "batch300"
+            },
+            {
+              "id": "SCI.expressions.measurement",
+              "label": "物理量与单位",
+              "introduced_in": "batch300"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DEV",
+      "label": "开发、构建、测试及语言工具",
+      "children": [
+        {
+          "id": "DEV.testing",
+          "label": "测试工具",
+          "children": [
+            {
+              "id": "DEV.testing.runner",
+              "label": "测试运行器"
+            },
+            {
+              "id": "DEV.testing.time_mock",
+              "label": "时间模拟"
+            },
+            {
+              "id": "DEV.testing.notebook_pytest",
+              "label": "笔记本测试入口"
+            },
+            {
+              "id": "DEV.testing.unittest_parameters",
+              "label": "测试参数化"
+            },
+            {
+              "id": "DEV.testing.pytest_plugins",
+              "label": "pytest 插件与 fixture",
+              "introduced_in": "batch300"
+            },
+            {
+              "id": "DEV.testing.reporting",
+              "label": "测试报告与集成",
+              "introduced_in": "batch300"
+            }
+          ]
+        },
+        {
+          "id": "DEV.documentation",
+          "label": "文档开发工具",
+          "children": [
+            {
+              "id": "DEV.documentation.cli",
+              "label": "文档构建命令"
+            },
+            {
+              "id": "DEV.documentation.docstrings",
+              "label": "文档字符串解析"
+            },
+            {
+              "id": "DEV.documentation.document_tree",
+              "label": "文档节点处理"
+            },
+            {
+              "id": "DEV.documentation.ext_math",
+              "label": "文档构建／ext_math"
+            },
+            {
+              "id": "DEV.documentation.ext_doctest",
+              "label": "文档构建／ext_doctest"
+            },
+            {
+              "id": "DEV.documentation.build_html",
+              "label": "文档构建／build_html"
+            },
+            {
+              "id": "DEV.documentation.ext_intersphinx",
+              "label": "文档构建／ext_intersphinx"
+            }
+          ]
+        },
+        {
+          "id": "DEV.language",
+          "label": "语言与代码分析",
+          "children": [
+            {
+              "id": "DEV.language.c_references",
+              "label": "C语言文档引用"
+            },
+            {
+              "id": "DEV.language.interpreter",
+              "label": "Scheme解释器"
+            },
+            {
+              "id": "DEV.language.path_matching",
+              "label": "路径匹配规则"
+            },
+            {
+              "id": "DEV.language.compatibility",
+              "label": "Python兼容接口"
+            },
+            {
+              "id": "DEV.language.dependency_discovery",
+              "label": "模块依赖分析"
+            },
+            {
+              "id": "DEV.language.syntax_tools",
+              "label": "语法解析与代码分析",
+              "introduced_in": "batch300"
+            },
+            {
+              "id": "DEV.language.runtime_inspection",
+              "label": "运行时检查与调试",
+              "introduced_in": "batch300"
+            },
+            {
+              "id": "DEV.language.type_tools",
+              "label": "类型分析与注解工具",
+              "introduced_in": "batch300"
+            }
+          ]
+        },
+        {
+          "id": "DEV.packaging",
+          "label": "构建与包管理",
+          "children": [
+            {
+              "id": "DEV.packaging.configuration",
+              "label": "项目配置"
+            },
+            {
+              "id": "DEV.packaging.formatting",
+              "label": "格式化工具集成"
+            },
+            {
+              "id": "DEV.packaging.metadata",
+              "label": "Python 项目工具／metadata"
+            },
+            {
+              "id": "DEV.packaging.extension_integration",
+              "label": "插件发现与集成",
+              "introduced_in": "batch300"
+            },
+            {
+              "id": "DEV.packaging.cli_framework",
+              "label": "命令行框架与参数",
+              "introduced_in": "batch300"
+            },
+            {
+              "id": "DEV.packaging.version_control",
+              "label": "版本控制与项目流程",
+              "introduced_in": "batch300"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "UTIL",
+      "label": "通用工具、配置与数据结构",
+      "children": [
+        {
+          "id": "UTIL.validation",
+          "label": "数据与类型校验",
+          "children": [
+            {
+              "id": "UTIL.validation.model_evolution",
+              "label": "模型与类型校验演进"
+            },
+            {
+              "id": "UTIL.validation.deprecated_fields",
+              "label": "弃用字段行为"
+            },
+            {
+              "id": "UTIL.validation.pipeline",
+              "label": "数据校验流水线"
+            },
+            {
+              "id": "UTIL.validation.schema_titles",
+              "label": "Schema标题生成"
+            },
+            {
+              "id": "UTIL.validation.self_types",
+              "label": "递归Self类型"
+            },
+            {
+              "id": "UTIL.validation.schema",
+              "label": "结构校验"
+            },
+            {
+              "id": "UTIL.validation.experimental_arguments_schema",
+              "label": "调用参数模式生成"
+            }
+          ]
+        },
+        {
+          "id": "UTIL.structures",
+          "label": "数据结构与函数工具",
+          "children": [
+            {
+              "id": "UTIL.structures.linked_list",
+              "label": "链表与结构操作"
+            },
+            {
+              "id": "UTIL.structures.mapping",
+              "label": "映射数据结构"
+            },
+            {
+              "id": "UTIL.structures.functional",
+              "label": "函数式工具"
+            },
+            {
+              "id": "UTIL.structures.retry",
+              "label": "重试控制"
+            },
+            {
+              "id": "UTIL.structures.deep_comparison",
+              "label": "嵌套数据比较"
+            },
+            {
+              "id": "UTIL.structures.iterator_composition",
+              "label": "迭代器组合"
+            },
+            {
+              "id": "UTIL.structures.sorted_containers",
+              "label": "有序容器"
+            },
+            {
+              "id": "UTIL.structures.retrying",
+              "label": "重试装饰器"
+            },
+            {
+              "id": "UTIL.structures.function_cache",
+              "label": "函数结果缓存"
+            },
+            {
+              "id": "UTIL.structures.collections",
+              "label": "集合与集合代数",
+              "introduced_in": "batch300"
+            }
+          ]
+        },
+        {
+          "id": "UTIL.config",
+          "label": "配置管理",
+          "children": [
+            {
+              "id": "UTIL.config.environment",
+              "label": "环境变量文件"
+            },
+            {
+              "id": "UTIL.config.feature_flags",
+              "label": "功能开关服务"
+            },
+            {
+              "id": "UTIL.config.configuration_values",
+              "label": "配置读取与转换"
+            }
+          ]
+        },
+        {
+          "id": "UTIL.filesystem",
+          "label": "文件操作",
+          "children": [
+            {
+              "id": "UTIL.filesystem.async_io",
+              "label": "异步文件操作"
+            },
+            {
+              "id": "UTIL.filesystem.operations",
+              "label": "文件操作"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OPS",
+      "label": "安全、身份与运维",
+      "children": [
+        {
+          "id": "OPS.security",
+          "label": "安全修复",
+          "children": [
+            {
+              "id": "OPS.security.archive_traversal",
+              "label": "归档路径穿越修复"
+            }
+          ]
+        },
+        {
+          "id": "OPS.automation",
+          "label": "自动化与任务调度",
+          "children": [
+            {
+              "id": "OPS.automation.scheduling",
+              "label": "任务调度"
+            },
+            {
+              "id": "OPS.automation.workflow_integration",
+              "label": "基础设施与持续集成",
+              "introduced_in": "batch300"
+            }
+          ]
+        },
+        {
+          "id": "OPS.system_management",
+          "label": "主机与系统管理",
+          "children": [
+            {
+              "id": "OPS.system_management.ansible",
+              "label": "系统自动化功能"
+            },
+            {
+              "id": "OPS.system_management.mount_facts",
+              "label": "挂载信息采集"
+            },
+            {
+              "id": "OPS.system_management.firewall_chains",
+              "label": "防火墙规则链管理"
+            },
+            {
+              "id": "OPS.system_management.observability",
+              "label": "日志、指标与错误报告",
+              "introduced_in": "batch300"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TEXT",
+      "label": "文本、文档与编解码",
+      "children": [
+        {
+          "id": "TEXT.normalization",
+          "label": "文本规范化",
+          "children": [
+            {
+              "id": "TEXT.normalization.human_format",
+              "label": "可读文本格式化"
+            },
+            {
+              "id": "TEXT.normalization.slug",
+              "label": "Slug生成"
+            },
+            {
+              "id": "TEXT.normalization.transliteration",
+              "label": "字符转写"
+            },
+            {
+              "id": "TEXT.normalization.unicode_correction",
+              "label": "Unicode 文本纠正"
+            },
+            {
+              "id": "TEXT.normalization.emoji_codes",
+              "label": "表情符号与别名转换"
+            }
+          ]
+        },
+        {
+          "id": "TEXT.parsing",
+          "label": "文本解析与匹配",
+          "children": [
+            {
+              "id": "TEXT.parsing.front_matter",
+              "label": "文档元数据解析"
+            },
+            {
+              "id": "TEXT.parsing.fuzzy_matching",
+              "label": "模糊字符串匹配"
+            },
+            {
+              "id": "TEXT.parsing.format_matching",
+              "label": "格式模板解析"
+            },
+            {
+              "id": "TEXT.parsing.marc_records",
+              "label": "书目记录解析"
+            },
+            {
+              "id": "TEXT.parsing.json_lines",
+              "label": "JSON Lines 读写"
+            },
+            {
+              "id": "TEXT.parsing.pdf_structure",
+              "label": "PDF 元数据与文档结构",
+              "introduced_in": "batch300"
+            }
+          ]
+        },
+        {
+          "id": "TEXT.conversion",
+          "label": "格式转换",
+          "children": [
+            {
+              "id": "TEXT.conversion.html_markdown",
+              "label": "HTML转Markdown"
+            },
+            {
+              "id": "TEXT.conversion.document_transform",
+              "label": "文档内容与样式转换",
+              "introduced_in": "batch300"
+            }
+          ]
+        },
+        {
+          "id": "TEXT.extraction",
+          "label": "内容提取",
+          "children": [
+            {
+              "id": "TEXT.extraction.boilerplate",
+              "label": "网页正文提取"
+            },
+            {
+              "id": "TEXT.extraction.pdf_content",
+              "label": "PDF 文字、图形与表格提取",
+              "introduced_in": "batch300"
+            }
+          ]
+        },
+        {
+          "id": "TEXT.encoding",
+          "label": "转义与编解码",
+          "children": [
+            {
+              "id": "TEXT.encoding.markup_escape",
+              "label": "标记文本转义"
+            },
+            {
+              "id": "TEXT.encoding.serialization",
+              "label": "结构化文本与对象编解码",
+              "introduced_in": "batch300"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NET",
+      "label": "网络协议、Web框架与接口",
+      "children": [
+        {
+          "id": "NET.http",
+          "label": "HTTP与URL",
+          "children": [
+            {
+              "id": "NET.http.url",
+              "label": "URL处理"
+            }
+          ]
+        },
+        {
+          "id": "NET.framework",
+          "label": "Web框架与接口",
+          "children": [
+            {
+              "id": "NET.framework.flag_evaluation",
+              "label": "功能开关评估接口"
+            },
+            {
+              "id": "NET.framework.compat",
+              "label": "Web 框架兼容层"
+            },
+            {
+              "id": "NET.framework.flag_service",
+              "label": "功能开关服务"
+            },
+            {
+              "id": "NET.framework.user_management",
+              "label": "FastAPI 用户管理"
+            },
+            {
+              "id": "NET.framework.rest_resources",
+              "label": "Flask REST 资源"
+            },
+            {
+              "id": "NET.framework.web_validation",
+              "label": "Web 接口、校验与序列化",
+              "introduced_in": "batch300"
+            },
+            {
+              "id": "NET.framework.crawling",
+              "label": "网页抓取与爬虫调度",
+              "introduced_in": "batch300"
+            }
+          ]
+        },
+        {
+          "id": "NET.protocol",
+          "label": "网络协议",
+          "children": [
+            {
+              "id": "NET.protocol.message_formats",
+              "label": "协议消息与帧",
+              "introduced_in": "batch300"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DATA",
+      "label": "数据库与存储",
+      "children": [
+        {
+          "id": "DATA.database",
+          "label": "数据库",
+          "children": [
+            {
+              "id": "DATA.database.document",
+              "label": "文档数据库"
+            },
+            {
+              "id": "DATA.database.sql_client",
+              "label": "SQL访问工具"
+            },
+            {
+              "id": "DATA.database.async_connectors",
+              "label": "异步数据库访问"
+            },
+            {
+              "id": "DATA.database.orm",
+              "label": "对象关系映射与迁移",
+              "introduced_in": "batch300"
+            },
+            {
+              "id": "DATA.database.schema_model",
+              "label": "数据库模式与建模",
+              "introduced_in": "batch300"
+            }
+          ]
+        },
+        {
+          "id": "DATA.query",
+          "label": "查询与SQL工具",
+          "children": [
+            {
+              "id": "DATA.query.sql_parser",
+              "label": "SQL解析与格式化"
+            },
+            {
+              "id": "DATA.query.search_index",
+              "label": "搜索索引更新"
+            },
+            {
+              "id": "DATA.query.query_normalization",
+              "label": "搜索查询规范化"
+            }
+          ]
+        },
+        {
+          "id": "DATA.storage",
+          "label": "存储组件",
+          "children": [
+            {
+              "id": "DATA.storage.tabular_exchange",
+              "label": "表格数据交换"
+            },
+            {
+              "id": "DATA.storage.spreadsheet_reader",
+              "label": "电子表格读取"
+            },
+            {
+              "id": "DATA.storage.data_interchange",
+              "label": "数据记录与交换格式",
+              "introduced_in": "batch300"
+            },
+            {
+              "id": "DATA.storage.key_value",
+              "label": "持久化键值存储",
+              "introduced_in": "batch300"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SYS",
+      "label": "操作系统与底层系统",
+      "children": [
+        {
+          "id": "SYS.memory",
+          "label": "内存与地址空间",
+          "children": [
+            {
+              "id": "SYS.memory.copy_on_write",
+              "label": "写时复制"
+            },
+            {
+              "id": "SYS.memory.page_tables",
+              "label": "页表机制"
+            },
+            {
+              "id": "SYS.memory.mmap",
+              "label": "文件内存映射"
+            }
+          ]
+        },
+        {
+          "id": "SYS.kernel",
+          "label": "内核接口与陷阱",
+          "children": [
+            {
+              "id": "SYS.kernel.syscalls",
+              "label": "系统调用"
+            },
+            {
+              "id": "SYS.kernel.traps",
+              "label": "陷阱与上下文恢复"
+            }
+          ]
+        },
+        {
+          "id": "SYS.concurrency",
+          "label": "并发控制",
+          "children": [
+            {
+              "id": "SYS.concurrency.locking",
+              "label": "多核锁与共享状态"
+            },
+            {
+              "id": "SYS.concurrency.user_threads",
+              "label": "用户态线程和调度"
+            }
+          ]
+        },
+        {
+          "id": "SYS.filesystem",
+          "label": "内核文件系统",
+          "children": [
+            {
+              "id": "SYS.filesystem.files_links",
+              "label": "文件映射与链接"
+            }
+          ]
+        },
+        {
+          "id": "SYS.utilities",
+          "label": "Unix系统工具",
+          "children": [
+            {
+              "id": "SYS.utilities.unix",
+              "label": "Unix用户态工具"
+            },
+            {
+              "id": "SYS.utilities.zstd_decoder",
+              "label": "Zstandard 解码器"
+            },
+            {
+              "id": "SYS.utilities.vliw_scheduling",
+              "label": "VLIW 向量指令调度与优化"
+            },
+            {
+              "id": "SYS.utilities.execution",
+              "label": "进程与运行时控制",
+              "introduced_in": "batch300"
+            }
+          ]
+        },
+        {
+          "id": "SYS.devices",
+          "label": "设备与外设",
+          "introduced_in": "batch300",
+          "children": [
+            {
+              "id": "SYS.devices.bluetooth",
+              "label": "蓝牙数据与连接",
+              "introduced_in": "batch300"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "batch300_new_node_ids": [
+    "APP.content.interface_components",
+    "APP.content.content_management",
+    "APP.desktop.terminal_ui",
+    "ML.inference.agent_workflows",
+    "ML.training.model_instrumentation",
+    "SCI.dataframe.analysis",
+    "SCI.expressions.array_computation",
+    "SCI.expressions.spatial_models",
+    "SCI.expressions.measurement",
+    "DEV.testing.pytest_plugins",
+    "DEV.testing.reporting",
+    "DEV.language.syntax_tools",
+    "DEV.language.runtime_inspection",
+    "DEV.language.type_tools",
+    "DEV.packaging.extension_integration",
+    "DEV.packaging.cli_framework",
+    "DEV.packaging.version_control",
+    "NET.framework.web_validation",
+    "NET.framework.crawling",
+    "NET.protocol.message_formats",
+    "DATA.database.orm",
+    "DATA.database.schema_model",
+    "DATA.storage.data_interchange",
+    "DATA.storage.key_value",
+    "OPS.system_management.observability",
+    "OPS.automation.workflow_integration",
+    "SYS.devices",
+    "SYS.devices.bluetooth",
+    "SYS.utilities.execution",
+    "TEXT.parsing.pdf_structure",
+    "TEXT.extraction.pdf_content",
+    "TEXT.encoding.serialization",
+    "TEXT.conversion.document_transform",
+    "UTIL.structures.collections"
+  ],
+  "batch300_base_version": "coding-domain-tree-v1"
+}

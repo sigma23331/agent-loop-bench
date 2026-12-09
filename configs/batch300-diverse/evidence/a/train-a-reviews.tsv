@@ -1,0 +1,18 @@
+NL2RepoBench	arxiv-mcp-server	APP.content.content_management	medium	实现论文检索、缓存和下载管理的 MCP 服务	服务方法、查询规范、元数据、下载目录和本地缓存需要协调	引用已发布资料的检索与管理接口；测试侧没有该服务的 API 或仓库
+NL2RepoBench	autojump	SYS.utilities.unix	medium	实现学习目录访问历史并选择跳转地址的命令行工具	命令与 shell 交互、目录排序、数据持久化和输入边界相互影响	目录访问频率和候选排序是主机制；测试的文件路径接口没有学习历史
+NL2RepoBench	flasky	NET.framework.rest_resources	hard	实现社交博客的应用、数据模型、视图和 REST 接口	用户、帖子、互动、网页、API 和数据库生命周期共同约束	固定百题中的 Flask 扩展属于框架兼容任务；本题的主要功能是博客业务与数据模型
+NL2RepoBench	gitingest	DEV.packaging.version_control	medium	实现准备代码仓库目录树及文件内容摘要的工具	源码遍历、由规则忽略文件、本地和远程输入及输出预算协同	测试侧的 Git 工作流操作聚焦分支或代码变化；本题交付树和内容摘要
+NL2RepoBench	mootdx	DATA.storage.data_interchange	hard	实现 Tongda 信证券历史数据读取、协议和数据转换接口	证券读写、市场类型、时间粒度与格式变化涉及多组配合的调用	行情观察数据读取与格式解析有独立协议和测试材料，和科学模拟的数据计算不同
+NL2RepoBench	more-Itertools	UTIL.structures.iterator_composition	hard	实现 Python 的惰性迭代组合与多类迭代器实用方法	流式处理、耗尽时序、缓存、循环和返回结构跨大量小模块联动	固定测试的 Funcy 与 tqdm 聚焦通用函数组合和进度监视；本题交付惰性迭代协议的多种操作
+NL2RepoBench	synthetic	ML.training.stub_generator	hard	实现文档到结构化机器学习训练数据的转换工具	多格式读取、生成配置、结果结构和端到端 CLI 协同	数据生成的输入输出体系与 Harbor 测试中的强化学习或模型可视化有不同交付目的
+NL2RepoBench	verifiers	ML.training.model_instrumentation	hard	实现语言模型交互环境及可校验奖励的组件	环境状态、对话轮次、接口交互、奖励聚合和配置管理形成多模块约束	面向语言模型的可验证交互及评分；测试侧强化学习仓库交付可运行的策略算法和环境适配
+SciCode	4	SCI.expressions.linear_algebra	medium	计算指定矩阵的不完全 Cholesky 分解	稀疏保留条件、正定判断和矩阵边界有明确输入输出，交付为单一函数	主要产物是近似三角因子；冻结 Jacobi 和 Davidson 分别求线性方程迭代与特征值，Householder 则求正交分解
+SciCode	10	SCI.expressions.statistical_mechanics	hard	用 Ewald 求和计算周期点电荷体系的能量	倒空间截断、实空间求和、自能和体系电荷修正经历十一阶段	本题处理长程周期电荷；测试侧的光学、空间滤波和有限差分任务无此相互作用分解
+SciCode	47	SCI.expressions.statistical_mechanics	hard	用蒙特卡洛求 Lennard–Jones 粒子系的平均内能	粒子能量、系统势能、统计采样及平衡检查跨四阶段	内部能量统计是结果，测试侧没有该势能模型或平衡采样任务
+SciCode	49	SCI.expressions.differential_equations	hard	模拟牛顿引力下多体位置和速度演化	相互作用、微分方程、时间步进和输出轨迹都需要一致	测试侧 TOV 求静态流体星的径向平衡；本题积分的是多个质点的时变三维轨迹
+SciCode	70	SCI.expressions.array_computation	hard	计算三味中微子的振荡概率	从 PMNS 混合矩阵到 SU(3) 哈密顿量演化跨八步，复数精度和矩阵顺序都重要	冻结量子题考纠缠或束缚态；本题目标是粒子味振荡概率及 SU(3) 演化
+SciCode	78	SCI.expressions.differential_equations	medium	计算受驱阻尼单摆的演化及采样统计	动力学、Runge–Kutta 步进与轨迹分析需配合，变量和接口约束明确	经典阻尼受驱非线性单摆的时域演化独立于冻结量子谐振子的定态射击法
+SciCode	53	SCI.expressions.differential_equations	hard	模拟双种群捕食与被捕食过程并测定周期	随机事件采样、种群演化、插值和谱分析共同约束	使用随机事件与时间序列统计；本轮测试方程是确定性空间离散与恒星平衡
+SciCode	59	SCI.expressions.array_computation	hard	用变分量子本征求解器估算双原子模型基态能量	量子态制备、投影期望和经典优化分步组合	主要任务是估算给定哈密顿量的低能；冻结量子题分析纠缠，数值线代题没有变分量子测量过程
+SciCode	66	SCI.expressions.statistical_mechanics	hard	计算双层材料的 Kolmogorov–Crespi 层间势能	各层法向、近邻、方向相关势能及截断函数相互约束	材料层间势是确定性几何能量，和冻结的一般矩阵运算及本轮空间插值是独立交付
+SciCode	72	SCI.expressions.statistical_mechanics	hard	用二维 Ising 晶格模拟并估计相变温度	晶格拓扑、翻转概率、磁化统计和扫温共同决定结果	离散自旋相变和已冻结的连续系统、纠缠度及偏微分方程具有不同主要观测量

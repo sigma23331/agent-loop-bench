@@ -1,0 +1,1802 @@
+[
+  {
+    "display_id": "T01",
+    "previous_task": "nl2-records",
+    "current_task": "nl2-records",
+    "same_task": true
+  },
+  {
+    "display_id": "T02",
+    "previous_task": "nl2-unidecode",
+    "current_task": "nl2-unidecode",
+    "same_task": true
+  },
+  {
+    "display_id": "T03",
+    "previous_task": "nl2-markdownify",
+    "current_task": "nl2-markdownify",
+    "same_task": true
+  },
+  {
+    "display_id": "T04",
+    "previous_task": "nl2-justext",
+    "current_task": "nl2-justext",
+    "same_task": true
+  },
+  {
+    "display_id": "T05",
+    "previous_task": "evo-psf__requests_v2.27.0_v2.27.1",
+    "current_task": "evo-psf__requests_v2.27.0_v2.27.1",
+    "same_task": true
+  },
+  {
+    "display_id": "T06",
+    "previous_task": "pro-qutebrowser__qutebrowser-1a9e74bfaf9a9db2a510dc14572d33ded6040a57-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+    "current_task": "pro-qutebrowser__qutebrowser-1a9e74bfaf9a9db2a510dc14572d33ded6040a57-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+    "same_task": true
+  },
+  {
+    "display_id": "T07",
+    "previous_task": "pro-internetarchive__openlibrary-b4f7c185ae5f1824ac7f3a18e8adf6a4b468459c-v08d8e8889ec945ab821fb156c04c7d2e2810debb",
+    "current_task": "pro-internetarchive__openlibrary-b4f7c185ae5f1824ac7f3a18e8adf6a4b468459c-v08d8e8889ec945ab821fb156c04c7d2e2810debb",
+    "same_task": true
+  },
+  {
+    "display_id": "T08",
+    "previous_task": "pro-internetarchive__openlibrary-e8084193a895d8ee81200f49093389a3887479ce-ve8c8d62a2b60610a3c4631f5f23ed866bada9818",
+    "current_task": "pro-internetarchive__openlibrary-e8084193a895d8ee81200f49093389a3887479ce-ve8c8d62a2b60610a3c4631f5f23ed866bada9818",
+    "same_task": true
+  },
+  {
+    "display_id": "T09",
+    "previous_task": "pro-ansible__ansible-a20a52701402a12f91396549df04ac55809f68e9-v1055803c3a812189a1133297f7f5468579283f86",
+    "current_task": "pro-ansible__ansible-a20a52701402a12f91396549df04ac55809f68e9-v1055803c3a812189a1133297f7f5468579283f86",
+    "same_task": true
+  },
+  {
+    "display_id": "T10",
+    "previous_task": "pro-ansible__ansible-3889ddeb4b780ab4bac9ca2e75f8c1991bcabe83-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "current_task": "pro-ansible__ansible-3889ddeb4b780ab4bac9ca2e75f8c1991bcabe83-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "same_task": true
+  },
+  {
+    "display_id": "T11",
+    "previous_task": "feature-sympy__sympy.c1097516.test_runtests_pytest.71d43c5f.lv1",
+    "current_task": "feature-sympy__sympy.c1097516.test_runtests_pytest.71d43c5f.lv1",
+    "same_task": true
+  },
+  {
+    "display_id": "T12",
+    "previous_task": "feature-sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1",
+    "current_task": "feature-sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1",
+    "same_task": true
+  },
+  {
+    "display_id": "T13",
+    "previous_task": "feature-pydantic__pydantic.e1dcaf9e.test_deprecated_fields.40a2ec54.lv1",
+    "current_task": "feature-pydantic__pydantic.e1dcaf9e.test_deprecated_fields.40a2ec54.lv1",
+    "same_task": true
+  },
+  {
+    "display_id": "T14",
+    "previous_task": "feature-pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1",
+    "current_task": "feature-pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1",
+    "same_task": true
+  },
+  {
+    "display_id": "T15",
+    "previous_task": "feature-sphinx-doc__sphinx.e347e59c.test_domain_c.4068b9e8.lv1",
+    "current_task": "feature-sphinx-doc__sphinx.e347e59c.test_domain_c.4068b9e8.lv1",
+    "same_task": true
+  },
+  {
+    "display_id": "T16",
+    "previous_task": "feature-sphinx-doc__sphinx.e347e59c.test_util_nodes.08cdc62d.lv1",
+    "current_task": "feature-sphinx-doc__sphinx.e347e59c.test_util_nodes.08cdc62d.lv1",
+    "same_task": true
+  },
+  {
+    "display_id": "T17",
+    "previous_task": "feature-sympy__sympy.c1097516.test_puiseux.cd575f09.lv1",
+    "current_task": "feature-sympy__sympy.c1097516.test_puiseux.cd575f09.lv1",
+    "same_task": true
+  },
+  {
+    "display_id": "T18",
+    "previous_task": "feature-pydantic__pydantic.e1dcaf9e.test_titles.e806bda8.lv1",
+    "current_task": "feature-pydantic__pydantic.e1dcaf9e.test_titles.e806bda8.lv1",
+    "same_task": true
+  },
+  {
+    "display_id": "T19",
+    "previous_task": "longcli-cs61_fa24_hw08",
+    "current_task": "longcli-cs61_fa24_hw08",
+    "same_task": true
+  },
+  {
+    "display_id": "T20",
+    "previous_task": "longcli-61810_util",
+    "current_task": "longcli-61810_util",
+    "same_task": true
+  },
+  {
+    "display_id": "T21",
+    "previous_task": "longcli-61810_syscall",
+    "current_task": "longcli-61810_syscall",
+    "same_task": true
+  },
+  {
+    "display_id": "T22",
+    "previous_task": "longcli-cs61_fa24_hog",
+    "current_task": "longcli-cs61_fa24_hog",
+    "same_task": true
+  },
+  {
+    "display_id": "T23",
+    "previous_task": "nl2-tinydb",
+    "current_task": "nl2-tinydb",
+    "same_task": true
+  },
+  {
+    "display_id": "T24",
+    "previous_task": "nl2-parse",
+    "current_task": "nl2-parse",
+    "same_task": true
+  },
+  {
+    "display_id": "T25",
+    "previous_task": "nl2-fuzzywuzzy",
+    "current_task": "nl2-fuzzywuzzy",
+    "same_task": true
+  },
+  {
+    "display_id": "T26",
+    "previous_task": "nl2-math-verify",
+    "current_task": "nl2-math-verify",
+    "same_task": true
+  },
+  {
+    "display_id": "T27",
+    "previous_task": "nl2-six",
+    "current_task": "nl2-six",
+    "same_task": true
+  },
+  {
+    "display_id": "T28",
+    "previous_task": "nl2-python-pathspec",
+    "current_task": "nl2-python-pathspec",
+    "same_task": true
+  },
+  {
+    "display_id": "T29",
+    "previous_task": "nl2-frontmatter",
+    "current_task": "nl2-frontmatter",
+    "same_task": true
+  },
+  {
+    "display_id": "T30",
+    "previous_task": "nl2-humanize",
+    "current_task": "nl2-humanize",
+    "same_task": true
+  },
+  {
+    "display_id": "T31",
+    "previous_task": "nl2-schedule-master",
+    "current_task": "nl2-schedule-master",
+    "same_task": true
+  },
+  {
+    "display_id": "T32",
+    "previous_task": "evo-pydantic__pydantic_v2.6.0b1_v2.6.0",
+    "current_task": "evo-pydantic__pydantic_v2.6.0b1_v2.6.0",
+    "same_task": true
+  },
+  {
+    "display_id": "T33",
+    "previous_task": "pro-internetarchive__openlibrary-d109cc7e6e161170391f98f9a6fa1d02534c18e4-ve8c8d62a2b60610a3c4631f5f23ed866bada9818",
+    "current_task": "pro-internetarchive__openlibrary-d109cc7e6e161170391f98f9a6fa1d02534c18e4-ve8c8d62a2b60610a3c4631f5f23ed866bada9818",
+    "same_task": true
+  },
+  {
+    "display_id": "T34",
+    "previous_task": "pro-ansible__ansible-40ade1f84b8bb10a63576b0ac320c13f57c87d34-v6382ea168a93d80a64aab1fbd8c4f02dc5ada5bf",
+    "current_task": "pro-ansible__ansible-40ade1f84b8bb10a63576b0ac320c13f57c87d34-v6382ea168a93d80a64aab1fbd8c4f02dc5ada5bf",
+    "same_task": true
+  },
+  {
+    "display_id": "T35",
+    "previous_task": "pro-flipt-io__flipt-967855b429f749c28c112b8cb1b15bc79157f973",
+    "current_task": "pro-flipt-io__flipt-967855b429f749c28c112b8cb1b15bc79157f973",
+    "same_task": true
+  },
+  {
+    "display_id": "T36",
+    "previous_task": "feature-sphinx-doc__sphinx.e347e59c.test_ext_napoleon_docstring.50dabe1f.lv1",
+    "current_task": "feature-sphinx-doc__sphinx.e347e59c.test_ext_napoleon_docstring.50dabe1f.lv1",
+    "same_task": true
+  },
+  {
+    "display_id": "T37",
+    "previous_task": "feature-pydantic__pydantic.e1dcaf9e.test_types_self.3ae7e16d.lv1",
+    "current_task": "feature-pydantic__pydantic.e1dcaf9e.test_types_self.3ae7e16d.lv1",
+    "same_task": true
+  },
+  {
+    "display_id": "T38",
+    "previous_task": "longcli-cs61_fa24_scheme",
+    "current_task": "longcli-cs61_fa24_scheme",
+    "same_task": true
+  },
+  {
+    "display_id": "T39",
+    "previous_task": "longcli-cs61_fa24_ants",
+    "current_task": "longcli-cs61_fa24_ants",
+    "same_task": true
+  },
+  {
+    "display_id": "T40",
+    "previous_task": "longcli-61810_cow",
+    "current_task": "longcli-61810_cow",
+    "same_task": true
+  },
+  {
+    "display_id": "T41",
+    "previous_task": "longcli-61810_traps",
+    "current_task": "longcli-61810_traps",
+    "same_task": true
+  },
+  {
+    "display_id": "T42",
+    "previous_task": "longcli-61810_pgtbl",
+    "current_task": "longcli-61810_pgtbl",
+    "same_task": true
+  },
+  {
+    "display_id": "T43",
+    "previous_task": "nl2-asteval",
+    "current_task": "nl2-asteval",
+    "same_task": true
+  },
+  {
+    "display_id": "T44",
+    "previous_task": "nl2-cerberus",
+    "current_task": "nl2-cerberus",
+    "same_task": true
+  },
+  {
+    "display_id": "T45",
+    "previous_task": "nl2-voluptuous",
+    "current_task": "nl2-voluptuous",
+    "same_task": true
+  },
+  {
+    "display_id": "T46",
+    "previous_task": "nl2-aiofiles",
+    "current_task": "nl2-aiofiles",
+    "same_task": true
+  },
+  {
+    "display_id": "T47",
+    "previous_task": "nl2-sqlparse",
+    "current_task": "nl2-sqlparse",
+    "same_task": true
+  },
+  {
+    "display_id": "T48",
+    "previous_task": "nl2-tenacity",
+    "current_task": "nl2-tenacity",
+    "same_task": true
+  },
+  {
+    "display_id": "T49",
+    "previous_task": "pro-ansible__ansible-c616e54a6e23fa5616a1d56d243f69576164ef9b-v1055803c3a812189a1133297f7f5468579283f86",
+    "current_task": "pro-ansible__ansible-c616e54a6e23fa5616a1d56d243f69576164ef9b-v1055803c3a812189a1133297f7f5468579283f86",
+    "same_task": true
+  },
+  {
+    "display_id": "T50",
+    "previous_task": "pro-internetarchive__openlibrary-7f6b722a10f822171501d027cad60afe53337732-ve8c8d62a2b60610a3c4631f5f23ed866bada9818",
+    "current_task": "pro-internetarchive__openlibrary-7f6b722a10f822171501d027cad60afe53337732-ve8c8d62a2b60610a3c4631f5f23ed866bada9818",
+    "same_task": true
+  },
+  {
+    "display_id": "T51",
+    "previous_task": "feature-sympy__sympy.c1097516.test_nullspace.f14fc970.lv1",
+    "current_task": "feature-sympy__sympy.c1097516.test_nullspace.f14fc970.lv1",
+    "same_task": true
+  },
+  {
+    "display_id": "T52",
+    "previous_task": "pro-flipt-io__flipt-f1bc91a1b999656dbdb2495ccb57bf2105b84920",
+    "current_task": "pro-flipt-io__flipt-f1bc91a1b999656dbdb2495ccb57bf2105b84920",
+    "same_task": true
+  },
+  {
+    "display_id": "T53",
+    "previous_task": "scicode-74",
+    "current_task": "scicode-74",
+    "same_task": true
+  },
+  {
+    "display_id": "T54",
+    "previous_task": "nl2-deslib",
+    "current_task": "nl2-deslib",
+    "same_task": true
+  },
+  {
+    "display_id": "T55",
+    "previous_task": "marathon-vliw-kernel-optimization",
+    "current_task": "marathon-vliw-kernel-optimization",
+    "same_task": true
+  },
+  {
+    "display_id": "T56",
+    "previous_task": "longcli-61810_thread",
+    "current_task": "longcli-61810_thread",
+    "same_task": true
+  },
+  {
+    "display_id": "T57",
+    "previous_task": "feature-fastapi__fastapi.02e108d1.test_compat.71e8518f.lv1",
+    "current_task": "feature-fastapi__fastapi.02e108d1.test_compat.71e8518f.lv1",
+    "same_task": true
+  },
+  {
+    "display_id": "T58",
+    "previous_task": "feature-Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1",
+    "current_task": "feature-Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1",
+    "same_task": true
+  },
+  {
+    "display_id": "T59",
+    "previous_task": "feature-sympy__sympy.c1097516.test_inverse.c240ffe7.lv1",
+    "current_task": "feature-sympy__sympy.c1097516.test_inverse.c240ffe7.lv1",
+    "same_task": true
+  },
+  {
+    "display_id": "T60",
+    "previous_task": "feature-sympy__sympy.c1097516.test_smtlib.69d52b90.lv1",
+    "current_task": "feature-sympy__sympy.c1097516.test_smtlib.69d52b90.lv1",
+    "same_task": true
+  },
+  {
+    "display_id": "T61",
+    "previous_task": "feature-mwaskom__seaborn.7001ebe7.test_regression.ce8c62e2.lv1",
+    "current_task": "feature-mwaskom__seaborn.7001ebe7.test_regression.ce8c62e2.lv1",
+    "same_task": true
+  },
+  {
+    "display_id": "T62",
+    "previous_task": "feature-mwaskom__seaborn.7001ebe7.test_scales.d9dcdef6.lv1",
+    "current_task": "feature-mwaskom__seaborn.7001ebe7.test_scales.d9dcdef6.lv1",
+    "same_task": true
+  },
+  {
+    "display_id": "T63",
+    "previous_task": "feature-mwaskom__seaborn.7001ebe7.test_line.25304a8b.lv1",
+    "current_task": "feature-mwaskom__seaborn.7001ebe7.test_line.25304a8b.lv1",
+    "same_task": true
+  },
+  {
+    "display_id": "T64",
+    "previous_task": "feature-mwaskom__seaborn.7001ebe7.test_bar.123ed709.lv1",
+    "current_task": "feature-mwaskom__seaborn.7001ebe7.test_bar.123ed709.lv1",
+    "same_task": true
+  },
+  {
+    "display_id": "T65",
+    "previous_task": "nl2-fastapi-users",
+    "current_task": "nl2-fastapi-users",
+    "same_task": true
+  },
+  {
+    "display_id": "T66",
+    "previous_task": "pro-navidrome__navidrome-0130c6dc13438b48cf0fdfab08a89e357b5517c9",
+    "current_task": "pro-navidrome__navidrome-0130c6dc13438b48cf0fdfab08a89e357b5517c9",
+    "same_task": true
+  },
+  {
+    "display_id": "T67",
+    "previous_task": "nl2-flask-restful",
+    "current_task": "nl2-flask-restful",
+    "same_task": true
+  },
+  {
+    "display_id": "T68",
+    "previous_task": "scicode-9",
+    "current_task": "scicode-9",
+    "same_task": true
+  },
+  {
+    "display_id": "T69",
+    "previous_task": "scicode-16",
+    "current_task": "scicode-16",
+    "same_task": true
+  },
+  {
+    "display_id": "T70",
+    "previous_task": "nl2-sortedcontainers",
+    "current_task": "nl2-sortedcontainers",
+    "same_task": true
+  },
+  {
+    "display_id": "T71",
+    "previous_task": "nl2-ydata-profiling",
+    "current_task": "nl2-ydata-profiling",
+    "same_task": true
+  },
+  {
+    "display_id": "T72",
+    "previous_task": "nl2-pandarallel",
+    "current_task": "nl2-pandarallel",
+    "same_task": true
+  },
+  {
+    "display_id": "T73",
+    "previous_task": "scicode-23",
+    "current_task": "scicode-23",
+    "same_task": true
+  },
+  {
+    "display_id": "T74",
+    "previous_task": "scicode-11",
+    "current_task": "scicode-11",
+    "same_task": true
+  },
+  {
+    "display_id": "T75",
+    "previous_task": "feature-pydantic__pydantic.e1dcaf9e.test_experimental_arguments_schema.00dc2dd4.lv1",
+    "current_task": "feature-pydantic__pydantic.e1dcaf9e.test_experimental_arguments_schema.00dc2dd4.lv1",
+    "same_task": true
+  },
+  {
+    "display_id": "T76",
+    "previous_task": "feature-sphinx-doc__sphinx.e347e59c.test_ext_math.96576214.lv1",
+    "current_task": "feature-sphinx-doc__sphinx.e347e59c.test_ext_math.96576214.lv1",
+    "same_task": true
+  },
+  {
+    "display_id": "T77",
+    "previous_task": "feature-sphinx-doc__sphinx.e347e59c.test_ext_doctest.530dec5f.lv1",
+    "current_task": "feature-sphinx-doc__sphinx.e347e59c.test_ext_doctest.530dec5f.lv1",
+    "same_task": true
+  },
+  {
+    "display_id": "T78",
+    "previous_task": "marathon-zstd-decoder",
+    "current_task": "marathon-zstd-decoder",
+    "same_task": true
+  },
+  {
+    "display_id": "T79",
+    "previous_task": "feature-pypa__packaging.013f3b03.test_metadata.e00b5801.lv1",
+    "current_task": "feature-pypa__packaging.013f3b03.test_metadata.e00b5801.lv1",
+    "same_task": true
+  },
+  {
+    "display_id": "T80",
+    "previous_task": "feature-sphinx-doc__sphinx.e347e59c.test_build_html.d253ea54.lv1",
+    "current_task": "feature-sphinx-doc__sphinx.e347e59c.test_build_html.d253ea54.lv1",
+    "same_task": true
+  },
+  {
+    "display_id": "T81",
+    "previous_task": "feature-sphinx-doc__sphinx.e347e59c.test_ext_intersphinx.04901873.lv1",
+    "current_task": "feature-sphinx-doc__sphinx.e347e59c.test_ext_intersphinx.04901873.lv1",
+    "same_task": true
+  },
+  {
+    "display_id": "T82",
+    "previous_task": "nl2-markupsafe",
+    "current_task": "nl2-markupsafe",
+    "same_task": true
+  },
+  {
+    "display_id": "T83",
+    "previous_task": "nl2-databases",
+    "current_task": "nl2-databases",
+    "same_task": true
+  },
+  {
+    "display_id": "T84",
+    "previous_task": "nl2-box",
+    "current_task": "nl2-box",
+    "same_task": true
+  },
+  {
+    "display_id": "T85",
+    "previous_task": "nl2-tablib",
+    "current_task": "nl2-tablib",
+    "same_task": true
+  },
+  {
+    "display_id": "T86",
+    "previous_task": "nl2-jsonlines",
+    "current_task": "nl2-jsonlines",
+    "same_task": true
+  },
+  {
+    "display_id": "T87",
+    "previous_task": "nl2-funcy",
+    "current_task": "nl2-funcy",
+    "same_task": true
+  },
+  {
+    "display_id": "T88",
+    "previous_task": "nl2-xlrd",
+    "current_task": "nl2-xlrd",
+    "same_task": true
+  },
+  {
+    "display_id": "T89",
+    "previous_task": "nl2-ftfy",
+    "current_task": "nl2-ftfy",
+    "same_task": true
+  },
+  {
+    "display_id": "T90",
+    "previous_task": "nl2-python-dotenv",
+    "current_task": "nl2-python-dotenv",
+    "same_task": true
+  },
+  {
+    "display_id": "T91",
+    "previous_task": "nl2-python-fsutil",
+    "current_task": "nl2-python-fsutil",
+    "same_task": true
+  },
+  {
+    "display_id": "T92",
+    "previous_task": "nl2-freezegun",
+    "current_task": "nl2-freezegun",
+    "same_task": true
+  },
+  {
+    "display_id": "T93",
+    "previous_task": "nl2-deepdiff",
+    "current_task": "nl2-deepdiff",
+    "same_task": true
+  },
+  {
+    "display_id": "T94",
+    "previous_task": "nl2-retrying",
+    "current_task": "nl2-retrying",
+    "same_task": true
+  },
+  {
+    "display_id": "T95",
+    "previous_task": "nl2-ipytest",
+    "current_task": "nl2-ipytest",
+    "same_task": true
+  },
+  {
+    "display_id": "T96",
+    "previous_task": "nl2-decouple",
+    "current_task": "nl2-decouple",
+    "same_task": true
+  },
+  {
+    "display_id": "T97",
+    "previous_task": "nl2-unittest-parametrize",
+    "current_task": "nl2-unittest-parametrize",
+    "same_task": true
+  },
+  {
+    "display_id": "T98",
+    "previous_task": "scicode-31",
+    "current_task": "scicode-31",
+    "same_task": true
+  },
+  {
+    "display_id": "T99",
+    "previous_task": "scicode-57",
+    "current_task": "scicode-57",
+    "same_task": true
+  },
+  {
+    "display_id": "T100",
+    "previous_task": "nl2-python-slugify",
+    "current_task": "nl2-python-slugify",
+    "same_task": true
+  },
+  {
+    "display_id": "T101",
+    "previous_task": "denovo-posthog_drf-exceptions-hog_pr39",
+    "current_task": "feature-Lightning-AI__pytorch-lightning.126fa6f1.test_data.12056068.lv1",
+    "same_task": false
+  },
+  {
+    "display_id": "T102",
+    "previous_task": "denovo-kevin1024_pytest-httpbin_pr80",
+    "current_task": "denovo-kevin1024_pytest-httpbin_pr80",
+    "same_task": true
+  },
+  {
+    "display_id": "T103",
+    "previous_task": "denovo-ludeeus_awesomeversion_pr423",
+    "current_task": "feature-Lightning-AI__pytorch-lightning.126fa6f1.test_data.c8b292af.lv1",
+    "same_task": false
+  },
+  {
+    "display_id": "T104",
+    "previous_task": "denovo-nosarthur_gita_pr288",
+    "current_task": "feature-Lightning-AI__pytorch-lightning.126fa6f1.test_seed.1eaa1d46.lv1",
+    "same_task": false
+  },
+  {
+    "display_id": "T105",
+    "previous_task": "smith-cknd__stackprinter.219fcc52.combine_file__md7w9ci8",
+    "current_task": "feature-Lightning-AI__pytorch-lightning.126fa6f1.test_wrappers.d88ce6f6.lv1",
+    "same_task": false
+  },
+  {
+    "display_id": "T106",
+    "previous_task": "smith-cknd__stackprinter.219fcc52.func_pm_remove_cond__jzvgpr4p",
+    "current_task": "feature-astropy__astropy.b0db0daa.test_basic_rgb.067e927c.lv1",
+    "same_task": false
+  },
+  {
+    "display_id": "T107",
+    "previous_task": "denovo-ofek_binary_pr13",
+    "current_task": "feature-astropy__astropy.b0db0daa.test_comparison.445d81a3.lv1",
+    "same_task": false
+  },
+  {
+    "display_id": "T108",
+    "previous_task": "smith-instagram__monkeytype.70c3acf6.func_pm_remove_cond__5t7d91sk",
+    "current_task": "feature-astropy__astropy.b0db0daa.test_compression_failures.48dc420b.lv1",
+    "same_task": false
+  },
+  {
+    "display_id": "T109",
+    "previous_task": "smith-hips__autograd.ac044f0d.lm_rewrite__ha6ddk9p",
+    "current_task": "feature-astropy__astropy.b0db0daa.test_containers.6079987d.lv1",
+    "same_task": false
+  },
+  {
+    "display_id": "T110",
+    "previous_task": "denovo-silx-kit_h5grove_pr105",
+    "current_task": "feature-astropy__astropy.b0db0daa.test_functions.40530bf7.lv1",
+    "same_task": false
+  },
+  {
+    "display_id": "T111",
+    "previous_task": "smith-facebookresearch__fvcore.a491d5b9.lm_rewrite__mynbot4f",
+    "current_task": "feature-astropy__astropy.b0db0daa.test_lombscargle_multiband.78687278.lv1",
+    "same_task": false
+  },
+  {
+    "display_id": "T112",
+    "previous_task": "smith-instagram__monkeytype.70c3acf6.func_pm_remove_assign__2h68nc6b",
+    "current_task": "feature-astropy__astropy.b0db0daa.test_quantity_erfa_ufuncs.3fc54395.lv1",
+    "same_task": false
+  },
+  {
+    "display_id": "T113",
+    "previous_task": "denovo-maximtrp_scikit-posthocs_pr72",
+    "current_task": "feature-astropy__astropy.b0db0daa.test_realizations.5b9cf523.lv1",
+    "same_task": false
+  },
+  {
+    "display_id": "T114",
+    "previous_task": "smith-gruns__furl.da386f68.func_basic__d8jvbpx9",
+    "current_task": "feature-astropy__astropy.b0db0daa.test_table.48eef659.lv1",
+    "same_task": false
+  },
+  {
+    "display_id": "T115",
+    "previous_task": "smith-gruns__icecream.f76fef56.func_pm_ctrl_shuffle__z95tfg9w",
+    "current_task": "feature-astropy__astropy.b0db0daa.test_tilde_path.383d7c0c.lv1",
+    "same_task": false
+  },
+  {
+    "display_id": "T116",
+    "previous_task": "denovo-peterbe_premailer_pr261",
+    "current_task": "feature-astropy__astropy.b0db0daa.test_tiled_compression.a4fe298a.lv1",
+    "same_task": false
+  },
+  {
+    "display_id": "T117",
+    "previous_task": "smith-instagram__monkeytype.70c3acf6.func_pm_remove_cond__33cu9hhr",
+    "current_task": "feature-astropy__astropy.b0db0daa.test_tree.261bac3c.lv1",
+    "same_task": false
+  },
+  {
+    "display_id": "T118",
+    "previous_task": "denovo-sphinx-toolbox_sphinx-pyproject_pr36",
+    "current_task": "denovo-sphinx-toolbox_sphinx-pyproject_pr36",
+    "same_task": true
+  },
+  {
+    "display_id": "T119",
+    "previous_task": "smith-gruns__furl.da386f68.func_basic__huo0f0sq",
+    "current_task": "feature-astropy__astropy.b0db0daa.test_vo.8fd473ce.lv1",
+    "same_task": false
+  },
+  {
+    "display_id": "T120",
+    "previous_task": "smith-cool-rr__pysnooper.57472b46.combine_file__w5y22mlp",
+    "current_task": "feature-huggingface__transformers.e2e8dbed.test_candidate_generator.bc0ea399.lv1",
+    "same_task": false
+  },
+  {
+    "display_id": "T121",
+    "previous_task": "smith-cool-rr__pysnooper.57472b46.lm_rewrite__o1z20wzv",
+    "current_task": "feature-huggingface__transformers.e2e8dbed.test_chat_template_utils.8c88f8ec.lv1",
+    "same_task": false
+  },
+  {
+    "display_id": "T122",
+    "previous_task": "smith-cool-rr__pysnooper.57472b46.combine_file__5j6vnmkc",
+    "current_task": "feature-huggingface__transformers.e2e8dbed.test_modeling_informer.de781186.lv1",
+    "same_task": false
+  },
+  {
+    "display_id": "T123",
+    "previous_task": "denovo-neovim_python-client_pr589",
+    "current_task": "feature-huggingface__transformers.e2e8dbed.test_modeling_mimi.3118abde.lv1",
+    "same_task": false
+  },
+  {
+    "display_id": "T124",
+    "previous_task": "denovo-rustedpy_result_pr185",
+    "current_task": "denovo-rustedpy_result_pr185",
+    "same_task": true
+  },
+  {
+    "display_id": "T125",
+    "previous_task": "denovo-polm_cutlet_pr66",
+    "current_task": "denovo-polm_cutlet_pr66",
+    "same_task": true
+  },
+  {
+    "display_id": "T126",
+    "previous_task": "smith-facebookresearch__fvcore.a491d5b9.lm_rewrite__gr7ocm8u",
+    "current_task": "smith-facebookresearch__fvcore.a491d5b9.lm_rewrite__gr7ocm8u",
+    "same_task": true
+  },
+  {
+    "display_id": "T127",
+    "previous_task": "smith-cool-rr__pysnooper.57472b46.func_basic__34cpun9d",
+    "current_task": "feature-huggingface__transformers.e2e8dbed.test_modeling_prompt_depth_anything.2d54afdc.lv1",
+    "same_task": false
+  },
+  {
+    "display_id": "T128",
+    "previous_task": "smith-cknd__stackprinter.219fcc52.lm_rewrite__3mnfhdq1",
+    "current_task": "feature-huggingface__transformers.e2e8dbed.test_modeling_seggpt.f9e83f60.lv1",
+    "same_task": false
+  },
+  {
+    "display_id": "T129",
+    "previous_task": "denovo-coqui-ai_coqpit_pr19",
+    "current_task": "denovo-coqui-ai_coqpit_pr19",
+    "same_task": true
+  },
+  {
+    "display_id": "T130",
+    "previous_task": "smith-gruns__furl.da386f68.func_basic__uint31vs",
+    "current_task": "feature-huggingface__transformers.e2e8dbed.test_modeling_speech_encoder_decoder.b0d78d76.lv1",
+    "same_task": false
+  },
+  {
+    "display_id": "T131",
+    "previous_task": "denovo-openqasm_oqpy_pr103",
+    "current_task": "feature-huggingface__transformers.e2e8dbed.test_modeling_speech_to_text.e53c8eb4.lv1",
+    "same_task": false
+  },
+  {
+    "display_id": "T132",
+    "previous_task": "smith-cool-rr__pysnooper.57472b46.combine_file__wbzfwl4w",
+    "current_task": "feature-huggingface__transformers.e2e8dbed.test_modeling_swin2sr.f5cba486.lv1",
+    "same_task": false
+  },
+  {
+    "display_id": "T133",
+    "previous_task": "denovo-developmentseed_geojson-pydantic_pr175",
+    "current_task": "denovo-developmentseed_geojson-pydantic_pr175",
+    "same_task": true
+  },
+  {
+    "display_id": "T134",
+    "previous_task": "smith-hips__autograd.ac044f0d.lm_rewrite__cy12xl6n",
+    "current_task": "feature-huggingface__transformers.e2e8dbed.test_modeling_vitmatte.2d342386.lv1",
+    "same_task": false
+  },
+  {
+    "display_id": "T135",
+    "previous_task": "smith-hips__autograd.ac044f0d.lm_rewrite__zmt92fhi",
+    "current_task": "feature-huggingface__transformers.e2e8dbed.test_processing_git.7342da79.lv1",
+    "same_task": false
+  },
+  {
+    "display_id": "T136",
+    "previous_task": "smith-facebookresearch__fvcore.a491d5b9.combine_file__lkhvv373",
+    "current_task": "feature-huggingface__transformers.e2e8dbed.test_processing_owlvit.56ec5dc9.lv1",
+    "same_task": false
+  },
+  {
+    "display_id": "T137",
+    "previous_task": "denovo-westerndigitalcorporation_pyvcd_pr18",
+    "current_task": "feature-huggingface__transformers.e2e8dbed.test_processing_samhq.7732c356.lv1",
+    "same_task": false
+  },
+  {
+    "display_id": "T138",
+    "previous_task": "denovo-makinacorpus_django-safedelete_pr243",
+    "current_task": "feature-huggingface__transformers.e2e8dbed.test_serve.4e7860c7.lv1",
+    "same_task": false
+  },
+  {
+    "display_id": "T139",
+    "previous_task": "smith-instagram__monkeytype.70c3acf6.pr_172",
+    "current_task": "smith-instagram__monkeytype.70c3acf6.pr_172",
+    "same_task": true
+  },
+  {
+    "display_id": "T140",
+    "previous_task": "denovo-geomet_geomet_pr103",
+    "current_task": "feature-huggingface__transformers.e2e8dbed.test_tests_fetcher.e1abe0dd.lv1",
+    "same_task": false
+  },
+  {
+    "display_id": "T141",
+    "previous_task": "denovo-realpython_codetiming_pr50",
+    "current_task": "feature-huggingface__transformers.e2e8dbed.test_tokenization_gpt_sw3.18420a43.lv1",
+    "same_task": false
+  },
+  {
+    "display_id": "T142",
+    "previous_task": "denovo-facebookresearch_clusterscope_pr143",
+    "current_task": "feature-huggingface__transformers.e2e8dbed.test_tokenization_prophetnet.ca02e775.lv1",
+    "same_task": false
+  },
+  {
+    "display_id": "T143",
+    "previous_task": "smith-gruns__furl.da386f68.func_basic__ofw6qkh3",
+    "current_task": "feature-huggingface__trl.02a34777.test_data_utils.827a9d15.lv1",
+    "same_task": false
+  },
+  {
+    "display_id": "T144",
+    "previous_task": "denovo-serge-sans-paille_beniget_pr142",
+    "current_task": "feature-matplotlib__matplotlib.86a476d2.test_backend_registry.872ba384.lv1",
+    "same_task": false
+  },
+  {
+    "display_id": "T145",
+    "previous_task": "smith-hips__autograd.ac044f0d.lm_rewrite__bkyi80j0",
+    "current_task": "feature-mesonbuild__meson.f5d81d07.cargotests.8e49c2d0.lv1",
+    "same_task": false
+  },
+  {
+    "display_id": "T146",
+    "previous_task": "smith-pyparsing__pyparsing.533adf47.combine_file__cej27pp2",
+    "current_task": "feature-pydata__xarray.97f3a746.test_backends_chunks.fa55f68a.lv1",
+    "same_task": false
+  },
+  {
+    "display_id": "T147",
+    "previous_task": "smith-scrapy__scrapy.35212ec5.lm_rewrite__sdwcoseh",
+    "current_task": "feature-pydata__xarray.97f3a746.test_coordinate_transform.6cacb660.lv1",
+    "same_task": false
+  },
+  {
+    "display_id": "T148",
+    "previous_task": "denovo-clemense_yourdfpy_pr51",
+    "current_task": "feature-pydata__xarray.97f3a746.test_range_index.7b95ba66.lv1",
+    "same_task": false
+  },
+  {
+    "display_id": "T149",
+    "previous_task": "smith-gruns__icecream.f76fef56.lm_rewrite__erunlraa",
+    "current_task": "feature-pydata__xarray.97f3a746.test_treenode.aa8ba777.lv1",
+    "same_task": false
+  },
+  {
+    "display_id": "T150",
+    "previous_task": "denovo-mrbin99_django-vite_pr160",
+    "current_task": "feature-pypa__hatch.ff4b4040.test_config.38d2ef18.lv1",
+    "same_task": false
+  },
+  {
+    "display_id": "T151",
+    "previous_task": "smith-cool-rr__pysnooper.57472b46.func_basic__yv7g4o9e",
+    "current_task": "smith-cool-rr__pysnooper.57472b46.func_basic__yv7g4o9e",
+    "same_task": true
+  },
+  {
+    "display_id": "T152",
+    "previous_task": "denovo-gorakhargosh_watchdog_pr1102",
+    "current_task": "feature-pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1",
+    "same_task": false
+  },
+  {
+    "display_id": "T153",
+    "previous_task": "smith-gruns__furl.da386f68.func_pm_ctrl_shuffle__3opgaxjl",
+    "current_task": "feature-pypa__setuptools.d198e86f.test_bdist_wheel.51482fc6.lv1",
+    "same_task": false
+  },
+  {
+    "display_id": "T154",
+    "previous_task": "denovo-niedakh_pqdm_pr179",
+    "current_task": "feature-pytest-dev__pytest.68016f0e.raises_group.c28bf36a.lv1",
+    "same_task": false
+  },
+  {
+    "display_id": "T155",
+    "previous_task": "denovo-idlesign_vininfo_pr30",
+    "current_task": "denovo-idlesign_vininfo_pr30",
+    "same_task": true
+  },
+  {
+    "display_id": "T156",
+    "previous_task": "smith-scrapy__scrapy.35212ec5.combine_file__w9rinl5f",
+    "current_task": "smith-scrapy__scrapy.35212ec5.combine_file__w9rinl5f",
+    "same_task": true
+  },
+  {
+    "display_id": "T157",
+    "previous_task": "smith-cool-rr__pysnooper.57472b46.lm_rewrite__xxcs25kj",
+    "current_task": "feature-scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1",
+    "same_task": false
+  },
+  {
+    "display_id": "T158",
+    "previous_task": "denovo-python-poetry_cleo_pr512",
+    "current_task": "feature-scikit-learn__scikit-learn.5741bac9.test_predict_error_display.11cc0c3a.lv1",
+    "same_task": false
+  },
+  {
+    "display_id": "T159",
+    "previous_task": "denovo-maximkulkin_lollipop_pr73",
+    "current_task": "feature-scikit-learn__scikit-learn.5741bac9.test_public_functions.28421aef.lv1",
+    "same_task": false
+  },
+  {
+    "display_id": "T160",
+    "previous_task": "denovo-rasahq_rasa-sdk_pr105",
+    "current_task": "longcli-61810_fs",
+    "same_task": false
+  },
+  {
+    "display_id": "T161",
+    "previous_task": "smith-facebookresearch__fvcore.a491d5b9.combine_file__0e71vue2",
+    "current_task": "longcli-61810_lock",
+    "same_task": false
+  },
+  {
+    "display_id": "T162",
+    "previous_task": "denovo-masaccio_compact-json_pr30",
+    "current_task": "denovo-masaccio_compact-json_pr30",
+    "same_task": true
+  },
+  {
+    "display_id": "T163",
+    "previous_task": "smith-scrapy__scrapy.35212ec5.func_pm_remove_assign__c7swzjwm",
+    "current_task": "longcli-61810_mmap",
+    "same_task": false
+  },
+  {
+    "display_id": "T164",
+    "previous_task": "denovo-aio-libs_aioodbc_pr289",
+    "current_task": "denovo-aio-libs_aioodbc_pr289",
+    "same_task": true
+  },
+  {
+    "display_id": "T165",
+    "previous_task": "smith-facebookresearch__fvcore.a491d5b9.lm_rewrite__pcccevul",
+    "current_task": "longcli-61810_net",
+    "same_task": false
+  },
+  {
+    "display_id": "T166",
+    "previous_task": "denovo-singer-io_singer-python_pr183",
+    "current_task": "longcli-ap1400_2_hw26",
+    "same_task": false
+  },
+  {
+    "display_id": "T167",
+    "previous_task": "denovo-josheppinette_python-logfmter_pr55",
+    "current_task": "longcli-ap1400_2_hw35",
+    "same_task": false
+  },
+  {
+    "display_id": "T168",
+    "previous_task": "denovo-jwodder_click-loglevel_pr17",
+    "current_task": "longcli-cmu15_445_p0",
+    "same_task": false
+  },
+  {
+    "display_id": "T169",
+    "previous_task": "smith-facebookresearch__fvcore.a491d5b9.lm_rewrite__hb5qu7fn",
+    "current_task": "longcli-cmu15_445_p1",
+    "same_task": false
+  },
+  {
+    "display_id": "T170",
+    "previous_task": "smith-jsvine__pdfplumber.02ff4313.func_pm_remove_assign__cl8sxf3o",
+    "current_task": "longcli-cmu15_445_p2",
+    "same_task": false
+  },
+  {
+    "display_id": "T171",
+    "previous_task": "smith-facebookresearch__fvcore.a491d5b9.func_basic__a9ngsm4u",
+    "current_task": "smith-facebookresearch__fvcore.a491d5b9.func_basic__a9ngsm4u",
+    "same_task": true
+  },
+  {
+    "display_id": "T172",
+    "previous_task": "smith-pyparsing__pyparsing.533adf47.func_basic__az7126ma",
+    "current_task": "longcli-cs61_fa24_cats",
+    "same_task": false
+  },
+  {
+    "display_id": "T173",
+    "previous_task": "smith-jsvine__pdfplumber.02ff4313.func_pm_ctrl_shuffle__otk4qa8j",
+    "current_task": "nl2-arguably",
+    "same_task": false
+  },
+  {
+    "display_id": "T174",
+    "previous_task": "smith-gruns__furl.da386f68.func_basic__71sxm6ak",
+    "current_task": "nl2-autopep8",
+    "same_task": false
+  },
+  {
+    "display_id": "T175",
+    "previous_task": "denovo-treasure-data_td-client-python_pr145",
+    "current_task": "nl2-cachier",
+    "same_task": false
+  },
+  {
+    "display_id": "T176",
+    "previous_task": "smith-facebookresearch__fvcore.a491d5b9.lm_rewrite__7t369tsx",
+    "current_task": "nl2-cherry",
+    "same_task": false
+  },
+  {
+    "display_id": "T177",
+    "previous_task": "denovo-matan1008_pykdebugparser_pr20",
+    "current_task": "nl2-coverage_shield",
+    "same_task": false
+  },
+  {
+    "display_id": "T178",
+    "previous_task": "smith-pyparsing__pyparsing.533adf47.func_basic__b0k09noy",
+    "current_task": "smith-pyparsing__pyparsing.533adf47.func_basic__b0k09noy",
+    "same_task": true
+  },
+  {
+    "display_id": "T179",
+    "previous_task": "smith-instagram__monkeytype.70c3acf6.pr_106",
+    "current_task": "nl2-dbutils",
+    "same_task": false
+  },
+  {
+    "display_id": "T180",
+    "previous_task": "smith-cool-rr__pysnooper.57472b46.combine_file__271yh19z",
+    "current_task": "smith-cool-rr__pysnooper.57472b46.combine_file__271yh19z",
+    "same_task": true
+  },
+  {
+    "display_id": "T181",
+    "previous_task": "denovo-tortoise_aerich_pr7",
+    "current_task": "nl2-dictdatabase",
+    "same_task": false
+  },
+  {
+    "display_id": "T182",
+    "previous_task": "smith-scrapy__scrapy.35212ec5.func_pm_ctrl_shuffle__bj0nw9w4",
+    "current_task": "nl2-docopt-ng",
+    "same_task": false
+  },
+  {
+    "display_id": "T183",
+    "previous_task": "smith-cknd__stackprinter.219fcc52.combine_file__ari1pvlw",
+    "current_task": "smith-cknd__stackprinter.219fcc52.combine_file__ari1pvlw",
+    "same_task": true
+  },
+  {
+    "display_id": "T184",
+    "previous_task": "smith-pyparsing__pyparsing.533adf47.combine_file__w6db3qz4",
+    "current_task": "nl2-emoji",
+    "same_task": false
+  },
+  {
+    "display_id": "T185",
+    "previous_task": "smith-hips__autograd.ac044f0d.lm_rewrite__kx535eel",
+    "current_task": "nl2-graphneuralnetwork",
+    "same_task": false
+  },
+  {
+    "display_id": "T186",
+    "previous_task": "denovo-janusassetallocation_loman_pr86",
+    "current_task": "nl2-icecream",
+    "same_task": false
+  },
+  {
+    "display_id": "T187",
+    "previous_task": "smith-facebookresearch__fvcore.a491d5b9.func_basic__22og2iis",
+    "current_task": "nl2-mechanicalsoup",
+    "same_task": false
+  },
+  {
+    "display_id": "T188",
+    "previous_task": "smith-hips__autograd.ac044f0d.lm_rewrite__xavwbpqa",
+    "current_task": "smith-hips__autograd.ac044f0d.lm_rewrite__xavwbpqa",
+    "same_task": true
+  },
+  {
+    "display_id": "T189",
+    "previous_task": "smith-scrapy__scrapy.35212ec5.lm_rewrite__u614y6h5",
+    "current_task": "nl2-pathlib2",
+    "same_task": false
+  },
+  {
+    "display_id": "T190",
+    "previous_task": "smith-cool-rr__pysnooper.57472b46.pr_240",
+    "current_task": "nl2-pdfplumber-stable",
+    "same_task": false
+  },
+  {
+    "display_id": "T191",
+    "previous_task": "denovo-timofurrer_observable_pr12",
+    "current_task": "nl2-plac",
+    "same_task": false
+  },
+  {
+    "display_id": "T192",
+    "previous_task": "denovo-ultrabug_uhashring_pr14",
+    "current_task": "nl2-pss",
+    "same_task": false
+  },
+  {
+    "display_id": "T193",
+    "previous_task": "smith-scrapy__scrapy.35212ec5.combine_module__v2ktsxkg",
+    "current_task": "smith-scrapy__scrapy.35212ec5.combine_module__v2ktsxkg",
+    "same_task": true
+  },
+  {
+    "display_id": "T194",
+    "previous_task": "smith-instagram__monkeytype.70c3acf6.func_pm_remove_assign__yrpocwq5",
+    "current_task": "smith-instagram__monkeytype.70c3acf6.func_pm_remove_assign__yrpocwq5",
+    "same_task": true
+  },
+  {
+    "display_id": "T195",
+    "previous_task": "denovo-nickstenning_honcho_pr190",
+    "current_task": "nl2-pyautogui",
+    "same_task": false
+  },
+  {
+    "display_id": "T196",
+    "previous_task": "denovo-warpnet_salt-lint_pr236",
+    "current_task": "nl2-pylama",
+    "same_task": false
+  },
+  {
+    "display_id": "T197",
+    "previous_task": "denovo-formencode_formencode_pr184",
+    "current_task": "nl2-pyperclip",
+    "same_task": false
+  },
+  {
+    "display_id": "T198",
+    "previous_task": "smith-hips__autograd.ac044f0d.lm_rewrite__2qr2vvm9",
+    "current_task": "nl2-pysondb-v2",
+    "same_task": false
+  },
+  {
+    "display_id": "T199",
+    "previous_task": "denovo-jakobgm_patito_pr121",
+    "current_task": "nl2-pytest-cov",
+    "same_task": false
+  },
+  {
+    "display_id": "T200",
+    "previous_task": "smith-instagram__monkeytype.70c3acf6.func_pm_op_swap__g308uqre",
+    "current_task": "nl2-pytestify",
+    "same_task": false
+  },
+  {
+    "display_id": "T201",
+    "previous_task": "denovo-awslabs_aws-embedded-metrics-python_pr113",
+    "current_task": "denovo-awslabs_aws-embedded-metrics-python_pr113",
+    "same_task": true
+  },
+  {
+    "display_id": "T202",
+    "previous_task": "smith-cknd__stackprinter.219fcc52.func_pm_remove_assign__p1ymybka",
+    "current_task": "nl2-python-patterns",
+    "same_task": false
+  },
+  {
+    "display_id": "T203",
+    "previous_task": "denovo-wolverdude_genson_pr58",
+    "current_task": "nl2-python-pytest-cases",
+    "same_task": false
+  },
+  {
+    "display_id": "T204",
+    "previous_task": "denovo-breuleux_ovld_pr3",
+    "current_task": "nl2-pythonprojecttemplate",
+    "same_task": false
+  },
+  {
+    "display_id": "T205",
+    "previous_task": "smith-instagram__monkeytype.70c3acf6.pr_127",
+    "current_task": "nl2-pytz",
+    "same_task": false
+  },
+  {
+    "display_id": "T206",
+    "previous_task": "denovo-scikit-hep_hepunits_pr3",
+    "current_task": "nl2-rich-click",
+    "same_task": false
+  },
+  {
+    "display_id": "T207",
+    "previous_task": "smith-cknd__stackprinter.219fcc52.func_pm_ctrl_shuffle__n3tlukn5",
+    "current_task": "nl2-stable-baselines3",
+    "same_task": false
+  },
+  {
+    "display_id": "T208",
+    "previous_task": "denovo-capitalone_datacompy_pr450",
+    "current_task": "nl2-structlog",
+    "same_task": false
+  },
+  {
+    "display_id": "T209",
+    "previous_task": "smith-facebookresearch__fvcore.a491d5b9.func_pm_ctrl_shuffle__kd43vy4l",
+    "current_task": "nl2-tqdm",
+    "same_task": false
+  },
+  {
+    "display_id": "T210",
+    "previous_task": "denovo-bambinos_formulae_pr115",
+    "current_task": "denovo-bambinos_formulae_pr115",
+    "same_task": true
+  },
+  {
+    "display_id": "T211",
+    "previous_task": "smith-gruns__icecream.f76fef56.lm_rewrite__wqro9g2d",
+    "current_task": "nl2-trimming",
+    "same_task": false
+  },
+  {
+    "display_id": "T212",
+    "previous_task": "denovo-grokzen_pykwalify_pr188",
+    "current_task": "nl2-tsfresh",
+    "same_task": false
+  },
+  {
+    "display_id": "T213",
+    "previous_task": "denovo-feldroy_air_pr273",
+    "current_task": "denovo-feldroy_air_pr273",
+    "same_task": true
+  },
+  {
+    "display_id": "T214",
+    "previous_task": "smith-gruns__furl.da386f68.func_pm_ctrl_invert_if__dwkux7wb",
+    "current_task": "evo-psf__requests_v2.12.2_v2.12.3",
+    "same_task": false
+  },
+  {
+    "display_id": "T215",
+    "previous_task": "smith-instagram__monkeytype.70c3acf6.pr_304",
+    "current_task": "evo-psf__requests_v2.9.0_v2.9.1",
+    "same_task": false
+  },
+  {
+    "display_id": "T216",
+    "previous_task": "smith-cool-rr__pysnooper.57472b46.lm_rewrite__mbpu9f4n",
+    "current_task": "evo-pydantic__pydantic_v2.7.0_v2.7.1",
+    "same_task": false
+  },
+  {
+    "display_id": "T217",
+    "previous_task": "smith-gruns__furl.da386f68.func_basic__jvkgvrku",
+    "current_task": "evo-scikit-learn__scikit-learn_0.20.1_0.20.2",
+    "same_task": false
+  },
+  {
+    "display_id": "T218",
+    "previous_task": "denovo-mtkennerly_dunamai_pr54",
+    "current_task": "evo-scikit-learn__scikit-learn_0.21.1_0.21.2",
+    "same_task": false
+  },
+  {
+    "display_id": "T219",
+    "previous_task": "smith-hips__autograd.ac044f0d.lm_rewrite__q4i5w13g",
+    "current_task": "marathon-rust-c-compiler",
+    "same_task": false
+  },
+  {
+    "display_id": "T220",
+    "previous_task": "smith-gruns__icecream.f76fef56.func_pm_ctrl_invert_if__7iujb6a9",
+    "current_task": "marathon-rust-java-lsp",
+    "same_task": false
+  },
+  {
+    "display_id": "T221",
+    "previous_task": "denovo-thesimj_envyaml_pr36",
+    "current_task": "marathon-wasm-simd",
+    "same_task": false
+  },
+  {
+    "display_id": "T222",
+    "previous_task": "smith-scrapy__scrapy.35212ec5.combine_file__vrp5gh0x",
+    "current_task": "pro-ansible__ansible-5c225dc0f5bfa677addeac100a8018df3f3a9db1-v173091e2e36d38c978002990795f66cfc0af30ad",
+    "same_task": false
+  },
+  {
+    "display_id": "T223",
+    "previous_task": "smith-gruns__icecream.f76fef56.func_pm_remove_assign__0qxyj4dh",
+    "current_task": "pro-ansible__ansible-5e369604e1930b1a2e071fecd7ec5276ebd12cb1-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "same_task": false
+  },
+  {
+    "display_id": "T224",
+    "previous_task": "smith-jsvine__pdfplumber.02ff4313.lm_rewrite__dbfvmo3i",
+    "current_task": "pro-ansible__ansible-5f4e332e3762999d94af27746db29ff1729252c1-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "same_task": false
+  },
+  {
+    "display_id": "T225",
+    "previous_task": "smith-jsvine__pdfplumber.02ff4313.func_pm_op_swap__gz6m4u6a",
+    "current_task": "pro-ansible__ansible-7e1a347695c7987ae56ef1b6919156d9254010ad-v390e508d27db7a51eece36bb6d9698b63a5b638a",
+    "same_task": false
+  },
+  {
+    "display_id": "T226",
+    "previous_task": "smith-jsvine__pdfplumber.02ff4313.func_pm_remove_cond__04bap4sh",
+    "current_task": "pro-ansible__ansible-8127abbc298cabf04aaa89a478fc5e5e3432a6fc-v30a923fb5c164d6cd18280c02422f75e611e8fb2",
+    "same_task": false
+  },
+  {
+    "display_id": "T227",
+    "previous_task": "denovo-virtuslab_git-machete_pr839",
+    "current_task": "pro-ansible__ansible-a6e671db25381ed111bbad0ab3e7d97366395d05-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "same_task": false
+  },
+  {
+    "display_id": "T228",
+    "previous_task": "smith-cknd__stackprinter.219fcc52.func_pm_op_break_chains__zw6byg6p",
+    "current_task": "pro-ansible__ansible-be2c376ab87e3e872ca21697508f12c6909cf85a-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+    "same_task": false
+  },
+  {
+    "display_id": "T229",
+    "previous_task": "denovo-gmr_pamqp_pr52",
+    "current_task": "pro-ansible__ansible-e64c6c1ca50d7d26a8e7747d8eb87642e767cd74-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "same_task": false
+  },
+  {
+    "display_id": "T230",
+    "previous_task": "smith-jsvine__pdfplumber.02ff4313.func_pm_ctrl_invert_if__2sl4zapi",
+    "current_task": "pro-element-hq__element-web-27139ca68eb075a4438c18fca184887002a4ffbc-vnan",
+    "same_task": false
+  },
+  {
+    "display_id": "T231",
+    "previous_task": "smith-hips__autograd.ac044f0d.lm_rewrite__pdkg065d",
+    "current_task": "smith-hips__autograd.ac044f0d.lm_rewrite__pdkg065d",
+    "same_task": true
+  },
+  {
+    "display_id": "T232",
+    "previous_task": "smith-cknd__stackprinter.219fcc52.combine_file__jydt6akr",
+    "current_task": "smith-cknd__stackprinter.219fcc52.combine_file__jydt6akr",
+    "same_task": true
+  },
+  {
+    "display_id": "T233",
+    "previous_task": "smith-scrapy__scrapy.35212ec5.func_pm_remove_cond__pjogstll",
+    "current_task": "pro-element-hq__element-web-404c412bcb694f04ba0c4d5479541203d701bca0-vnan",
+    "same_task": false
+  },
+  {
+    "display_id": "T234",
+    "previous_task": "smith-cknd__stackprinter.219fcc52.func_pm_ctrl_invert_if__i0y1rkni",
+    "current_task": "pro-element-hq__element-web-4fec436883b601a3cac2d4a58067e597f737b817-vnan",
+    "same_task": false
+  },
+  {
+    "display_id": "T235",
+    "previous_task": "smith-jsvine__pdfplumber.02ff4313.func_pm_op_change__oz0byeuv",
+    "current_task": "pro-element-hq__element-web-71fe08ea0f159ccb707904d87f0a4aef205a167c-vnan",
+    "same_task": false
+  },
+  {
+    "display_id": "T236",
+    "previous_task": "smith-pyparsing__pyparsing.533adf47.combine_file__dsi7jva0",
+    "current_task": "smith-pyparsing__pyparsing.533adf47.combine_file__dsi7jva0",
+    "same_task": true
+  },
+  {
+    "display_id": "T237",
+    "previous_task": "denovo-contentful_contentful-management.py_pr119",
+    "current_task": "denovo-contentful_contentful-management.py_pr119",
+    "same_task": true
+  },
+  {
+    "display_id": "T238",
+    "previous_task": "smith-hips__autograd.ac044f0d.lm_rewrite__rvw481ak",
+    "current_task": "pro-element-hq__element-web-ca58617cee8aa91c93553449bfdf9b3465a5119b-vnan",
+    "same_task": false
+  },
+  {
+    "display_id": "T239",
+    "previous_task": "denovo-reportportal_agent-python-robotframework_pr120",
+    "current_task": "pro-element-hq__element-web-ce554276db97b9969073369fefa4950ca8e54f84-vnan",
+    "same_task": false
+  },
+  {
+    "display_id": "T240",
+    "previous_task": "smith-gruns__furl.da386f68.func_basic__zmv8p84h",
+    "current_task": "pro-element-hq__element-web-dae13ac8522fc6d41e64d1ac6e3174486fdcce0c-vnan",
+    "same_task": false
+  },
+  {
+    "display_id": "T241",
+    "previous_task": "smith-hips__autograd.ac044f0d.lm_rewrite__itqin8qh",
+    "current_task": "smith-hips__autograd.ac044f0d.lm_rewrite__itqin8qh",
+    "same_task": true
+  },
+  {
+    "display_id": "T242",
+    "previous_task": "smith-pyparsing__pyparsing.533adf47.func_basic__9fc57jao",
+    "current_task": "pro-element-hq__element-web-f14374a51c153f64f313243f2df6ea4971db4e15",
+    "same_task": false
+  },
+  {
+    "display_id": "T243",
+    "previous_task": "smith-gruns__icecream.f76fef56.lm_rewrite__qcka30da",
+    "current_task": "pro-flipt-io__flipt-29d3f9db40c83434d0e3cc082af8baec64c391a9",
+    "same_task": false
+  },
+  {
+    "display_id": "T244",
+    "previous_task": "denovo-asottile_tokenize-rt_pr155",
+    "current_task": "denovo-asottile_tokenize-rt_pr155",
+    "same_task": true
+  },
+  {
+    "display_id": "T245",
+    "previous_task": "denovo-goodmami_wn_pr288",
+    "current_task": "pro-flipt-io__flipt-5c7037ececb0bead0a8eb56054e224bcd7ac5922",
+    "same_task": false
+  },
+  {
+    "display_id": "T246",
+    "previous_task": "denovo-syrusakbary_promise_pr76",
+    "current_task": "pro-flipt-io__flipt-5ffba3406a7993d97ced4cc13658bee66150fcca",
+    "same_task": false
+  },
+  {
+    "display_id": "T247",
+    "previous_task": "smith-cknd__stackprinter.219fcc52.func_pm_op_change__r4mb61ew",
+    "current_task": "pro-flipt-io__flipt-a0cbc0cb65ae601270bdbe3f5313e2dfd49c80e4",
+    "same_task": false
+  },
+  {
+    "display_id": "T248",
+    "previous_task": "denovo-pre-commit_pre-commit-hooks_pr1202",
+    "current_task": "pro-flipt-io__flipt-b2393f07d893024ab1e47ea2081e0289e1f9d56f",
+    "same_task": false
+  },
+  {
+    "display_id": "T249",
+    "previous_task": "smith-scrapy__scrapy.35212ec5.pr_5760",
+    "current_task": "pro-flipt-io__flipt-cd18e54a0371fa222304742c6312e9ac37ea86c1",
+    "same_task": false
+  },
+  {
+    "display_id": "T250",
+    "previous_task": "smith-hips__autograd.ac044f0d.lm_rewrite__62xrpn0x",
+    "current_task": "pro-flipt-io__flipt-e594593dae52badf80ffd27878d2275c7f0b20e9",
+    "same_task": false
+  },
+  {
+    "display_id": "T251",
+    "previous_task": "smith-scrapy__scrapy.35212ec5.func_pm_class_rm_funcs__ljdcisko",
+    "current_task": "pro-flipt-io__flipt-f743945d599b178293e89e784b3b2374b1026430",
+    "same_task": false
+  },
+  {
+    "display_id": "T252",
+    "previous_task": "smith-pyparsing__pyparsing.533adf47.combine_file__b756s2rd",
+    "current_task": "pro-internetarchive__openlibrary-08ac40d050a64e1d2646ece4959af0c42bf6b7b5-v0f5aece3601a5b4419f7ccec1dbda2071be28ee4",
+    "same_task": false
+  },
+  {
+    "display_id": "T253",
+    "previous_task": "denovo-cbornet_blockbuster_pr39",
+    "current_task": "pro-internetarchive__openlibrary-1351c59fd43689753de1fca32c78d539a116ffc1-v29f82c9cf21d57b242f8d8b0e541525d259e2d63",
+    "same_task": false
+  },
+  {
+    "display_id": "T254",
+    "previous_task": "smith-pyparsing__pyparsing.533adf47.func_basic__9bbztdlc",
+    "current_task": "pro-internetarchive__openlibrary-30bc73a1395fba2300087c7f307e54bb5372b60a-v76304ecdb3a5954fcf13feb710e8c40fcf24b73c",
+    "same_task": false
+  },
+  {
+    "display_id": "T255",
+    "previous_task": "denovo-pyapp-kit_pyconify_pr31",
+    "current_task": "pro-internetarchive__openlibrary-3c48b4bb782189e0858e6c3fc7956046cf3e1cfb-v2d9a6c849c60ed19fd0858ce9e40b7cc8e097e59",
+    "same_task": false
+  },
+  {
+    "display_id": "T256",
+    "previous_task": "denovo-sceptre_sceptre-file-resolver_pr5",
+    "current_task": "pro-internetarchive__openlibrary-431442c92887a3aece3f8aa771dd029738a80eb1-v76304ecdb3a5954fcf13feb710e8c40fcf24b73c",
+    "same_task": false
+  },
+  {
+    "display_id": "T257",
+    "previous_task": "denovo-tolomea_django-auto-prefetch_pr3",
+    "current_task": "pro-internetarchive__openlibrary-6afdb09df692223c3a31df65cfa92f15e5614c01-v08d8e8889ec945ab821fb156c04c7d2e2810debb",
+    "same_task": false
+  },
+  {
+    "display_id": "T258",
+    "previous_task": "denovo-reagento_adaptix_pr8",
+    "current_task": "pro-internetarchive__openlibrary-72321288ea790a3ace9e36f1c05b68c93f7eec43-v0f5aece3601a5b4419f7ccec1dbda2071be28ee4",
+    "same_task": false
+  },
+  {
+    "display_id": "T259",
+    "previous_task": "smith-gruns__icecream.f76fef56.lm_rewrite__8crq4shx",
+    "current_task": "pro-internetarchive__openlibrary-89e4b4431fe7506c365a6f6eb6f6d048d04c044c-v08d8e8889ec945ab821fb156c04c7d2e2810debb",
+    "same_task": false
+  },
+  {
+    "display_id": "T260",
+    "previous_task": "denovo-googleapis_proto-plus-python_pr519",
+    "current_task": "pro-internetarchive__openlibrary-a48fd6ba9482c527602bc081491d9e8ae6e8226c-vfa6ff903cb27f336e17654595dd900fa943dcd91",
+    "same_task": false
+  },
+  {
+    "display_id": "T261",
+    "previous_task": "denovo-bczsalba_pytermgui_pr122",
+    "current_task": "denovo-bczsalba_pytermgui_pr122",
+    "same_task": true
+  },
+  {
+    "display_id": "T262",
+    "previous_task": "smith-jsvine__pdfplumber.02ff4313.func_pm_ctrl_invert_if__ngsgk4s9",
+    "current_task": "smith-jsvine__pdfplumber.02ff4313.func_pm_ctrl_invert_if__ngsgk4s9",
+    "same_task": true
+  },
+  {
+    "display_id": "T263",
+    "previous_task": "smith-gruns__icecream.f76fef56.lm_rewrite__t4ny5zfz",
+    "current_task": "pro-navidrome__navidrome-3982ba725883e71d4e3e618c61d5140eeb8d850a",
+    "same_task": false
+  },
+  {
+    "display_id": "T264",
+    "previous_task": "smith-facebookresearch__fvcore.a491d5b9.func_pm_class_rm_base__zq9xtdri",
+    "current_task": "pro-navidrome__navidrome-55730514ea59d5f1d0b8e3f8745569c29bdbf7b4",
+    "same_task": false
+  },
+  {
+    "display_id": "T265",
+    "previous_task": "denovo-sarugaku_plette_pr57",
+    "current_task": "pro-navidrome__navidrome-56303cde23a4122d2447cbb266f942601a78d7e4",
+    "same_task": false
+  },
+  {
+    "display_id": "T266",
+    "previous_task": "smith-pyparsing__pyparsing.533adf47.func_basic__a2bscwf4",
+    "current_task": "pro-navidrome__navidrome-6b3b4d83ffcf273b01985709c8bc5df12bbb8286",
+    "same_task": false
+  },
+  {
+    "display_id": "T267",
+    "previous_task": "denovo-connorferster_handcalcs_pr210",
+    "current_task": "denovo-connorferster_handcalcs_pr210",
+    "same_task": true
+  },
+  {
+    "display_id": "T268",
+    "previous_task": "smith-jsvine__pdfplumber.02ff4313.func_pm_ctrl_shuffle__ndkceq3f",
+    "current_task": "pro-navidrome__navidrome-8383527aaba1ae8fa9765e995a71a86c129ef626",
+    "same_task": false
+  },
+  {
+    "display_id": "T269",
+    "previous_task": "smith-gruns__furl.da386f68.func_basic__ng6rzcst",
+    "current_task": "pro-navidrome__navidrome-8e640bb8580affb7e0ea6225c0bbe240186b6b08",
+    "same_task": false
+  },
+  {
+    "display_id": "T270",
+    "previous_task": "smith-instagram__monkeytype.70c3acf6.pr_148",
+    "current_task": "pro-navidrome__navidrome-de90152a7173039677ac808f5bfb1e644d761336",
+    "same_task": false
+  },
+  {
+    "display_id": "T271",
+    "previous_task": "denovo-wwrechard_pydlm_pr82",
+    "current_task": "pro-protonmail__webclients-01ea5214d11e0df8b7170d91bafd34f23cb0f2b1",
+    "same_task": false
+  },
+  {
+    "display_id": "T272",
+    "previous_task": "smith-scrapy__scrapy.35212ec5.func_pm_ctrl_invert_if__g163t06r",
+    "current_task": "pro-protonmail__webclients-1501eb765873b2884b6f1944fd242ecfc9d6b103",
+    "same_task": false
+  },
+  {
+    "display_id": "T273",
+    "previous_task": "smith-cool-rr__pysnooper.57472b46.lm_rewrite__g0pq8oow",
+    "current_task": "pro-protonmail__webclients-2f66db85455f4b22a47ffd853738f679b439593c",
+    "same_task": false
+  },
+  {
+    "display_id": "T274",
+    "previous_task": "denovo-robotools_fontmath_pr177",
+    "current_task": "pro-protonmail__webclients-944adbfe06644be0789f59b78395bdd8567d8547",
+    "same_task": false
+  },
+  {
+    "display_id": "T275",
+    "previous_task": "denovo-zalmane_copybook_pr19",
+    "current_task": "pro-protonmail__webclients-b530a3db50cb33e5064464addbcbef1465856ce6",
+    "same_task": false
+  },
+  {
+    "display_id": "T276",
+    "previous_task": "smith-pyparsing__pyparsing.533adf47.combine_file__qjk539ms",
+    "current_task": "pro-protonmail__webclients-cba6ebbd0707caa524ffee51c62b197f6122c902",
+    "same_task": false
+  },
+  {
+    "display_id": "T277",
+    "previous_task": "smith-jsvine__pdfplumber.02ff4313.func_pm_ctrl_invert_if__w7c4tpz4",
+    "current_task": "pro-protonmail__webclients-cfd7571485186049c10c822f214d474f1edde8d1",
+    "same_task": false
+  },
+  {
+    "display_id": "T278",
+    "previous_task": "smith-cknd__stackprinter.219fcc52.combine_file__eusfx4hz",
+    "current_task": "pro-protonmail__webclients-f161c10cf7d31abf82e8d64d7a99c9fac5acfa18",
+    "same_task": false
+  },
+  {
+    "display_id": "T279",
+    "previous_task": "smith-hips__autograd.ac044f0d.lm_rewrite__x43lsuap",
+    "current_task": "pro-qutebrowser__qutebrowser-0d2afd58f3d0e34af21cee7d8a3fc9d855594e9f-vnan",
+    "same_task": false
+  },
+  {
+    "display_id": "T280",
+    "previous_task": "denovo-evergreen-ci_evergreen.py_pr138",
+    "current_task": "pro-qutebrowser__qutebrowser-8d05f0282a271bfd45e614238bd1b555c58b3fc1-v35616345bb8052ea303186706cec663146f0f184",
+    "same_task": false
+  },
+  {
+    "display_id": "T281",
+    "previous_task": "denovo-ofek_msgspec-click_pr3",
+    "current_task": "pro-qutebrowser__qutebrowser-96b997802e942937e81d2b8a32d08f00d3f4bc4e-v5fc38aaf22415ab0b70567368332beee7955b367",
+    "same_task": false
+  },
+  {
+    "display_id": "T282",
+    "previous_task": "denovo-python-lsp_pylsp-mypy_pr108",
+    "current_task": "pro-qutebrowser__qutebrowser-9b71c1ea67a9e7eb70dd83214d881c2031db6541-v363c8a7e5ccdf6968fc7ab84a2053ac78036691d",
+    "same_task": false
+  },
+  {
+    "display_id": "T283",
+    "previous_task": "smith-gruns__furl.da386f68.func_basic__3r8o0mph",
+    "current_task": "smith-gruns__furl.da386f68.func_basic__3r8o0mph",
+    "same_task": true
+  },
+  {
+    "display_id": "T284",
+    "previous_task": "smith-pyparsing__pyparsing.533adf47.func_basic__2bzkfgau",
+    "current_task": "pro-qutebrowser__qutebrowser-c09e1439f145c66ee3af574386e277dd2388d094-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+    "same_task": false
+  },
+  {
+    "display_id": "T285",
+    "previous_task": "smith-gruns__furl.da386f68.func_basic__affh6me1",
+    "current_task": "smith-gruns__furl.da386f68.func_basic__affh6me1",
+    "same_task": true
+  },
+  {
+    "display_id": "T286",
+    "previous_task": "denovo-aws-samples_amazon-textract-response-parser_pr181",
+    "current_task": "denovo-aws-samples_amazon-textract-response-parser_pr181",
+    "same_task": true
+  },
+  {
+    "display_id": "T287",
+    "previous_task": "smith-jsvine__pdfplumber.02ff4313.lm_rewrite__yr6s42or",
+    "current_task": "smith-jsvine__pdfplumber.02ff4313.lm_rewrite__yr6s42or",
+    "same_task": true
+  },
+  {
+    "display_id": "T288",
+    "previous_task": "smith-cknd__stackprinter.219fcc52.func_pm_remove_cond__tbtz9a36",
+    "current_task": "pro-qutebrowser__qutebrowser-f91ace96223cac8161c16dd061907e138fe85111-v059c6fdc75567943479b23ebca7c07b5e9a7f34c",
+    "same_task": false
+  },
+  {
+    "display_id": "T289",
+    "previous_task": "smith-scrapy__scrapy.35212ec5.pr_6542",
+    "current_task": "pro-qutebrowser__qutebrowser-fea33d607fde83cf505b228238cf365936437a63-v9f8e9d96c85c85a605e382f1510bd08563afc566",
+    "same_task": false
+  },
+  {
+    "display_id": "T290",
+    "previous_task": "denovo-mivek_python-metar-taf-parser_pr73",
+    "current_task": "pro-tutao__tutanota-51818218c6ae33de00cbea3a4d30daac8c34142e-vc4e41fd0029957297843cb9dec4a25c7c756f029",
+    "same_task": false
+  },
+  {
+    "display_id": "T291",
+    "previous_task": "smith-pyparsing__pyparsing.533adf47.func_basic__5issabxs",
+    "current_task": "scicode-17",
+    "same_task": false
+  },
+  {
+    "display_id": "T292",
+    "previous_task": "denovo-kludex_mangum_pr280",
+    "current_task": "scicode-18",
+    "same_task": false
+  },
+  {
+    "display_id": "T293",
+    "previous_task": "smith-instagram__monkeytype.70c3acf6.pr_217",
+    "current_task": "scicode-24",
+    "same_task": false
+  },
+  {
+    "display_id": "T294",
+    "previous_task": "denovo-fohrloop_wakepy_pr479",
+    "current_task": "denovo-fohrloop_wakepy_pr479",
+    "same_task": true
+  },
+  {
+    "display_id": "T295",
+    "previous_task": "smith-instagram__monkeytype.70c3acf6.func_pm_op_change_const__zg2496rz",
+    "current_task": "scicode-45",
+    "same_task": false
+  },
+  {
+    "display_id": "T296",
+    "previous_task": "smith-jsvine__pdfplumber.02ff4313.lm_rewrite__ufb03gh2",
+    "current_task": "scicode-54",
+    "same_task": false
+  },
+  {
+    "display_id": "T297",
+    "previous_task": "smith-instagram__monkeytype.70c3acf6.func_pm_op_change__hi4uofav",
+    "current_task": "scicode-55",
+    "same_task": false
+  },
+  {
+    "display_id": "T298",
+    "previous_task": "denovo-kpfleming_jinjanator-plugins_pr29",
+    "current_task": "scicode-58",
+    "same_task": false
+  },
+  {
+    "display_id": "T299",
+    "previous_task": "denovo-dhatim_python-license-check_pr125",
+    "current_task": "denovo-dhatim_python-license-check_pr125",
+    "same_task": true
+  },
+  {
+    "display_id": "T300",
+    "previous_task": "smith-facebookresearch__fvcore.a491d5b9.lm_rewrite__xf1uoaqp",
+    "current_task": "scicode-8",
+    "same_task": false
+  }
+]

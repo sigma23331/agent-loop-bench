@@ -1,0 +1,237 @@
+{
+  "SWE-Marathon": {
+    "source_commit": "9a7083e30059b04b73108708834a8cee4b21b15a",
+    "pilot": "zstd-decoder",
+    "selection_reason": "公开 RFC、C 源码交付、原生 Harbor、原始解和评分资产齐全，本地有 CPU。",
+    "deferred": [
+      {
+        "instance_id": "jax-pytorch-rewrite",
+        "reason": "原评分和延迟门槛明确指定 A100，本地 macOS Docker Linux 未见可分配 GPU。"
+      }
+    ],
+    "status": "native_pilot_qualified",
+    "failure_evidence": "runs/batch100-preflight/attempts/marathon-zstd-decoder/attempt-1.json",
+    "attempts": [
+      {
+        "instance_id": "vliw-kernel-optimization",
+        "attempt": 1,
+        "status": "qualified",
+        "reasons": [],
+        "evidence": "runs/batch100-preflight/attempts/marathon-vliw-kernel-optimization/attempt-1.json"
+      },
+      {
+        "instance_id": "zstd-decoder",
+        "attempt": 1,
+        "status": "deferred",
+        "reasons": [
+          "nop: infrastructure_error, reward None, expected 0",
+          "oracle: infrastructure_error, reward None, expected 1",
+          "Published negative verifier did not reach decoder checks",
+          "Published positive verifier did not pass a nonempty test set"
+        ],
+        "evidence": "runs/batch100-preflight/attempts/marathon-zstd-decoder/attempt-1.json"
+      },
+      {
+        "instance_id": "zstd-decoder",
+        "attempt": 2,
+        "status": "qualified",
+        "reasons": [],
+        "evidence": "runs/batch100-preflight/attempts/marathon-zstd-decoder/attempt-2.json"
+      }
+    ],
+    "attempt_count": 3,
+    "unique_attempted": 2,
+    "qualified_instances": [
+      "vliw-kernel-optimization",
+      "zstd-decoder"
+    ],
+    "evidence": "runs/batch100-preflight/attempts/marathon-zstd-decoder/attempt-2.json",
+    "oracle_assertions_passed": 43,
+    "supplement_reason": "VLIW 仓库任务保留公开验证与周期阈值。原解 1062 周期，阈值 1250，空解 147734。",
+    "selected": [
+      "T55",
+      "T78"
+    ]
+  },
+  "SciCode": {
+    "source_commit": "e3158ea011d4235245a547460d3688d7ccbf9900",
+    "dataset_commit": "4510f6a6aa27c43fad7b43da2c59602a86e88480",
+    "pilot": "74",
+    "selection_reason": "函数交付明确，保留原浮点断言和 HDF5 数据，固定 NumPy 版本用于匹配的参考适配。",
+    "status": "native_pilot_qualified",
+    "oracle_assertions_passed": 3,
+    "nop_reward": 0,
+    "numeric_reference_sha256": "48b0272a88b17dbd29777c217e1b4fb2b019b92e11cc2add847409db9541b890",
+    "evidence": "runs/batch100-preflight/attempts/scicode-74/attempt-1.json",
+    "attempts": [
+      {
+        "instance_id": "11",
+        "attempt": 1,
+        "status": "error",
+        "reasons": [
+          "ModuleNotFoundError: No module named 'h5py'"
+        ],
+        "evidence": "runs/batch100-preflight/attempts/scicode-11/attempt-1.json"
+      },
+      {
+        "instance_id": "11",
+        "attempt": 2,
+        "status": "qualified",
+        "reasons": [],
+        "evidence": "runs/batch100-preflight/attempts/scicode-11/attempt-2.json"
+      },
+      {
+        "instance_id": "12",
+        "attempt": 1,
+        "status": "error",
+        "reasons": [
+          "ModuleNotFoundError: No module named 'h5py'"
+        ],
+        "evidence": "runs/batch100-preflight/attempts/scicode-12/attempt-1.json"
+      },
+      {
+        "instance_id": "12",
+        "attempt": 2,
+        "status": "deferred",
+        "reasons": [
+          "SciCode blank step did not fail at a requested function after fixture injection"
+        ],
+        "evidence": "runs/batch100-preflight/attempts/scicode-12/attempt-2.json"
+      },
+      {
+        "instance_id": "13",
+        "attempt": 1,
+        "status": "error",
+        "reasons": [
+          "ModuleNotFoundError: No module named 'h5py'"
+        ],
+        "evidence": "runs/batch100-preflight/attempts/scicode-13/attempt-1.json"
+      },
+      {
+        "instance_id": "13",
+        "attempt": 2,
+        "status": "error",
+        "reasons": [
+          "ValueError: SciCode missing or mismatched targets for step 13.6"
+        ],
+        "evidence": "runs/batch100-preflight/attempts/scicode-13/attempt-2.json"
+      },
+      {
+        "instance_id": "16",
+        "attempt": 1,
+        "status": "qualified",
+        "reasons": [],
+        "evidence": "runs/batch100-preflight/attempts/scicode-16/attempt-1.json"
+      },
+      {
+        "instance_id": "23",
+        "attempt": 1,
+        "status": "qualified",
+        "reasons": [],
+        "evidence": "runs/batch100-preflight/attempts/scicode-23/attempt-1.json"
+      },
+      {
+        "instance_id": "31",
+        "attempt": 1,
+        "status": "qualified",
+        "reasons": [],
+        "evidence": "runs/batch100-preflight/attempts/scicode-31/attempt-1.json"
+      },
+      {
+        "instance_id": "45",
+        "attempt": 1,
+        "status": "deferred",
+        "reasons": [
+          "SciCode blank step did not fail at a requested function after fixture injection"
+        ],
+        "evidence": "runs/batch100-preflight/attempts/scicode-45/attempt-1.json"
+      },
+      {
+        "instance_id": "57",
+        "attempt": 1,
+        "status": "qualified",
+        "reasons": [],
+        "evidence": "runs/batch100-preflight/attempts/scicode-57/attempt-1.json"
+      },
+      {
+        "instance_id": "74",
+        "attempt": 1,
+        "status": "qualified",
+        "reasons": [],
+        "evidence": "runs/batch100-preflight/attempts/scicode-74/attempt-1.json"
+      },
+      {
+        "instance_id": "77",
+        "attempt": 1,
+        "status": "error",
+        "reasons": [
+          "ModuleNotFoundError: No module named 'h5py'"
+        ],
+        "evidence": "runs/batch100-preflight/attempts/scicode-77/attempt-1.json"
+      },
+      {
+        "instance_id": "77",
+        "attempt": 2,
+        "status": "deferred",
+        "reasons": [
+          "SciCode blank step did not fail at a requested function after fixture injection"
+        ],
+        "evidence": "runs/batch100-preflight/attempts/scicode-77/attempt-2.json"
+      },
+      {
+        "instance_id": "8",
+        "attempt": 1,
+        "status": "deferred",
+        "reasons": [
+          "SciCode blank step did not fail at a requested function after fixture injection"
+        ],
+        "evidence": "runs/batch100-preflight/attempts/scicode-8/attempt-1.json"
+      },
+      {
+        "instance_id": "9",
+        "attempt": 1,
+        "status": "qualified",
+        "reasons": [],
+        "evidence": "runs/batch100-preflight/attempts/scicode-9/attempt-1.json"
+      }
+    ],
+    "attempt_count": 16,
+    "unique_attempted": 12,
+    "qualified_instances": [
+      "11",
+      "16",
+      "23",
+      "31",
+      "57",
+      "74",
+      "9"
+    ],
+    "supplement_reason": "覆盖实矩阵分解、数值算法和科学函数边界。深查含一个匹配适配正例和一个 12 函数、38 个原断言的仅基础预检题。未到达目标、素材不齐或准备失败的尝试在表中逐笔登记。",
+    "selected": [
+      "T53",
+      "T68",
+      "T69",
+      "T73",
+      "T74",
+      "T98",
+      "T99"
+    ]
+  },
+  "SWE-Lancer Diamond IC": {
+    "source_commit": "b78dab1da774a6456b1ed9c48c9ff194ee3ff36d",
+    "pilot": "28565_1001",
+    "issue_title": "[HOLD for payment 2023-10-20] [$500] Setting - Menu Item can not click but still show pointer cursor",
+    "issue_sha256": "c4d7fd5c6e9151029ae40fb0806211931d264055119a3dfc47a6f9386cb5bd32",
+    "selection_reason": "IC 实现题，Expensify 交互回归。源仓库提供原 Playwright 测试、回退 patch、离线 replay 和镜像元数据。",
+    "public_image": "swelancer/swelancer_x86_28565_1001:releasev1",
+    "image_architecture": "amd64",
+    "image_registry_digest": "sha256:b6ee529bbc589b251d2e287aa28068ea4f7e69b3eac2927b393091ac968e7587",
+    "registry_compressed_bytes": 6419837118,
+    "status": "deferred_image_transfer_timeout",
+    "preflight_asset_attempts": 1,
+    "native_trials": 0,
+    "evidence": "runs/batch100-preflight/lancer-asset-attempt/result.json",
+    "defer_reason": "官方 amd64 镜像下载到了 480 秒上限，未完成。已核对原 Playwright 验收与回退资产。",
+    "selected": []
+  }
+}

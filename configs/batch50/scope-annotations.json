@@ -1,0 +1,262 @@
+[
+  {
+    "benchmark": "LongCLI-Bench",
+    "instance_id": "61810_util",
+    "difficulty": "medium",
+    "difficulty_confidence": "low",
+    "determination_method": "instruction_scope_annotation",
+    "reason": "实现sleep、pingpong、primes、find、xargs等多个用户态工具，涉及进程、管道及文件遍历；工作分布在多个程序。",
+    "instruction_sha256": "6412eaf4cd6ff98e5f12c946cd1258cc2137e5f7d0c1f56bb11bf7b2ae7437e6",
+    "instruction_headings": [
+      "Lab: Xv6 and Unix utilities",
+      "Boot xv6 ",
+      "sleep",
+      "pingpong",
+      "primes",
+      "find",
+      "xargs",
+      "Submit the lab",
+      "Time spent",
+      "Answers",
+      "Score"
+    ],
+    "mentioned_file_references": [
+      "kernel/entry.S",
+      "kernel/param.h",
+      "kernel/start.c",
+      "kernel/sysproc.c",
+      "user/echo.c",
+      "user/find.c",
+      "user/grep.c",
+      "user/ls.c",
+      "user/pingpong.c",
+      "user/primes.c",
+      "user/printf.c",
+      "user/rm.c",
+      "user/sleep.c",
+      "user/ulib.c",
+      "user/umalloc.c",
+      "user/user.h",
+      "user/usys.S",
+      "user/xargs.c"
+    ],
+    "model_results_used": false,
+    "note": "题面路径引用不是必须改动的文件数；系统题TODO为零不表示简单。"
+  },
+  {
+    "benchmark": "LongCLI-Bench",
+    "instance_id": "61810_syscall",
+    "difficulty": "medium",
+    "difficulty_confidence": "low",
+    "determination_method": "instruction_scope_annotation",
+    "reason": "新增trace与sysinfo，连接用户接口、系统调用分派和进程／内存信息采集。",
+    "instruction_sha256": "cd017296ab6648dd367b9b0ceff87361cf8dd123ca564ba32863b40a26e2a2d2",
+    "instruction_headings": [
+      "Lab: system calls",
+      "Using gdb",
+      "System call tracing ",
+      "Sysinfo",
+      "Submit the lab",
+      "Time spent",
+      "Answers",
+      "Score"
+    ],
+    "mentioned_file_references": [
+      "kernel/file.c",
+      "kernel/kalloc.c",
+      "kernel/proc.c",
+      "kernel/proc.h",
+      "kernel/syscall.c",
+      "kernel/syscall.h",
+      "kernel/sysfile.c",
+      "kernel/sysinfo.h",
+      "kernel/sysproc.c",
+      "user/initcode.S",
+      "user/sysinfotest.c",
+      "user/trace.c",
+      "user/user.h",
+      "user/usys.S"
+    ],
+    "model_results_used": false,
+    "note": "题面路径引用不是必须改动的文件数；系统题TODO为零不表示简单。"
+  },
+  {
+    "benchmark": "LongCLI-Bench",
+    "instance_id": "61810_pgtbl",
+    "difficulty": "hard",
+    "difficulty_confidence": "low",
+    "determination_method": "instruction_scope_annotation",
+    "reason": "同时处理加速系统调用的共享页、页表遍历输出与页面访问位检测，涉及用户／内核地址空间和页表状态。",
+    "instruction_sha256": "f98c6e6bc8e3351a67f2ab79e265460e565f987990938aed729d490d7eb0b10f",
+    "instruction_headings": [
+      "Lab: page tables",
+      "Speed up system calls",
+      "Print a page table",
+      "Detect which pages have been accessed",
+      "Submit the lab",
+      "Time spent",
+      "Answers",
+      "Score"
+    ],
+    "mentioned_file_references": [
+      "kernel/defs.h",
+      "kernel/kalloc.c",
+      "kernel/memlayout.h",
+      "kernel/proc.c",
+      "kernel/riscv.h",
+      "kernel/sysproc.c",
+      "kernel/vm.c",
+      "user/pgtbltest.c"
+    ],
+    "model_results_used": false,
+    "note": "题面路径引用不是必须改动的文件数；系统题TODO为零不表示简单。"
+  },
+  {
+    "benchmark": "LongCLI-Bench",
+    "instance_id": "61810_cow",
+    "difficulty": "hard",
+    "difficulty_confidence": "low",
+    "determination_method": "instruction_scope_annotation",
+    "reason": "实现写时复制fork，协调共享页、写入缺页处理、物理页引用与释放，以及内核写用户内存的行为。",
+    "instruction_sha256": "ecdb0bdafdae219e0d281016cffdc22cac3870880fdbbc15ea0ecceb6ef43e09",
+    "instruction_headings": [
+      "Lab: Copy-on-Write Fork for xv6",
+      "The problem",
+      "The solution",
+      "Implement copy-on-write fork",
+      "Submit the lab",
+      "Time spent",
+      "Answers",
+      "Score"
+    ],
+    "mentioned_file_references": [
+      "kernel/riscv.h",
+      "user/cowtest.c"
+    ],
+    "model_results_used": false,
+    "note": "题面路径引用不是必须改动的文件数；系统题TODO为零不表示简单。"
+  },
+  {
+    "benchmark": "LongCLI-Bench",
+    "instance_id": "61810_traps",
+    "difficulty": "hard",
+    "difficulty_confidence": "low",
+    "determination_method": "instruction_scope_annotation",
+    "reason": "实现栈回溯与定时alarm，涉及陷阱入口、寄存器保存恢复、系统调用及中断后恢复执行。",
+    "instruction_sha256": "586eba0c67e26b583ddc6fcab70852c7cce39544b4f90242ea537e38aac61087",
+    "instruction_headings": [
+      "Lab: traps",
+      "RISC-V assembly ",
+      "Backtrace",
+      "Alarm",
+      "test0: invoke handler",
+      "test1/test2()/test3(): resume interrupted code",
+      "Submit the lab",
+      "Time spent",
+      "Answers",
+      "Score"
+    ],
+    "mentioned_file_references": [
+      "kernel/defs.h",
+      "kernel/printf.c",
+      "kernel/proc.h",
+      "kernel/riscv.h",
+      "kernel/syscall.c",
+      "kernel/syscall.h",
+      "kernel/sysproc.c",
+      "kernel/trampoline.S",
+      "kernel/trap.c",
+      "user/alarmtest.c",
+      "user/call.c",
+      "user/user.h",
+      "user/usys.S"
+    ],
+    "model_results_used": false,
+    "note": "题面路径引用不是必须改动的文件数；系统题TODO为零不表示简单。"
+  },
+  {
+    "benchmark": "LongCLI-Bench",
+    "instance_id": "61810_lock",
+    "difficulty": "hard",
+    "difficulty_confidence": "low",
+    "determination_method": "instruction_scope_annotation",
+    "reason": "优化多核内存分配和buffer cache锁，兼顾竞争、并行性与缓存／分配正确性。",
+    "instruction_sha256": "1ac4094b61127d7c9cf67d060237629f1dfc125a94930a39952d54d777ccddf8",
+    "instruction_headings": [
+      "Lab: locks",
+      "Memory allocator",
+      "Buffer cache",
+      "Submit the lab",
+      "Time spent",
+      "Answers",
+      "Score"
+    ],
+    "mentioned_file_references": [
+      "kernel/bio.c",
+      "kernel/kalloc.c",
+      "kernel/kcsan.c",
+      "kernel/param.h",
+      "kernel/proc.c",
+      "kernel/sprintf.c",
+      "kernel/syscall.c",
+      "kernel/sysproc.c",
+      "kernel/vm.c"
+    ],
+    "model_results_used": false,
+    "note": "题面路径引用不是必须改动的文件数；系统题TODO为零不表示简单。"
+  },
+  {
+    "benchmark": "LongCLI-Bench",
+    "instance_id": "61810_fs",
+    "difficulty": "hard",
+    "difficulty_confidence": "low",
+    "determination_method": "instruction_scope_annotation",
+    "reason": "实现大文件块映射和符号链接，涉及磁盘布局、块回收、路径解析及系统调用行为。",
+    "instruction_sha256": "e9bd1d7dc90ac1f909a255ea45d9e499a4dacc33c476d84969d7f9b4e4aede7c",
+    "instruction_headings": [
+      "Lab: file system",
+      "Large files",
+      "Preliminaries",
+      "What to Look At",
+      "Your Job",
+      "Symbolic links",
+      "Your job",
+      "Submit the lab",
+      "Time spent",
+      "Answers",
+      "Score"
+    ],
+    "mentioned_file_references": [
+      "kernel/fcntl.h",
+      "kernel/param.h",
+      "kernel/stat.h",
+      "kernel/sysfile.c",
+      "user/symlinktest.c",
+      "user/user.h"
+    ],
+    "model_results_used": false,
+    "note": "题面路径引用不是必须改动的文件数；系统题TODO为零不表示简单。"
+  },
+  {
+    "benchmark": "LongCLI-Bench",
+    "instance_id": "61810_mmap",
+    "difficulty": "hard",
+    "difficulty_confidence": "low",
+    "determination_method": "instruction_scope_annotation",
+    "reason": "实现文件内存映射，协调VMA、延迟缺页加载、取消映射／写回及进程生命周期。",
+    "instruction_sha256": "8b533185388b4b060a9ac1b0ec17b659b9ce6ca27b28842a460bfe9437d535e8",
+    "instruction_headings": [
+      "Lab: mmap",
+      "Submit the lab",
+      "Time spent",
+      "Answers",
+      "Score"
+    ],
+    "mentioned_file_references": [
+      "kernel/fcntl.h",
+      "user/mmaptest.c"
+    ],
+    "model_results_used": false,
+    "note": "题面路径引用不是必须改动的文件数；系统题TODO为零不表示简单。"
+  }
+]

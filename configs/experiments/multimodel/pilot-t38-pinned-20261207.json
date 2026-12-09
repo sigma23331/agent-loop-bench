@@ -1,0 +1,12 @@
+{
+  "kind": "frozen",
+  "tasks": [
+    {
+      "id": "T38",
+      "package_sha256": "df053724c88fae0b61f76ed28d8a8684a5cc7d1cae35778a44ffc2f3f19a2167",
+      "scoring_note": "",
+      "historical_observations": [],
+      "agent_image_id": "sha256:714678e8c536e49c8d0aed3aa282e5a64ca9c036b34ff0c18a95fa0bc47c1c78"
+    }
+  ]
+}

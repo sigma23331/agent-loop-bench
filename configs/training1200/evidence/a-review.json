@@ -1,0 +1,70 @@
+{
+  "count": 31,
+  "benchmarks": {
+    "CodeCrafters": 7,
+    "freeCodeCamp": 10,
+    "Stanford CS106L": 2,
+    "PingCAP Talent Plan": 2,
+    "Mini LSM Workbook": 1,
+    "C/C++ Systems Training": 2,
+    "Udacity Starter Projects": 1,
+    "Udacity AIND": 2,
+    "Flatiron School Labs": 1,
+    "UC Berkeley CS186": 1,
+    "Exercism Rust Projects": 1,
+    "Exercism Go Projects": 1
+  },
+  "difficulty": {
+    "hard": 17,
+    "medium": 14
+  },
+  "repository_counts": {
+    "codecrafters-io/build-your-own-redis": 1,
+    "codecrafters-io/build-your-own-sqlite": 1,
+    "codecrafters-io/build-your-own-git": 1,
+    "codecrafters-io/build-your-own-http-server": 1,
+    "codecrafters-io/build-your-own-dns-server": 1,
+    "codecrafters-io/build-your-own-kafka": 1,
+    "codecrafters-io/build-your-own-bittorrent": 1,
+    "freeCodeCamp/boilerplate-budget-app": 1,
+    "freeCodeCamp/boilerplate-polygon-area-calculator": 1,
+    "freeCodeCamp/boilerplate-probability-calculator": 1,
+    "freeCodeCamp/boilerplate-page-view-time-series-visualizer": 1,
+    "freeCodeCamp/boilerplate-project-metricimpconverter": 1,
+    "freeCodeCamp/boilerplate-project-issuetracker": 1,
+    "freeCodeCamp/boilerplate-project-exercisetracker": 1,
+    "freeCodeCamp/boilerplate-project-sudoku-solver": 1,
+    "freeCodeCamp/boilerplate-project-american-british-english-translator": 1,
+    "freeCodeCamp/boilerplate-project-urlshortener": 1,
+    "cs106l/cs106l-assignments": 2,
+    "pingcap/talent-plan": 2,
+    "skyzh/mini-lsm": 1,
+    "yuddy-s/learn-cpp": 2,
+    "udacity/cd14599-project-starter": 1,
+    "udacity/AIND-Planning": 1,
+    "udacity/AIND-Recognizer": 1,
+    "learn-co-curriculum/react-hooks-information-flow-lab": 1,
+    "berkeley-cs186/fa26-rookiedb": 1,
+    "exercism/rust": 1,
+    "exercism/go": 1
+  },
+  "runtime_tests_run": 0,
+  "image_layers_downloaded": 0,
+  "trajectories_generated": 0,
+  "exclusions": [
+    {
+      "instance_id": "fcc-boilerplate-project-messageboard",
+      "status": "excluded_source_check",
+      "reason": "Official public assertion page absent or ambiguous"
+    }
+  ],
+  "cleanup": {
+    "scratch_dir": "/private/tmp/train116-a",
+    "temporary_files_removed": 23128,
+    "logical_bytes_removed": 122247266,
+    "training_set_sha256": "0c290bd7b0eb36dbb650061c7e4c6e7bfd6229be091ec9942ac5f334f450d9fa",
+    "runtime_tasks_executed": 0,
+    "images_built_or_pulled": 0,
+    "trajectories_generated": 0
+  }
+}

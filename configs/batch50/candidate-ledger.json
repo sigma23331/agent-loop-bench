@@ -1,0 +1,4266 @@
+[
+  {
+    "task_id": "evo-dask__dask_2023.6.1_2023.7.0",
+    "benchmark": "SWE-EVO",
+    "instance_id": "dask__dask_2023.6.1_2023.7.0",
+    "task_path": "tasks/batch50/evo-dask__dask_2023.6.1_2023.7.0",
+    "reference_available": true,
+    "reference_kind": "official_patch",
+    "attempt": 4,
+    "preflight_status": "excluded_or_pending_correction",
+    "eligible": false,
+    "reasons": [
+      "Reference did not pass"
+    ],
+    "model_calls": 0,
+    "controls": {
+      "oracle": {
+        "summary": "runs/batch50-preflight/evo-dask__dask_2023.6.1_2023.7.0/attempt-4/oracle/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      },
+      "nop": {
+        "summary": "runs/batch50-preflight/evo-dask__dask_2023.6.1_2023.7.0/attempt-4/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "reference_failed",
+    "repository": "dask/dask",
+    "task_form": "repository_evolution",
+    "difficulty": "medium",
+    "difficulty_confidence": "medium",
+    "metrics": {
+      "patch_files": 9,
+      "patch_directories": 6,
+      "patch_added_lines": 101,
+      "patch_removed_lines": 24,
+      "patch_lines": 125,
+      "patch_file_paths": [
+        "dask/array/stats.py",
+        "dask/base.py",
+        "dask/cli.py",
+        "dask/dataframe/core.py",
+        "dask/dataframe/io/io.py",
+        "dask/dataframe/partitionquantiles.py",
+        "docs/source/array-chunks.rst",
+        "docs/source/changelog.rst",
+        "pyproject.toml"
+      ],
+      "prompt_characters": 930,
+      "explicit_api_definitions": 0,
+      "authored_patch_file_count": 7,
+      "authored_patch_directory_count": 5,
+      "authored_patch_added_lines": 68,
+      "authored_patch_removed_lines": 24,
+      "authored_patch_lines": 92,
+      "authored_patch_file_paths": [
+        "dask/array/stats.py",
+        "dask/base.py",
+        "dask/cli.py",
+        "dask/dataframe/core.py",
+        "dask/dataframe/io/io.py",
+        "dask/dataframe/partitionquantiles.py",
+        "pyproject.toml"
+      ],
+      "excluded_patch_lines_by_role": {
+        "tests_docs": 33,
+        "bundled_vendor": 0,
+        "dependency_metadata": 0,
+        "generated": 0
+      },
+      "authored_lines_are_not_sloc": true,
+      "raw_non_test_patch_file_count": 7
+    },
+    "selection_hash": "5be833976861c666fb05e233c4ecf583519540ed1d707d7c3458a5255aaa36ba",
+    "selection_status": "deferred_preflight"
+  },
+  {
+    "task_id": "evo-dask__dask_2023.8.0_2023.8.1",
+    "benchmark": "SWE-EVO",
+    "instance_id": "dask__dask_2023.8.0_2023.8.1",
+    "task_path": "tasks/batch50/evo-dask__dask_2023.8.0_2023.8.1",
+    "reference_available": true,
+    "reference_kind": "official_patch",
+    "attempt": 3,
+    "preflight_status": "excluded_or_pending_correction",
+    "eligible": false,
+    "reasons": [
+      "Reference did not pass"
+    ],
+    "model_calls": 0,
+    "controls": {
+      "oracle": {
+        "summary": "runs/batch50-preflight/evo-dask__dask_2023.8.0_2023.8.1/attempt-3/oracle/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      },
+      "nop": {
+        "summary": "runs/batch50-preflight/evo-dask__dask_2023.8.0_2023.8.1/attempt-3/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "reference_failed",
+    "repository": "dask/dask",
+    "task_form": "repository_evolution",
+    "difficulty": "medium",
+    "difficulty_confidence": "medium",
+    "metrics": {
+      "patch_files": 7,
+      "patch_directories": 5,
+      "patch_added_lines": 138,
+      "patch_removed_lines": 32,
+      "patch_lines": 170,
+      "patch_file_paths": [
+        "dask/dataframe/backends.py",
+        "dask/dataframe/core.py",
+        "dask/dataframe/groupby.py",
+        "dask/dataframe/io/csv.py",
+        "dask/system.py",
+        "docs/source/changelog.rst",
+        "pyproject.toml"
+      ],
+      "prompt_characters": 757,
+      "explicit_api_definitions": 0,
+      "authored_patch_file_count": 6,
+      "authored_patch_directory_count": 4,
+      "authored_patch_added_lines": 114,
+      "authored_patch_removed_lines": 32,
+      "authored_patch_lines": 146,
+      "authored_patch_file_paths": [
+        "dask/dataframe/backends.py",
+        "dask/dataframe/core.py",
+        "dask/dataframe/groupby.py",
+        "dask/dataframe/io/csv.py",
+        "dask/system.py",
+        "pyproject.toml"
+      ],
+      "excluded_patch_lines_by_role": {
+        "tests_docs": 24,
+        "bundled_vendor": 0,
+        "dependency_metadata": 0,
+        "generated": 0
+      },
+      "authored_lines_are_not_sloc": true,
+      "raw_non_test_patch_file_count": 6
+    },
+    "selection_hash": "19876b9bc8f6084150c1f0bd3573185d507a5f2cf76755202b57a5ada5a3c24d",
+    "selection_status": "deferred_preflight"
+  },
+  {
+    "task_id": "evo-psf__requests_v2.27.0_v2.27.1",
+    "benchmark": "SWE-EVO",
+    "instance_id": "psf__requests_v2.27.0_v2.27.1",
+    "task_path": "tasks/batch50/evo-psf__requests_v2.27.0_v2.27.1",
+    "reference_available": true,
+    "reference_kind": "official_patch",
+    "attempt": 3,
+    "preflight_status": "runnable_candidate",
+    "eligible": true,
+    "reasons": [],
+    "model_calls": 0,
+    "controls": {
+      "oracle": {
+        "summary": "runs/batch50-preflight/evo-psf__requests_v2.27.0_v2.27.1/attempt-3/oracle/summary.json",
+        "reward": 1.0,
+        "status": "completed"
+      },
+      "nop": {
+        "summary": "runs/batch50-preflight/evo-psf__requests_v2.27.0_v2.27.1/attempt-3/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "reference_passed",
+    "repository": "psf/requests",
+    "task_form": "repository_evolution",
+    "difficulty": "easy",
+    "difficulty_confidence": "medium",
+    "metrics": {
+      "patch_files": 3,
+      "patch_directories": 2,
+      "patch_added_lines": 14,
+      "patch_removed_lines": 2,
+      "patch_lines": 16,
+      "patch_file_paths": [
+        "HISTORY.md",
+        "requests/__version__.py",
+        "requests/utils.py"
+      ],
+      "prompt_characters": 155,
+      "explicit_api_definitions": 0,
+      "authored_patch_file_count": 2,
+      "authored_patch_directory_count": 1,
+      "authored_patch_added_lines": 6,
+      "authored_patch_removed_lines": 2,
+      "authored_patch_lines": 8,
+      "authored_patch_file_paths": [
+        "requests/__version__.py",
+        "requests/utils.py"
+      ],
+      "excluded_patch_lines_by_role": {
+        "tests_docs": 8,
+        "bundled_vendor": 0,
+        "dependency_metadata": 0,
+        "generated": 0
+      },
+      "authored_lines_are_not_sloc": true,
+      "raw_non_test_patch_file_count": 3
+    },
+    "selection_hash": "669c4f1d2d06d9a5d7aae1e5a5f7174bb3b3a712466fe5a3fca5508efcdcff8e",
+    "display_id": "T05",
+    "category_ids": [
+      "NET",
+      "NET.http",
+      "NET.http.url"
+    ],
+    "category_labels": [
+      "网络协议、Web框架与接口",
+      "HTTP与URL",
+      "URL处理"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "SWE-EVO"
+    ],
+    "repository_family": "psf/requests",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。",
+    "model_calibration": "not_run",
+    "selection_status": "selected"
+  },
+  {
+    "task_id": "evo-pydantic__pydantic_v2.6.0b1_v2.6.0",
+    "benchmark": "SWE-EVO",
+    "instance_id": "pydantic__pydantic_v2.6.0b1_v2.6.0",
+    "task_path": "tasks/batch50/evo-pydantic__pydantic_v2.6.0b1_v2.6.0",
+    "reference_available": true,
+    "reference_kind": "official_patch",
+    "attempt": 3,
+    "preflight_status": "runnable_candidate",
+    "eligible": true,
+    "reasons": [],
+    "model_calls": 0,
+    "controls": {
+      "oracle": {
+        "summary": "runs/batch50-preflight/evo-pydantic__pydantic_v2.6.0b1_v2.6.0/attempt-3/oracle/summary.json",
+        "reward": 1.0,
+        "status": "completed"
+      },
+      "nop": {
+        "summary": "runs/batch50-preflight/evo-pydantic__pydantic_v2.6.0b1_v2.6.0/attempt-3/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "reference_passed",
+    "repository": "pydantic/pydantic",
+    "task_form": "repository_evolution",
+    "difficulty": "medium",
+    "difficulty_confidence": "medium",
+    "metrics": {
+      "patch_files": 5,
+      "patch_directories": 4,
+      "patch_added_lines": 134,
+      "patch_removed_lines": 4,
+      "patch_lines": 138,
+      "patch_file_paths": [
+        "HISTORY.md",
+        "docs/concepts/pydantic_settings.md",
+        "pydantic/_internal/_generate_schema.py",
+        "pydantic/functional_serializers.py",
+        "pydantic/version.py"
+      ],
+      "prompt_characters": 12810,
+      "explicit_api_definitions": 0,
+      "authored_patch_file_count": 3,
+      "authored_patch_directory_count": 2,
+      "authored_patch_added_lines": 122,
+      "authored_patch_removed_lines": 1,
+      "authored_patch_lines": 123,
+      "authored_patch_file_paths": [
+        "pydantic/_internal/_generate_schema.py",
+        "pydantic/functional_serializers.py",
+        "pydantic/version.py"
+      ],
+      "excluded_patch_lines_by_role": {
+        "tests_docs": 15,
+        "bundled_vendor": 0,
+        "dependency_metadata": 0,
+        "generated": 0
+      },
+      "authored_lines_are_not_sloc": true,
+      "raw_non_test_patch_file_count": 4
+    },
+    "selection_hash": "1a2071f0b9657284f9435f3fa73f77af17ab8ea04941e684e92f804b1e0ecb57",
+    "display_id": "T32",
+    "category_ids": [
+      "UTIL",
+      "UTIL.validation",
+      "UTIL.validation.model_evolution"
+    ],
+    "category_labels": [
+      "通用工具、配置与数据结构",
+      "数据与类型校验",
+      "模型与类型校验演进"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "SWE-EVO"
+    ],
+    "repository_family": "pydantic/pydantic",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。",
+    "model_calibration": "not_run",
+    "selection_status": "selected"
+  },
+  {
+    "task_id": "evo-pydantic__pydantic_v2.7.0_v2.7.1",
+    "benchmark": "SWE-EVO",
+    "instance_id": "pydantic__pydantic_v2.7.0_v2.7.1",
+    "task_path": "tasks/batch50/evo-pydantic__pydantic_v2.7.0_v2.7.1",
+    "reference_available": true,
+    "reference_kind": "official_patch",
+    "attempt": 3,
+    "preflight_status": "excluded_or_pending_correction",
+    "eligible": false,
+    "reasons": [
+      "Reference did not pass"
+    ],
+    "model_calls": 0,
+    "controls": {
+      "oracle": {
+        "summary": "runs/batch50-preflight/evo-pydantic__pydantic_v2.7.0_v2.7.1/attempt-3/oracle/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      },
+      "nop": {
+        "summary": "runs/batch50-preflight/evo-pydantic__pydantic_v2.7.0_v2.7.1/attempt-3/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "reference_failed",
+    "repository": "pydantic/pydantic",
+    "task_form": "repository_evolution",
+    "difficulty": "medium",
+    "difficulty_confidence": "medium",
+    "metrics": {
+      "patch_files": 19,
+      "patch_directories": 5,
+      "patch_added_lines": 254,
+      "patch_removed_lines": 143,
+      "patch_lines": 397,
+      "patch_file_paths": [
+        ".github/workflows/ci.yml",
+        "HISTORY.md",
+        "README.md",
+        "docs/concepts/performance.md",
+        "docs/concepts/serialization.md",
+        "docs/concepts/strict_mode.md",
+        "docs/concepts/type_adapter.md",
+        "pdm.lock",
+        "pydantic/__init__.py",
+        "pydantic/_internal/_generate_schema.py",
+        "pydantic/_internal/_known_annotated_metadata.py",
+        "pydantic/_internal/_std_types_schema.py",
+        "pydantic/aliases.py",
+        "pydantic/json_schema.py",
+        "pydantic/main.py",
+        "pydantic/networks.py",
+        "pydantic/types.py",
+        "pydantic/version.py",
+        "pyproject.toml"
+      ],
+      "prompt_characters": 3231,
+      "explicit_api_definitions": 0,
+      "authored_patch_file_count": 12,
+      "authored_patch_directory_count": 3,
+      "authored_patch_added_lines": 188,
+      "authored_patch_removed_lines": 105,
+      "authored_patch_lines": 293,
+      "authored_patch_file_paths": [
+        "pdm.lock",
+        "pydantic/__init__.py",
+        "pydantic/_internal/_generate_schema.py",
+        "pydantic/_internal/_known_annotated_metadata.py",
+        "pydantic/_internal/_std_types_schema.py",
+        "pydantic/aliases.py",
+        "pydantic/json_schema.py",
+        "pydantic/main.py",
+        "pydantic/networks.py",
+        "pydantic/types.py",
+        "pydantic/version.py",
+        "pyproject.toml"
+      ],
+      "excluded_patch_lines_by_role": {
+        "tests_docs": 104,
+        "bundled_vendor": 0,
+        "dependency_metadata": 0,
+        "generated": 0
+      },
+      "authored_lines_are_not_sloc": true,
+      "raw_non_test_patch_file_count": 14
+    },
+    "selection_hash": "e0997df41c628a8a7ace8b3fe85ab43b2502cafa5f9ead0838750d9cd51a86de",
+    "selection_status": "deferred_preflight"
+  },
+  {
+    "task_id": "feature-pydantic__pydantic.e1dcaf9e.test_deprecated_fields.40a2ec54.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "instance_id": "pydantic__pydantic.e1dcaf9e.test_deprecated_fields.40a2ec54.lv1",
+    "task_path": "tasks/batch50/feature-pydantic__pydantic.e1dcaf9e.test_deprecated_fields.40a2ec54.lv1",
+    "reference_available": true,
+    "reference_kind": "original_complete_base_before_mask",
+    "attempt": 2,
+    "preflight_status": "runnable_candidate",
+    "eligible": true,
+    "reasons": [],
+    "model_calls": 0,
+    "controls": {
+      "oracle": {
+        "summary": "runs/batch50-preflight/feature-pydantic__pydantic.e1dcaf9e.test_deprecated_fields.40a2ec54.lv1/attempt-2/oracle/summary.json",
+        "reward": 1.0,
+        "status": "completed"
+      },
+      "nop": {
+        "summary": "runs/batch50-preflight/feature-pydantic__pydantic.e1dcaf9e.test_deprecated_fields.40a2ec54.lv1/attempt-2/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "reference_passed",
+    "repository": "pydantic/pydantic",
+    "task_form": "repository_feature",
+    "difficulty": "medium",
+    "difficulty_confidence": "medium",
+    "metrics": {
+      "patch_files": 8,
+      "patch_directories": 2,
+      "patch_added_lines": 296,
+      "patch_removed_lines": 296,
+      "patch_lines": 592,
+      "patch_file_paths": [
+        "pydantic/_internal/_decorators.py",
+        "pydantic/_internal/_fields.py",
+        "pydantic/_internal/_generate_schema.py",
+        "pydantic/_internal/_mock_val_ser.py",
+        "pydantic/_internal/_model_construction.py",
+        "pydantic/fields.py",
+        "pydantic/functional_validators.py",
+        "pydantic/json_schema.py"
+      ],
+      "prompt_characters": 17296,
+      "explicit_api_definitions": 15,
+      "authored_patch_file_count": 8,
+      "authored_patch_directory_count": 2,
+      "authored_patch_added_lines": 296,
+      "authored_patch_removed_lines": 296,
+      "authored_patch_lines": 592,
+      "authored_patch_file_paths": [
+        "pydantic/_internal/_decorators.py",
+        "pydantic/_internal/_fields.py",
+        "pydantic/_internal/_generate_schema.py",
+        "pydantic/_internal/_mock_val_ser.py",
+        "pydantic/_internal/_model_construction.py",
+        "pydantic/fields.py",
+        "pydantic/functional_validators.py",
+        "pydantic/json_schema.py"
+      ],
+      "excluded_patch_lines_by_role": {
+        "tests_docs": 0,
+        "bundled_vendor": 0,
+        "dependency_metadata": 0,
+        "generated": 0
+      },
+      "authored_lines_are_not_sloc": true,
+      "raw_non_test_patch_file_count": 8
+    },
+    "selection_hash": "30745e7170caece2dedd1a716034e167058f23af3312789fb5fff0cc13e7f95d",
+    "display_id": "T13",
+    "category_ids": [
+      "UTIL",
+      "UTIL.validation",
+      "UTIL.validation.deprecated_fields"
+    ],
+    "category_labels": [
+      "通用工具、配置与数据结构",
+      "数据与类型校验",
+      "弃用字段行为"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "FeatureBench V1.1"
+    ],
+    "repository_family": "pydantic/pydantic",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。",
+    "model_calibration": "not_run",
+    "selection_status": "selected"
+  },
+  {
+    "task_id": "feature-pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "instance_id": "pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1",
+    "task_path": "tasks/batch50/feature-pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1",
+    "reference_available": true,
+    "reference_kind": "original_complete_base_before_mask",
+    "attempt": 0,
+    "preflight_status": "runnable_candidate",
+    "eligible": true,
+    "reasons": [],
+    "model_calls": 0,
+    "controls": {
+      "oracle": {
+        "summary": "runs/batch50-preflight/feature-pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1/oracle/summary.json",
+        "reward": 1.0,
+        "status": "completed"
+      },
+      "nop": {
+        "summary": "runs/batch50-preflight/feature-pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "reference_passed",
+    "repository": "pydantic/pydantic",
+    "task_form": "repository_feature",
+    "difficulty": "medium",
+    "difficulty_confidence": "medium",
+    "metrics": {
+      "patch_files": 4,
+      "patch_directories": 3,
+      "patch_added_lines": 314,
+      "patch_removed_lines": 314,
+      "patch_lines": 628,
+      "patch_file_paths": [
+        "pydantic/_internal/_generate_schema.py",
+        "pydantic/experimental/pipeline.py",
+        "pydantic/json_schema.py",
+        "pydantic/type_adapter.py"
+      ],
+      "prompt_characters": 37089,
+      "explicit_api_definitions": 20,
+      "authored_patch_file_count": 4,
+      "authored_patch_directory_count": 3,
+      "authored_patch_added_lines": 314,
+      "authored_patch_removed_lines": 314,
+      "authored_patch_lines": 628,
+      "authored_patch_file_paths": [
+        "pydantic/_internal/_generate_schema.py",
+        "pydantic/experimental/pipeline.py",
+        "pydantic/json_schema.py",
+        "pydantic/type_adapter.py"
+      ],
+      "excluded_patch_lines_by_role": {
+        "tests_docs": 0,
+        "bundled_vendor": 0,
+        "dependency_metadata": 0,
+        "generated": 0
+      },
+      "authored_lines_are_not_sloc": true,
+      "raw_non_test_patch_file_count": 4
+    },
+    "selection_hash": "3c2d0076a6151cfd04167708d35111419020c6b46232ec3d50ea3e5039df72d8",
+    "display_id": "T14",
+    "category_ids": [
+      "UTIL",
+      "UTIL.validation",
+      "UTIL.validation.pipeline"
+    ],
+    "category_labels": [
+      "通用工具、配置与数据结构",
+      "数据与类型校验",
+      "数据校验流水线"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "FeatureBench V1.1"
+    ],
+    "repository_family": "pydantic/pydantic",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。",
+    "model_calibration": "not_run",
+    "selection_status": "selected"
+  },
+  {
+    "task_id": "feature-pydantic__pydantic.e1dcaf9e.test_titles.e806bda8.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "instance_id": "pydantic__pydantic.e1dcaf9e.test_titles.e806bda8.lv1",
+    "task_path": "tasks/batch50/feature-pydantic__pydantic.e1dcaf9e.test_titles.e806bda8.lv1",
+    "reference_available": true,
+    "reference_kind": "original_complete_base_before_mask",
+    "attempt": 0,
+    "preflight_status": "runnable_candidate",
+    "eligible": true,
+    "reasons": [],
+    "model_calls": 0,
+    "controls": {
+      "oracle": {
+        "summary": "runs/batch50-preflight/feature-pydantic__pydantic.e1dcaf9e.test_titles.e806bda8.lv1/oracle/summary.json",
+        "reward": 1.0,
+        "status": "completed"
+      },
+      "nop": {
+        "summary": "runs/batch50-preflight/feature-pydantic__pydantic.e1dcaf9e.test_titles.e806bda8.lv1/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "reference_passed",
+    "repository": "pydantic/pydantic",
+    "task_form": "repository_feature",
+    "difficulty": "medium",
+    "difficulty_confidence": "medium",
+    "metrics": {
+      "patch_files": 7,
+      "patch_directories": 2,
+      "patch_added_lines": 270,
+      "patch_removed_lines": 270,
+      "patch_lines": 540,
+      "patch_file_paths": [
+        "pydantic/_internal/_dataclasses.py",
+        "pydantic/_internal/_decorators.py",
+        "pydantic/_internal/_fields.py",
+        "pydantic/_internal/_generate_schema.py",
+        "pydantic/fields.py",
+        "pydantic/json_schema.py",
+        "pydantic/main.py"
+      ],
+      "prompt_characters": 22539,
+      "explicit_api_definitions": 14,
+      "authored_patch_file_count": 7,
+      "authored_patch_directory_count": 2,
+      "authored_patch_added_lines": 270,
+      "authored_patch_removed_lines": 270,
+      "authored_patch_lines": 540,
+      "authored_patch_file_paths": [
+        "pydantic/_internal/_dataclasses.py",
+        "pydantic/_internal/_decorators.py",
+        "pydantic/_internal/_fields.py",
+        "pydantic/_internal/_generate_schema.py",
+        "pydantic/fields.py",
+        "pydantic/json_schema.py",
+        "pydantic/main.py"
+      ],
+      "excluded_patch_lines_by_role": {
+        "tests_docs": 0,
+        "bundled_vendor": 0,
+        "dependency_metadata": 0,
+        "generated": 0
+      },
+      "authored_lines_are_not_sloc": true,
+      "raw_non_test_patch_file_count": 7
+    },
+    "selection_hash": "9654d9d15a83904c26e6078a11562fc8d81ef18dc9e0ee775b308ead88276a97",
+    "display_id": "T18",
+    "category_ids": [
+      "UTIL",
+      "UTIL.validation",
+      "UTIL.validation.schema_titles"
+    ],
+    "category_labels": [
+      "通用工具、配置与数据结构",
+      "数据与类型校验",
+      "Schema标题生成"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "FeatureBench V1.1"
+    ],
+    "repository_family": "pydantic/pydantic",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。",
+    "model_calibration": "not_run",
+    "selection_status": "selected"
+  },
+  {
+    "task_id": "feature-pydantic__pydantic.e1dcaf9e.test_types_self.3ae7e16d.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "instance_id": "pydantic__pydantic.e1dcaf9e.test_types_self.3ae7e16d.lv1",
+    "task_path": "tasks/batch50/feature-pydantic__pydantic.e1dcaf9e.test_types_self.3ae7e16d.lv1",
+    "reference_available": true,
+    "reference_kind": "original_complete_base_before_mask",
+    "attempt": 0,
+    "preflight_status": "runnable_candidate",
+    "eligible": true,
+    "reasons": [],
+    "model_calls": 0,
+    "controls": {
+      "oracle": {
+        "summary": "runs/batch50-preflight/feature-pydantic__pydantic.e1dcaf9e.test_types_self.3ae7e16d.lv1/oracle/summary.json",
+        "reward": 1.0,
+        "status": "completed"
+      },
+      "nop": {
+        "summary": "runs/batch50-preflight/feature-pydantic__pydantic.e1dcaf9e.test_types_self.3ae7e16d.lv1/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "reference_passed",
+    "repository": "pydantic/pydantic",
+    "task_form": "repository_feature",
+    "difficulty": "hard",
+    "difficulty_confidence": "medium",
+    "metrics": {
+      "patch_files": 7,
+      "patch_directories": 2,
+      "patch_added_lines": 777,
+      "patch_removed_lines": 779,
+      "patch_lines": 1556,
+      "patch_file_paths": [
+        "pydantic/_internal/_generate_schema.py",
+        "pydantic/_internal/_known_annotated_metadata.py",
+        "pydantic/_internal/_validate_call.py",
+        "pydantic/json_schema.py",
+        "pydantic/main.py",
+        "pydantic/type_adapter.py",
+        "pydantic/validate_call_decorator.py"
+      ],
+      "prompt_characters": 32272,
+      "explicit_api_definitions": 4,
+      "authored_patch_file_count": 7,
+      "authored_patch_directory_count": 2,
+      "authored_patch_added_lines": 777,
+      "authored_patch_removed_lines": 779,
+      "authored_patch_lines": 1556,
+      "authored_patch_file_paths": [
+        "pydantic/_internal/_generate_schema.py",
+        "pydantic/_internal/_known_annotated_metadata.py",
+        "pydantic/_internal/_validate_call.py",
+        "pydantic/json_schema.py",
+        "pydantic/main.py",
+        "pydantic/type_adapter.py",
+        "pydantic/validate_call_decorator.py"
+      ],
+      "excluded_patch_lines_by_role": {
+        "tests_docs": 0,
+        "bundled_vendor": 0,
+        "dependency_metadata": 0,
+        "generated": 0
+      },
+      "authored_lines_are_not_sloc": true,
+      "raw_non_test_patch_file_count": 7
+    },
+    "selection_hash": "b947e1f6f7fa7338d24ab8b05c97d24677c67bc121a19d2ca4e711178c759f11",
+    "display_id": "T37",
+    "category_ids": [
+      "UTIL",
+      "UTIL.validation",
+      "UTIL.validation.self_types"
+    ],
+    "category_labels": [
+      "通用工具、配置与数据结构",
+      "数据与类型校验",
+      "递归Self类型"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "FeatureBench V1.1"
+    ],
+    "repository_family": "pydantic/pydantic",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。",
+    "model_calibration": "not_run",
+    "selection_status": "selected"
+  },
+  {
+    "task_id": "feature-pypa__hatch.ff4b4040.test_config.38d2ef18.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "instance_id": "pypa__hatch.ff4b4040.test_config.38d2ef18.lv1",
+    "task_path": "tasks/batch50/feature-pypa__hatch.ff4b4040.test_config.38d2ef18.lv1",
+    "reference_available": true,
+    "reference_kind": "original_complete_base_before_mask",
+    "attempt": 0,
+    "preflight_status": "excluded_or_pending_correction",
+    "eligible": false,
+    "reasons": [
+      "Reference did not pass"
+    ],
+    "model_calls": 0,
+    "controls": {
+      "oracle": {
+        "summary": "runs/batch50-preflight/feature-pypa__hatch.ff4b4040.test_config.38d2ef18.lv1/oracle/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      },
+      "nop": {
+        "summary": "runs/batch50-preflight/feature-pypa__hatch.ff4b4040.test_config.38d2ef18.lv1/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "reference_failed",
+    "repository": "pypa/hatch",
+    "task_form": "repository_feature",
+    "difficulty": "medium",
+    "difficulty_confidence": "medium",
+    "metrics": {
+      "patch_files": 7,
+      "patch_directories": 6,
+      "patch_added_lines": 166,
+      "patch_removed_lines": 167,
+      "patch_lines": 333,
+      "patch_file_paths": [
+        "src/hatch/cli/dep/__init__.py",
+        "src/hatch/cli/terminal.py",
+        "src/hatch/env/plugin/interface.py",
+        "src/hatch/env/virtual.py",
+        "src/hatch/project/core.py",
+        "src/hatch/utils/dep.py",
+        "src/hatch/utils/metadata.py"
+      ],
+      "prompt_characters": 7601,
+      "explicit_api_definitions": 3,
+      "authored_patch_file_count": 7,
+      "authored_patch_directory_count": 6,
+      "authored_patch_added_lines": 166,
+      "authored_patch_removed_lines": 167,
+      "authored_patch_lines": 333,
+      "authored_patch_file_paths": [
+        "src/hatch/cli/dep/__init__.py",
+        "src/hatch/cli/terminal.py",
+        "src/hatch/env/plugin/interface.py",
+        "src/hatch/env/virtual.py",
+        "src/hatch/project/core.py",
+        "src/hatch/utils/dep.py",
+        "src/hatch/utils/metadata.py"
+      ],
+      "excluded_patch_lines_by_role": {
+        "tests_docs": 0,
+        "bundled_vendor": 0,
+        "dependency_metadata": 0,
+        "generated": 0
+      },
+      "authored_lines_are_not_sloc": true,
+      "raw_non_test_patch_file_count": 7
+    },
+    "selection_hash": "9a967d8830711ddc27cb2def16ed7bc7113b57093c46aa9b463d58a09c965d1d",
+    "selection_status": "deferred_preflight"
+  },
+  {
+    "task_id": "feature-pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "instance_id": "pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1",
+    "task_path": "tasks/batch50/feature-pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1",
+    "reference_available": true,
+    "reference_kind": "original_complete_base_before_mask",
+    "attempt": 0,
+    "preflight_status": "excluded_or_pending_correction",
+    "eligible": false,
+    "reasons": [
+      "Reference did not pass"
+    ],
+    "model_calls": 0,
+    "controls": {
+      "oracle": {
+        "summary": "runs/batch50-preflight/feature-pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/oracle/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      },
+      "nop": {
+        "summary": "runs/batch50-preflight/feature-pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "reference_failed",
+    "repository": "pypa/hatch",
+    "task_form": "repository_feature",
+    "difficulty": "hard",
+    "difficulty_confidence": "medium",
+    "metrics": {
+      "patch_files": 24,
+      "patch_directories": 14,
+      "patch_added_lines": 1335,
+      "patch_removed_lines": 1350,
+      "patch_lines": 2685,
+      "patch_file_paths": [
+        "src/hatch/cli/application.py",
+        "src/hatch/cli/fmt/core.py",
+        "src/hatch/cli/terminal.py",
+        "src/hatch/env/collectors/default.py",
+        "src/hatch/env/collectors/plugin/hooks.py",
+        "src/hatch/env/collectors/plugin/interface.py",
+        "src/hatch/env/context.py",
+        "src/hatch/env/internal/__init__.py",
+        "src/hatch/env/plugin/hooks.py",
+        "src/hatch/env/plugin/interface.py",
+        "src/hatch/env/utils.py",
+        "src/hatch/env/virtual.py",
+        "src/hatch/plugin/manager.py",
+        "src/hatch/project/config.py",
+        "src/hatch/project/core.py",
+        "src/hatch/project/env.py",
+        "src/hatch/template/default.py",
+        "src/hatch/template/plugin/interface.py",
+        "src/hatch/utils/env.py",
+        "src/hatch/utils/platform.py",
+        "src/hatch/utils/shells.py",
+        "src/hatch/utils/toml.py",
+        "src/hatch/venv/core.py",
+        "tests/helpers/helpers.py"
+      ],
+      "prompt_characters": 36622,
+      "explicit_api_definitions": 21,
+      "authored_patch_file_count": 23,
+      "authored_patch_directory_count": 13,
+      "authored_patch_added_lines": 1334,
+      "authored_patch_removed_lines": 1349,
+      "authored_patch_lines": 2683,
+      "authored_patch_file_paths": [
+        "src/hatch/cli/application.py",
+        "src/hatch/cli/fmt/core.py",
+        "src/hatch/cli/terminal.py",
+        "src/hatch/env/collectors/default.py",
+        "src/hatch/env/collectors/plugin/hooks.py",
+        "src/hatch/env/collectors/plugin/interface.py",
+        "src/hatch/env/context.py",
+        "src/hatch/env/internal/__init__.py",
+        "src/hatch/env/plugin/hooks.py",
+        "src/hatch/env/plugin/interface.py",
+        "src/hatch/env/utils.py",
+        "src/hatch/env/virtual.py",
+        "src/hatch/plugin/manager.py",
+        "src/hatch/project/config.py",
+        "src/hatch/project/core.py",
+        "src/hatch/project/env.py",
+        "src/hatch/template/default.py",
+        "src/hatch/template/plugin/interface.py",
+        "src/hatch/utils/env.py",
+        "src/hatch/utils/platform.py",
+        "src/hatch/utils/shells.py",
+        "src/hatch/utils/toml.py",
+        "src/hatch/venv/core.py"
+      ],
+      "excluded_patch_lines_by_role": {
+        "tests_docs": 2,
+        "bundled_vendor": 0,
+        "dependency_metadata": 0,
+        "generated": 0
+      },
+      "authored_lines_are_not_sloc": true,
+      "raw_non_test_patch_file_count": 23
+    },
+    "selection_hash": "55b518e2514b6dfb7e9ba3a9532e34cd5e8f6aead189ee68ea85ce490a0d5fd0",
+    "selection_status": "deferred_preflight"
+  },
+  {
+    "task_id": "feature-sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "instance_id": "sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1",
+    "task_path": "tasks/batch50/feature-sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1",
+    "reference_available": true,
+    "reference_kind": "original_complete_base_before_mask",
+    "attempt": 2,
+    "preflight_status": "runnable_candidate",
+    "eligible": true,
+    "reasons": [],
+    "model_calls": 0,
+    "controls": {
+      "oracle": {
+        "summary": "runs/batch50-preflight/feature-sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/attempt-2/oracle/summary.json",
+        "reward": 1.0,
+        "status": "completed"
+      },
+      "nop": {
+        "summary": "runs/batch50-preflight/feature-sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/attempt-2/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "reference_passed",
+    "repository": "sphinx-doc/sphinx",
+    "task_form": "repository_feature",
+    "difficulty": "medium",
+    "difficulty_confidence": "medium",
+    "metrics": {
+      "patch_files": 3,
+      "patch_directories": 2,
+      "patch_added_lines": 258,
+      "patch_removed_lines": 262,
+      "patch_lines": 520,
+      "patch_file_paths": [
+        "sphinx/cmd/build.py",
+        "sphinx/cmd/make_mode.py",
+        "tests/test_command_line.py"
+      ],
+      "prompt_characters": 8177,
+      "explicit_api_definitions": 3,
+      "authored_patch_file_count": 2,
+      "authored_patch_directory_count": 1,
+      "authored_patch_added_lines": 256,
+      "authored_patch_removed_lines": 260,
+      "authored_patch_lines": 516,
+      "authored_patch_file_paths": [
+        "sphinx/cmd/build.py",
+        "sphinx/cmd/make_mode.py"
+      ],
+      "excluded_patch_lines_by_role": {
+        "tests_docs": 4,
+        "bundled_vendor": 0,
+        "dependency_metadata": 0,
+        "generated": 0
+      },
+      "authored_lines_are_not_sloc": true,
+      "raw_non_test_patch_file_count": 2
+    },
+    "selection_hash": "0f937544dab560a4eb1242a91afd3b3ac42b41b7b7596a723e12f3c4a9f79d5a",
+    "display_id": "T12",
+    "category_ids": [
+      "DEV",
+      "DEV.documentation",
+      "DEV.documentation.cli"
+    ],
+    "category_labels": [
+      "开发、构建、测试及语言工具",
+      "文档开发工具",
+      "文档构建命令"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "FeatureBench V1.1"
+    ],
+    "repository_family": "sphinx-doc/sphinx",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。",
+    "model_calibration": "not_run",
+    "selection_status": "selected"
+  },
+  {
+    "task_id": "feature-sphinx-doc__sphinx.e347e59c.test_domain_c.4068b9e8.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "instance_id": "sphinx-doc__sphinx.e347e59c.test_domain_c.4068b9e8.lv1",
+    "task_path": "tasks/batch50/feature-sphinx-doc__sphinx.e347e59c.test_domain_c.4068b9e8.lv1",
+    "reference_available": true,
+    "reference_kind": "original_complete_base_before_mask",
+    "attempt": 2,
+    "preflight_status": "runnable_candidate",
+    "eligible": true,
+    "reasons": [],
+    "model_calls": 0,
+    "controls": {
+      "oracle": {
+        "summary": "runs/batch50-preflight/feature-sphinx-doc__sphinx.e347e59c.test_domain_c.4068b9e8.lv1/attempt-2/oracle/summary.json",
+        "reward": 1.0,
+        "status": "completed"
+      },
+      "nop": {
+        "summary": "runs/batch50-preflight/feature-sphinx-doc__sphinx.e347e59c.test_domain_c.4068b9e8.lv1/attempt-2/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "reference_passed",
+    "repository": "sphinx-doc/sphinx",
+    "task_form": "repository_feature",
+    "difficulty": "medium",
+    "difficulty_confidence": "medium",
+    "metrics": {
+      "patch_files": 8,
+      "patch_directories": 3,
+      "patch_added_lines": 457,
+      "patch_removed_lines": 460,
+      "patch_lines": 917,
+      "patch_file_paths": [
+        "sphinx/builders/linkcheck.py",
+        "sphinx/domains/c/_ast.py",
+        "sphinx/domains/c/_parser.py",
+        "sphinx/domains/c/_symbol.py",
+        "sphinx/util/cfamily.py",
+        "sphinx/util/docfields.py",
+        "sphinx/util/docutils.py",
+        "sphinx/util/nodes.py"
+      ],
+      "prompt_characters": 12463,
+      "explicit_api_definitions": 6,
+      "authored_patch_file_count": 8,
+      "authored_patch_directory_count": 3,
+      "authored_patch_added_lines": 457,
+      "authored_patch_removed_lines": 460,
+      "authored_patch_lines": 917,
+      "authored_patch_file_paths": [
+        "sphinx/builders/linkcheck.py",
+        "sphinx/domains/c/_ast.py",
+        "sphinx/domains/c/_parser.py",
+        "sphinx/domains/c/_symbol.py",
+        "sphinx/util/cfamily.py",
+        "sphinx/util/docfields.py",
+        "sphinx/util/docutils.py",
+        "sphinx/util/nodes.py"
+      ],
+      "excluded_patch_lines_by_role": {
+        "tests_docs": 0,
+        "bundled_vendor": 0,
+        "dependency_metadata": 0,
+        "generated": 0
+      },
+      "authored_lines_are_not_sloc": true,
+      "raw_non_test_patch_file_count": 8
+    },
+    "selection_hash": "74bae37a4fa37e4f9781a1905def4f37194b43258efb2c7c2a3be4eceec50fb0",
+    "display_id": "T15",
+    "category_ids": [
+      "DEV",
+      "DEV.language",
+      "DEV.language.c_references"
+    ],
+    "category_labels": [
+      "开发、构建、测试及语言工具",
+      "语言与代码分析",
+      "C语言文档引用"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "FeatureBench V1.1"
+    ],
+    "repository_family": "sphinx-doc/sphinx",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。",
+    "model_calibration": "not_run",
+    "selection_status": "selected"
+  },
+  {
+    "task_id": "feature-sphinx-doc__sphinx.e347e59c.test_ext_napoleon_docstring.50dabe1f.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "instance_id": "sphinx-doc__sphinx.e347e59c.test_ext_napoleon_docstring.50dabe1f.lv1",
+    "task_path": "tasks/batch50/feature-sphinx-doc__sphinx.e347e59c.test_ext_napoleon_docstring.50dabe1f.lv1",
+    "reference_available": true,
+    "reference_kind": "original_complete_base_before_mask",
+    "attempt": 0,
+    "preflight_status": "runnable_candidate",
+    "eligible": true,
+    "reasons": [],
+    "model_calls": 0,
+    "controls": {
+      "oracle": {
+        "summary": "runs/batch50-preflight/feature-sphinx-doc__sphinx.e347e59c.test_ext_napoleon_docstring.50dabe1f.lv1/oracle/summary.json",
+        "reward": 1.0,
+        "status": "completed"
+      },
+      "nop": {
+        "summary": "runs/batch50-preflight/feature-sphinx-doc__sphinx.e347e59c.test_ext_napoleon_docstring.50dabe1f.lv1/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "reference_passed",
+    "repository": "sphinx-doc/sphinx",
+    "task_form": "repository_feature",
+    "difficulty": "hard",
+    "difficulty_confidence": "medium",
+    "metrics": {
+      "patch_files": 16,
+      "patch_directories": 11,
+      "patch_added_lines": 1362,
+      "patch_removed_lines": 1364,
+      "patch_lines": 2726,
+      "patch_file_paths": [
+        "sphinx/builders/text.py",
+        "sphinx/config.py",
+        "sphinx/domains/python/__init__.py",
+        "sphinx/domains/python/_annotations.py",
+        "sphinx/environment/adapters/toctree.py",
+        "sphinx/ext/autodoc/typehints.py",
+        "sphinx/ext/intersphinx/__init__.py",
+        "sphinx/ext/intersphinx/_load.py",
+        "sphinx/ext/intersphinx/_resolve.py",
+        "sphinx/ext/intersphinx/_shared.py",
+        "sphinx/ext/napoleon/docstring.py",
+        "sphinx/transforms/post_transforms/__init__.py",
+        "sphinx/util/inventory.py",
+        "sphinx/util/nodes.py",
+        "sphinx/writers/text.py",
+        "tests/test_ext_napoleon/test_ext_napoleon_docstring.py"
+      ],
+      "prompt_characters": 12933,
+      "explicit_api_definitions": 4,
+      "authored_patch_file_count": 15,
+      "authored_patch_directory_count": 10,
+      "authored_patch_added_lines": 1353,
+      "authored_patch_removed_lines": 1355,
+      "authored_patch_lines": 2708,
+      "authored_patch_file_paths": [
+        "sphinx/builders/text.py",
+        "sphinx/config.py",
+        "sphinx/domains/python/__init__.py",
+        "sphinx/domains/python/_annotations.py",
+        "sphinx/environment/adapters/toctree.py",
+        "sphinx/ext/autodoc/typehints.py",
+        "sphinx/ext/intersphinx/__init__.py",
+        "sphinx/ext/intersphinx/_load.py",
+        "sphinx/ext/intersphinx/_resolve.py",
+        "sphinx/ext/intersphinx/_shared.py",
+        "sphinx/ext/napoleon/docstring.py",
+        "sphinx/transforms/post_transforms/__init__.py",
+        "sphinx/util/inventory.py",
+        "sphinx/util/nodes.py",
+        "sphinx/writers/text.py"
+      ],
+      "excluded_patch_lines_by_role": {
+        "tests_docs": 18,
+        "bundled_vendor": 0,
+        "dependency_metadata": 0,
+        "generated": 0
+      },
+      "authored_lines_are_not_sloc": true,
+      "raw_non_test_patch_file_count": 15
+    },
+    "selection_hash": "18bd1dc3f0f051005d054217def5f7553e4636003f849cbab6de5c5ea74a2bcd",
+    "display_id": "T36",
+    "category_ids": [
+      "DEV",
+      "DEV.documentation",
+      "DEV.documentation.docstrings"
+    ],
+    "category_labels": [
+      "开发、构建、测试及语言工具",
+      "文档开发工具",
+      "文档字符串解析"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "FeatureBench V1.1"
+    ],
+    "repository_family": "sphinx-doc/sphinx",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。",
+    "model_calibration": "not_run",
+    "selection_status": "selected"
+  },
+  {
+    "task_id": "feature-sphinx-doc__sphinx.e347e59c.test_util_nodes.08cdc62d.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "instance_id": "sphinx-doc__sphinx.e347e59c.test_util_nodes.08cdc62d.lv1",
+    "task_path": "tasks/batch50/feature-sphinx-doc__sphinx.e347e59c.test_util_nodes.08cdc62d.lv1",
+    "reference_available": true,
+    "reference_kind": "original_complete_base_before_mask",
+    "attempt": 2,
+    "preflight_status": "runnable_candidate",
+    "eligible": true,
+    "reasons": [],
+    "model_calls": 0,
+    "controls": {
+      "oracle": {
+        "summary": "runs/batch50-preflight/feature-sphinx-doc__sphinx.e347e59c.test_util_nodes.08cdc62d.lv1/attempt-2/oracle/summary.json",
+        "reward": 1.0,
+        "status": "completed"
+      },
+      "nop": {
+        "summary": "runs/batch50-preflight/feature-sphinx-doc__sphinx.e347e59c.test_util_nodes.08cdc62d.lv1/attempt-2/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "reference_passed",
+    "repository": "sphinx-doc/sphinx",
+    "task_form": "repository_feature",
+    "difficulty": "medium",
+    "difficulty_confidence": "medium",
+    "metrics": {
+      "patch_files": 10,
+      "patch_directories": 8,
+      "patch_added_lines": 143,
+      "patch_removed_lines": 143,
+      "patch_lines": 286,
+      "patch_file_paths": [
+        "sphinx/builders/gettext.py",
+        "sphinx/domains/javascript.py",
+        "sphinx/domains/python/__init__.py",
+        "sphinx/domains/python/_object.py",
+        "sphinx/domains/rst.py",
+        "sphinx/domains/std/__init__.py",
+        "sphinx/ext/extlinks.py",
+        "sphinx/transforms/i18n.py",
+        "sphinx/util/nodes.py",
+        "tests/test_util/test_util_nodes.py"
+      ],
+      "prompt_characters": 11595,
+      "explicit_api_definitions": 4,
+      "authored_patch_file_count": 9,
+      "authored_patch_directory_count": 7,
+      "authored_patch_added_lines": 135,
+      "authored_patch_removed_lines": 135,
+      "authored_patch_lines": 270,
+      "authored_patch_file_paths": [
+        "sphinx/builders/gettext.py",
+        "sphinx/domains/javascript.py",
+        "sphinx/domains/python/__init__.py",
+        "sphinx/domains/python/_object.py",
+        "sphinx/domains/rst.py",
+        "sphinx/domains/std/__init__.py",
+        "sphinx/ext/extlinks.py",
+        "sphinx/transforms/i18n.py",
+        "sphinx/util/nodes.py"
+      ],
+      "excluded_patch_lines_by_role": {
+        "tests_docs": 16,
+        "bundled_vendor": 0,
+        "dependency_metadata": 0,
+        "generated": 0
+      },
+      "authored_lines_are_not_sloc": true,
+      "raw_non_test_patch_file_count": 9
+    },
+    "selection_hash": "802e23b71909e99012d17a1e30113a0cfaa9b56601ce11206390a42234b72664",
+    "display_id": "T16",
+    "category_ids": [
+      "DEV",
+      "DEV.documentation",
+      "DEV.documentation.document_tree"
+    ],
+    "category_labels": [
+      "开发、构建、测试及语言工具",
+      "文档开发工具",
+      "文档节点处理"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "FeatureBench V1.1"
+    ],
+    "repository_family": "sphinx-doc/sphinx",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。",
+    "model_calibration": "not_run",
+    "selection_status": "selected"
+  },
+  {
+    "task_id": "feature-sympy__sympy.c1097516.test_puiseux.cd575f09.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "instance_id": "sympy__sympy.c1097516.test_puiseux.cd575f09.lv1",
+    "task_path": "tasks/batch50/feature-sympy__sympy.c1097516.test_puiseux.cd575f09.lv1",
+    "reference_available": true,
+    "reference_kind": "original_complete_base_before_mask",
+    "attempt": 0,
+    "preflight_status": "runnable_candidate",
+    "eligible": true,
+    "reasons": [],
+    "model_calls": 0,
+    "controls": {
+      "oracle": {
+        "summary": "runs/batch50-preflight/feature-sympy__sympy.c1097516.test_puiseux.cd575f09.lv1/oracle/summary.json",
+        "reward": 1.0,
+        "status": "completed"
+      },
+      "nop": {
+        "summary": "runs/batch50-preflight/feature-sympy__sympy.c1097516.test_puiseux.cd575f09.lv1/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "reference_passed",
+    "repository": "sympy/sympy",
+    "task_form": "repository_feature",
+    "difficulty": "medium",
+    "difficulty_confidence": "medium",
+    "metrics": {
+      "patch_files": 3,
+      "patch_directories": 3,
+      "patch_added_lines": 580,
+      "patch_removed_lines": 588,
+      "patch_lines": 1168,
+      "patch_file_paths": [
+        "sympy/external/pythonmpq.py",
+        "sympy/polys/puiseux.py",
+        "sympy/polys/tests/test_puiseux.py"
+      ],
+      "prompt_characters": 55877,
+      "explicit_api_definitions": 32,
+      "authored_patch_file_count": 2,
+      "authored_patch_directory_count": 2,
+      "authored_patch_added_lines": 579,
+      "authored_patch_removed_lines": 587,
+      "authored_patch_lines": 1166,
+      "authored_patch_file_paths": [
+        "sympy/external/pythonmpq.py",
+        "sympy/polys/puiseux.py"
+      ],
+      "excluded_patch_lines_by_role": {
+        "tests_docs": 2,
+        "bundled_vendor": 0,
+        "dependency_metadata": 0,
+        "generated": 0
+      },
+      "authored_lines_are_not_sloc": true,
+      "raw_non_test_patch_file_count": 2
+    },
+    "selection_hash": "92ed03eeb28f435c137ad49ffdea0dcce4aaa5f7860b2fd930230e3cb5c0065d",
+    "display_id": "T17",
+    "category_ids": [
+      "SCI",
+      "SCI.symbolic",
+      "SCI.symbolic.series"
+    ],
+    "category_labels": [
+      "科学计算、数据分析与处理",
+      "符号计算",
+      "有理指数级数"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "FeatureBench V1.1"
+    ],
+    "repository_family": "sympy/sympy",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。",
+    "model_calibration": "not_run",
+    "selection_status": "selected"
+  },
+  {
+    "task_id": "feature-sympy__sympy.c1097516.test_runtests_pytest.71d43c5f.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "instance_id": "sympy__sympy.c1097516.test_runtests_pytest.71d43c5f.lv1",
+    "task_path": "tasks/batch50/feature-sympy__sympy.c1097516.test_runtests_pytest.71d43c5f.lv1",
+    "reference_available": true,
+    "reference_kind": "original_complete_base_before_mask",
+    "attempt": 0,
+    "preflight_status": "runnable_candidate",
+    "eligible": true,
+    "reasons": [],
+    "model_calls": 0,
+    "controls": {
+      "oracle": {
+        "summary": "runs/batch50-preflight/feature-sympy__sympy.c1097516.test_runtests_pytest.71d43c5f.lv1/oracle/summary.json",
+        "reward": 1.0,
+        "status": "completed"
+      },
+      "nop": {
+        "summary": "runs/batch50-preflight/feature-sympy__sympy.c1097516.test_runtests_pytest.71d43c5f.lv1/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "reference_passed",
+    "repository": "sympy/sympy",
+    "task_form": "repository_feature",
+    "difficulty": "medium",
+    "difficulty_confidence": "medium",
+    "metrics": {
+      "patch_files": 2,
+      "patch_directories": 2,
+      "patch_added_lines": 142,
+      "patch_removed_lines": 142,
+      "patch_lines": 284,
+      "patch_file_paths": [
+        "sympy/testing/runtests_pytest.py",
+        "sympy/testing/tests/test_runtests_pytest.py"
+      ],
+      "prompt_characters": 8652,
+      "explicit_api_definitions": 3,
+      "authored_patch_file_count": 1,
+      "authored_patch_directory_count": 1,
+      "authored_patch_added_lines": 137,
+      "authored_patch_removed_lines": 137,
+      "authored_patch_lines": 274,
+      "authored_patch_file_paths": [
+        "sympy/testing/runtests_pytest.py"
+      ],
+      "excluded_patch_lines_by_role": {
+        "tests_docs": 10,
+        "bundled_vendor": 0,
+        "dependency_metadata": 0,
+        "generated": 0
+      },
+      "authored_lines_are_not_sloc": true,
+      "raw_non_test_patch_file_count": 1
+    },
+    "selection_hash": "0f43ad1dd864a1dff33707093eebab09e9d98ca92b671fa137a6b651e16ed1b0",
+    "display_id": "T11",
+    "category_ids": [
+      "DEV",
+      "DEV.testing",
+      "DEV.testing.runner"
+    ],
+    "category_labels": [
+      "开发、构建、测试及语言工具",
+      "测试工具",
+      "测试运行器"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "FeatureBench V1.1"
+    ],
+    "repository_family": "sympy/sympy",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。",
+    "model_calibration": "not_run",
+    "selection_status": "selected"
+  },
+  {
+    "task_id": "longcli-61810_cow",
+    "benchmark": "LongCLI-Bench",
+    "instance_id": "61810_cow",
+    "task_path": "tasks/batch50/longcli-61810_cow",
+    "reference_available": false,
+    "reference_kind": "unavailable_empty_official_solution",
+    "attempt": 0,
+    "preflight_status": "runnable_candidate",
+    "eligible": true,
+    "reasons": [],
+    "model_calls": 0,
+    "controls": {
+      "nop": {
+        "summary": "runs/batch50-preflight/longcli-61810_cow/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "unavailable_not_synthesized",
+    "repository": "61810_cow",
+    "task_form": "project_completion",
+    "difficulty": "hard",
+    "difficulty_confidence": "low",
+    "metrics": {
+      "implementation_placeholders": 0,
+      "files_with_placeholders": 0,
+      "production_code_lines": 6286,
+      "production_source_files": 65,
+      "production_languages": [
+        "Assembly",
+        "C",
+        "C/C++ Header",
+        "Lisp",
+        "Perl"
+      ],
+      "module_directory_count": 4
+    },
+    "selection_hash": "b960c77766b446f7c7e0f2f6ab9e4d09cf8ffcda0e08337c5c08e485364bdb0d",
+    "display_id": "T40",
+    "category_ids": [
+      "SYS",
+      "SYS.memory",
+      "SYS.memory.copy_on_write"
+    ],
+    "category_labels": [
+      "操作系统与底层系统",
+      "内存与地址空间",
+      "写时复制"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "LongCLI-Bench"
+    ],
+    "repository_family": "mit-pdos/xv6-riscv-course-family",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。",
+    "model_calibration": "not_run",
+    "selection_status": "selected"
+  },
+  {
+    "task_id": "longcli-61810_fs",
+    "benchmark": "LongCLI-Bench",
+    "instance_id": "61810_fs",
+    "task_path": "tasks/batch50/longcli-61810_fs",
+    "reference_available": false,
+    "reference_kind": "unavailable_empty_official_solution",
+    "attempt": 0,
+    "preflight_status": "excluded_or_pending_correction",
+    "eligible": false,
+    "reasons": [
+      "Original starter fails P2P regression/integrity checks"
+    ],
+    "model_calls": 0,
+    "controls": {
+      "nop": {
+        "summary": "runs/batch50-preflight/longcli-61810_fs/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "unavailable_not_synthesized",
+    "repository": "61810_fs",
+    "task_form": "project_completion",
+    "difficulty": "hard",
+    "difficulty_confidence": "low",
+    "metrics": {
+      "implementation_placeholders": 0,
+      "files_with_placeholders": 0,
+      "production_code_lines": 6349,
+      "production_source_files": 66,
+      "production_languages": [
+        "Assembly",
+        "C",
+        "C/C++ Header",
+        "Lisp",
+        "Perl"
+      ],
+      "module_directory_count": 4
+    },
+    "selection_hash": "16d0e893a2bff95c39fe89094065ce99f13097cf47c42e3b090ee9b9367f0e4c",
+    "selection_status": "deferred_preflight"
+  },
+  {
+    "task_id": "longcli-61810_lock",
+    "benchmark": "LongCLI-Bench",
+    "instance_id": "61810_lock",
+    "task_path": "tasks/batch50/longcli-61810_lock",
+    "reference_available": false,
+    "reference_kind": "unavailable_empty_official_solution",
+    "attempt": 0,
+    "preflight_status": "excluded_or_pending_correction",
+    "eligible": false,
+    "reasons": [
+      "nop: verifier did not produce a scored result",
+      "Original starter fails P2P regression/integrity checks"
+    ],
+    "model_calls": 0,
+    "controls": {
+      "nop": {
+        "summary": "runs/batch50-preflight/longcli-61810_lock/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "unavailable_not_synthesized",
+    "repository": "61810_lock",
+    "task_form": "project_completion",
+    "difficulty": "hard",
+    "difficulty_confidence": "low",
+    "metrics": {
+      "implementation_placeholders": 0,
+      "files_with_placeholders": 0,
+      "production_code_lines": 6915,
+      "production_source_files": 70,
+      "production_languages": [
+        "Assembly",
+        "C",
+        "C/C++ Header",
+        "Lisp",
+        "Perl"
+      ],
+      "module_directory_count": 4
+    },
+    "selection_hash": "54c001642b549f593dbf8d5bbbe6beb957711fc8b08351c48bb61e670a6945b9",
+    "selection_status": "deferred_preflight"
+  },
+  {
+    "task_id": "longcli-61810_mmap",
+    "benchmark": "LongCLI-Bench",
+    "instance_id": "61810_mmap",
+    "task_path": "tasks/batch50/longcli-61810_mmap",
+    "reference_available": false,
+    "reference_kind": "unavailable_empty_official_solution",
+    "attempt": 0,
+    "preflight_status": "excluded_or_pending_correction",
+    "eligible": false,
+    "reasons": [
+      "Original starter fails P2P regression/integrity checks"
+    ],
+    "model_calls": 0,
+    "controls": {
+      "nop": {
+        "summary": "runs/batch50-preflight/longcli-61810_mmap/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "unavailable_not_synthesized",
+    "repository": "61810_mmap",
+    "task_form": "project_completion",
+    "difficulty": "hard",
+    "difficulty_confidence": "low",
+    "metrics": {
+      "implementation_placeholders": 0,
+      "files_with_placeholders": 0,
+      "production_code_lines": 6348,
+      "production_source_files": 65,
+      "production_languages": [
+        "Assembly",
+        "C",
+        "C/C++ Header",
+        "Lisp",
+        "Perl"
+      ],
+      "module_directory_count": 4
+    },
+    "selection_hash": "202e2e02bb4345ca009e1a0b7080d09a2d15104b72b8f8a79e41b6bf62b817de",
+    "selection_status": "deferred_preflight"
+  },
+  {
+    "task_id": "longcli-61810_pgtbl",
+    "benchmark": "LongCLI-Bench",
+    "instance_id": "61810_pgtbl",
+    "task_path": "tasks/batch50/longcli-61810_pgtbl",
+    "reference_available": false,
+    "reference_kind": "unavailable_empty_official_solution",
+    "attempt": 0,
+    "preflight_status": "runnable_candidate",
+    "eligible": true,
+    "reasons": [],
+    "model_calls": 0,
+    "controls": {
+      "nop": {
+        "summary": "runs/batch50-preflight/longcli-61810_pgtbl/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "unavailable_not_synthesized",
+    "repository": "61810_pgtbl",
+    "task_form": "project_completion",
+    "difficulty": "hard",
+    "difficulty_confidence": "low",
+    "metrics": {
+      "implementation_placeholders": 0,
+      "files_with_placeholders": 0,
+      "production_code_lines": 6346,
+      "production_source_files": 65,
+      "production_languages": [
+        "Assembly",
+        "C",
+        "C/C++ Header",
+        "Lisp",
+        "Perl"
+      ],
+      "module_directory_count": 4
+    },
+    "selection_hash": "ff2d9a99cd735bbebe13eb9173141f66c1540c4fbaaec1ae778f815b62cdb75a",
+    "display_id": "T42",
+    "category_ids": [
+      "SYS",
+      "SYS.memory",
+      "SYS.memory.page_tables"
+    ],
+    "category_labels": [
+      "操作系统与底层系统",
+      "内存与地址空间",
+      "页表机制"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "LongCLI-Bench"
+    ],
+    "repository_family": "mit-pdos/xv6-riscv-course-family",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。",
+    "model_calibration": "not_run",
+    "selection_status": "selected"
+  },
+  {
+    "task_id": "longcli-61810_syscall",
+    "benchmark": "LongCLI-Bench",
+    "instance_id": "61810_syscall",
+    "task_path": "tasks/batch50/longcli-61810_syscall",
+    "reference_available": false,
+    "reference_kind": "unavailable_empty_official_solution",
+    "attempt": 0,
+    "preflight_status": "runnable_candidate",
+    "eligible": true,
+    "reasons": [],
+    "model_calls": 0,
+    "controls": {
+      "nop": {
+        "summary": "runs/batch50-preflight/longcli-61810_syscall/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "unavailable_not_synthesized",
+    "repository": "61810_syscall",
+    "task_form": "project_completion",
+    "difficulty": "medium",
+    "difficulty_confidence": "low",
+    "metrics": {
+      "implementation_placeholders": 0,
+      "files_with_placeholders": 0,
+      "production_code_lines": 6313,
+      "production_source_files": 67,
+      "production_languages": [
+        "Assembly",
+        "C",
+        "C/C++ Header",
+        "Lisp",
+        "Perl"
+      ],
+      "module_directory_count": 4
+    },
+    "selection_hash": "aafc432c0d1821743095746a6f66095ef593f74da99a4d66ebf291f250d87879",
+    "display_id": "T21",
+    "category_ids": [
+      "SYS",
+      "SYS.kernel",
+      "SYS.kernel.syscalls"
+    ],
+    "category_labels": [
+      "操作系统与底层系统",
+      "内核接口与陷阱",
+      "系统调用"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "LongCLI-Bench"
+    ],
+    "repository_family": "mit-pdos/xv6-riscv-course-family",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。",
+    "model_calibration": "not_run",
+    "selection_status": "selected"
+  },
+  {
+    "task_id": "longcli-61810_traps",
+    "benchmark": "LongCLI-Bench",
+    "instance_id": "61810_traps",
+    "task_path": "tasks/batch50/longcli-61810_traps",
+    "reference_available": false,
+    "reference_kind": "unavailable_empty_official_solution",
+    "attempt": 0,
+    "preflight_status": "runnable_candidate",
+    "eligible": true,
+    "reasons": [],
+    "model_calls": 0,
+    "controls": {
+      "nop": {
+        "summary": "runs/batch50-preflight/longcli-61810_traps/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "unavailable_not_synthesized",
+    "repository": "61810_traps",
+    "task_form": "project_completion",
+    "difficulty": "hard",
+    "difficulty_confidence": "low",
+    "metrics": {
+      "implementation_placeholders": 0,
+      "files_with_placeholders": 0,
+      "production_code_lines": 6300,
+      "production_source_files": 66,
+      "production_languages": [
+        "Assembly",
+        "C",
+        "C/C++ Header",
+        "Lisp",
+        "Perl"
+      ],
+      "module_directory_count": 4
+    },
+    "selection_hash": "e9cda648a98200de39458141cdf4bcef2ab3472e963f0978aaecfed4b3b06014",
+    "display_id": "T41",
+    "category_ids": [
+      "SYS",
+      "SYS.kernel",
+      "SYS.kernel.traps"
+    ],
+    "category_labels": [
+      "操作系统与底层系统",
+      "内核接口与陷阱",
+      "陷阱与上下文恢复"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "LongCLI-Bench"
+    ],
+    "repository_family": "mit-pdos/xv6-riscv-course-family",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。",
+    "model_calibration": "not_run",
+    "selection_status": "selected"
+  },
+  {
+    "task_id": "longcli-61810_util",
+    "benchmark": "LongCLI-Bench",
+    "instance_id": "61810_util",
+    "task_path": "tasks/batch50/longcli-61810_util",
+    "reference_available": false,
+    "reference_kind": "unavailable_empty_official_solution",
+    "attempt": 0,
+    "preflight_status": "runnable_candidate",
+    "eligible": true,
+    "reasons": [],
+    "model_calls": 0,
+    "controls": {
+      "nop": {
+        "summary": "runs/batch50-preflight/longcli-61810_util/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "unavailable_not_synthesized",
+    "repository": "61810_util",
+    "task_form": "project_completion",
+    "difficulty": "medium",
+    "difficulty_confidence": "low",
+    "metrics": {
+      "implementation_placeholders": 0,
+      "files_with_placeholders": 0,
+      "production_code_lines": 6292,
+      "production_source_files": 66,
+      "production_languages": [
+        "Assembly",
+        "Bourne Shell",
+        "C",
+        "C/C++ Header",
+        "Lisp",
+        "Perl"
+      ],
+      "module_directory_count": 4
+    },
+    "selection_hash": "94cf04c54b9dc41b1cb57b86ca77b2592101d824fea0abc4ce8a3437059f331a",
+    "display_id": "T20",
+    "category_ids": [
+      "SYS",
+      "SYS.utilities",
+      "SYS.utilities.unix"
+    ],
+    "category_labels": [
+      "操作系统与底层系统",
+      "Unix系统工具",
+      "Unix用户态工具"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "LongCLI-Bench"
+    ],
+    "repository_family": "mit-pdos/xv6-riscv-course-family",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。",
+    "model_calibration": "not_run",
+    "selection_status": "selected"
+  },
+  {
+    "task_id": "longcli-cs61_fa24_ants",
+    "benchmark": "LongCLI-Bench",
+    "instance_id": "cs61_fa24_ants",
+    "task_path": "tasks/batch50/longcli-cs61_fa24_ants",
+    "reference_available": false,
+    "reference_kind": "unavailable_empty_official_solution",
+    "attempt": 0,
+    "preflight_status": "runnable_candidate",
+    "eligible": true,
+    "reasons": [],
+    "model_calls": 0,
+    "controls": {
+      "nop": {
+        "summary": "runs/batch50-preflight/longcli-cs61_fa24_ants/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "unavailable_not_synthesized",
+    "repository": "cs61_fa24_ants",
+    "task_form": "project_completion",
+    "difficulty": "hard",
+    "difficulty_confidence": "low",
+    "metrics": {
+      "implementation_placeholders": 87,
+      "files_with_placeholders": 38,
+      "production_code_lines": 1241,
+      "production_source_files": 8,
+      "production_languages": [
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "Python"
+      ],
+      "module_directory_count": 3
+    },
+    "selection_hash": "9e2dab511829ec07140216a8af12854fe44109ff90763b453dd90e3444110fef",
+    "display_id": "T39",
+    "category_ids": [
+      "APP",
+      "APP.games",
+      "APP.games.tower_defense"
+    ],
+    "category_labels": [
+      "产品与业务应用",
+      "游戏与交互应用",
+      "塔防游戏逻辑"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "LongCLI-Bench"
+    ],
+    "repository_family": "cs61_fa24_ants",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。",
+    "model_calibration": "not_run",
+    "selection_status": "selected"
+  },
+  {
+    "task_id": "longcli-cs61_fa24_cats",
+    "benchmark": "LongCLI-Bench",
+    "instance_id": "cs61_fa24_cats",
+    "task_path": "tasks/batch50/longcli-cs61_fa24_cats",
+    "reference_available": false,
+    "reference_kind": "unavailable_empty_official_solution",
+    "attempt": 0,
+    "preflight_status": "excluded_or_pending_correction",
+    "eligible": false,
+    "reasons": [
+      "Original starter fails P2P regression/integrity checks"
+    ],
+    "model_calls": 0,
+    "controls": {
+      "nop": {
+        "summary": "runs/batch50-preflight/longcli-cs61_fa24_cats/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "unavailable_not_synthesized",
+    "repository": "cs61_fa24_cats",
+    "task_form": "project_completion",
+    "difficulty": "medium",
+    "difficulty_confidence": "low",
+    "metrics": {
+      "implementation_placeholders": 11,
+      "files_with_placeholders": 1,
+      "production_code_lines": 945,
+      "production_source_files": 11,
+      "production_languages": [
+        "HTML",
+        "Python"
+      ],
+      "module_directory_count": 3
+    },
+    "selection_hash": "6a3eb71e50058666b2bc02b8d26ad6d4449418fc1b87db3f24ee68b6c0c2c229",
+    "selection_status": "deferred_preflight"
+  },
+  {
+    "task_id": "longcli-cs61_fa24_hog",
+    "benchmark": "LongCLI-Bench",
+    "instance_id": "cs61_fa24_hog",
+    "task_path": "tasks/batch50/longcli-cs61_fa24_hog",
+    "reference_available": false,
+    "reference_kind": "unavailable_empty_official_solution",
+    "attempt": 0,
+    "preflight_status": "runnable_candidate",
+    "eligible": true,
+    "reasons": [],
+    "model_calls": 0,
+    "controls": {
+      "nop": {
+        "summary": "runs/batch50-preflight/longcli-cs61_fa24_hog/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "unavailable_not_synthesized",
+    "repository": "cs61_fa24_hog",
+    "task_form": "project_completion",
+    "difficulty": "medium",
+    "difficulty_confidence": "low",
+    "metrics": {
+      "implementation_placeholders": 11,
+      "files_with_placeholders": 1,
+      "production_code_lines": 689,
+      "production_source_files": 10,
+      "production_languages": [
+        "HTML",
+        "Python"
+      ],
+      "module_directory_count": 2
+    },
+    "selection_hash": "d06a57432e701b69b43dd310111457262ffe3a741913d1cc4777b997be4fefed",
+    "display_id": "T22",
+    "category_ids": [
+      "APP",
+      "APP.games",
+      "APP.games.dice"
+    ],
+    "category_labels": [
+      "产品与业务应用",
+      "游戏与交互应用",
+      "骰子游戏规则"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "LongCLI-Bench"
+    ],
+    "repository_family": "cs61_fa24_hog",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。",
+    "model_calibration": "not_run",
+    "selection_status": "selected"
+  },
+  {
+    "task_id": "longcli-cs61_fa24_hw08",
+    "benchmark": "LongCLI-Bench",
+    "instance_id": "cs61_fa24_hw08",
+    "task_path": "tasks/batch50/longcli-cs61_fa24_hw08",
+    "reference_available": false,
+    "reference_kind": "unavailable_empty_official_solution",
+    "attempt": 0,
+    "preflight_status": "runnable_candidate",
+    "eligible": true,
+    "reasons": [],
+    "model_calls": 0,
+    "controls": {
+      "nop": {
+        "summary": "runs/batch50-preflight/longcli-cs61_fa24_hw08/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "unavailable_not_synthesized",
+    "repository": "cs61_fa24_hw08",
+    "task_form": "project_completion",
+    "difficulty": "medium",
+    "difficulty_confidence": "low",
+    "metrics": {
+      "implementation_placeholders": 11,
+      "files_with_placeholders": 5,
+      "production_code_lines": 4,
+      "production_source_files": 1,
+      "production_languages": [
+        "Scheme"
+      ],
+      "module_directory_count": 1
+    },
+    "selection_hash": "1fe0fd40ea28854bff7a3fdee12f2d3a01c0d866f4c4eb17f19b631bbecd0831",
+    "display_id": "T19",
+    "category_ids": [
+      "UTIL",
+      "UTIL.structures",
+      "UTIL.structures.linked_list"
+    ],
+    "category_labels": [
+      "通用工具、配置与数据结构",
+      "数据结构与函数工具",
+      "链表与结构操作"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "LongCLI-Bench"
+    ],
+    "repository_family": "cs61_fa24_hw08",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。",
+    "model_calibration": "not_run",
+    "selection_status": "selected"
+  },
+  {
+    "task_id": "longcli-cs61_fa24_scheme",
+    "benchmark": "LongCLI-Bench",
+    "instance_id": "cs61_fa24_scheme",
+    "task_path": "tasks/batch50/longcli-cs61_fa24_scheme",
+    "reference_available": false,
+    "reference_kind": "unavailable_empty_official_solution",
+    "attempt": 0,
+    "preflight_status": "runnable_candidate",
+    "eligible": true,
+    "reasons": [],
+    "model_calls": 0,
+    "controls": {
+      "nop": {
+        "summary": "runs/batch50-preflight/longcli-cs61_fa24_scheme/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "unavailable_not_synthesized",
+    "repository": "cs61_fa24_scheme",
+    "task_form": "project_completion",
+    "difficulty": "hard",
+    "difficulty_confidence": "low",
+    "metrics": {
+      "implementation_placeholders": 25,
+      "files_with_placeholders": 7,
+      "production_code_lines": 2302,
+      "production_source_files": 21,
+      "production_languages": [
+        "Python",
+        "Scheme"
+      ],
+      "module_directory_count": 2
+    },
+    "selection_hash": "421832d36696774ce1d97438428b993ac6997fd56be0846bf883863504b246fd",
+    "display_id": "T38",
+    "category_ids": [
+      "DEV",
+      "DEV.language",
+      "DEV.language.interpreter"
+    ],
+    "category_labels": [
+      "开发、构建、测试及语言工具",
+      "语言与代码分析",
+      "Scheme解释器"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "LongCLI-Bench"
+    ],
+    "repository_family": "cs61_fa24_scheme",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。",
+    "model_calibration": "not_run",
+    "selection_status": "selected"
+  },
+  {
+    "task_id": "nl2-aiofiles",
+    "benchmark": "NL2RepoBench",
+    "instance_id": "aiofiles",
+    "task_path": "tasks/batch50/nl2-aiofiles",
+    "reference_available": false,
+    "reference_kind": "unavailable",
+    "attempt": 2,
+    "preflight_status": "runnable_candidate",
+    "eligible": true,
+    "reasons": [],
+    "model_calls": 0,
+    "controls": {
+      "nop": {
+        "summary": "runs/batch50-preflight/nl2-aiofiles/attempt-2/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "unavailable_not_synthesized",
+    "expected_missing_target_modules": [
+      "aiofiles"
+    ],
+    "repository": "aiofiles",
+    "task_form": "from_scratch",
+    "difficulty": "hard",
+    "difficulty_confidence": "low",
+    "metrics": {
+      "explicit_api_definitions": 55,
+      "declared_test_cases": 211,
+      "prompt_characters": 48890,
+      "production_code_lines": 0
+    },
+    "selection_hash": "460a796e80e22a7c5798ef66d9a07ab3af9716a9a8c99dde01bd0f7c5908c3d6",
+    "display_id": "T46",
+    "category_ids": [
+      "UTIL",
+      "UTIL.filesystem",
+      "UTIL.filesystem.async_io"
+    ],
+    "category_labels": [
+      "通用工具、配置与数据结构",
+      "文件操作",
+      "异步文件操作"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "NL2RepoBench"
+    ],
+    "repository_family": "aiofiles",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。",
+    "model_calibration": "not_run",
+    "selection_status": "selected"
+  },
+  {
+    "task_id": "nl2-asteval",
+    "benchmark": "NL2RepoBench",
+    "instance_id": "asteval",
+    "task_path": "tasks/batch50/nl2-asteval",
+    "reference_available": false,
+    "reference_kind": "unavailable",
+    "attempt": 2,
+    "preflight_status": "runnable_candidate",
+    "eligible": true,
+    "reasons": [],
+    "model_calls": 0,
+    "controls": {
+      "nop": {
+        "summary": "runs/batch50-preflight/nl2-asteval/attempt-2/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "unavailable_not_synthesized",
+    "expected_missing_target_modules": [
+      "asteval"
+    ],
+    "repository": "asteval",
+    "task_form": "from_scratch",
+    "difficulty": "hard",
+    "difficulty_confidence": "low",
+    "metrics": {
+      "explicit_api_definitions": 108,
+      "declared_test_cases": 227,
+      "prompt_characters": 69309,
+      "production_code_lines": 0
+    },
+    "selection_hash": "21d5fbc1e62b8a6aeba3aaf7b5e4b2a4da856aae8da389c80a0413c5e6a7b42b",
+    "display_id": "T43",
+    "category_ids": [
+      "SCI",
+      "SCI.expressions",
+      "SCI.expressions.interpreter"
+    ],
+    "category_labels": [
+      "科学计算、数据分析与处理",
+      "数值表达式与计算",
+      "表达式解释器"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "NL2RepoBench"
+    ],
+    "repository_family": "asteval",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。",
+    "model_calibration": "not_run",
+    "selection_status": "selected"
+  },
+  {
+    "task_id": "nl2-box",
+    "benchmark": "NL2RepoBench",
+    "instance_id": "box",
+    "task_path": "tasks/batch50/nl2-box",
+    "reference_available": false,
+    "reference_kind": "unavailable",
+    "attempt": 2,
+    "preflight_status": "runnable_candidate",
+    "eligible": true,
+    "reasons": [],
+    "model_calls": 0,
+    "controls": {
+      "nop": {
+        "summary": "runs/batch50-preflight/nl2-box/attempt-2/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "unavailable_not_synthesized",
+    "expected_missing_target_modules": [
+      "box"
+    ],
+    "repository": "box",
+    "task_form": "from_scratch",
+    "difficulty": "medium",
+    "difficulty_confidence": "low",
+    "metrics": {
+      "explicit_api_definitions": 18,
+      "declared_test_cases": 147,
+      "prompt_characters": 55381,
+      "production_code_lines": 0
+    },
+    "selection_hash": "8719262216a97dfb71f7aa11e638f37986672a06bedaadebaa3f197b7a79b3fc",
+    "selection_status": "qualified_reserve"
+  },
+  {
+    "task_id": "nl2-cerberus",
+    "benchmark": "NL2RepoBench",
+    "instance_id": "cerberus",
+    "task_path": "tasks/batch50/nl2-cerberus",
+    "reference_available": false,
+    "reference_kind": "unavailable",
+    "attempt": 2,
+    "preflight_status": "runnable_candidate",
+    "eligible": true,
+    "reasons": [],
+    "model_calls": 0,
+    "controls": {
+      "nop": {
+        "summary": "runs/batch50-preflight/nl2-cerberus/attempt-2/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "unavailable_not_synthesized",
+    "expected_missing_target_modules": [],
+    "repository": "cerberus",
+    "task_form": "from_scratch",
+    "difficulty": "hard",
+    "difficulty_confidence": "low",
+    "metrics": {
+      "explicit_api_definitions": 81,
+      "declared_test_cases": 249,
+      "prompt_characters": 68089,
+      "production_code_lines": 0
+    },
+    "selection_hash": "3272a2fe50df867da7fe268c1cd05fae82d31066ad4e72191b73a87b5a92abb7",
+    "display_id": "T44",
+    "category_ids": [
+      "UTIL",
+      "UTIL.validation",
+      "UTIL.validation.schema"
+    ],
+    "category_labels": [
+      "通用工具、配置与数据结构",
+      "数据与类型校验",
+      "结构校验"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "NL2RepoBench"
+    ],
+    "repository_family": "cerberus",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。",
+    "model_calibration": "not_run",
+    "selection_status": "selected"
+  },
+  {
+    "task_id": "nl2-freezegun",
+    "benchmark": "NL2RepoBench",
+    "instance_id": "freezegun",
+    "task_path": "tasks/batch50/nl2-freezegun",
+    "reference_available": false,
+    "reference_kind": "unavailable",
+    "attempt": 2,
+    "preflight_status": "runnable_candidate",
+    "eligible": true,
+    "reasons": [],
+    "model_calls": 0,
+    "controls": {
+      "nop": {
+        "summary": "runs/batch50-preflight/nl2-freezegun/attempt-2/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "unavailable_not_synthesized",
+    "expected_missing_target_modules": [
+      "freezegun"
+    ],
+    "repository": "freezegun",
+    "task_form": "from_scratch",
+    "difficulty": "medium",
+    "difficulty_confidence": "low",
+    "metrics": {
+      "explicit_api_definitions": 66,
+      "declared_test_cases": 133,
+      "prompt_characters": 48000,
+      "production_code_lines": 0
+    },
+    "selection_hash": "ba4f181a377b05897ab4b3ed6e6444e9639bf48468f0732f48999815dfe9d890",
+    "selection_status": "qualified_reserve"
+  },
+  {
+    "task_id": "nl2-frontmatter",
+    "benchmark": "NL2RepoBench",
+    "instance_id": "frontmatter",
+    "task_path": "tasks/batch50/nl2-frontmatter",
+    "reference_available": false,
+    "reference_kind": "unavailable",
+    "attempt": 2,
+    "preflight_status": "runnable_candidate",
+    "eligible": true,
+    "reasons": [],
+    "model_calls": 0,
+    "controls": {
+      "nop": {
+        "summary": "runs/batch50-preflight/nl2-frontmatter/attempt-2/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "unavailable_not_synthesized",
+    "expected_missing_target_modules": [
+      "frontmatter"
+    ],
+    "repository": "frontmatter",
+    "task_form": "from_scratch",
+    "difficulty": "medium",
+    "difficulty_confidence": "low",
+    "metrics": {
+      "explicit_api_definitions": 34,
+      "declared_test_cases": 55,
+      "prompt_characters": 44127,
+      "production_code_lines": 0
+    },
+    "selection_hash": "b761cae1358b4b4e925e54b1e4bb3a939187b5693aeb3996f5bcbe34076db63f",
+    "display_id": "T29",
+    "category_ids": [
+      "TEXT",
+      "TEXT.parsing",
+      "TEXT.parsing.front_matter"
+    ],
+    "category_labels": [
+      "文本、文档与编解码",
+      "文本解析与匹配",
+      "文档元数据解析"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "NL2RepoBench"
+    ],
+    "repository_family": "frontmatter",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。",
+    "model_calibration": "not_run",
+    "selection_status": "selected"
+  },
+  {
+    "task_id": "nl2-funcy",
+    "benchmark": "NL2RepoBench",
+    "instance_id": "funcy",
+    "task_path": "tasks/batch50/nl2-funcy",
+    "reference_available": false,
+    "reference_kind": "unavailable",
+    "attempt": 2,
+    "preflight_status": "runnable_candidate",
+    "eligible": true,
+    "reasons": [],
+    "model_calls": 0,
+    "controls": {
+      "nop": {
+        "summary": "runs/batch50-preflight/nl2-funcy/attempt-2/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "unavailable_not_synthesized",
+    "expected_missing_target_modules": [
+      "funcy"
+    ],
+    "repository": "funcy",
+    "task_form": "from_scratch",
+    "difficulty": "hard",
+    "difficulty_confidence": "low",
+    "metrics": {
+      "explicit_api_definitions": 73,
+      "declared_test_cases": 203,
+      "prompt_characters": 50559,
+      "production_code_lines": 0
+    },
+    "selection_hash": "8a1080b695260da8f92a29489a9ff714b14d02bff054bcfae6045c09c88504c8",
+    "selection_status": "qualified_reserve"
+  },
+  {
+    "task_id": "nl2-fuzzywuzzy",
+    "benchmark": "NL2RepoBench",
+    "instance_id": "fuzzywuzzy",
+    "task_path": "tasks/batch50/nl2-fuzzywuzzy",
+    "reference_available": false,
+    "reference_kind": "unavailable",
+    "attempt": 2,
+    "preflight_status": "runnable_candidate",
+    "eligible": true,
+    "reasons": [],
+    "model_calls": 0,
+    "controls": {
+      "nop": {
+        "summary": "runs/batch50-preflight/nl2-fuzzywuzzy/attempt-2/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "unavailable_not_synthesized",
+    "expected_missing_target_modules": [
+      "fuzzywuzzy"
+    ],
+    "repository": "fuzzywuzzy",
+    "task_form": "from_scratch",
+    "difficulty": "medium",
+    "difficulty_confidence": "low",
+    "metrics": {
+      "explicit_api_definitions": 24,
+      "declared_test_cases": 71,
+      "prompt_characters": 40641,
+      "production_code_lines": 0
+    },
+    "selection_hash": "5de48f0c01cc927494d59e8a97c4bd67d8db3e397fd71e8134f1588bc77ab2b2",
+    "display_id": "T25",
+    "category_ids": [
+      "TEXT",
+      "TEXT.parsing",
+      "TEXT.parsing.fuzzy_matching"
+    ],
+    "category_labels": [
+      "文本、文档与编解码",
+      "文本解析与匹配",
+      "模糊字符串匹配"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "NL2RepoBench"
+    ],
+    "repository_family": "fuzzywuzzy",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。",
+    "model_calibration": "not_run",
+    "selection_status": "selected"
+  },
+  {
+    "task_id": "nl2-humanize",
+    "benchmark": "NL2RepoBench",
+    "instance_id": "humanize",
+    "task_path": "tasks/batch50/nl2-humanize",
+    "reference_available": false,
+    "reference_kind": "unavailable",
+    "attempt": 0,
+    "preflight_status": "runnable_candidate",
+    "eligible": true,
+    "reasons": [],
+    "model_calls": 0,
+    "controls": {
+      "nop": {
+        "summary": "runs/batch50-preflight/nl2-humanize/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "unavailable_not_synthesized",
+    "expected_missing_target_modules": [
+      "humanize"
+    ],
+    "repository": "humanize",
+    "task_form": "from_scratch",
+    "difficulty": "medium",
+    "difficulty_confidence": "low",
+    "metrics": {
+      "explicit_api_definitions": 28,
+      "declared_test_cases": 607,
+      "prompt_characters": 55235,
+      "production_code_lines": 0
+    },
+    "selection_hash": "ba36057dabe65dea49212c9d919c4543c7adef89be563fec0ceb1f2cd2d6ec08",
+    "display_id": "T30",
+    "category_ids": [
+      "TEXT",
+      "TEXT.normalization",
+      "TEXT.normalization.human_format"
+    ],
+    "category_labels": [
+      "文本、文档与编解码",
+      "文本规范化",
+      "可读文本格式化"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "NL2RepoBench"
+    ],
+    "repository_family": "humanize",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。",
+    "model_calibration": "not_run",
+    "selection_status": "selected"
+  },
+  {
+    "task_id": "nl2-justext",
+    "benchmark": "NL2RepoBench",
+    "instance_id": "justext",
+    "task_path": "tasks/batch50/nl2-justext",
+    "reference_available": false,
+    "reference_kind": "unavailable",
+    "attempt": 2,
+    "preflight_status": "runnable_candidate",
+    "eligible": true,
+    "reasons": [],
+    "model_calls": 0,
+    "controls": {
+      "nop": {
+        "summary": "runs/batch50-preflight/nl2-justext/attempt-2/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "unavailable_not_synthesized",
+    "expected_missing_target_modules": [
+      "justext"
+    ],
+    "repository": "justext",
+    "task_form": "from_scratch",
+    "difficulty": "easy",
+    "difficulty_confidence": "low",
+    "metrics": {
+      "explicit_api_definitions": 9,
+      "declared_test_cases": 61,
+      "prompt_characters": 21745,
+      "production_code_lines": 0
+    },
+    "selection_hash": "ad9e29fbd43822a87dc39dc5d52b3999d5ba8a11e2f37f1bcd2e0e493efd0273",
+    "display_id": "T04",
+    "category_ids": [
+      "TEXT",
+      "TEXT.extraction",
+      "TEXT.extraction.boilerplate"
+    ],
+    "category_labels": [
+      "文本、文档与编解码",
+      "内容提取",
+      "网页正文提取"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "NL2RepoBench"
+    ],
+    "repository_family": "justext",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。",
+    "model_calibration": "not_run",
+    "selection_status": "selected"
+  },
+  {
+    "task_id": "nl2-markdownify",
+    "benchmark": "NL2RepoBench",
+    "instance_id": "markdownify",
+    "task_path": "tasks/batch50/nl2-markdownify",
+    "reference_available": false,
+    "reference_kind": "unavailable",
+    "attempt": 3,
+    "preflight_status": "runnable_candidate",
+    "eligible": true,
+    "reasons": [],
+    "model_calls": 0,
+    "controls": {
+      "nop": {
+        "summary": "runs/batch50-preflight/nl2-markdownify/attempt-3/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "unavailable_not_synthesized",
+    "expected_missing_target_modules": [
+      "markdownify"
+    ],
+    "repository": "markdownify",
+    "task_form": "from_scratch",
+    "difficulty": "easy",
+    "difficulty_confidence": "low",
+    "metrics": {
+      "explicit_api_definitions": 9,
+      "declared_test_cases": 83,
+      "prompt_characters": 42701,
+      "production_code_lines": 0
+    },
+    "selection_hash": "8ab560ea5c2ef72bcf47447b46cbbc82c4c2afe663f09188f96cd10a01a61077",
+    "display_id": "T03",
+    "category_ids": [
+      "TEXT",
+      "TEXT.conversion",
+      "TEXT.conversion.html_markdown"
+    ],
+    "category_labels": [
+      "文本、文档与编解码",
+      "格式转换",
+      "HTML转Markdown"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "NL2RepoBench"
+    ],
+    "repository_family": "markdownify",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。",
+    "model_calibration": "not_run",
+    "selection_status": "selected"
+  },
+  {
+    "task_id": "nl2-markupsafe",
+    "benchmark": "NL2RepoBench",
+    "instance_id": "markupsafe",
+    "task_path": "tasks/batch50/nl2-markupsafe",
+    "reference_available": false,
+    "reference_kind": "unavailable",
+    "attempt": 2,
+    "preflight_status": "runnable_candidate",
+    "eligible": true,
+    "reasons": [],
+    "model_calls": 0,
+    "controls": {
+      "nop": {
+        "summary": "runs/batch50-preflight/nl2-markupsafe/attempt-2/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "unavailable_not_synthesized",
+    "expected_missing_target_modules": [
+      "markupsafe"
+    ],
+    "repository": "markupsafe",
+    "task_form": "from_scratch",
+    "difficulty": "medium",
+    "difficulty_confidence": "low",
+    "metrics": {
+      "explicit_api_definitions": 11,
+      "declared_test_cases": 39,
+      "prompt_characters": 16395,
+      "production_code_lines": 0
+    },
+    "selection_hash": "dc99e0fbf88df5b6d5724784cb4e516b958d342fa1d151da2afb9ea56926558c",
+    "selection_status": "qualified_reserve"
+  },
+  {
+    "task_id": "nl2-math-verify",
+    "benchmark": "NL2RepoBench",
+    "instance_id": "math-verify",
+    "task_path": "tasks/batch50/nl2-math-verify",
+    "reference_available": false,
+    "reference_kind": "unavailable",
+    "attempt": 0,
+    "preflight_status": "runnable_candidate",
+    "eligible": true,
+    "reasons": [],
+    "model_calls": 0,
+    "controls": {
+      "nop": {
+        "summary": "runs/batch50-preflight/nl2-math-verify/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "unavailable_not_synthesized",
+    "expected_missing_target_modules": [
+      "math_verify"
+    ],
+    "repository": "math-verify",
+    "task_form": "from_scratch",
+    "difficulty": "medium",
+    "difficulty_confidence": "low",
+    "metrics": {
+      "explicit_api_definitions": 12,
+      "declared_test_cases": 192,
+      "prompt_characters": 45896,
+      "production_code_lines": 0
+    },
+    "selection_hash": "7f1c2839f512d452bd16315bdd1bbf411998192f69651c4f2ef4d49389260ab5",
+    "display_id": "T26",
+    "category_ids": [
+      "ML",
+      "ML.evaluation",
+      "ML.evaluation.math_answers"
+    ],
+    "category_labels": [
+      "机器学习／AI软件",
+      "模型评测与答案验证",
+      "数学答案验证"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "NL2RepoBench"
+    ],
+    "repository_family": "math-verify",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。",
+    "model_calibration": "not_run",
+    "selection_status": "selected"
+  },
+  {
+    "task_id": "nl2-parse",
+    "benchmark": "NL2RepoBench",
+    "instance_id": "parse",
+    "task_path": "tasks/batch50/nl2-parse",
+    "reference_available": false,
+    "reference_kind": "unavailable",
+    "attempt": 2,
+    "preflight_status": "runnable_candidate",
+    "eligible": true,
+    "reasons": [],
+    "model_calls": 0,
+    "controls": {
+      "nop": {
+        "summary": "runs/batch50-preflight/nl2-parse/attempt-2/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "unavailable_not_synthesized",
+    "expected_missing_target_modules": [
+      "parse"
+    ],
+    "repository": "parse",
+    "task_form": "from_scratch",
+    "difficulty": "medium",
+    "difficulty_confidence": "low",
+    "metrics": {
+      "explicit_api_definitions": 29,
+      "declared_test_cases": 96,
+      "prompt_characters": 32833,
+      "production_code_lines": 0
+    },
+    "selection_hash": "2347c178a28775e5b2f3f252783998f6281e58b4ca37bfdc2c889c9c18252019",
+    "display_id": "T24",
+    "category_ids": [
+      "TEXT",
+      "TEXT.parsing",
+      "TEXT.parsing.format_matching"
+    ],
+    "category_labels": [
+      "文本、文档与编解码",
+      "文本解析与匹配",
+      "格式模板解析"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "NL2RepoBench"
+    ],
+    "repository_family": "parse",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。",
+    "model_calibration": "not_run",
+    "selection_status": "selected"
+  },
+  {
+    "task_id": "nl2-python-dotenv",
+    "benchmark": "NL2RepoBench",
+    "instance_id": "python-dotenv",
+    "task_path": "tasks/batch50/nl2-python-dotenv",
+    "reference_available": false,
+    "reference_kind": "unavailable",
+    "attempt": 2,
+    "preflight_status": "runnable_candidate",
+    "eligible": true,
+    "reasons": [],
+    "model_calls": 0,
+    "controls": {
+      "nop": {
+        "summary": "runs/batch50-preflight/nl2-python-dotenv/attempt-2/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "unavailable_not_synthesized",
+    "expected_missing_target_modules": [
+      "dotenv"
+    ],
+    "repository": "python-dotenv",
+    "task_form": "from_scratch",
+    "difficulty": "medium",
+    "difficulty_confidence": "low",
+    "metrics": {
+      "explicit_api_definitions": 25,
+      "declared_test_cases": 209,
+      "prompt_characters": 31424,
+      "production_code_lines": 0
+    },
+    "selection_hash": "530fc51467b6cc45961645bd12aa9dbc21615ea8c8eba2ce43ad6e191d977445",
+    "selection_status": "qualified_reserve"
+  },
+  {
+    "task_id": "nl2-python-fsutil",
+    "benchmark": "NL2RepoBench",
+    "instance_id": "python-fsutil",
+    "task_path": "tasks/batch50/nl2-python-fsutil",
+    "reference_available": false,
+    "reference_kind": "unavailable",
+    "attempt": 2,
+    "preflight_status": "runnable_candidate",
+    "eligible": true,
+    "reasons": [],
+    "model_calls": 0,
+    "controls": {
+      "nop": {
+        "summary": "runs/batch50-preflight/nl2-python-fsutil/attempt-2/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "unavailable_not_synthesized",
+    "expected_missing_target_modules": [
+      "fsutil"
+    ],
+    "repository": "python-fsutil",
+    "task_form": "from_scratch",
+    "difficulty": "medium",
+    "difficulty_confidence": "low",
+    "metrics": {
+      "explicit_api_definitions": 19,
+      "declared_test_cases": 153,
+      "prompt_characters": 40480,
+      "production_code_lines": 0
+    },
+    "selection_hash": "473cfe4624f2f999581332d1de21b4f6be029916a6461447aae6351859864e25",
+    "selection_status": "qualified_reserve"
+  },
+  {
+    "task_id": "nl2-python-pathspec",
+    "benchmark": "NL2RepoBench",
+    "instance_id": "python-pathspec",
+    "task_path": "tasks/batch50/nl2-python-pathspec",
+    "reference_available": false,
+    "reference_kind": "unavailable",
+    "attempt": 2,
+    "preflight_status": "runnable_candidate",
+    "eligible": true,
+    "reasons": [],
+    "model_calls": 0,
+    "controls": {
+      "nop": {
+        "summary": "runs/batch50-preflight/nl2-python-pathspec/attempt-2/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "unavailable_not_synthesized",
+    "expected_missing_target_modules": [
+      "pathspec"
+    ],
+    "repository": "python-pathspec",
+    "task_form": "from_scratch",
+    "difficulty": "medium",
+    "difficulty_confidence": "low",
+    "metrics": {
+      "explicit_api_definitions": 41,
+      "declared_test_cases": 119,
+      "prompt_characters": 47292,
+      "production_code_lines": 0
+    },
+    "selection_hash": "b3355e0110431ad561742a7331922b87116a1cd2d6e2d367d362bc5639eaf983",
+    "display_id": "T28",
+    "category_ids": [
+      "DEV",
+      "DEV.language",
+      "DEV.language.path_matching"
+    ],
+    "category_labels": [
+      "开发、构建、测试及语言工具",
+      "语言与代码分析",
+      "路径匹配规则"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "NL2RepoBench"
+    ],
+    "repository_family": "python-pathspec",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。",
+    "model_calibration": "not_run",
+    "selection_status": "selected"
+  },
+  {
+    "task_id": "nl2-python-slugify",
+    "benchmark": "NL2RepoBench",
+    "instance_id": "python-slugify",
+    "task_path": "tasks/batch50/nl2-python-slugify",
+    "reference_available": false,
+    "reference_kind": "unavailable",
+    "attempt": 3,
+    "preflight_status": "runnable_candidate",
+    "eligible": true,
+    "reasons": [],
+    "model_calls": 0,
+    "controls": {
+      "nop": {
+        "summary": "runs/batch50-preflight/nl2-python-slugify/attempt-3/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "unavailable_not_synthesized",
+    "expected_missing_target_modules": [
+      "slugify"
+    ],
+    "repository": "python-slugify",
+    "task_form": "from_scratch",
+    "difficulty": "easy",
+    "difficulty_confidence": "low",
+    "metrics": {
+      "explicit_api_definitions": 6,
+      "declared_test_cases": 82,
+      "prompt_characters": 26572,
+      "production_code_lines": 0
+    },
+    "selection_hash": "cefb98dee2451400b6674f25a62f6ee703ccf99664d47e3ab43081af1ee75369",
+    "selection_status": "qualified_reserve"
+  },
+  {
+    "task_id": "nl2-records",
+    "benchmark": "NL2RepoBench",
+    "instance_id": "records",
+    "task_path": "tasks/batch50/nl2-records",
+    "reference_available": false,
+    "reference_kind": "unavailable",
+    "attempt": 0,
+    "preflight_status": "runnable_candidate",
+    "eligible": true,
+    "reasons": [],
+    "model_calls": 0,
+    "controls": {
+      "nop": {
+        "summary": "runs/batch50-preflight/nl2-records/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "unavailable_not_synthesized",
+    "expected_missing_target_modules": [
+      "records"
+    ],
+    "repository": "records",
+    "task_form": "from_scratch",
+    "difficulty": "easy",
+    "difficulty_confidence": "low",
+    "metrics": {
+      "explicit_api_definitions": 7,
+      "declared_test_cases": 31,
+      "prompt_characters": 15267,
+      "production_code_lines": 0
+    },
+    "selection_hash": "30e3d57571f33c96d88494b8cec0fd0aa61f7f0d42707813e1d097ae96c8e239",
+    "display_id": "T01",
+    "category_ids": [
+      "DATA",
+      "DATA.database",
+      "DATA.database.sql_client"
+    ],
+    "category_labels": [
+      "数据库与存储",
+      "数据库",
+      "SQL访问工具"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "NL2RepoBench"
+    ],
+    "repository_family": "records",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。",
+    "model_calibration": "not_run",
+    "selection_status": "selected"
+  },
+  {
+    "task_id": "nl2-schedule-master",
+    "benchmark": "NL2RepoBench",
+    "instance_id": "schedule-master",
+    "task_path": "tasks/batch50/nl2-schedule-master",
+    "reference_available": false,
+    "reference_kind": "unavailable",
+    "attempt": 2,
+    "preflight_status": "runnable_candidate",
+    "eligible": true,
+    "reasons": [],
+    "model_calls": 0,
+    "controls": {
+      "nop": {
+        "summary": "runs/batch50-preflight/nl2-schedule-master/attempt-2/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "unavailable_not_synthesized",
+    "expected_missing_target_modules": [
+      "schedule"
+    ],
+    "repository": "schedule-master",
+    "task_form": "from_scratch",
+    "difficulty": "medium",
+    "difficulty_confidence": "low",
+    "metrics": {
+      "explicit_api_definitions": 38,
+      "declared_test_cases": 81,
+      "prompt_characters": 28402,
+      "production_code_lines": 0
+    },
+    "selection_hash": "cd7612b97736318a1842a7a806ca52e2d6dbe38f7a98ab9a3a5edc177f5c0be7",
+    "display_id": "T31",
+    "category_ids": [
+      "OPS",
+      "OPS.automation",
+      "OPS.automation.scheduling"
+    ],
+    "category_labels": [
+      "安全、身份与运维",
+      "自动化与任务调度",
+      "任务调度"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "NL2RepoBench"
+    ],
+    "repository_family": "schedule-master",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。",
+    "model_calibration": "not_run",
+    "selection_status": "selected"
+  },
+  {
+    "task_id": "nl2-six",
+    "benchmark": "NL2RepoBench",
+    "instance_id": "six",
+    "task_path": "tasks/batch50/nl2-six",
+    "reference_available": false,
+    "reference_kind": "unavailable",
+    "attempt": 0,
+    "preflight_status": "runnable_candidate",
+    "eligible": true,
+    "reasons": [],
+    "model_calls": 0,
+    "controls": {
+      "nop": {
+        "summary": "runs/batch50-preflight/nl2-six/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "unavailable_not_synthesized",
+    "expected_missing_target_modules": [
+      "six"
+    ],
+    "repository": "six",
+    "task_form": "from_scratch",
+    "difficulty": "medium",
+    "difficulty_confidence": "low",
+    "metrics": {
+      "explicit_api_definitions": 26,
+      "declared_test_cases": 200,
+      "prompt_characters": 43958,
+      "production_code_lines": 0
+    },
+    "selection_hash": "8b2a240397da561ad9d54d82e5f8be9cbabb55d968872a9e812e2bf05bc92808",
+    "display_id": "T27",
+    "category_ids": [
+      "DEV",
+      "DEV.language",
+      "DEV.language.compatibility"
+    ],
+    "category_labels": [
+      "开发、构建、测试及语言工具",
+      "语言与代码分析",
+      "Python兼容接口"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "NL2RepoBench"
+    ],
+    "repository_family": "six",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。",
+    "model_calibration": "not_run",
+    "selection_status": "selected"
+  },
+  {
+    "task_id": "nl2-sqlparse",
+    "benchmark": "NL2RepoBench",
+    "instance_id": "sqlparse",
+    "task_path": "tasks/batch50/nl2-sqlparse",
+    "reference_available": false,
+    "reference_kind": "unavailable",
+    "attempt": 2,
+    "preflight_status": "runnable_candidate",
+    "eligible": true,
+    "reasons": [],
+    "model_calls": 0,
+    "controls": {
+      "nop": {
+        "summary": "runs/batch50-preflight/nl2-sqlparse/attempt-2/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "unavailable_not_synthesized",
+    "expected_missing_target_modules": [
+      "sqlparse"
+    ],
+    "repository": "sqlparse",
+    "task_form": "from_scratch",
+    "difficulty": "hard",
+    "difficulty_confidence": "low",
+    "metrics": {
+      "explicit_api_definitions": 183,
+      "declared_test_cases": 461,
+      "prompt_characters": 105805,
+      "production_code_lines": 0
+    },
+    "selection_hash": "80f5a670a3277b3f01e239dfb27f6eae7679a64178afd323b7f1e0d29c4fcefb",
+    "display_id": "T47",
+    "category_ids": [
+      "DATA",
+      "DATA.query",
+      "DATA.query.sql_parser"
+    ],
+    "category_labels": [
+      "数据库与存储",
+      "查询与SQL工具",
+      "SQL解析与格式化"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "NL2RepoBench"
+    ],
+    "repository_family": "sqlparse",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。",
+    "model_calibration": "not_run",
+    "selection_status": "selected"
+  },
+  {
+    "task_id": "nl2-tenacity",
+    "benchmark": "NL2RepoBench",
+    "instance_id": "tenacity",
+    "task_path": "tasks/batch50/nl2-tenacity",
+    "reference_available": false,
+    "reference_kind": "unavailable",
+    "attempt": 0,
+    "preflight_status": "runnable_candidate",
+    "eligible": true,
+    "reasons": [],
+    "model_calls": 0,
+    "controls": {
+      "nop": {
+        "summary": "runs/batch50-preflight/nl2-tenacity/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "unavailable_not_synthesized",
+    "expected_missing_target_modules": [
+      "tenacity"
+    ],
+    "repository": "tenacity",
+    "task_form": "from_scratch",
+    "difficulty": "hard",
+    "difficulty_confidence": "low",
+    "metrics": {
+      "explicit_api_definitions": 130,
+      "declared_test_cases": 124,
+      "prompt_characters": 61630,
+      "production_code_lines": 0
+    },
+    "selection_hash": "81b24e0c613533b39318c5f6afefc835da0dc4b0fc8e166608981c034909d02f",
+    "display_id": "T48",
+    "category_ids": [
+      "UTIL",
+      "UTIL.structures",
+      "UTIL.structures.retry"
+    ],
+    "category_labels": [
+      "通用工具、配置与数据结构",
+      "数据结构与函数工具",
+      "重试控制"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "NL2RepoBench"
+    ],
+    "repository_family": "tenacity",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。",
+    "model_calibration": "not_run",
+    "selection_status": "selected"
+  },
+  {
+    "task_id": "nl2-tinydb",
+    "benchmark": "NL2RepoBench",
+    "instance_id": "tinydb",
+    "task_path": "tasks/batch50/nl2-tinydb",
+    "reference_available": false,
+    "reference_kind": "unavailable",
+    "attempt": 2,
+    "preflight_status": "runnable_candidate",
+    "eligible": true,
+    "reasons": [],
+    "model_calls": 0,
+    "controls": {
+      "nop": {
+        "summary": "runs/batch50-preflight/nl2-tinydb/attempt-2/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "unavailable_not_synthesized",
+    "expected_missing_target_modules": [
+      "tinydb"
+    ],
+    "repository": "tinydb",
+    "task_form": "from_scratch",
+    "difficulty": "medium",
+    "difficulty_confidence": "low",
+    "metrics": {
+      "explicit_api_definitions": 20,
+      "declared_test_cases": 204,
+      "prompt_characters": 44390,
+      "production_code_lines": 0
+    },
+    "selection_hash": "0bf2718d7efa000f9526b681208c4249b1e43ec10f147e9a5ca349fe6daed8e3",
+    "display_id": "T23",
+    "category_ids": [
+      "DATA",
+      "DATA.database",
+      "DATA.database.document"
+    ],
+    "category_labels": [
+      "数据库与存储",
+      "数据库",
+      "文档数据库"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "NL2RepoBench"
+    ],
+    "repository_family": "tinydb",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。",
+    "model_calibration": "not_run",
+    "selection_status": "selected"
+  },
+  {
+    "task_id": "nl2-unidecode",
+    "benchmark": "NL2RepoBench",
+    "instance_id": "unidecode",
+    "task_path": "tasks/batch50/nl2-unidecode",
+    "reference_available": false,
+    "reference_kind": "unavailable",
+    "attempt": 2,
+    "preflight_status": "runnable_candidate",
+    "eligible": true,
+    "reasons": [],
+    "model_calls": 0,
+    "controls": {
+      "nop": {
+        "summary": "runs/batch50-preflight/nl2-unidecode/attempt-2/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "unavailable_not_synthesized",
+    "expected_missing_target_modules": [
+      "unidecode"
+    ],
+    "repository": "unidecode",
+    "task_form": "from_scratch",
+    "difficulty": "easy",
+    "difficulty_confidence": "low",
+    "metrics": {
+      "explicit_api_definitions": 9,
+      "declared_test_cases": 65,
+      "prompt_characters": 37619,
+      "production_code_lines": 0
+    },
+    "selection_hash": "500a7cf752f82bcb6b8bb794db145c0478221011a0cbd8d2065ba0cbdb48ef3b",
+    "display_id": "T02",
+    "category_ids": [
+      "TEXT",
+      "TEXT.normalization",
+      "TEXT.normalization.transliteration"
+    ],
+    "category_labels": [
+      "文本、文档与编解码",
+      "文本规范化",
+      "字符转写"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "NL2RepoBench"
+    ],
+    "repository_family": "unidecode",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。",
+    "model_calibration": "not_run",
+    "selection_status": "selected"
+  },
+  {
+    "task_id": "nl2-voluptuous",
+    "benchmark": "NL2RepoBench",
+    "instance_id": "voluptuous",
+    "task_path": "tasks/batch50/nl2-voluptuous",
+    "reference_available": false,
+    "reference_kind": "unavailable",
+    "attempt": 2,
+    "preflight_status": "runnable_candidate",
+    "eligible": true,
+    "reasons": [],
+    "model_calls": 0,
+    "controls": {
+      "nop": {
+        "summary": "runs/batch50-preflight/nl2-voluptuous/attempt-2/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "unavailable_not_synthesized",
+    "expected_missing_target_modules": [],
+    "repository": "voluptuous",
+    "task_form": "from_scratch",
+    "difficulty": "hard",
+    "difficulty_confidence": "low",
+    "metrics": {
+      "explicit_api_definitions": 65,
+      "declared_test_cases": 152,
+      "prompt_characters": 62246,
+      "production_code_lines": 0
+    },
+    "selection_hash": "40ff8c23c8cba1731cf38613dd5e795ad3253e8bd545080a9ffccd41ff470118",
+    "display_id": "T45",
+    "category_ids": [
+      "UTIL",
+      "UTIL.validation",
+      "UTIL.validation.schema"
+    ],
+    "category_labels": [
+      "通用工具、配置与数据结构",
+      "数据与类型校验",
+      "结构校验"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "NL2RepoBench"
+    ],
+    "repository_family": "voluptuous",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。",
+    "model_calibration": "not_run",
+    "selection_status": "selected"
+  },
+  {
+    "task_id": "pro-ansible__ansible-3889ddeb4b780ab4bac9ca2e75f8c1991bcabe83-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "benchmark": "SWE-bench Pro V2",
+    "instance_id": "instance_ansible__ansible-3889ddeb4b780ab4bac9ca2e75f8c1991bcabe83-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "task_path": "tasks/batch50/pro-ansible__ansible-3889ddeb4b780ab4bac9ca2e75f8c1991bcabe83-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "reference_available": true,
+    "reference_kind": "official_gold_patch",
+    "attempt": 0,
+    "preflight_status": "runnable_candidate",
+    "eligible": true,
+    "reasons": [],
+    "model_calls": 0,
+    "controls": {
+      "oracle": {
+        "summary": "runs/batch50-preflight/pro-ansible__ansible-3889ddeb4b780ab4bac9ca2e75f8c1991bcabe83-v0f01c69f1e2528b935359cfe578530722bca2c59/oracle/summary.json",
+        "reward": 1.0,
+        "status": "completed"
+      },
+      "nop": {
+        "summary": "runs/batch50-preflight/pro-ansible__ansible-3889ddeb4b780ab4bac9ca2e75f8c1991bcabe83-v0f01c69f1e2528b935359cfe578530722bca2c59/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "reference_passed",
+    "repository": "ansible/ansible",
+    "task_form": "repository_change",
+    "difficulty": "easy",
+    "difficulty_confidence": "medium",
+    "metrics": {
+      "patch_files": 2,
+      "patch_directories": 2,
+      "patch_added_lines": 59,
+      "patch_removed_lines": 2,
+      "patch_lines": 61,
+      "patch_file_paths": [
+        "changelogs/fragments/76378-iptables-chain-management.yml",
+        "lib/ansible/modules/iptables.py"
+      ],
+      "authored_patch_file_count": 2,
+      "authored_patch_directory_count": 2,
+      "authored_patch_added_lines": 59,
+      "authored_patch_removed_lines": 2,
+      "authored_patch_lines": 61,
+      "authored_patch_file_paths": [
+        "changelogs/fragments/76378-iptables-chain-management.yml",
+        "lib/ansible/modules/iptables.py"
+      ],
+      "excluded_patch_lines_by_role": {
+        "tests_docs": 0,
+        "bundled_vendor": 0,
+        "dependency_metadata": 0,
+        "generated": 0
+      },
+      "authored_lines_are_not_sloc": true,
+      "raw_non_test_patch_file_count": 2
+    },
+    "selection_hash": "1861558fd755bca8e17a0237521ba9c3106863bf3fcd785f35f6b77da3f88946",
+    "display_id": "T10",
+    "category_ids": [
+      "OPS",
+      "OPS.system_management",
+      "OPS.system_management.firewall_chains"
+    ],
+    "category_labels": [
+      "安全、身份与运维",
+      "主机与系统管理",
+      "防火墙规则链管理"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "SWE-bench Pro V2"
+    ],
+    "repository_family": "instance_ansible__ansible-3889ddeb4b780ab4bac9ca2e75f8c1991bcabe83-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。",
+    "model_calibration": "not_run",
+    "selection_status": "selected"
+  },
+  {
+    "task_id": "pro-ansible__ansible-40ade1f84b8bb10a63576b0ac320c13f57c87d34-v6382ea168a93d80a64aab1fbd8c4f02dc5ada5bf",
+    "benchmark": "SWE-bench Pro V2",
+    "instance_id": "instance_ansible__ansible-40ade1f84b8bb10a63576b0ac320c13f57c87d34-v6382ea168a93d80a64aab1fbd8c4f02dc5ada5bf",
+    "task_path": "tasks/batch50/pro-ansible__ansible-40ade1f84b8bb10a63576b0ac320c13f57c87d34-v6382ea168a93d80a64aab1fbd8c4f02dc5ada5bf",
+    "reference_available": true,
+    "reference_kind": "official_gold_patch",
+    "attempt": 0,
+    "preflight_status": "runnable_candidate",
+    "eligible": true,
+    "reasons": [],
+    "model_calls": 0,
+    "controls": {
+      "oracle": {
+        "summary": "runs/batch50-preflight/pro-ansible__ansible-40ade1f84b8bb10a63576b0ac320c13f57c87d34-v6382ea168a93d80a64aab1fbd8c4f02dc5ada5bf/oracle/summary.json",
+        "reward": 1.0,
+        "status": "completed"
+      },
+      "nop": {
+        "summary": "runs/batch50-preflight/pro-ansible__ansible-40ade1f84b8bb10a63576b0ac320c13f57c87d34-v6382ea168a93d80a64aab1fbd8c4f02dc5ada5bf/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "reference_passed",
+    "repository": "ansible/ansible",
+    "task_form": "repository_change",
+    "difficulty": "medium",
+    "difficulty_confidence": "medium",
+    "metrics": {
+      "patch_files": 2,
+      "patch_directories": 2,
+      "patch_added_lines": 653,
+      "patch_removed_lines": 0,
+      "patch_lines": 653,
+      "patch_file_paths": [
+        "changelogs/fragments/83508_mount_facts.yml",
+        "lib/ansible/modules/mount_facts.py"
+      ],
+      "authored_patch_file_count": 2,
+      "authored_patch_directory_count": 2,
+      "authored_patch_added_lines": 653,
+      "authored_patch_removed_lines": 0,
+      "authored_patch_lines": 653,
+      "authored_patch_file_paths": [
+        "changelogs/fragments/83508_mount_facts.yml",
+        "lib/ansible/modules/mount_facts.py"
+      ],
+      "excluded_patch_lines_by_role": {
+        "tests_docs": 0,
+        "bundled_vendor": 0,
+        "dependency_metadata": 0,
+        "generated": 0
+      },
+      "authored_lines_are_not_sloc": true,
+      "raw_non_test_patch_file_count": 2
+    },
+    "selection_hash": "7d7e0cddd359108dd2535d1743839a124c38be5b8824795289bddec6d21ea6c2",
+    "display_id": "T34",
+    "category_ids": [
+      "OPS",
+      "OPS.system_management",
+      "OPS.system_management.mount_facts"
+    ],
+    "category_labels": [
+      "安全、身份与运维",
+      "主机与系统管理",
+      "挂载信息采集"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "SWE-bench Pro V2"
+    ],
+    "repository_family": "instance_ansible__ansible-40ade1f84b8bb10a63576b0ac320c13f57c87d34-v6382ea168a93d80a64aab1fbd8c4f02dc5ada5bf",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。",
+    "model_calibration": "not_run",
+    "selection_status": "selected"
+  },
+  {
+    "task_id": "pro-ansible__ansible-a20a52701402a12f91396549df04ac55809f68e9-v1055803c3a812189a1133297f7f5468579283f86",
+    "benchmark": "SWE-bench Pro V2",
+    "instance_id": "instance_ansible__ansible-a20a52701402a12f91396549df04ac55809f68e9-v1055803c3a812189a1133297f7f5468579283f86",
+    "task_path": "tasks/batch50/pro-ansible__ansible-a20a52701402a12f91396549df04ac55809f68e9-v1055803c3a812189a1133297f7f5468579283f86",
+    "reference_available": true,
+    "reference_kind": "official_gold_patch",
+    "attempt": 0,
+    "preflight_status": "runnable_candidate",
+    "eligible": true,
+    "reasons": [],
+    "model_calls": 0,
+    "controls": {
+      "oracle": {
+        "summary": "runs/batch50-preflight/pro-ansible__ansible-a20a52701402a12f91396549df04ac55809f68e9-v1055803c3a812189a1133297f7f5468579283f86/oracle/summary.json",
+        "reward": 1.0,
+        "status": "completed"
+      },
+      "nop": {
+        "summary": "runs/batch50-preflight/pro-ansible__ansible-a20a52701402a12f91396549df04ac55809f68e9-v1055803c3a812189a1133297f7f5468579283f86/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "reference_passed",
+    "repository": "ansible/ansible",
+    "task_form": "repository_change",
+    "difficulty": "easy",
+    "difficulty_confidence": "medium",
+    "metrics": {
+      "patch_files": 2,
+      "patch_directories": 2,
+      "patch_added_lines": 33,
+      "patch_removed_lines": 17,
+      "patch_lines": 50,
+      "patch_file_paths": [
+        "changelogs/fragments/galaxy-install-tar-path-traversal.yaml",
+        "lib/ansible/galaxy/collection.py"
+      ],
+      "authored_patch_file_count": 2,
+      "authored_patch_directory_count": 2,
+      "authored_patch_added_lines": 33,
+      "authored_patch_removed_lines": 17,
+      "authored_patch_lines": 50,
+      "authored_patch_file_paths": [
+        "changelogs/fragments/galaxy-install-tar-path-traversal.yaml",
+        "lib/ansible/galaxy/collection.py"
+      ],
+      "excluded_patch_lines_by_role": {
+        "tests_docs": 0,
+        "bundled_vendor": 0,
+        "dependency_metadata": 0,
+        "generated": 0
+      },
+      "authored_lines_are_not_sloc": true,
+      "raw_non_test_patch_file_count": 2
+    },
+    "selection_hash": "14e8301874e3cfc68804dca7790444ac716bc36803e4c3a03493648c733f618b",
+    "display_id": "T09",
+    "category_ids": [
+      "OPS",
+      "OPS.security",
+      "OPS.security.archive_traversal"
+    ],
+    "category_labels": [
+      "安全、身份与运维",
+      "安全修复",
+      "归档路径穿越修复"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "SWE-bench Pro V2"
+    ],
+    "repository_family": "instance_ansible__ansible-a20a52701402a12f91396549df04ac55809f68e9-v1055803c3a812189a1133297f7f5468579283f86",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。",
+    "model_calibration": "not_run",
+    "selection_status": "selected"
+  },
+  {
+    "task_id": "pro-ansible__ansible-c616e54a6e23fa5616a1d56d243f69576164ef9b-v1055803c3a812189a1133297f7f5468579283f86",
+    "benchmark": "SWE-bench Pro V2",
+    "instance_id": "instance_ansible__ansible-c616e54a6e23fa5616a1d56d243f69576164ef9b-v1055803c3a812189a1133297f7f5468579283f86",
+    "task_path": "tasks/batch50/pro-ansible__ansible-c616e54a6e23fa5616a1d56d243f69576164ef9b-v1055803c3a812189a1133297f7f5468579283f86",
+    "reference_available": true,
+    "reference_kind": "official_gold_patch",
+    "attempt": 0,
+    "preflight_status": "runnable_candidate",
+    "eligible": true,
+    "reasons": [],
+    "model_calls": 0,
+    "controls": {
+      "oracle": {
+        "summary": "runs/batch50-preflight/pro-ansible__ansible-c616e54a6e23fa5616a1d56d243f69576164ef9b-v1055803c3a812189a1133297f7f5468579283f86/oracle/summary.json",
+        "reward": 1.0,
+        "status": "completed"
+      },
+      "nop": {
+        "summary": "runs/batch50-preflight/pro-ansible__ansible-c616e54a6e23fa5616a1d56d243f69576164ef9b-v1055803c3a812189a1133297f7f5468579283f86/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "reference_passed",
+    "repository": "ansible/ansible",
+    "task_form": "repository_change",
+    "difficulty": "hard",
+    "difficulty_confidence": "medium",
+    "metrics": {
+      "patch_files": 4,
+      "patch_directories": 4,
+      "patch_added_lines": 1467,
+      "patch_removed_lines": 561,
+      "patch_lines": 2028,
+      "patch_file_paths": [
+        "changelogs/fragments/module_utils_finder_refactor.yml",
+        "lib/ansible/config/ansible_builtin_runtime.yml",
+        "lib/ansible/executor/module_common.py",
+        "lib/ansible/utils/collection_loader/_collection_finder.py"
+      ],
+      "authored_patch_file_count": 4,
+      "authored_patch_directory_count": 4,
+      "authored_patch_added_lines": 1467,
+      "authored_patch_removed_lines": 561,
+      "authored_patch_lines": 2028,
+      "authored_patch_file_paths": [
+        "changelogs/fragments/module_utils_finder_refactor.yml",
+        "lib/ansible/config/ansible_builtin_runtime.yml",
+        "lib/ansible/executor/module_common.py",
+        "lib/ansible/utils/collection_loader/_collection_finder.py"
+      ],
+      "excluded_patch_lines_by_role": {
+        "tests_docs": 0,
+        "bundled_vendor": 0,
+        "dependency_metadata": 0,
+        "generated": 0
+      },
+      "authored_lines_are_not_sloc": true,
+      "raw_non_test_patch_file_count": 4
+    },
+    "selection_hash": "10bc4fec54d8061b2385297758e06ee06f814ec1826c2cde53bf6d6cda03585f",
+    "display_id": "T49",
+    "category_ids": [
+      "DEV",
+      "DEV.language",
+      "DEV.language.dependency_discovery"
+    ],
+    "category_labels": [
+      "开发、构建、测试及语言工具",
+      "语言与代码分析",
+      "模块依赖分析"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "SWE-bench Pro V2"
+    ],
+    "repository_family": "instance_ansible__ansible-c616e54a6e23fa5616a1d56d243f69576164ef9b-v1055803c3a812189a1133297f7f5468579283f86",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。",
+    "model_calibration": "not_run",
+    "selection_status": "selected"
+  },
+  {
+    "task_id": "pro-flipt-io__flipt-967855b429f749c28c112b8cb1b15bc79157f973",
+    "benchmark": "SWE-bench Pro V2",
+    "instance_id": "instance_flipt-io__flipt-967855b429f749c28c112b8cb1b15bc79157f973",
+    "task_path": "tasks/batch50/pro-flipt-io__flipt-967855b429f749c28c112b8cb1b15bc79157f973",
+    "reference_available": true,
+    "reference_kind": "official_gold_patch",
+    "attempt": 0,
+    "preflight_status": "runnable_candidate",
+    "eligible": true,
+    "reasons": [],
+    "model_calls": 0,
+    "controls": {
+      "oracle": {
+        "summary": "runs/batch50-preflight/pro-flipt-io__flipt-967855b429f749c28c112b8cb1b15bc79157f973/oracle/summary.json",
+        "reward": 1.0,
+        "status": "completed"
+      },
+      "nop": {
+        "summary": "runs/batch50-preflight/pro-flipt-io__flipt-967855b429f749c28c112b8cb1b15bc79157f973/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "reference_passed",
+    "repository": "flipt-io/flipt",
+    "task_form": "repository_change",
+    "difficulty": "medium",
+    "difficulty_confidence": "medium",
+    "metrics": {
+      "patch_files": 5,
+      "patch_directories": 4,
+      "patch_added_lines": 802,
+      "patch_removed_lines": 680,
+      "patch_lines": 1482,
+      "patch_file_paths": [
+        "CHANGELOG.md",
+        "internal/server/evaluator.go",
+        "rpc/flipt/flipt.pb.go",
+        "rpc/flipt/flipt.proto",
+        "swagger/flipt.swagger.json"
+      ],
+      "authored_patch_file_count": 3,
+      "authored_patch_directory_count": 3,
+      "authored_patch_added_lines": 38,
+      "authored_patch_removed_lines": 0,
+      "authored_patch_lines": 38,
+      "authored_patch_file_paths": [
+        "internal/server/evaluator.go",
+        "rpc/flipt/flipt.proto",
+        "swagger/flipt.swagger.json"
+      ],
+      "excluded_patch_lines_by_role": {
+        "tests_docs": 4,
+        "bundled_vendor": 0,
+        "dependency_metadata": 0,
+        "generated": 1440
+      },
+      "authored_lines_are_not_sloc": true,
+      "raw_non_test_patch_file_count": 5
+    },
+    "selection_hash": "7f001a9c640e975a59d5aec76705a49daf57bed3f7c96e83e574dd21fccb36fb",
+    "display_id": "T35",
+    "category_ids": [
+      "NET",
+      "NET.framework",
+      "NET.framework.flag_evaluation"
+    ],
+    "category_labels": [
+      "网络协议、Web框架与接口",
+      "Web框架与接口",
+      "功能开关评估接口"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "SWE-bench Pro V2"
+    ],
+    "repository_family": "instance_flipt-io__flipt-967855b429f749c28c112b8cb1b15bc79157f973",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。",
+    "model_calibration": "not_run",
+    "selection_status": "selected"
+  },
+  {
+    "task_id": "pro-internetarchive__openlibrary-7f6b722a10f822171501d027cad60afe53337732-ve8c8d62a2b60610a3c4631f5f23ed866bada9818",
+    "benchmark": "SWE-bench Pro V2",
+    "instance_id": "instance_internetarchive__openlibrary-7f6b722a10f822171501d027cad60afe53337732-ve8c8d62a2b60610a3c4631f5f23ed866bada9818",
+    "task_path": "tasks/batch50/pro-internetarchive__openlibrary-7f6b722a10f822171501d027cad60afe53337732-ve8c8d62a2b60610a3c4631f5f23ed866bada9818",
+    "reference_available": true,
+    "reference_kind": "official_gold_patch",
+    "attempt": 0,
+    "preflight_status": "runnable_candidate",
+    "eligible": true,
+    "reasons": [],
+    "model_calls": 0,
+    "controls": {
+      "oracle": {
+        "summary": "runs/batch50-preflight/pro-internetarchive__openlibrary-7f6b722a10f822171501d027cad60afe53337732-ve8c8d62a2b60610a3c4631f5f23ed866bada9818/oracle/summary.json",
+        "reward": 1.0,
+        "status": "completed"
+      },
+      "nop": {
+        "summary": "runs/batch50-preflight/pro-internetarchive__openlibrary-7f6b722a10f822171501d027cad60afe53337732-ve8c8d62a2b60610a3c4631f5f23ed866bada9818/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "reference_passed",
+    "repository": "internetarchive/openlibrary",
+    "task_form": "repository_change",
+    "difficulty": "hard",
+    "difficulty_confidence": "medium",
+    "metrics": {
+      "patch_files": 13,
+      "patch_directories": 8,
+      "patch_added_lines": 858,
+      "patch_removed_lines": 805,
+      "patch_lines": 1663,
+      "patch_file_paths": [
+        "openlibrary/core/bookshelves.py",
+        "openlibrary/plugins/worksearch/code.py",
+        "openlibrary/plugins/worksearch/schemes/__init__.py",
+        "openlibrary/plugins/worksearch/schemes/authors.py",
+        "openlibrary/plugins/worksearch/schemes/subjects.py",
+        "openlibrary/plugins/worksearch/schemes/works.py",
+        "openlibrary/plugins/worksearch/subjects.py",
+        "openlibrary/solr/query_utils.py",
+        "openlibrary/templates/authors/index.html",
+        "openlibrary/templates/search/authors.html",
+        "openlibrary/templates/search/subjects.html",
+        "openlibrary/templates/work_search.html",
+        "openlibrary/utils/__init__.py"
+      ],
+      "authored_patch_file_count": 13,
+      "authored_patch_directory_count": 8,
+      "authored_patch_added_lines": 858,
+      "authored_patch_removed_lines": 805,
+      "authored_patch_lines": 1663,
+      "authored_patch_file_paths": [
+        "openlibrary/core/bookshelves.py",
+        "openlibrary/plugins/worksearch/code.py",
+        "openlibrary/plugins/worksearch/schemes/__init__.py",
+        "openlibrary/plugins/worksearch/schemes/authors.py",
+        "openlibrary/plugins/worksearch/schemes/subjects.py",
+        "openlibrary/plugins/worksearch/schemes/works.py",
+        "openlibrary/plugins/worksearch/subjects.py",
+        "openlibrary/solr/query_utils.py",
+        "openlibrary/templates/authors/index.html",
+        "openlibrary/templates/search/authors.html",
+        "openlibrary/templates/search/subjects.html",
+        "openlibrary/templates/work_search.html",
+        "openlibrary/utils/__init__.py"
+      ],
+      "excluded_patch_lines_by_role": {
+        "tests_docs": 0,
+        "bundled_vendor": 0,
+        "dependency_metadata": 0,
+        "generated": 0
+      },
+      "authored_lines_are_not_sloc": true,
+      "raw_non_test_patch_file_count": 13
+    },
+    "selection_hash": "f9b2974c6548620d9a2e1de2f22b92dc34351bee396131e11ef014d565d11138",
+    "display_id": "T50",
+    "category_ids": [
+      "DATA",
+      "DATA.query",
+      "DATA.query.query_normalization"
+    ],
+    "category_labels": [
+      "数据库与存储",
+      "查询与SQL工具",
+      "搜索查询规范化"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "SWE-bench Pro V2"
+    ],
+    "repository_family": "instance_internetarchive__openlibrary-7f6b722a10f822171501d027cad60afe53337732-ve8c8d62a2b60610a3c4631f5f23ed866bada9818",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。",
+    "model_calibration": "not_run",
+    "selection_status": "selected"
+  },
+  {
+    "task_id": "pro-internetarchive__openlibrary-b4f7c185ae5f1824ac7f3a18e8adf6a4b468459c-v08d8e8889ec945ab821fb156c04c7d2e2810debb",
+    "benchmark": "SWE-bench Pro V2",
+    "instance_id": "instance_internetarchive__openlibrary-b4f7c185ae5f1824ac7f3a18e8adf6a4b468459c-v08d8e8889ec945ab821fb156c04c7d2e2810debb",
+    "task_path": "tasks/batch50/pro-internetarchive__openlibrary-b4f7c185ae5f1824ac7f3a18e8adf6a4b468459c-v08d8e8889ec945ab821fb156c04c7d2e2810debb",
+    "reference_available": true,
+    "reference_kind": "official_gold_patch",
+    "attempt": 0,
+    "preflight_status": "runnable_candidate",
+    "eligible": true,
+    "reasons": [],
+    "model_calls": 0,
+    "controls": {
+      "oracle": {
+        "summary": "runs/batch50-preflight/pro-internetarchive__openlibrary-b4f7c185ae5f1824ac7f3a18e8adf6a4b468459c-v08d8e8889ec945ab821fb156c04c7d2e2810debb/oracle/summary.json",
+        "reward": 1.0,
+        "status": "completed"
+      },
+      "nop": {
+        "summary": "runs/batch50-preflight/pro-internetarchive__openlibrary-b4f7c185ae5f1824ac7f3a18e8adf6a4b468459c-v08d8e8889ec945ab821fb156c04c7d2e2810debb/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "reference_passed",
+    "repository": "internetarchive/openlibrary",
+    "task_form": "repository_change",
+    "difficulty": "easy",
+    "difficulty_confidence": "medium",
+    "metrics": {
+      "patch_files": 2,
+      "patch_directories": 1,
+      "patch_added_lines": 22,
+      "patch_removed_lines": 19,
+      "patch_lines": 41,
+      "patch_file_paths": [
+        "openlibrary/solr/update_work.py",
+        "openlibrary/solr/utils.py"
+      ],
+      "authored_patch_file_count": 2,
+      "authored_patch_directory_count": 1,
+      "authored_patch_added_lines": 22,
+      "authored_patch_removed_lines": 19,
+      "authored_patch_lines": 41,
+      "authored_patch_file_paths": [
+        "openlibrary/solr/update_work.py",
+        "openlibrary/solr/utils.py"
+      ],
+      "excluded_patch_lines_by_role": {
+        "tests_docs": 0,
+        "bundled_vendor": 0,
+        "dependency_metadata": 0,
+        "generated": 0
+      },
+      "authored_lines_are_not_sloc": true,
+      "raw_non_test_patch_file_count": 2
+    },
+    "selection_hash": "04ec6bcc98c1fe2b5fe4b8c5cf91c0cf3a66661aaf995d746cb56807e3eb64d8",
+    "display_id": "T07",
+    "category_ids": [
+      "DATA",
+      "DATA.query",
+      "DATA.query.search_index"
+    ],
+    "category_labels": [
+      "数据库与存储",
+      "查询与SQL工具",
+      "搜索索引更新"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "SWE-bench Pro V2"
+    ],
+    "repository_family": "instance_internetarchive__openlibrary-b4f7c185ae5f1824ac7f3a18e8adf6a4b468459c-v08d8e8889ec945ab821fb156c04c7d2e2810debb",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。",
+    "model_calibration": "not_run",
+    "selection_status": "selected"
+  },
+  {
+    "task_id": "pro-internetarchive__openlibrary-d109cc7e6e161170391f98f9a6fa1d02534c18e4-ve8c8d62a2b60610a3c4631f5f23ed866bada9818",
+    "benchmark": "SWE-bench Pro V2",
+    "instance_id": "instance_internetarchive__openlibrary-d109cc7e6e161170391f98f9a6fa1d02534c18e4-ve8c8d62a2b60610a3c4631f5f23ed866bada9818",
+    "task_path": "tasks/batch50/pro-internetarchive__openlibrary-d109cc7e6e161170391f98f9a6fa1d02534c18e4-ve8c8d62a2b60610a3c4631f5f23ed866bada9818",
+    "reference_available": true,
+    "reference_kind": "official_gold_patch",
+    "attempt": 0,
+    "preflight_status": "runnable_candidate",
+    "eligible": true,
+    "reasons": [],
+    "model_calls": 0,
+    "controls": {
+      "oracle": {
+        "summary": "runs/batch50-preflight/pro-internetarchive__openlibrary-d109cc7e6e161170391f98f9a6fa1d02534c18e4-ve8c8d62a2b60610a3c4631f5f23ed866bada9818/oracle/summary.json",
+        "reward": 1.0,
+        "status": "completed"
+      },
+      "nop": {
+        "summary": "runs/batch50-preflight/pro-internetarchive__openlibrary-d109cc7e6e161170391f98f9a6fa1d02534c18e4-ve8c8d62a2b60610a3c4631f5f23ed866bada9818/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "reference_passed",
+    "repository": "internetarchive/openlibrary",
+    "task_form": "repository_change",
+    "difficulty": "medium",
+    "difficulty_confidence": "medium",
+    "metrics": {
+      "patch_files": 10,
+      "patch_directories": 9,
+      "patch_added_lines": 363,
+      "patch_removed_lines": 266,
+      "patch_lines": 629,
+      "patch_file_paths": [
+        "openlibrary/core/lists/model.py",
+        "openlibrary/macros/SearchResultsWork.html",
+        "openlibrary/plugins/openlibrary/lists.py",
+        "openlibrary/plugins/upstream/utils.py",
+        "openlibrary/plugins/worksearch/code.py",
+        "openlibrary/solr/updater/list.py",
+        "openlibrary/templates/lists/feed_updates.html",
+        "openlibrary/templates/type/list/edit.html",
+        "openlibrary/templates/type/list/view_body.html",
+        "static/css/components/search-result-item.less"
+      ],
+      "authored_patch_file_count": 10,
+      "authored_patch_directory_count": 9,
+      "authored_patch_added_lines": 363,
+      "authored_patch_removed_lines": 266,
+      "authored_patch_lines": 629,
+      "authored_patch_file_paths": [
+        "openlibrary/core/lists/model.py",
+        "openlibrary/macros/SearchResultsWork.html",
+        "openlibrary/plugins/openlibrary/lists.py",
+        "openlibrary/plugins/upstream/utils.py",
+        "openlibrary/plugins/worksearch/code.py",
+        "openlibrary/solr/updater/list.py",
+        "openlibrary/templates/lists/feed_updates.html",
+        "openlibrary/templates/type/list/edit.html",
+        "openlibrary/templates/type/list/view_body.html",
+        "static/css/components/search-result-item.less"
+      ],
+      "excluded_patch_lines_by_role": {
+        "tests_docs": 0,
+        "bundled_vendor": 0,
+        "dependency_metadata": 0,
+        "generated": 0
+      },
+      "authored_lines_are_not_sloc": true,
+      "raw_non_test_patch_file_count": 10
+    },
+    "selection_hash": "0738507852b814dc0c54e488792aa47920426bb0df0d1b20df5dbea8963d3d99",
+    "display_id": "T33",
+    "category_ids": [
+      "APP",
+      "APP.content",
+      "APP.content.list_model"
+    ],
+    "category_labels": [
+      "产品与业务应用",
+      "内容与业务平台",
+      "书单数据模型"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "SWE-bench Pro V2"
+    ],
+    "repository_family": "instance_internetarchive__openlibrary-d109cc7e6e161170391f98f9a6fa1d02534c18e4-ve8c8d62a2b60610a3c4631f5f23ed866bada9818",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。",
+    "model_calibration": "not_run",
+    "selection_status": "selected"
+  },
+  {
+    "task_id": "pro-internetarchive__openlibrary-e8084193a895d8ee81200f49093389a3887479ce-ve8c8d62a2b60610a3c4631f5f23ed866bada9818",
+    "benchmark": "SWE-bench Pro V2",
+    "instance_id": "instance_internetarchive__openlibrary-e8084193a895d8ee81200f49093389a3887479ce-ve8c8d62a2b60610a3c4631f5f23ed866bada9818",
+    "task_path": "tasks/batch50/pro-internetarchive__openlibrary-e8084193a895d8ee81200f49093389a3887479ce-ve8c8d62a2b60610a3c4631f5f23ed866bada9818",
+    "reference_available": true,
+    "reference_kind": "official_gold_patch",
+    "attempt": 0,
+    "preflight_status": "runnable_candidate",
+    "eligible": true,
+    "reasons": [],
+    "model_calls": 0,
+    "controls": {
+      "oracle": {
+        "summary": "runs/batch50-preflight/pro-internetarchive__openlibrary-e8084193a895d8ee81200f49093389a3887479ce-ve8c8d62a2b60610a3c4631f5f23ed866bada9818/oracle/summary.json",
+        "reward": 1.0,
+        "status": "completed"
+      },
+      "nop": {
+        "summary": "runs/batch50-preflight/pro-internetarchive__openlibrary-e8084193a895d8ee81200f49093389a3887479ce-ve8c8d62a2b60610a3c4631f5f23ed866bada9818/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "reference_passed",
+    "repository": "internetarchive/openlibrary",
+    "task_form": "repository_change",
+    "difficulty": "easy",
+    "difficulty_confidence": "medium",
+    "metrics": {
+      "patch_files": 1,
+      "patch_directories": 1,
+      "patch_added_lines": 22,
+      "patch_removed_lines": 7,
+      "patch_lines": 29,
+      "patch_file_paths": [
+        "openlibrary/catalog/marc/parse.py"
+      ],
+      "authored_patch_file_count": 1,
+      "authored_patch_directory_count": 1,
+      "authored_patch_added_lines": 22,
+      "authored_patch_removed_lines": 7,
+      "authored_patch_lines": 29,
+      "authored_patch_file_paths": [
+        "openlibrary/catalog/marc/parse.py"
+      ],
+      "excluded_patch_lines_by_role": {
+        "tests_docs": 0,
+        "bundled_vendor": 0,
+        "dependency_metadata": 0,
+        "generated": 0
+      },
+      "authored_lines_are_not_sloc": true,
+      "raw_non_test_patch_file_count": 1
+    },
+    "selection_hash": "052459fc26e03c993df678c1a1a1ca443d9e71d15a4443239cae42d618eedc27",
+    "display_id": "T08",
+    "category_ids": [
+      "TEXT",
+      "TEXT.parsing",
+      "TEXT.parsing.marc_records"
+    ],
+    "category_labels": [
+      "文本、文档与编解码",
+      "文本解析与匹配",
+      "书目记录解析"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "SWE-bench Pro V2"
+    ],
+    "repository_family": "instance_internetarchive__openlibrary-e8084193a895d8ee81200f49093389a3887479ce-ve8c8d62a2b60610a3c4631f5f23ed866bada9818",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。",
+    "model_calibration": "not_run",
+    "selection_status": "selected"
+  },
+  {
+    "task_id": "pro-qutebrowser__qutebrowser-1a9e74bfaf9a9db2a510dc14572d33ded6040a57-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+    "benchmark": "SWE-bench Pro V2",
+    "instance_id": "instance_qutebrowser__qutebrowser-1a9e74bfaf9a9db2a510dc14572d33ded6040a57-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+    "task_path": "tasks/batch50/pro-qutebrowser__qutebrowser-1a9e74bfaf9a9db2a510dc14572d33ded6040a57-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+    "reference_available": true,
+    "reference_kind": "official_gold_patch",
+    "attempt": 0,
+    "preflight_status": "runnable_candidate",
+    "eligible": true,
+    "reasons": [],
+    "model_calls": 0,
+    "controls": {
+      "oracle": {
+        "summary": "runs/batch50-preflight/pro-qutebrowser__qutebrowser-1a9e74bfaf9a9db2a510dc14572d33ded6040a57-v2ef375ac784985212b1805e1d0431dc8f1b3c171/oracle/summary.json",
+        "reward": 1.0,
+        "status": "completed"
+      },
+      "nop": {
+        "summary": "runs/batch50-preflight/pro-qutebrowser__qutebrowser-1a9e74bfaf9a9db2a510dc14572d33ded6040a57-v2ef375ac784985212b1805e1d0431dc8f1b3c171/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reference_status": "reference_passed",
+    "repository": "qutebrowser/qutebrowser",
+    "task_form": "repository_change",
+    "difficulty": "easy",
+    "difficulty_confidence": "medium",
+    "metrics": {
+      "patch_files": 1,
+      "patch_directories": 1,
+      "patch_added_lines": 26,
+      "patch_removed_lines": 6,
+      "patch_lines": 32,
+      "patch_file_paths": [
+        "qutebrowser/config/qtargs.py"
+      ],
+      "authored_patch_file_count": 1,
+      "authored_patch_directory_count": 1,
+      "authored_patch_added_lines": 26,
+      "authored_patch_removed_lines": 6,
+      "authored_patch_lines": 32,
+      "authored_patch_file_paths": [
+        "qutebrowser/config/qtargs.py"
+      ],
+      "excluded_patch_lines_by_role": {
+        "tests_docs": 0,
+        "bundled_vendor": 0,
+        "dependency_metadata": 0,
+        "generated": 0
+      },
+      "authored_lines_are_not_sloc": true,
+      "raw_non_test_patch_file_count": 1
+    },
+    "selection_hash": "014538b1334d7f53dd2259c5e78822855259afddbd3b1879d796fa4975267f72",
+    "display_id": "T06",
+    "category_ids": [
+      "APP",
+      "APP.desktop",
+      "APP.desktop.browser_flags"
+    ],
+    "category_labels": [
+      "产品与业务应用",
+      "桌面与跨平台应用",
+      "浏览器启动参数"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "SWE-bench Pro V2"
+    ],
+    "repository_family": "instance_qutebrowser__qutebrowser-1a9e74bfaf9a9db2a510dc14572d33ded6040a57-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。",
+    "model_calibration": "not_run",
+    "selection_status": "selected"
+  }
+]

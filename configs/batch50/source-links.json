@@ -1,0 +1,27 @@
+{
+  "LongCLI-Bench": {
+    "paper": "https://arxiv.org/abs/2602.14337",
+    "code": "https://github.com/finyorko/longcli-bench",
+    "dataset": "https://github.com/finyorko/longcli-bench/tree/main/tasks_long_cli"
+  },
+  "FeatureBench": {
+    "paper": "https://arxiv.org/abs/2602.10975",
+    "code": "https://github.com/LiberCoders/FeatureBench",
+    "dataset": "https://huggingface.co/datasets/LiberCoders/FeatureBench"
+  },
+  "SWE-EVO": {
+    "paper": "https://arxiv.org/abs/2512.18470",
+    "code": "https://github.com/SWE-EVO/SWE-EVO",
+    "dataset": "https://huggingface.co/datasets/Fsoft-AIC/SWE-EVO"
+  },
+  "SWE-bench Pro": {
+    "paper": "https://arxiv.org/abs/2509.16941",
+    "code": "https://github.com/scaleapi/SWE-bench_Pro-os",
+    "dataset": "https://huggingface.co/datasets/ScaleAI/SWE-bench_Pro"
+  },
+  "NL2RepoBench": {
+    "paper": "https://arxiv.org/abs/2512.12730",
+    "code": "https://github.com/multimodal-art-projection/NL2RepoBench",
+    "dataset": "https://github.com/multimodal-art-projection/NL2RepoBench/tree/main/test_files"
+  }
+}

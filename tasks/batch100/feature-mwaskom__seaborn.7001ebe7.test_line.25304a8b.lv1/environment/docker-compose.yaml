@@ -1,0 +1,23 @@
+services:
+  main:
+    platform: linux/arm64
+    command:
+    - sleep
+    - infinity
+    network_mode: none
+    user: 1000:1000
+    cap_drop:
+    - ALL
+    cap_add:
+    - CHOWN
+    - FOWNER
+    - DAC_OVERRIDE
+    security_opt:
+    - no-new-privileges:true
+    pids_limit: 512
+    image: hb__b50-762b1baf258ed1c8:local
+    build:
+      network: none
+      pull: false
+      additional_contexts:
+        task_source: "/Users/sigma2331/Desktop/\u4EE3\u7801/agent-loop-bench/resources/batch100/sources/mwaskom__seaborn-7001ebe72423"

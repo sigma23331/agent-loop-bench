@@ -1,0 +1,18 @@
+[
+  {
+    "id": "flasky",
+    "reason": "包含完整认证应用，排除"
+  },
+  {
+    "id": "gitingest",
+    "reason": "Original setup has a separate action requiring an environment mapping"
+  },
+  {
+    "id": "pypinyin",
+    "reason": "训练已有 python-pinyin 同仓别名"
+  },
+  {
+    "id": "stamina",
+    "reason": "旧百题已包含同机制的 Tenacity/Retrying；静态候补"
+  }
+]

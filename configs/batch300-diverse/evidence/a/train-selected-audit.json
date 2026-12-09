@@ -1,0 +1,25 @@
+{
+  "training_base_version": "e75473a9f458488772a4c9342e290f38c2456948",
+  "counts": {
+    "NL2RepoBench": 8,
+    "SciCode": 10
+  },
+  "difficulties": {
+    "medium": 5,
+    "hard": 13
+  },
+  "protected_evaluation_pools": [
+    "frozen_batch100",
+    "previous_batch300_additions",
+    "all current a/b/c evaluation pools"
+  ],
+  "selection_exclusions": [],
+  "runtime_controls_started": 0,
+  "trajectories_generated": 0,
+  "tasks_executed": 0,
+  "image_layers_downloaded": 0,
+  "models_trained": 0,
+  "scicode_fixed_card_sha256": "f9349885a434d018008ddc95d079e00782c70fa7823d80214cb3ee3bd3e7827b",
+  "scratch_files_removed": 99,
+  "scratch_bytes_removed": 14085313
+}

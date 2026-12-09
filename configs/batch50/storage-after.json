@@ -1,0 +1,50 @@
+{
+  "captured_at": "2026-11-26T16:45:32.555530+00:00",
+  "free_bytes": 220418895872,
+  "components": {
+    "task_packages": {
+      "logical_bytes": 46862819,
+      "allocated_bytes": 48922624,
+      "files": 780
+    },
+    "preflight_results": {
+      "logical_bytes": 31674979,
+      "allocated_bytes": 38359040,
+      "files": 2512
+    },
+    "shared_resources": {
+      "logical_bytes": 18006823,
+      "allocated_bytes": 18415616,
+      "files": 124
+    },
+    "batch_configs": {
+      "logical_bytes": 8727458,
+      "allocated_bytes": 8785920,
+      "files": 24
+    },
+    "exports": {
+      "logical_bytes": 533088,
+      "allocated_bytes": 548864,
+      "files": 7
+    }
+  },
+  "docker_system_df": "TYPE            TOTAL     ACTIVE    SIZE      RECLAIMABLE\nImages          68        5         69.9GB    43.95GB (62%)\nContainers      7         0         843.9MB   843.9MB (100%)\nLocal Volumes   0         0         0B        0B\nBuild Cache     547       0         35.25GB   5.93GB\n",
+  "shared_runtime_image_ids": [
+    "sha256:3bab2a3b7a93d9cfe85af44dffeeedc876e77720b821963e9dca0f75d17a86fa",
+    "sha256:41de9c518e12ec34f2fc9e78e9b97d8495c67568166cb147b0cb8396a4330376",
+    "sha256:44a7ff6d2934d496e17e276e01feca218f9dfe4ebccee3ac8546d299a437781f",
+    "sha256:9ea90c7ae55f108d8dd03696b23b34ba404c07a61721c8d3dbae04792469d9f9",
+    "sha256:bc61aae258cfd93695d8f7317ec87f70ef86bef30153b5862feb5de33793c594",
+    "sha256:c305bde1713b6caaddea9fd5fcbaa50682494dee9d6b0e849699bfefe666e1f7",
+    "sha256:d84006757ffe46eb70af78d53ef0556de27711b457c2d11eec4dd9f873e2b82f",
+    "sha256:f16894a315dd7dfb3d146392c4a9e6aed42d337cf90ee632d77b1329b1089d92"
+  ],
+  "note": "Directory sizes include logical bytes and allocated blocks. Docker images/build cache share layers; do not sum their displayed totals as independent disk use. RAM peak was not measured.",
+  "project_allocated_kib": 269664,
+  "reused_existing_sympy_source": {
+    "logical_bytes": 8118490,
+    "allocated_bytes": 8122368,
+    "files": 1
+  },
+  "observed_free_bytes_change": -5788119040
+}

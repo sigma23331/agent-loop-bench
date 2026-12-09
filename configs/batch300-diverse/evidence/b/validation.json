@@ -1,0 +1,21 @@
+{
+  "harbor_version": "0.26.0",
+  "tasks_checked": 71,
+  "per_source": {
+    "SWE-bench Pro V2": 56,
+    "SWE-EVO": 5,
+    "LongCLI-Bench": 10
+  },
+  "input_file_fingerprints_validated": true,
+  "three_level_taxonomy_paths": true,
+  "shell_syntax_validated": true,
+  "python_verifier_syntax_validated": true,
+  "separate_verifier_resolved": true,
+  "image_layers_pulled": 0,
+  "task_executions": 0,
+  "bytes_of_files": 49613327,
+  "additional_pro_tasks": [
+    "pro-navidrome__navidrome-55730514ea59d5f1d0b8e3f8745569c29bdbf7b4",
+    "pro-protonmail__webclients-f161c10cf7d31abf82e8d64d7a99c9fac5acfa18"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "feature-fastapi__fastapi.02e108d1.test_compat.71e8518f.lv1",
+  "path": "tasks/batch100/feature-fastapi__fastapi.02e108d1.test_compat.71e8518f.lv1",
+  "workspace": "/testbed",
+  "python": "/opt/pytest-proj/.venv/bin/python",
+  "kind": "pytest",
+  "reference_available": true,
+  "base_image": "agent-loop-harbor-fastapi-deps:20261126-batch8",
+  "created_at": "2026-11-27T06:33:33.734171+00:00",
+  "model_calls": 0,
+  "global_target_modules": [
+    "fastapi"
+  ],
+  "base_image_id": "sha256:140aaa88e30c77cf27701d384cccf17388bb7fc4cfdf69bb978a2d1bbe51c739"
+}

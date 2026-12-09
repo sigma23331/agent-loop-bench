@@ -1,0 +1,46 @@
+{
+  "nl2-jsonlines": {
+    "screening_status": "先复核接口细节，不优先作长程难题",
+    "quality_note": "两模型均有对象说明字符串等细节失败；精确字符串形式是否由题面充分规定需要复核。DeepSeek单次用满50请求未通过。"
+  },
+  "nl2-retrying": {
+    "screening_status": "低成本复测，暂不据此认定长程",
+    "quality_note": "首轮主要遗漏成功后的回调行为；先观察独立复测是否仍失败。"
+  },
+  "feature-packaging": {
+    "screening_status": "优先复测的B=50候选",
+    "quality_note": "DeepSeek单次50请求未通过；GPT剩余失败主要为编码、内容类型和输出格式。仍需区分接口精确性与长程开发需求。"
+  },
+  "evo-requests": {
+    "screening_status": "保留作通过对照",
+    "quality_note": "GPT与DeepSeek首轮均在50请求以内通过，不能据此判断整个SWE-EVO偏易。"
+  },
+  "feature-sympy-puiseux": {
+    "screening_status": "保留作通过对照，待DeepSeek验证",
+    "quality_note": "题面范围与已完成的算术/多项式功能相符；GPT首轮通过，尚未跑DeepSeek。"
+  },
+  "feature-sympy-nullspace": {
+    "screening_status": "暂缓，待题面范围复核",
+    "quality_note": "原始验收失败集中在题面未列出的sdm_nullspace_from_rref；多文件修改不自动证明长程难度。尚未作完美接口对照。",
+    "blocked_for_new_model_trials": true
+  },
+  "feature-sympy-inverse": {
+    "screening_status": "暂缓，待题面范围复核",
+    "quality_note": "题面明确仅实现所列接口，原始失败集中在未列出的_to_DM_ZZ_QQ。尚未作完美接口对照，不能直接判为模型能力失败。",
+    "blocked_for_new_model_trials": true
+  },
+  "feature-sympy-smtlib": {
+    "screening_status": "暂缓，已确认题面范围疑点",
+    "quality_note": "完美实现题面两个函数仍失败；恢复无关遮蔽上下文后GPT函数通过原测试。此原始0分不作为长程能力失败证据。",
+    "blocked_for_new_model_trials": true,
+    "exclude_from_difficulty": true,
+    "evidence": "runs/20261126-real-pilot/diagnostics/feature-sympy-smtlib-scope/summary.json"
+  },
+  "feature-fastapi": {
+    "screening_status": "暂缓，已确认题面范围疑点",
+    "quality_note": "题面明确仅四个辅助函数并排除注解分析；完美四函数加导出仍失败，恢复其余上下文后GPT四函数通过58项原测试。原始0分不作为长程能力失败证据。",
+    "blocked_for_new_model_trials": true,
+    "exclude_from_difficulty": true,
+    "evidence": "runs/20261126-real-pilot/diagnostics/feature-fastapi-scope/summary.json"
+  }
+}

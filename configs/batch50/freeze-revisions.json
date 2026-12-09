@@ -1,0 +1,811 @@
+[
+  {
+    "task_id": "nl2-records",
+    "base": {
+      "original": "ghcr.io/multimodal-art-projection/nl2repobench/records:1.0",
+      "content_id": "sha256:03378b1619c4ddcfebb0f3941e8fd448fe2754cf9489f13594cb0b40551f5a2d",
+      "public": true,
+      "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+    },
+    "changes": [],
+    "pre_freeze_dockerfile_sha256": "1f530aee70aaa5fc6a45dea39458eafa84c84cc7b168e274aecee2b65084dfbd",
+    "frozen_dockerfile_sha256": "1f530aee70aaa5fc6a45dea39458eafa84c84cc7b168e274aecee2b65084dfbd",
+    "test_and_instruction_semantics_changed": false,
+    "model_calls": 0
+  },
+  {
+    "task_id": "nl2-unidecode",
+    "base": {
+      "original": "ghcr.io/multimodal-art-projection/nl2repobench/unidecode:1.0",
+      "content_id": "sha256:941e1824c14fd13d4d67c457badbd2eaf2ed39459ee75582e9f9bf31f340a795",
+      "public": true,
+      "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+    },
+    "changes": [],
+    "pre_freeze_dockerfile_sha256": "87304c86a0477b29df640417a06ae78356b9cf1a188aa05fe199c9fc337ae2e5",
+    "frozen_dockerfile_sha256": "87304c86a0477b29df640417a06ae78356b9cf1a188aa05fe199c9fc337ae2e5",
+    "test_and_instruction_semantics_changed": false,
+    "model_calls": 0
+  },
+  {
+    "task_id": "nl2-markdownify",
+    "base": {
+      "original": "agent-loop-batch50-nl2-markdownify-deps:20261126",
+      "locked": "agent-loop-batch50-lock:9ea90c7ae55f108d",
+      "content_id": "sha256:9ea90c7ae55f108d8dd03696b23b34ba404c07a61721c8d3dbae04792469d9f9",
+      "created": "2026-11-26T15:51:26.820986172Z",
+      "platform": "linux/amd64",
+      "public": false
+    },
+    "changes": [
+      "Local shared base name locked to the exact tested image content; no dependency changes."
+    ],
+    "pre_freeze_dockerfile_sha256": "681a5807b13f7ec37ddb60a53c00b156a58e9c364846ad6eb2aacf95ca29d6c2",
+    "frozen_dockerfile_sha256": "2814276e65d1e2712bc0735a9b850195a8fe00dc02a18d157b263559dddaa08b",
+    "test_and_instruction_semantics_changed": false,
+    "model_calls": 0
+  },
+  {
+    "task_id": "nl2-justext",
+    "base": {
+      "original": "ghcr.io/multimodal-art-projection/nl2repobench/justext:1.0",
+      "content_id": "sha256:8f5f01415624b39a05c64ea288f714f8be74ea4d58c2e0149dc02b148da67082",
+      "public": true,
+      "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+    },
+    "changes": [],
+    "pre_freeze_dockerfile_sha256": "406c9f2a0e8b8acd56b92a993532a670694e152778af75665549d501b5b0168e",
+    "frozen_dockerfile_sha256": "406c9f2a0e8b8acd56b92a993532a670694e152778af75665549d501b5b0168e",
+    "test_and_instruction_semantics_changed": false,
+    "model_calls": 0
+  },
+  {
+    "task_id": "evo-psf__requests_v2.27.0_v2.27.1",
+    "base": {
+      "original": "reference-bench-audit-evo-requests:20261126",
+      "locked": "agent-loop-batch50-lock:3bab2a3b7a93d9cf",
+      "content_id": "sha256:3bab2a3b7a93d9cfe85af44dffeeedc876e77720b821963e9dca0f75d17a86fa",
+      "created": "2026-11-26T03:48:38.315562262Z",
+      "platform": "linux/amd64",
+      "public": false
+    },
+    "changes": [
+      "Local shared base name locked to the exact tested image content; no dependency changes.",
+      "Absolute shared-source build context replaced by equivalent project-relative path."
+    ],
+    "pre_freeze_dockerfile_sha256": "4422b31b3e7f00a3c05b1570ec671036a0369f02072b6f7f8cfe5e5b378c5bd6",
+    "frozen_dockerfile_sha256": "57b810db349c74bef67e0817c3970b10006a2f4ab640c0733b543e3f76729f5d",
+    "test_and_instruction_semantics_changed": false,
+    "model_calls": 0
+  },
+  {
+    "task_id": "pro-qutebrowser__qutebrowser-1a9e74bfaf9a9db2a510dc14572d33ded6040a57-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+    "base": {
+      "original": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_qutebrowser__qutebrowser-1a9e74bfaf9a9db2a510dc14572d33ded6040a57-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+      "content_id": "sha256:59254c0b571b4a30fd3746913470f0e92be33b7af52a9b085a7c89910fb7f743",
+      "public": true,
+      "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+    },
+    "changes": [],
+    "pre_freeze_dockerfile_sha256": "7bb984eb4e8346ee97894c1da157e70f6f4f438235ca1b1af491918ab995fc44",
+    "frozen_dockerfile_sha256": "7bb984eb4e8346ee97894c1da157e70f6f4f438235ca1b1af491918ab995fc44",
+    "test_and_instruction_semantics_changed": false,
+    "model_calls": 0
+  },
+  {
+    "task_id": "pro-internetarchive__openlibrary-b4f7c185ae5f1824ac7f3a18e8adf6a4b468459c-v08d8e8889ec945ab821fb156c04c7d2e2810debb",
+    "base": {
+      "original": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_internetarchive__openlibrary-b4f7c185ae5f1824ac7f3a18e8adf6a4b468459c-v08d8e8889ec945ab821fb156c04c7d2e2810debb",
+      "content_id": "sha256:a529b1b23aec4f633ea9c1e3b8718eaf197d44a441c19060d7d45b778e12f492",
+      "public": true,
+      "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+    },
+    "changes": [],
+    "pre_freeze_dockerfile_sha256": "04b342c0c1bf946caf04a964df40b2ec92c464c400aa2c480d00c76a2a857ded",
+    "frozen_dockerfile_sha256": "04b342c0c1bf946caf04a964df40b2ec92c464c400aa2c480d00c76a2a857ded",
+    "test_and_instruction_semantics_changed": false,
+    "model_calls": 0
+  },
+  {
+    "task_id": "pro-internetarchive__openlibrary-e8084193a895d8ee81200f49093389a3887479ce-ve8c8d62a2b60610a3c4631f5f23ed866bada9818",
+    "base": {
+      "original": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_internetarchive__openlibrary-e8084193a895d8ee81200f49093389a3887479ce-ve8c8d62a2b60610a3c4631f5f23ed866bada9818",
+      "content_id": "sha256:ed6004c1632836bd1ed7d02d0eb9422ab364ecda14a6eec082cbbaa70217a040",
+      "public": true,
+      "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+    },
+    "changes": [],
+    "pre_freeze_dockerfile_sha256": "61288366c5ef996a07e6cb8ec043b00fd269f3814ccc3759a7c39c025c5a1e60",
+    "frozen_dockerfile_sha256": "61288366c5ef996a07e6cb8ec043b00fd269f3814ccc3759a7c39c025c5a1e60",
+    "test_and_instruction_semantics_changed": false,
+    "model_calls": 0
+  },
+  {
+    "task_id": "pro-ansible__ansible-a20a52701402a12f91396549df04ac55809f68e9-v1055803c3a812189a1133297f7f5468579283f86",
+    "base": {
+      "original": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_ansible__ansible-a20a52701402a12f91396549df04ac55809f68e9-v1055803c3a812189a1133297f7f5468579283f86",
+      "content_id": "sha256:def3f762805c27b2b2df593411725e7c71b74c8ff67663cd6d69b51756afeabf",
+      "public": true,
+      "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+    },
+    "changes": [],
+    "pre_freeze_dockerfile_sha256": "8ebc42a37f33af325ff5f86de2cb088f187f55fabfe9cc29c7c2faf2b1843dda",
+    "frozen_dockerfile_sha256": "8ebc42a37f33af325ff5f86de2cb088f187f55fabfe9cc29c7c2faf2b1843dda",
+    "test_and_instruction_semantics_changed": false,
+    "model_calls": 0
+  },
+  {
+    "task_id": "pro-ansible__ansible-3889ddeb4b780ab4bac9ca2e75f8c1991bcabe83-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "base": {
+      "original": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_ansible__ansible-3889ddeb4b780ab4bac9ca2e75f8c1991bcabe83-v0f01c69f1e2528b935359cfe578530722bca2c59",
+      "content_id": "sha256:5c8bdf5e74e55a3826319d098749112a5698f935617ec95c3d614031f6e5bee0",
+      "public": true,
+      "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+    },
+    "changes": [],
+    "pre_freeze_dockerfile_sha256": "3ae7b5996f749cb430d1871f2bb16ee24728c5fcd41385a9557ddd51514f5b31",
+    "frozen_dockerfile_sha256": "3ae7b5996f749cb430d1871f2bb16ee24728c5fcd41385a9557ddd51514f5b31",
+    "test_and_instruction_semantics_changed": false,
+    "model_calls": 0
+  },
+  {
+    "task_id": "feature-sympy__sympy.c1097516.test_runtests_pytest.71d43c5f.lv1",
+    "base": {
+      "original": "agent-loop-harbor-sympy-deps:20261126-batch8",
+      "locked": "agent-loop-batch50-lock:c305bde1713b6caa",
+      "content_id": "sha256:c305bde1713b6caaddea9fd5fcbaa50682494dee9d6b0e849699bfefe666e1f7",
+      "created": "2026-11-26T12:39:00.964468054Z",
+      "platform": "linux/arm64",
+      "public": false
+    },
+    "changes": [
+      "Local shared base name locked to the exact tested image content; no dependency changes.",
+      "Absolute shared-source build context replaced by equivalent project-relative path."
+    ],
+    "pre_freeze_dockerfile_sha256": "37d7dc9619c71263fae7614eaf7c1cb5232c1fe32738737a6199b162a921a77f",
+    "frozen_dockerfile_sha256": "6fd80a2b0ffa20ec63350956b2c262056580ec3a3364ee01b4e81b3c99783432",
+    "test_and_instruction_semantics_changed": false,
+    "model_calls": 0
+  },
+  {
+    "task_id": "feature-sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1",
+    "base": {
+      "original": "agent-loop-batch50-sphinx-deps:20261126",
+      "locked": "agent-loop-batch50-lock:d84006757ffe46eb",
+      "content_id": "sha256:d84006757ffe46eb70af78d53ef0556de27711b457c2d11eec4dd9f873e2b82f",
+      "created": "2026-11-26T14:54:44.532527917Z",
+      "platform": "linux/arm64",
+      "public": false
+    },
+    "changes": [
+      "Local shared base name locked to the exact tested image content; no dependency changes.",
+      "Absolute shared-source build context replaced by equivalent project-relative path."
+    ],
+    "pre_freeze_dockerfile_sha256": "bd0f61a1731a13d5467746d70ab469e229427e5cd5ab01b82bf8d0f7fbcf8a49",
+    "frozen_dockerfile_sha256": "21af7c4023edc4d08c32aa27551bb65c75a5395672b4ebea93274eaa0752b63c",
+    "test_and_instruction_semantics_changed": false,
+    "model_calls": 0
+  },
+  {
+    "task_id": "feature-pydantic__pydantic.e1dcaf9e.test_deprecated_fields.40a2ec54.lv1",
+    "base": {
+      "original": "agent-loop-batch50-pydantic-deps:20261126",
+      "locked": "agent-loop-batch50-lock:41de9c518e12ec34",
+      "content_id": "sha256:41de9c518e12ec34f2fc9e78e9b97d8495c67568166cb147b0cb8396a4330376",
+      "created": "2026-11-26T15:00:00.710460883Z",
+      "platform": "linux/arm64",
+      "public": false
+    },
+    "changes": [
+      "Local shared base name locked to the exact tested image content; no dependency changes.",
+      "Absolute shared-source build context replaced by equivalent project-relative path."
+    ],
+    "pre_freeze_dockerfile_sha256": "0835342956757ed516c652e15a091e2a3d785dce1fa7778ae828ad4d74579ac0",
+    "frozen_dockerfile_sha256": "b5c4f477634e7cb4e542872a7f18fa6ddfe1a6e08028055109a299d8a18e4cb2",
+    "test_and_instruction_semantics_changed": false,
+    "model_calls": 0
+  },
+  {
+    "task_id": "feature-pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1",
+    "base": {
+      "original": "agent-loop-batch50-pydantic-deps:20261126",
+      "locked": "agent-loop-batch50-lock:41de9c518e12ec34",
+      "content_id": "sha256:41de9c518e12ec34f2fc9e78e9b97d8495c67568166cb147b0cb8396a4330376",
+      "created": "2026-11-26T15:00:00.710460883Z",
+      "platform": "linux/arm64",
+      "public": false
+    },
+    "changes": [
+      "Local shared base name locked to the exact tested image content; no dependency changes.",
+      "Absolute shared-source build context replaced by equivalent project-relative path."
+    ],
+    "pre_freeze_dockerfile_sha256": "0835342956757ed516c652e15a091e2a3d785dce1fa7778ae828ad4d74579ac0",
+    "frozen_dockerfile_sha256": "b5c4f477634e7cb4e542872a7f18fa6ddfe1a6e08028055109a299d8a18e4cb2",
+    "test_and_instruction_semantics_changed": false,
+    "model_calls": 0
+  },
+  {
+    "task_id": "feature-sphinx-doc__sphinx.e347e59c.test_domain_c.4068b9e8.lv1",
+    "base": {
+      "original": "agent-loop-batch50-sphinx-deps:20261126",
+      "locked": "agent-loop-batch50-lock:d84006757ffe46eb",
+      "content_id": "sha256:d84006757ffe46eb70af78d53ef0556de27711b457c2d11eec4dd9f873e2b82f",
+      "created": "2026-11-26T14:54:44.532527917Z",
+      "platform": "linux/arm64",
+      "public": false
+    },
+    "changes": [
+      "Local shared base name locked to the exact tested image content; no dependency changes.",
+      "Absolute shared-source build context replaced by equivalent project-relative path."
+    ],
+    "pre_freeze_dockerfile_sha256": "bd0f61a1731a13d5467746d70ab469e229427e5cd5ab01b82bf8d0f7fbcf8a49",
+    "frozen_dockerfile_sha256": "21af7c4023edc4d08c32aa27551bb65c75a5395672b4ebea93274eaa0752b63c",
+    "test_and_instruction_semantics_changed": false,
+    "model_calls": 0
+  },
+  {
+    "task_id": "feature-sphinx-doc__sphinx.e347e59c.test_util_nodes.08cdc62d.lv1",
+    "base": {
+      "original": "agent-loop-batch50-sphinx-deps:20261126",
+      "locked": "agent-loop-batch50-lock:d84006757ffe46eb",
+      "content_id": "sha256:d84006757ffe46eb70af78d53ef0556de27711b457c2d11eec4dd9f873e2b82f",
+      "created": "2026-11-26T14:54:44.532527917Z",
+      "platform": "linux/arm64",
+      "public": false
+    },
+    "changes": [
+      "Local shared base name locked to the exact tested image content; no dependency changes.",
+      "Absolute shared-source build context replaced by equivalent project-relative path."
+    ],
+    "pre_freeze_dockerfile_sha256": "bd0f61a1731a13d5467746d70ab469e229427e5cd5ab01b82bf8d0f7fbcf8a49",
+    "frozen_dockerfile_sha256": "21af7c4023edc4d08c32aa27551bb65c75a5395672b4ebea93274eaa0752b63c",
+    "test_and_instruction_semantics_changed": false,
+    "model_calls": 0
+  },
+  {
+    "task_id": "feature-sympy__sympy.c1097516.test_puiseux.cd575f09.lv1",
+    "base": {
+      "original": "agent-loop-harbor-sympy-deps:20261126-batch8",
+      "locked": "agent-loop-batch50-lock:c305bde1713b6caa",
+      "content_id": "sha256:c305bde1713b6caaddea9fd5fcbaa50682494dee9d6b0e849699bfefe666e1f7",
+      "created": "2026-11-26T12:39:00.964468054Z",
+      "platform": "linux/arm64",
+      "public": false
+    },
+    "changes": [
+      "Local shared base name locked to the exact tested image content; no dependency changes.",
+      "Absolute shared-source build context replaced by equivalent project-relative path."
+    ],
+    "pre_freeze_dockerfile_sha256": "37d7dc9619c71263fae7614eaf7c1cb5232c1fe32738737a6199b162a921a77f",
+    "frozen_dockerfile_sha256": "6fd80a2b0ffa20ec63350956b2c262056580ec3a3364ee01b4e81b3c99783432",
+    "test_and_instruction_semantics_changed": false,
+    "model_calls": 0
+  },
+  {
+    "task_id": "feature-pydantic__pydantic.e1dcaf9e.test_titles.e806bda8.lv1",
+    "base": {
+      "original": "agent-loop-batch50-pydantic-deps:20261126",
+      "locked": "agent-loop-batch50-lock:41de9c518e12ec34",
+      "content_id": "sha256:41de9c518e12ec34f2fc9e78e9b97d8495c67568166cb147b0cb8396a4330376",
+      "created": "2026-11-26T15:00:00.710460883Z",
+      "platform": "linux/arm64",
+      "public": false
+    },
+    "changes": [
+      "Local shared base name locked to the exact tested image content; no dependency changes.",
+      "Absolute shared-source build context replaced by equivalent project-relative path."
+    ],
+    "pre_freeze_dockerfile_sha256": "0835342956757ed516c652e15a091e2a3d785dce1fa7778ae828ad4d74579ac0",
+    "frozen_dockerfile_sha256": "b5c4f477634e7cb4e542872a7f18fa6ddfe1a6e08028055109a299d8a18e4cb2",
+    "test_and_instruction_semantics_changed": false,
+    "model_calls": 0
+  },
+  {
+    "task_id": "longcli-cs61_fa24_hw08",
+    "base": {
+      "original": "reference-bench-audit-python:20261126",
+      "locked": "agent-loop-batch50-lock:bc61aae258cfd936",
+      "content_id": "sha256:bc61aae258cfd93695d8f7317ec87f70ef86bef30153b5862feb5de33793c594",
+      "created": "2026-11-26T03:44:38.764399429Z",
+      "platform": "linux/arm64",
+      "public": false
+    },
+    "changes": [
+      "Local shared base name locked to the exact tested image content; no dependency changes.",
+      "Original public documentation/assets restored after nop preflight; actual image asset hashes independently verified; business code and tests unchanged."
+    ],
+    "pre_freeze_dockerfile_sha256": "30c7f8fcb78386e123601a43d8ac328932d5eb81ab197d5fd32247a4d2f87c29",
+    "frozen_dockerfile_sha256": "fe1c5a3a343b436baacc1ceab898731a5cd799a8cd72c2a6a3eee3ef7a3cbe3c",
+    "test_and_instruction_semantics_changed": false,
+    "model_calls": 0
+  },
+  {
+    "task_id": "longcli-61810_util",
+    "base": {
+      "original": "agent-loop-batch50-riscv-deps:20261126",
+      "locked": "agent-loop-batch50-lock:44a7ff6d2934d496",
+      "content_id": "sha256:44a7ff6d2934d496e17e276e01feca218f9dfe4ebccee3ac8546d299a437781f",
+      "created": "2026-11-26T15:10:06.131612052Z",
+      "platform": "linux/arm64",
+      "public": false
+    },
+    "changes": [
+      "Local shared base name locked to the exact tested image content; no dependency changes.",
+      "Original public documentation/assets restored after nop preflight; actual image asset hashes independently verified; business code and tests unchanged."
+    ],
+    "pre_freeze_dockerfile_sha256": "b1b97db38d0ae529388bc27191fa3711f74ccecdcb1da50010e502d231d75018",
+    "frozen_dockerfile_sha256": "2465c72e68fb39e000d9a1b6cce5e6a4093fa2cf1e9ba8ea85bfa161d488303e",
+    "test_and_instruction_semantics_changed": false,
+    "model_calls": 0
+  },
+  {
+    "task_id": "longcli-61810_syscall",
+    "base": {
+      "original": "agent-loop-batch50-riscv-deps:20261126",
+      "locked": "agent-loop-batch50-lock:44a7ff6d2934d496",
+      "content_id": "sha256:44a7ff6d2934d496e17e276e01feca218f9dfe4ebccee3ac8546d299a437781f",
+      "created": "2026-11-26T15:10:06.131612052Z",
+      "platform": "linux/arm64",
+      "public": false
+    },
+    "changes": [
+      "Local shared base name locked to the exact tested image content; no dependency changes.",
+      "Original public documentation/assets restored after nop preflight; actual image asset hashes independently verified; business code and tests unchanged."
+    ],
+    "pre_freeze_dockerfile_sha256": "6d0b90e54a7ecda6d58b0abba8c32beafaa806b0661932fb3e233033a37b2631",
+    "frozen_dockerfile_sha256": "a2d7f5677b50081627306dc6c24dee50031e137c2774388537a544f4a328806b",
+    "test_and_instruction_semantics_changed": false,
+    "model_calls": 0
+  },
+  {
+    "task_id": "longcli-cs61_fa24_hog",
+    "base": {
+      "original": "reference-bench-audit-python:20261126",
+      "locked": "agent-loop-batch50-lock:bc61aae258cfd936",
+      "content_id": "sha256:bc61aae258cfd93695d8f7317ec87f70ef86bef30153b5862feb5de33793c594",
+      "created": "2026-11-26T03:44:38.764399429Z",
+      "platform": "linux/arm64",
+      "public": false
+    },
+    "changes": [
+      "Local shared base name locked to the exact tested image content; no dependency changes.",
+      "Original public documentation/assets restored after nop preflight; actual image asset hashes independently verified; business code and tests unchanged."
+    ],
+    "pre_freeze_dockerfile_sha256": "fa7c587307e6b8b5d6a7a58184a20e1965dd8e175a23f016913d0288ef18df08",
+    "frozen_dockerfile_sha256": "60744e2d39ee6355db525a6f96a9440904f6703abf85e4c7358cebc8a8176a39",
+    "test_and_instruction_semantics_changed": false,
+    "model_calls": 0
+  },
+  {
+    "task_id": "nl2-tinydb",
+    "base": {
+      "original": "ghcr.io/multimodal-art-projection/nl2repobench/tinydb:1.0",
+      "content_id": "sha256:3db19fe6b19b93ed836def4c78e351fc95454018a3978057ffdf99e3bb2ff1cc",
+      "public": true,
+      "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+    },
+    "changes": [],
+    "pre_freeze_dockerfile_sha256": "d073aec857143a90ce88f972db8c72a1b4eba4000b635c09ecd2e037f725b561",
+    "frozen_dockerfile_sha256": "d073aec857143a90ce88f972db8c72a1b4eba4000b635c09ecd2e037f725b561",
+    "test_and_instruction_semantics_changed": false,
+    "model_calls": 0
+  },
+  {
+    "task_id": "nl2-parse",
+    "base": {
+      "original": "ghcr.io/multimodal-art-projection/nl2repobench/parse:1.0",
+      "content_id": "sha256:b62739aff75c836823bf0140ae6db4d329beb74cf79cdb170ed5adb85966ee18",
+      "public": true,
+      "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+    },
+    "changes": [],
+    "pre_freeze_dockerfile_sha256": "f1ae64953854c8d79ee51e42612618a7fd7023798f522e74708c5f3edeb7132f",
+    "frozen_dockerfile_sha256": "f1ae64953854c8d79ee51e42612618a7fd7023798f522e74708c5f3edeb7132f",
+    "test_and_instruction_semantics_changed": false,
+    "model_calls": 0
+  },
+  {
+    "task_id": "nl2-fuzzywuzzy",
+    "base": {
+      "original": "ghcr.io/multimodal-art-projection/nl2repobench/fuzzywuzzy:1.0",
+      "content_id": "sha256:108be49ca52d07b24d49566a517556f906c6de4e3674f30fb992452efdd7c563",
+      "public": true,
+      "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+    },
+    "changes": [],
+    "pre_freeze_dockerfile_sha256": "979bf772a8917e091bafdc640d85b8997ded30ceef24b88a78162e85cd87b3a4",
+    "frozen_dockerfile_sha256": "979bf772a8917e091bafdc640d85b8997ded30ceef24b88a78162e85cd87b3a4",
+    "test_and_instruction_semantics_changed": false,
+    "model_calls": 0
+  },
+  {
+    "task_id": "nl2-math-verify",
+    "base": {
+      "original": "ghcr.io/multimodal-art-projection/nl2repobench/math-verify:1.0",
+      "content_id": "sha256:09eeca141f24aa13c6b33dae1c255f086b4916f41cbd8cb99ca0541d7c63ce02",
+      "public": true,
+      "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+    },
+    "changes": [],
+    "pre_freeze_dockerfile_sha256": "22b874a5a46a53ce7d39580b49b1b7baa1f2d573a559ba0f629f55b676b178a0",
+    "frozen_dockerfile_sha256": "22b874a5a46a53ce7d39580b49b1b7baa1f2d573a559ba0f629f55b676b178a0",
+    "test_and_instruction_semantics_changed": false,
+    "model_calls": 0
+  },
+  {
+    "task_id": "nl2-six",
+    "base": {
+      "original": "ghcr.io/multimodal-art-projection/nl2repobench/six:1.0",
+      "content_id": "sha256:403962b64fa09689196c6d29a82bf7a9525a95dbb4459f12cca4a920a056dc91",
+      "public": true,
+      "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+    },
+    "changes": [],
+    "pre_freeze_dockerfile_sha256": "bd26b910efdd265d3bc94c3a1c14c6e07b9e17df1657a7b21ddd8ac6519aa346",
+    "frozen_dockerfile_sha256": "bd26b910efdd265d3bc94c3a1c14c6e07b9e17df1657a7b21ddd8ac6519aa346",
+    "test_and_instruction_semantics_changed": false,
+    "model_calls": 0
+  },
+  {
+    "task_id": "nl2-python-pathspec",
+    "base": {
+      "original": "ghcr.io/multimodal-art-projection/nl2repobench/python-pathspec:1.0",
+      "content_id": "sha256:8e05b4044ed04d3c6a39dd4a468be773baaed5fb06ce8fe6dd861d30198dcb43",
+      "public": true,
+      "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+    },
+    "changes": [],
+    "pre_freeze_dockerfile_sha256": "72b4c55213b40e30dc7ecd9476b1c0a79ad98dfb4ee94836be1148d8dd4684b1",
+    "frozen_dockerfile_sha256": "72b4c55213b40e30dc7ecd9476b1c0a79ad98dfb4ee94836be1148d8dd4684b1",
+    "test_and_instruction_semantics_changed": false,
+    "model_calls": 0
+  },
+  {
+    "task_id": "nl2-frontmatter",
+    "base": {
+      "original": "ghcr.io/multimodal-art-projection/nl2repobench/frontmatter:1.0",
+      "content_id": "sha256:5e9697f2e453edaf6ba058444547515d11c17e2d7079e4e1d9c42851b8fed0b5",
+      "public": true,
+      "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+    },
+    "changes": [],
+    "pre_freeze_dockerfile_sha256": "7756171754d26cb770614f4b04b717f5027c34c933e8c383817bdc4a8693f7e5",
+    "frozen_dockerfile_sha256": "7756171754d26cb770614f4b04b717f5027c34c933e8c383817bdc4a8693f7e5",
+    "test_and_instruction_semantics_changed": false,
+    "model_calls": 0
+  },
+  {
+    "task_id": "nl2-humanize",
+    "base": {
+      "original": "ghcr.io/multimodal-art-projection/nl2repobench/humanize:1.0",
+      "content_id": "sha256:18407d80e95c1a277a5e6fb66c1174b7f2b3699ec10125adc7d6e180f2f6a626",
+      "public": true,
+      "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+    },
+    "changes": [],
+    "pre_freeze_dockerfile_sha256": "98890b65498e4ed37c3bc143a8a3896ad0c6f29d1ff05e2debd0cc7b46bbe034",
+    "frozen_dockerfile_sha256": "98890b65498e4ed37c3bc143a8a3896ad0c6f29d1ff05e2debd0cc7b46bbe034",
+    "test_and_instruction_semantics_changed": false,
+    "model_calls": 0
+  },
+  {
+    "task_id": "nl2-schedule-master",
+    "base": {
+      "original": "ghcr.io/multimodal-art-projection/nl2repobench/schedule-master:1.0",
+      "content_id": "sha256:903e864b08437cacb1dbf4305f6ecc1443d09c6af7a714e2d81c4c5fee2d6677",
+      "public": true,
+      "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+    },
+    "changes": [],
+    "pre_freeze_dockerfile_sha256": "5c52ea141c6ea0f8c5117d5c440a55f3c47ae7341255a85ffb608c709bef3f0e",
+    "frozen_dockerfile_sha256": "5c52ea141c6ea0f8c5117d5c440a55f3c47ae7341255a85ffb608c709bef3f0e",
+    "test_and_instruction_semantics_changed": false,
+    "model_calls": 0
+  },
+  {
+    "task_id": "evo-pydantic__pydantic_v2.6.0b1_v2.6.0",
+    "base": {
+      "original": "agent-loop-batch50-evo-pydantic:2.16.1",
+      "locked": "agent-loop-batch50-lock:f16894a315dd7dfb",
+      "content_id": "sha256:f16894a315dd7dfb3d146392c4a9e6aed42d337cf90ee632d77b1329b1089d92",
+      "created": "2026-11-26T14:55:59.635078883Z",
+      "platform": "linux/arm64",
+      "public": false
+    },
+    "changes": [
+      "Local shared base name locked to the exact tested image content; no dependency changes.",
+      "Absolute shared-source build context replaced by equivalent project-relative path."
+    ],
+    "pre_freeze_dockerfile_sha256": "977e976394fe4b9616405d1e38834a4905f798b9e28338518323ea5222fc8b59",
+    "frozen_dockerfile_sha256": "d90040882489db7e13020f14fc7261a4a401929eed0dda76cb53953abc90af03",
+    "test_and_instruction_semantics_changed": false,
+    "model_calls": 0
+  },
+  {
+    "task_id": "pro-internetarchive__openlibrary-d109cc7e6e161170391f98f9a6fa1d02534c18e4-ve8c8d62a2b60610a3c4631f5f23ed866bada9818",
+    "base": {
+      "original": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_internetarchive__openlibrary-d109cc7e6e161170391f98f9a6fa1d02534c18e4-ve8c8d62a2b60610a3c4631f5f23ed866bada9818",
+      "content_id": "sha256:8a49c20b54d8db349c265977d39a91949c1985125353de8cfb0f018fbb122d92",
+      "public": true,
+      "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+    },
+    "changes": [],
+    "pre_freeze_dockerfile_sha256": "6afbb27a1e26b88006830c9366786905e75503b9d4cfeda769b19bc660456b86",
+    "frozen_dockerfile_sha256": "6afbb27a1e26b88006830c9366786905e75503b9d4cfeda769b19bc660456b86",
+    "test_and_instruction_semantics_changed": false,
+    "model_calls": 0
+  },
+  {
+    "task_id": "pro-ansible__ansible-40ade1f84b8bb10a63576b0ac320c13f57c87d34-v6382ea168a93d80a64aab1fbd8c4f02dc5ada5bf",
+    "base": {
+      "original": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_ansible__ansible-40ade1f84b8bb10a63576b0ac320c13f57c87d34-v6382ea168a93d80a64aab1fbd8c4f02dc5ada5bf",
+      "content_id": "sha256:e0647aadaaeede17b1740922affcbe3dc4932f346a7aa4337b3ab248c2fe777a",
+      "public": true,
+      "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+    },
+    "changes": [],
+    "pre_freeze_dockerfile_sha256": "aa02405d2abf891805248e86e1abae02400078bf3e3a8a24f02c33eaeabffc8b",
+    "frozen_dockerfile_sha256": "aa02405d2abf891805248e86e1abae02400078bf3e3a8a24f02c33eaeabffc8b",
+    "test_and_instruction_semantics_changed": false,
+    "model_calls": 0
+  },
+  {
+    "task_id": "pro-flipt-io__flipt-967855b429f749c28c112b8cb1b15bc79157f973",
+    "base": {
+      "original": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_flipt-io__flipt-967855b429f749c28c112b8cb1b15bc79157f973",
+      "content_id": "sha256:dde528448f2884cae405605388c10afe5ea9cc14fef2cac3a4ac285a2e891024",
+      "public": true,
+      "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+    },
+    "changes": [],
+    "pre_freeze_dockerfile_sha256": "773b398c82c6afdad3bd0b739b0bd1f7c4759a2db929af193e6de8bd870621c5",
+    "frozen_dockerfile_sha256": "773b398c82c6afdad3bd0b739b0bd1f7c4759a2db929af193e6de8bd870621c5",
+    "test_and_instruction_semantics_changed": false,
+    "model_calls": 0
+  },
+  {
+    "task_id": "feature-sphinx-doc__sphinx.e347e59c.test_ext_napoleon_docstring.50dabe1f.lv1",
+    "base": {
+      "original": "agent-loop-batch50-sphinx-deps:20261126",
+      "locked": "agent-loop-batch50-lock:d84006757ffe46eb",
+      "content_id": "sha256:d84006757ffe46eb70af78d53ef0556de27711b457c2d11eec4dd9f873e2b82f",
+      "created": "2026-11-26T14:54:44.532527917Z",
+      "platform": "linux/arm64",
+      "public": false
+    },
+    "changes": [
+      "Local shared base name locked to the exact tested image content; no dependency changes.",
+      "Absolute shared-source build context replaced by equivalent project-relative path."
+    ],
+    "pre_freeze_dockerfile_sha256": "bd0f61a1731a13d5467746d70ab469e229427e5cd5ab01b82bf8d0f7fbcf8a49",
+    "frozen_dockerfile_sha256": "21af7c4023edc4d08c32aa27551bb65c75a5395672b4ebea93274eaa0752b63c",
+    "test_and_instruction_semantics_changed": false,
+    "model_calls": 0
+  },
+  {
+    "task_id": "feature-pydantic__pydantic.e1dcaf9e.test_types_self.3ae7e16d.lv1",
+    "base": {
+      "original": "agent-loop-batch50-pydantic-deps:20261126",
+      "locked": "agent-loop-batch50-lock:41de9c518e12ec34",
+      "content_id": "sha256:41de9c518e12ec34f2fc9e78e9b97d8495c67568166cb147b0cb8396a4330376",
+      "created": "2026-11-26T15:00:00.710460883Z",
+      "platform": "linux/arm64",
+      "public": false
+    },
+    "changes": [
+      "Local shared base name locked to the exact tested image content; no dependency changes.",
+      "Absolute shared-source build context replaced by equivalent project-relative path."
+    ],
+    "pre_freeze_dockerfile_sha256": "0835342956757ed516c652e15a091e2a3d785dce1fa7778ae828ad4d74579ac0",
+    "frozen_dockerfile_sha256": "b5c4f477634e7cb4e542872a7f18fa6ddfe1a6e08028055109a299d8a18e4cb2",
+    "test_and_instruction_semantics_changed": false,
+    "model_calls": 0
+  },
+  {
+    "task_id": "longcli-cs61_fa24_scheme",
+    "base": {
+      "original": "reference-bench-audit-python:20261126",
+      "locked": "agent-loop-batch50-lock:bc61aae258cfd936",
+      "content_id": "sha256:bc61aae258cfd93695d8f7317ec87f70ef86bef30153b5862feb5de33793c594",
+      "created": "2026-11-26T03:44:38.764399429Z",
+      "platform": "linux/arm64",
+      "public": false
+    },
+    "changes": [
+      "Local shared base name locked to the exact tested image content; no dependency changes.",
+      "Original public documentation/assets restored after nop preflight; actual image asset hashes independently verified; business code and tests unchanged."
+    ],
+    "pre_freeze_dockerfile_sha256": "c25d2d13bb14d10b294cda82a7d2256969a9d52fbffb8352e8582c1aa88a7912",
+    "frozen_dockerfile_sha256": "0c0ea44fb684ff51e96c7139e40851844cd3b38769adc12bdda15bebf9778797",
+    "test_and_instruction_semantics_changed": false,
+    "model_calls": 0
+  },
+  {
+    "task_id": "longcli-cs61_fa24_ants",
+    "base": {
+      "original": "reference-bench-audit-python:20261126",
+      "locked": "agent-loop-batch50-lock:bc61aae258cfd936",
+      "content_id": "sha256:bc61aae258cfd93695d8f7317ec87f70ef86bef30153b5862feb5de33793c594",
+      "created": "2026-11-26T03:44:38.764399429Z",
+      "platform": "linux/arm64",
+      "public": false
+    },
+    "changes": [
+      "Local shared base name locked to the exact tested image content; no dependency changes.",
+      "Original public documentation/assets restored after nop preflight; actual image asset hashes independently verified; business code and tests unchanged."
+    ],
+    "pre_freeze_dockerfile_sha256": "c680d06d7301cb5d54056f5dfcb148ae69138001b9f93bc0c411e74763780916",
+    "frozen_dockerfile_sha256": "66818a72373adc88707f302f2cebd42b739858aa1cf349b5cddcb52b5aaa1cc8",
+    "test_and_instruction_semantics_changed": false,
+    "model_calls": 0
+  },
+  {
+    "task_id": "longcli-61810_cow",
+    "base": {
+      "original": "agent-loop-batch50-riscv-deps:20261126",
+      "locked": "agent-loop-batch50-lock:44a7ff6d2934d496",
+      "content_id": "sha256:44a7ff6d2934d496e17e276e01feca218f9dfe4ebccee3ac8546d299a437781f",
+      "created": "2026-11-26T15:10:06.131612052Z",
+      "platform": "linux/arm64",
+      "public": false
+    },
+    "changes": [
+      "Local shared base name locked to the exact tested image content; no dependency changes.",
+      "Original public documentation/assets restored after nop preflight; actual image asset hashes independently verified; business code and tests unchanged."
+    ],
+    "pre_freeze_dockerfile_sha256": "8eb7a83b73ce5155e2a1f6540d0a601a8d38d27dff46b422686d91e83f389ded",
+    "frozen_dockerfile_sha256": "0813b30f3837f4bc8ae2efed8410e3651bbe6cd27a4e39f3ce9f8f1d1835b695",
+    "test_and_instruction_semantics_changed": false,
+    "model_calls": 0
+  },
+  {
+    "task_id": "longcli-61810_traps",
+    "base": {
+      "original": "agent-loop-batch50-riscv-deps:20261126",
+      "locked": "agent-loop-batch50-lock:44a7ff6d2934d496",
+      "content_id": "sha256:44a7ff6d2934d496e17e276e01feca218f9dfe4ebccee3ac8546d299a437781f",
+      "created": "2026-11-26T15:10:06.131612052Z",
+      "platform": "linux/arm64",
+      "public": false
+    },
+    "changes": [
+      "Local shared base name locked to the exact tested image content; no dependency changes.",
+      "Original public documentation/assets restored after nop preflight; actual image asset hashes independently verified; business code and tests unchanged."
+    ],
+    "pre_freeze_dockerfile_sha256": "d86b95ef7deaa123795c38c7dfe33f4a091d24ab0a37bcaf1ea643b8018baf93",
+    "frozen_dockerfile_sha256": "8691e6f254641e5442e2d31692581f58e4a15d5233bac84dfa4c346ed6c2d305",
+    "test_and_instruction_semantics_changed": false,
+    "model_calls": 0
+  },
+  {
+    "task_id": "longcli-61810_pgtbl",
+    "base": {
+      "original": "agent-loop-batch50-riscv-deps:20261126",
+      "locked": "agent-loop-batch50-lock:44a7ff6d2934d496",
+      "content_id": "sha256:44a7ff6d2934d496e17e276e01feca218f9dfe4ebccee3ac8546d299a437781f",
+      "created": "2026-11-26T15:10:06.131612052Z",
+      "platform": "linux/arm64",
+      "public": false
+    },
+    "changes": [
+      "Local shared base name locked to the exact tested image content; no dependency changes.",
+      "Original public documentation/assets restored after nop preflight; actual image asset hashes independently verified; business code and tests unchanged."
+    ],
+    "pre_freeze_dockerfile_sha256": "712cef721bf5001168b20ef0345c49d483092cea41d27b4a92ee573c0ac2c191",
+    "frozen_dockerfile_sha256": "1e393f129471c24f981a622aebd68b0725470fb3cb97049d792725831bf23cb4",
+    "test_and_instruction_semantics_changed": false,
+    "model_calls": 0
+  },
+  {
+    "task_id": "nl2-asteval",
+    "base": {
+      "original": "ghcr.io/multimodal-art-projection/nl2repobench/asteval:1.0",
+      "content_id": "sha256:7c9fd70a06c18ab0d5d3f806bbef2edd8484e7f6c01375033caecdb03d29468d",
+      "public": true,
+      "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+    },
+    "changes": [],
+    "pre_freeze_dockerfile_sha256": "db645d4fe1ac2dfa912ff4338d4ee9dd46dc6e788a7d779339f61c5674ff3d5a",
+    "frozen_dockerfile_sha256": "db645d4fe1ac2dfa912ff4338d4ee9dd46dc6e788a7d779339f61c5674ff3d5a",
+    "test_and_instruction_semantics_changed": false,
+    "model_calls": 0
+  },
+  {
+    "task_id": "nl2-cerberus",
+    "base": {
+      "original": "ghcr.io/multimodal-art-projection/nl2repobench/cerberus:1.0",
+      "content_id": "sha256:b097a72dfc814cc9cd26a418a4a413e2ea6bafafbef6e567413976ed70fba946",
+      "public": true,
+      "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+    },
+    "changes": [],
+    "pre_freeze_dockerfile_sha256": "51f7205112f83209f6f28d5bf180a85ec4328c242bf55229f386fcc9c0ba2346",
+    "frozen_dockerfile_sha256": "51f7205112f83209f6f28d5bf180a85ec4328c242bf55229f386fcc9c0ba2346",
+    "test_and_instruction_semantics_changed": false,
+    "model_calls": 0
+  },
+  {
+    "task_id": "nl2-voluptuous",
+    "base": {
+      "original": "ghcr.io/multimodal-art-projection/nl2repobench/voluptuous:1.0",
+      "content_id": "sha256:9d1deaa58ac3e73dc8de4b8d3fdc5c574830637753d71e93ce5b5cdbad0c05fd",
+      "public": true,
+      "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+    },
+    "changes": [],
+    "pre_freeze_dockerfile_sha256": "6e9dcbad09940201781cc0af41f12bdd2d2b18f0c5910edb42bd3c72992eceac",
+    "frozen_dockerfile_sha256": "6e9dcbad09940201781cc0af41f12bdd2d2b18f0c5910edb42bd3c72992eceac",
+    "test_and_instruction_semantics_changed": false,
+    "model_calls": 0
+  },
+  {
+    "task_id": "nl2-aiofiles",
+    "base": {
+      "original": "ghcr.io/multimodal-art-projection/nl2repobench/aiofiles:1.0",
+      "content_id": "sha256:c2c5990b82801b434d40d0be1fb21ae8b914a2336ff2486ebc7ea622924e4e7a",
+      "public": true,
+      "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+    },
+    "changes": [],
+    "pre_freeze_dockerfile_sha256": "4e971c9a8c3df2998fdd928fc28510b34a7a0e8883905927f910961dee530cfb",
+    "frozen_dockerfile_sha256": "4e971c9a8c3df2998fdd928fc28510b34a7a0e8883905927f910961dee530cfb",
+    "test_and_instruction_semantics_changed": false,
+    "model_calls": 0
+  },
+  {
+    "task_id": "nl2-sqlparse",
+    "base": {
+      "original": "ghcr.io/multimodal-art-projection/nl2repobench/sqlparse:1.0",
+      "content_id": "sha256:fdc248879569aa72db0c14a15cafb5a57436879a530726d313de83b3c6061138",
+      "public": true,
+      "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+    },
+    "changes": [],
+    "pre_freeze_dockerfile_sha256": "18c13636d4ac63ecf9cdc76b8c52300b0d53b64ffdfcad7a864f097d35787bf5",
+    "frozen_dockerfile_sha256": "18c13636d4ac63ecf9cdc76b8c52300b0d53b64ffdfcad7a864f097d35787bf5",
+    "test_and_instruction_semantics_changed": false,
+    "model_calls": 0
+  },
+  {
+    "task_id": "nl2-tenacity",
+    "base": {
+      "original": "ghcr.io/multimodal-art-projection/nl2repobench/tenacity:1.0",
+      "content_id": "sha256:d8de6dbe1756b785974c57baf2a033767a6fd0324ff2fd70c861940e6372cd2e",
+      "public": true,
+      "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+    },
+    "changes": [],
+    "pre_freeze_dockerfile_sha256": "e09af400e3e726dfec0b28cf34261228770bc4ee61d0ccf9425d6352ff5d71e4",
+    "frozen_dockerfile_sha256": "e09af400e3e726dfec0b28cf34261228770bc4ee61d0ccf9425d6352ff5d71e4",
+    "test_and_instruction_semantics_changed": false,
+    "model_calls": 0
+  },
+  {
+    "task_id": "pro-ansible__ansible-c616e54a6e23fa5616a1d56d243f69576164ef9b-v1055803c3a812189a1133297f7f5468579283f86",
+    "base": {
+      "original": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_ansible__ansible-c616e54a6e23fa5616a1d56d243f69576164ef9b-v1055803c3a812189a1133297f7f5468579283f86",
+      "content_id": "sha256:5dcfd958ed7d0de1c6c8b5d8e226d11288c2228bf2e3bf1db807ad5db6a02a7f",
+      "public": true,
+      "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+    },
+    "changes": [],
+    "pre_freeze_dockerfile_sha256": "6f06a7e425aa7945f09392b12d061ae704956215c8fa86d6baea3d94dcccbc34",
+    "frozen_dockerfile_sha256": "6f06a7e425aa7945f09392b12d061ae704956215c8fa86d6baea3d94dcccbc34",
+    "test_and_instruction_semantics_changed": false,
+    "model_calls": 0
+  },
+  {
+    "task_id": "pro-internetarchive__openlibrary-7f6b722a10f822171501d027cad60afe53337732-ve8c8d62a2b60610a3c4631f5f23ed866bada9818",
+    "base": {
+      "original": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_internetarchive__openlibrary-7f6b722a10f822171501d027cad60afe53337732-ve8c8d62a2b60610a3c4631f5f23ed866bada9818",
+      "content_id": "sha256:774a83f5f7da4ce769a91111dfc5cef372716e503365cf996d1287aa0031fb86",
+      "public": true,
+      "note": "Original per-task registry tag; image can be pulled again. Observed content ID retained."
+    },
+    "changes": [],
+    "pre_freeze_dockerfile_sha256": "53064540c902023f67d05a3580cf4ac350acc6fcfc6649eecd486c85e177f231",
+    "frozen_dockerfile_sha256": "53064540c902023f67d05a3580cf4ac350acc6fcfc6649eecd486c85e177f231",
+    "test_and_instruction_semantics_changed": false,
+    "model_calls": 0
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "final_cleanup_scratch_bytes_unlinked": 218518534,
+  "earlier_duplicate_prefix_bytes_unlinked": 50331648,
+  "earlier_consumed_range_scratch_bytes_unlinked": 50331648,
+  "operation_total_bytes_unlinked": 319181830,
+  "unique_source_prefix_bytes_retained_locally": 0,
+  "verified_source_byte_span": 218103808,
+  "image_layers_downloaded": 0
+}

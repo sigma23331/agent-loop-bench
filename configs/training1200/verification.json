@@ -1,0 +1,19 @@
+{
+  "test_tree_sha256": "faf865248a1611eb8f0cf2c904ed79517c6a91336306a11814a24aae7a211582",
+  "test_files": 6394,
+  "test_index_sha256": "1ca80276e278730e1c960c808fc60f9033063be97228dfb407b7936ec00d05a4",
+  "previous_index_sha256": "99a356a0c34c89ef0a3cc3f315f8605744f4ab908e7d94fafcee6845ca879cf8",
+  "training_rows": 1200,
+  "training_additions_total": 200,
+  "matching_test_repository_keys": 0,
+  "matching_previous84_repository_keys": 0,
+  "matching_known_instance_ids": 0,
+  "new_trajectories": 0,
+  "runtime_trials": 0,
+  "sha256": {
+    "combined-index.jsonl.gz": "3faa8ab9da5f86cbc3e76faf78e174e24696eba79d737f4e8e879bc13997a6fa",
+    "new116.jsonl.gz": "4c43d389547a27480912fc812d6d714f371826f13f22a18762e278a804be75be"
+  },
+  "repo_count_in_original_1000": 0,
+  "distinct_new_repositories": 116
+}

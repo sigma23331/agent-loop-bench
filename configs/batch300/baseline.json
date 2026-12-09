@@ -1,0 +1,11 @@
+{
+  "project_allocated_KiB": 584864,
+  "workspace_allocated_KiB": 120,
+  "volume_available_KiB": 195688932,
+  "docker_images": 225,
+  "docker_images_GB": 90.74,
+  "docker_build_cache_GB": 14.44,
+  "old_files": 1588,
+  "old_tree_sha256": "d47ed8234eb7c2b76c850b95048d586263ed8cc939d3a32ab268ca421b00595d",
+  "combined_index_sha256": "5b6413906790c7228d73bbff358f6de2f19cb50e3274611e35f4bc9a86010af0"
+}

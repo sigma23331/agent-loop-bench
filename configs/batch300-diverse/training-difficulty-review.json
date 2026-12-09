@@ -1,0 +1,602 @@
+[
+  {
+    "seq": 1,
+    "source": "D",
+    "task_id": "Pylons_pyramid_retry_pr20",
+    "batch": "batch-01",
+    "sample_hash": "04f732a570b23ff641ec1f8d93e2bf0c79ab327b84c95fb00e31bdf12596ab78",
+    "text_sha256": "8d614fed3f7b8f6a63420c3f4a150dd5733894f08d99ffbbc16f4f97301a51e7",
+    "level": "hard",
+    "basis": "请求策略、重试事件、视图谓词与生命周期联动"
+  },
+  {
+    "seq": 2,
+    "source": "D",
+    "task_id": "scientific-python_lazy_loader_pr146",
+    "batch": "batch-01",
+    "sample_hash": "092ffa0268d012d05bb2ef2420bbc692cdae7d6efadc523d3c764a59580e1e54",
+    "text_sha256": "24d72626e68750b688d08f46553c4c14e935d1605d7ef6769c91cc2c32bdbeff",
+    "level": "hard",
+    "basis": "惰性解析、错误推迟、立即导入和存根定义须同时兼容"
+  },
+  {
+    "seq": 3,
+    "source": "D",
+    "task_id": "abdelrahman0w_ouro_pr-1",
+    "batch": "batch-01",
+    "sample_hash": "0d3f1dc89322f916164c17311b32e81989abc942574f0e82129628f67275be6a",
+    "text_sha256": "365fdd15a35a5e94cee6fc85714c223879747fb63a5b8d120bac4c0204ca4f69",
+    "level": "hard",
+    "basis": "文件发现、AST、图环定位、分级与导出组成工具链"
+  },
+  {
+    "seq": 4,
+    "source": "S",
+    "task_id": "kayak__pypika.1c9646f0.func_pm_ctrl_shuffle__vumemcns",
+    "batch": "batch-01",
+    "sample_hash": "0edddefd24e48632962fe3f016fa906656a5f4d9300a25ccc4a5a6ad2cfe8dda",
+    "text_sha256": "e462da1cf9ceb98a4ca420cf623d0a1083097c2278d909e81625777a2907c547",
+    "level": "easy",
+    "basis": "题面给出同表链式调用的最小复现和报错"
+  },
+  {
+    "seq": 5,
+    "source": "S",
+    "task_id": "PyCQA__flake8.cf1542ce.func_pm_remove_cond__c7i9mnxb",
+    "batch": "batch-01",
+    "sample_hash": "155005a10031baf7e3af17436674e216d8c7e403644eb428ba075d619d558f0b",
+    "text_sha256": "4d2cecdca5dc2226d86cd5502a194c38addef1a2829466256791a9930eb78978",
+    "level": "easy",
+    "basis": "标准输入显示名和单个排除判断"
+  },
+  {
+    "seq": 6,
+    "source": "S",
+    "task_id": "alanjds__drf-nested-routers.6144169d.func_pm_op_swap__k0e5pdge",
+    "batch": "batch-01",
+    "sample_hash": "1652cf1cfed4cae3f1165ec6ba9d32ba28400c7636e2f433bcff4f4ac234da0a",
+    "text_sha256": "9a4d8ebd8cef205559b4a3deebf01ca689ec4c179aa26494454c9d8283841cde",
+    "level": "medium",
+    "basis": "多级路由的父正则拼接与嵌套顺序"
+  },
+  {
+    "seq": 7,
+    "source": "D",
+    "task_id": "astamminger_zotero-bibtize_pr-1",
+    "batch": "batch-02",
+    "sample_hash": "0442eb020341b9bd5c376f6f4092670c74ba323935b8052db72d80e768d9048b",
+    "text_sha256": "76958405d3849b991cb85a54cc332244b0cb5fc7a1226042f7dfe52e6c2b3e11",
+    "level": "hard",
+    "basis": "文献解析、转义、键生成与重复消歧跨阶段"
+  },
+  {
+    "seq": 8,
+    "source": "D",
+    "task_id": "astropy_pytest-astropy-header_pr34",
+    "batch": "batch-02",
+    "sample_hash": "08d118997749d34e0d095f4766b0ede0efc89c9bd319e46ecf71af418cf72bc1",
+    "text_sha256": "63bff5724ac8db08f0e5eb9062be9184bb7eab8e470842ac9f54c328d381fb4c",
+    "level": "medium",
+    "basis": "pytest 注册、配置和环境版本表联动"
+  },
+  {
+    "seq": 9,
+    "source": "D",
+    "task_id": "arkx_mpyq_pr33",
+    "batch": "batch-02",
+    "sample_hash": "09c85ddce789eca5dfbe67b5424eb0cb646f34abfa69ecff6d15e430ecaaf5ce",
+    "text_sha256": "08599ed356988f9d2c362f161ec9f0423f95a160de51187427c89bee194c6025",
+    "level": "hard",
+    "basis": "多种归档元数据、查表、解压和 CLI"
+  },
+  {
+    "seq": 10,
+    "source": "S",
+    "task_id": "pydicom__pydicom.7d361b3d.func_pm_remove_cond__xkr4prjf",
+    "batch": "batch-02",
+    "sample_hash": "02985bf8975729bec245c0b087529ecce555e79a358a6a2086a91b1ad96feb91",
+    "text_sha256": "96a4e13b390b6f6b9cae2274bdc09ed84bc52915a4de5656c5bc3877d599d547",
+    "level": "easy",
+    "basis": "可选依赖缺失时单一错误分支"
+  },
+  {
+    "seq": 11,
+    "source": "S",
+    "task_id": "agronholm__typeguard.b6a7e438.func_pm_op_swap__2oa3rxsd",
+    "batch": "batch-02",
+    "sample_hash": "0b124097ac31b83ca1df5923dfa5e2bcda62162df6e84ffa6cfa5376750a4513",
+    "text_sha256": "a9630f0d3b9a99bc2c5d243d237d6fabb8ecaf617ee164b2ab837926bca36c17",
+    "level": "easy",
+    "basis": "协议错误文案中实参与说明顺序"
+  },
+  {
+    "seq": 12,
+    "source": "S",
+    "task_id": "kurtmckee__feedparser.cad965a3.func_pm_op_change_const__qlj7fe1z",
+    "batch": "batch-02",
+    "sample_hash": "131d9f1e00ee9da9a2490060cf3bdc6744b19fe762a13e76fe5319870702c21c",
+    "text_sha256": "e33ef63a0909d86c67997536dc8e6f8874cc31292ad4217a8975b9da38dce17c",
+    "level": "medium",
+    "basis": "部分日期与部分时间的默认规则彼此影响"
+  },
+  {
+    "seq": 13,
+    "source": "D",
+    "task_id": "bearyinnovative_bearychat.py_pr-1",
+    "batch": "batch-03",
+    "sample_hash": "042b0b914e4ddb5ee33014ad40d836f95071d05ffec33b89831865f1f71be270",
+    "text_sha256": "68ba9395a3dd48e45b6c17c707eaf6cf0d9dddb2d8f6369eaa1dbf3b73f3b959",
+    "level": "hard",
+    "basis": "Webhook、动态客户端和实时会话需共同实现"
+  },
+  {
+    "seq": 14,
+    "source": "D",
+    "task_id": "bluetooth-devices_fnv-hash-fast_pr66",
+    "batch": "batch-03",
+    "sample_hash": "0496f96f226d76561337d6f3769eebbda89454c243f19d1d2a5d753d4c934d83",
+    "text_sha256": "ebedb86aa9d01f8b279f14285f67ee61a008e32dff4ec2e21ad6c4fab26e886b",
+    "level": "medium",
+    "basis": "单一哈希接口还要支持原生与回退后端及构建开关"
+  },
+  {
+    "seq": 15,
+    "source": "D",
+    "task_id": "bobfang1992_pytomlpp_pr81",
+    "batch": "batch-03",
+    "sample_hash": "06c4963b31ee81016591844263d3619054a4d5756fa1234de441ce6d61bf43f9",
+    "text_sha256": "69274efbc60ff29005e49b567eaf910ddea9b5f6588529150215ba74f078f689",
+    "level": "hard",
+    "basis": "TOML 读写、类型转换、日期与解析错误兼容"
+  },
+  {
+    "seq": 16,
+    "source": "S",
+    "task_id": "buriy__python-readability.40256f40.func_pm_op_swap__6qaf1vop",
+    "batch": "batch-03",
+    "sample_hash": "051b6dd5b7b63b11cef216b4604c7cfcd6fcf0820bff91c6bb52ac4a1d433b97",
+    "text_sha256": "d75df32073b2640e203eeb68dd0e765c590496b0dba82493fd4e2aa374fb59b9",
+    "level": "easy",
+    "basis": "题面定位到调试函数的类名格式"
+  },
+  {
+    "seq": 17,
+    "source": "S",
+    "task_id": "conan-io__conan.86f29e13.func_pm_ctrl_shuffle__912ismvi",
+    "batch": "batch-03",
+    "sample_hash": "072995b889d9efe9f950c0c56b731d9cc0f6ac23f2cc28e99cd9458b7221e0f9",
+    "text_sha256": "5166354bcdbca26241465cb110a0e506ef0a9a79640aad96267a76157ebdc64d",
+    "level": "easy",
+    "basis": "题面定位到提前返回与默认值判断"
+  },
+  {
+    "seq": 18,
+    "source": "S",
+    "task_id": "getnikola__nikola.0f4c230e.func_pm_ctrl_invert_if__bryxs3d0",
+    "batch": "batch-03",
+    "sample_hash": "07dc2b5e9f82d98c7c1bab2218eb384cf832821806f5a0ec51817553f4f7e1fa",
+    "text_sha256": "7e21e7ea66ac5aff6ece1cdfdfa03ca854c60376f46438e6b3d05271e7be8104",
+    "level": "easy",
+    "basis": "显式给出方向颠倒的一处对齐判断"
+  },
+  {
+    "seq": 19,
+    "source": "D",
+    "task_id": "destag_at-date_pr-1",
+    "batch": "batch-04",
+    "sample_hash": "0282862e8312a4d0af05c2ef680368c32b0e51845519821acb5bcd9bf45a1335",
+    "text_sha256": "5850870ce91e64d61e5ff8fed9ca15b9596d9efcf79f3a04024cc2169ed6b742",
+    "level": "hard",
+    "basis": "声明式语法、相对时间、日历及规范化联动"
+  },
+  {
+    "seq": 20,
+    "source": "D",
+    "task_id": "codingjoe_relint_pr-1",
+    "batch": "batch-04",
+    "sample_hash": "06c40eaca5b0e6b79dc22f4880a21fd9d808ba95b2119f139fe96d6cbdedde51",
+    "text_sha256": "2d888d344352aea40ff2e9486e9c64bde9a6009e64a4d42291f2c75ca4100892",
+    "level": "hard",
+    "basis": "配置、规则作用域、差异过滤、报告和多种集成"
+  },
+  {
+    "seq": 21,
+    "source": "D",
+    "task_id": "didactic-meme_pyfuncol_pr-1",
+    "batch": "batch-04",
+    "sample_hash": "08f6c03c156a49b3b34b1c2416b251240ae79a02994401db784be22c9b89c9fe",
+    "text_sha256": "2e19ea302306e0a5836faf1bbdb1b059257dc19e4c1f85dd468bd40411abaec0",
+    "level": "hard",
+    "basis": "多类集合、延迟求值、并行与缓存语义"
+  },
+  {
+    "seq": 22,
+    "source": "S",
+    "task_id": "pdfminer__pdfminer.six.1a8bd2f7.func_pm_op_break_chains__rivx4klg",
+    "batch": "batch-04",
+    "sample_hash": "016e6593141907e18d2ca18f7cd687cab186040f0a4ac7b7f38b3cc9ed22e07c",
+    "text_sha256": "9a2394e444f3e5e4adeb17134a5fa6a4b42a0df8b5376bc19201672825aa98a6",
+    "level": "medium",
+    "basis": "图像预测解码分支及数据格式要求"
+  },
+  {
+    "seq": 23,
+    "source": "S",
+    "task_id": "vi3k6i5__flashtext.b316c7e9.func_pm_ctrl_shuffle__ath4kd3o",
+    "batch": "batch-04",
+    "sample_hash": "0f18b0aad0c573525264e1188db217232be9a7aa98a625d423c530b70ea7cc27",
+    "text_sha256": "7673a970de998ed5ab7db0cef3cc1ca574008b9e2c7f6c45037ce4ae8745a899",
+    "level": "easy",
+    "basis": "指定方法返回未定义局部变量"
+  },
+  {
+    "seq": 24,
+    "source": "S",
+    "task_id": "prettytable__prettytable.ca90b055.func_pm_ctrl_invert_if__43pobfxy",
+    "batch": "batch-04",
+    "sample_hash": "109534e1c9c01da99feff6b34460938debbcaa12b0cc22cde6a2b63198837dee",
+    "text_sha256": "628895221e77c2f63005e5c33a6d8110d8396395f777150c96b91ece86626691",
+    "level": "medium",
+    "basis": "字段筛选与 JSON 表头输出须一致"
+  },
+  {
+    "seq": 25,
+    "source": "D",
+    "task_id": "flrs_blend_modes_pr32",
+    "batch": "batch-05",
+    "sample_hash": "098cd2941451e8a360c318fd9aab8553705a2af1489f0ba227ec6ab72f6845cd",
+    "text_sha256": "9c24977badcc72a098f37babb07673f5cf378a0b06fca88981e689686a00c752",
+    "level": "medium",
+    "basis": "多种混合模式共用数组校验、透明度和数值规则"
+  },
+  {
+    "seq": 26,
+    "source": "D",
+    "task_id": "fadel_pytorch_ema_pr8",
+    "batch": "batch-05",
+    "sample_hash": "176ac5dab6bbecab04c56872eec6e633c0a80c13a2aa5e3295dd3dd0d04fa077",
+    "text_sha256": "5c0280764197554f880c7aab33c8350376cb9502a0cec4964cbeb1f389cf7da9",
+    "level": "medium",
+    "basis": "权重更新与还原、类型迁移及状态序列化"
+  },
+  {
+    "seq": 27,
+    "source": "D",
+    "task_id": "ettoreleandrotognoli_python-cdi_pr-1",
+    "batch": "batch-05",
+    "sample_hash": "25f1171c6609206ce737295cd2fc1e16e32e4fd5cef4e3f1754f36c1bfb42218",
+    "text_sha256": "0e1be175b240934808d12da5002b86f1e89e045411c6aaf81fdeeb6a9c4cca86",
+    "level": "hard",
+    "basis": "作用域、别名、优先级、装饰器与实例生命周期"
+  },
+  {
+    "seq": 28,
+    "source": "S",
+    "task_id": "pydicom__pydicom.7d361b3d.func_pm_remove_assign__gqvffd4n",
+    "batch": "batch-05",
+    "sample_hash": "01b0dcec4ffc2f95528b07be5e05600963f8e87de9ba792b8dedaf844dbb909f",
+    "text_sha256": "f91c17ece7ba669757d75139efe86f73bcdca625153f28f7c3add9e7f0e5f6a7",
+    "level": "easy",
+    "basis": "指定缓冲区验证器的缺失局部变量"
+  },
+  {
+    "seq": 29,
+    "source": "S",
+    "task_id": "pexpect__ptyprocess.1067dbda.func_pm_remove_cond__9adezj3g",
+    "batch": "batch-05",
+    "sample_hash": "01db624a1a913a871bdc82b5d4d06e082fe1ec1549529a9fe0898f7c0df8a883",
+    "text_sha256": "e5ecd3a28a61933cbacaadf2584ed396cc96d1dfeef05497c86a5ec994cf0461",
+    "level": "medium",
+    "basis": "伪终端创建和回显设置的先后关系"
+  },
+  {
+    "seq": 30,
+    "source": "S",
+    "task_id": "joke2k__faker.8b401a7d.func_pm_remove_assign__1m4ki321",
+    "batch": "batch-05",
+    "sample_hash": "0e1369894063142099fd44ce2a22c5977148857faebfeef23cea870a89487976",
+    "text_sha256": "ebccd7d351a47dd50d103f297d35894008ed38984a8d3c26497168183f461e17",
+    "level": "easy",
+    "basis": "限定为一个亮度选项及其取值范围"
+  },
+  {
+    "seq": 31,
+    "source": "D",
+    "task_id": "gagebenne_pydexcom_pr-1",
+    "batch": "batch-06",
+    "sample_hash": "09136106b547bf80317dca2ffe5c3ec218a356a8c54d3b19bfc6a5832245b9fb",
+    "text_sha256": "5f6b176fa490b64f0ba4eaef43b5343b29cedc31ba8bdfec8ae2b533c7bf5be6",
+    "level": "medium",
+    "basis": "会话续期、数据单位转换和结构化错误"
+  },
+  {
+    "seq": 32,
+    "source": "D",
+    "task_id": "iris-hep_qastle_pr-1",
+    "batch": "batch-06",
+    "sample_hash": "0d6a73fca67075c6bbe927b7407218d14f5a01689581e03efa13a659aac449ab",
+    "text_sha256": "07ad7965f9a9177602f848aae93c658f9513d417b9266d67181b17ba6adf57c7",
+    "level": "hard",
+    "basis": "语法、AST 往返、查询节点及列提取"
+  },
+  {
+    "seq": 33,
+    "source": "D",
+    "task_id": "frostming_findpython_pr34",
+    "batch": "batch-06",
+    "sample_hash": "12a41102340f9ca53f3a5ae458d39b2bd3923a6541b6e5182b17d00c9321edfa",
+    "text_sha256": "c08daef1e06e4472fe0dfe3de3595a2a00acfbdeca50829c685755566e83ef16",
+    "level": "hard",
+    "basis": "跨平台提供器、版本匹配和解释器探测排序"
+  },
+  {
+    "seq": 34,
+    "source": "S",
+    "task_id": "facebookresearch__hydra.0f03eb60.func_pm_op_change_const__0nodiv6q",
+    "batch": "batch-06",
+    "sample_hash": "00328f1926ef244efdfe127092b1bf43146f346102b3ca77920479c94c2d6768",
+    "text_sha256": "7c277fa3e9ec7b2821198336afda3190344efd8b7eba4ef5842711d9e3739b93",
+    "level": "medium",
+    "basis": "嵌套键删除要保留层级遍历和配置语义"
+  },
+  {
+    "seq": 35,
+    "source": "S",
+    "task_id": "scanny__python-pptx.278b47b1.func_pm_ctrl_shuffle__u4ift5m3",
+    "batch": "batch-06",
+    "sample_hash": "0605004999097016d207768a226c075526b6d2a2590a13e2550ed56064161ee2",
+    "text_sha256": "ce2f85f82dfbdeceb97af46e3659a8828e1e76c686ac9529f812911a708593f9",
+    "level": "easy",
+    "basis": "指定单一属性总是返回错误值"
+  },
+  {
+    "seq": 36,
+    "source": "S",
+    "task_id": "hukkin__tomli.443a0c1b.func_pm_ctrl_invert_if__icyyrein",
+    "batch": "batch-06",
+    "sample_hash": "0e9c98c507318101fdf1013989e307e3b2289a947ae921915e4f7fe97de1c7d3",
+    "text_sha256": "6e469b56a50292e04ce675e048173e1f1c39e3995316741a8ac769ede8113e3d",
+    "level": "easy",
+    "basis": "明确定位到单个时区后缀的默认值"
+  },
+  {
+    "seq": 37,
+    "source": "D",
+    "task_id": "jupyterhub_simpervisor_pr19",
+    "batch": "batch-07",
+    "sample_hash": "0203f491a47cd741a028f15db107e5134784861aafd91d8c23039f0150b4acb0",
+    "text_sha256": "b8d7a437c4ce5247249e3ed048784d153314382721a4f6677aa6448bb9fc83dd",
+    "level": "hard",
+    "basis": "异步启动、就绪探测、重启与关闭竞态"
+  },
+  {
+    "seq": 38,
+    "source": "D",
+    "task_id": "klieret_wandb-offline-sync-hook_pr-1",
+    "batch": "batch-07",
+    "sample_hash": "0582ef1cdcaa20baf054137c69e05c5b5d6f203435afcf98ff95c87f7b4c6cf5",
+    "text_sha256": "5dccfdc0c3c952668e2cf40dee0a4bf4a11ac803266e03be54be4db8858f9dc7",
+    "level": "medium",
+    "basis": "文件信号、守护进程及两个训练框架回调"
+  },
+  {
+    "seq": 39,
+    "source": "D",
+    "task_id": "kodemore_kink_pr71",
+    "batch": "batch-07",
+    "sample_hash": "0d5c2cb90ca9c87d392734f3722340541a4be28127e0fe12f73df537e3ecdce1",
+    "text_sha256": "9b80d7536b73ffd10a44505beb2622417dbac9bdab679cc335fd33eabd58c1fe",
+    "level": "hard",
+    "basis": "容器解析、懒加载、异步注入和缓存"
+  },
+  {
+    "seq": 40,
+    "source": "S",
+    "task_id": "pallets__click.fde47b4b.func_pm_ctrl_invert_if__doj3ekci",
+    "batch": "batch-07",
+    "sample_hash": "061185df41a28bb16c830006de749d62b844cba564046871f7ba0b3179125085",
+    "text_sha256": "61528e37d69c012f730f2cbf85a4924bc85f566501d401ea6ec29fb03d4774dd",
+    "level": "easy",
+    "basis": "标准输入输出占位文件的分支反转"
+  },
+  {
+    "seq": 41,
+    "source": "S",
+    "task_id": "keleshev__schema.24a30457.func_pm_op_swap__k4ah7qnc",
+    "batch": "batch-07",
+    "sample_hash": "139596f7732d5bf937cc69e36d3ec0e32a54560da513f43b241be05d65abbd79",
+    "text_sha256": "9895a71aa4d32598c8978c86a8662c9840169e563ca431f2b0a2a57437852847",
+    "level": "easy",
+    "basis": "明确定位到 JSON 引用字段的表示格式"
+  },
+  {
+    "seq": 42,
+    "source": "S",
+    "task_id": "marshmallow-code__webargs.dbde72fe.func_pm_ctrl_shuffle__q5e67cg3",
+    "batch": "batch-07",
+    "sample_hash": "1a7993e5e16cadfb7dff4c2ede2c79fc5d27f98b0f3245d5532f13b2066e8377",
+    "text_sha256": "9545da974b7da6ee5012842b21f620b99b7df005cd7c959902fbc5415ed3a003",
+    "level": "medium",
+    "basis": "自定义加载器注册与位置校验配合"
+  },
+  {
+    "seq": 43,
+    "source": "D",
+    "task_id": "lmmx_polars-config-meta_pr-1",
+    "batch": "batch-08",
+    "sample_hash": "0b6290b43f9a2d2f4a255b5aafeef7cc8c4c858dcf9ad1fbd8863d1e6b03c9df",
+    "text_sha256": "8a6d6448524e929e48aecd5d88a583bf336369afe7561be20c11d8edc5623559",
+    "level": "hard",
+    "basis": "元数据传播、方法包装及 Parquet 往返"
+  },
+  {
+    "seq": 44,
+    "source": "D",
+    "task_id": "luno_luno-python_pr-1",
+    "batch": "batch-08",
+    "sample_hash": "0c63f5f46b403cd861b15fcddcf407877313201b0915c259147fbf8f1935bb12",
+    "text_sha256": "5597c94d5faaa81938d047d8d4141dfcfcd87a198e0de22faba6c4ca63c535a9",
+    "level": "hard",
+    "basis": "REST 及流式状态、账户操作和错误模型"
+  },
+  {
+    "seq": 45,
+    "source": "D",
+    "task_id": "metwork-framework_mflog_pr-1",
+    "batch": "batch-08",
+    "sample_hash": "1aca6c1e3b4e82e092f11f36cbebbd3791895dd62d14cb8d0713c0e991682297",
+    "text_sha256": "8ce8f2c86f47f949e15476bc891c59096a133a7f3a4cd8c44f0c9cb0dccd3b06",
+    "level": "hard",
+    "basis": "上下文、级别、路由、渲染及日志框架互操作"
+  },
+  {
+    "seq": 46,
+    "source": "S",
+    "task_id": "amueller__word_cloud.ec24191c.func_pm_class_rm_funcs__ozqvsmal",
+    "batch": "batch-08",
+    "sample_hash": "0ff1c63562e6465cbc3b683bec87e59dc5e3f07d33408636319d1af118c33849",
+    "text_sha256": "98796b7be3b9f11e2d4bde6cfd2e36537ebaffcd908a9bda186cfb0046b3406b",
+    "level": "medium",
+    "basis": "需恢复构造器状态并与颜色生成接口配合"
+  },
+  {
+    "seq": 47,
+    "source": "S",
+    "task_id": "pdfminer__pdfminer.six.1a8bd2f7.func_pm_remove_loop__q0fmi7se",
+    "batch": "batch-08",
+    "sample_hash": "12ffdd3d20569ff7a4149348b07dc8c4d803c6571cbe90acc61512d839021e44",
+    "text_sha256": "3130e894f9c671a60fdea9e60d47ce737153a5854a997d06414dc733d15737fd",
+    "level": "medium",
+    "basis": "空输出只给出上层入口，需追踪提取流程"
+  },
+  {
+    "seq": 48,
+    "source": "S",
+    "task_id": "bottlepy__bottle.a8dfef30.func_pm_op_change__nonnesbi",
+    "batch": "batch-08",
+    "sample_hash": "177d3df486d26ed292cf3d30e56892c8955a3444811cb28d5838f456d1df0200",
+    "text_sha256": "13d565551051a475ddf48c654e0af0b37e89d3b5e52d0bb5c64aa62cc95ec3c7",
+    "level": "medium",
+    "basis": "读写两端的一致性，症状未定位单一分支"
+  },
+  {
+    "seq": 49,
+    "source": "D",
+    "task_id": "mixxorz_dslr_pr-1",
+    "batch": "batch-09",
+    "sample_hash": "07bce3fe727014d9600402aa39b9f20190df82dddda3b6ba7dded3f20c8f1202",
+    "text_sha256": "8d92c935036cab6d7f76f28cc5b78d134881eb9cff1f02dc8c23787b539a5485",
+    "level": "hard",
+    "basis": "数据库快照、恢复、导入导出及生命周期"
+  },
+  {
+    "seq": 50,
+    "source": "D",
+    "task_id": "mikicz_pytest-xdist-worker-stats_pr3",
+    "batch": "batch-09",
+    "sample_hash": "0d6febf950aa2cd5f9a5384565ad28b8acd2291b6a10b6f6b6f90ed4703f5c7e",
+    "text_sha256": "6c4cf2b1a171aaa040bad2b21107e757eac97762084f1c652793cefaa0b09ffc",
+    "level": "medium",
+    "basis": "pytest 插件跨 worker 采集、聚合与显示"
+  },
+  {
+    "seq": 51,
+    "source": "D",
+    "task_id": "network-tools_shconfparser_pr-1",
+    "batch": "batch-09",
+    "sample_hash": "0d8d734be9c015df5b4e5d7d59ce660c6dd82f9169fe0630f7410074ce497fc1",
+    "text_sha256": "8535b07812b390cd809e6e99dc202e8213c814be3949b3c8eb5466c129614ea1",
+    "level": "hard",
+    "basis": "多类文本结构的解析、查询和统一错误契约"
+  },
+  {
+    "seq": 52,
+    "source": "S",
+    "task_id": "django-money__django-money.835c1ab8.func_pm_remove_cond__18r2n6y7",
+    "batch": "batch-09",
+    "sample_hash": "0696c0dfd40f63382754b87be1070f1b9f1bd8e1a90905ef3bdeca0ab2fc846d",
+    "text_sha256": "2f47137747084aaba948068a741421492739a50d42063d112732c23090ba7fdf",
+    "level": "medium",
+    "basis": "金额字段与表达式运算的类型校验交互"
+  },
+  {
+    "seq": 53,
+    "source": "S",
+    "task_id": "weaveworks__grafanalib.5c3b17ed.func_pm_ctrl_invert_if__7s0gb8xa",
+    "batch": "batch-09",
+    "sample_hash": "071c47bc4b700f0721866af5ea40a9cc0f9b8c428a6aa8448a002c2ea18ac7da",
+    "text_sha256": "84baa44b49e2b01d95a5c845df58449e7d52408456d2bff612b1944c76869e4f",
+    "level": "medium",
+    "basis": "嵌套面板的递归遍历及正常顺序"
+  },
+  {
+    "seq": 54,
+    "source": "S",
+    "task_id": "hukkin__tomli.443a0c1b.func_pm_ctrl_invert_if__cenwfijp",
+    "batch": "batch-09",
+    "sample_hash": "0c6aeb03ccf76ff335f376792a3b187ca309ddc02cbadd497830c9deebe1515e",
+    "text_sha256": "cbe63c1c27335e9a22645b8e8a544f207b50d469796b399859a29174fda86148",
+    "level": "medium",
+    "basis": "普通和多行字符串的状态切换"
+  },
+  {
+    "seq": 55,
+    "source": "D",
+    "task_id": "pilosus_piny_pr-1",
+    "batch": "batch-10",
+    "sample_hash": "01f8ad6fb031fc3d6041cf558b48328555ce3744926af6e88511d24ac12bd440",
+    "text_sha256": "59a92ceae05517a50212a9ede79263e6a759c2484616352cc367272907f41a1c",
+    "level": "medium",
+    "basis": "配置加载、插值规则、验证器与命令行"
+  },
+  {
+    "seq": 56,
+    "source": "D",
+    "task_id": "pyro-ppl_pyro-api_pr3",
+    "batch": "batch-10",
+    "sample_hash": "078424c1dde50639ac1b9c6aa2f8b5eed9299160e426adffc6dc27e3ab0895ef",
+    "text_sha256": "28979820a2f65d6b65472c5ea6e035afd9cb14629000b61cafbb4698d6e27060",
+    "level": "hard",
+    "basis": "后端动态路由、作用域和模型注册兼容"
+  },
+  {
+    "seq": 57,
+    "source": "D",
+    "task_id": "pgijsbers_admonitions_pr-1",
+    "batch": "batch-10",
+    "sample_hash": "08be82623b166d5fe84010c0c131c730d9891db10e48e3230aa39b6a902af752",
+    "text_sha256": "5040463f6ec06718a2f7c75a26cbf909fc2dbbcdfe0f63f366c34f11d3924635",
+    "level": "medium",
+    "basis": "多种提示结构转换并保护代码块"
+  },
+  {
+    "seq": 58,
+    "source": "S",
+    "task_id": "tweepy__tweepy.91a41c6e.func_pm_class_rm_funcs__izb9e15d",
+    "batch": "batch-10",
+    "sample_hash": "0039824293b13d6b7b640fe592e5440afc7cb518b0b191b7d35da234a4356629",
+    "text_sha256": "8ea3c033785c58d96cde8b18bffaf6e58ed9bdc667a0b266c31ab20ffe5289f5",
+    "level": "medium",
+    "basis": "模型反序列化接口与调用方预期"
+  },
+  {
+    "seq": 59,
+    "source": "S",
+    "task_id": "vi3k6i5__flashtext.b316c7e9.func_pm_ctrl_invert_if__fwchkkg2",
+    "batch": "batch-10",
+    "sample_hash": "00431ee1a729f83dfe1a9a1ddb5f8575634c1eb353b5ecac2e53b9386bddcd71",
+    "text_sha256": "02c3d95425daaf1f110f2b135d276118132496e1875c55b74b5b415f59e94d6d",
+    "level": "easy",
+    "basis": "给出单个关键词检索方法及错误结果"
+  },
+  {
+    "seq": 60,
+    "source": "S",
+    "task_id": "lincolnloop__python-qrcode.456b01d4.func_pm_class_rm_funcs__l0k9spm0",
+    "batch": "batch-10",
+    "sample_hash": "09ad40aba06ca0e45eaa063dc4c8057e121caea05e369ddebdb015cf9393f60d",
+    "text_sha256": "6c9207336d3bed3659104397b5d4b3a86529fa0197c819a440d52733f9303472",
+    "level": "medium",
+    "basis": "绘图器协议和样式图像对象的状态交互"
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "task_file": "configs/experiments/multimodel/pilot-t38-pinned-20261207.json",
+  "output": "runs/20261207-t38-doubao-pilot",
+  "budget": 50,
+  "repeats": 1,
+  "models": [
+    {
+      "id": "doubao",
+      "provider": "Shared API gateway",
+      "model": "doubao-seed-2.1-lite",
+      "protocol": "anthropic-messages",
+      "base_url": "http://115.120.58.214:8084",
+      "auth": "bearer",
+      "key_env": "BENCH_CUSTOM_API_KEY",
+      "inference": {}
+    }
+  ]
+}

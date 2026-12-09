@@ -1,0 +1,72 @@
+{
+  "candidate_count": 46,
+  "primary_count": 43,
+  "reserve_count": 3,
+  "distinct_repository_families": 46,
+  "git_merged_pr_checks": 46,
+  "upstream_test_assertion_diff_matches": 46,
+  "source_full_row_fingerprints_verified": 46,
+  "original_dataset_base_first_parent_differences": 24,
+  "task_tests_executed": 0,
+  "images_pulled": 0,
+  "with_trajectory": 0,
+  "languages": {
+    "JavaScript": 9,
+    "TypeScript": 5,
+    "Go": 6,
+    "Rust": 12,
+    "C": 3,
+    "C++": 4,
+    "Java": 2,
+    "Kotlin": 5
+  },
+  "difficulty_counts": {
+    "medium": 32,
+    "easy": 6,
+    "hard": 8
+  },
+  "excluded_during_upstream_verification": [
+    [
+      "clap-rs/clap#2149",
+      "GitHub officially marks this pull request as not merged"
+    ],
+    [
+      "colinhacks/zod#1604",
+      "GitHub officially marks this pull request as not merged"
+    ],
+    [
+      "expressjs/express#4040",
+      "GitHub officially marks this pull request as not merged"
+    ],
+    [
+      "labstack/echo#1574",
+      "GitHub officially marks this pull request as not merged"
+    ],
+    [
+      "nuxt/nuxt#25161",
+      "GitHub officially marks this pull request as not merged"
+    ],
+    [
+      "reduxjs/redux#4139",
+      "GitHub officially marks this pull request as not merged"
+    ],
+    [
+      "remix-run/react-router#9161",
+      "GitHub officially marks this pull request as not merged"
+    ],
+    [
+      "swagger-api/swagger-ui#9625",
+      "GitHub officially marks this pull request as not merged"
+    ]
+  ],
+  "output_sha256": "982d93495c1279c2c2fbf503bbf5ebb850b8f1c76835a5b4df0dfb6daf70ebc4",
+  "cleanup": {
+    "temporary_directory": "/private/tmp/train116-b-input",
+    "allocation_before_removal_kib": 314156,
+    "verified_removed": true
+  },
+  "dataset_counts": {
+    "Multi-SWE-bench": 18,
+    "Multi-SWE-RL": 28
+  }
+}

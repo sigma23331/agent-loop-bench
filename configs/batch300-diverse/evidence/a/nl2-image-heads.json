@@ -1,0 +1,338 @@
+{
+  "arguably": {
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/arguably:1.0",
+    "status": "200",
+    "content_type": "application/vnd.docker.distribution.manifest.v2+json",
+    "registry_date": "Tue, 08 Dec 2026 09:23:07 GMT",
+    "digest": "sha256:93563ba710a490978afdb11275583ac8357492bd41821a28d8b5fb9eccb84751",
+    "pinned": "ghcr.io/multimodal-art-projection/nl2repobench/arguably@sha256:93563ba710a490978afdb11275583ac8357492bd41821a28d8b5fb9eccb84751"
+  },
+  "arxiv-mcp-server": {
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/arxiv-mcp-server:1.0",
+    "status": "200",
+    "content_type": "application/vnd.docker.distribution.manifest.v2+json",
+    "registry_date": "Tue, 08 Dec 2026 09:23:07 GMT",
+    "digest": "sha256:1e8074506767811ba7445749212b1f4eece516b003766112ce76b07c4fc2f3c8",
+    "pinned": "ghcr.io/multimodal-art-projection/nl2repobench/arxiv-mcp-server@sha256:1e8074506767811ba7445749212b1f4eece516b003766112ce76b07c4fc2f3c8"
+  },
+  "autojump": {
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/autojump:1.0",
+    "status": "200",
+    "content_type": "application/vnd.docker.distribution.manifest.v2+json",
+    "registry_date": "Tue, 08 Dec 2026 09:23:08 GMT",
+    "digest": "sha256:85f4553300641c5771c1853dcf827857a7cde366f391383ba682d809f826a4e5",
+    "pinned": "ghcr.io/multimodal-art-projection/nl2repobench/autojump@sha256:85f4553300641c5771c1853dcf827857a7cde366f391383ba682d809f826a4e5"
+  },
+  "autopep8": {
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/autopep8:1.0",
+    "status": "200",
+    "content_type": "application/vnd.docker.distribution.manifest.v2+json",
+    "registry_date": "Tue, 08 Dec 2026 09:23:07 GMT",
+    "digest": "sha256:dbecf8fbccb83e9071ba33e16d127c2b0797c6f31372b9cbf40104b8ac9a66fe",
+    "pinned": "ghcr.io/multimodal-art-projection/nl2repobench/autopep8@sha256:dbecf8fbccb83e9071ba33e16d127c2b0797c6f31372b9cbf40104b8ac9a66fe"
+  },
+  "cachier": {
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/cachier:1.0",
+    "status": "200",
+    "content_type": "application/vnd.docker.distribution.manifest.v2+json",
+    "registry_date": "Tue, 08 Dec 2026 09:23:08 GMT",
+    "digest": "sha256:310c22efd29951e65bc94945448158fc8c79db716ae8954cbf0e5f1c3359d9cd",
+    "pinned": "ghcr.io/multimodal-art-projection/nl2repobench/cachier@sha256:310c22efd29951e65bc94945448158fc8c79db716ae8954cbf0e5f1c3359d9cd"
+  },
+  "cherry": {
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/cherry:1.0",
+    "status": "200",
+    "content_type": "application/vnd.docker.distribution.manifest.v2+json",
+    "registry_date": "Tue, 08 Dec 2026 09:23:08 GMT",
+    "digest": "sha256:a99b8029e934fc887491ef41cbdc950e8aa08ea182fa3f4ed4fa2a344421421d",
+    "pinned": "ghcr.io/multimodal-art-projection/nl2repobench/cherry@sha256:a99b8029e934fc887491ef41cbdc950e8aa08ea182fa3f4ed4fa2a344421421d"
+  },
+  "coverage_shield": {
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/coverage_shield:1.0",
+    "status": "200",
+    "content_type": "application/vnd.docker.distribution.manifest.v2+json",
+    "registry_date": "Tue, 08 Dec 2026 09:23:08 GMT",
+    "digest": "sha256:78b52f4c9cbf18b368a958cb3b933727c0a30b064b1fa33492e887129565f4c9",
+    "pinned": "ghcr.io/multimodal-art-projection/nl2repobench/coverage_shield@sha256:78b52f4c9cbf18b368a958cb3b933727c0a30b064b1fa33492e887129565f4c9"
+  },
+  "dbutils": {
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/dbutils:1.0",
+    "status": "200",
+    "content_type": "application/vnd.docker.distribution.manifest.v2+json",
+    "registry_date": "Tue, 08 Dec 2026 09:23:08 GMT",
+    "digest": "sha256:8794762c4581cb6862818baacd9f684a687ad275822b99d0257657b3b199e5f9",
+    "pinned": "ghcr.io/multimodal-art-projection/nl2repobench/dbutils@sha256:8794762c4581cb6862818baacd9f684a687ad275822b99d0257657b3b199e5f9"
+  },
+  "dictdatabase": {
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/dictdatabase:1.0",
+    "status": "200",
+    "content_type": "application/vnd.docker.distribution.manifest.v2+json",
+    "registry_date": "Tue, 08 Dec 2026 09:23:10 GMT",
+    "digest": "sha256:823bcedc503f2cef1b47abe39c3a582d977376bd4b0343f011637de40dd80c7e",
+    "pinned": "ghcr.io/multimodal-art-projection/nl2repobench/dictdatabase@sha256:823bcedc503f2cef1b47abe39c3a582d977376bd4b0343f011637de40dd80c7e"
+  },
+  "docopt-ng": {
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/docopt-ng:1.0",
+    "status": "200",
+    "content_type": "application/vnd.docker.distribution.manifest.v2+json",
+    "registry_date": "Tue, 08 Dec 2026 09:23:10 GMT",
+    "digest": "sha256:d759e56c0c96c73e975f92d24a6464c3a99eb0832f94e4e5a4d092af37671c49",
+    "pinned": "ghcr.io/multimodal-art-projection/nl2repobench/docopt-ng@sha256:d759e56c0c96c73e975f92d24a6464c3a99eb0832f94e4e5a4d092af37671c49"
+  },
+  "emoji": {
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/emoji:1.0",
+    "status": "200",
+    "content_type": "application/vnd.docker.distribution.manifest.v2+json",
+    "registry_date": "Tue, 08 Dec 2026 09:23:11 GMT",
+    "digest": "sha256:4b7b1ef33001317d8ebc54a7467e2ad1688d7a6d3ac0672911de770098037d0b",
+    "pinned": "ghcr.io/multimodal-art-projection/nl2repobench/emoji@sha256:4b7b1ef33001317d8ebc54a7467e2ad1688d7a6d3ac0672911de770098037d0b"
+  },
+  "flasky": {
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/flasky:1.0",
+    "status": "200",
+    "content_type": "application/vnd.docker.distribution.manifest.v2+json",
+    "registry_date": "Tue, 08 Dec 2026 09:23:12 GMT",
+    "digest": "sha256:dd7c1ab35038eb22f5637d7fb8d210d2a6bf080d65ca72c89b4ac31af3e0c342",
+    "pinned": "ghcr.io/multimodal-art-projection/nl2repobench/flasky@sha256:dd7c1ab35038eb22f5637d7fb8d210d2a6bf080d65ca72c89b4ac31af3e0c342"
+  },
+  "gitingest": {
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/gitingest:1.0",
+    "status": "200",
+    "content_type": "application/vnd.docker.distribution.manifest.v2+json",
+    "registry_date": "Tue, 08 Dec 2026 09:23:10 GMT",
+    "digest": "sha256:bbd145dbf70464c96b4f085af13911b53e599ab79ca46e5c9c9a25a159a093a2",
+    "pinned": "ghcr.io/multimodal-art-projection/nl2repobench/gitingest@sha256:bbd145dbf70464c96b4f085af13911b53e599ab79ca46e5c9c9a25a159a093a2"
+  },
+  "graphneuralnetwork": {
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/graphneuralnetwork:1.0",
+    "status": "200",
+    "content_type": "application/vnd.docker.distribution.manifest.v2+json",
+    "registry_date": "Tue, 08 Dec 2026 09:23:11 GMT",
+    "digest": "sha256:6388582535fd9c56af5a69eef057a136c3ec4ae54ae26156b6db843286d62152",
+    "pinned": "ghcr.io/multimodal-art-projection/nl2repobench/graphneuralnetwork@sha256:6388582535fd9c56af5a69eef057a136c3ec4ae54ae26156b6db843286d62152"
+  },
+  "icecream": {
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/icecream:1.0",
+    "status": "200",
+    "content_type": "application/vnd.docker.distribution.manifest.v2+json",
+    "registry_date": "Tue, 08 Dec 2026 09:23:11 GMT",
+    "digest": "sha256:dde2856313cf8fb3bf009ae690aa06d23fd25a14fd52e12c7f5f801903942243",
+    "pinned": "ghcr.io/multimodal-art-projection/nl2repobench/icecream@sha256:dde2856313cf8fb3bf009ae690aa06d23fd25a14fd52e12c7f5f801903942243"
+  },
+  "mechanicalsoup": {
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/mechanicalsoup:1.0",
+    "status": "200",
+    "content_type": "application/vnd.docker.distribution.manifest.v2+json",
+    "registry_date": "Tue, 08 Dec 2026 09:23:10 GMT",
+    "digest": "sha256:54a9ee32015e3b67b09459f08ae752b7bd9f7920a78a2ffc5b2ba772ca8d60d6",
+    "pinned": "ghcr.io/multimodal-art-projection/nl2repobench/mechanicalsoup@sha256:54a9ee32015e3b67b09459f08ae752b7bd9f7920a78a2ffc5b2ba772ca8d60d6"
+  },
+  "mootdx": {
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/mootdx:1.0",
+    "status": "200",
+    "content_type": "application/vnd.docker.distribution.manifest.v2+json",
+    "registry_date": "Tue, 08 Dec 2026 09:23:13 GMT",
+    "digest": "sha256:3250e7d6ef515f288f6307957d93b05a4d66889dbb2b3de3844f612f9457ddaf",
+    "pinned": "ghcr.io/multimodal-art-projection/nl2repobench/mootdx@sha256:3250e7d6ef515f288f6307957d93b05a4d66889dbb2b3de3844f612f9457ddaf"
+  },
+  "more-Itertools": {
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/more-itertools:1.0",
+    "status": "200",
+    "content_type": "application/vnd.docker.distribution.manifest.v2+json",
+    "registry_date": "Tue, 08 Dec 2026 09:23:13 GMT",
+    "digest": "sha256:a63479c4938b00cc4bc2ec636eed5c392325ac98dc11ce2f4212f9213b57dfde",
+    "pinned": "ghcr.io/multimodal-art-projection/nl2repobench/more-itertools@sha256:a63479c4938b00cc4bc2ec636eed5c392325ac98dc11ce2f4212f9213b57dfde"
+  },
+  "pathlib2": {
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/pathlib2:1.0",
+    "status": "200",
+    "content_type": "application/vnd.docker.distribution.manifest.v2+json",
+    "registry_date": "Tue, 08 Dec 2026 09:23:13 GMT",
+    "digest": "sha256:82a6649dd844244a64005c198148649222cac6f8792358a506c1f86f7a0948ba",
+    "pinned": "ghcr.io/multimodal-art-projection/nl2repobench/pathlib2@sha256:82a6649dd844244a64005c198148649222cac6f8792358a506c1f86f7a0948ba"
+  },
+  "pdfplumber-stable": {
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/pdfplumber-stable:1.0",
+    "status": "200",
+    "content_type": "application/vnd.docker.distribution.manifest.v2+json",
+    "registry_date": "Tue, 08 Dec 2026 09:23:13 GMT",
+    "digest": "sha256:5f1afa11a502918e9624cdc26b849d7c9351ec5ec0cd171c6118a8465e382f30",
+    "pinned": "ghcr.io/multimodal-art-projection/nl2repobench/pdfplumber-stable@sha256:5f1afa11a502918e9624cdc26b849d7c9351ec5ec0cd171c6118a8465e382f30"
+  },
+  "plac": {
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/plac:1.0",
+    "status": "200",
+    "content_type": "application/vnd.docker.distribution.manifest.v2+json",
+    "registry_date": "Tue, 08 Dec 2026 09:23:13 GMT",
+    "digest": "sha256:300c6477c35e43d05021f07652dbad70adc3641472eafd02434df1e5df0449e1",
+    "pinned": "ghcr.io/multimodal-art-projection/nl2repobench/plac@sha256:300c6477c35e43d05021f07652dbad70adc3641472eafd02434df1e5df0449e1"
+  },
+  "pss": {
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/pss:1.0",
+    "status": "200",
+    "content_type": "application/vnd.docker.distribution.manifest.v2+json",
+    "registry_date": "Tue, 08 Dec 2026 09:23:13 GMT",
+    "digest": "sha256:38e0fcf6fb1a74781d6d57c524c750be9e56f0173193733c4a23cf6e8c8d1459",
+    "pinned": "ghcr.io/multimodal-art-projection/nl2repobench/pss@sha256:38e0fcf6fb1a74781d6d57c524c750be9e56f0173193733c4a23cf6e8c8d1459"
+  },
+  "pyautogui": {
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/pyautogui:1.0",
+    "status": "200",
+    "content_type": "application/vnd.docker.distribution.manifest.v2+json",
+    "registry_date": "Tue, 08 Dec 2026 09:23:14 GMT",
+    "digest": "sha256:806aaeb2ed7a61abbdff6d1a9b6ba2dedd146bb6b345842b8c8d61ae75732259",
+    "pinned": "ghcr.io/multimodal-art-projection/nl2repobench/pyautogui@sha256:806aaeb2ed7a61abbdff6d1a9b6ba2dedd146bb6b345842b8c8d61ae75732259"
+  },
+  "pylama": {
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/pylama:1.0",
+    "status": "200",
+    "content_type": "application/vnd.docker.distribution.manifest.v2+json",
+    "registry_date": "Tue, 08 Dec 2026 09:23:14 GMT",
+    "digest": "sha256:e7929131b1d143025731ebdbc1d413317a69cd43773d58e2abe2ce0df8510e77",
+    "pinned": "ghcr.io/multimodal-art-projection/nl2repobench/pylama@sha256:e7929131b1d143025731ebdbc1d413317a69cd43773d58e2abe2ce0df8510e77"
+  },
+  "pyperclip": {
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/pyperclip:1.0",
+    "status": "200",
+    "content_type": "application/vnd.docker.distribution.manifest.v2+json",
+    "registry_date": "Tue, 08 Dec 2026 09:23:16 GMT",
+    "digest": "sha256:a3cac678d154fc68b673495484f834c92daa4aa3db42e0008264a49c3f7d2769",
+    "pinned": "ghcr.io/multimodal-art-projection/nl2repobench/pyperclip@sha256:a3cac678d154fc68b673495484f834c92daa4aa3db42e0008264a49c3f7d2769"
+  },
+  "pypinyin": {
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/pypinyin:1.0",
+    "status": "200",
+    "content_type": "application/vnd.docker.distribution.manifest.v2+json",
+    "registry_date": "Tue, 08 Dec 2026 09:23:15 GMT",
+    "digest": "sha256:e6d86e2b150ea5ebe79ed78dff2a13f60f1a73cfe99e827ba100ce4da37d8f3e",
+    "pinned": "ghcr.io/multimodal-art-projection/nl2repobench/pypinyin@sha256:e6d86e2b150ea5ebe79ed78dff2a13f60f1a73cfe99e827ba100ce4da37d8f3e"
+  },
+  "pysondb-v2": {
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/pysondb-v2:1.0",
+    "status": "200",
+    "content_type": "application/vnd.docker.distribution.manifest.v2+json",
+    "registry_date": "Tue, 08 Dec 2026 09:23:15 GMT",
+    "digest": "sha256:d54c22d710aaf1dbb3aee8894536e2fc3ca26b685c10a427f9b175b4d81e3c96",
+    "pinned": "ghcr.io/multimodal-art-projection/nl2repobench/pysondb-v2@sha256:d54c22d710aaf1dbb3aee8894536e2fc3ca26b685c10a427f9b175b4d81e3c96"
+  },
+  "pytest-cov": {
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/pytest-cov:1.0",
+    "status": "200",
+    "content_type": "application/vnd.docker.distribution.manifest.v2+json",
+    "registry_date": "Tue, 08 Dec 2026 09:23:16 GMT",
+    "digest": "sha256:23e86c9c10233b812adfd98ec44c5847499c5e12e04e38f50dc90a3115513c18",
+    "pinned": "ghcr.io/multimodal-art-projection/nl2repobench/pytest-cov@sha256:23e86c9c10233b812adfd98ec44c5847499c5e12e04e38f50dc90a3115513c18"
+  },
+  "pytestify": {
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/pytestify:1.0",
+    "status": "200",
+    "content_type": "application/vnd.docker.distribution.manifest.v2+json",
+    "registry_date": "Tue, 08 Dec 2026 09:23:16 GMT",
+    "digest": "sha256:2eba74e9ae27fa58dddeec96e287ec5405151e926379683fdee73272ce51423b",
+    "pinned": "ghcr.io/multimodal-art-projection/nl2repobench/pytestify@sha256:2eba74e9ae27fa58dddeec96e287ec5405151e926379683fdee73272ce51423b"
+  },
+  "python-patterns": {
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/python-patterns:1.0",
+    "status": "200",
+    "content_type": "application/vnd.docker.distribution.manifest.v2+json",
+    "registry_date": "Tue, 08 Dec 2026 09:23:15 GMT",
+    "digest": "sha256:edff5bb715056497181080dab11470d077748e40667093dfb432471df180e9ad",
+    "pinned": "ghcr.io/multimodal-art-projection/nl2repobench/python-patterns@sha256:edff5bb715056497181080dab11470d077748e40667093dfb432471df180e9ad"
+  },
+  "python-pytest-cases": {
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/python-pytest-cases:1.0",
+    "status": "200",
+    "content_type": "application/vnd.docker.distribution.manifest.v2+json",
+    "registry_date": "Tue, 08 Dec 2026 09:23:16 GMT",
+    "digest": "sha256:327e70a15c0c033f5186e9b3e8575ddd16c7ae999e6d3b692d29e7384d90b68b",
+    "pinned": "ghcr.io/multimodal-art-projection/nl2repobench/python-pytest-cases@sha256:327e70a15c0c033f5186e9b3e8575ddd16c7ae999e6d3b692d29e7384d90b68b"
+  },
+  "pythonprojecttemplate": {
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/pythonprojecttemplate:1.0",
+    "status": "200",
+    "content_type": "application/vnd.docker.distribution.manifest.v2+json",
+    "registry_date": "Tue, 08 Dec 2026 09:23:16 GMT",
+    "digest": "sha256:a5623b41263e82ee18f602b1cb5b2d511720dfcfd8c8db26d07ebbef97eb8f71",
+    "pinned": "ghcr.io/multimodal-art-projection/nl2repobench/pythonprojecttemplate@sha256:a5623b41263e82ee18f602b1cb5b2d511720dfcfd8c8db26d07ebbef97eb8f71"
+  },
+  "pytorch-grad-cam": {
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/pytorch-grad-cam:1.0",
+    "status": "200",
+    "content_type": "application/vnd.docker.distribution.manifest.v2+json",
+    "registry_date": "Tue, 08 Dec 2026 09:23:17 GMT",
+    "digest": "sha256:d706241fe9aecd394b172aa6ddd361c466d43678e8ee04063844152b25c410e6",
+    "pinned": "ghcr.io/multimodal-art-projection/nl2repobench/pytorch-grad-cam@sha256:d706241fe9aecd394b172aa6ddd361c466d43678e8ee04063844152b25c410e6"
+  },
+  "pytz": {
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/pytz:1.0",
+    "status": "200",
+    "content_type": "application/vnd.docker.distribution.manifest.v2+json",
+    "registry_date": "Tue, 08 Dec 2026 09:23:17 GMT",
+    "digest": "sha256:c331cc311b7112b55f66e0eaa505f6a6e63fc97a40e963c5a4b21900341477fc",
+    "pinned": "ghcr.io/multimodal-art-projection/nl2repobench/pytz@sha256:c331cc311b7112b55f66e0eaa505f6a6e63fc97a40e963c5a4b21900341477fc"
+  },
+  "rich-click": {
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/rich-click:1.0",
+    "status": "200",
+    "content_type": "application/vnd.docker.distribution.manifest.v2+json",
+    "registry_date": "Tue, 08 Dec 2026 09:23:19 GMT",
+    "digest": "sha256:8f091fb134fce469a442c928a3a8494510e3ff68c7e88b2c1378aff8c813d241",
+    "pinned": "ghcr.io/multimodal-art-projection/nl2repobench/rich-click@sha256:8f091fb134fce469a442c928a3a8494510e3ff68c7e88b2c1378aff8c813d241"
+  },
+  "stable-baselines3": {
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/stable-baselines3:1.0",
+    "status": "200",
+    "content_type": "application/vnd.docker.distribution.manifest.v2+json",
+    "registry_date": "Tue, 08 Dec 2026 09:23:18 GMT",
+    "digest": "sha256:f099a531a115b93c5207db35ab49ff792f1c4e4d222a0991a41e19d0dc6b3295",
+    "pinned": "ghcr.io/multimodal-art-projection/nl2repobench/stable-baselines3@sha256:f099a531a115b93c5207db35ab49ff792f1c4e4d222a0991a41e19d0dc6b3295"
+  },
+  "stamina": {
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/stamina:1.0",
+    "status": "200",
+    "content_type": "application/vnd.docker.distribution.manifest.v2+json",
+    "registry_date": "Tue, 08 Dec 2026 09:23:18 GMT",
+    "digest": "sha256:21cbd1883da2af9c19dbf9ba0d4fe2a3780cc64279fa4e9bc8ae67d19e4122bf",
+    "pinned": "ghcr.io/multimodal-art-projection/nl2repobench/stamina@sha256:21cbd1883da2af9c19dbf9ba0d4fe2a3780cc64279fa4e9bc8ae67d19e4122bf"
+  },
+  "structlog": {
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/structlog:1.0",
+    "status": "200",
+    "content_type": "application/vnd.docker.distribution.manifest.v2+json",
+    "registry_date": "Tue, 08 Dec 2026 09:23:18 GMT",
+    "digest": "sha256:ad5c6ff2b6ddd2a7f463b9e31dcd8c201e6f17092eb9c28cd77a4c62421d9d1b",
+    "pinned": "ghcr.io/multimodal-art-projection/nl2repobench/structlog@sha256:ad5c6ff2b6ddd2a7f463b9e31dcd8c201e6f17092eb9c28cd77a4c62421d9d1b"
+  },
+  "tqdm": {
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/tqdm:1.0",
+    "status": "200",
+    "content_type": "application/vnd.docker.distribution.manifest.v2+json",
+    "registry_date": "Tue, 08 Dec 2026 09:23:19 GMT",
+    "digest": "sha256:75c3dba71f588b7022445fcefc59ba03163a8161ca5e4ba9dcc556a8f5403fa9",
+    "pinned": "ghcr.io/multimodal-art-projection/nl2repobench/tqdm@sha256:75c3dba71f588b7022445fcefc59ba03163a8161ca5e4ba9dcc556a8f5403fa9"
+  },
+  "trimming": {
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/trimming:1.0",
+    "status": "200",
+    "content_type": "application/vnd.docker.distribution.manifest.v2+json",
+    "registry_date": "Tue, 08 Dec 2026 09:23:19 GMT",
+    "digest": "sha256:c92870271733eac4093fba9d6738056dc458ee443f073127234e09e69f053db4",
+    "pinned": "ghcr.io/multimodal-art-projection/nl2repobench/trimming@sha256:c92870271733eac4093fba9d6738056dc458ee443f073127234e09e69f053db4"
+  },
+  "tsfresh": {
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/tsfresh:1.0",
+    "status": "200",
+    "content_type": "application/vnd.docker.distribution.manifest.v2+json",
+    "registry_date": "Tue, 08 Dec 2026 09:23:19 GMT",
+    "digest": "sha256:8f94130037f814033e7632fc4e3271b171e3c69b1d7fd795e7b3010ec477b950",
+    "pinned": "ghcr.io/multimodal-art-projection/nl2repobench/tsfresh@sha256:8f94130037f814033e7632fc4e3271b171e3c69b1d7fd795e7b3010ec477b950"
+  },
+  "uiautomator": {
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/uiautomator:1.0",
+    "status": "200",
+    "content_type": "application/vnd.docker.distribution.manifest.v2+json",
+    "registry_date": "Tue, 08 Dec 2026 09:23:20 GMT",
+    "digest": "sha256:ba270145e580c003d5a32c0c8c9db9e5a9285f8359ce1c5cc46dea908420c9fb",
+    "pinned": "ghcr.io/multimodal-art-projection/nl2repobench/uiautomator@sha256:ba270145e580c003d5a32c0c8c9db9e5a9285f8359ce1c5cc46dea908420c9fb"
+  }
+}

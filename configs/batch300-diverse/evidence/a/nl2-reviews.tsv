@@ -1,0 +1,42 @@
+arguably	arguably	DEV	medium	将带类型注解的 Python 函数及类型变成命令行命令	要协调装饰器注册、命令层级和参数类型转换
+arxiv-mcp-server	arxiv_mcp_server	APP	medium	实现文献搜索和下载管理的 MCP 服务	服务方法、查询规范、元数据、下载目录和本地缓存需要协调
+autojump	autojump	SYS	medium	实现按历史访问频率与上下文快速跳转目录的工具	命令输入、目录权重、数据持久化与 shell 调用配合
+autopep8	autopep8	DEV	hard	实现将 Python 代码改写为 PEP 8 风格的工具	多轮格式化、规则优先级与语法保持相互影响，具有库与 CLI 接口
+cachier	cachier	UTIL	medium	实现持久 Python 函数结果缓存与失效机制	需处理参数键、持久缓存、失效和缓存后端的并发行为
+cherry	cherry	ML	hard	实现强化学习环境、策略及训练过程的库接口	轨迹、环境包装、算法更新与张量形状之间有多项约束
+coverage_shield	coverage_shield	DEV	easy	根据测试覆盖率生成徽章	主要是解析输入及映射数值与显示文本和颜色
+dbutils	dbutils	DATA	hard	实现数据库连接的复用、共享及重建组件	连接池、线程局部会话、断连恢复及数据库驱动接口相互约束
+dictdatabase	dictdatabase	DATA	medium	实现基于文件持久化的字典数据库	嵌套键、原子更新、文件状态及会话交互需配合
+docopt-ng	docopt	DEV	medium	从帮助文本解析 CLI 语法并解释用户参数	文法与已解析命令行形态要保持一致，包括组合和歧义处理
+emoji	emoji	TEXT	medium	实现双向转换 Emoji 字符与规范用名的工具	复合 Unicode 序列、别名、语言支持和迭代输出联动
+flasky	app	NET	hard	实现 Flask 可运行应用、数据层和表单页面	多个应用模块、模型、生命周期和视图交付同时成立
+gitingest	gitingest	DEV	medium	将仓库内容整理成可读的目录和文本摘要	源目录扫描、忽略规则、路径归一及统计汇总需要配合
+graphneuralnetwork	gnn	ML	hard	实现节点图结构传播与图神经网络模型训练接口	邻接图、张量传播、模型模块和指标计算需兼容
+icecream	icecream	DEV	medium	实现 Python 调试输出与调用表达式捕获工具	源表达式恢复、格式分派、前缀和重定向之间有多个接口
+mechanicalsoup	mechanicalsoup	NET	medium	实现基于 Requests 和 HTML 表单的浏览自动化接口	表单解析、控件选择、请求选项和客户端状态联动
+mootdx	mootdx	DATA	hard	实现证券行情文件、协议和数据查询接口	多种市场解析、数据周期及文件和 API 边界共同约束
+more-Itertools	more_itertools	UTIL	hard	实现大量流式迭代组合工具	迭代器惰性、耗尽、空序列和顺序要求跨大量接口反复出现
+pathlib2	pathlib2	SYS	medium	实现基于对象的文件路径和平台兼容接口	路径组合、访问和平台语义需要分别保持一致
+pdfplumber-stable	pdfplumber	TEXT	hard	实现从 PDF 提取文字、表格和页面几何的工具	多层几何、文字坐标、内容分类及文档生命周期相互影响
+plac	plac	DEV	medium	把 Python 函数参数映射为命令行接口及命令工具	类型推断、位置参数、注解和交互式调用需要协调
+pss	pss	DEV	medium	实现受忽略规则和文件类型过滤的目录文本搜索	目录遍历、搜索范围和输出模式之间存在组合约束
+pyautogui	pyautogui	SYS	hard	实现跨平台桌面自动化、鼠标键盘和截图接口	输入动作和平台差异需要共同适配，并处理防误触与坐标问题
+pylama	pylama	DEV	medium	实现统一调度多个 Python linter 的 CLI 与报告	接入外部规则、解析配置和合并诊断输出
+pyperclip	pyperclip	SYS	easy	实现跨平台文本剪贴板的 copy 和 paste API	核心入口少，重点在平台后端发现和失败语义
+pypinyin	pypinyin	TEXT	medium	实现汉字到拼音的转换并保留风格与多音字选择	输入切分、上下文词典、多音字和输出格式须配合
+pysondb-v2	pysondb	DATA	medium	实现 JSON 文件数据存储及 CRUD 查询接口	记录标识、数据写入和条件过滤与数据格式相互约束
+pytest-cov	pytest_cov	DEV	medium	实现 pytest 覆盖率收集、整合及报告插件	插件钩子、覆盖率子进程状态与输出报告有多项要求
+pytestify	pytestify	DEV	medium	实现把 Python 源码中的测试形式转换成 pytest 的工具	语法转换、文件扫描和命令参数需保持一致
+python-patterns	patterns	DEV	medium	实现一组可调用的 Python 设计模式示例	需要在多个独立模块中保持协议、实例行为和接口一致
+python-pytest-cases	pytest_cases	DEV	hard	实现在 pytest 中复用和参数化用例与 fixture 的插件	参数展开、收集和不同 fixture scope 生命周期相互影响
+pythonprojecttemplate	fastvector	SCI	easy	构造打包完整的 FastVector 二维向量运算项目	二维运算和少量向量接口由题目明确给出
+pytorch-grad-cam	pytorch_grad_cam	ML	hard	实现多种卷积模型梯度可视化和类别激活图工具	梯度 hook、卷积层、后向传播、图生成和度量指标互相约束
+pytz	pytz	UTIL	medium	实现 IANA 时区对象与夏令时转换	本地化、日期歧义、缓存与时区数据来源结合
+rich-click	rich_click	DEV	medium	实现使用 Rich 渲染 Click 帮助和错误信息的扩展	命令参数、主题、帮助分组与 CLI 的正常回退需协调
+stable-baselines3	stable_baselines3	ML	hard	实现强化学习算法与环境容器、策略和缓冲区接口	状态回传、向量环境、采样、训练与模型保存相互约束
+stamina	stamina	UTIL	medium	实现同步与异步操作的重试组件	需要协调超时、退避、异常策略和迭代/装饰器入口
+structlog	structlog	OPS	hard	实现领域日志上下文、处理链和标准库整合	结构化处理、上下文绑定、上下文变量、日志输出及标准库边界联动
+tqdm	tqdm	UTIL	hard	实现同步与异步进度显示工具并适配多类输入	迭代、显示刷新、终端格式、嵌套和并发输出共同约束
+trimming	csv_trimming	DATA	medium	裁剪和规范化 CSV 表格数据	表格引用、过滤选项和一致的数据读写需要共同处理
+tsfresh	tsfresh	ML	hard	实现时间序列特征提取与统计筛选体系	分组时间序列、分布式提取、特征映射和显著性筛选需要协同
+uiautomator	uiautomator	SYS	hard	实现 Android UI 的选择器和 RPC 交互封装	设备协议、动作、选择器和进程启动与设备运行条件相互依赖

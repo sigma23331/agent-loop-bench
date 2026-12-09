@@ -1,0 +1,15 @@
+{
+  "id": "feature-pydantic__pydantic.e1dcaf9e.test_experimental_arguments_schema.00dc2dd4.lv1",
+  "path": "tasks/batch100/feature-pydantic__pydantic.e1dcaf9e.test_experimental_arguments_schema.00dc2dd4.lv1",
+  "workspace": "/testbed",
+  "python": "/usr/local/bin/python",
+  "kind": "pytest",
+  "reference_available": true,
+  "base_image": "agent-loop-batch50-pydantic-deps:20261126",
+  "created_at": "2026-11-27T06:24:51.960197+00:00",
+  "model_calls": 0,
+  "global_target_modules": [
+    "pydantic"
+  ],
+  "base_image_id": "sha256:41de9c518e12ec34f2fc9e78e9b97d8495c67568166cb147b0cb8396a4330376"
+}

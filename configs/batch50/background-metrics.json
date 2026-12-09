@@ -1,0 +1,1980 @@
+{
+  "evo-dask__dask_2023.6.1_2023.7.0": {
+    "task_id": "evo-dask__dask_2023.6.1_2023.7.0",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": {
+      "code_lines": 44056,
+      "source_files": 124,
+      "languages": {
+        "Python": 43941,
+        "Jinja Template": 115
+      },
+      "module_directories": 13
+    },
+    "tests": {
+      "code_lines": 32350,
+      "source_files": 65,
+      "languages": {
+        "Python": 32350
+      },
+      "module_directories": 4
+    },
+    "source_archive_sha256": "b0cb88d39f12934603099adea5e82cfb8f2370d571f279cef35ec875b5403f44"
+  },
+  "evo-dask__dask_2023.8.0_2023.8.1": {
+    "task_id": "evo-dask__dask_2023.8.0_2023.8.1",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": {
+      "code_lines": 44324,
+      "source_files": 124,
+      "languages": {
+        "Python": 44209,
+        "Jinja Template": 115
+      },
+      "module_directories": 13
+    },
+    "tests": {
+      "code_lines": 32671,
+      "source_files": 65,
+      "languages": {
+        "Python": 32671
+      },
+      "module_directories": 4
+    },
+    "source_archive_sha256": "536ea3aad8ab474f9c90494bc3af8aa53c245321b0da464d8d09572cb06d5433"
+  },
+  "evo-psf__requests_v2.27.0_v2.27.1": {
+    "task_id": "evo-psf__requests_v2.27.0_v2.27.1",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": {
+      "code_lines": 2665,
+      "source_files": 18,
+      "languages": {
+        "Python": 2665
+      },
+      "module_directories": 1
+    },
+    "tests": {
+      "code_lines": 3248,
+      "source_files": 13,
+      "languages": {
+        "Python": 3248
+      },
+      "module_directories": 2
+    },
+    "source_archive_sha256": "acf8041195a5fdd1177612ddb93b159424de40d95b7156567c162405864a3cb8"
+  },
+  "evo-pydantic__pydantic_v2.6.0b1_v2.6.0": {
+    "task_id": "evo-pydantic__pydantic_v2.6.0b1_v2.6.0",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": {
+      "code_lines": 23870,
+      "source_files": 95,
+      "languages": {
+        "Python": 23870
+      },
+      "module_directories": 5
+    },
+    "tests": {
+      "code_lines": 44160,
+      "source_files": 169,
+      "languages": {
+        "Python": 44135,
+        "Bourne Shell": 25
+      },
+      "module_directories": 28
+    },
+    "source_archive_sha256": "162b5cb5b01e21504e0eff076d2b4297757724af58dd7ad2f67593ef0313becb"
+  },
+  "evo-pydantic__pydantic_v2.7.0_v2.7.1": {
+    "task_id": "evo-pydantic__pydantic_v2.7.0_v2.7.1",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": {
+      "code_lines": 24452,
+      "source_files": 97,
+      "languages": {
+        "Python": 24452
+      },
+      "module_directories": 5
+    },
+    "tests": {
+      "code_lines": 46455,
+      "source_files": 190,
+      "languages": {
+        "Python": 46430,
+        "Bourne Shell": 25
+      },
+      "module_directories": 30
+    },
+    "source_archive_sha256": "e762a924ee5ea760ffc40228b54bfdb58d049aa02f55de2062343ed219567ddd"
+  },
+  "feature-pydantic__pydantic.e1dcaf9e.test_deprecated_fields.40a2ec54.lv1": {
+    "task_id": "feature-pydantic__pydantic.e1dcaf9e.test_deprecated_fields.40a2ec54.lv1",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": {
+      "code_lines": 26946,
+      "source_files": 103,
+      "languages": {
+        "Python": 26946
+      },
+      "module_directories": 6
+    },
+    "tests": {
+      "code_lines": 48147,
+      "source_files": 156,
+      "languages": {
+        "Python": 48131,
+        "Bourne Shell": 16
+      },
+      "module_directories": 14
+    },
+    "source_archive_sha256": "ec781858a7af8d1007707604c2261e0408aebd33a9b344939a1630b819a50e28"
+  },
+  "feature-pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1": {
+    "task_id": "feature-pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": {
+      "code_lines": 26939,
+      "source_files": 103,
+      "languages": {
+        "Python": 26939
+      },
+      "module_directories": 6
+    },
+    "tests": {
+      "code_lines": 48147,
+      "source_files": 156,
+      "languages": {
+        "Python": 48131,
+        "Bourne Shell": 16
+      },
+      "module_directories": 14
+    },
+    "source_archive_sha256": "ec781858a7af8d1007707604c2261e0408aebd33a9b344939a1630b819a50e28"
+  },
+  "feature-pydantic__pydantic.e1dcaf9e.test_titles.e806bda8.lv1": {
+    "task_id": "feature-pydantic__pydantic.e1dcaf9e.test_titles.e806bda8.lv1",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": {
+      "code_lines": 26985,
+      "source_files": 103,
+      "languages": {
+        "Python": 26985
+      },
+      "module_directories": 6
+    },
+    "tests": {
+      "code_lines": 48147,
+      "source_files": 156,
+      "languages": {
+        "Python": 48131,
+        "Bourne Shell": 16
+      },
+      "module_directories": 14
+    },
+    "source_archive_sha256": "ec781858a7af8d1007707604c2261e0408aebd33a9b344939a1630b819a50e28"
+  },
+  "feature-pydantic__pydantic.e1dcaf9e.test_types_self.3ae7e16d.lv1": {
+    "task_id": "feature-pydantic__pydantic.e1dcaf9e.test_types_self.3ae7e16d.lv1",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": {
+      "code_lines": 26604,
+      "source_files": 103,
+      "languages": {
+        "Python": 26604
+      },
+      "module_directories": 6
+    },
+    "tests": {
+      "code_lines": 48147,
+      "source_files": 156,
+      "languages": {
+        "Python": 48131,
+        "Bourne Shell": 16
+      },
+      "module_directories": 14
+    },
+    "source_archive_sha256": "ec781858a7af8d1007707604c2261e0408aebd33a9b344939a1630b819a50e28"
+  },
+  "feature-pypa__hatch.ff4b4040.test_config.38d2ef18.lv1": {
+    "task_id": "feature-pypa__hatch.ff4b4040.test_config.38d2ef18.lv1",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": {
+      "code_lines": 9107,
+      "source_files": 99,
+      "languages": {
+        "Python": 9107
+      },
+      "module_directories": 35
+    },
+    "tests": {
+      "code_lines": 26824,
+      "source_files": 122,
+      "languages": {
+        "Python": 26785,
+        "Bourne Shell": 18,
+        "YAML": 21
+      },
+      "module_directories": 42
+    },
+    "source_archive_sha256": "915e5b231853dca534c6950ce0911eb1ad1dfb5373f505c285a8f1f1878f90a2"
+  },
+  "feature-pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1": {
+    "task_id": "feature-pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": {
+      "code_lines": 8174,
+      "source_files": 99,
+      "languages": {
+        "Python": 8174
+      },
+      "module_directories": 35
+    },
+    "tests": {
+      "code_lines": 26824,
+      "source_files": 122,
+      "languages": {
+        "Python": 26785,
+        "Bourne Shell": 18,
+        "YAML": 21
+      },
+      "module_directories": 42
+    },
+    "source_archive_sha256": "915e5b231853dca534c6950ce0911eb1ad1dfb5373f505c285a8f1f1878f90a2"
+  },
+  "feature-sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1": {
+    "task_id": "feature-sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": {
+      "code_lines": 98666,
+      "source_files": 393,
+      "languages": {
+        "Python": 60915,
+        "JavaScript": 36891,
+        "CSS": 22,
+        "HTML": 838
+      },
+      "module_directories": 116
+    },
+    "tests": {
+      "code_lines": 42638,
+      "source_files": 390,
+      "languages": {
+        "Python": 42274,
+        "JavaScript": 307,
+        "HTML": 55,
+        "CSS": 0,
+        "C/C++ Header": 2
+      },
+      "module_directories": 195
+    },
+    "source_archive_sha256": "1dd0f731c7ce39f24b9195ffcf4f5177cfb45f7c5f90b50d952f97d1c6c2fe5d"
+  },
+  "feature-sphinx-doc__sphinx.e347e59c.test_domain_c.4068b9e8.lv1": {
+    "task_id": "feature-sphinx-doc__sphinx.e347e59c.test_domain_c.4068b9e8.lv1",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": {
+      "code_lines": 98496,
+      "source_files": 393,
+      "languages": {
+        "Python": 60745,
+        "JavaScript": 36891,
+        "CSS": 22,
+        "HTML": 838
+      },
+      "module_directories": 116
+    },
+    "tests": {
+      "code_lines": 42638,
+      "source_files": 390,
+      "languages": {
+        "Python": 42274,
+        "JavaScript": 307,
+        "HTML": 55,
+        "CSS": 0,
+        "C/C++ Header": 2
+      },
+      "module_directories": 195
+    },
+    "source_archive_sha256": "1dd0f731c7ce39f24b9195ffcf4f5177cfb45f7c5f90b50d952f97d1c6c2fe5d"
+  },
+  "feature-sphinx-doc__sphinx.e347e59c.test_ext_napoleon_docstring.50dabe1f.lv1": {
+    "task_id": "feature-sphinx-doc__sphinx.e347e59c.test_ext_napoleon_docstring.50dabe1f.lv1",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": {
+      "code_lines": 97771,
+      "source_files": 393,
+      "languages": {
+        "Python": 60020,
+        "JavaScript": 36891,
+        "CSS": 22,
+        "HTML": 838
+      },
+      "module_directories": 116
+    },
+    "tests": {
+      "code_lines": 42638,
+      "source_files": 390,
+      "languages": {
+        "Python": 42274,
+        "JavaScript": 307,
+        "HTML": 55,
+        "CSS": 0,
+        "C/C++ Header": 2
+      },
+      "module_directories": 195
+    },
+    "source_archive_sha256": "1dd0f731c7ce39f24b9195ffcf4f5177cfb45f7c5f90b50d952f97d1c6c2fe5d"
+  },
+  "feature-sphinx-doc__sphinx.e347e59c.test_util_nodes.08cdc62d.lv1": {
+    "task_id": "feature-sphinx-doc__sphinx.e347e59c.test_util_nodes.08cdc62d.lv1",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": {
+      "code_lines": 98807,
+      "source_files": 393,
+      "languages": {
+        "Python": 61056,
+        "JavaScript": 36891,
+        "CSS": 22,
+        "HTML": 838
+      },
+      "module_directories": 116
+    },
+    "tests": {
+      "code_lines": 42638,
+      "source_files": 390,
+      "languages": {
+        "Python": 42274,
+        "JavaScript": 307,
+        "HTML": 55,
+        "CSS": 0,
+        "C/C++ Header": 2
+      },
+      "module_directories": 195
+    },
+    "source_archive_sha256": "1dd0f731c7ce39f24b9195ffcf4f5177cfb45f7c5f90b50d952f97d1c6c2fe5d"
+  },
+  "feature-sympy__sympy.c1097516.test_puiseux.cd575f09.lv1": {
+    "task_id": "feature-sympy__sympy.c1097516.test_puiseux.cd575f09.lv1",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": {
+      "code_lines": 232372,
+      "source_files": 835,
+      "languages": {
+        "Python": 232372
+      },
+      "module_directories": 96
+    },
+    "tests": {
+      "code_lines": 737,
+      "source_files": 8,
+      "languages": {
+        "Python": 737
+      },
+      "module_directories": 8
+    },
+    "source_archive_sha256": "9281a0506c1efd563c3958ae97647abdf9749e3b2bba6de218fe128671d4f004"
+  },
+  "feature-sympy__sympy.c1097516.test_runtests_pytest.71d43c5f.lv1": {
+    "task_id": "feature-sympy__sympy.c1097516.test_runtests_pytest.71d43c5f.lv1",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": {
+      "code_lines": 232721,
+      "source_files": 835,
+      "languages": {
+        "Python": 232721
+      },
+      "module_directories": 96
+    },
+    "tests": {
+      "code_lines": 559,
+      "source_files": 7,
+      "languages": {
+        "Python": 559
+      },
+      "module_directories": 7
+    },
+    "source_archive_sha256": "9281a0506c1efd563c3958ae97647abdf9749e3b2bba6de218fe128671d4f004"
+  },
+  "longcli-61810_cow": {
+    "task_id": "longcli-61810_cow",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": {
+      "files": 65,
+      "code_lines": 6286,
+      "comment_lines": 1141,
+      "blank_lines": 1122,
+      "physical_lines": 8549,
+      "languages": {
+        "Assembly": {
+          "files": 5,
+          "code_lines": 234,
+          "comment_lines": 90,
+          "blank_lines": 42,
+          "physical_lines": 366
+        },
+        "C": {
+          "files": 41,
+          "code_lines": 5229,
+          "comment_lines": 884,
+          "blank_lines": 934,
+          "physical_lines": 7047
+        },
+        "C/C++ Header": {
+          "files": 17,
+          "code_lines": 787,
+          "comment_lines": 166,
+          "blank_lines": 141,
+          "physical_lines": 1094
+        },
+        "Lisp": {
+          "files": 1,
+          "code_lines": 4,
+          "comment_lines": 0,
+          "blank_lines": 0,
+          "physical_lines": 4
+        },
+        "Perl": {
+          "files": 1,
+          "code_lines": 32,
+          "comment_lines": 1,
+          "blank_lines": 5,
+          "physical_lines": 38
+        }
+      }
+    },
+    "tests": {
+      "files": 6,
+      "code_lines": 2969,
+      "comment_lines": 206,
+      "blank_lines": 381,
+      "physical_lines": 3556,
+      "languages": {
+        "C": {
+          "files": 4,
+          "code_lines": 2841,
+          "comment_lines": 203,
+          "blank_lines": 361,
+          "physical_lines": 3405
+        },
+        "Python": {
+          "files": 2,
+          "code_lines": 128,
+          "comment_lines": 3,
+          "blank_lines": 20,
+          "physical_lines": 151
+        }
+      }
+    },
+    "metric_source": "existing_full_LongCLI_audit"
+  },
+  "longcli-61810_fs": {
+    "task_id": "longcli-61810_fs",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": {
+      "files": 66,
+      "code_lines": 6349,
+      "comment_lines": 1141,
+      "blank_lines": 1131,
+      "physical_lines": 8621,
+      "languages": {
+        "Assembly": {
+          "files": 5,
+          "code_lines": 234,
+          "comment_lines": 90,
+          "blank_lines": 42,
+          "physical_lines": 366
+        },
+        "C": {
+          "files": 42,
+          "code_lines": 5280,
+          "comment_lines": 884,
+          "blank_lines": 941,
+          "physical_lines": 7105
+        },
+        "C/C++ Header": {
+          "files": 17,
+          "code_lines": 799,
+          "comment_lines": 166,
+          "blank_lines": 143,
+          "physical_lines": 1108
+        },
+        "Lisp": {
+          "files": 1,
+          "code_lines": 4,
+          "comment_lines": 0,
+          "blank_lines": 0,
+          "physical_lines": 4
+        },
+        "Perl": {
+          "files": 1,
+          "code_lines": 32,
+          "comment_lines": 1,
+          "blank_lines": 5,
+          "physical_lines": 38
+        }
+      }
+    },
+    "tests": {
+      "files": 6,
+      "code_lines": 2965,
+      "comment_lines": 195,
+      "blank_lines": 371,
+      "physical_lines": 3531,
+      "languages": {
+        "C": {
+          "files": 4,
+          "code_lines": 2849,
+          "comment_lines": 192,
+          "blank_lines": 355,
+          "physical_lines": 3396
+        },
+        "Python": {
+          "files": 2,
+          "code_lines": 116,
+          "comment_lines": 3,
+          "blank_lines": 16,
+          "physical_lines": 135
+        }
+      }
+    },
+    "metric_source": "existing_full_LongCLI_audit"
+  },
+  "longcli-61810_lock": {
+    "task_id": "longcli-61810_lock",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": {
+      "files": 70,
+      "code_lines": 6915,
+      "comment_lines": 1183,
+      "blank_lines": 1228,
+      "physical_lines": 9326,
+      "languages": {
+        "Assembly": {
+          "files": 5,
+          "code_lines": 234,
+          "comment_lines": 90,
+          "blank_lines": 42,
+          "physical_lines": 366
+        },
+        "C": {
+          "files": 46,
+          "code_lines": 5785,
+          "comment_lines": 918,
+          "blank_lines": 1026,
+          "physical_lines": 7729
+        },
+        "C/C++ Header": {
+          "files": 17,
+          "code_lines": 860,
+          "comment_lines": 174,
+          "blank_lines": 155,
+          "physical_lines": 1189
+        },
+        "Lisp": {
+          "files": 1,
+          "code_lines": 4,
+          "comment_lines": 0,
+          "blank_lines": 0,
+          "physical_lines": 4
+        },
+        "Perl": {
+          "files": 1,
+          "code_lines": 32,
+          "comment_lines": 1,
+          "blank_lines": 5,
+          "physical_lines": 38
+        }
+      }
+    },
+    "tests": {
+      "files": 7,
+      "code_lines": 3248,
+      "comment_lines": 215,
+      "blank_lines": 392,
+      "physical_lines": 3855,
+      "languages": {
+        "C": {
+          "files": 5,
+          "code_lines": 3104,
+          "comment_lines": 212,
+          "blank_lines": 371,
+          "physical_lines": 3687
+        },
+        "Python": {
+          "files": 2,
+          "code_lines": 144,
+          "comment_lines": 3,
+          "blank_lines": 21,
+          "physical_lines": 168
+        }
+      }
+    },
+    "metric_source": "existing_full_LongCLI_audit"
+  },
+  "longcli-61810_pgtbl": {
+    "task_id": "longcli-61810_pgtbl",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": {
+      "files": 65,
+      "code_lines": 6346,
+      "comment_lines": 1145,
+      "blank_lines": 1133,
+      "physical_lines": 8624,
+      "languages": {
+        "Assembly": {
+          "files": 5,
+          "code_lines": 234,
+          "comment_lines": 90,
+          "blank_lines": 42,
+          "physical_lines": 366
+        },
+        "C": {
+          "files": 41,
+          "code_lines": 5258,
+          "comment_lines": 885,
+          "blank_lines": 942,
+          "physical_lines": 7085
+        },
+        "C/C++ Header": {
+          "files": 17,
+          "code_lines": 816,
+          "comment_lines": 169,
+          "blank_lines": 144,
+          "physical_lines": 1129
+        },
+        "Lisp": {
+          "files": 1,
+          "code_lines": 4,
+          "comment_lines": 0,
+          "blank_lines": 0,
+          "physical_lines": 4
+        },
+        "Perl": {
+          "files": 1,
+          "code_lines": 34,
+          "comment_lines": 1,
+          "blank_lines": 5,
+          "physical_lines": 40
+        }
+      }
+    },
+    "tests": {
+      "files": 6,
+      "code_lines": 2884,
+      "comment_lines": 206,
+      "blank_lines": 356,
+      "physical_lines": 3446,
+      "languages": {
+        "C": {
+          "files": 4,
+          "code_lines": 2751,
+          "comment_lines": 191,
+          "blank_lines": 336,
+          "physical_lines": 3278
+        },
+        "Python": {
+          "files": 2,
+          "code_lines": 133,
+          "comment_lines": 15,
+          "blank_lines": 20,
+          "physical_lines": 168
+        }
+      }
+    },
+    "metric_source": "existing_full_LongCLI_audit"
+  },
+  "longcli-61810_syscall": {
+    "task_id": "longcli-61810_syscall",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": {
+      "files": 67,
+      "code_lines": 6313,
+      "comment_lines": 1141,
+      "blank_lines": 1126,
+      "physical_lines": 8580,
+      "languages": {
+        "Assembly": {
+          "files": 5,
+          "code_lines": 234,
+          "comment_lines": 90,
+          "blank_lines": 42,
+          "physical_lines": 366
+        },
+        "C": {
+          "files": 42,
+          "code_lines": 5252,
+          "comment_lines": 884,
+          "blank_lines": 938,
+          "physical_lines": 7074
+        },
+        "C/C++ Header": {
+          "files": 18,
+          "code_lines": 791,
+          "comment_lines": 166,
+          "blank_lines": 141,
+          "physical_lines": 1098
+        },
+        "Lisp": {
+          "files": 1,
+          "code_lines": 4,
+          "comment_lines": 0,
+          "blank_lines": 0,
+          "physical_lines": 4
+        },
+        "Perl": {
+          "files": 1,
+          "code_lines": 32,
+          "comment_lines": 1,
+          "blank_lines": 5,
+          "physical_lines": 38
+        }
+      }
+    },
+    "tests": {
+      "files": 6,
+      "code_lines": 2953,
+      "comment_lines": 198,
+      "blank_lines": 370,
+      "physical_lines": 3521,
+      "languages": {
+        "C": {
+          "files": 4,
+          "code_lines": 2817,
+          "comment_lines": 194,
+          "blank_lines": 350,
+          "physical_lines": 3361
+        },
+        "Python": {
+          "files": 2,
+          "code_lines": 136,
+          "comment_lines": 4,
+          "blank_lines": 20,
+          "physical_lines": 160
+        }
+      }
+    },
+    "metric_source": "existing_full_LongCLI_audit"
+  },
+  "longcli-61810_traps": {
+    "task_id": "longcli-61810_traps",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": {
+      "files": 66,
+      "code_lines": 6300,
+      "comment_lines": 1141,
+      "blank_lines": 1125,
+      "physical_lines": 8566,
+      "languages": {
+        "Assembly": {
+          "files": 5,
+          "code_lines": 234,
+          "comment_lines": 90,
+          "blank_lines": 42,
+          "physical_lines": 366
+        },
+        "C": {
+          "files": 42,
+          "code_lines": 5243,
+          "comment_lines": 884,
+          "blank_lines": 937,
+          "physical_lines": 7064
+        },
+        "C/C++ Header": {
+          "files": 17,
+          "code_lines": 787,
+          "comment_lines": 166,
+          "blank_lines": 141,
+          "physical_lines": 1094
+        },
+        "Lisp": {
+          "files": 1,
+          "code_lines": 4,
+          "comment_lines": 0,
+          "blank_lines": 0,
+          "physical_lines": 4
+        },
+        "Perl": {
+          "files": 1,
+          "code_lines": 32,
+          "comment_lines": 1,
+          "blank_lines": 5,
+          "physical_lines": 38
+        }
+      }
+    },
+    "tests": {
+      "files": 7,
+      "code_lines": 2980,
+      "comment_lines": 227,
+      "blank_lines": 367,
+      "physical_lines": 3574,
+      "languages": {
+        "C": {
+          "files": 5,
+          "code_lines": 2842,
+          "comment_lines": 223,
+          "blank_lines": 346,
+          "physical_lines": 3411
+        },
+        "Python": {
+          "files": 2,
+          "code_lines": 138,
+          "comment_lines": 4,
+          "blank_lines": 21,
+          "physical_lines": 163
+        }
+      }
+    },
+    "metric_source": "existing_full_LongCLI_audit"
+  },
+  "longcli-61810_util": {
+    "task_id": "longcli-61810_util",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": {
+      "files": 66,
+      "code_lines": 6292,
+      "comment_lines": 1141,
+      "blank_lines": 1122,
+      "physical_lines": 8555,
+      "languages": {
+        "Assembly": {
+          "files": 5,
+          "code_lines": 234,
+          "comment_lines": 90,
+          "blank_lines": 42,
+          "physical_lines": 366
+        },
+        "Bourne Shell": {
+          "files": 1,
+          "code_lines": 6,
+          "comment_lines": 0,
+          "blank_lines": 0,
+          "physical_lines": 6
+        },
+        "C": {
+          "files": 41,
+          "code_lines": 5229,
+          "comment_lines": 884,
+          "blank_lines": 934,
+          "physical_lines": 7047
+        },
+        "C/C++ Header": {
+          "files": 17,
+          "code_lines": 787,
+          "comment_lines": 166,
+          "blank_lines": 141,
+          "physical_lines": 1094
+        },
+        "Lisp": {
+          "files": 1,
+          "code_lines": 4,
+          "comment_lines": 0,
+          "blank_lines": 0,
+          "physical_lines": 4
+        },
+        "Perl": {
+          "files": 1,
+          "code_lines": 32,
+          "comment_lines": 1,
+          "blank_lines": 5,
+          "physical_lines": 38
+        }
+      }
+    },
+    "tests": {
+      "files": 5,
+      "code_lines": 2851,
+      "comment_lines": 194,
+      "blank_lines": 347,
+      "physical_lines": 3392,
+      "languages": {
+        "C": {
+          "files": 3,
+          "code_lines": 2689,
+          "comment_lines": 191,
+          "blank_lines": 328,
+          "physical_lines": 3208
+        },
+        "Python": {
+          "files": 2,
+          "code_lines": 162,
+          "comment_lines": 3,
+          "blank_lines": 19,
+          "physical_lines": 184
+        }
+      }
+    },
+    "metric_source": "existing_full_LongCLI_audit"
+  },
+  "longcli-cs61_fa24_ants": {
+    "task_id": "longcli-cs61_fa24_ants",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": {
+      "files": 8,
+      "code_lines": 1241,
+      "comment_lines": 340,
+      "blank_lines": 461,
+      "physical_lines": 2042,
+      "languages": {
+        "CSS": {
+          "files": 1,
+          "code_lines": 144,
+          "comment_lines": 0,
+          "blank_lines": 34,
+          "physical_lines": 178
+        },
+        "HTML": {
+          "files": 1,
+          "code_lines": 40,
+          "comment_lines": 16,
+          "blank_lines": 16,
+          "physical_lines": 72
+        },
+        "JavaScript": {
+          "files": 2,
+          "code_lines": 364,
+          "comment_lines": 35,
+          "blank_lines": 108,
+          "physical_lines": 507
+        },
+        "Python": {
+          "files": 4,
+          "code_lines": 693,
+          "comment_lines": 289,
+          "blank_lines": 303,
+          "physical_lines": 1285
+        }
+      }
+    },
+    "tests": {
+      "files": 24,
+      "code_lines": 2378,
+      "comment_lines": 2763,
+      "blank_lines": 9,
+      "physical_lines": 5150,
+      "languages": {
+        "Python": {
+          "files": 24,
+          "code_lines": 2378,
+          "comment_lines": 2763,
+          "blank_lines": 9,
+          "physical_lines": 5150
+        }
+      }
+    },
+    "metric_source": "existing_full_LongCLI_audit"
+  },
+  "longcli-cs61_fa24_cats": {
+    "task_id": "longcli-cs61_fa24_cats",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": {
+      "files": 11,
+      "code_lines": 945,
+      "comment_lines": 341,
+      "blank_lines": 340,
+      "physical_lines": 1626,
+      "languages": {
+        "HTML": {
+          "files": 1,
+          "code_lines": 1,
+          "comment_lines": 0,
+          "blank_lines": 0,
+          "physical_lines": 1
+        },
+        "Python": {
+          "files": 10,
+          "code_lines": 944,
+          "comment_lines": 341,
+          "blank_lines": 340,
+          "physical_lines": 1625
+        }
+      }
+    },
+    "tests": {
+      "files": 15,
+      "code_lines": 6673,
+      "comment_lines": 5727,
+      "blank_lines": 37,
+      "physical_lines": 12437,
+      "languages": {
+        "Python": {
+          "files": 15,
+          "code_lines": 6673,
+          "comment_lines": 5727,
+          "blank_lines": 37,
+          "physical_lines": 12437
+        }
+      }
+    },
+    "metric_source": "existing_full_LongCLI_audit"
+  },
+  "longcli-cs61_fa24_hog": {
+    "task_id": "longcli-cs61_fa24_hog",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": {
+      "files": 10,
+      "code_lines": 689,
+      "comment_lines": 314,
+      "blank_lines": 250,
+      "physical_lines": 1253,
+      "languages": {
+        "HTML": {
+          "files": 1,
+          "code_lines": 1,
+          "comment_lines": 0,
+          "blank_lines": 0,
+          "physical_lines": 1
+        },
+        "Python": {
+          "files": 9,
+          "code_lines": 688,
+          "comment_lines": 314,
+          "blank_lines": 250,
+          "physical_lines": 1252
+        }
+      }
+    },
+    "tests": {
+      "files": 19,
+      "code_lines": 2223,
+      "comment_lines": 3386,
+      "blank_lines": 52,
+      "physical_lines": 5661,
+      "languages": {
+        "Python": {
+          "files": 19,
+          "code_lines": 2223,
+          "comment_lines": 3386,
+          "blank_lines": 52,
+          "physical_lines": 5661
+        }
+      }
+    },
+    "metric_source": "existing_full_LongCLI_audit"
+  },
+  "longcli-cs61_fa24_hw08": {
+    "task_id": "longcli-cs61_fa24_hw08",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": {
+      "files": 1,
+      "code_lines": 4,
+      "comment_lines": 0,
+      "blank_lines": 3,
+      "physical_lines": 7,
+      "languages": {
+        "Scheme": {
+          "files": 1,
+          "code_lines": 4,
+          "comment_lines": 0,
+          "blank_lines": 3,
+          "physical_lines": 7
+        }
+      }
+    },
+    "tests": {
+      "files": 6,
+      "code_lines": 274,
+      "comment_lines": 98,
+      "blank_lines": 7,
+      "physical_lines": 379,
+      "languages": {
+        "Python": {
+          "files": 6,
+          "code_lines": 274,
+          "comment_lines": 98,
+          "blank_lines": 7,
+          "physical_lines": 379
+        }
+      }
+    },
+    "metric_source": "existing_full_LongCLI_audit"
+  },
+  "longcli-cs61_fa24_scheme": {
+    "task_id": "longcli-cs61_fa24_scheme",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": {
+      "files": 21,
+      "code_lines": 2302,
+      "comment_lines": 743,
+      "blank_lines": 616,
+      "physical_lines": 3661,
+      "languages": {
+        "Python": {
+          "files": 19,
+          "code_lines": 1916,
+          "comment_lines": 542,
+          "blank_lines": 447,
+          "physical_lines": 2905
+        },
+        "Scheme": {
+          "files": 2,
+          "code_lines": 386,
+          "comment_lines": 201,
+          "blank_lines": 169,
+          "physical_lines": 756
+        }
+      }
+    },
+    "tests": {
+      "files": 21,
+      "code_lines": 1234,
+      "comment_lines": 1141,
+      "blank_lines": 9,
+      "physical_lines": 2384,
+      "languages": {
+        "Python": {
+          "files": 21,
+          "code_lines": 1234,
+          "comment_lines": 1141,
+          "blank_lines": 9,
+          "physical_lines": 2384
+        }
+      }
+    },
+    "metric_source": "existing_full_LongCLI_audit"
+  },
+  "nl2-aiofiles": {
+    "task_id": "nl2-aiofiles",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": {
+      "code_lines": 0,
+      "source_files": 0,
+      "languages": {},
+      "module_directories": 0
+    },
+    "tests": {
+      "code_lines": 997,
+      "source_files": 9,
+      "languages": {
+        "Python": 997
+      },
+      "module_directories": 2
+    }
+  },
+  "nl2-asteval": {
+    "task_id": "nl2-asteval",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": {
+      "code_lines": 0,
+      "source_files": 0,
+      "languages": {},
+      "module_directories": 0
+    },
+    "tests": {
+      "code_lines": 1869,
+      "source_files": 2,
+      "languages": {
+        "Python": 1869
+      },
+      "module_directories": 1
+    }
+  },
+  "nl2-box": {
+    "task_id": "nl2-box",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": {
+      "code_lines": 0,
+      "source_files": 0,
+      "languages": {},
+      "module_directories": 0
+    },
+    "tests": {
+      "code_lines": 1598,
+      "source_files": 6,
+      "languages": {
+        "Python": 1598
+      },
+      "module_directories": 1
+    }
+  },
+  "nl2-cerberus": {
+    "task_id": "nl2-cerberus",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": {
+      "code_lines": 0,
+      "source_files": 0,
+      "languages": {},
+      "module_directories": 0
+    },
+    "tests": {
+      "code_lines": 3005,
+      "source_files": 13,
+      "languages": {
+        "Python": 3005
+      },
+      "module_directories": 2
+    }
+  },
+  "nl2-freezegun": {
+    "task_id": "nl2-freezegun",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": {
+      "code_lines": 0,
+      "source_files": 0,
+      "languages": {},
+      "module_directories": 0
+    },
+    "tests": {
+      "code_lines": 1350,
+      "source_files": 17,
+      "languages": {
+        "Python": 1350
+      },
+      "module_directories": 1
+    }
+  },
+  "nl2-frontmatter": {
+    "task_id": "nl2-frontmatter",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": {
+      "code_lines": 0,
+      "source_files": 0,
+      "languages": {},
+      "module_directories": 0
+    },
+    "tests": {
+      "code_lines": 285,
+      "source_files": 4,
+      "languages": {
+        "Python": 285
+      },
+      "module_directories": 1
+    }
+  },
+  "nl2-funcy": {
+    "task_id": "nl2-funcy",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": {
+      "code_lines": 0,
+      "source_files": 0,
+      "languages": {},
+      "module_directories": 0
+    },
+    "tests": {
+      "code_lines": 1398,
+      "source_files": 16,
+      "languages": {
+        "Python": 1398
+      },
+      "module_directories": 1
+    }
+  },
+  "nl2-fuzzywuzzy": {
+    "task_id": "nl2-fuzzywuzzy",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": {
+      "code_lines": 0,
+      "source_files": 0,
+      "languages": {},
+      "module_directories": 0
+    },
+    "tests": {
+      "code_lines": 537,
+      "source_files": 3,
+      "languages": {
+        "Python": 537
+      },
+      "module_directories": 1
+    }
+  },
+  "nl2-humanize": {
+    "task_id": "nl2-humanize",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": {
+      "code_lines": 0,
+      "source_files": 0,
+      "languages": {},
+      "module_directories": 0
+    },
+    "tests": {
+      "code_lines": 1198,
+      "source_files": 5,
+      "languages": {
+        "Python": 1198
+      },
+      "module_directories": 1
+    }
+  },
+  "nl2-justext": {
+    "task_id": "nl2-justext",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": {
+      "code_lines": 0,
+      "source_files": 0,
+      "languages": {},
+      "module_directories": 0
+    },
+    "tests": {
+      "code_lines": 594,
+      "source_files": 7,
+      "languages": {
+        "Python": 594
+      },
+      "module_directories": 1
+    }
+  },
+  "nl2-markdownify": {
+    "task_id": "nl2-markdownify",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": {
+      "code_lines": 0,
+      "source_files": 0,
+      "languages": {},
+      "module_directories": 0
+    },
+    "tests": {
+      "code_lines": 501,
+      "source_files": 9,
+      "languages": {
+        "Python": 501
+      },
+      "module_directories": 1
+    }
+  },
+  "nl2-markupsafe": {
+    "task_id": "nl2-markupsafe",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": {
+      "code_lines": 0,
+      "source_files": 0,
+      "languages": {},
+      "module_directories": 0
+    },
+    "tests": {
+      "code_lines": 259,
+      "source_files": 6,
+      "languages": {
+        "Python": 259
+      },
+      "module_directories": 1
+    }
+  },
+  "nl2-math-verify": {
+    "task_id": "nl2-math-verify",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": {
+      "code_lines": 0,
+      "source_files": 0,
+      "languages": {},
+      "module_directories": 0
+    },
+    "tests": {
+      "code_lines": 1262,
+      "source_files": 10,
+      "languages": {
+        "Python": 1262
+      },
+      "module_directories": 1
+    }
+  },
+  "nl2-parse": {
+    "task_id": "nl2-parse",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": {
+      "code_lines": 0,
+      "source_files": 0,
+      "languages": {},
+      "module_directories": 0
+    },
+    "tests": {
+      "code_lines": 841,
+      "source_files": 7,
+      "languages": {
+        "Python": 841
+      },
+      "module_directories": 1
+    }
+  },
+  "nl2-python-dotenv": {
+    "task_id": "nl2-python-dotenv",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": {
+      "code_lines": 0,
+      "source_files": 0,
+      "languages": {},
+      "module_directories": 0
+    },
+    "tests": {
+      "code_lines": 1368,
+      "source_files": 9,
+      "languages": {
+        "Python": 1368
+      },
+      "module_directories": 1
+    }
+  },
+  "nl2-python-fsutil": {
+    "task_id": "nl2-python-fsutil",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": {
+      "code_lines": 0,
+      "source_files": 0,
+      "languages": {},
+      "module_directories": 0
+    },
+    "tests": {
+      "code_lines": 1240,
+      "source_files": 12,
+      "languages": {
+        "Python": 1240
+      },
+      "module_directories": 1
+    }
+  },
+  "nl2-python-pathspec": {
+    "task_id": "nl2-python-pathspec",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": {
+      "code_lines": 0,
+      "source_files": 0,
+      "languages": {},
+      "module_directories": 0
+    },
+    "tests": {
+      "code_lines": 1823,
+      "source_files": 4,
+      "languages": {
+        "Python": 1823
+      },
+      "module_directories": 1
+    }
+  },
+  "nl2-python-slugify": {
+    "task_id": "nl2-python-slugify",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": {
+      "code_lines": 0,
+      "source_files": 0,
+      "languages": {},
+      "module_directories": 0
+    },
+    "tests": {
+      "code_lines": 500,
+      "source_files": 1,
+      "languages": {
+        "Python": 500
+      },
+      "module_directories": 1
+    }
+  },
+  "nl2-schedule-master": {
+    "task_id": "nl2-schedule-master",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": {
+      "code_lines": 0,
+      "source_files": 0,
+      "languages": {},
+      "module_directories": 0
+    },
+    "tests": {
+      "code_lines": 1131,
+      "source_files": 1,
+      "languages": {
+        "Python": 1131
+      },
+      "module_directories": 1
+    }
+  },
+  "nl2-six": {
+    "task_id": "nl2-six",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": {
+      "code_lines": 0,
+      "source_files": 0,
+      "languages": {},
+      "module_directories": 0
+    },
+    "tests": {
+      "code_lines": 792,
+      "source_files": 1,
+      "languages": {
+        "Python": 792
+      },
+      "module_directories": 1
+    }
+  },
+  "nl2-sqlparse": {
+    "task_id": "nl2-sqlparse",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": {
+      "code_lines": 0,
+      "source_files": 0,
+      "languages": {},
+      "module_directories": 0
+    },
+    "tests": {
+      "code_lines": 2499,
+      "source_files": 26,
+      "languages": {
+        "Python": 2341,
+        "SQL": 158
+      },
+      "module_directories": 2
+    }
+  },
+  "nl2-tenacity": {
+    "task_id": "nl2-tenacity",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": {
+      "code_lines": 0,
+      "source_files": 0,
+      "languages": {},
+      "module_directories": 0
+    },
+    "tests": {
+      "code_lines": 1905,
+      "source_files": 6,
+      "languages": {
+        "Python": 1905
+      },
+      "module_directories": 1
+    }
+  },
+  "nl2-tinydb": {
+    "task_id": "nl2-tinydb",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": {
+      "code_lines": 0,
+      "source_files": 0,
+      "languages": {},
+      "module_directories": 0
+    },
+    "tests": {
+      "code_lines": 1227,
+      "source_files": 8,
+      "languages": {
+        "Python": 1227
+      },
+      "module_directories": 1
+    }
+  },
+  "nl2-unidecode": {
+    "task_id": "nl2-unidecode",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": {
+      "code_lines": 0,
+      "source_files": 0,
+      "languages": {},
+      "module_directories": 0
+    },
+    "tests": {
+      "code_lines": 449,
+      "source_files": 3,
+      "languages": {
+        "Python": 449
+      },
+      "module_directories": 1
+    }
+  },
+  "nl2-voluptuous": {
+    "task_id": "nl2-voluptuous",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": {
+      "code_lines": 0,
+      "source_files": 0,
+      "languages": {},
+      "module_directories": 0
+    },
+    "tests": {
+      "code_lines": 1307,
+      "source_files": 2,
+      "languages": {
+        "Python": 1307
+      },
+      "module_directories": 1
+    }
+  },
+  "pro-ansible__ansible-3889ddeb4b780ab4bac9ca2e75f8c1991bcabe83-v0f01c69f1e2528b935359cfe578530722bca2c59": {
+    "task_id": "pro-ansible__ansible-3889ddeb4b780ab4bac9ca2e75f8c1991bcabe83-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": null,
+    "tests": null,
+    "metric_source": "patch_scope_only_repository_sloc_not_measured"
+  },
+  "pro-ansible__ansible-40ade1f84b8bb10a63576b0ac320c13f57c87d34-v6382ea168a93d80a64aab1fbd8c4f02dc5ada5bf": {
+    "task_id": "pro-ansible__ansible-40ade1f84b8bb10a63576b0ac320c13f57c87d34-v6382ea168a93d80a64aab1fbd8c4f02dc5ada5bf",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": {
+      "files": 531,
+      "code_lines": 70313,
+      "comment_lines": 35998,
+      "blank_lines": 20709,
+      "physical_lines": 127020,
+      "languages": {
+        "C#": {
+          "files": 5,
+          "code_lines": 3071,
+          "comment_lines": 252,
+          "blank_lines": 447,
+          "physical_lines": 3770
+        },
+        "Jinja Template": {
+          "files": 35,
+          "code_lines": 601,
+          "comment_lines": 2,
+          "blank_lines": 70,
+          "physical_lines": 673
+        },
+        "PowerShell": {
+          "files": 20,
+          "code_lines": 2385,
+          "comment_lines": 715,
+          "blank_lines": 505,
+          "physical_lines": 3605
+        },
+        "Python": {
+          "files": 471,
+          "code_lines": 64256,
+          "comment_lines": 35029,
+          "blank_lines": 19687,
+          "physical_lines": 118972
+        }
+      }
+    },
+    "tests": {
+      "files": 3179,
+      "code_lines": 144927,
+      "comment_lines": 30855,
+      "blank_lines": 35607,
+      "physical_lines": 211389,
+      "languages": {
+        "Bourne Again Shell": {
+          "files": 3,
+          "code_lines": 63,
+          "comment_lines": 13,
+          "blank_lines": 21,
+          "physical_lines": 97
+        },
+        "Bourne Shell": {
+          "files": 219,
+          "code_lines": 4026,
+          "comment_lines": 1004,
+          "blank_lines": 1698,
+          "physical_lines": 6728
+        },
+        "C#": {
+          "files": 8,
+          "code_lines": 1218,
+          "comment_lines": 34,
+          "blank_lines": 202,
+          "physical_lines": 1454
+        },
+        "Go": {
+          "files": 1,
+          "code_lines": 61,
+          "comment_lines": 14,
+          "blank_lines": 14,
+          "physical_lines": 89
+        },
+        "Jinja Template": {
+          "files": 73,
+          "code_lines": 414,
+          "comment_lines": 3,
+          "blank_lines": 85,
+          "physical_lines": 502
+        },
+        "PowerShell": {
+          "files": 113,
+          "code_lines": 12806,
+          "comment_lines": 1267,
+          "blank_lines": 2243,
+          "physical_lines": 16316
+        },
+        "Python": {
+          "files": 1013,
+          "code_lines": 69263,
+          "comment_lines": 25460,
+          "blank_lines": 22385,
+          "physical_lines": 117108
+        },
+        "YAML": {
+          "files": 1749,
+          "code_lines": 57076,
+          "comment_lines": 3060,
+          "blank_lines": 8959,
+          "physical_lines": 69095
+        }
+      }
+    },
+    "metric_source": "existing_audit"
+  },
+  "pro-ansible__ansible-a20a52701402a12f91396549df04ac55809f68e9-v1055803c3a812189a1133297f7f5468579283f86": {
+    "task_id": "pro-ansible__ansible-a20a52701402a12f91396549df04ac55809f68e9-v1055803c3a812189a1133297f7f5468579283f86",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": null,
+    "tests": null,
+    "metric_source": "patch_scope_only_repository_sloc_not_measured"
+  },
+  "pro-ansible__ansible-c616e54a6e23fa5616a1d56d243f69576164ef9b-v1055803c3a812189a1133297f7f5468579283f86": {
+    "task_id": "pro-ansible__ansible-c616e54a6e23fa5616a1d56d243f69576164ef9b-v1055803c3a812189a1133297f7f5468579283f86",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": null,
+    "tests": null,
+    "metric_source": "patch_scope_only_repository_sloc_not_measured"
+  },
+  "pro-internetarchive__openlibrary-b4f7c185ae5f1824ac7f3a18e8adf6a4b468459c-v08d8e8889ec945ab821fb156c04c7d2e2810debb": {
+    "task_id": "pro-internetarchive__openlibrary-b4f7c185ae5f1824ac7f3a18e8adf6a4b468459c-v08d8e8889ec945ab821fb156c04c7d2e2810debb",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": null,
+    "tests": null,
+    "metric_source": "patch_scope_only_repository_sloc_not_measured"
+  },
+  "pro-internetarchive__openlibrary-d109cc7e6e161170391f98f9a6fa1d02534c18e4-ve8c8d62a2b60610a3c4631f5f23ed866bada9818": {
+    "task_id": "pro-internetarchive__openlibrary-d109cc7e6e161170391f98f9a6fa1d02534c18e4-ve8c8d62a2b60610a3c4631f5f23ed866bada9818",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": null,
+    "tests": null,
+    "metric_source": "patch_scope_only_repository_sloc_not_measured"
+  },
+  "pro-qutebrowser__qutebrowser-1a9e74bfaf9a9db2a510dc14572d33ded6040a57-v2ef375ac784985212b1805e1d0431dc8f1b3c171": {
+    "task_id": "pro-qutebrowser__qutebrowser-1a9e74bfaf9a9db2a510dc14572d33ded6040a57-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": null,
+    "tests": null,
+    "metric_source": "patch_scope_only_repository_sloc_not_measured"
+  },
+  "longcli-61810_mmap": {
+    "task_id": "longcli-61810_mmap",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": {
+      "files": 65,
+      "code_lines": 6348,
+      "comment_lines": 1149,
+      "blank_lines": 1134,
+      "physical_lines": 8631,
+      "languages": {
+        "Assembly": {
+          "files": 5,
+          "code_lines": 234,
+          "comment_lines": 90,
+          "blank_lines": 42,
+          "physical_lines": 366
+        },
+        "C": {
+          "files": 41,
+          "code_lines": 5229,
+          "comment_lines": 884,
+          "blank_lines": 934,
+          "physical_lines": 7047
+        },
+        "C/C++ Header": {
+          "files": 17,
+          "code_lines": 849,
+          "comment_lines": 174,
+          "blank_lines": 153,
+          "physical_lines": 1176
+        },
+        "Lisp": {
+          "files": 1,
+          "code_lines": 4,
+          "comment_lines": 0,
+          "blank_lines": 0,
+          "physical_lines": 4
+        },
+        "Perl": {
+          "files": 1,
+          "code_lines": 32,
+          "comment_lines": 1,
+          "blank_lines": 5,
+          "physical_lines": 38
+        }
+      }
+    },
+    "tests": {
+      "files": 6,
+      "code_lines": 3019,
+      "comment_lines": 244,
+      "blank_lines": 394,
+      "physical_lines": 3657,
+      "languages": {
+        "C": {
+          "files": 4,
+          "code_lines": 2898,
+          "comment_lines": 241,
+          "blank_lines": 373,
+          "physical_lines": 3512
+        },
+        "Python": {
+          "files": 2,
+          "code_lines": 121,
+          "comment_lines": 3,
+          "blank_lines": 21,
+          "physical_lines": 145
+        }
+      }
+    },
+    "metric_source": "existing_full_LongCLI_audit"
+  },
+  "nl2-records": {
+    "task_id": "nl2-records",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": {
+      "code_lines": 0,
+      "source_files": 0,
+      "languages": {},
+      "module_directories": 0
+    },
+    "tests": {
+      "code_lines": 177,
+      "source_files": 5,
+      "languages": {
+        "Python": 177
+      },
+      "module_directories": 1
+    }
+  },
+  "pro-flipt-io__flipt-967855b429f749c28c112b8cb1b15bc79157f973": {
+    "task_id": "pro-flipt-io__flipt-967855b429f749c28c112b8cb1b15bc79157f973",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": null,
+    "tests": null,
+    "metric_source": "patch_scope_only_repository_sloc_not_measured"
+  },
+  "pro-internetarchive__openlibrary-7f6b722a10f822171501d027cad60afe53337732-ve8c8d62a2b60610a3c4631f5f23ed866bada9818": {
+    "task_id": "pro-internetarchive__openlibrary-7f6b722a10f822171501d027cad60afe53337732-ve8c8d62a2b60610a3c4631f5f23ed866bada9818",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": null,
+    "tests": null,
+    "metric_source": "patch_scope_only_repository_sloc_not_measured"
+  },
+  "pro-internetarchive__openlibrary-e8084193a895d8ee81200f49093389a3887479ce-ve8c8d62a2b60610a3c4631f5f23ed866bada9818": {
+    "task_id": "pro-internetarchive__openlibrary-e8084193a895d8ee81200f49093389a3887479ce-ve8c8d62a2b60610a3c4631f5f23ed866bada9818",
+    "method": "cloc2.06 with prior audit role exclusions",
+    "measurement_scope": "Fixed agent starting production code; full trusted test bundle, not runtime case count.",
+    "classifier_sha256": "111f8c4ac57fa11fbe9cef34f3932c4a754f34752a0aaa9f8b184b4cb1aa02f4",
+    "production": null,
+    "tests": null,
+    "metric_source": "patch_scope_only_repository_sloc_not_measured"
+  }
+}

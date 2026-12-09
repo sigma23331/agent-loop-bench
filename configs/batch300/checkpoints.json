@@ -1,0 +1,301 @@
+[
+  {
+    "ids": [
+      "T101",
+      "T102",
+      "T103",
+      "T104",
+      "T105",
+      "T106",
+      "T107",
+      "T108",
+      "T109",
+      "T110"
+    ],
+    "sources": {
+      "DeNovoSWE": 6,
+      "SWE-smith": 4
+    },
+    "static_checks": "Harbor 0.26.0 Task, path, JSON, shell/Python syntax, file hashes"
+  },
+  {
+    "ids": [
+      "T111",
+      "T112",
+      "T113",
+      "T114",
+      "T115",
+      "T116",
+      "T117",
+      "T118",
+      "T119",
+      "T120",
+      "T121",
+      "T122",
+      "T123",
+      "T124",
+      "T125",
+      "T126",
+      "T127",
+      "T128",
+      "T129",
+      "T130"
+    ],
+    "sources": {
+      "SWE-smith": 13,
+      "DeNovoSWE": 7
+    },
+    "static_checks": "Harbor 0.26.0 Task, path, JSON, shell/Python syntax, file hashes"
+  },
+  {
+    "ids": [
+      "T131",
+      "T132",
+      "T133",
+      "T134",
+      "T135",
+      "T136",
+      "T137",
+      "T138",
+      "T139",
+      "T140",
+      "T141",
+      "T142",
+      "T143",
+      "T144",
+      "T145",
+      "T146",
+      "T147",
+      "T148",
+      "T149",
+      "T150"
+    ],
+    "sources": {
+      "DeNovoSWE": 10,
+      "SWE-smith": 10
+    },
+    "static_checks": "Harbor 0.26.0 Task, path, JSON, shell/Python syntax, file hashes"
+  },
+  {
+    "ids": [
+      "T151",
+      "T152",
+      "T153",
+      "T154",
+      "T155",
+      "T156",
+      "T157",
+      "T158",
+      "T159",
+      "T160",
+      "T161",
+      "T162",
+      "T163",
+      "T164",
+      "T165",
+      "T166",
+      "T167",
+      "T168",
+      "T169",
+      "T170"
+    ],
+    "sources": {
+      "SWE-smith": 9,
+      "DeNovoSWE": 11
+    },
+    "static_checks": "Harbor 0.26.0 Task, path, JSON, shell/Python syntax, file hashes"
+  },
+  {
+    "ids": [
+      "T171",
+      "T172",
+      "T173",
+      "T174",
+      "T175",
+      "T176",
+      "T177",
+      "T178",
+      "T179",
+      "T180",
+      "T181",
+      "T182",
+      "T183",
+      "T184",
+      "T185",
+      "T186",
+      "T187",
+      "T188",
+      "T189",
+      "T190"
+    ],
+    "sources": {
+      "SWE-smith": 16,
+      "DeNovoSWE": 4
+    },
+    "static_checks": "Harbor 0.26.0 Task, path, JSON, shell/Python syntax, file hashes"
+  },
+  {
+    "ids": [
+      "T191",
+      "T192",
+      "T193",
+      "T194",
+      "T195",
+      "T196",
+      "T197",
+      "T198",
+      "T199",
+      "T200",
+      "T201",
+      "T202",
+      "T203",
+      "T204",
+      "T205",
+      "T206",
+      "T207",
+      "T208",
+      "T209",
+      "T210"
+    ],
+    "sources": {
+      "DeNovoSWE": 12,
+      "SWE-smith": 8
+    },
+    "static_checks": "Harbor 0.26.0 Task, path, JSON, shell/Python syntax, file hashes"
+  },
+  {
+    "ids": [
+      "T211",
+      "T212",
+      "T213",
+      "T214",
+      "T215",
+      "T216",
+      "T217",
+      "T218",
+      "T219",
+      "T220",
+      "T221",
+      "T222",
+      "T223",
+      "T224",
+      "T225",
+      "T226",
+      "T227",
+      "T228",
+      "T229",
+      "T230"
+    ],
+    "sources": {
+      "SWE-smith": 14,
+      "DeNovoSWE": 6
+    },
+    "static_checks": "Harbor 0.26.0 Task, path, JSON, shell/Python syntax, file hashes"
+  },
+  {
+    "ids": [
+      "T231",
+      "T232",
+      "T233",
+      "T234",
+      "T235",
+      "T236",
+      "T237",
+      "T238",
+      "T239",
+      "T240",
+      "T241",
+      "T242",
+      "T243",
+      "T244",
+      "T245",
+      "T246",
+      "T247",
+      "T248",
+      "T249",
+      "T250"
+    ],
+    "sources": {
+      "SWE-smith": 14,
+      "DeNovoSWE": 6
+    },
+    "static_checks": "Harbor 0.26.0 Task, path, JSON, shell/Python syntax, file hashes"
+  },
+  {
+    "ids": [
+      "T251",
+      "T252",
+      "T253",
+      "T254",
+      "T255",
+      "T256",
+      "T257",
+      "T258",
+      "T259",
+      "T260",
+      "T261",
+      "T262",
+      "T263",
+      "T264",
+      "T265",
+      "T266",
+      "T267",
+      "T268",
+      "T269",
+      "T270"
+    ],
+    "sources": {
+      "SWE-smith": 11,
+      "DeNovoSWE": 9
+    },
+    "static_checks": "Harbor 0.26.0 Task, path, JSON, shell/Python syntax, file hashes"
+  },
+  {
+    "ids": [
+      "T271",
+      "T272",
+      "T273",
+      "T274",
+      "T275",
+      "T276",
+      "T277",
+      "T278",
+      "T279",
+      "T280",
+      "T281",
+      "T282",
+      "T283",
+      "T284",
+      "T285",
+      "T286",
+      "T287",
+      "T288",
+      "T289",
+      "T290"
+    ],
+    "sources": {
+      "DeNovoSWE": 8,
+      "SWE-smith": 12
+    },
+    "static_checks": "Harbor 0.26.0 Task, path, JSON, shell/Python syntax, file hashes"
+  },
+  {
+    "ids": [
+      "T291",
+      "T292",
+      "T293",
+      "T294",
+      "T295",
+      "T296",
+      "T297",
+      "T298",
+      "T299",
+      "T300"
+    ],
+    "sources": {
+      "SWE-smith": 6,
+      "DeNovoSWE": 4
+    },
+    "static_checks": "Harbor 0.26.0 Task, path, JSON, shell/Python syntax, file hashes"
+  }
+]

@@ -1,0 +1,16 @@
+model_id: deepseek-flash
+tasks:
+  - id: cli-csv-to-json
+    path: tasks/smoke/cli-csv-to-json
+    runs:
+      - harness: claude-code
+        budgets: [1, 8]
+      - harness: codex
+        budgets: [1, 8]
+      - harness: opencode
+        budgets: [1, 8]
+  - id: web-save-and-reload
+    path: tasks/smoke/web-save-and-reload
+    runs:
+      - harness: claude-code
+        budgets: [8]

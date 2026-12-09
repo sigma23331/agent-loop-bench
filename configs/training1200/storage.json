@@ -1,0 +1,10 @@
+{
+  "project_before_KiB": 809444,
+  "project_after_KiB": 809248,
+  "project_net_delta_KiB": -196,
+  "allocated_new_files_KiB": 288,
+  "workspace_after_KiB": 120,
+  "downloaded_image_layers": 0,
+  "images_created": 0,
+  "note": "项目目录总差额会包含同期其他变化；新交付体积按新增目录及两个文档单计。"
+}

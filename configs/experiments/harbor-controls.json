@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "purpose": "Native Harbor task validation; no LLMs",
+  "tasks": [
+    {
+      "id": "evo-requests",
+      "path": "tasks/harbor/evo-requests",
+      "baselines": {
+        "oracle": "runs/20261126-real-pilot/preflight/evo-requests/reference",
+        "nop": "runs/20261126-real-pilot/preflight/evo-requests/initial"
+      }
+    },
+    {
+      "id": "nl2-jsonlines",
+      "path": "tasks/harbor/nl2-jsonlines",
+      "baselines": {
+        "oracle": "runs/20261126-real-pilot/preflight/nl2-jsonlines/reference",
+        "nop": "runs/20261126-real-pilot/preflight/nl2-jsonlines/initial"
+      }
+    },
+    {
+      "id": "nl2-retrying",
+      "path": "tasks/harbor/nl2-retrying",
+      "baselines": {
+        "oracle": "runs/20261126-real-pilot/preflight/nl2-retrying/reference",
+        "nop": "runs/20261126-real-pilot/preflight/nl2-retrying/initial"
+      }
+    },
+    {
+      "id": "feature-packaging",
+      "path": "tasks/harbor/feature-packaging",
+      "baselines": {
+        "oracle": "runs/20261126-real-pilot/preflight/feature-packaging/reference",
+        "nop": "runs/20261126-real-pilot/preflight/feature-packaging/initial"
+      }
+    },
+    {
+      "id": "feature-sympy-nullspace",
+      "path": "tasks/harbor/feature-sympy-nullspace",
+      "baselines": {
+        "oracle": "runs/20261126-real-pilot/preflight/feature-sympy-nullspace/reference",
+        "nop": "runs/20261126-real-pilot/preflight/feature-sympy-nullspace/initial"
+      }
+    },
+    {
+      "id": "feature-sympy-inverse",
+      "path": "tasks/harbor/feature-sympy-inverse",
+      "baselines": {
+        "oracle": "runs/20261126-real-pilot/preflight/feature-sympy-inverse/reference",
+        "nop": "runs/20261126-real-pilot/preflight/feature-sympy-inverse/initial"
+      }
+    },
+    {
+      "id": "feature-sympy-puiseux",
+      "path": "tasks/harbor/feature-sympy-puiseux",
+      "baselines": {
+        "oracle": "runs/20261126-real-pilot/preflight/feature-sympy-puiseux/reference",
+        "nop": "runs/20261126-real-pilot/preflight/feature-sympy-puiseux/initial"
+      }
+    },
+    {
+      "id": "feature-sympy-smtlib",
+      "path": "tasks/harbor/feature-sympy-smtlib",
+      "baselines": {
+        "oracle": "runs/20261126-real-pilot/preflight/feature-sympy-smtlib/reference",
+        "nop": "runs/20261126-real-pilot/preflight/feature-sympy-smtlib/initial"
+      }
+    },
+    {
+      "id": "feature-fastapi",
+      "path": "tasks/harbor/feature-fastapi",
+      "baselines": {
+        "oracle": "runs/20261126-real-pilot/preflight/feature-fastapi/reference",
+        "nop": "runs/20261126-real-pilot/preflight/feature-fastapi/initial"
+      }
+    }
+  ]
+}

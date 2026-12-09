@@ -1,0 +1,32 @@
+[
+  {
+    "task_id": "pro-navidrome__navidrome-55730514ea59d5f1d0b8e3f8745569c29bdbf7b4",
+    "instance_id": "instance_navidrome__navidrome-55730514ea59d5f1d0b8e3f8745569c29bdbf7b4",
+    "repository": "navidrome/navidrome",
+    "task_action": "feature/change",
+    "goal": "Title: Manual backups are not supported natively by Navidrome",
+    "goal_zh": "为音乐库实现 SQLite 手动备份、原连接恢复和按时间保留",
+    "category_ids": [
+      "DATA",
+      "DATA.storage",
+      "DATA.storage.sqlite_backup_restore"
+    ],
+    "difficulty": "hard",
+    "task_path": "tasks/batch300-diverse/pro-navidrome__navidrome-55730514ea59d5f1d0b8e3f8745569c29bdbf7b4"
+  },
+  {
+    "task_id": "pro-protonmail__webclients-f161c10cf7d31abf82e8d64d7a99c9fac5acfa18",
+    "instance_id": "instance_protonmail__webclients-f161c10cf7d31abf82e8d64d7a99c9fac5acfa18",
+    "repository": "protonmail/webclients",
+    "task_action": "repair",
+    "goal": "Contact CSV import stores slash-separated dates as raw text instead of valid dates",
+    "goal_zh": "修正 CSV 导入将斜杠日期写成 vCard 纯文本的问题",
+    "category_ids": [
+      "TEXT",
+      "TEXT.parsing",
+      "TEXT.parsing.contact_csv_dates"
+    ],
+    "difficulty": "easy",
+    "task_path": "tasks/batch300-diverse/pro-protonmail__webclients-f161c10cf7d31abf82e8d64d7a99c9fac5acfa18"
+  }
+]

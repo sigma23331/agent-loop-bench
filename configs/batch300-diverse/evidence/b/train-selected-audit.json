@@ -1,0 +1,20 @@
+{
+  "task_count": 39,
+  "trajectory_count": 12,
+  "source_counts": {
+    "SWE-bench Pro V2": 18,
+    "SWE-EVO": 21
+  },
+  "repository_counts": {
+    "NodeBB/NodeBB": 18,
+    "conan-io/conan": 1,
+    "dask/dask": 7,
+    "iterative/dvc": 10,
+    "modin-project/modin": 3
+  },
+  "longcli": "No remaining independent viable repository family with complete trustworthy scoring inputs",
+  "runtime_executed": 0,
+  "test_family_rows_checked": 263,
+  "cross_split_family_collisions": 0,
+  "swe_evo_author_arrow_prompt_patch_test_hash_verified": 21
+}

@@ -1,0 +1,90 @@
+{
+  "old100": {
+    "benchmark": {
+      "FeatureBench V1.1": 25,
+      "LongCLI-Bench": 10,
+      "NL2RepoBench": 42,
+      "SWE-EVO": 2,
+      "SWE-Marathon": 2,
+      "SWE-bench Pro V2": 12,
+      "SciCode": 7
+    },
+    "task_form": {
+      "from_scratch": 50,
+      "project_completion": 10,
+      "repository_change": 12,
+      "repository_evolution": 2,
+      "repository_feature": 26
+    },
+    "difficulty": {
+      "easy": 18,
+      "hard": 34,
+      "medium": 48
+    }
+  },
+  "prior_added200": {
+    "benchmark": {
+      "DeNovoSWE": 83,
+      "SWE-smith": 117
+    },
+    "task_form": {
+      "from_scratch": 83,
+      "repository_change": 117
+    },
+    "difficulty": {
+      "easy": 70,
+      "hard": 46,
+      "medium": 84
+    }
+  },
+  "new200": {
+    "benchmark": {
+      "DeNovoSWE": 19,
+      "FeatureBench V1.1": 48,
+      "LongCLI-Bench": 10,
+      "NL2RepoBench": 32,
+      "SWE-EVO": 5,
+      "SWE-Marathon": 3,
+      "SWE-bench Pro V2": 56,
+      "SWE-smith": 19,
+      "SciCode": 8
+    },
+    "task_form": {
+      "from_scratch": 61,
+      "project_completion": 10,
+      "repository_change": 76,
+      "repository_evolution": 5,
+      "repository_feature": 48
+    },
+    "difficulty": {
+      "easy": 31,
+      "hard": 76,
+      "medium": 93
+    }
+  },
+  "all300": {
+    "benchmark": {
+      "DeNovoSWE": 19,
+      "FeatureBench V1.1": 73,
+      "LongCLI-Bench": 20,
+      "NL2RepoBench": 74,
+      "SWE-EVO": 7,
+      "SWE-Marathon": 5,
+      "SWE-bench Pro V2": 68,
+      "SWE-smith": 19,
+      "SciCode": 15
+    },
+    "task_form": {
+      "from_scratch": 111,
+      "project_completion": 20,
+      "repository_change": 88,
+      "repository_evolution": 7,
+      "repository_feature": 74
+    },
+    "difficulty": {
+      "easy": 49,
+      "hard": 110,
+      "medium": 141
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "benchmark": "FeatureBench V1.1",
+  "instance_id": "Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1",
+  "repository": "Netflix/metaflow",
+  "base_commit": "b390a8d4459fed4c5e13271a434f9d77e756164c",
+  "original_prompt_sha256": "c29fb5eaeaad2912131fd974cfb9a1da237584bb50d1e98411f9299f7eff6983",
+  "mask_sha256": "b6e27bed7cc11b1fb0fb8645297d4f2ac3a7a92f41db932473d2167978630fce",
+  "original_tests_sha256": {
+    "test/cmd/develop/test_stub_generator.py": "5551f99240f04c32d59fd2239e3c0b3aadae77c00285f67abc6cefa851b30d48",
+    "test/unit/test_argo_workflows_cli.py": "b1165473db4376bccd0baed69012cab7c1759900cc49c1a19a05fe3e4f3788f9",
+    "test/unit/test_local_metadata_provider.py": "0a1e3bd2c705a47865329881e9dd1de57da3cc6c13cdf7f3eefecdd005135dff",
+    "test/unit/test_multicore_utils.py": "dac92bae08697c0c553ecc9fbe66a1ebb893af2e5695512989c3eb37d4e8bf41",
+    "test/unit/test_pypi_decorator.py": "1a8418284d90194e92f349f8a0cd0082560abbd0b3cee6418ba49509c49e6a1a",
+    "test/unit/test_pypi_parsers.py": "e59580927e34d25b17f682f6e2e173a5667f2408d8e9117ae82b87f5109e9321"
+  },
+  "reference_kind": "original_complete_base_before_mask",
+  "source_context": "/Users/sigma2331/Desktop/代码/agent-loop-bench/resources/batch100/sources/Netflix__metaflow-b390a8d4459f",
+  "source_archive_sha256": "7ada85b647a64c8690083edd8afb23d116362fa1eb5542dd397611d99cd762ae",
+  "adaptations": [
+    "Native CPU environment reconstructed; dependency lock recorded.",
+    "Original Lv1 mask applied; F2P files removed at start and restored only by independent verifier.",
+    "Original prompt, test bytes and pass requirements retained; no task repair.",
+    "Bind-mount pinned source at build time; no complete source archive in layers."
+  ],
+  "task_file_sha256": {
+    "environment/Dockerfile": "15416077e791bf05361d0aabf223c140231f889e73bdd982eb148562e0d8685e",
+    "environment/delete.json": "e6fb1d8a0f9cb5bd5b37d59be04b2712511033297aa50db77e9e1b7c3e7250f5",
+    "environment/docker-compose.yaml": "aa875bf51397aaee3464a9e635de872bf357a0382b65b905c316409a296aa9bd",
+    "environment/masked-overlay.tar.gz": "7f236c156f7730c6fc3c6e405ce5523721df743ebaa21faa028909f086e0c2fd",
+    "environment/sanitize.py": "c4690d897a501fc82b0b02b38e30c4b4898afd24d928eb818460fa7ec4312123",
+    "instruction.md": "c29fb5eaeaad2912131fd974cfb9a1da237584bb50d1e98411f9299f7eff6983",
+    "preflight-case.json": "4fae2aa660aa6580714b3e9e33ffe81a461871147ac994f6f5d1502a4ce490ec",
+    "provenance.json": "d73ea0d4c44fd374db484a0f5c615b0f39d53187e0f1cf0b1a8a75d99852a608",
+    "solution/reference.tar.gz": "a0091e2e94d8018d07989e3b5026dd3d3d1938a0e968189ce1f4ab9c5cf084c7",
+    "solution/solve.sh": "32553be1959f39351915e66db1390cb0977bdec6ad3757d340b3121c7d807e9c",
+    "task.toml": "6c145b5e0ed1004c4d031cdce569b6c79647173f9a79b44cbeb4e53d9c0383a4",
+    "tests/check.py": "21ce800f0079e8b5697a13c8135ada736bbf8d6f119c805d43ce318d33ed0794",
+    "tests/original-tests.tar.gz": "3952d3c866d093fc9761dfc926efce7fa673e4a49cece155d1fc61531016b692",
+    "tests/test.sh": "94355bd6646ad0e95e64985185eb0a0dd6c5d132077571e438931cff24b7e306",
+    "tests/verifier-spec.json": "a206b06c5a77d08fb937c8099209f9b635edb14c5d3ee503e7038d05b1ccdc1f"
+  },
+  "model_calls": 0,
+  "base_image_id": "sha256:fc55d47a1a11dca242399c60fa1c539592f0acf7a435b94d9681a60159ffb425",
+  "base_image_digests": [
+    "agent-loop-batch100-deps@sha256:fc55d47a1a11dca242399c60fa1c539592f0acf7a435b94d9681a60159ffb425"
+  ]
+}

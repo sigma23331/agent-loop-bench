@@ -1,0 +1,86 @@
+[
+  {
+    "display_id": "T57",
+    "matching_independent_test_bytes": [
+      {
+        "path": "tests/test_compat.py",
+        "reference_archive_sha256": "3999053f86ad8e23884cd4926cac98b1b027dd395991b064c8ad595c6554451f",
+        "independent_test_sha256": "3999053f86ad8e23884cd4926cac98b1b027dd395991b064c8ad595c6554451f",
+        "blank_submission_sha256": null,
+        "reference_submission_sha256": "3999053f86ad8e23884cd4926cac98b1b027dd395991b064c8ad595c6554451f"
+      }
+    ],
+    "different_files": [],
+    "native_oracle": "runs/batch100-preflight/controls/feature-fastapi__fastapi.02e108d1.test_compat.71e8518f.lv1/attempt-2/oracle/summary.json"
+  },
+  {
+    "display_id": "T59",
+    "matching_independent_test_bytes": [
+      {
+        "path": "sympy/polys/matrices/tests/test_inverse.py",
+        "reference_archive_sha256": "e434f9aaf7d2dcc96b80d81e1e71bc18b8e02e79a1b318fde3247771bb6610ef",
+        "independent_test_sha256": "e434f9aaf7d2dcc96b80d81e1e71bc18b8e02e79a1b318fde3247771bb6610ef",
+        "blank_submission_sha256": null,
+        "reference_submission_sha256": "e434f9aaf7d2dcc96b80d81e1e71bc18b8e02e79a1b318fde3247771bb6610ef"
+      }
+    ],
+    "different_files": [],
+    "native_oracle": "runs/batch100-preflight/controls/feature-sympy__sympy.c1097516.test_inverse.c240ffe7.lv1/oracle/summary.json"
+  },
+  {
+    "display_id": "T75",
+    "matching_independent_test_bytes": [
+      {
+        "path": "tests/test_experimental_arguments_schema.py",
+        "reference_archive_sha256": "e6848412838979e4e2da1078080f3b67ba378cebc5a41a3f358eda9e62ed9c68",
+        "independent_test_sha256": "e6848412838979e4e2da1078080f3b67ba378cebc5a41a3f358eda9e62ed9c68",
+        "blank_submission_sha256": null,
+        "reference_submission_sha256": "e6848412838979e4e2da1078080f3b67ba378cebc5a41a3f358eda9e62ed9c68"
+      }
+    ],
+    "different_files": [],
+    "native_oracle": "runs/batch100-preflight/controls/feature-pydantic__pydantic.e1dcaf9e.test_experimental_arguments_schema.00dc2dd4.lv1/oracle/summary.json"
+  },
+  {
+    "display_id": "T77",
+    "matching_independent_test_bytes": [
+      {
+        "path": "tests/test_extensions/test_ext_doctest.py",
+        "reference_archive_sha256": "8b3a6e8913201d4fb8fe4599fdda190963ba392b580303d90c9319a6d03bf53d",
+        "independent_test_sha256": "8b3a6e8913201d4fb8fe4599fdda190963ba392b580303d90c9319a6d03bf53d",
+        "blank_submission_sha256": null,
+        "reference_submission_sha256": "8b3a6e8913201d4fb8fe4599fdda190963ba392b580303d90c9319a6d03bf53d"
+      }
+    ],
+    "different_files": [],
+    "native_oracle": "runs/batch100-preflight/controls/feature-sphinx-doc__sphinx.e347e59c.test_ext_doctest.530dec5f.lv1/oracle/summary.json"
+  },
+  {
+    "display_id": "T80",
+    "matching_independent_test_bytes": [
+      {
+        "path": "tests/test_builders/test_build_html.py",
+        "reference_archive_sha256": "83660d29def3642d89f3c884f075d28980bb11a88adf7503374195310aedc24b",
+        "independent_test_sha256": "83660d29def3642d89f3c884f075d28980bb11a88adf7503374195310aedc24b",
+        "blank_submission_sha256": null,
+        "reference_submission_sha256": "83660d29def3642d89f3c884f075d28980bb11a88adf7503374195310aedc24b"
+      }
+    ],
+    "different_files": [],
+    "native_oracle": "runs/batch100-preflight/controls/feature-sphinx-doc__sphinx.e347e59c.test_build_html.d253ea54.lv1/oracle/summary.json"
+  },
+  {
+    "display_id": "T81",
+    "matching_independent_test_bytes": [
+      {
+        "path": "tests/test_ext_intersphinx/test_ext_intersphinx.py",
+        "reference_archive_sha256": "b045ef9074f5664d5f599bb2f013a044f4c8fc5f5d4e9988c42104043c947671",
+        "independent_test_sha256": "b045ef9074f5664d5f599bb2f013a044f4c8fc5f5d4e9988c42104043c947671",
+        "blank_submission_sha256": null,
+        "reference_submission_sha256": "b045ef9074f5664d5f599bb2f013a044f4c8fc5f5d4e9988c42104043c947671"
+      }
+    ],
+    "different_files": [],
+    "native_oracle": "runs/batch100-preflight/controls/feature-sphinx-doc__sphinx.e347e59c.test_ext_intersphinx.04901873.lv1/oracle/summary.json"
+  }
+]

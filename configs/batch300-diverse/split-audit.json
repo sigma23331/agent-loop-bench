@@ -1,0 +1,9 @@
+{
+  "test_count": 300,
+  "training_count": 1084,
+  "exact_normalized_prompt_hits": [],
+  "task_id_hits": [],
+  "non_aggregator_repository_leaf_hits": [],
+  "scicode_rule": "compare individual problem, solution objective and family inside common collection repository; see training row records",
+  "top_pair_review": "Highest TF-IDF pair is a Hatch project dependency/config task vs MLflow JSON Path. Same statement template, distinct repositories, requested functions and tests."
+}

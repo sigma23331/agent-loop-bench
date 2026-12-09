@@ -1,0 +1,10 @@
+{
+  "harbor": "0.26.0",
+  "harbor_task_parses": 200,
+  "frozen_task_files": 1588,
+  "unique_instances": 300,
+  "cloud_train_tasks": 1000,
+  "new_train_repository_matches": 0,
+  "runtime_trials": 0,
+  "training_runs": 0
+}

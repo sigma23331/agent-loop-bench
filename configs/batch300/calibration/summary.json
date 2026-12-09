@@ -1,0 +1,400 @@
+{
+  "manifest_commit": "e75473a9f458488772a4c9342e290f38c2456948",
+  "seed": "calibration-2026-12-08-v1",
+  "training_manifest_n": 1000,
+  "task_sources": {
+    "D": [
+      "AweAI-Team/DeNovoSWE",
+      "287448712ca9669feff3c128631de15a9de9ede9"
+    ],
+    "S": [
+      "SWE-bench/SWE-smith",
+      "ea6d7173829c7ec8fa16c22055699ff2e9188091"
+    ]
+  },
+  "eligible_per_stratum": {
+    "batch-01/D": 19,
+    "batch-01/S": 39,
+    "batch-02/D": 23,
+    "batch-02/S": 40,
+    "batch-03/D": 23,
+    "batch-03/S": 41,
+    "batch-04/D": 22,
+    "batch-04/S": 36,
+    "batch-05/D": 22,
+    "batch-05/S": 41,
+    "batch-06/D": 17,
+    "batch-06/S": 36,
+    "batch-07/D": 14,
+    "batch-07/S": 42,
+    "batch-08/D": 25,
+    "batch-08/S": 39,
+    "batch-09/D": 26,
+    "batch-09/S": 36,
+    "batch-10/D": 28,
+    "batch-10/S": 40
+  },
+  "eligible_total": 609,
+  "sample_n": 40,
+  "sample_repo_n": 35,
+  "unknown_n": 1,
+  "old100_index_sha256": "5b6413906790c7228d73bbff358f6de2f19cb50e3274611e35f4bc9a86010af0",
+  "old100_historical_task_form": {
+    "from_scratch": {
+      "easy": 11,
+      "medium": 24,
+      "hard": 15,
+      "unknown": 0
+    },
+    "project_completion": {
+      "easy": 1,
+      "medium": 4,
+      "hard": 5,
+      "unknown": 0
+    },
+    "repository_change": {
+      "easy": 5,
+      "medium": 4,
+      "hard": 3,
+      "unknown": 0
+    },
+    "repository_evolution": {
+      "easy": 1,
+      "medium": 1,
+      "hard": 0,
+      "unknown": 0
+    },
+    "repository_feature": {
+      "easy": 0,
+      "medium": 15,
+      "hard": 11,
+      "unknown": 0
+    }
+  },
+  "old100_catalogue_delivery": {
+    "existing_repository_change": {
+      "easy": 6,
+      "medium": 5,
+      "hard": 4,
+      "unknown": 0
+    },
+    "masked_feature_restoration": {
+      "easy": 0,
+      "medium": 15,
+      "hard": 10,
+      "unknown": 0
+    },
+    "package_from_scratch": {
+      "easy": 5,
+      "medium": 23,
+      "hard": 14,
+      "unknown": 0
+    },
+    "standalone_implementation": {
+      "easy": 6,
+      "medium": 1,
+      "hard": 1,
+      "unknown": 0
+    },
+    "starter_project_completion": {
+      "easy": 1,
+      "medium": 4,
+      "hard": 5,
+      "unknown": 0
+    }
+  },
+  "old100_delivery_to_historical_task_form": {
+    "existing_repository_change": {
+      "repository_change": 12,
+      "repository_evolution": 2,
+      "repository_feature": 1
+    },
+    "masked_feature_restoration": {
+      "repository_feature": 25
+    },
+    "package_from_scratch": {
+      "from_scratch": 42
+    },
+    "standalone_implementation": {
+      "from_scratch": 8
+    },
+    "starter_project_completion": {
+      "project_completion": 10
+    }
+  },
+  "sample_delivery": {
+    "package_from_scratch": 20,
+    "existing_repository_change": 20
+  },
+  "sample_construction": {
+    "from_scratch_specification": 20,
+    "function_mutation": 19,
+    "pull_request": 1
+  },
+  "train_target_form_estimates": {
+    "from_scratch": {
+      "sample_n": 20,
+      "equal_stratum_per_300": 150.0,
+      "screened_frame_weighted_per_300": 107.9,
+      "screened_frame_approx_se_per_300": null
+    },
+    "project_completion": {
+      "sample_n": 0,
+      "equal_stratum_per_300": 0.0,
+      "screened_frame_weighted_per_300": 0.0,
+      "screened_frame_approx_se_per_300": null
+    },
+    "repository_change": {
+      "sample_n": 19,
+      "equal_stratum_per_300": 142.5,
+      "screened_frame_weighted_per_300": 183.3,
+      "screened_frame_approx_se_per_300": 8.6
+    },
+    "repository_evolution": {
+      "sample_n": 0,
+      "equal_stratum_per_300": 0.0,
+      "screened_frame_weighted_per_300": 0.0,
+      "screened_frame_approx_se_per_300": null
+    },
+    "repository_feature": {
+      "sample_n": 1,
+      "equal_stratum_per_300": 7.5,
+      "screened_frame_weighted_per_300": 8.9,
+      "screened_frame_approx_se_per_300": 8.6
+    }
+  },
+  "train_target_difficulty_estimates": {
+    "easy": {
+      "sample_n": 14,
+      "equal_stratum_per_300": 105.0,
+      "screened_frame_weighted_per_300": 124.6,
+      "screened_frame_approx_se_per_300": 20.3
+    },
+    "medium": {
+      "sample_n": 12,
+      "equal_stratum_per_300": 90.0,
+      "screened_frame_weighted_per_300": 95.6,
+      "screened_frame_approx_se_per_300": 18.2
+    },
+    "hard": {
+      "sample_n": 13,
+      "equal_stratum_per_300": 97.5,
+      "screened_frame_weighted_per_300": 70.0,
+      "screened_frame_approx_se_per_300": 11.1
+    },
+    "unknown": {
+      "sample_n": 1,
+      "equal_stratum_per_300": 7.5,
+      "screened_frame_weighted_per_300": 9.9,
+      "screened_frame_approx_se_per_300": 9.6
+    }
+  },
+  "train_target_difficulty_bands_per_300": {
+    "easy": [
+      60.0,
+      150.0
+    ],
+    "medium": [
+      22.5,
+      187.5
+    ],
+    "hard": [
+      52.5,
+      127.5
+    ]
+  },
+  "train_target_cross_estimates": {
+    "from_scratch": {
+      "easy": {
+        "sample_n": 2,
+        "equal_stratum_per_300": 15.0,
+        "screened_frame_weighted_per_300": 11.1,
+        "screened_frame_approx_se_per_300": 7.5,
+        "equal_stratum_band_per_300": [
+          7.5,
+          22.5
+        ]
+      },
+      "medium": {
+        "sample_n": 5,
+        "equal_stratum_per_300": 37.5,
+        "screened_frame_weighted_per_300": 26.8,
+        "screened_frame_approx_se_per_300": 8.1,
+        "equal_stratum_band_per_300": [
+          7.5,
+          90.0
+        ]
+      },
+      "hard": {
+        "sample_n": 13,
+        "equal_stratum_per_300": 97.5,
+        "screened_frame_weighted_per_300": 70.0,
+        "screened_frame_approx_se_per_300": 11.1,
+        "equal_stratum_band_per_300": [
+          52.5,
+          120.0
+        ]
+      },
+      "unknown": {
+        "sample_n": 0,
+        "equal_stratum_per_300": 0.0,
+        "screened_frame_weighted_per_300": 0.0,
+        "screened_frame_approx_se_per_300": null
+      }
+    },
+    "project_completion": {
+      "easy": {
+        "sample_n": 0,
+        "equal_stratum_per_300": 0.0,
+        "screened_frame_weighted_per_300": 0.0,
+        "screened_frame_approx_se_per_300": null,
+        "equal_stratum_band_per_300": [
+          0.0,
+          0.0
+        ]
+      },
+      "medium": {
+        "sample_n": 0,
+        "equal_stratum_per_300": 0.0,
+        "screened_frame_weighted_per_300": 0.0,
+        "screened_frame_approx_se_per_300": null,
+        "equal_stratum_band_per_300": [
+          0.0,
+          0.0
+        ]
+      },
+      "hard": {
+        "sample_n": 0,
+        "equal_stratum_per_300": 0.0,
+        "screened_frame_weighted_per_300": 0.0,
+        "screened_frame_approx_se_per_300": null,
+        "equal_stratum_band_per_300": [
+          0.0,
+          0.0
+        ]
+      },
+      "unknown": {
+        "sample_n": 0,
+        "equal_stratum_per_300": 0.0,
+        "screened_frame_weighted_per_300": 0.0,
+        "screened_frame_approx_se_per_300": null
+      }
+    },
+    "repository_change": {
+      "easy": {
+        "sample_n": 12,
+        "equal_stratum_per_300": 90.0,
+        "screened_frame_weighted_per_300": 113.5,
+        "screened_frame_approx_se_per_300": 18.9,
+        "equal_stratum_band_per_300": [
+          52.5,
+          127.5
+        ]
+      },
+      "medium": {
+        "sample_n": 6,
+        "equal_stratum_per_300": 45.0,
+        "screened_frame_weighted_per_300": 59.9,
+        "screened_frame_approx_se_per_300": 13.8,
+        "equal_stratum_band_per_300": [
+          15.0,
+          90.0
+        ]
+      },
+      "hard": {
+        "sample_n": 0,
+        "equal_stratum_per_300": 0.0,
+        "screened_frame_weighted_per_300": 0.0,
+        "screened_frame_approx_se_per_300": null,
+        "equal_stratum_band_per_300": [
+          0.0,
+          0.0
+        ]
+      },
+      "unknown": {
+        "sample_n": 1,
+        "equal_stratum_per_300": 7.5,
+        "screened_frame_weighted_per_300": 9.9,
+        "screened_frame_approx_se_per_300": 9.6
+      }
+    },
+    "repository_evolution": {
+      "easy": {
+        "sample_n": 0,
+        "equal_stratum_per_300": 0.0,
+        "screened_frame_weighted_per_300": 0.0,
+        "screened_frame_approx_se_per_300": null,
+        "equal_stratum_band_per_300": [
+          0.0,
+          0.0
+        ]
+      },
+      "medium": {
+        "sample_n": 0,
+        "equal_stratum_per_300": 0.0,
+        "screened_frame_weighted_per_300": 0.0,
+        "screened_frame_approx_se_per_300": null,
+        "equal_stratum_band_per_300": [
+          0.0,
+          0.0
+        ]
+      },
+      "hard": {
+        "sample_n": 0,
+        "equal_stratum_per_300": 0.0,
+        "screened_frame_weighted_per_300": 0.0,
+        "screened_frame_approx_se_per_300": null,
+        "equal_stratum_band_per_300": [
+          0.0,
+          0.0
+        ]
+      },
+      "unknown": {
+        "sample_n": 0,
+        "equal_stratum_per_300": 0.0,
+        "screened_frame_weighted_per_300": 0.0,
+        "screened_frame_approx_se_per_300": null
+      }
+    },
+    "repository_feature": {
+      "easy": {
+        "sample_n": 0,
+        "equal_stratum_per_300": 0.0,
+        "screened_frame_weighted_per_300": 0.0,
+        "screened_frame_approx_se_per_300": null,
+        "equal_stratum_band_per_300": [
+          0.0,
+          0.0
+        ]
+      },
+      "medium": {
+        "sample_n": 1,
+        "equal_stratum_per_300": 7.5,
+        "screened_frame_weighted_per_300": 8.9,
+        "screened_frame_approx_se_per_300": 8.6,
+        "equal_stratum_band_per_300": [
+          0.0,
+          7.5
+        ]
+      },
+      "hard": {
+        "sample_n": 0,
+        "equal_stratum_per_300": 0.0,
+        "screened_frame_weighted_per_300": 0.0,
+        "screened_frame_approx_se_per_300": null,
+        "equal_stratum_band_per_300": [
+          0.0,
+          7.5
+        ]
+      },
+      "unknown": {
+        "sample_n": 0,
+        "equal_stratum_per_300": 0.0,
+        "screened_frame_weighted_per_300": 0.0,
+        "screened_frame_approx_se_per_300": null
+      }
+    }
+  },
+  "new_train_admitted": 0,
+  "tasks_executed": 0
+}

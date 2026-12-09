@@ -1,0 +1,41 @@
+{
+  "project_initial_allocated_kib": 277300,
+  "host_initial_available_kib": 218128508,
+  "native_harbor": "0.26.0",
+  "docker": {
+    "version": "29.4.0",
+    "platform": "linux/arm64",
+    "images": "68 / 69.82 GB / 43.95 GB reclaimable",
+    "containers": "7 / 843.9 MB",
+    "build_cache": "550 / 35.26 GB / 5.966 GB reclaimable"
+  },
+  "sha256": {
+    "configs/batch50/background-metrics.json": "72995979ae3f7fafe8c6dfc487cbaa8dd42595b8759a02e512201afc522da3a0",
+    "configs/batch50/cache-cleanup-history.json": "01e595e0cada392ef1b6ec022c554b33d108e6b505f171acbbd003ec71d114a5",
+    "configs/batch50/candidate-ledger.json": "1e262ab2309dc3d7c5f6371cad9356390121f667d46e9dd8fc838141fbbd2015",
+    "configs/batch50/catalogue.json": "0bfd07a48f7a5469421c099fffeb740186599d69377fd1e8711a5ec5b6d2d59e",
+    "configs/batch50/completion-audit.json": "d277056c29d2e8041eeea8fd327768dfe65f0ed4e5dc959941ab7594a7004ed1",
+    "configs/batch50/difficulty-policy-v1.json": "edaf2ad8c521fdf8c04f40e6d3046b069cecef7eda8698401e5c41fb6579d874",
+    "configs/batch50/difficulty-policy.json": "84741aa0c0f7b1ce52c46c12877a2f57748f83f87b9c7a684300dc780dff2940",
+    "configs/batch50/domain-annotations.json": "c261e435ff70cf941c1a1aa177a83bfc0e69e6732f0f8482253a8f53036e3c59",
+    "configs/batch50/final-cleanup.json": "bd632bf6ce5d9cbdc4f2067492792030109c771e93b4e853a9c1fe8d2beea734",
+    "configs/batch50/final-manifest.json": "4db7b81b1d9c51e45ee72c596e16dc9af22bd13f4a1f944f10b8ab8b8166b671",
+    "configs/batch50/final-validation.json": "dd815f8f7bd006e1cc073b0dfb8d4280a719efc6f5ca29bd6824e57f2c92862d",
+    "configs/batch50/freeze-revisions.json": "1b9a96299a7de641ce95ecab4560983cec16a254bc254575ecfb9179e925f4d9",
+    "configs/batch50/last-audit.txt": "b9b4d55be18de027834f35f2801d01025b627c6cd99e2db97ce525ecf57749b4",
+    "configs/batch50/last-image-cleanup.json": "a18ebd8b9ae8303ef1de003f6362633ba1e9e811ee8c1e128f5e03ccb2c69d44",
+    "configs/batch50/policy.json": "4aa14e71c263a7e3fc20005ea0c90d90ce62a08d57a7880aa17c0fe5cc4f7ef6",
+    "configs/batch50/resource-cleanup.json": "1d297540086003ef4222f788ce78390230d347c81d934b7e9dbb52ee4969254e",
+    "configs/batch50/runtime-lock.json": "28aa208b25d037b6a1b6862a4bf1b720daf634024f01dd2583d8128b668a2fd6",
+    "configs/batch50/scope-annotations.json": "070c9534a0b14b2e4f334547b43d620997f295c7895257093e779ab0be335471",
+    "configs/batch50/scope-metric-refinement.json": "721d5e23a70f0057554a24b1e266e3a64133119bd4c8f6c7ca682af448894344",
+    "configs/batch50/selection.json": "1b90ae3229eac9e29634f92807af6df2deab0d2c8b035913824cddd0b733791f",
+    "configs/batch50/source-links.json": "1ff8ba94f1148f783af8191588386b02eadd1bbde82f849ea2d59e84066c6c87",
+    "configs/batch50/source-rows.json.gz": "0030128bb808f3f25155e1c0cdc4823a397f8321454112af29a85830f55175b1",
+    "configs/batch50/storage-after.json": "de429fea3172923571d8e814bd26da17b788bfa68451d95608906543e2185f59",
+    "configs/batch50/storage-before.json": "de0874363705e2e10f9df6cb41a7c2443dd095952581e5fdb73592d8b9fad22d",
+    "configs/batch50/taxonomy.json": "764e07dd1a13e9a2e04280f6ab51d90581f03217cda35b2fdeec3d10826b0b43",
+    "configs/experiments/batch50-sample10-20261127.json": "d4645276f2ca9ddaa4f65517fa62e406344847e4b4c113eab0ab8aed2d33bf75",
+    "configs/experiments/batch50-sample10-execution-20261127.json": "0c2a180461c30df6aa953892c1ee8f4023a2b33a5323898cdd1abd97bd078eef"
+  }
+}

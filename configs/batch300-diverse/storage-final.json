@@ -1,0 +1,18 @@
+{
+  "project_before_KiB": 625384,
+  "project_after_KiB": 809444,
+  "workspace_before_KiB": 120,
+  "workspace_after_KiB": 120,
+  "docker_images_before_after": 225,
+  "docker_image_GB_before_after": 90.74,
+  "docker_build_cache_GB_before_after": 14.44,
+  "downloaded_image_layers": 0,
+  "new_runtime_trials": 0,
+  "directories": {
+    "tasks": 180760,
+    "configs": 4096,
+    "docs": 80
+  },
+  "project_delta_MiB": 179.75,
+  "project_delta_since_frozen100_MiB": 219.32
+}

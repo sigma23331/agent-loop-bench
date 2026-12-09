@@ -1,0 +1,32 @@
+{
+  "workspace": "/testbed",
+  "python": "/usr/local/bin/python",
+  "pythonpath": "/testbed/src:/testbed",
+  "install": false,
+  "trusted_roots": [
+    "test/cmd/develop/test_stub_generator.py",
+    "test/unit/test_argo_workflows_cli.py",
+    "test/unit/test_local_metadata_provider.py",
+    "test/unit/test_multicore_utils.py",
+    "test/unit/test_pypi_decorator.py",
+    "test/unit/test_pypi_parsers.py"
+  ],
+  "test_files": [
+    "test/cmd/develop/test_stub_generator.py",
+    "test/unit/test_multicore_utils.py",
+    "test/unit/test_argo_workflows_cli.py",
+    "test/unit/test_pypi_parsers.py",
+    "test/unit/test_local_metadata_provider.py",
+    "test/unit/test_pypi_decorator.py"
+  ],
+  "timeout_sec": 600,
+  "archive_sha256": "3952d3c866d093fc9761dfc926efce7fa673e4a49cece155d1fc61531016b692",
+  "trusted_file_sha256": {
+    "test/cmd/develop/test_stub_generator.py": "5551f99240f04c32d59fd2239e3c0b3aadae77c00285f67abc6cefa851b30d48",
+    "test/unit/test_argo_workflows_cli.py": "b1165473db4376bccd0baed69012cab7c1759900cc49c1a19a05fe3e4f3788f9",
+    "test/unit/test_local_metadata_provider.py": "0a1e3bd2c705a47865329881e9dd1de57da3cc6c13cdf7f3eefecdd005135dff",
+    "test/unit/test_multicore_utils.py": "dac92bae08697c0c553ecc9fbe66a1ebb893af2e5695512989c3eb37d4e8bf41",
+    "test/unit/test_pypi_decorator.py": "1a8418284d90194e92f349f8a0cd0082560abbd0b3cee6418ba49509c49e6a1a",
+    "test/unit/test_pypi_parsers.py": "e59580927e34d25b17f682f6e2e173a5667f2408d8e9117ae82b87f5109e9321"
+  }
+}

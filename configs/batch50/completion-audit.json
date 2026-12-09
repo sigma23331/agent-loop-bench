@@ -1,0 +1,84 @@
+{
+  "completed_at": "2026-11-26T16:45:33.748520+00:00",
+  "status": "complete",
+  "requirements": {
+    "post_preflight_tasks": 50,
+    "difficulty": {
+      "easy": 10,
+      "medium": 25,
+      "hard": 15
+    },
+    "source_count": 5,
+    "hierarchical_labels": true,
+    "source_links_present": true,
+    "screening_attempted_unique": 67,
+    "reference_positive_and_negative": 22,
+    "no_reference_runtime_only": 28,
+    "native_harbor": true,
+    "solver_calls": 0,
+    "static_not_empirical_difficulty": true,
+    "original_prompts_and_tests_unchanged": true,
+    "no_running_containers": true,
+    "temporary_workdir_removed": true
+  },
+  "validator_output": "PASS:50 frozen Harbor packages, native controls, zero solver calls, local runtime IDs",
+  "frozen_environment_rechecks": [
+    {
+      "path": "runs/batch50-preflight/feature-pydantic__pydantic.e1dcaf9e.test_titles.e806bda8.lv1/attempt-5/oracle/summary.json",
+      "mode": "oracle",
+      "reward": 1.0
+    },
+    {
+      "path": "runs/batch50-preflight/feature-pydantic__pydantic.e1dcaf9e.test_titles.e806bda8.lv1/attempt-5/nop/summary.json",
+      "mode": "nop",
+      "reward": 0.0
+    },
+    {
+      "path": "runs/batch50-preflight/evo-psf__requests_v2.27.0_v2.27.1/attempt-5/oracle/summary.json",
+      "mode": "oracle",
+      "reward": 1.0
+    },
+    {
+      "path": "runs/batch50-preflight/evo-psf__requests_v2.27.0_v2.27.1/attempt-5/nop/summary.json",
+      "mode": "nop",
+      "reward": 0.0
+    },
+    {
+      "path": "runs/batch50-preflight/longcli-cs61_fa24_hog/attempt-5/nop/summary.json",
+      "mode": "nop",
+      "reward": 0.0
+    }
+  ],
+  "deliverables_sha256": {
+    "outputs/01a215a5-batch50/50题筛选与预检.xlsx": "9043ed7ae5c7b935a6bdbb1e3fd9a961b13d61ebc34ed2f294e122e21e406f20",
+    "outputs/01a215a5-batch50/50题清单.csv": "dd52df2d99bb7954b2d58b5b02a2132db56fef2cea769a517c07ca4f8678fc2d",
+    "outputs/01a215a5-batch50/筛选台账.csv": "bc1538d7390a5b28bca7014eb6a65ea0437d452850105bf977420fdbe99a4f5d",
+    "outputs/01a215a5-batch50/tasks50.json": "dd6bc004fe8bdf3ecb84f5ebedab48dab47039bfc61d698f716aba19df9cb6d0",
+    "outputs/01a215a5-batch50/screening-ledger.json": "2627caaae915412abae9e1e8046f849b55490d49be781fa7e0e25eda63b62e2f",
+    "docs/batch50-report-20261127.md": "0f925f43688131455638dbb99628e8e6d33dba7c7652aeb6785a4b581f1e3b15"
+  },
+  "code_sha256": {
+    "scripts/annotate_batch50_domains.py": "b42ae9e10008da9884646056403804f80009829453e658ab16791b6dbec82514",
+    "scripts/annotate_batch50_scopes.py": "04b24128a88806e8d96fdc219f10fa66ea973e1bc6f6f1bd5e458fa6601accf5",
+    "scripts/audit_batch50.py": "e467b2a203424b3c28bb6fdc49c1d642060a9b71a7f3a5dc6402ae4a87bb302d",
+    "scripts/batch50_native.py": "bb1c33fb4f1fc47ae5370246c58ec16ca91e1ab2d4ec4b290245faf3b134933e",
+    "scripts/build_batch50.py": "dfa0542d202448b7837c91b1f76fc8463f0cb2a833c1e926bd59c8b30b3c3ff6",
+    "scripts/build_batch50_catalogue.py": "a7aafa1daf529139a2086e00517b32adfc632b9fb8a6c48eda9bfc13b8d511be",
+    "scripts/build_batch50_workbook.mjs": "b51ba9fb4f816ad87f4f96d6c79150534708ac80e42a96442cfa2cdb2d2bfad8",
+    "scripts/cleanup_batch50_cache.py": "c2196cabe91765dd3cc37b05e420bf355980f6eb36d699aaae818071f13d788a",
+    "scripts/cleanup_batch50_resources.py": "109699ea3b5058f474c5a11b1e871d1adc783c35f38ead74f9ef657a1ba0a725",
+    "scripts/complete_batch50.py": "cbb5b43b4446b93ad61b80b1e8d63906078bb12dc0fae9a764ddd9c65bf82bf9",
+    "scripts/finalize_batch50.py": "7cb1334811bedeb21f70429a303974af63b0591ca167edfb7cf0d1d39dcacc72",
+    "scripts/finish_batch50_cleanup.py": "57d1bb1b764e0519d7c7034cdc8f4050065f1541fb5f549c2cacc98f5b5fb323",
+    "scripts/harden_batch50_tasks.py": "c7e22a75088ee94ca18bed1a31ab630efb7483b03c2985e418178f792635d2e9",
+    "scripts/isolate_batch50_source_targets.py": "3a1a47c1836a6c56d6cc9a78c9d17188e8996d0d6eb1440a5f916a7d785cc54a",
+    "scripts/measure_batch50_backgrounds.py": "c0f3ddf02409e5aaf2a82360f87fa88adc606754ce9e60fc12d09cfc5798a79d",
+    "scripts/preflight_batch50.py": "697be5220737b2e81060866a07985c701984f3aa99c70185bcd91f76031d6a5e",
+    "scripts/recheck_batch50.py": "af42280985a9814770daa1d1fcd2f57f9ed282f3fad132c6529d18e791c147f2",
+    "scripts/refine_batch50_patch_metrics.py": "58c5b43363c16ca1cb24eb04903dbef39f930a7b86e1a6ac956b968230430796",
+    "scripts/restore_batch50_longcli_assets.py": "062f2336ddb04f459848363ec41a64564d4adb02c695536de49095af13b0db3f",
+    "scripts/select_batch50.py": "7c4cfceb1b06337eae78718189d430772558be60750c6ba4aff3731b7c629f3b",
+    "scripts/validate_batch50.py": "93896b5559e742db16bc0692136cb818694b9350d651315cf33c254f0f8769f9"
+  },
+  "model_calls": 0
+}

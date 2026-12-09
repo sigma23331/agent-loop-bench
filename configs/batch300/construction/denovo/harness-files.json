@@ -1,0 +1,15 @@
+{
+  "local_read_files_sha256": {
+    "README.md": "43773c83509767fb282257848e0d8be969580e261398ee1c7ba8915c0c392aa4",
+    "_helpers.py": "6506c22dc6d4ac6ecc7f35679468aa5d1a5d34c9e5e87faa61293a464209e290",
+    "_scripts.py": "5085fbb5517050862d7a79045a406e6be506d3c3bb216561c1c890845edbd86a",
+    "clean.sh": "3f912181753dafa7da38ac5567928f18ba81ca346993f9a2cbfbe7d9cf04f9c3",
+    "eval_utils.py": "46c2019c56e5441f549198970b3dc76e4b6472c7f020beca93a34c966bed4731",
+    "evaluator.py": "3e2de6cba21daece6fab2aa47ac5ca7fc798266f2cfbc4e3c850e2513d552fca",
+    "package_extractor.py": "2a1bc45dbfbe84002fa50e01d25e3f5de98d554f1812a9512b87f976377ddbec",
+    "prompt/user.py": "9aafb5c1970bf6917fecbed2ee80865218803e9c5c854cfe01e26a8e6acc8af5",
+    "task.py": "497bea8f009206c033b7aa1ab96cd490454a2a06ac6d7ead2b327e3e178519f7"
+  },
+  "repository": "https://github.com/AweAI-Team/AweAgent",
+  "revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1"
+}

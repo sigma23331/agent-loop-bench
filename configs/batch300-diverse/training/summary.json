@@ -1,0 +1,33 @@
+{
+  "base_revision": "e75473a9f458488772a4c9342e290f38c2456948",
+  "base_url": "https://github.com/sigma23331/agent-loop-data",
+  "base_manifests": {
+    "batch-01.jsonl": "42afcee471c14461a13ff81f99d17c2d708530033055f3378a80a92a1e4ffe79",
+    "batch-02.jsonl": "26bf8b87f3dae555168ec502a1abec3870f2e6f3412bf4bdd486ff40645c39d2",
+    "batch-03.jsonl": "8ac9828f7877ff429e767ca6163d7e8b165e8f76928789d8116f4e154d73046f",
+    "batch-04.jsonl": "7862d66fec60290d2d9d98176a5950b679cf954adaa05089cf7b49a4f0988192",
+    "batch-05.jsonl": "01bffc5926cc40db5ee01a31ccf9d6c806b11b0eacfd3dd7d0c0c144a8cd9367",
+    "batch-06.jsonl": "2e620b325d57a1a6c5a64b553d72ba9e0c2468e4ce897473e20163dd1b614478",
+    "batch-07.jsonl": "39cc939eede7ab4010464a9cf8d23117886b906caabe93e7daf790178638efe5",
+    "batch-08.jsonl": "f16d51ebfbb4ae4262e2550f927028a549d4f6678606dda056728f0eeda8c119",
+    "batch-09.jsonl": "dc2be03fbb7aced543777e7a7b46cd0a9fea45b1890df8c3b302ba01d0ed7195",
+    "batch-10.jsonl": "7688058036b469f4bf686e8e746cfb2e416e96dbf229a705e4d842df83159ba3"
+  },
+  "base_count": 1000,
+  "added_count": 84,
+  "training_count": 1084,
+  "with_trajectory": 12,
+  "awaiting_trajectory": 72,
+  "sources": {
+    "NL2RepoBench": 8,
+    "SciCode": 10,
+    "SWE-bench Pro V2": 18,
+    "SWE-EVO": 21,
+    "FeatureBench V1.1": 27
+  },
+  "sha256": {
+    "added-tasks.jsonl.gz": "d621f15e4c75f2ac849e368a78a02a484f26e6126f632e89b13e60eed90923e0",
+    "combined-index.jsonl.gz": "99a356a0c34c89ef0a3cc3f315f8605744f4ab908e7d94fafcee6845ca879cf8",
+    "nodebb-sft.jsonl.gz": "cb4ae6f0711437530d29d0f409e8560107c1dc1e79f1998a5b06b17e433afedf"
+  }
+}

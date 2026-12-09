@@ -1,0 +1,36 @@
+{
+  "task_file": "configs/experiments/multimodel/paired-tasks.json",
+  "output": "runs/multimodel-paired",
+  "models": [
+    {
+      "id": "deepseek",
+      "provider": "DeepSeek Official",
+      "model": "deepseek-flash",
+      "protocol": "anthropic-messages",
+      "base_url": "https://api.deepseek.com/anthropic",
+      "auth": "bearer",
+      "key_env": "DEEPSEEK_API_KEY",
+      "inference": {}
+    },
+    {
+      "id": "glm",
+      "provider": "Z.AI GLM Coding Plan",
+      "model": "glm-5.4",
+      "protocol": "anthropic-messages",
+      "base_url": "https://api.z.ai/api/anthropic",
+      "auth": "bearer",
+      "key_env": "ZAI_API_KEY",
+      "inference": {}
+    },
+    {
+      "id": "qwen",
+      "provider": "Alibaba Cloud Model Studio Singapore",
+      "model": "qwen3.7-plus",
+      "protocol": "anthropic-messages",
+      "base_url": "https://dashscope-intl.aliyuncs.com/apps/anthropic",
+      "auth": "x-api-key",
+      "key_env": "DASHSCOPE_API_KEY",
+      "inference": {"thinking": {"type": "disabled"}}
+    }
+  ]
+}

@@ -1,0 +1,552 @@
+{
+  "seed": 20261127,
+  "locked_at": "2026-11-27T08:31:31.670676+00:00",
+  "selection": [
+    {
+      "display_id": "T83",
+      "task_id": "nl2-databases",
+      "task_path": "tasks/batch100/nl2-databases",
+      "benchmark": "NL2RepoBench",
+      "difficulty": "hard",
+      "reference_evidence": "B",
+      "instruction_sha256": "9333e28f7d3f5e86ba11b51ceefdb604372b0c16273b9b399127bafac1c3cfb8"
+    },
+    {
+      "display_id": "T53",
+      "task_id": "scicode-74",
+      "task_path": "tasks/batch100/scicode-74",
+      "benchmark": "SciCode",
+      "difficulty": "easy",
+      "reference_evidence": "A",
+      "instruction_sha256": "7c543924aca1b8e2032a51db7c31f49d8c0b774856688df0ea9ddb54e1ec2df8"
+    },
+    {
+      "display_id": "T58",
+      "task_id": "feature-Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1",
+      "task_path": "tasks/batch100/feature-Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1",
+      "benchmark": "FeatureBench V1.1",
+      "difficulty": "medium",
+      "reference_evidence": "A",
+      "instruction_sha256": "c29fb5eaeaad2912131fd974cfb9a1da237584bb50d1e98411f9299f7eff6983"
+    },
+    {
+      "display_id": "T78",
+      "task_id": "marathon-zstd-decoder",
+      "task_path": "tasks/batch100/marathon-zstd-decoder",
+      "benchmark": "SWE-Marathon",
+      "difficulty": "hard",
+      "reference_evidence": "A",
+      "instruction_sha256": "2876b8fb7df4d4a37f3e2538388ae80b1400986727f8abd5165552270b010ebc"
+    },
+    {
+      "display_id": "T56",
+      "task_id": "longcli-61810_thread",
+      "task_path": "tasks/batch100/longcli-61810_thread",
+      "benchmark": "LongCLI-Bench",
+      "difficulty": "easy",
+      "reference_evidence": "B",
+      "instruction_sha256": "a13b37784a107f1bf8d0f8df864cc44c03211e6acc14492bf97da29a365b71e6"
+    },
+    {
+      "display_id": "T52",
+      "task_id": "pro-flipt-io__flipt-f1bc91a1b999656dbdb2495ccb57bf2105b84920",
+      "task_path": "tasks/batch100/pro-flipt-io__flipt-f1bc91a1b999656dbdb2495ccb57bf2105b84920",
+      "benchmark": "SWE-bench Pro V2",
+      "difficulty": "hard",
+      "reference_evidence": "A",
+      "instruction_sha256": "3d4b002a26df5f126bd61449e7be9a09badb03657a6820a043573ff172284600"
+    },
+    {
+      "display_id": "T90",
+      "task_id": "nl2-python-dotenv",
+      "task_path": "tasks/batch100/nl2-python-dotenv",
+      "benchmark": "NL2RepoBench",
+      "difficulty": "medium",
+      "reference_evidence": "B",
+      "instruction_sha256": "b4882c804279716104eb4e641b7d9bcb2120d1b8a6372dfb0dcb5e70660b6750"
+    },
+    {
+      "display_id": "T96",
+      "task_id": "nl2-decouple",
+      "task_path": "tasks/batch100/nl2-decouple",
+      "benchmark": "NL2RepoBench",
+      "difficulty": "medium",
+      "reference_evidence": "B",
+      "instruction_sha256": "2bfee0380e492edc6813ed73b0e51f7438698da2dc2168ec6d7f3d0b93e51404"
+    },
+    {
+      "display_id": "T59",
+      "task_id": "feature-sympy__sympy.c1097516.test_inverse.c240ffe7.lv1",
+      "task_path": "tasks/batch100/feature-sympy__sympy.c1097516.test_inverse.c240ffe7.lv1",
+      "benchmark": "FeatureBench V1.1",
+      "difficulty": "hard",
+      "reference_evidence": "A",
+      "instruction_sha256": "b37f91d74d0dc027f6b5daab933f5313c92c978f0080c49a50377aefb331ff7d"
+    },
+    {
+      "display_id": "T74",
+      "task_id": "scicode-11",
+      "task_path": "tasks/batch100/scicode-11",
+      "benchmark": "SciCode",
+      "difficulty": "medium",
+      "reference_evidence": "B",
+      "instruction_sha256": "12029ac8784a3f430bf1f137e4c041008d9272514eb317aaaa32cb007f968014"
+    }
+  ],
+  "substitutions": [],
+  "algorithm": "Greedy unrepresented source/difficulty/reference evidence strata, then fixed-seed SHA-256 tie-break.",
+  "details_inspected_at_lock": false,
+  "initial_frame": [
+    {
+      "display_id": "T51",
+      "task_id": "feature-sympy__sympy.c1097516.test_nullspace.f14fc970.lv1",
+      "task_path": "tasks/batch100/feature-sympy__sympy.c1097516.test_nullspace.f14fc970.lv1",
+      "benchmark": "FeatureBench V1.1",
+      "difficulty": "hard",
+      "reference_evidence": "A",
+      "instruction_sha256": "88a7d7b9ff5a853b3cbe893ce23ab6391f606824372653430227f4ceee288ef0"
+    },
+    {
+      "display_id": "T52",
+      "task_id": "pro-flipt-io__flipt-f1bc91a1b999656dbdb2495ccb57bf2105b84920",
+      "task_path": "tasks/batch100/pro-flipt-io__flipt-f1bc91a1b999656dbdb2495ccb57bf2105b84920",
+      "benchmark": "SWE-bench Pro V2",
+      "difficulty": "hard",
+      "reference_evidence": "A",
+      "instruction_sha256": "3d4b002a26df5f126bd61449e7be9a09badb03657a6820a043573ff172284600"
+    },
+    {
+      "display_id": "T53",
+      "task_id": "scicode-74",
+      "task_path": "tasks/batch100/scicode-74",
+      "benchmark": "SciCode",
+      "difficulty": "easy",
+      "reference_evidence": "A",
+      "instruction_sha256": "7c543924aca1b8e2032a51db7c31f49d8c0b774856688df0ea9ddb54e1ec2df8"
+    },
+    {
+      "display_id": "T54",
+      "task_id": "nl2-deslib",
+      "task_path": "tasks/batch100/nl2-deslib",
+      "benchmark": "NL2RepoBench",
+      "difficulty": "hard",
+      "reference_evidence": "B",
+      "instruction_sha256": "f1145bee3eb3499c53ce65aaa3bfad08309c05e7f9c372d4fb2d4a39b1295a08"
+    },
+    {
+      "display_id": "T55",
+      "task_id": "marathon-vliw-kernel-optimization",
+      "task_path": "tasks/batch100/marathon-vliw-kernel-optimization",
+      "benchmark": "SWE-Marathon",
+      "difficulty": "hard",
+      "reference_evidence": "A",
+      "instruction_sha256": "a01a3a15a9f564e753fb0494451d15e4a20f2e2d0de937d728d031751a64b4b0"
+    },
+    {
+      "display_id": "T56",
+      "task_id": "longcli-61810_thread",
+      "task_path": "tasks/batch100/longcli-61810_thread",
+      "benchmark": "LongCLI-Bench",
+      "difficulty": "easy",
+      "reference_evidence": "B",
+      "instruction_sha256": "a13b37784a107f1bf8d0f8df864cc44c03211e6acc14492bf97da29a365b71e6"
+    },
+    {
+      "display_id": "T57",
+      "task_id": "feature-fastapi__fastapi.02e108d1.test_compat.71e8518f.lv1",
+      "task_path": "tasks/batch100/feature-fastapi__fastapi.02e108d1.test_compat.71e8518f.lv1",
+      "benchmark": "FeatureBench V1.1",
+      "difficulty": "medium",
+      "reference_evidence": "A",
+      "instruction_sha256": "1bd0c3c13a250dc16785fb339106d5e7eb5352ad42d3f2b14d14214d84bb6701"
+    },
+    {
+      "display_id": "T58",
+      "task_id": "feature-Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1",
+      "task_path": "tasks/batch100/feature-Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1",
+      "benchmark": "FeatureBench V1.1",
+      "difficulty": "medium",
+      "reference_evidence": "A",
+      "instruction_sha256": "c29fb5eaeaad2912131fd974cfb9a1da237584bb50d1e98411f9299f7eff6983"
+    },
+    {
+      "display_id": "T59",
+      "task_id": "feature-sympy__sympy.c1097516.test_inverse.c240ffe7.lv1",
+      "task_path": "tasks/batch100/feature-sympy__sympy.c1097516.test_inverse.c240ffe7.lv1",
+      "benchmark": "FeatureBench V1.1",
+      "difficulty": "hard",
+      "reference_evidence": "A",
+      "instruction_sha256": "b37f91d74d0dc027f6b5daab933f5313c92c978f0080c49a50377aefb331ff7d"
+    },
+    {
+      "display_id": "T60",
+      "task_id": "feature-sympy__sympy.c1097516.test_smtlib.69d52b90.lv1",
+      "task_path": "tasks/batch100/feature-sympy__sympy.c1097516.test_smtlib.69d52b90.lv1",
+      "benchmark": "FeatureBench V1.1",
+      "difficulty": "medium",
+      "reference_evidence": "A",
+      "instruction_sha256": "0bacea645bd01ddde674f8e7552d75d8d9d5472ff5da25702f62a500d6324260"
+    },
+    {
+      "display_id": "T61",
+      "task_id": "feature-mwaskom__seaborn.7001ebe7.test_regression.ce8c62e2.lv1",
+      "task_path": "tasks/batch100/feature-mwaskom__seaborn.7001ebe7.test_regression.ce8c62e2.lv1",
+      "benchmark": "FeatureBench V1.1",
+      "difficulty": "hard",
+      "reference_evidence": "A",
+      "instruction_sha256": "bbec7663e14083521d5cc2b90a9885121d7e7ff86f398fa5ffbd629858d6b5c1"
+    },
+    {
+      "display_id": "T62",
+      "task_id": "feature-mwaskom__seaborn.7001ebe7.test_scales.d9dcdef6.lv1",
+      "task_path": "tasks/batch100/feature-mwaskom__seaborn.7001ebe7.test_scales.d9dcdef6.lv1",
+      "benchmark": "FeatureBench V1.1",
+      "difficulty": "hard",
+      "reference_evidence": "A",
+      "instruction_sha256": "767396d2a555b383ff13c64bf086d05df63422ca49b8917a86f36b0bc3d6df9d"
+    },
+    {
+      "display_id": "T63",
+      "task_id": "feature-mwaskom__seaborn.7001ebe7.test_line.25304a8b.lv1",
+      "task_path": "tasks/batch100/feature-mwaskom__seaborn.7001ebe7.test_line.25304a8b.lv1",
+      "benchmark": "FeatureBench V1.1",
+      "difficulty": "medium",
+      "reference_evidence": "A",
+      "instruction_sha256": "e9018ae58c86a70221e452d34089af722270804a7423e752f0bbe38278d6df88"
+    },
+    {
+      "display_id": "T64",
+      "task_id": "feature-mwaskom__seaborn.7001ebe7.test_bar.123ed709.lv1",
+      "task_path": "tasks/batch100/feature-mwaskom__seaborn.7001ebe7.test_bar.123ed709.lv1",
+      "benchmark": "FeatureBench V1.1",
+      "difficulty": "medium",
+      "reference_evidence": "A",
+      "instruction_sha256": "cb1957796eb249c9879b5ec013c7185881e4ae6ef987ec95d83a49d67755b893"
+    },
+    {
+      "display_id": "T65",
+      "task_id": "nl2-fastapi-users",
+      "task_path": "tasks/batch100/nl2-fastapi-users",
+      "benchmark": "NL2RepoBench",
+      "difficulty": "hard",
+      "reference_evidence": "B",
+      "instruction_sha256": "25411723fd6040f8eb3b58a3cd9ee4a93cf8f018694e7bf8e50addbc51978b1d"
+    },
+    {
+      "display_id": "T66",
+      "task_id": "nl2-stable-baselines3",
+      "task_path": "tasks/batch100/nl2-stable-baselines3",
+      "benchmark": "NL2RepoBench",
+      "difficulty": "hard",
+      "reference_evidence": "B",
+      "instruction_sha256": "292eb484a24f98eebaf5ab4184406ad0d8c66a7265dc910d0cec67df66d8e0cf"
+    },
+    {
+      "display_id": "T67",
+      "task_id": "nl2-flask-restful",
+      "task_path": "tasks/batch100/nl2-flask-restful",
+      "benchmark": "NL2RepoBench",
+      "difficulty": "hard",
+      "reference_evidence": "B",
+      "instruction_sha256": "0feba264feccfffca17fe8e1c5aac3deed7612a19e530145fa1506655d3b2306"
+    },
+    {
+      "display_id": "T68",
+      "task_id": "scicode-9",
+      "task_path": "tasks/batch100/scicode-9",
+      "benchmark": "SciCode",
+      "difficulty": "easy",
+      "reference_evidence": "B",
+      "instruction_sha256": "3dfccac0fcdf7cfbefd769b81a288f4ea2a6f08f6bf1cee2bbf15c38ad9e9b54"
+    },
+    {
+      "display_id": "T69",
+      "task_id": "scicode-16",
+      "task_path": "tasks/batch100/scicode-16",
+      "benchmark": "SciCode",
+      "difficulty": "easy",
+      "reference_evidence": "B",
+      "instruction_sha256": "13b2b28d997cc28c84eea03fe9fa0fa7ffa4b4f68fc7a24b6e67b2044728bfae"
+    },
+    {
+      "display_id": "T70",
+      "task_id": "nl2-tsfresh",
+      "task_path": "tasks/batch100/nl2-tsfresh",
+      "benchmark": "NL2RepoBench",
+      "difficulty": "hard",
+      "reference_evidence": "B",
+      "instruction_sha256": "dc1689a734028b177cda85556ed8d95413206d3985c8476f783f341e3aa70c2e"
+    },
+    {
+      "display_id": "T71",
+      "task_id": "nl2-ydata-profiling",
+      "task_path": "tasks/batch100/nl2-ydata-profiling",
+      "benchmark": "NL2RepoBench",
+      "difficulty": "hard",
+      "reference_evidence": "B",
+      "instruction_sha256": "a6336471d5d289b4cebdd0a3ec2c64d836af4177acd42612893bcefdbf410a99"
+    },
+    {
+      "display_id": "T72",
+      "task_id": "nl2-pandarallel",
+      "task_path": "tasks/batch100/nl2-pandarallel",
+      "benchmark": "NL2RepoBench",
+      "difficulty": "medium",
+      "reference_evidence": "B",
+      "instruction_sha256": "8ff6a3eb734cf72fd52e32fdac39947b56e81272295ef2a9540aa940ea2fe065"
+    },
+    {
+      "display_id": "T73",
+      "task_id": "scicode-23",
+      "task_path": "tasks/batch100/scicode-23",
+      "benchmark": "SciCode",
+      "difficulty": "easy",
+      "reference_evidence": "B",
+      "instruction_sha256": "5de9adad7ce9b8511182d38fd28c7c428e7ff00f48d08868fb0cd99d0f505348"
+    },
+    {
+      "display_id": "T74",
+      "task_id": "scicode-11",
+      "task_path": "tasks/batch100/scicode-11",
+      "benchmark": "SciCode",
+      "difficulty": "medium",
+      "reference_evidence": "B",
+      "instruction_sha256": "12029ac8784a3f430bf1f137e4c041008d9272514eb317aaaa32cb007f968014"
+    },
+    {
+      "display_id": "T75",
+      "task_id": "feature-pydantic__pydantic.e1dcaf9e.test_experimental_arguments_schema.00dc2dd4.lv1",
+      "task_path": "tasks/batch100/feature-pydantic__pydantic.e1dcaf9e.test_experimental_arguments_schema.00dc2dd4.lv1",
+      "benchmark": "FeatureBench V1.1",
+      "difficulty": "medium",
+      "reference_evidence": "A",
+      "instruction_sha256": "90d82289f1b876925d3573aa563754ed25dc12a82de967af7f6b5fb0acef2baf"
+    },
+    {
+      "display_id": "T76",
+      "task_id": "feature-sphinx-doc__sphinx.e347e59c.test_ext_math.96576214.lv1",
+      "task_path": "tasks/batch100/feature-sphinx-doc__sphinx.e347e59c.test_ext_math.96576214.lv1",
+      "benchmark": "FeatureBench V1.1",
+      "difficulty": "hard",
+      "reference_evidence": "A",
+      "instruction_sha256": "00cbbbf15f6e3d32ddd42bef9f7d263119a53bfbf94b024884fc3cdfaa5f0c01"
+    },
+    {
+      "display_id": "T77",
+      "task_id": "feature-sphinx-doc__sphinx.e347e59c.test_ext_doctest.530dec5f.lv1",
+      "task_path": "tasks/batch100/feature-sphinx-doc__sphinx.e347e59c.test_ext_doctest.530dec5f.lv1",
+      "benchmark": "FeatureBench V1.1",
+      "difficulty": "medium",
+      "reference_evidence": "A",
+      "instruction_sha256": "89536e09b7a6462ee25ddf0507bab846e038cc32c489e2713c895f59dd12d8d7"
+    },
+    {
+      "display_id": "T78",
+      "task_id": "marathon-zstd-decoder",
+      "task_path": "tasks/batch100/marathon-zstd-decoder",
+      "benchmark": "SWE-Marathon",
+      "difficulty": "hard",
+      "reference_evidence": "A",
+      "instruction_sha256": "2876b8fb7df4d4a37f3e2538388ae80b1400986727f8abd5165552270b010ebc"
+    },
+    {
+      "display_id": "T79",
+      "task_id": "feature-pypa__packaging.013f3b03.test_metadata.e00b5801.lv1",
+      "task_path": "tasks/batch100/feature-pypa__packaging.013f3b03.test_metadata.e00b5801.lv1",
+      "benchmark": "FeatureBench V1.1",
+      "difficulty": "hard",
+      "reference_evidence": "A",
+      "instruction_sha256": "edcbc8a3c7e2c4783f1a866612ddb4185d6c844eb3e28c9f4a909844dbc409c0"
+    },
+    {
+      "display_id": "T80",
+      "task_id": "feature-sphinx-doc__sphinx.e347e59c.test_build_html.d253ea54.lv1",
+      "task_path": "tasks/batch100/feature-sphinx-doc__sphinx.e347e59c.test_build_html.d253ea54.lv1",
+      "benchmark": "FeatureBench V1.1",
+      "difficulty": "hard",
+      "reference_evidence": "A",
+      "instruction_sha256": "fd2ef8fbf6c7a7523f6697711c6beab6fe187fdcdf7a904f01f5dd1fd2e4a206"
+    },
+    {
+      "display_id": "T81",
+      "task_id": "feature-sphinx-doc__sphinx.e347e59c.test_ext_intersphinx.04901873.lv1",
+      "task_path": "tasks/batch100/feature-sphinx-doc__sphinx.e347e59c.test_ext_intersphinx.04901873.lv1",
+      "benchmark": "FeatureBench V1.1",
+      "difficulty": "hard",
+      "reference_evidence": "A",
+      "instruction_sha256": "69005dd15df31bf0ea2b0b435c150561b7fdc39a2a6f601c923bee1679d7c88b"
+    },
+    {
+      "display_id": "T82",
+      "task_id": "nl2-markupsafe",
+      "task_path": "tasks/batch100/nl2-markupsafe",
+      "benchmark": "NL2RepoBench",
+      "difficulty": "medium",
+      "reference_evidence": "B",
+      "instruction_sha256": "373057ecc03d1552d99cbf1c24b0463e52cac22e36bab96e26b49ff1496aeb07"
+    },
+    {
+      "display_id": "T83",
+      "task_id": "nl2-databases",
+      "task_path": "tasks/batch100/nl2-databases",
+      "benchmark": "NL2RepoBench",
+      "difficulty": "hard",
+      "reference_evidence": "B",
+      "instruction_sha256": "9333e28f7d3f5e86ba11b51ceefdb604372b0c16273b9b399127bafac1c3cfb8"
+    },
+    {
+      "display_id": "T84",
+      "task_id": "nl2-box",
+      "task_path": "tasks/batch100/nl2-box",
+      "benchmark": "NL2RepoBench",
+      "difficulty": "medium",
+      "reference_evidence": "B",
+      "instruction_sha256": "1c1d240518a5923b6bd1e6a604dc6b26cb588b37b4ae5cdcc5d6b9672556ffe3"
+    },
+    {
+      "display_id": "T85",
+      "task_id": "nl2-tablib",
+      "task_path": "tasks/batch100/nl2-tablib",
+      "benchmark": "NL2RepoBench",
+      "difficulty": "medium",
+      "reference_evidence": "B",
+      "instruction_sha256": "b92f14313bcd3b376d5e75ed057cc7e9e8c4d191bff64dcb2c773cf7c1f661b7"
+    },
+    {
+      "display_id": "T86",
+      "task_id": "nl2-jsonlines",
+      "task_path": "tasks/batch100/nl2-jsonlines",
+      "benchmark": "NL2RepoBench",
+      "difficulty": "medium",
+      "reference_evidence": "B",
+      "instruction_sha256": "f50c66a0fcfbc47dea028d488f2c139734bde45e562addb60c63857563bb390c"
+    },
+    {
+      "display_id": "T87",
+      "task_id": "nl2-funcy",
+      "task_path": "tasks/batch100/nl2-funcy",
+      "benchmark": "NL2RepoBench",
+      "difficulty": "hard",
+      "reference_evidence": "B",
+      "instruction_sha256": "eb6fabfab6b68950392045009e93bdd84fc5f54becbab5ed67f2f2532acb4a2e"
+    },
+    {
+      "display_id": "T88",
+      "task_id": "nl2-xlrd",
+      "task_path": "tasks/batch100/nl2-xlrd",
+      "benchmark": "NL2RepoBench",
+      "difficulty": "medium",
+      "reference_evidence": "B",
+      "instruction_sha256": "bf19dee36d829e37c0fae56acb28503a7be62bbd6d58266acc664a9a7921bb23"
+    },
+    {
+      "display_id": "T89",
+      "task_id": "nl2-ftfy",
+      "task_path": "tasks/batch100/nl2-ftfy",
+      "benchmark": "NL2RepoBench",
+      "difficulty": "medium",
+      "reference_evidence": "B",
+      "instruction_sha256": "e29c1b819ca6f112ef8eb9ac7b25e738b1728572017d690bb5a8a5c6a1761e21"
+    },
+    {
+      "display_id": "T90",
+      "task_id": "nl2-python-dotenv",
+      "task_path": "tasks/batch100/nl2-python-dotenv",
+      "benchmark": "NL2RepoBench",
+      "difficulty": "medium",
+      "reference_evidence": "B",
+      "instruction_sha256": "b4882c804279716104eb4e641b7d9bcb2120d1b8a6372dfb0dcb5e70660b6750"
+    },
+    {
+      "display_id": "T91",
+      "task_id": "nl2-python-fsutil",
+      "task_path": "tasks/batch100/nl2-python-fsutil",
+      "benchmark": "NL2RepoBench",
+      "difficulty": "medium",
+      "reference_evidence": "B",
+      "instruction_sha256": "5964f03fcea0f131f9f22d03efc52798d909f2e9df4cfb6f47020640615fe705"
+    },
+    {
+      "display_id": "T92",
+      "task_id": "nl2-freezegun",
+      "task_path": "tasks/batch100/nl2-freezegun",
+      "benchmark": "NL2RepoBench",
+      "difficulty": "medium",
+      "reference_evidence": "B",
+      "instruction_sha256": "17d408720cd3c6238853d5caacffa4fea7776f4c49366b92b819ee64e27def09"
+    },
+    {
+      "display_id": "T93",
+      "task_id": "nl2-deepdiff",
+      "task_path": "tasks/batch100/nl2-deepdiff",
+      "benchmark": "NL2RepoBench",
+      "difficulty": "hard",
+      "reference_evidence": "B",
+      "instruction_sha256": "965f7952b2de20d1ec7c401ecc992deb66304d76731205074f14139af9d01dfd"
+    },
+    {
+      "display_id": "T94",
+      "task_id": "nl2-retrying",
+      "task_path": "tasks/batch100/nl2-retrying",
+      "benchmark": "NL2RepoBench",
+      "difficulty": "medium",
+      "reference_evidence": "B",
+      "instruction_sha256": "cd41306283b97f81d9cb8ec14985b47acf973dea92f492b53a4e1aaa796a4168"
+    },
+    {
+      "display_id": "T95",
+      "task_id": "nl2-ipytest",
+      "task_path": "tasks/batch100/nl2-ipytest",
+      "benchmark": "NL2RepoBench",
+      "difficulty": "medium",
+      "reference_evidence": "B",
+      "instruction_sha256": "acf918728b54a36113125f4d957f68eaded879b3247b3421d3bf32f21b0690ca"
+    },
+    {
+      "display_id": "T96",
+      "task_id": "nl2-decouple",
+      "task_path": "tasks/batch100/nl2-decouple",
+      "benchmark": "NL2RepoBench",
+      "difficulty": "medium",
+      "reference_evidence": "B",
+      "instruction_sha256": "2bfee0380e492edc6813ed73b0e51f7438698da2dc2168ec6d7f3d0b93e51404"
+    },
+    {
+      "display_id": "T97",
+      "task_id": "nl2-unittest-parametrize",
+      "task_path": "tasks/batch100/nl2-unittest-parametrize",
+      "benchmark": "NL2RepoBench",
+      "difficulty": "medium",
+      "reference_evidence": "B",
+      "instruction_sha256": "f0667762e3e63f5aefb1ceceb70892edff15f4537852090a7259440b4afc6c90"
+    },
+    {
+      "display_id": "T98",
+      "task_id": "scicode-31",
+      "task_path": "tasks/batch100/scicode-31",
+      "benchmark": "SciCode",
+      "difficulty": "easy",
+      "reference_evidence": "B",
+      "instruction_sha256": "d7f33d61063084c441c032751f00cff2cebcd2c5d7659d1b550d57bb6d43e9f5"
+    },
+    {
+      "display_id": "T99",
+      "task_id": "scicode-57",
+      "task_path": "tasks/batch100/scicode-57",
+      "benchmark": "SciCode",
+      "difficulty": "easy",
+      "reference_evidence": "B",
+      "instruction_sha256": "020e716288dd3b3ebf3496582a9d646d7646a09e417bb506dd190a4051014f58"
+    },
+    {
+      "display_id": "T100",
+      "task_id": "nl2-python-slugify",
+      "task_path": "tasks/batch100/nl2-python-slugify",
+      "benchmark": "NL2RepoBench",
+      "difficulty": "easy",
+      "reference_evidence": "B",
+      "instruction_sha256": "eb9e3d6e25679c8620c56e3de8634d18bcaf8b7a3ce6e5c1ed27083aaaefaab1"
+    }
+  ],
+  "sampling_frame_note": "T66 and T70 were replaced after the sample lock. No sampled ID changed its input."
+}

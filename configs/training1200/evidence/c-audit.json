@@ -1,0 +1,37 @@
+{
+  "primary": 42,
+  "reserve": 5,
+  "ranked_rows": 47,
+  "file_sha256": "800ac6d8a0614f15d6ff1734280aa39e22f0e6d27ff6a5bd8deaafe7798b593c",
+  "verified_independent_first_parent": 47,
+  "strict_match_to_frozen_dataset_base": 38,
+  "upstream_first_parent_diff_used": 9,
+  "repositories": 47,
+  "difficulty_primary": {
+    "medium": 26,
+    "easy": 8,
+    "hard": 8
+  },
+  "grading_executed": 0,
+  "model_calls": 0,
+  "excluded_manual_indices": {
+    "10": "test path divergence, redundant narrow change or scope weaker",
+    "26": "test path divergence, redundant narrow change or scope weaker",
+    "29": "published baseline differs and some test files are absent at merge",
+    "32": "test path divergence, redundant narrow change or scope weaker",
+    "34": "test path divergence, redundant narrow change or scope weaker",
+    "46": "test path divergence, redundant narrow change or scope weaker",
+    "49": "test path divergence, redundant narrow change or scope weaker",
+    "54": "test path divergence, redundant narrow change or scope weaker"
+  },
+  "instruction_language": "en",
+  "chinese_instruction_preserved": 47,
+  "replacement_candidates": [
+    "PyFilesystem__pyfilesystem2-462",
+    "OpenMDAO__OpenMDAO-3371"
+  ],
+  "replacement_checks": {
+    "blocked_prior_repositories": 602,
+    "overlaps_prior_or_other_candidates": 0
+  }
+}

@@ -1,0 +1,537 @@
+{
+  "version": "coding-domain-tree-v1",
+  "classification_unit": "Task requested functionality, not whole-repository identity.",
+  "primary_path_count_per_task": 1,
+  "auxiliary_tags_allowed": true,
+  "note": "前9类沿用用户图片；为LongCLI内核任务增加SYS大类，避免把系统代码硬归入业务应用。来源、软件形态、任务动作和难度分别记录。",
+  "nodes": [
+    {
+      "id": "APP",
+      "label": "产品与业务应用",
+      "children": [
+        {
+          "id": "APP.games",
+          "label": "游戏与交互应用",
+          "children": [
+            {
+              "id": "APP.games.tower_defense",
+              "label": "塔防游戏逻辑"
+            },
+            {
+              "id": "APP.games.typing",
+              "label": "打字游戏逻辑"
+            },
+            {
+              "id": "APP.games.dice",
+              "label": "骰子游戏规则"
+            }
+          ]
+        },
+        {
+          "id": "APP.content",
+          "label": "内容与业务平台",
+          "children": [
+            {
+              "id": "APP.content.list_model",
+              "label": "书单数据模型"
+            }
+          ]
+        },
+        {
+          "id": "APP.desktop",
+          "label": "桌面与跨平台应用",
+          "children": [
+            {
+              "id": "APP.desktop.browser_flags",
+              "label": "浏览器启动参数"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ML",
+      "label": "机器学习／AI软件",
+      "children": [
+        {
+          "id": "ML.evaluation",
+          "label": "模型评测与答案验证",
+          "children": [
+            {
+              "id": "ML.evaluation.math_answers",
+              "label": "数学答案验证"
+            }
+          ]
+        },
+        {
+          "id": "ML.training",
+          "label": "训练与优化"
+        },
+        {
+          "id": "ML.inference",
+          "label": "推理与模型工具"
+        }
+      ]
+    },
+    {
+      "id": "SCI",
+      "label": "科学计算、数据分析与处理",
+      "children": [
+        {
+          "id": "SCI.symbolic",
+          "label": "符号计算",
+          "children": [
+            {
+              "id": "SCI.symbolic.series",
+              "label": "有理指数级数"
+            }
+          ]
+        },
+        {
+          "id": "SCI.dataframe",
+          "label": "数据处理",
+          "children": [
+            {
+              "id": "SCI.dataframe.distributed_processing",
+              "label": "数据处理系统演进"
+            }
+          ]
+        },
+        {
+          "id": "SCI.expressions",
+          "label": "数值表达式与计算",
+          "children": [
+            {
+              "id": "SCI.expressions.interpreter",
+              "label": "表达式解释器"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DEV",
+      "label": "开发、构建、测试及语言工具",
+      "children": [
+        {
+          "id": "DEV.testing",
+          "label": "测试工具",
+          "children": [
+            {
+              "id": "DEV.testing.runner",
+              "label": "测试运行器"
+            },
+            {
+              "id": "DEV.testing.time_mock",
+              "label": "时间模拟"
+            }
+          ]
+        },
+        {
+          "id": "DEV.documentation",
+          "label": "文档开发工具",
+          "children": [
+            {
+              "id": "DEV.documentation.cli",
+              "label": "文档构建命令"
+            },
+            {
+              "id": "DEV.documentation.docstrings",
+              "label": "文档字符串解析"
+            },
+            {
+              "id": "DEV.documentation.document_tree",
+              "label": "文档节点处理"
+            }
+          ]
+        },
+        {
+          "id": "DEV.language",
+          "label": "语言与代码分析",
+          "children": [
+            {
+              "id": "DEV.language.c_references",
+              "label": "C语言文档引用"
+            },
+            {
+              "id": "DEV.language.interpreter",
+              "label": "Scheme解释器"
+            },
+            {
+              "id": "DEV.language.path_matching",
+              "label": "路径匹配规则"
+            },
+            {
+              "id": "DEV.language.compatibility",
+              "label": "Python兼容接口"
+            },
+            {
+              "id": "DEV.language.dependency_discovery",
+              "label": "模块依赖分析"
+            }
+          ]
+        },
+        {
+          "id": "DEV.packaging",
+          "label": "构建与包管理",
+          "children": [
+            {
+              "id": "DEV.packaging.configuration",
+              "label": "项目配置"
+            },
+            {
+              "id": "DEV.packaging.formatting",
+              "label": "格式化工具集成"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "UTIL",
+      "label": "通用工具、配置与数据结构",
+      "children": [
+        {
+          "id": "UTIL.validation",
+          "label": "数据与类型校验",
+          "children": [
+            {
+              "id": "UTIL.validation.model_evolution",
+              "label": "模型与类型校验演进"
+            },
+            {
+              "id": "UTIL.validation.deprecated_fields",
+              "label": "弃用字段行为"
+            },
+            {
+              "id": "UTIL.validation.pipeline",
+              "label": "数据校验流水线"
+            },
+            {
+              "id": "UTIL.validation.schema_titles",
+              "label": "Schema标题生成"
+            },
+            {
+              "id": "UTIL.validation.self_types",
+              "label": "递归Self类型"
+            },
+            {
+              "id": "UTIL.validation.schema",
+              "label": "结构校验"
+            }
+          ]
+        },
+        {
+          "id": "UTIL.structures",
+          "label": "数据结构与函数工具",
+          "children": [
+            {
+              "id": "UTIL.structures.linked_list",
+              "label": "链表与结构操作"
+            },
+            {
+              "id": "UTIL.structures.mapping",
+              "label": "映射数据结构"
+            },
+            {
+              "id": "UTIL.structures.functional",
+              "label": "函数式工具"
+            },
+            {
+              "id": "UTIL.structures.retry",
+              "label": "重试控制"
+            }
+          ]
+        },
+        {
+          "id": "UTIL.config",
+          "label": "配置管理",
+          "children": [
+            {
+              "id": "UTIL.config.environment",
+              "label": "环境变量文件"
+            },
+            {
+              "id": "UTIL.config.feature_flags",
+              "label": "功能开关服务"
+            }
+          ]
+        },
+        {
+          "id": "UTIL.filesystem",
+          "label": "文件操作",
+          "children": [
+            {
+              "id": "UTIL.filesystem.async_io",
+              "label": "异步文件操作"
+            },
+            {
+              "id": "UTIL.filesystem.operations",
+              "label": "文件操作"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OPS",
+      "label": "安全、身份与运维",
+      "children": [
+        {
+          "id": "OPS.security",
+          "label": "安全修复",
+          "children": [
+            {
+              "id": "OPS.security.archive_traversal",
+              "label": "归档路径穿越修复"
+            }
+          ]
+        },
+        {
+          "id": "OPS.automation",
+          "label": "自动化与任务调度",
+          "children": [
+            {
+              "id": "OPS.automation.scheduling",
+              "label": "任务调度"
+            }
+          ]
+        },
+        {
+          "id": "OPS.system_management",
+          "label": "主机与系统管理",
+          "children": [
+            {
+              "id": "OPS.system_management.ansible",
+              "label": "系统自动化功能"
+            },
+            {
+              "id": "OPS.system_management.mount_facts",
+              "label": "挂载信息采集"
+            },
+            {
+              "id": "OPS.system_management.firewall_chains",
+              "label": "防火墙规则链管理"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TEXT",
+      "label": "文本、文档与编解码",
+      "children": [
+        {
+          "id": "TEXT.normalization",
+          "label": "文本规范化",
+          "children": [
+            {
+              "id": "TEXT.normalization.human_format",
+              "label": "可读文本格式化"
+            },
+            {
+              "id": "TEXT.normalization.slug",
+              "label": "Slug生成"
+            },
+            {
+              "id": "TEXT.normalization.transliteration",
+              "label": "字符转写"
+            }
+          ]
+        },
+        {
+          "id": "TEXT.parsing",
+          "label": "文本解析与匹配",
+          "children": [
+            {
+              "id": "TEXT.parsing.front_matter",
+              "label": "文档元数据解析"
+            },
+            {
+              "id": "TEXT.parsing.fuzzy_matching",
+              "label": "模糊字符串匹配"
+            },
+            {
+              "id": "TEXT.parsing.format_matching",
+              "label": "格式模板解析"
+            },
+            {
+              "id": "TEXT.parsing.marc_records",
+              "label": "书目记录解析"
+            }
+          ]
+        },
+        {
+          "id": "TEXT.conversion",
+          "label": "格式转换",
+          "children": [
+            {
+              "id": "TEXT.conversion.html_markdown",
+              "label": "HTML转Markdown"
+            }
+          ]
+        },
+        {
+          "id": "TEXT.extraction",
+          "label": "内容提取",
+          "children": [
+            {
+              "id": "TEXT.extraction.boilerplate",
+              "label": "网页正文提取"
+            }
+          ]
+        },
+        {
+          "id": "TEXT.encoding",
+          "label": "转义与编解码",
+          "children": [
+            {
+              "id": "TEXT.encoding.markup_escape",
+              "label": "标记文本转义"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NET",
+      "label": "网络协议、Web框架与接口",
+      "children": [
+        {
+          "id": "NET.http",
+          "label": "HTTP与URL",
+          "children": [
+            {
+              "id": "NET.http.url",
+              "label": "URL处理"
+            }
+          ]
+        },
+        {
+          "id": "NET.framework",
+          "label": "Web框架与接口",
+          "children": [
+            {
+              "id": "NET.framework.flag_evaluation",
+              "label": "功能开关评估接口"
+            }
+          ]
+        },
+        {
+          "id": "NET.protocol",
+          "label": "网络协议"
+        }
+      ]
+    },
+    {
+      "id": "DATA",
+      "label": "数据库与存储",
+      "children": [
+        {
+          "id": "DATA.database",
+          "label": "数据库",
+          "children": [
+            {
+              "id": "DATA.database.document",
+              "label": "文档数据库"
+            },
+            {
+              "id": "DATA.database.sql_client",
+              "label": "SQL访问工具"
+            }
+          ]
+        },
+        {
+          "id": "DATA.query",
+          "label": "查询与SQL工具",
+          "children": [
+            {
+              "id": "DATA.query.sql_parser",
+              "label": "SQL解析与格式化"
+            },
+            {
+              "id": "DATA.query.search_index",
+              "label": "搜索索引更新"
+            },
+            {
+              "id": "DATA.query.query_normalization",
+              "label": "搜索查询规范化"
+            }
+          ]
+        },
+        {
+          "id": "DATA.storage",
+          "label": "存储组件"
+        }
+      ]
+    },
+    {
+      "id": "SYS",
+      "label": "操作系统与底层系统",
+      "children": [
+        {
+          "id": "SYS.memory",
+          "label": "内存与地址空间",
+          "children": [
+            {
+              "id": "SYS.memory.copy_on_write",
+              "label": "写时复制"
+            },
+            {
+              "id": "SYS.memory.page_tables",
+              "label": "页表机制"
+            },
+            {
+              "id": "SYS.memory.mmap",
+              "label": "文件内存映射"
+            }
+          ]
+        },
+        {
+          "id": "SYS.kernel",
+          "label": "内核接口与陷阱",
+          "children": [
+            {
+              "id": "SYS.kernel.syscalls",
+              "label": "系统调用"
+            },
+            {
+              "id": "SYS.kernel.traps",
+              "label": "陷阱与上下文恢复"
+            }
+          ]
+        },
+        {
+          "id": "SYS.concurrency",
+          "label": "并发控制",
+          "children": [
+            {
+              "id": "SYS.concurrency.locking",
+              "label": "多核锁与共享状态"
+            }
+          ]
+        },
+        {
+          "id": "SYS.filesystem",
+          "label": "内核文件系统",
+          "children": [
+            {
+              "id": "SYS.filesystem.files_links",
+              "label": "文件映射与链接"
+            }
+          ]
+        },
+        {
+          "id": "SYS.utilities",
+          "label": "Unix系统工具",
+          "children": [
+            {
+              "id": "SYS.utilities.unix",
+              "label": "Unix用户态工具"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

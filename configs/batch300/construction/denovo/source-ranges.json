@@ -1,0 +1,18 @@
+{
+  "dataset_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "dataset_file": "denovoswe_public.jsonl",
+  "ranges": [
+    {
+      "start_byte": 0,
+      "end_byte_inclusive": 167772159,
+      "length": 167772160,
+      "sha256": "1fb490d57e79468768a019e12145ea9bfcf98bf029bf0584a84bd58d8ea35154"
+    },
+    {
+      "start_byte": 167772160,
+      "end_byte_inclusive": 218103807,
+      "length": 50331648,
+      "sha256": "b19438bb4cde5eab3a2fe564a8eb069a62c8cfc52227d284ca64d8c064a4c3f1"
+    }
+  ]
+}

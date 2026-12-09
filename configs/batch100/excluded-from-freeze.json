@@ -1,0 +1,95 @@
+{
+  "nl2-stable-baselines3": {
+    "display_id": "T66",
+    "recorded_at": "2026-11-27T09:16:02.383803+00:00",
+    "original_task": "nl2-stable-baselines3",
+    "original_prompt_sha256": "292eb484a24f98eebaf5ab4184406ad0d8c66a7265dc910d0cec67df66d8e0cf",
+    "original_frozen_inputs": {
+      ".batch100-ready": "b65db5165c8b8fb1a8309618ac96b33e6b87c9a81c6c2f335a6fd72cd82374ca",
+      "environment/Dockerfile": "2191916901d605d3491d0f739bdd6526b9fb084176833410c116b818b08967ff",
+      "environment/docker-compose.yaml": "1d1aad7c87385baee763aba9642d83264eca783003625016e43f678a9c90f2cc",
+      "environment/sanitize.py": "c35a82bb645910ef0e7d1aa0b5aa112b8ad6171ba2e2ddb1a8bbb9d387dd89fd",
+      "environment/target-modules.json": "8ef945b99b874f9b6f202bc3d294e3b99a1765ae348a44978e107ed76d32deea",
+      "instruction.md": "292eb484a24f98eebaf5ab4184406ad0d8c66a7265dc910d0cec67df66d8e0cf",
+      "preflight-case.json": "e12aff820492d7706b198687ed918aa122e3d67131a3c82b17ebef82d4971049",
+      "provenance.json": "b083c4793f0105d726db7d45d45322568d4a5ba622c62f6cfdae43e3347dbb96",
+      "solution/solve.sh": "036d2dec2c30179cc12856687717dc41064fc2f22b6558c30032331bf20d041f",
+      "task.toml": "25a86059b94102b323d1092dd2537dff85ae2d5114f5f6d2389a8ba1decca5ee",
+      "tests/check.py": "21ce800f0079e8b5697a13c8135ada736bbf8d6f119c805d43ce318d33ed0794",
+      "tests/offline-packaging.py": "b2915b1d78eec528b14102088dfedac266b35b5ac22619afb7980890995c7280",
+      "tests/original-tests.tar.gz": "5b5d258970114689df2beaa91b1599530b3e459da2325836345ad2dea3d64b43",
+      "tests/test.sh": "11fcc8d2d7b179d8d50d689a4b31cd315ac2fcf267229cef4439586ce20f33d5",
+      "tests/verifier-spec.json": "a11d2ecf256d39d852000d3b9ee41635bd2896f791e1d08b8ef2449b996c4ca7"
+    },
+    "original_preflight": {
+      "nop": {
+        "summary": "runs/batch100-preflight/controls/nl2-stable-baselines3/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reason": "匹配发行版安装成功，正向 pytest 600 秒后约只完成 29%。评分未完成，发现超时的题不得作为仅基础预检入库。",
+    "failure_evidence": "runs/batch100-references/controls/b100-reference-t66/oracle/summary.json",
+    "archived_reference": "runs/batch100-references/rejected/nl2-stable-baselines3/origin.json",
+    "replacement_task": "pro-navidrome__navidrome-0130c6dc13438b48cf0fdfab08a89e357b5517c9",
+    "replacement_prompt_sha256": "882f85669fbe942f3477d805b53aa74096c028dfc4889469378f32e0dbe59247",
+    "replacement_controls": {
+      "nop": {
+        "summary": "runs/batch100-preflight/controls/pro-navidrome__navidrome-0130c6dc13438b48cf0fdfab08a89e357b5517c9/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      },
+      "oracle": {
+        "summary": "runs/batch100-preflight/controls/pro-navidrome__navidrome-0130c6dc13438b48cf0fdfab08a89e357b5517c9/oracle/summary.json",
+        "reward": 1.0,
+        "status": "completed"
+      }
+    },
+    "replacement_reason": "以已完成原生评分的中等仓库变更候补补位，保留原覆盖与测试。时间线与样本分开。",
+    "fixed_deep_sample_impacted": false
+  },
+  "nl2-tsfresh": {
+    "display_id": "T70",
+    "recorded_at": "2026-11-27T09:22:17.522181+00:00",
+    "original_task": "nl2-tsfresh",
+    "original_prompt_sha256": "dc1689a734028b177cda85556ed8d95413206d3985c8476f783f341e3aa70c2e",
+    "original_frozen_inputs": {
+      ".batch100-ready": "b65db5165c8b8fb1a8309618ac96b33e6b87c9a81c6c2f335a6fd72cd82374ca",
+      "environment/Dockerfile": "9f4410b063864fabd74fd8efa1bcee6183f3fd571b4c648637181b98c07f92ef",
+      "environment/docker-compose.yaml": "f38b8fdb2e28df9bb7bff30f2555425aed838c6ff748956bb96770f3891272e9",
+      "environment/sanitize.py": "c35a82bb645910ef0e7d1aa0b5aa112b8ad6171ba2e2ddb1a8bbb9d387dd89fd",
+      "environment/target-modules.json": "336fca2b43d54a2e3616cc182734e21260ed09f657608ad03675aaad5cfaec0f",
+      "instruction.md": "dc1689a734028b177cda85556ed8d95413206d3985c8476f783f341e3aa70c2e",
+      "preflight-case.json": "f7c68cf1c616180a88779b6740ba182de5d58b7f04bea748bdb9f5332af65e1c",
+      "provenance.json": "1efdb6912b90a3ce01dddca2747bfeb36b09529a951431b6663adfba74561cfc",
+      "solution/solve.sh": "036d2dec2c30179cc12856687717dc41064fc2f22b6558c30032331bf20d041f",
+      "task.toml": "0c00af1eb794fda1d343f693f672a8b6bd85d556906e945b4fd0243fbea589c0",
+      "tests/check.py": "21ce800f0079e8b5697a13c8135ada736bbf8d6f119c805d43ce318d33ed0794",
+      "tests/offline-packaging.py": "b2915b1d78eec528b14102088dfedac266b35b5ac22619afb7980890995c7280",
+      "tests/original-tests.tar.gz": "bb497c71d1f0824eb74c3436a01236cab8814c3013226288e854225e39094fcd",
+      "tests/test.sh": "11fcc8d2d7b179d8d50d689a4b31cd315ac2fcf267229cef4439586ce20f33d5",
+      "tests/verifier-spec.json": "fcd47e648042451f3bc358920a1ae5f1563c4ef2c1528d67567243c7e81e1ef4"
+    },
+    "original_preflight": {
+      "nop": {
+        "summary": "runs/batch100-preflight/controls/nl2-tsfresh/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "reason": "匹配的 tsfresh 0.21.0 在 7 项集成测试尝试从 GitHub 下载原数据。冻结断网运行无法完成这些验收。",
+    "failure_evidence": "runs/batch100-references/controls/b100-reference-t70/oracle/summary.json",
+    "archived_reference": "runs/batch100-references/rejected/nl2-tsfresh/origin.json",
+    "replacement_task": "nl2-sortedcontainers",
+    "replacement_prompt_sha256": "85ca9d0ea096936000349aeeabb7cac0d9e1b51201cefc55b4aa2cf2b188dfa4",
+    "replacement_controls": {
+      "nop": {
+        "summary": "runs/batch100-preflight/controls/nl2-sortedcontainers/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      }
+    },
+    "replacement_reason": "同档的 SortedContainers 已通过离线安装、空解缺目标及可信测试注入。保留基础预检档。",
+    "fixed_deep_sample_impacted": false
+  }
+}

@@ -1,0 +1,1388 @@
+[
+  {
+    "task_id": "evo-dask__dask_2023.6.1_2023.7.0",
+    "benchmark": "SWE-EVO",
+    "instance_id": "dask__dask_2023.6.1_2023.7.0",
+    "category_ids": [
+      "SCI",
+      "SCI.dataframe",
+      "SCI.dataframe.distributed_processing"
+    ],
+    "category_labels": [
+      "科学计算、数据分析与处理",
+      "数据处理",
+      "数据处理系统演进"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "SWE-EVO"
+    ],
+    "repository_family": "dask/dask",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "evo-dask__dask_2023.8.0_2023.8.1",
+    "benchmark": "SWE-EVO",
+    "instance_id": "dask__dask_2023.8.0_2023.8.1",
+    "category_ids": [
+      "SCI",
+      "SCI.dataframe",
+      "SCI.dataframe.distributed_processing"
+    ],
+    "category_labels": [
+      "科学计算、数据分析与处理",
+      "数据处理",
+      "数据处理系统演进"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "SWE-EVO"
+    ],
+    "repository_family": "dask/dask",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "evo-psf__requests_v2.27.0_v2.27.1",
+    "benchmark": "SWE-EVO",
+    "instance_id": "psf__requests_v2.27.0_v2.27.1",
+    "category_ids": [
+      "NET",
+      "NET.http",
+      "NET.http.url"
+    ],
+    "category_labels": [
+      "网络协议、Web框架与接口",
+      "HTTP与URL",
+      "URL处理"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "SWE-EVO"
+    ],
+    "repository_family": "psf/requests",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "evo-pydantic__pydantic_v2.6.0b1_v2.6.0",
+    "benchmark": "SWE-EVO",
+    "instance_id": "pydantic__pydantic_v2.6.0b1_v2.6.0",
+    "category_ids": [
+      "UTIL",
+      "UTIL.validation",
+      "UTIL.validation.model_evolution"
+    ],
+    "category_labels": [
+      "通用工具、配置与数据结构",
+      "数据与类型校验",
+      "模型与类型校验演进"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "SWE-EVO"
+    ],
+    "repository_family": "pydantic/pydantic",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "evo-pydantic__pydantic_v2.7.0_v2.7.1",
+    "benchmark": "SWE-EVO",
+    "instance_id": "pydantic__pydantic_v2.7.0_v2.7.1",
+    "category_ids": [
+      "UTIL",
+      "UTIL.validation",
+      "UTIL.validation.model_evolution"
+    ],
+    "category_labels": [
+      "通用工具、配置与数据结构",
+      "数据与类型校验",
+      "模型与类型校验演进"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "SWE-EVO"
+    ],
+    "repository_family": "pydantic/pydantic",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "feature-pydantic__pydantic.e1dcaf9e.test_deprecated_fields.40a2ec54.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "instance_id": "pydantic__pydantic.e1dcaf9e.test_deprecated_fields.40a2ec54.lv1",
+    "category_ids": [
+      "UTIL",
+      "UTIL.validation",
+      "UTIL.validation.deprecated_fields"
+    ],
+    "category_labels": [
+      "通用工具、配置与数据结构",
+      "数据与类型校验",
+      "弃用字段行为"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "FeatureBench V1.1"
+    ],
+    "repository_family": "pydantic/pydantic",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "feature-pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "instance_id": "pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1",
+    "category_ids": [
+      "UTIL",
+      "UTIL.validation",
+      "UTIL.validation.pipeline"
+    ],
+    "category_labels": [
+      "通用工具、配置与数据结构",
+      "数据与类型校验",
+      "数据校验流水线"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "FeatureBench V1.1"
+    ],
+    "repository_family": "pydantic/pydantic",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "feature-pydantic__pydantic.e1dcaf9e.test_titles.e806bda8.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "instance_id": "pydantic__pydantic.e1dcaf9e.test_titles.e806bda8.lv1",
+    "category_ids": [
+      "UTIL",
+      "UTIL.validation",
+      "UTIL.validation.schema_titles"
+    ],
+    "category_labels": [
+      "通用工具、配置与数据结构",
+      "数据与类型校验",
+      "Schema标题生成"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "FeatureBench V1.1"
+    ],
+    "repository_family": "pydantic/pydantic",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "feature-pydantic__pydantic.e1dcaf9e.test_types_self.3ae7e16d.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "instance_id": "pydantic__pydantic.e1dcaf9e.test_types_self.3ae7e16d.lv1",
+    "category_ids": [
+      "UTIL",
+      "UTIL.validation",
+      "UTIL.validation.self_types"
+    ],
+    "category_labels": [
+      "通用工具、配置与数据结构",
+      "数据与类型校验",
+      "递归Self类型"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "FeatureBench V1.1"
+    ],
+    "repository_family": "pydantic/pydantic",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "feature-pypa__hatch.ff4b4040.test_config.38d2ef18.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "instance_id": "pypa__hatch.ff4b4040.test_config.38d2ef18.lv1",
+    "category_ids": [
+      "DEV",
+      "DEV.packaging",
+      "DEV.packaging.configuration"
+    ],
+    "category_labels": [
+      "开发、构建、测试及语言工具",
+      "构建与包管理",
+      "项目配置"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "FeatureBench V1.1"
+    ],
+    "repository_family": "pypa/hatch",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "feature-pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "instance_id": "pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1",
+    "category_ids": [
+      "DEV",
+      "DEV.packaging",
+      "DEV.packaging.formatting"
+    ],
+    "category_labels": [
+      "开发、构建、测试及语言工具",
+      "构建与包管理",
+      "格式化工具集成"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "FeatureBench V1.1"
+    ],
+    "repository_family": "pypa/hatch",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "feature-sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "instance_id": "sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1",
+    "category_ids": [
+      "DEV",
+      "DEV.documentation",
+      "DEV.documentation.cli"
+    ],
+    "category_labels": [
+      "开发、构建、测试及语言工具",
+      "文档开发工具",
+      "文档构建命令"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "FeatureBench V1.1"
+    ],
+    "repository_family": "sphinx-doc/sphinx",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "feature-sphinx-doc__sphinx.e347e59c.test_domain_c.4068b9e8.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "instance_id": "sphinx-doc__sphinx.e347e59c.test_domain_c.4068b9e8.lv1",
+    "category_ids": [
+      "DEV",
+      "DEV.language",
+      "DEV.language.c_references"
+    ],
+    "category_labels": [
+      "开发、构建、测试及语言工具",
+      "语言与代码分析",
+      "C语言文档引用"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "FeatureBench V1.1"
+    ],
+    "repository_family": "sphinx-doc/sphinx",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "feature-sphinx-doc__sphinx.e347e59c.test_ext_napoleon_docstring.50dabe1f.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "instance_id": "sphinx-doc__sphinx.e347e59c.test_ext_napoleon_docstring.50dabe1f.lv1",
+    "category_ids": [
+      "DEV",
+      "DEV.documentation",
+      "DEV.documentation.docstrings"
+    ],
+    "category_labels": [
+      "开发、构建、测试及语言工具",
+      "文档开发工具",
+      "文档字符串解析"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "FeatureBench V1.1"
+    ],
+    "repository_family": "sphinx-doc/sphinx",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "feature-sphinx-doc__sphinx.e347e59c.test_util_nodes.08cdc62d.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "instance_id": "sphinx-doc__sphinx.e347e59c.test_util_nodes.08cdc62d.lv1",
+    "category_ids": [
+      "DEV",
+      "DEV.documentation",
+      "DEV.documentation.document_tree"
+    ],
+    "category_labels": [
+      "开发、构建、测试及语言工具",
+      "文档开发工具",
+      "文档节点处理"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "FeatureBench V1.1"
+    ],
+    "repository_family": "sphinx-doc/sphinx",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "feature-sympy__sympy.c1097516.test_puiseux.cd575f09.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "instance_id": "sympy__sympy.c1097516.test_puiseux.cd575f09.lv1",
+    "category_ids": [
+      "SCI",
+      "SCI.symbolic",
+      "SCI.symbolic.series"
+    ],
+    "category_labels": [
+      "科学计算、数据分析与处理",
+      "符号计算",
+      "有理指数级数"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "FeatureBench V1.1"
+    ],
+    "repository_family": "sympy/sympy",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "feature-sympy__sympy.c1097516.test_runtests_pytest.71d43c5f.lv1",
+    "benchmark": "FeatureBench V1.1",
+    "instance_id": "sympy__sympy.c1097516.test_runtests_pytest.71d43c5f.lv1",
+    "category_ids": [
+      "DEV",
+      "DEV.testing",
+      "DEV.testing.runner"
+    ],
+    "category_labels": [
+      "开发、构建、测试及语言工具",
+      "测试工具",
+      "测试运行器"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "FeatureBench V1.1"
+    ],
+    "repository_family": "sympy/sympy",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "longcli-61810_cow",
+    "benchmark": "LongCLI-Bench",
+    "instance_id": "61810_cow",
+    "category_ids": [
+      "SYS",
+      "SYS.memory",
+      "SYS.memory.copy_on_write"
+    ],
+    "category_labels": [
+      "操作系统与底层系统",
+      "内存与地址空间",
+      "写时复制"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "LongCLI-Bench"
+    ],
+    "repository_family": "mit-pdos/xv6-riscv-course-family",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "longcli-61810_fs",
+    "benchmark": "LongCLI-Bench",
+    "instance_id": "61810_fs",
+    "category_ids": [
+      "SYS",
+      "SYS.filesystem",
+      "SYS.filesystem.files_links"
+    ],
+    "category_labels": [
+      "操作系统与底层系统",
+      "内核文件系统",
+      "文件映射与链接"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "LongCLI-Bench"
+    ],
+    "repository_family": "mit-pdos/xv6-riscv-course-family",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "longcli-61810_lock",
+    "benchmark": "LongCLI-Bench",
+    "instance_id": "61810_lock",
+    "category_ids": [
+      "SYS",
+      "SYS.concurrency",
+      "SYS.concurrency.locking"
+    ],
+    "category_labels": [
+      "操作系统与底层系统",
+      "并发控制",
+      "多核锁与共享状态"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "LongCLI-Bench"
+    ],
+    "repository_family": "mit-pdos/xv6-riscv-course-family",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "longcli-61810_mmap",
+    "benchmark": "LongCLI-Bench",
+    "instance_id": "61810_mmap",
+    "category_ids": [
+      "SYS",
+      "SYS.memory",
+      "SYS.memory.mmap"
+    ],
+    "category_labels": [
+      "操作系统与底层系统",
+      "内存与地址空间",
+      "文件内存映射"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "LongCLI-Bench"
+    ],
+    "repository_family": "mit-pdos/xv6-riscv-course-family",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "longcli-61810_pgtbl",
+    "benchmark": "LongCLI-Bench",
+    "instance_id": "61810_pgtbl",
+    "category_ids": [
+      "SYS",
+      "SYS.memory",
+      "SYS.memory.page_tables"
+    ],
+    "category_labels": [
+      "操作系统与底层系统",
+      "内存与地址空间",
+      "页表机制"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "LongCLI-Bench"
+    ],
+    "repository_family": "mit-pdos/xv6-riscv-course-family",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "longcli-61810_syscall",
+    "benchmark": "LongCLI-Bench",
+    "instance_id": "61810_syscall",
+    "category_ids": [
+      "SYS",
+      "SYS.kernel",
+      "SYS.kernel.syscalls"
+    ],
+    "category_labels": [
+      "操作系统与底层系统",
+      "内核接口与陷阱",
+      "系统调用"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "LongCLI-Bench"
+    ],
+    "repository_family": "mit-pdos/xv6-riscv-course-family",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "longcli-61810_traps",
+    "benchmark": "LongCLI-Bench",
+    "instance_id": "61810_traps",
+    "category_ids": [
+      "SYS",
+      "SYS.kernel",
+      "SYS.kernel.traps"
+    ],
+    "category_labels": [
+      "操作系统与底层系统",
+      "内核接口与陷阱",
+      "陷阱与上下文恢复"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "LongCLI-Bench"
+    ],
+    "repository_family": "mit-pdos/xv6-riscv-course-family",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "longcli-61810_util",
+    "benchmark": "LongCLI-Bench",
+    "instance_id": "61810_util",
+    "category_ids": [
+      "SYS",
+      "SYS.utilities",
+      "SYS.utilities.unix"
+    ],
+    "category_labels": [
+      "操作系统与底层系统",
+      "Unix系统工具",
+      "Unix用户态工具"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "LongCLI-Bench"
+    ],
+    "repository_family": "mit-pdos/xv6-riscv-course-family",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "longcli-cs61_fa24_ants",
+    "benchmark": "LongCLI-Bench",
+    "instance_id": "cs61_fa24_ants",
+    "category_ids": [
+      "APP",
+      "APP.games",
+      "APP.games.tower_defense"
+    ],
+    "category_labels": [
+      "产品与业务应用",
+      "游戏与交互应用",
+      "塔防游戏逻辑"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "LongCLI-Bench"
+    ],
+    "repository_family": "cs61_fa24_ants",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "longcli-cs61_fa24_cats",
+    "benchmark": "LongCLI-Bench",
+    "instance_id": "cs61_fa24_cats",
+    "category_ids": [
+      "APP",
+      "APP.games",
+      "APP.games.typing"
+    ],
+    "category_labels": [
+      "产品与业务应用",
+      "游戏与交互应用",
+      "打字游戏逻辑"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "LongCLI-Bench"
+    ],
+    "repository_family": "cs61_fa24_cats",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "longcli-cs61_fa24_hog",
+    "benchmark": "LongCLI-Bench",
+    "instance_id": "cs61_fa24_hog",
+    "category_ids": [
+      "APP",
+      "APP.games",
+      "APP.games.dice"
+    ],
+    "category_labels": [
+      "产品与业务应用",
+      "游戏与交互应用",
+      "骰子游戏规则"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "LongCLI-Bench"
+    ],
+    "repository_family": "cs61_fa24_hog",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "longcli-cs61_fa24_hw08",
+    "benchmark": "LongCLI-Bench",
+    "instance_id": "cs61_fa24_hw08",
+    "category_ids": [
+      "UTIL",
+      "UTIL.structures",
+      "UTIL.structures.linked_list"
+    ],
+    "category_labels": [
+      "通用工具、配置与数据结构",
+      "数据结构与函数工具",
+      "链表与结构操作"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "LongCLI-Bench"
+    ],
+    "repository_family": "cs61_fa24_hw08",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "longcli-cs61_fa24_scheme",
+    "benchmark": "LongCLI-Bench",
+    "instance_id": "cs61_fa24_scheme",
+    "category_ids": [
+      "DEV",
+      "DEV.language",
+      "DEV.language.interpreter"
+    ],
+    "category_labels": [
+      "开发、构建、测试及语言工具",
+      "语言与代码分析",
+      "Scheme解释器"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "LongCLI-Bench"
+    ],
+    "repository_family": "cs61_fa24_scheme",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "nl2-aiofiles",
+    "benchmark": "NL2RepoBench",
+    "instance_id": "aiofiles",
+    "category_ids": [
+      "UTIL",
+      "UTIL.filesystem",
+      "UTIL.filesystem.async_io"
+    ],
+    "category_labels": [
+      "通用工具、配置与数据结构",
+      "文件操作",
+      "异步文件操作"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "NL2RepoBench"
+    ],
+    "repository_family": "aiofiles",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "nl2-asteval",
+    "benchmark": "NL2RepoBench",
+    "instance_id": "asteval",
+    "category_ids": [
+      "SCI",
+      "SCI.expressions",
+      "SCI.expressions.interpreter"
+    ],
+    "category_labels": [
+      "科学计算、数据分析与处理",
+      "数值表达式与计算",
+      "表达式解释器"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "NL2RepoBench"
+    ],
+    "repository_family": "asteval",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "nl2-box",
+    "benchmark": "NL2RepoBench",
+    "instance_id": "box",
+    "category_ids": [
+      "UTIL",
+      "UTIL.structures",
+      "UTIL.structures.mapping"
+    ],
+    "category_labels": [
+      "通用工具、配置与数据结构",
+      "数据结构与函数工具",
+      "映射数据结构"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "NL2RepoBench"
+    ],
+    "repository_family": "box",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "nl2-cerberus",
+    "benchmark": "NL2RepoBench",
+    "instance_id": "cerberus",
+    "category_ids": [
+      "UTIL",
+      "UTIL.validation",
+      "UTIL.validation.schema"
+    ],
+    "category_labels": [
+      "通用工具、配置与数据结构",
+      "数据与类型校验",
+      "结构校验"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "NL2RepoBench"
+    ],
+    "repository_family": "cerberus",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "nl2-freezegun",
+    "benchmark": "NL2RepoBench",
+    "instance_id": "freezegun",
+    "category_ids": [
+      "DEV",
+      "DEV.testing",
+      "DEV.testing.time_mock"
+    ],
+    "category_labels": [
+      "开发、构建、测试及语言工具",
+      "测试工具",
+      "时间模拟"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "NL2RepoBench"
+    ],
+    "repository_family": "freezegun",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "nl2-frontmatter",
+    "benchmark": "NL2RepoBench",
+    "instance_id": "frontmatter",
+    "category_ids": [
+      "TEXT",
+      "TEXT.parsing",
+      "TEXT.parsing.front_matter"
+    ],
+    "category_labels": [
+      "文本、文档与编解码",
+      "文本解析与匹配",
+      "文档元数据解析"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "NL2RepoBench"
+    ],
+    "repository_family": "frontmatter",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "nl2-funcy",
+    "benchmark": "NL2RepoBench",
+    "instance_id": "funcy",
+    "category_ids": [
+      "UTIL",
+      "UTIL.structures",
+      "UTIL.structures.functional"
+    ],
+    "category_labels": [
+      "通用工具、配置与数据结构",
+      "数据结构与函数工具",
+      "函数式工具"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "NL2RepoBench"
+    ],
+    "repository_family": "funcy",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "nl2-fuzzywuzzy",
+    "benchmark": "NL2RepoBench",
+    "instance_id": "fuzzywuzzy",
+    "category_ids": [
+      "TEXT",
+      "TEXT.parsing",
+      "TEXT.parsing.fuzzy_matching"
+    ],
+    "category_labels": [
+      "文本、文档与编解码",
+      "文本解析与匹配",
+      "模糊字符串匹配"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "NL2RepoBench"
+    ],
+    "repository_family": "fuzzywuzzy",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "nl2-humanize",
+    "benchmark": "NL2RepoBench",
+    "instance_id": "humanize",
+    "category_ids": [
+      "TEXT",
+      "TEXT.normalization",
+      "TEXT.normalization.human_format"
+    ],
+    "category_labels": [
+      "文本、文档与编解码",
+      "文本规范化",
+      "可读文本格式化"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "NL2RepoBench"
+    ],
+    "repository_family": "humanize",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "nl2-justext",
+    "benchmark": "NL2RepoBench",
+    "instance_id": "justext",
+    "category_ids": [
+      "TEXT",
+      "TEXT.extraction",
+      "TEXT.extraction.boilerplate"
+    ],
+    "category_labels": [
+      "文本、文档与编解码",
+      "内容提取",
+      "网页正文提取"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "NL2RepoBench"
+    ],
+    "repository_family": "justext",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "nl2-markdownify",
+    "benchmark": "NL2RepoBench",
+    "instance_id": "markdownify",
+    "category_ids": [
+      "TEXT",
+      "TEXT.conversion",
+      "TEXT.conversion.html_markdown"
+    ],
+    "category_labels": [
+      "文本、文档与编解码",
+      "格式转换",
+      "HTML转Markdown"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "NL2RepoBench"
+    ],
+    "repository_family": "markdownify",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "nl2-markupsafe",
+    "benchmark": "NL2RepoBench",
+    "instance_id": "markupsafe",
+    "category_ids": [
+      "TEXT",
+      "TEXT.encoding",
+      "TEXT.encoding.markup_escape"
+    ],
+    "category_labels": [
+      "文本、文档与编解码",
+      "转义与编解码",
+      "标记文本转义"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "NL2RepoBench"
+    ],
+    "repository_family": "markupsafe",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "nl2-math-verify",
+    "benchmark": "NL2RepoBench",
+    "instance_id": "math-verify",
+    "category_ids": [
+      "ML",
+      "ML.evaluation",
+      "ML.evaluation.math_answers"
+    ],
+    "category_labels": [
+      "机器学习／AI软件",
+      "模型评测与答案验证",
+      "数学答案验证"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "NL2RepoBench"
+    ],
+    "repository_family": "math-verify",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "nl2-parse",
+    "benchmark": "NL2RepoBench",
+    "instance_id": "parse",
+    "category_ids": [
+      "TEXT",
+      "TEXT.parsing",
+      "TEXT.parsing.format_matching"
+    ],
+    "category_labels": [
+      "文本、文档与编解码",
+      "文本解析与匹配",
+      "格式模板解析"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "NL2RepoBench"
+    ],
+    "repository_family": "parse",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "nl2-python-dotenv",
+    "benchmark": "NL2RepoBench",
+    "instance_id": "python-dotenv",
+    "category_ids": [
+      "UTIL",
+      "UTIL.config",
+      "UTIL.config.environment"
+    ],
+    "category_labels": [
+      "通用工具、配置与数据结构",
+      "配置管理",
+      "环境变量文件"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "NL2RepoBench"
+    ],
+    "repository_family": "python-dotenv",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "nl2-python-fsutil",
+    "benchmark": "NL2RepoBench",
+    "instance_id": "python-fsutil",
+    "category_ids": [
+      "UTIL",
+      "UTIL.filesystem",
+      "UTIL.filesystem.operations"
+    ],
+    "category_labels": [
+      "通用工具、配置与数据结构",
+      "文件操作",
+      "文件操作"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "NL2RepoBench"
+    ],
+    "repository_family": "python-fsutil",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "nl2-python-pathspec",
+    "benchmark": "NL2RepoBench",
+    "instance_id": "python-pathspec",
+    "category_ids": [
+      "DEV",
+      "DEV.language",
+      "DEV.language.path_matching"
+    ],
+    "category_labels": [
+      "开发、构建、测试及语言工具",
+      "语言与代码分析",
+      "路径匹配规则"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "NL2RepoBench"
+    ],
+    "repository_family": "python-pathspec",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "nl2-python-slugify",
+    "benchmark": "NL2RepoBench",
+    "instance_id": "python-slugify",
+    "category_ids": [
+      "TEXT",
+      "TEXT.normalization",
+      "TEXT.normalization.slug"
+    ],
+    "category_labels": [
+      "文本、文档与编解码",
+      "文本规范化",
+      "Slug生成"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "NL2RepoBench"
+    ],
+    "repository_family": "python-slugify",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "nl2-records",
+    "benchmark": "NL2RepoBench",
+    "instance_id": "records",
+    "category_ids": [
+      "DATA",
+      "DATA.database",
+      "DATA.database.sql_client"
+    ],
+    "category_labels": [
+      "数据库与存储",
+      "数据库",
+      "SQL访问工具"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "NL2RepoBench"
+    ],
+    "repository_family": "records",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "nl2-schedule-master",
+    "benchmark": "NL2RepoBench",
+    "instance_id": "schedule-master",
+    "category_ids": [
+      "OPS",
+      "OPS.automation",
+      "OPS.automation.scheduling"
+    ],
+    "category_labels": [
+      "安全、身份与运维",
+      "自动化与任务调度",
+      "任务调度"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "NL2RepoBench"
+    ],
+    "repository_family": "schedule-master",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "nl2-six",
+    "benchmark": "NL2RepoBench",
+    "instance_id": "six",
+    "category_ids": [
+      "DEV",
+      "DEV.language",
+      "DEV.language.compatibility"
+    ],
+    "category_labels": [
+      "开发、构建、测试及语言工具",
+      "语言与代码分析",
+      "Python兼容接口"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "NL2RepoBench"
+    ],
+    "repository_family": "six",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "nl2-sqlparse",
+    "benchmark": "NL2RepoBench",
+    "instance_id": "sqlparse",
+    "category_ids": [
+      "DATA",
+      "DATA.query",
+      "DATA.query.sql_parser"
+    ],
+    "category_labels": [
+      "数据库与存储",
+      "查询与SQL工具",
+      "SQL解析与格式化"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "NL2RepoBench"
+    ],
+    "repository_family": "sqlparse",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "nl2-tenacity",
+    "benchmark": "NL2RepoBench",
+    "instance_id": "tenacity",
+    "category_ids": [
+      "UTIL",
+      "UTIL.structures",
+      "UTIL.structures.retry"
+    ],
+    "category_labels": [
+      "通用工具、配置与数据结构",
+      "数据结构与函数工具",
+      "重试控制"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "NL2RepoBench"
+    ],
+    "repository_family": "tenacity",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "nl2-tinydb",
+    "benchmark": "NL2RepoBench",
+    "instance_id": "tinydb",
+    "category_ids": [
+      "DATA",
+      "DATA.database",
+      "DATA.database.document"
+    ],
+    "category_labels": [
+      "数据库与存储",
+      "数据库",
+      "文档数据库"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "NL2RepoBench"
+    ],
+    "repository_family": "tinydb",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "nl2-unidecode",
+    "benchmark": "NL2RepoBench",
+    "instance_id": "unidecode",
+    "category_ids": [
+      "TEXT",
+      "TEXT.normalization",
+      "TEXT.normalization.transliteration"
+    ],
+    "category_labels": [
+      "文本、文档与编解码",
+      "文本规范化",
+      "字符转写"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "NL2RepoBench"
+    ],
+    "repository_family": "unidecode",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "nl2-voluptuous",
+    "benchmark": "NL2RepoBench",
+    "instance_id": "voluptuous",
+    "category_ids": [
+      "UTIL",
+      "UTIL.validation",
+      "UTIL.validation.schema"
+    ],
+    "category_labels": [
+      "通用工具、配置与数据结构",
+      "数据与类型校验",
+      "结构校验"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "NL2RepoBench"
+    ],
+    "repository_family": "voluptuous",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "pro-ansible__ansible-3889ddeb4b780ab4bac9ca2e75f8c1991bcabe83-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "benchmark": "SWE-bench Pro V2",
+    "instance_id": "instance_ansible__ansible-3889ddeb4b780ab4bac9ca2e75f8c1991bcabe83-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "category_ids": [
+      "OPS",
+      "OPS.system_management",
+      "OPS.system_management.firewall_chains"
+    ],
+    "category_labels": [
+      "安全、身份与运维",
+      "主机与系统管理",
+      "防火墙规则链管理"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "SWE-bench Pro V2"
+    ],
+    "repository_family": "instance_ansible__ansible-3889ddeb4b780ab4bac9ca2e75f8c1991bcabe83-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "pro-ansible__ansible-40ade1f84b8bb10a63576b0ac320c13f57c87d34-v6382ea168a93d80a64aab1fbd8c4f02dc5ada5bf",
+    "benchmark": "SWE-bench Pro V2",
+    "instance_id": "instance_ansible__ansible-40ade1f84b8bb10a63576b0ac320c13f57c87d34-v6382ea168a93d80a64aab1fbd8c4f02dc5ada5bf",
+    "category_ids": [
+      "OPS",
+      "OPS.system_management",
+      "OPS.system_management.mount_facts"
+    ],
+    "category_labels": [
+      "安全、身份与运维",
+      "主机与系统管理",
+      "挂载信息采集"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "SWE-bench Pro V2"
+    ],
+    "repository_family": "instance_ansible__ansible-40ade1f84b8bb10a63576b0ac320c13f57c87d34-v6382ea168a93d80a64aab1fbd8c4f02dc5ada5bf",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "pro-ansible__ansible-a20a52701402a12f91396549df04ac55809f68e9-v1055803c3a812189a1133297f7f5468579283f86",
+    "benchmark": "SWE-bench Pro V2",
+    "instance_id": "instance_ansible__ansible-a20a52701402a12f91396549df04ac55809f68e9-v1055803c3a812189a1133297f7f5468579283f86",
+    "category_ids": [
+      "OPS",
+      "OPS.security",
+      "OPS.security.archive_traversal"
+    ],
+    "category_labels": [
+      "安全、身份与运维",
+      "安全修复",
+      "归档路径穿越修复"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "SWE-bench Pro V2"
+    ],
+    "repository_family": "instance_ansible__ansible-a20a52701402a12f91396549df04ac55809f68e9-v1055803c3a812189a1133297f7f5468579283f86",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "pro-ansible__ansible-c616e54a6e23fa5616a1d56d243f69576164ef9b-v1055803c3a812189a1133297f7f5468579283f86",
+    "benchmark": "SWE-bench Pro V2",
+    "instance_id": "instance_ansible__ansible-c616e54a6e23fa5616a1d56d243f69576164ef9b-v1055803c3a812189a1133297f7f5468579283f86",
+    "category_ids": [
+      "DEV",
+      "DEV.language",
+      "DEV.language.dependency_discovery"
+    ],
+    "category_labels": [
+      "开发、构建、测试及语言工具",
+      "语言与代码分析",
+      "模块依赖分析"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "SWE-bench Pro V2"
+    ],
+    "repository_family": "instance_ansible__ansible-c616e54a6e23fa5616a1d56d243f69576164ef9b-v1055803c3a812189a1133297f7f5468579283f86",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "pro-flipt-io__flipt-967855b429f749c28c112b8cb1b15bc79157f973",
+    "benchmark": "SWE-bench Pro V2",
+    "instance_id": "instance_flipt-io__flipt-967855b429f749c28c112b8cb1b15bc79157f973",
+    "category_ids": [
+      "NET",
+      "NET.framework",
+      "NET.framework.flag_evaluation"
+    ],
+    "category_labels": [
+      "网络协议、Web框架与接口",
+      "Web框架与接口",
+      "功能开关评估接口"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "SWE-bench Pro V2"
+    ],
+    "repository_family": "instance_flipt-io__flipt-967855b429f749c28c112b8cb1b15bc79157f973",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "pro-internetarchive__openlibrary-7f6b722a10f822171501d027cad60afe53337732-ve8c8d62a2b60610a3c4631f5f23ed866bada9818",
+    "benchmark": "SWE-bench Pro V2",
+    "instance_id": "instance_internetarchive__openlibrary-7f6b722a10f822171501d027cad60afe53337732-ve8c8d62a2b60610a3c4631f5f23ed866bada9818",
+    "category_ids": [
+      "DATA",
+      "DATA.query",
+      "DATA.query.query_normalization"
+    ],
+    "category_labels": [
+      "数据库与存储",
+      "查询与SQL工具",
+      "搜索查询规范化"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "SWE-bench Pro V2"
+    ],
+    "repository_family": "instance_internetarchive__openlibrary-7f6b722a10f822171501d027cad60afe53337732-ve8c8d62a2b60610a3c4631f5f23ed866bada9818",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "pro-internetarchive__openlibrary-b4f7c185ae5f1824ac7f3a18e8adf6a4b468459c-v08d8e8889ec945ab821fb156c04c7d2e2810debb",
+    "benchmark": "SWE-bench Pro V2",
+    "instance_id": "instance_internetarchive__openlibrary-b4f7c185ae5f1824ac7f3a18e8adf6a4b468459c-v08d8e8889ec945ab821fb156c04c7d2e2810debb",
+    "category_ids": [
+      "DATA",
+      "DATA.query",
+      "DATA.query.search_index"
+    ],
+    "category_labels": [
+      "数据库与存储",
+      "查询与SQL工具",
+      "搜索索引更新"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "SWE-bench Pro V2"
+    ],
+    "repository_family": "instance_internetarchive__openlibrary-b4f7c185ae5f1824ac7f3a18e8adf6a4b468459c-v08d8e8889ec945ab821fb156c04c7d2e2810debb",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "pro-internetarchive__openlibrary-d109cc7e6e161170391f98f9a6fa1d02534c18e4-ve8c8d62a2b60610a3c4631f5f23ed866bada9818",
+    "benchmark": "SWE-bench Pro V2",
+    "instance_id": "instance_internetarchive__openlibrary-d109cc7e6e161170391f98f9a6fa1d02534c18e4-ve8c8d62a2b60610a3c4631f5f23ed866bada9818",
+    "category_ids": [
+      "APP",
+      "APP.content",
+      "APP.content.list_model"
+    ],
+    "category_labels": [
+      "产品与业务应用",
+      "内容与业务平台",
+      "书单数据模型"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "SWE-bench Pro V2"
+    ],
+    "repository_family": "instance_internetarchive__openlibrary-d109cc7e6e161170391f98f9a6fa1d02534c18e4-ve8c8d62a2b60610a3c4631f5f23ed866bada9818",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "pro-internetarchive__openlibrary-e8084193a895d8ee81200f49093389a3887479ce-ve8c8d62a2b60610a3c4631f5f23ed866bada9818",
+    "benchmark": "SWE-bench Pro V2",
+    "instance_id": "instance_internetarchive__openlibrary-e8084193a895d8ee81200f49093389a3887479ce-ve8c8d62a2b60610a3c4631f5f23ed866bada9818",
+    "category_ids": [
+      "TEXT",
+      "TEXT.parsing",
+      "TEXT.parsing.marc_records"
+    ],
+    "category_labels": [
+      "文本、文档与编解码",
+      "文本解析与匹配",
+      "书目记录解析"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "SWE-bench Pro V2"
+    ],
+    "repository_family": "instance_internetarchive__openlibrary-e8084193a895d8ee81200f49093389a3887479ce-ve8c8d62a2b60610a3c4631f5f23ed866bada9818",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  },
+  {
+    "task_id": "pro-qutebrowser__qutebrowser-1a9e74bfaf9a9db2a510dc14572d33ded6040a57-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+    "benchmark": "SWE-bench Pro V2",
+    "instance_id": "instance_qutebrowser__qutebrowser-1a9e74bfaf9a9db2a510dc14572d33ded6040a57-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+    "category_ids": [
+      "APP",
+      "APP.desktop",
+      "APP.desktop.browser_flags"
+    ],
+    "category_labels": [
+      "产品与业务应用",
+      "桌面与跨平台应用",
+      "浏览器启动参数"
+    ],
+    "auxiliary_tags": [
+      "coding",
+      "SWE-bench Pro V2"
+    ],
+    "repository_family": "instance_qutebrowser__qutebrowser-1a9e74bfaf9a9db2a510dc14572d33ded6040a57-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+    "classification_basis": "按原题要求实现的功能分类；证据为instruction.md及来源记录，不使用模型成绩。"
+  }
+]

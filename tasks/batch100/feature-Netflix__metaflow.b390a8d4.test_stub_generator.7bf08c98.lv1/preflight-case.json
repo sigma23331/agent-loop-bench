@@ -1,0 +1,15 @@
+{
+  "id": "feature-Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1",
+  "path": "tasks/batch100/feature-Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1",
+  "workspace": "/testbed",
+  "python": "/usr/local/bin/python",
+  "kind": "pytest",
+  "reference_available": true,
+  "base_image": "agent-loop-batch100-deps:metaflow",
+  "created_at": "2026-11-27T07:48:59.421699+00:00",
+  "model_calls": 0,
+  "global_target_modules": [
+    "metaflow"
+  ],
+  "base_image_id": "sha256:fc55d47a1a11dca242399c60fa1c539592f0acf7a435b94d9681a60159ffb425"
+}

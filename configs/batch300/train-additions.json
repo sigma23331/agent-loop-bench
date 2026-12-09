@@ -1,0 +1,6 @@
+{
+  "dataset_revision": "e75473a9f458488772a4c9342e290f38c2456948",
+  "max_additions": 200,
+  "added": [],
+  "reason": "候补缺少匹配的真实助手轨迹或评分证据，保留原1000题。"
+}

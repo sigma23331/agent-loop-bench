@@ -1,0 +1,379 @@
+{
+  "nl2-jsonlines": {
+    "id": "nl2-jsonlines",
+    "benchmark": "NL2RepoBench",
+    "package": "jsonlines",
+    "instance_id": "jsonlines",
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/jsonlines:1.0",
+    "image_id": "sha256:53d4f953222214651e979d00d81b8b10af86adec9a24982be0ce95e5ece2c246",
+    "architecture": "amd64",
+    "workspace": "/workspace",
+    "python": "/usr/local/bin/python",
+    "path": "/usr/local/bin:/usr/local/sbin:/usr/sbin:/usr/bin:/sbin:/bin",
+    "pythonpath": "/workspace",
+    "prompt_source": "/Users/sigma2331/Desktop/代码/reference_bench/audit/tasks/nl2-jsonlines/start.md",
+    "prompt_sha256": "f50c66a0fcfbc47dea028d488f2c139734bde45e562addb60c63857563bb390c",
+    "record_source": "/Users/sigma2331/Desktop/代码/reference_bench/audit/tasks/nl2-jsonlines/record.json",
+    "tests": [
+      "tests"
+    ],
+    "install": true,
+    "reference_kind": "historical_generated_implementation_with_control_only_install_metadata",
+    "command_timeout": 120,
+    "agent_timeout": 1800,
+    "verifier_timeout": 600,
+    "starter_sha256": "357f5aacd5804c6d4a63c5fda9a0e337c81da575be7a5a5f9667f38e60be8e29",
+    "trusted_sha256": "21affa1fff1122d81e56cc36adcada2c4d3d959ca111083e3f234ee5eba8d9f0",
+    "adaptations": [
+      "offline custom MCP command tool; source/hidden tests staged independently",
+      "git history omitted to prevent reference leakage; caches omitted",
+      "test-file execution covers supplied F2P/P2P; not original trajectory evaluator"
+    ],
+    "preflight": {
+      "initial_reward": 0,
+      "reference_reward": 1,
+      "passed": true,
+      "checked_at": "2026-11-26T08:15:19.336927+00:00",
+      "reference_kind": "historical_generated_implementation_with_control_only_install_metadata"
+    }
+  },
+  "nl2-retrying": {
+    "id": "nl2-retrying",
+    "benchmark": "NL2RepoBench",
+    "package": "retrying",
+    "instance_id": "retrying",
+    "image": "ghcr.io/multimodal-art-projection/nl2repobench/retrying:1.0",
+    "image_id": "sha256:1302235420db9d34955c42273ebaf23df8bbee31ceeaf3c336347f54b64146fe",
+    "architecture": "amd64",
+    "workspace": "/workspace",
+    "python": "/usr/local/bin/python",
+    "path": "/usr/local/bin:/usr/local/sbin:/usr/sbin:/usr/bin:/sbin:/bin",
+    "pythonpath": "/workspace",
+    "prompt_source": "/Users/sigma2331/Desktop/代码/reference_bench/audit/tasks/nl2-retrying/start.md",
+    "prompt_sha256": "cd41306283b97f81d9cb8ec14985b47acf973dea92f492b53a4e1aaa796a4168",
+    "record_source": "/Users/sigma2331/Desktop/代码/reference_bench/audit/tasks/nl2-retrying/record.json",
+    "tests": [
+      "test_retrying.py"
+    ],
+    "install": true,
+    "reference_kind": "historical_generated_implementation_with_control_only_install_metadata",
+    "command_timeout": 120,
+    "agent_timeout": 1800,
+    "verifier_timeout": 600,
+    "starter_sha256": "357f5aacd5804c6d4a63c5fda9a0e337c81da575be7a5a5f9667f38e60be8e29",
+    "trusted_sha256": "9778534efaaa56a697c49ca2b2321f08446ad0ce32c07f4f7daeb52d09769d5d",
+    "adaptations": [
+      "offline custom MCP command tool; source/hidden tests staged independently",
+      "git history omitted to prevent reference leakage; caches omitted",
+      "test-file execution covers supplied F2P/P2P; not original trajectory evaluator"
+    ],
+    "preflight": {
+      "initial_reward": 0,
+      "reference_reward": 1,
+      "passed": true,
+      "checked_at": "2026-11-26T08:15:22.561828+00:00",
+      "reference_kind": "historical_generated_implementation_with_control_only_install_metadata"
+    }
+  },
+  "feature-packaging": {
+    "id": "feature-packaging",
+    "benchmark": "FeatureBench V1.1",
+    "package": "packaging",
+    "instance_id": "pypa__packaging.013f3b03.test_metadata.e00b5801.lv1",
+    "image": "agent-loop-real-packaging:20261126",
+    "image_id": "sha256:b4ba89e057e76a6d181a666a1ccafbae57fc711bae6a657c9cecd3506fc32476",
+    "architecture": "arm64",
+    "workspace": "/testbed",
+    "python": "/opt/pytest-proj/.venv/bin/python",
+    "path": "/opt/pytest-proj/.venv/bin:/usr/local/bin:/usr/bin:/bin",
+    "pythonpath": "/testbed/src",
+    "prompt_source": "/Users/sigma2331/Desktop/代码/reference_bench/audit/tasks/feature-packaging/prompt.md",
+    "prompt_sha256": "edcbc8a3c7e2c4783f1a866612ddb4185d6c844eb3e28c9f4a909844dbc409c0",
+    "record_source": "/Users/sigma2331/Desktop/代码/reference_bench/audit/tasks/feature-packaging/record.json",
+    "tests": [
+      "tests/test_metadata.py",
+      "tests/test_tags.py",
+      "tests/test_specifiers.py",
+      "tests/test_markers.py",
+      "tests/test_structures.py",
+      "tests/test_musllinux.py"
+    ],
+    "install": false,
+    "reference_kind": "original_complete_base_before_official_mask",
+    "command_timeout": 120,
+    "agent_timeout": 1800,
+    "verifier_timeout": 600,
+    "starter_sha256": "c5ccf5192f49d81cc12e2ea59af47123a09929b505b2327eab478f6e06e737ae",
+    "trusted_sha256": "c91e9c317ef67a91488fab857527dace231629a7c4b8e8ddb8b9ee103f16cc8c",
+    "adaptations": [
+      "offline custom MCP command tool; source/hidden tests staged independently",
+      "git history omitted to prevent reference leakage; caches omitted",
+      "test-file execution covers supplied F2P/P2P; not original trajectory evaluator"
+    ],
+    "preflight": {
+      "initial_reward": 0,
+      "reference_reward": 1,
+      "passed": true,
+      "checked_at": "2026-11-26T08:15:32.379756+00:00",
+      "reference_kind": "original_complete_base_before_official_mask"
+    }
+  },
+  "evo-requests": {
+    "id": "evo-requests",
+    "benchmark": "SWE-EVO",
+    "package": "requests",
+    "instance_id": "psf__requests_v2.27.0_v2.27.1",
+    "image": "reference-bench-audit-evo-requests:20261126",
+    "image_id": "sha256:3bab2a3b7a93d9cfe85af44dffeeedc876e77720b821963e9dca0f75d17a86fa",
+    "architecture": "amd64",
+    "workspace": "/testbed",
+    "python": "/opt/miniconda3/envs/testbed/bin/python",
+    "path": "/opt/miniconda3/envs/testbed/bin:/usr/local/bin:/usr/bin:/bin",
+    "pythonpath": "/testbed",
+    "prompt_source": "/Users/sigma2331/Desktop/代码/reference_bench/audit/tasks/evo-requests/prompt.md",
+    "prompt_sha256": "520a74dd2bfc5a9e5166012168968d36dd87344d6571ca2f6051179d48c3d184",
+    "record_source": "/Users/sigma2331/Desktop/代码/reference_bench/audit/tasks/evo-requests/record.json",
+    "tests": [
+      "tests/test_utils.py"
+    ],
+    "install": false,
+    "reference_kind": "dataset_gold_patch",
+    "command_timeout": 120,
+    "agent_timeout": 1800,
+    "verifier_timeout": 600,
+    "starter_sha256": "a47aee2b02b06aed34ca948091659bc7a420acdd5f588f105aabcb2e833843f0",
+    "trusted_sha256": "24a0434a6744b17871c50c7a30d71e76b9c7153a2b82d6ad51530e04230eb4b0",
+    "adaptations": [
+      "offline custom MCP command tool; source/hidden tests staged independently",
+      "git history omitted to prevent reference leakage; caches omitted",
+      "test-file execution covers supplied F2P/P2P; not original trajectory evaluator"
+    ],
+    "preflight": {
+      "initial_reward": 0,
+      "reference_reward": 1,
+      "passed": true,
+      "checked_at": "2026-11-26T08:15:34.561325+00:00",
+      "reference_kind": "dataset_gold_patch"
+    }
+  },
+  "feature-sympy-nullspace": {
+    "id": "feature-sympy-nullspace",
+    "benchmark": "FeatureBench V1.1",
+    "package": "sympy",
+    "instance_id": "sympy__sympy.c1097516.test_nullspace.f14fc970.lv1",
+    "base_commit": "c1097516c793b0364c4f3fe2eeb66b15a94eedfd",
+    "image": "agent-loop-real-sympy:20261126",
+    "image_id": "sha256:5e52a7fd61d66cece6812d07b02f86149ec5ad8bd736c1d5a922551d88dc88d8",
+    "architecture": "arm64",
+    "workspace": "/testbed",
+    "python": "/opt/pytest-proj/.venv/bin/python",
+    "path": "/opt/pytest-proj/.venv/bin:/usr/local/bin:/usr/bin:/bin",
+    "pythonpath": "/testbed",
+    "prompt_source": "/Users/sigma2331/Desktop/代码/agent-loop-bench/tasks/pilot/feature-sympy-nullspace/instruction.md",
+    "prompt_sha256": "88a7d7b9ff5a853b3cbe893ce23ab6391f606824372653430227f4ceee288ef0",
+    "record_source": "/Users/sigma2331/Desktop/代码/agent-loop-bench/tasks/pilot/feature-sympy-nullspace/intake.json",
+    "tests": [
+      "sympy/polys/matrices/tests/test_nullspace.py",
+      "sympy/series/tests/test_kauers.py",
+      "sympy/codegen/tests/test_cxxnodes.py",
+      "sympy/parsing/tests/test_mathematica.py",
+      "sympy/matrices/expressions/tests/test_inverse.py",
+      "sympy/simplify/tests/test_rewrite.py"
+    ],
+    "install": false,
+    "reference_kind": "original_complete_base_before_official_mask",
+    "command_timeout": 120,
+    "agent_timeout": 2400,
+    "verifier_timeout": 600,
+    "starter_sha256": "37f499ca0f4eb2bfa19312113fdd416481b4dd351b913334ad463566119efc28",
+    "trusted_sha256": "ec0568b692a6a7d6fb9e9dc872d2fa1aab362d04b438c5b2e7cb80dd70e49b58",
+    "preflight": {
+      "initial_reward": 0,
+      "reference_reward": 1,
+      "passed": true,
+      "checked_at": "2026-11-26T08:22:43.250222+00:00",
+      "reference_kind": "original_complete_base_before_official_mask"
+    },
+    "adaptations": [
+      "native ARM64 reconstructed Python environment; dependency versions frozen in image",
+      "original Lv1 mask and F2P deletion; hidden tests restored only in separate verifier",
+      "git history omitted; custom offline command MCP tool; original test files/criteria retained"
+    ]
+  },
+  "feature-sympy-inverse": {
+    "id": "feature-sympy-inverse",
+    "benchmark": "FeatureBench V1.1",
+    "package": "sympy",
+    "instance_id": "sympy__sympy.c1097516.test_inverse.c240ffe7.lv1",
+    "base_commit": "c1097516c793b0364c4f3fe2eeb66b15a94eedfd",
+    "image": "agent-loop-real-sympy:20261126",
+    "image_id": "sha256:5e52a7fd61d66cece6812d07b02f86149ec5ad8bd736c1d5a922551d88dc88d8",
+    "architecture": "arm64",
+    "workspace": "/testbed",
+    "python": "/opt/pytest-proj/.venv/bin/python",
+    "path": "/opt/pytest-proj/.venv/bin:/usr/local/bin:/usr/bin:/bin",
+    "pythonpath": "/testbed",
+    "prompt_source": "/Users/sigma2331/Desktop/代码/agent-loop-bench/tasks/pilot/feature-sympy-inverse/instruction.md",
+    "prompt_sha256": "b37f91d74d0dc027f6b5daab933f5313c92c978f0080c49a50377aefb331ff7d",
+    "record_source": "/Users/sigma2331/Desktop/代码/agent-loop-bench/tasks/pilot/feature-sympy-inverse/intake.json",
+    "tests": [
+      "sympy/polys/matrices/tests/test_inverse.py",
+      "sympy/matrices/tests/test_normalforms.py",
+      "sympy/plotting/intervalmath/tests/test_interval_functions.py",
+      "sympy/functions/special/tests/test_spherical_harmonics.py",
+      "sympy/polys/tests/test_galoistools.py",
+      "sympy/core/tests/test_constructor_postprocessor.py"
+    ],
+    "install": false,
+    "reference_kind": "original_complete_base_before_official_mask",
+    "command_timeout": 120,
+    "agent_timeout": 2400,
+    "verifier_timeout": 600,
+    "starter_sha256": "f4baeb98de65eb8e47a9808c93a29af3704058e2a12abb7c5bd936a4dee2eb15",
+    "trusted_sha256": "310b41973fd20ae4ac17d3fdd122312bd7eb3086d279cffc4520bca2b13cb1bf",
+    "preflight": {
+      "initial_reward": 0,
+      "reference_reward": 1,
+      "passed": true,
+      "checked_at": "2026-11-26T08:22:48.487798+00:00",
+      "reference_kind": "original_complete_base_before_official_mask"
+    },
+    "adaptations": [
+      "native ARM64 reconstructed Python environment; dependency versions frozen in image",
+      "original Lv1 mask and F2P deletion; hidden tests restored only in separate verifier",
+      "git history omitted; custom offline command MCP tool; original test files/criteria retained"
+    ]
+  },
+  "feature-sympy-puiseux": {
+    "id": "feature-sympy-puiseux",
+    "benchmark": "FeatureBench V1.1",
+    "package": "sympy",
+    "instance_id": "sympy__sympy.c1097516.test_puiseux.cd575f09.lv1",
+    "base_commit": "c1097516c793b0364c4f3fe2eeb66b15a94eedfd",
+    "image": "agent-loop-real-sympy:20261126",
+    "image_id": "sha256:5e52a7fd61d66cece6812d07b02f86149ec5ad8bd736c1d5a922551d88dc88d8",
+    "architecture": "arm64",
+    "workspace": "/testbed",
+    "python": "/opt/pytest-proj/.venv/bin/python",
+    "path": "/opt/pytest-proj/.venv/bin:/usr/local/bin:/usr/bin:/bin",
+    "pythonpath": "/testbed",
+    "prompt_source": "/Users/sigma2331/Desktop/代码/agent-loop-bench/tasks/pilot/feature-sympy-puiseux/instruction.md",
+    "prompt_sha256": "5c8b85b1e77ed8176785a6067b096f937feaa4e140b051ecc2564742431b69eb",
+    "record_source": "/Users/sigma2331/Desktop/代码/agent-loop-bench/tasks/pilot/feature-sympy-puiseux/intake.json",
+    "tests": [
+      "sympy/polys/tests/test_puiseux.py",
+      "sympy/core/tests/test_eval.py",
+      "sympy/matrices/expressions/tests/test_companion.py",
+      "sympy/liealgebras/tests/test_type_G.py",
+      "sympy/multipledispatch/tests/test_core.py",
+      "sympy/plotting/intervalmath/tests/test_intervalmath.py"
+    ],
+    "install": false,
+    "reference_kind": "original_complete_base_before_official_mask",
+    "command_timeout": 120,
+    "agent_timeout": 2400,
+    "verifier_timeout": 600,
+    "starter_sha256": "68d86fa635d7aafe684f4cb0d1296e99ad4f925522d7e65cba2bedd447261845",
+    "trusted_sha256": "e422683f8027381de62d64365eddb3f7adc567a5db53978a5a0bbdc8f29a2ba6",
+    "preflight": {
+      "initial_reward": 0,
+      "reference_reward": 1,
+      "passed": true,
+      "checked_at": "2026-11-26T08:22:52.783796+00:00",
+      "reference_kind": "original_complete_base_before_official_mask"
+    },
+    "adaptations": [
+      "native ARM64 reconstructed Python environment; dependency versions frozen in image",
+      "original Lv1 mask and F2P deletion; hidden tests restored only in separate verifier",
+      "git history omitted; custom offline command MCP tool; original test files/criteria retained"
+    ]
+  },
+  "feature-sympy-smtlib": {
+    "id": "feature-sympy-smtlib",
+    "benchmark": "FeatureBench V1.1",
+    "package": "sympy",
+    "instance_id": "sympy__sympy.c1097516.test_smtlib.69d52b90.lv1",
+    "base_commit": "c1097516c793b0364c4f3fe2eeb66b15a94eedfd",
+    "image": "agent-loop-real-sympy:20261126",
+    "image_id": "sha256:5e52a7fd61d66cece6812d07b02f86149ec5ad8bd736c1d5a922551d88dc88d8",
+    "architecture": "arm64",
+    "workspace": "/testbed",
+    "python": "/opt/pytest-proj/.venv/bin/python",
+    "path": "/opt/pytest-proj/.venv/bin:/usr/local/bin:/usr/bin:/bin",
+    "pythonpath": "/testbed",
+    "prompt_source": "/Users/sigma2331/Desktop/代码/agent-loop-bench/tasks/pilot/feature-sympy-smtlib/instruction.md",
+    "prompt_sha256": "0bacea645bd01ddde674f8e7552d75d8d9d5472ff5da25702f62a500d6324260",
+    "record_source": "/Users/sigma2331/Desktop/代码/agent-loop-bench/tasks/pilot/feature-sympy-smtlib/intake.json",
+    "tests": [
+      "sympy/printing/tests/test_smtlib.py",
+      "sympy/combinatorics/tests/test_partitions.py",
+      "sympy/ntheory/tests/test_digits.py",
+      "sympy/matrices/expressions/tests/test_matmul.py",
+      "sympy/physics/quantum/tests/test_operator.py",
+      "sympy/core/tests/test_traversal.py"
+    ],
+    "install": false,
+    "reference_kind": "original_complete_base_before_official_mask",
+    "command_timeout": 120,
+    "agent_timeout": 2400,
+    "verifier_timeout": 600,
+    "starter_sha256": "0e1f9008b1184323f9f27909e42bac03dab1c16f475c9bb4d1102f72acd29aff",
+    "trusted_sha256": "43afba50992c93b410d8eb9e40bcb8041a146b61cddb5e5c732217c9b81402e1",
+    "preflight": {
+      "initial_reward": 0,
+      "reference_reward": 1,
+      "passed": true,
+      "checked_at": "2026-11-26T08:22:57.879002+00:00",
+      "reference_kind": "original_complete_base_before_official_mask"
+    },
+    "adaptations": [
+      "native ARM64 reconstructed Python environment; dependency versions frozen in image",
+      "original Lv1 mask and F2P deletion; hidden tests restored only in separate verifier",
+      "git history omitted; custom offline command MCP tool; original test files/criteria retained"
+    ]
+  },
+  "feature-fastapi": {
+    "id": "feature-fastapi",
+    "benchmark": "FeatureBench V1.1",
+    "package": "fastapi",
+    "instance_id": "fastapi__fastapi.02e108d1.test_compat.71e8518f.lv1",
+    "base_commit": "02e108d1663149faac4156dd23595cbdf74287c2",
+    "image": "agent-loop-real-fastapi-fixed:20261126",
+    "image_id": "sha256:3d658d16a17fa809a4115bf34e84cc4c74d6a5388c182239b6d14c38a0f06941",
+    "architecture": "arm64",
+    "workspace": "/testbed",
+    "python": "/opt/pytest-proj/.venv/bin/python",
+    "path": "/opt/pytest-proj/.venv/bin:/usr/local/bin:/usr/bin:/bin",
+    "pythonpath": "/testbed",
+    "prompt_source": "/Users/sigma2331/Desktop/代码/reference_bench/audit/tasks/feature-fastapi/prompt.md",
+    "prompt_sha256": "1bd0c3c13a250dc16785fb339106d5e7eb5352ad42d3f2b14d14214d84bb6701",
+    "record_source": "/Users/sigma2331/Desktop/代码/reference_bench/audit/tasks/feature-fastapi/record.json",
+    "tests": [
+      "tests/test_compat.py",
+      "tests/test_enforce_once_required_parameter.py",
+      "tests/test_tutorial/test_dependencies/test_tutorial008e.py",
+      "tests/test_tutorial/test_security/test_tutorial006.py",
+      "tests/test_tutorial/test_response_model/test_tutorial004.py",
+      "tests/test_tutorial/test_query_params_str_validations/test_tutorial014.py"
+    ],
+    "install": false,
+    "reference_kind": "original_complete_base_before_official_mask",
+    "command_timeout": 120,
+    "agent_timeout": 2400,
+    "verifier_timeout": 1200,
+    "starter_sha256": "d9ff63dd42cf2ac43e3fbeff4fa5ada071e0001dcab2bd3b8ad64b3b0d60c3b6",
+    "trusted_sha256": "7d270cb3c7ea9658ff0116d934a63b11f2208b5ebb6115713b197623d73d2818",
+    "adaptations": [
+      "native ARM64 environment rebuilt from original dependency constraints; installed reference package removed",
+      "original masked start; hidden F2P tests restored only in independent verifier; git history omitted",
+      "AnyIO pinned to 4.9.0, within original constraints: newer version deprecation warnings broke unchanged reference tests"
+    ],
+    "preflight": {
+      "initial_reward": 0,
+      "reference_reward": 1,
+      "passed": true,
+      "checked_at": "2026-11-26T08:29:08.248303+00:00",
+      "reference_kind": "original_complete_base_before_official_mask"
+    }
+  }
+}

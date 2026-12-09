@@ -1,0 +1,30 @@
+{
+  "started_at": "2026-11-26T08:09:02Z",
+  "deadline_utc": "2026-11-26T16:09:02Z",
+  "max_gpt_runs": 15,
+  "max_gpt_distinct_tasks": 10,
+  "max_deepseek_runs": 3,
+  "budget_per_run": 50,
+  "max_probe_attempts": 50,
+  "gpt_model": "gpt-6.1-sol",
+  "reasoning_effort": "medium",
+  "paid_openai_api": false,
+  "deepseek_harness": "claude-code",
+  "cleanup_after_each_run": true,
+  "planned_comparison_sources": [
+    "NL2RepoBench",
+    "FeatureBench V1.1",
+    "SWE-EVO"
+  ],
+  "status": "completed",
+  "authorized_max_gpt_runs": 15,
+  "reserved_gpt_runs": 0,
+  "reservation_reason": "Reserve the final authorized slot for a broader Conan release task if its controls pass; otherwise use the originally planned final packaging repeat. No active trial budget changes.",
+  "reservation_resolution": "Conan image unavailable after bounded official/mirror attempts; no model trial. Release the final slot for the original packaging repeat.",
+  "finished_at": "2026-11-26T09:36:19.179763+00:00",
+  "valid_gpt_trials": 14,
+  "gpt_infrastructure_invalid": 1,
+  "distinct_gpt_tasks": 9,
+  "gpt_repeats": 5,
+  "valid_deepseek_trials": 3
+}
