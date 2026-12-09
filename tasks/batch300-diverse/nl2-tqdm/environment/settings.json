@@ -1,0 +1,10 @@
+{
+  "distribution_names": [
+    "tqdm"
+  ],
+  "module_names": [
+    "tqdm"
+  ],
+  "test_roots": [],
+  "require_modules": []
+}

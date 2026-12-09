@@ -1,0 +1,53 @@
+{
+  "task_id": "nl2-structlog",
+  "instance_id": "structlog",
+  "original_instance_id": "structlog",
+  "benchmark": "NL2RepoBench",
+  "repository": "structlog",
+  "repository_family": "structlog",
+  "task_path": "tasks/batch300-diverse/nl2-structlog",
+  "task_form": "from_scratch",
+  "difficulty": "hard",
+  "difficulty_confidence": "medium",
+  "difficulty_basis": "结构化处理、上下文绑定、上下文变量、日志输出及标准库边界联动",
+  "goal": "实现领域日志上下文、处理链和标准库整合",
+  "category_ids": [
+    "OPS",
+    "OPS.system_management",
+    "OPS.system_management.observability"
+  ],
+  "reference_available": false,
+  "reference_kind": "unavailable",
+  "preflight_status": "static_checked_runtime_pending",
+  "reference_evidence": "not_replayed",
+  "selection_status": "static_candidate",
+  "model_calls": 0,
+  "source_revision": "781a1da1ee41fb8edb0bed22f586d69111610edf",
+  "source_links": {
+    "dataset": "https://github.com/multimodal-art-projection/NL2RepoBench/tree/781a1da1ee41fb8edb0bed22f586d69111610edf/test_files/structlog",
+    "environment": "ghcr.io/multimodal-art-projection/nl2repobench/structlog:1.0"
+  },
+  "source_files_sha256": {
+    "start.md": "d69a35a2f63112b77684d50d57662d6a5a4312650e94a700934f9f841033a4e2",
+    "test_case_count.txt": "43d244581aa23a744de9d775979165eb226a80e2cce6c0d0885412c9b6a0dbdf",
+    "test_commands.json": "438907353a3eaf0bb276739880af1682b7f993427352270b9fdfd8a3a2607487",
+    "test_files.json": "af7f0b2bd342822f2fa8e6a9fda610570f911f30d3108379ea4184c0866727c3"
+  },
+  "instruction_sha256": "d69a35a2f63112b77684d50d57662d6a5a4312650e94a700934f9f841033a4e2",
+  "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/structlog@sha256:ad5c6ff2b6ddd2a7f463b9e31dcd8c201e6f17092eb9c28cd77a4c62421d9d1b",
+  "official_test_paths": [
+    "tests"
+  ],
+  "official_test_commands": [
+    "pip install -e .",
+    "pip install colorama",
+    "pytest --continue-on-collection-errors tests"
+  ],
+  "test_evidence": "official path list plus OCI manifest; tests seal during separate verifier image build",
+  "verification_status": "Harbor 0.26.0 config syntax checked, no image build or score run",
+  "category_labels": [
+    "安全、身份与运维",
+    "主机与系统管理",
+    "日志、指标与错误报告"
+  ]
+}

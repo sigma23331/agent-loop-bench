@@ -1,0 +1,53 @@
+{
+  "task_id": "nl2-tqdm",
+  "instance_id": "tqdm",
+  "original_instance_id": "tqdm",
+  "benchmark": "NL2RepoBench",
+  "repository": "tqdm",
+  "repository_family": "tqdm",
+  "task_path": "tasks/batch300-diverse/nl2-tqdm",
+  "task_form": "from_scratch",
+  "difficulty": "hard",
+  "difficulty_confidence": "medium",
+  "difficulty_basis": "迭代、显示刷新、终端格式、嵌套和并发输出共同约束",
+  "goal": "实现同步与异步进度显示工具并适配多类输入",
+  "category_ids": [
+    "UTIL",
+    "UTIL.structures",
+    "UTIL.structures.iterator_composition"
+  ],
+  "reference_available": false,
+  "reference_kind": "unavailable",
+  "preflight_status": "static_checked_runtime_pending",
+  "reference_evidence": "not_replayed",
+  "selection_status": "static_candidate",
+  "model_calls": 0,
+  "source_revision": "781a1da1ee41fb8edb0bed22f586d69111610edf",
+  "source_links": {
+    "dataset": "https://github.com/multimodal-art-projection/NL2RepoBench/tree/781a1da1ee41fb8edb0bed22f586d69111610edf/test_files/tqdm",
+    "environment": "ghcr.io/multimodal-art-projection/nl2repobench/tqdm:1.0"
+  },
+  "source_files_sha256": {
+    "start.md": "1199ab663bdcdd17ac1f52f2684a8edbae888632f681f17e5a3c22a1927446e0",
+    "test_case_count.txt": "8d27ba37c5d810106b55f3fd6cdb35842007e88754184bfc0e6035f9bcede633",
+    "test_commands.json": "ccc37dad9fe1316318ddf68cc35185ef819de9be9084e9fa9d04462094c409c7",
+    "test_files.json": "af7f0b2bd342822f2fa8e6a9fda610570f911f30d3108379ea4184c0866727c3"
+  },
+  "instruction_sha256": "1199ab663bdcdd17ac1f52f2684a8edbae888632f681f17e5a3c22a1927446e0",
+  "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/tqdm@sha256:75c3dba71f588b7022445fcefc59ba03163a8161ca5e4ba9dcc556a8f5403fa9",
+  "official_test_paths": [
+    "tests"
+  ],
+  "official_test_commands": [
+    "echo \"__version__ = '0.0.1'\" > tqdm/version.py",
+    "SETUPTOOLS_SCM_PRETEND_VERSION_FOR_TQDM=0.0.1 pip install -e .",
+    "pytest --continue-on-collection-errors tests"
+  ],
+  "test_evidence": "official path list plus OCI manifest; tests seal during separate verifier image build",
+  "verification_status": "Harbor 0.26.0 config syntax checked, no image build or score run",
+  "category_labels": [
+    "通用工具、配置与数据结构",
+    "数据结构与函数工具",
+    "迭代器组合"
+  ]
+}
