@@ -1,0 +1,52 @@
+{
+  "task_id": "nl2-pytest-cov",
+  "instance_id": "pytest-cov",
+  "original_instance_id": "pytest-cov",
+  "benchmark": "NL2RepoBench",
+  "repository": "pytest-cov",
+  "repository_family": "pytest-cov",
+  "task_path": "tasks/batch300-diverse/nl2-pytest-cov",
+  "task_form": "from_scratch",
+  "difficulty": "medium",
+  "difficulty_confidence": "medium",
+  "difficulty_basis": "插件钩子、覆盖率子进程状态与输出报告有多项要求",
+  "goal": "实现 pytest 覆盖率收集、整合及报告插件",
+  "category_ids": [
+    "DEV",
+    "DEV.testing",
+    "DEV.testing.pytest_plugins"
+  ],
+  "reference_available": false,
+  "reference_kind": "unavailable",
+  "preflight_status": "static_checked_runtime_pending",
+  "reference_evidence": "not_replayed",
+  "selection_status": "static_candidate",
+  "model_calls": 0,
+  "source_revision": "781a1da1ee41fb8edb0bed22f586d69111610edf",
+  "source_links": {
+    "dataset": "https://github.com/multimodal-art-projection/NL2RepoBench/tree/781a1da1ee41fb8edb0bed22f586d69111610edf/test_files/pytest-cov",
+    "environment": "ghcr.io/multimodal-art-projection/nl2repobench/pytest-cov:1.0"
+  },
+  "source_files_sha256": {
+    "start.md": "28d199700f71a8c33781e5893aadcb0e7e5757efd183dcdf97aa3080e5d71f85",
+    "test_case_count.txt": "52f11620e397f867b7d9f19e48caeb64658356a6b5d17138c00dd9feaf5d7ad6",
+    "test_commands.json": "3bd822b96ae432d75e8a3d09a40c856f17f3164f200f1eb0fee6b684be49ace9",
+    "test_files.json": "af7f0b2bd342822f2fa8e6a9fda610570f911f30d3108379ea4184c0866727c3"
+  },
+  "instruction_sha256": "28d199700f71a8c33781e5893aadcb0e7e5757efd183dcdf97aa3080e5d71f85",
+  "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/pytest-cov@sha256:23e86c9c10233b812adfd98ec44c5847499c5e12e04e38f50dc90a3115513c18",
+  "official_test_paths": [
+    "tests"
+  ],
+  "official_test_commands": [
+    "pip install -e .",
+    "pytest --continue-on-collection-errors tests"
+  ],
+  "test_evidence": "official path list plus OCI manifest; tests seal during separate verifier image build",
+  "verification_status": "Harbor 0.26.0 config syntax checked, no image build or score run",
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "测试工具",
+    "pytest 插件与 fixture"
+  ]
+}

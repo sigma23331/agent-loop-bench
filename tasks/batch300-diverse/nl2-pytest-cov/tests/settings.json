@@ -1,0 +1,12 @@
+{
+  "distribution_names": [
+    "pytest-cov"
+  ],
+  "module_names": [
+    "pytest_cov"
+  ],
+  "test_roots": [
+    "tests"
+  ],
+  "require_modules": []
+}

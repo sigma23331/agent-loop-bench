@@ -1,0 +1,52 @@
+{
+  "task_id": "nl2-pysondb-v2",
+  "instance_id": "pysondb-v2",
+  "original_instance_id": "pysondb-v2",
+  "benchmark": "NL2RepoBench",
+  "repository": "pysondb-v2",
+  "repository_family": "pysondb",
+  "task_path": "tasks/batch300-diverse/nl2-pysondb-v2",
+  "task_form": "from_scratch",
+  "difficulty": "medium",
+  "difficulty_confidence": "medium",
+  "difficulty_basis": "记录标识、数据写入和条件过滤与数据格式相互约束",
+  "goal": "实现 JSON 文件数据存储及 CRUD 查询接口",
+  "category_ids": [
+    "DATA",
+    "DATA.database",
+    "DATA.database.document"
+  ],
+  "reference_available": false,
+  "reference_kind": "unavailable",
+  "preflight_status": "static_checked_runtime_pending",
+  "reference_evidence": "not_replayed",
+  "selection_status": "static_candidate",
+  "model_calls": 0,
+  "source_revision": "781a1da1ee41fb8edb0bed22f586d69111610edf",
+  "source_links": {
+    "dataset": "https://github.com/multimodal-art-projection/NL2RepoBench/tree/781a1da1ee41fb8edb0bed22f586d69111610edf/test_files/pysondb-v2",
+    "environment": "ghcr.io/multimodal-art-projection/nl2repobench/pysondb-v2:1.0"
+  },
+  "source_files_sha256": {
+    "start.md": "fd2fa6e725737db82dda186719deab5b93326fbf4a34e74d691818225194a09d",
+    "test_case_count.txt": "7b1a278f5abe8e9da907fc9c29dfd432d60dc76e17b0fabab659d2a508bc65c4",
+    "test_commands.json": "3bd822b96ae432d75e8a3d09a40c856f17f3164f200f1eb0fee6b684be49ace9",
+    "test_files.json": "af7f0b2bd342822f2fa8e6a9fda610570f911f30d3108379ea4184c0866727c3"
+  },
+  "instruction_sha256": "fd2fa6e725737db82dda186719deab5b93326fbf4a34e74d691818225194a09d",
+  "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/pysondb-v2@sha256:d54c22d710aaf1dbb3aee8894536e2fc3ca26b685c10a427f9b175b4d81e3c96",
+  "official_test_paths": [
+    "tests"
+  ],
+  "official_test_commands": [
+    "pip install -e .",
+    "pytest --continue-on-collection-errors tests"
+  ],
+  "test_evidence": "official path list plus OCI manifest; tests seal during separate verifier image build",
+  "verification_status": "Harbor 0.26.0 config syntax checked, no image build or score run",
+  "category_labels": [
+    "数据库与存储",
+    "数据库",
+    "文档数据库"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "distribution_names": [
+    "pysondb",
+    "pysondb-v2"
+  ],
+  "module_names": [
+    "pysondb"
+  ],
+  "test_roots": [
+    "tests"
+  ],
+  "require_modules": []
+}
