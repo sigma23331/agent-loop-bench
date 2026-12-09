@@ -1,0 +1,54 @@
+{
+  "task_id": "nl2-pytz",
+  "instance_id": "pytz",
+  "original_instance_id": "pytz",
+  "benchmark": "NL2RepoBench",
+  "repository": "pytz",
+  "repository_family": "pytz",
+  "task_path": "tasks/batch300-diverse/nl2-pytz",
+  "task_form": "from_scratch",
+  "difficulty": "medium",
+  "difficulty_confidence": "medium",
+  "difficulty_basis": "本地化、日期歧义、缓存与时区数据来源结合",
+  "goal": "实现 IANA 时区对象与夏令时转换",
+  "category_ids": [
+    "SCI",
+    "SCI.expressions",
+    "SCI.expressions.timezone_calculations"
+  ],
+  "reference_available": false,
+  "reference_kind": "unavailable",
+  "preflight_status": "static_checked_runtime_pending",
+  "reference_evidence": "not_replayed",
+  "selection_status": "static_candidate",
+  "model_calls": 0,
+  "source_revision": "781a1da1ee41fb8edb0bed22f586d69111610edf",
+  "source_links": {
+    "dataset": "https://github.com/multimodal-art-projection/NL2RepoBench/tree/781a1da1ee41fb8edb0bed22f586d69111610edf/test_files/pytz",
+    "environment": "ghcr.io/multimodal-art-projection/nl2repobench/pytz:1.0"
+  },
+  "source_files_sha256": {
+    "start.md": "986a8594ad31d3d9bff50286577e64630aa0192c920c92d6cfe3808fa683caee",
+    "test_case_count.txt": "0a2d643bfd24a028cd236e76575d828424ccffbfa47392bd09d8ca9dc85e2f8d",
+    "test_commands.json": "5a982a7dd0169d20187d318a3d35c2ce7ffb71942304590e6f80c35583add88d",
+    "test_files.json": "335706fd1e2fc4ee38bd1660a213bcf55d9f041c1a98cb716a880ff4e5230480"
+  },
+  "instruction_sha256": "986a8594ad31d3d9bff50286577e64630aa0192c920c92d6cfe3808fa683caee",
+  "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/pytz@sha256:c331cc311b7112b55f66e0eaa505f6a6e63fc97a40e963c5a4b21900341477fc",
+  "official_test_paths": [
+    "src/pytz/tests/test_docs.py",
+    "src/pytz/tests/test_lazy.py",
+    "src/pytz/tests/test_tzinfo.py",
+    "test_zdump.py"
+  ],
+  "official_test_commands": [
+    "pytest --continue-on-collection-errors -v"
+  ],
+  "test_evidence": "official path list plus OCI manifest; tests seal during separate verifier image build",
+  "verification_status": "Harbor 0.26.0 config syntax checked, no image build or score run",
+  "category_labels": [
+    "科学计算、数据分析与处理",
+    "数值表达式与计算",
+    "时区与日期转换"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "distribution_names": [
+    "rich-click"
+  ],
+  "module_names": [
+    "rich_click"
+  ],
+  "test_roots": [],
+  "require_modules": [
+    "click"
+  ]
+}

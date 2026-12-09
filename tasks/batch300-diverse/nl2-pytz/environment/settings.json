@@ -1,0 +1,10 @@
+{
+  "distribution_names": [
+    "pytz"
+  ],
+  "module_names": [
+    "pytz"
+  ],
+  "test_roots": [],
+  "require_modules": []
+}

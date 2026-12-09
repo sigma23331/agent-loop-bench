@@ -1,0 +1,13 @@
+{
+  "distribution_names": [
+    "fastvector",
+    "pythonprojecttemplate"
+  ],
+  "module_names": [
+    "fastvector"
+  ],
+  "test_roots": [
+    "tests"
+  ],
+  "require_modules": []
+}

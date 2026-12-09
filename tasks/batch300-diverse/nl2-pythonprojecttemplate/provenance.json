@@ -1,0 +1,52 @@
+{
+  "task_id": "nl2-pythonprojecttemplate",
+  "instance_id": "pythonprojecttemplate",
+  "original_instance_id": "pythonprojecttemplate",
+  "benchmark": "NL2RepoBench",
+  "repository": "pythonprojecttemplate",
+  "repository_family": "fastvector",
+  "task_path": "tasks/batch300-diverse/nl2-pythonprojecttemplate",
+  "task_form": "from_scratch",
+  "difficulty": "easy",
+  "difficulty_confidence": "medium",
+  "difficulty_basis": "二维运算和少量向量接口由题目明确给出",
+  "goal": "构造打包完整的 FastVector 二维向量运算项目",
+  "category_ids": [
+    "SCI",
+    "SCI.expressions",
+    "SCI.expressions.array_computation"
+  ],
+  "reference_available": false,
+  "reference_kind": "unavailable",
+  "preflight_status": "static_checked_runtime_pending",
+  "reference_evidence": "not_replayed",
+  "selection_status": "static_candidate",
+  "model_calls": 0,
+  "source_revision": "781a1da1ee41fb8edb0bed22f586d69111610edf",
+  "source_links": {
+    "dataset": "https://github.com/multimodal-art-projection/NL2RepoBench/tree/781a1da1ee41fb8edb0bed22f586d69111610edf/test_files/pythonprojecttemplate",
+    "environment": "ghcr.io/multimodal-art-projection/nl2repobench/pythonprojecttemplate:1.0"
+  },
+  "source_files_sha256": {
+    "start.md": "a0047c55aad89b5bb62223e44a9e35d480af2d63a0d107ed615acf4e6dc5781c",
+    "test_case_count.txt": "76a50887d8f1c2e9301755428990ad81479ee21c25b43215cf524541e0503269",
+    "test_commands.json": "3bd822b96ae432d75e8a3d09a40c856f17f3164f200f1eb0fee6b684be49ace9",
+    "test_files.json": "af7f0b2bd342822f2fa8e6a9fda610570f911f30d3108379ea4184c0866727c3"
+  },
+  "instruction_sha256": "a0047c55aad89b5bb62223e44a9e35d480af2d63a0d107ed615acf4e6dc5781c",
+  "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/pythonprojecttemplate@sha256:a5623b41263e82ee18f602b1cb5b2d511720dfcfd8c8db26d07ebbef97eb8f71",
+  "official_test_paths": [
+    "tests"
+  ],
+  "official_test_commands": [
+    "pip install -e .",
+    "pytest --continue-on-collection-errors tests"
+  ],
+  "test_evidence": "official path list plus OCI manifest; tests seal during separate verifier image build",
+  "verification_status": "Harbor 0.26.0 config syntax checked, no image build or score run",
+  "category_labels": [
+    "科学计算、数据分析与处理",
+    "数值表达式与计算",
+    "数值运算、数组与微分"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "install": false,
+  "pytest_prefix": [],
+  "pytest_args": [
+    "--continue-on-collection-errors",
+    "-v",
+    "src/pytz/tests/test_docs.py",
+    "src/pytz/tests/test_lazy.py",
+    "src/pytz/tests/test_tzinfo.py",
+    "test_zdump.py"
+  ],
+  "installer_env": {},
+  "require_modules": [],
+  "official_commands": [
+    "pytest --continue-on-collection-errors -v"
+  ],
+  "test_roots": [
+    "src/pytz/tests/test_docs.py",
+    "src/pytz/tests/test_lazy.py",
+    "src/pytz/tests/test_tzinfo.py",
+    "test_zdump.py"
+  ],
+  "declared_count": 235
+}
