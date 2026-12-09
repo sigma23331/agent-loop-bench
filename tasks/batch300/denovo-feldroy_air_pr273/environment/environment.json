@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/air",
+  "parent_commit": "d5dbb480e8453115ebbe4d66b187f4672990ed48",
+  "distributions": [
+    "air"
+  ],
+  "imports": [
+    "air"
+  ]
+}

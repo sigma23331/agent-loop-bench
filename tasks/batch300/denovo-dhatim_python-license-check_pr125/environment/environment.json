@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/python-license-check",
+  "parent_commit": "22b17db55c8d304a97a10c001eb214bc8ad8243f",
+  "distributions": [
+    "liccheck"
+  ],
+  "imports": [
+    "liccheck"
+  ]
+}

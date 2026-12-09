@@ -1,0 +1,50 @@
+{
+  "difficulty": "hard",
+  "anchor_id": "aviramha_ormsgpack_pr456",
+  "goal": "实现 Python 类对 protobuf 消息的高层包装",
+  "difficulty_basis": "类型转换、元类、集合字段和 proto 类型表示联动",
+  "anchor_basis": "锚也构建 Python 到二进制结构的映射，候选包装 protobuf",
+  "category_ids": [
+    "NET",
+    "NET.protocol",
+    "NET.protocol.message_formats"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-googleapis_proto-plus-python_pr519",
+  "instance_id": "googleapis_proto-plus-python_pr519",
+  "task_path": "denovo/denovo-googleapis_proto-plus-python_pr519",
+  "benchmark": "DeNovoSWE",
+  "repository": "googleapis/proto-plus-python",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 193,
+  "source_byte_offset": 55950443,
+  "source_byte_length": 262240,
+  "source_row_sha256": "8cd7e6bfa02fc4eb41de2207338dcc3009b1250d7dd1bd9cd803dd2a7422894a",
+  "document_sha256": "5693627220a6861ab11728a28111b97519eacff63cc58fc6a0116b1b06436181",
+  "test_patch_sha256": "a983991796d045b6e723c9476d151d033a94268bcb7cbe2a7097617bf602905a",
+  "upstream_image": "aweaiteam/denovoswe:googleapis_proto-plus-python_pr519",
+  "base_image": "aweaiteam/denovoswe@sha256:228457f768d6153e1f629819839760af08708103eb893602b06be47daf0d2b7c",
+  "parent_commit": "c54b31d71489785f20e5f140b8c43c7311fbfd97",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 267,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 274006,
+    "offset": 3030735349,
+    "sha256": "5afb38c9ef068462e62be51f42e394dabc517863da292d8677312220a1d7ea22"
+  },
+  "original_license_spdx": "Apache-2.0",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "网络协议、Web框架与接口",
+    "网络协议",
+    "协议消息与帧"
+  ],
+  "catalogue_functional_type": "application_network"
+}

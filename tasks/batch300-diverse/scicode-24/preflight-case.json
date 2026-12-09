@@ -1,0 +1,12 @@
+{
+  "task_id": "scicode-24",
+  "verifier_entrypoint": "/tests/test.sh",
+  "environment_mode": "separate",
+  "execution": "not_run",
+  "runtime_evidence": null,
+  "expected_numerical_groups": [
+    "24.1",
+    "24.2",
+    "24.3"
+  ]
+}

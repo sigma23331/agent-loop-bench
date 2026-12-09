@@ -1,0 +1,105 @@
+{
+  "task_id": "pro-ansible__ansible-a6e671db25381ed111bbad0ab3e7d97366395d05-v0f01c69f1e2528b935359cfe578530722bca2c59",
+  "display_id": "pro-ansible__ansible-a6e671db25381ed111bbad0ab3e7d97366395d05-v0f01c69f1e2528b935359cfe578530722bca2c59",
+  "instance_id": "instance_ansible__ansible-a6e671db25381ed111bbad0ab3e7d97366395d05-v0f01c69f1e2528b935359cfe578530722bca2c59",
+  "benchmark": "SWE-bench Pro V2",
+  "repository": "ansible/ansible",
+  "repository_group": "ansible/ansible",
+  "repository_family": "ansible/ansible",
+  "task_form": "repository_change",
+  "task_path": "tasks/batch300-diverse/pro-ansible__ansible-a6e671db25381ed111bbad0ab3e7d97366395d05-v0f01c69f1e2528b935359cfe578530722bca2c59",
+  "goal": "Title: Incorrect Processor Facts Reported on AIX",
+  "summary": "Title: Incorrect Processor Facts Reported on AIX",
+  "difficulty": "easy",
+  "difficulty_confidence": "medium",
+  "difficulty_basis": {
+    "patch_files": 2,
+    "patch_dirs": 2,
+    "patch_lines": 30,
+    "fail_to_pass": 2,
+    "pass_to_pass": 0,
+    "hard51": false
+  },
+  "metrics": {
+    "patch_files": 2,
+    "patch_dirs": 2,
+    "patch_lines": 30,
+    "fail_to_pass": 2,
+    "pass_to_pass": 0,
+    "hard51": false
+  },
+  "category_labels": [
+    "安全、身份与运维",
+    "主机与系统管理",
+    "主机事实采集"
+  ],
+  "taxon": "系统操作与执行控制",
+  "source": {
+    "repository": "scaleapi/SWE-bench_Pro-os",
+    "revision": "66f92766bba642462d4bbe5479e83f91f9211862",
+    "release": "v2.0.0",
+    "task_directory": "v2/tasks/instance_ansible__ansible-a6e671db25381ed111bbad0ab3e7d97366395d05-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "official_asset_sha256": {
+      "instruction.md": "6544054901e0ae68f9a463157875265b732630c0ce29dd6c77676effdd3e7c91",
+      "task.toml": "49303861e647724851dea422f8be68027258e142916d167d53ba55862e77bb89",
+      "environment/Dockerfile": "98cf69dae74cf0d8d7af24d7eb1bff729298492aa4d4bdcfbde2759d82042a3f",
+      "solution/gold_patch.diff": "3e88ad305babeefd51d9f7038ec25d0b35c5f07ed61766d40fd5f1301d3e1b31",
+      "solution/solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97",
+      "tests/test_patch.patch": "5a6f18e57f755b8df6080252068ae6426c5bdde0aa4a51908885046510754af6",
+      "tests/test.sh": "b6f26eecd87c1696a3702ee115d31f9d42f4704cf2116419cd879f66b60976d0",
+      "tests/config.json": "a0f46b5addedc6fc771da459136f9b94eb70690bfb9ab3ec5087c922efcea436",
+      "tests/parser.py": "5bd3590c174898489d8bf55c60c7938cb8b32806ce812ad6e192651419396b6c",
+      "tests/run_script.sh": "6266fd04d263adc7fe7356680ccc934e5a1d9668898e553c54671104487dc0f8"
+    },
+    "upstream_hard51": false
+  },
+  "reference_status": "not_run",
+  "preflight_status": "static_only",
+  "execution_status": "not_run",
+  "controls": {},
+  "model_calls": 0,
+  "eligible": true,
+  "reasons": [],
+  "selection_status": "candidate",
+  "image_lock": {
+    "image": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_ansible__ansible-a6e671db25381ed111bbad0ab3e7d97366395d05-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "status": "resolved",
+    "tag_manifest_sha256": "sha256:90b789a96fe48843b61b77087d1512b3d6142a22758c15516a350cf6b37ae44e",
+    "platform_digest": "sha256:90b789a96fe48843b61b77087d1512b3d6142a22758c15516a350cf6b37ae44e",
+    "platform": "linux/amd64",
+    "reference": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_ansible__ansible-a6e671db25381ed111bbad0ab3e7d97366395d05-v0f01c69f1e2528b935359cfe578530722bca2c59@sha256:90b789a96fe48843b61b77087d1512b3d6142a22758c15516a350cf6b37ae44e"
+  },
+  "reference_available": true,
+  "reference_kind": "official_gold_patch",
+  "upstream_controls": {
+    "scope": "publisher release-gate aggregate",
+    "oracle_resolved": 642,
+    "nop_resolved": 0,
+    "total": 642
+  },
+  "scoring_risk": "Publisher F2P only; selected P2P list empty",
+  "file_sha256": {
+    "environment/Dockerfile": "6667e2862df7776f7eb81fe2b68ce047a57b5c922a630df31c909bb8b1fc4bf3",
+    "environment/collect.sh": "5289d29517418f84119eab2ff65647dfe6dd51013e4653992c5993c0190a9dfd",
+    "instruction.md": "6544054901e0ae68f9a463157875265b732630c0ce29dd6c77676effdd3e7c91",
+    "preflight-case.json": "ecd9e5a6e55ffd60f82065f6a14acf76900fadedb34e0ef38f60b4e0bda14e7b",
+    "solution/gold_patch.diff": "3e88ad305babeefd51d9f7038ec25d0b35c5f07ed61766d40fd5f1301d3e1b31",
+    "solution/solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97",
+    "task.toml": "13ca6403d61b1d5be3cfe070d8c2bf818ef08495375053db5b4acd026dabb717",
+    "tests/Dockerfile": "c76abdcfa724bc3675ea34328ce60375cb72b0d464531d5e5c43ba5793fabb6b",
+    "tests/config.json": "a0f46b5addedc6fc771da459136f9b94eb70690bfb9ab3ec5087c922efcea436",
+    "tests/official-test.sh": "b6f26eecd87c1696a3702ee115d31f9d42f4704cf2116419cd879f66b60976d0",
+    "tests/parser.py": "5bd3590c174898489d8bf55c60c7938cb8b32806ce812ad6e192651419396b6c",
+    "tests/run_script.sh": "6266fd04d263adc7fe7356680ccc934e5a1d9668898e553c54671104487dc0f8",
+    "tests/test.sh": "2600fb35376b35b0c03021f21d444ccc5a34015b3aa30d51983936fbab771f83",
+    "tests/test_patch.patch": "5a6f18e57f755b8df6080252068ae6426c5bdde0aa4a51908885046510754af6"
+  },
+  "category_ids": [
+    "OPS",
+    "OPS.system_management",
+    "OPS.system_management.system_facts"
+  ],
+  "classification_basis": "Task objective, mapped to frozen three-level taxonomy with recorded leaf extensions.",
+  "instance_commit_component": "a6e671db25381ed111bbad0ab3e7d97366395d05",
+  "task_action": "repair"
+}

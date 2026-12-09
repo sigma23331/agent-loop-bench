@@ -1,0 +1,105 @@
+{
+  "task_id": "pro-qutebrowser__qutebrowser-fea33d607fde83cf505b228238cf365936437a63-v9f8e9d96c85c85a605e382f1510bd08563afc566",
+  "display_id": "pro-qutebrowser__qutebrowser-fea33d607fde83cf505b228238cf365936437a63-v9f8e9d96c85c85a605e382f1510bd08563afc566",
+  "instance_id": "instance_qutebrowser__qutebrowser-fea33d607fde83cf505b228238cf365936437a63-v9f8e9d96c85c85a605e382f1510bd08563afc566",
+  "benchmark": "SWE-bench Pro V2",
+  "repository": "qutebrowser/qutebrowser",
+  "repository_group": "qutebrowser/qutebrowser",
+  "repository_family": "qutebrowser/qutebrowser",
+  "task_form": "repository_change",
+  "task_path": "tasks/batch300-diverse/pro-qutebrowser__qutebrowser-fea33d607fde83cf505b228238cf365936437a63-v9f8e9d96c85c85a605e382f1510bd08563afc566",
+  "goal": "Title: Version gate for suffix workaround ignores runtime Qt",
+  "summary": "Title: Version gate for suffix workaround ignores runtime Qt",
+  "difficulty": "easy",
+  "difficulty_confidence": "medium",
+  "difficulty_basis": {
+    "patch_files": 2,
+    "patch_dirs": 2,
+    "patch_lines": 22,
+    "fail_to_pass": 14,
+    "pass_to_pass": 6,
+    "hard51": false
+  },
+  "metrics": {
+    "patch_files": 2,
+    "patch_dirs": 2,
+    "patch_lines": 22,
+    "fail_to_pass": 14,
+    "pass_to_pass": 6,
+    "hard51": false
+  },
+  "category_labels": [
+    "产品与业务应用",
+    "桌面与跨平台应用",
+    "浏览器与运行时兼容性"
+  ],
+  "taxon": "应用规则与网络接口",
+  "source": {
+    "repository": "scaleapi/SWE-bench_Pro-os",
+    "revision": "66f92766bba642462d4bbe5479e83f91f9211862",
+    "release": "v2.0.0",
+    "task_directory": "v2/tasks/instance_qutebrowser__qutebrowser-fea33d607fde83cf505b228238cf365936437a63-v9f8e9d96c85c85a605e382f1510bd08563afc566",
+    "official_asset_sha256": {
+      "instruction.md": "7149b02337d788283c0c0e6872c48724c3da3059d45d4379623ad8a6d484732f",
+      "task.toml": "8b4895c37aec7763b89ea43188ab381a6c975837091054f50cf6e36879133946",
+      "environment/Dockerfile": "afd090d00b065ce63a7d844d34bc2bf06764dff2afa16f59fa8f94242f42f7b1",
+      "solution/gold_patch.diff": "f60d6a1612e1e677af1b55a56da2df7d959dfc0b83d6fa130b35c160999718f6",
+      "solution/solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97",
+      "tests/test_patch.patch": "ab1789a265b12cb033dc1f3a53ac688a5909753933d292dd3be2191f58e0b160",
+      "tests/test.sh": "b6f26eecd87c1696a3702ee115d31f9d42f4704cf2116419cd879f66b60976d0",
+      "tests/config.json": "6d921d49790944cb3d227b89eea880f99a1711750ec1b1a759c0f48ae624301f",
+      "tests/parser.py": "4a1f537ce46faf1b056064a9e9318ac27a001fd53d9fa3c7767d3138d7067e42",
+      "tests/run_script.sh": "a321582c8c32b726dec1e4df67ca0fdd26c69a20262d023622072bd70e67e85b"
+    },
+    "upstream_hard51": false
+  },
+  "reference_status": "not_run",
+  "preflight_status": "static_only",
+  "execution_status": "not_run",
+  "controls": {},
+  "model_calls": 0,
+  "eligible": true,
+  "reasons": [],
+  "selection_status": "candidate",
+  "image_lock": {
+    "image": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_qutebrowser__qutebrowser-fea33d607fde83cf505b228238cf365936437a63-v9f8e9d96c85c85a605e382f1510bd08563afc566",
+    "status": "resolved",
+    "tag_manifest_sha256": "sha256:8224e6f2a7839e6f5b7dceccfe55586f4cbda9393e95019d705d9498669b609b",
+    "platform_digest": "sha256:ecbfd7c6b20b89fcf16f909b929ce94a7a832580aa5a52cc00458e8dd415a5cb",
+    "platform": "linux/amd64",
+    "reference": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_qutebrowser__qutebrowser-fea33d607fde83cf505b228238cf365936437a63-v9f8e9d96c85c85a605e382f1510bd08563afc566@sha256:ecbfd7c6b20b89fcf16f909b929ce94a7a832580aa5a52cc00458e8dd415a5cb"
+  },
+  "reference_available": true,
+  "reference_kind": "official_gold_patch",
+  "instance_commit_component": "fea33d607fde83cf505b228238cf365936437a63",
+  "upstream_controls": {
+    "scope": "publisher release-gate aggregate",
+    "oracle_resolved": 642,
+    "nop_resolved": 0,
+    "total": 642
+  },
+  "scoring_risk": "official F2P and P2P",
+  "file_sha256": {
+    "environment/Dockerfile": "24c564c5bf646ce5822a985e15e20aa36cae5b51aa4c7edc28260bf15ccd2f27",
+    "environment/collect.sh": "5289d29517418f84119eab2ff65647dfe6dd51013e4653992c5993c0190a9dfd",
+    "instruction.md": "7149b02337d788283c0c0e6872c48724c3da3059d45d4379623ad8a6d484732f",
+    "preflight-case.json": "ecd9e5a6e55ffd60f82065f6a14acf76900fadedb34e0ef38f60b4e0bda14e7b",
+    "solution/gold_patch.diff": "f60d6a1612e1e677af1b55a56da2df7d959dfc0b83d6fa130b35c160999718f6",
+    "solution/solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97",
+    "task.toml": "423f7e29723e2370c3765aad01f5e8fa3418d2a2ef5522074ba1a6477fe935f4",
+    "tests/Dockerfile": "554ec87b053b065f691f3b0bd108efa304e19d5735a9798924d220f5d5cbc8c8",
+    "tests/config.json": "6d921d49790944cb3d227b89eea880f99a1711750ec1b1a759c0f48ae624301f",
+    "tests/official-test.sh": "b6f26eecd87c1696a3702ee115d31f9d42f4704cf2116419cd879f66b60976d0",
+    "tests/parser.py": "4a1f537ce46faf1b056064a9e9318ac27a001fd53d9fa3c7767d3138d7067e42",
+    "tests/run_script.sh": "a321582c8c32b726dec1e4df67ca0fdd26c69a20262d023622072bd70e67e85b",
+    "tests/test.sh": "2600fb35376b35b0c03021f21d444ccc5a34015b3aa30d51983936fbab771f83",
+    "tests/test_patch.patch": "ab1789a265b12cb033dc1f3a53ac688a5909753933d292dd3be2191f58e0b160"
+  },
+  "category_ids": [
+    "APP",
+    "APP.desktop",
+    "APP.desktop.browser_compatibility"
+  ],
+  "classification_basis": "Task objective, mapped to frozen three-level taxonomy with recorded leaf extensions.",
+  "task_action": "repair"
+}

@@ -1,0 +1,30 @@
+{
+  "workspace": "/workspace/coqpit",
+  "archive_sha256": "4cf6e187a0742ad22903144aa2c2d2b3b685fb093be576b47c9f249f7c47fc01",
+  "trusted_files": {
+    "README.md": "5d5dc1ff0e848938257f598ce93101af8643f7809f0f9b3847ca377cb890b11c",
+    "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/test_copying.py": "3fc8a803f334d0a2d57d986d137fd27e3d9dceee05b83c741ed466d895de7d3f",
+    "tests/test_init_from_dict.py": "f45dd186e07a9711ecf9285034ffdb80950f8a2fbb98e36f9c7b8f7afa265365",
+    "tests/test_merge_configs.py": "cc866e5836eedbde53a24e198f2323823717738428b9bebcec61725306491d58",
+    "tests/test_nested_configs.py": "56a8e6dd6008c9b76ddb20ee6b26ecf1bc2e4037516befbb2e491452e64a7263",
+    "tests/test_parse_argparse.py": "af29e13e33d32d8ef0d4f5114895e49edf89afe225e09fe5fbf10f0f214eb46a",
+    "tests/test_parse_known_argparse.py": "9d9c30085bc80ba2141e63ca9399fc01b1c9f91e23630e94aa8e8cfa8502ad2d",
+    "tests/test_relaxed_parse_known_argparse.py": "c3b12b31f8688af079949fc5f8c94bfcad6be8ccd92b90792121cbfb53af7a2b",
+    "tests/test_serialization.json": "6a09ff2dedb43fd66342864b4b3377a2372cc79e620c4d8908e7063977521e02",
+    "tests/test_serialization.py": "42ff67d88066b2611c611b31d9c4a39ffe8ed8e0004ea6670b66408a5e4cdcd3",
+    "tests/test_simple_config.py": "1b6b20e58bb55d27a69cd28822635df9e9723557adda7e97d7ed649b3f56c167"
+  },
+  "passed_ptp": [
+    "tests/test_copying.py::test_copying",
+    "tests/test_init_from_dict.py::test_new_from_dict",
+    "tests/test_merge_configs.py::test_config_merge",
+    "tests/test_parse_argparse.py::test_parse_argparse",
+    "tests/test_parse_argparse.py::test_boolean_parse",
+    "tests/test_parse_argparse.py::test_argparse_with_required_field",
+    "tests/test_parse_known_argparse.py::test_parse_argparse",
+    "tests/test_relaxed_parse_known_argparse.py::test_parse_argparse",
+    "tests/test_serialization.py::test_serizalization",
+    "tests/test_simple_config.py::test_simple_config"
+  ]
+}

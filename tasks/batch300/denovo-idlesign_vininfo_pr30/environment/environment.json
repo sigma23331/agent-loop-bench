@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/vininfo",
+  "parent_commit": "ccbb1bebd812cbc7aacc41bef2b3749c18bf2b52",
+  "distributions": [
+    "vininfo"
+  ],
+  "imports": [
+    "vininfo"
+  ]
+}

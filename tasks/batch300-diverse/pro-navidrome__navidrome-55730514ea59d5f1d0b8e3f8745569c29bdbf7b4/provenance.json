@@ -1,0 +1,106 @@
+{
+  "task_id": "pro-navidrome__navidrome-55730514ea59d5f1d0b8e3f8745569c29bdbf7b4",
+  "display_id": "pro-navidrome__navidrome-55730514ea59d5f1d0b8e3f8745569c29bdbf7b4",
+  "instance_id": "instance_navidrome__navidrome-55730514ea59d5f1d0b8e3f8745569c29bdbf7b4",
+  "benchmark": "SWE-bench Pro V2",
+  "repository": "navidrome/navidrome",
+  "repository_group": "navidrome/navidrome",
+  "repository_family": "navidrome/navidrome",
+  "task_form": "repository_change",
+  "task_path": "tasks/batch300-diverse/pro-navidrome__navidrome-55730514ea59d5f1d0b8e3f8745569c29bdbf7b4",
+  "goal": "Title: Manual backups are not supported natively by Navidrome",
+  "summary": "Title: Manual backups are not supported natively by Navidrome",
+  "difficulty": "hard",
+  "difficulty_confidence": "medium",
+  "difficulty_basis": {
+    "patch_files": 5,
+    "patch_dirs": 3,
+    "patch_lines": 454,
+    "fail_to_pass": 1,
+    "pass_to_pass": 0,
+    "hard51": false
+  },
+  "metrics": {
+    "patch_files": 5,
+    "patch_dirs": 3,
+    "patch_lines": 454,
+    "fail_to_pass": 1,
+    "pass_to_pass": 0,
+    "hard51": false
+  },
+  "category_labels": [
+    "数据库与存储",
+    "存储组件",
+    "SQLite 备份与恢复"
+  ],
+  "taxon": "产品与业务应用",
+  "source": {
+    "repository": "scaleapi/SWE-bench_Pro-os",
+    "revision": "66f92766bba642462d4bbe5479e83f91f9211862",
+    "release": "v2.0.0",
+    "task_directory": "v2/tasks/instance_navidrome__navidrome-55730514ea59d5f1d0b8e3f8745569c29bdbf7b4",
+    "official_asset_sha256": {
+      "instruction.md": "6d67259be8455dce24942df8387916de51822bef1c1d7ccb44dbff7db350e65c",
+      "task.toml": "2b752ae398d10d4c29f18951d70dfc192cbf0ac1bef3daf2b61689a0aaaf8d3f",
+      "environment/Dockerfile": "f096493b0798a73df496f9aab134a529e7c407d6bd7449b2bbb033d38479c64f",
+      "solution/gold_patch.diff": "e0ccfa88b1b57ddfdcd6e5f96e584c93484929dd49b0f9953fd09050b882a664",
+      "solution/solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97",
+      "tests/test_patch.patch": "5ee8360db7d6d27345ba05ac8c26cadad9ead6b453e733cc1540100b0413b1d3",
+      "tests/test.sh": "b6f26eecd87c1696a3702ee115d31f9d42f4704cf2116419cd879f66b60976d0",
+      "tests/config.json": "6bb9d186430d48270a5fd45d8bf3302c8f50e06fa33cb2fa33848aaa3571a559",
+      "tests/parser.py": "b1c0279417bc528109d5022e6ac4e0ba27899b09dfc7500e020be0754ee21039",
+      "tests/run_script.sh": "1d0f1fdedd5f3cf3f055024a6b744aa3e3273c54e1cb2aa3c4de51dc8f6102ff"
+    },
+    "upstream_hard51": false
+  },
+  "reference_status": "not_run",
+  "preflight_status": "static_only",
+  "execution_status": "not_run",
+  "controls": {},
+  "model_calls": 0,
+  "eligible": true,
+  "reasons": [],
+  "selection_status": "candidate",
+  "image_lock": {
+    "image": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_navidrome__navidrome-55730514ea59d5f1d0b8e3f8745569c29bdbf7b4",
+    "status": "resolved",
+    "tag_manifest_sha256": "sha256:0fde27c0fde4c5a733ba1de0af910a1e0ca9e912cbf6bcae9239d5bf78fcde7e",
+    "platform_digest": "sha256:0fde27c0fde4c5a733ba1de0af910a1e0ca9e912cbf6bcae9239d5bf78fcde7e",
+    "platform": "linux/amd64",
+    "reference": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_navidrome__navidrome-55730514ea59d5f1d0b8e3f8745569c29bdbf7b4@sha256:0fde27c0fde4c5a733ba1de0af910a1e0ca9e912cbf6bcae9239d5bf78fcde7e"
+  },
+  "reference_available": true,
+  "reference_kind": "official_gold_patch",
+  "instance_commit_component": "55730514ea59d5f1d0b8e3f8745569c29bdbf7b4",
+  "upstream_controls": {
+    "scope": "publisher release-gate aggregate",
+    "oracle_resolved": 642,
+    "nop_resolved": 0,
+    "total": 642
+  },
+  "scoring_risk": "Publisher F2P only; selected P2P list empty",
+  "file_sha256": {
+    "environment/Dockerfile": "4ede4b3671e1f46050b98932b684d198cd714f4f09cfa21626497f60f13d8bdc",
+    "environment/collect.sh": "5289d29517418f84119eab2ff65647dfe6dd51013e4653992c5993c0190a9dfd",
+    "instruction.md": "6d67259be8455dce24942df8387916de51822bef1c1d7ccb44dbff7db350e65c",
+    "preflight-case.json": "ecd9e5a6e55ffd60f82065f6a14acf76900fadedb34e0ef38f60b4e0bda14e7b",
+    "solution/gold_patch.diff": "e0ccfa88b1b57ddfdcd6e5f96e584c93484929dd49b0f9953fd09050b882a664",
+    "solution/solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97",
+    "task.toml": "cd3893f1749ae46d54ad624faf5da8f855bbf4fcd103d243c6c275a85bd85e1a",
+    "tests/Dockerfile": "fd66a840421fc3e9532b4566147f1ae15271c1436ebd95f561df6d9195edb890",
+    "tests/config.json": "6bb9d186430d48270a5fd45d8bf3302c8f50e06fa33cb2fa33848aaa3571a559",
+    "tests/official-test.sh": "b6f26eecd87c1696a3702ee115d31f9d42f4704cf2116419cd879f66b60976d0",
+    "tests/parser.py": "b1c0279417bc528109d5022e6ac4e0ba27899b09dfc7500e020be0754ee21039",
+    "tests/run_script.sh": "1d0f1fdedd5f3cf3f055024a6b744aa3e3273c54e1cb2aa3c4de51dc8f6102ff",
+    "tests/test.sh": "2600fb35376b35b0c03021f21d444ccc5a34015b3aa30d51983936fbab771f83",
+    "tests/test_patch.patch": "5ee8360db7d6d27345ba05ac8c26cadad9ead6b453e733cc1540100b0413b1d3"
+  },
+  "category_ids": [
+    "DATA",
+    "DATA.storage",
+    "DATA.storage.sqlite_backup_restore"
+  ],
+  "classification_basis": "Task objective mapped to frozen three-level taxonomy.",
+  "task_action": "feature/change",
+  "goal_zh": "为音乐库实现 SQLite 手动备份、原连接恢复和按时间保留"
+}

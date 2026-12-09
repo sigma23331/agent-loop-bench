@@ -1,0 +1,50 @@
+{
+  "difficulty": "easy",
+  "anchor_id": "click-contrib_click-help-colors_pr22",
+  "goal": "实现 Click 命令日志级别选项",
+  "difficulty_basis": "将少量 CLI 参数转换为日志级别并正确提示",
+  "anchor_basis": "锚也扩展 Click CLI 选项和输出，候选聚焦日志级别",
+  "category_ids": [
+    "DEV",
+    "DEV.packaging",
+    "DEV.packaging.cli_framework"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-jwodder_click-loglevel_pr17",
+  "instance_id": "jwodder_click-loglevel_pr17",
+  "task_path": "denovo/denovo-jwodder_click-loglevel_pr17",
+  "benchmark": "DeNovoSWE",
+  "repository": "jwodder/click-loglevel",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 58,
+  "source_byte_offset": 8678129,
+  "source_byte_length": 86113,
+  "source_row_sha256": "117693bc91508ebe4411fe3e3a4691541700a50203d0389e3ece19066bc92edd",
+  "document_sha256": "6755f7fcb32b25dc829855e96f4e8a6147b5d8ede8ba4cbf41f335671419fe7f",
+  "test_patch_sha256": "04d68247415a6018650b24389bc34907e7fcd040ef34c1a5f1be787ac239be28",
+  "upstream_image": "aweaiteam/denovoswe:jwodder_click-loglevel_pr17",
+  "base_image": "aweaiteam/denovoswe@sha256:5f3d958cf2d677a0e7c862de13eefccb9cff205bd066e7ed499108dbd5fc4b77",
+  "parent_commit": "6fc39a9d2a59ed6725bc5aedc211eecb30ab81c2",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 407,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 64512,
+    "offset": 222800375,
+    "sha256": "64ee513444c35615249be04d9aac1acd651435015af129bc4eabff3225c14892"
+  },
+  "original_license_spdx": "MIT",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "构建与包管理",
+    "命令行框架与参数"
+  ],
+  "catalogue_functional_type": "developer_tools_languages"
+}

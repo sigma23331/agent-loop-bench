@@ -1,0 +1,44 @@
+{
+  "dependencies": "import numpy as np\nfrom numpy.fft import fft2, ifft2, fftshift, rfft2, irfft2, fftfreq, rfftfreq\nfrom scipy.signal import find_peaks, peak_widths",
+  "steps": [
+    {
+      "number": "55.1",
+      "function": "solve_SH",
+      "tests": [
+        "N = 10\nu0 = np.zeros((N, N))\ndt = 0.01\nepsilon = 0\nq0 = 1.\nT = 0.05\nassert np.allclose(solve_SH(u0, dt, T, N, epsilon, q0), target)",
+        "N = 10\nu0 = np.ones((N, N))\ndt = 0.01\nepsilon = 0.7\nq0 = 1.\nT = 0.05\nassert np.allclose(solve_SH(u0, dt, T, N, epsilon, q0), target)",
+        "N = 20\nnp.random.seed(1)  # For reproducibility\nu0 = np.random.rand(N, N)\ndt = 0.005\nepsilon = 0.7\nq0 =1.\nT = 0.05\nassert np.allclose(solve_SH(u0, dt, T, N, epsilon, q0), target)"
+      ]
+    },
+    {
+      "number": "55.2",
+      "function": "structure_factor",
+      "tests": [
+        "N = 20\nu = np.tile(np.sin(np.arange(N)), (N, 1))\nassert np.allclose(structure_factor(u), target)",
+        "N = 30\ni = np.arange(N)[:, np.newaxis]  # Column vector of i indices\nj = np.arange(N)  # Row vector of j indices\nu = np.sin(i) + np.cos(j)\nassert np.allclose(structure_factor(u), target)",
+        "N = 20\nu = np.ones((N, N))\nassert np.allclose(structure_factor(u), target)"
+      ]
+    },
+    {
+      "number": "55.3",
+      "function": "analyze_structure_factor",
+      "tests": [
+        "N = 50\nq0 = 1.0\nu = np.tile(np.sin(q0 * np.arange(N)), (N, 1))\nmin_height = 1e-12\nKx, Ky, Sk = structure_factor(u)\npeak_found_near_q0, peak_near_q0_location = analyze_structure_factor(Sk, Kx, Ky, q0, min_height)\na, b = target\nassert a == peak_found_near_q0 and np.allclose(b, peak_near_q0_location)",
+        "N = 30\nq0 = 2.0\ni = np.arange(N)[:, np.newaxis]  # Column vector of i indices\nj = np.arange(N)  # Row vector of j indices\nu = np.sin(q0*i) + np.cos(q0*j)\nmin_height = 1e-12\nKx, Ky, Sk = structure_factor(u)\npeak_found_near_q0, peak_near_q0_location = analyze_structure_factor(Sk, Kx, Ky, q0, min_height)\na, b = target\nassert a == peak_found_near_q0 and np.allclose(b, peak_near_q0_location)",
+        "N = 20\nu = np.ones((N, N))\nq0 = 1.0\nmin_height = 1e-12\nKx, Ky, Sk = structure_factor(u)\npeak_found_near_q0, peak_near_q0_location = analyze_structure_factor(Sk, Kx, Ky, q0, min_height)\na, b = target\nassert a == peak_found_near_q0 and np.allclose(b, peak_near_q0_location)"
+      ]
+    },
+    {
+      "number": "55.4",
+      "function": "SH_pattern_formation",
+      "tests": [
+        "from scicode.compare.cmp import cmp_tuple_or_list\nnp.random.seed(42)  # For reproducibility\nN = 100\nu0 = np.random.rand(N, N)\ndt = 0.005\nT = 50.\nepsilon = 0.7\nq0 = 0.5\nmin_height = 1e-12\nassert cmp_tuple_or_list(SH_pattern_formation(u0, dt, T, N, epsilon, q0, min_height), target)",
+        "from scicode.compare.cmp import cmp_tuple_or_list\nnp.random.seed(42)  # For reproducibility\nN = 100\nu0 = np.random.rand(N, N)\ndt = 0.005\nT = 50.\nepsilon = 0.2\nq0 = 0.5\nmin_height = 1e-12\nassert cmp_tuple_or_list(SH_pattern_formation(u0, dt, T, N, epsilon, q0, min_height), target)",
+        "from scicode.compare.cmp import cmp_tuple_or_list\nnp.random.seed(42)  # For reproducibility\nN = 100\nu0 = np.random.rand(N, N)\ndt = 0.005\nT = 50.\nepsilon = - 0.5\nq0 = 0.5\nmin_height = 1e-12\nassert cmp_tuple_or_list(SH_pattern_formation(u0, dt, T, N, epsilon, q0, min_height), target)",
+        "from scicode.compare.cmp import cmp_tuple_or_list\nnp.random.seed(42)  # For reproducibility\nN = 200\nu0 = np.random.rand(N, N)\ndt = 0.005\nT = 50.\nepsilon = 0.7\nq0 = 0.4\nmin_height = 1e-12\nassert cmp_tuple_or_list(SH_pattern_formation(u0, dt, T, N, epsilon, q0, min_height), target)",
+        "from scicode.compare.cmp import cmp_tuple_or_list\nnp.random.seed(42)  # For reproducibility\nN = 200\nu0 = np.random.rand(N, N)\ndt = 0.005\nT = 50.\nepsilon = 0.7\nq0 = 1.0\nmin_height = 1e-12\nassert cmp_tuple_or_list(SH_pattern_formation(u0, dt, T, N, epsilon, q0, min_height), target)",
+        "from scicode.compare.cmp import cmp_tuple_or_list\nnp.random.seed(42)  # For reproducibility\nN = 200\nu0 = np.random.rand(N, N)\ndt = 0.005\nT = 50.\nepsilon = 0.7\nq0 = 2.0\nmin_height = 1e-12\nassert cmp_tuple_or_list(SH_pattern_formation(u0, dt, T, N, epsilon, q0, min_height), target)"
+      ]
+    }
+  ]
+}

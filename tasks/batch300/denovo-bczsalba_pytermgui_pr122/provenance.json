@@ -1,0 +1,50 @@
+{
+  "difficulty": "hard",
+  "anchor_id": "addisonelliott_pyqt5ac_pr-1",
+  "goal": "实现文本终端 UI 的布局、窗口和组件框架",
+  "difficulty_basis": "终端控制、事件输入、布局、通知和可组合组件寿命互相约束",
+  "anchor_basis": "锚也从配置或描述生成交互 UI，候选环境是全套文本终端组件",
+  "category_ids": [
+    "APP",
+    "APP.desktop",
+    "APP.desktop.terminal_ui"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-bczsalba_pytermgui_pr122",
+  "instance_id": "bczsalba_pytermgui_pr122",
+  "task_path": "denovo/denovo-bczsalba_pytermgui_pr122",
+  "benchmark": "DeNovoSWE",
+  "repository": "bczsalba/pytermgui",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 418,
+  "source_byte_offset": 206242008,
+  "source_byte_length": 349928,
+  "source_row_sha256": "6e941e297b11292ad66e739f1e12b72867697cbc8767e26a8adee6ecb191fa10",
+  "document_sha256": "324cea56aa13ca10c4d8eaf9e8b61a776067ab60734fee39c3da8abada65f840",
+  "test_patch_sha256": "409bcf8931049f137ee2f267d8ed8a2405e2c4adf7779e23a8107757ecb1e2a3",
+  "upstream_image": "aweaiteam/denovoswe:bczsalba_pytermgui_pr122",
+  "base_image": "aweaiteam/denovoswe@sha256:40bc59ab423fc6977e7b6db1f60d9289074dcfdbc64019e3d4953687a8195fd0",
+  "parent_commit": "eb2a612b2b7dd1139b6677f9c11e08bcae239294",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 63,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 84242,
+    "offset": 2069106338,
+    "sha256": "b609d45debe1815ee990d88e35ee0c7c223d9fa09291cc6c8871ff5ea2b4e3eb"
+  },
+  "original_license_spdx": "MIT",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "产品与业务应用",
+    "桌面与跨平台应用",
+    "终端界面与交互组件"
+  ],
+  "catalogue_functional_type": "application_network"
+}

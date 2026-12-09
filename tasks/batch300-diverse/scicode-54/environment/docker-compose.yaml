@@ -1,0 +1,12 @@
+services:
+  main:
+    command: [sleep, infinity]
+    network_mode: none
+    user: '1000:1000'
+    cap_drop: [ALL]
+    cap_add: [CHOWN, SETUID, SETGID, DAC_OVERRIDE]
+    security_opt: ['no-new-privileges:true']
+    pids_limit: 512
+    image: hb__diversity-scicode:local
+    build:
+      pull: false

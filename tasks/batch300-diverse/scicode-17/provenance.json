@@ -1,0 +1,48 @@
+{
+  "task_id": "scicode-17",
+  "task_path": "tasks/batch300-diverse/scicode-17",
+  "benchmark": "SciCode",
+  "instance_id": "17",
+  "original_instance_id": "17",
+  "repository": "scicode-bench/SciCode",
+  "repository_family": "scicode:17",
+  "task_form": "from_scratch",
+  "difficulty": "medium",
+  "difficulty_confidence": "medium",
+  "difficulty_basis": "插值与权重组合需要严谨约定，步骤仅为两个",
+  "goal": "实现四面体划分上的数值积分工具",
+  "base_image": "python@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016",
+  "reference_available": false,
+  "reference_kind": "unavailable",
+  "preflight_status": "static_checked_runtime_pending",
+  "model_calls": 0,
+  "fixed_source_line": 13,
+  "source_byte_offset": 192002,
+  "source_byte_length": 8584,
+  "original_row_sha256": "9dd21444411a9ec2892c169c4a2ee3ffdc49b75e2cf75f05f6ecc6e448b83a5a",
+  "original_parser_sha256": "8d65df1115c0a94012f1655887bb66db5c019c4433f341b58d3493bbbdb0cd85",
+  "test_subset_sha256": "9f6350d24728aff9376f72277301058e919b7f1d81f5cb925d9749a83314a513",
+  "test_files_count": 2,
+  "instruction_sha256": "5640466dcb5c0697954c2a031615bc05a5964a14590bfe0bf7a40a082cff9a00",
+  "dataset_commit": "4510f6a6aa27c43fad7b43da2c59602a86e88480",
+  "source_revision": "e3158ea011d4235245a547460d3688d7ccbf9900",
+  "selection_status": "static_candidate",
+  "verification_status": "static_only",
+  "source_links": {
+    "dataset": "https://huggingface.co/datasets/SciCode1/SciCode/blob/4510f6a6aa27c43fad7b43da2c59602a86e88480/problems_test.jsonl",
+    "numeric": "https://drive.google.com/file/d/17G_k65N_6yFFZ2O-jQH00Lh6iaw3z-AW/view",
+    "runner": "https://github.com/scicode-bench/SciCode/tree/e3158ea011d4235245a547460d3688d7ccbf9900"
+  },
+  "scientific_family": "linear_tetrahedron_method",
+  "test_evidence": "original cases with unchanged HDF5 groups copied from public Drive byte ranges; full original SHA unavailable from ranges",
+  "category_ids": [
+    "SCI",
+    "SCI.expressions",
+    "SCI.expressions.linear_algebra"
+  ],
+  "category_labels": [
+    "科学计算、数据分析与处理",
+    "数值表达式与计算",
+    "数值线性代数"
+  ]
+}

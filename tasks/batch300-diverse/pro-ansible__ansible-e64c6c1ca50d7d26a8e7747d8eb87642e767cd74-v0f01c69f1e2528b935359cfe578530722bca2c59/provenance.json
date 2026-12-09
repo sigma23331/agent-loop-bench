@@ -1,0 +1,105 @@
+{
+  "task_id": "pro-ansible__ansible-e64c6c1ca50d7d26a8e7747d8eb87642e767cd74-v0f01c69f1e2528b935359cfe578530722bca2c59",
+  "display_id": "pro-ansible__ansible-e64c6c1ca50d7d26a8e7747d8eb87642e767cd74-v0f01c69f1e2528b935359cfe578530722bca2c59",
+  "instance_id": "instance_ansible__ansible-e64c6c1ca50d7d26a8e7747d8eb87642e767cd74-v0f01c69f1e2528b935359cfe578530722bca2c59",
+  "benchmark": "SWE-bench Pro V2",
+  "repository": "ansible/ansible",
+  "repository_group": "ansible/ansible",
+  "repository_family": "ansible/ansible",
+  "task_form": "repository_change",
+  "task_path": "tasks/batch300-diverse/pro-ansible__ansible-e64c6c1ca50d7d26a8e7747d8eb87642e767cd74-v0f01c69f1e2528b935359cfe578530722bca2c59",
+  "goal": "Title: Unarchive: ValueError: time data '19800000.000000' does not match format '%Y%m%d.%H%M%S'",
+  "summary": "Title: Unarchive: ValueError: time data '19800000.000000' does not match format '%Y%m%d.%H%M%S'",
+  "difficulty": "easy",
+  "difficulty_confidence": "medium",
+  "difficulty_basis": {
+    "patch_files": 2,
+    "patch_dirs": 2,
+    "patch_lines": 28,
+    "fail_to_pass": 5,
+    "pass_to_pass": 1,
+    "hard51": false
+  },
+  "metrics": {
+    "patch_files": 2,
+    "patch_dirs": 2,
+    "patch_lines": 28,
+    "fail_to_pass": 5,
+    "pass_to_pass": 1,
+    "hard51": false
+  },
+  "category_labels": [
+    "通用工具、配置与数据结构",
+    "文件操作",
+    "文件操作"
+  ],
+  "taxon": "系统操作与执行控制",
+  "source": {
+    "repository": "scaleapi/SWE-bench_Pro-os",
+    "revision": "66f92766bba642462d4bbe5479e83f91f9211862",
+    "release": "v2.0.0",
+    "task_directory": "v2/tasks/instance_ansible__ansible-e64c6c1ca50d7d26a8e7747d8eb87642e767cd74-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "official_asset_sha256": {
+      "instruction.md": "d0523849c905bec097b09b6a57e0ba46964db25b540ffea2cc135f4aab74259d",
+      "task.toml": "c941290bdc6f4b60907e30eec41948d9b3e31a640ae2707ec6580f0a3b6d0684",
+      "environment/Dockerfile": "9578e0df21f9d246991876216f2eaacb0dc521f821cb0a7a4a78907e2657dabd",
+      "solution/gold_patch.diff": "9f4b061af1ccfe14911dd1ca0af1ef04457ecabfd36d0c4abd889a7ae31100d4",
+      "solution/solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97",
+      "tests/test_patch.patch": "b3fe1898df0c7269a91cda3b71ff2113a8022bda3eb3d816b52b71a4c881f6de",
+      "tests/test.sh": "b6f26eecd87c1696a3702ee115d31f9d42f4704cf2116419cd879f66b60976d0",
+      "tests/config.json": "2b29e4d3b4e74302222b7313f5ce27556d994551081866c0aa2968af5176b9b3",
+      "tests/parser.py": "5bd3590c174898489d8bf55c60c7938cb8b32806ce812ad6e192651419396b6c",
+      "tests/run_script.sh": "6266fd04d263adc7fe7356680ccc934e5a1d9668898e553c54671104487dc0f8"
+    },
+    "upstream_hard51": false
+  },
+  "reference_status": "not_run",
+  "preflight_status": "static_only",
+  "execution_status": "not_run",
+  "controls": {},
+  "model_calls": 0,
+  "eligible": true,
+  "reasons": [],
+  "selection_status": "candidate",
+  "image_lock": {
+    "image": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_ansible__ansible-e64c6c1ca50d7d26a8e7747d8eb87642e767cd74-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "status": "resolved",
+    "tag_manifest_sha256": "sha256:fdf992955806b982e0cff01e0867c99ddaa2113995cd98113ac8f99df1d1f4ef",
+    "platform_digest": "sha256:fdf992955806b982e0cff01e0867c99ddaa2113995cd98113ac8f99df1d1f4ef",
+    "platform": "linux/amd64",
+    "reference": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_ansible__ansible-e64c6c1ca50d7d26a8e7747d8eb87642e767cd74-v0f01c69f1e2528b935359cfe578530722bca2c59@sha256:fdf992955806b982e0cff01e0867c99ddaa2113995cd98113ac8f99df1d1f4ef"
+  },
+  "reference_available": true,
+  "reference_kind": "official_gold_patch",
+  "upstream_controls": {
+    "scope": "publisher release-gate aggregate",
+    "oracle_resolved": 642,
+    "nop_resolved": 0,
+    "total": 642
+  },
+  "scoring_risk": "official F2P and P2P",
+  "file_sha256": {
+    "environment/Dockerfile": "c9450092e0919fb2cf12da8ad2816bf2cf79993e42acc2a63eb49733122ea55b",
+    "environment/collect.sh": "5289d29517418f84119eab2ff65647dfe6dd51013e4653992c5993c0190a9dfd",
+    "instruction.md": "d0523849c905bec097b09b6a57e0ba46964db25b540ffea2cc135f4aab74259d",
+    "preflight-case.json": "ecd9e5a6e55ffd60f82065f6a14acf76900fadedb34e0ef38f60b4e0bda14e7b",
+    "solution/gold_patch.diff": "9f4b061af1ccfe14911dd1ca0af1ef04457ecabfd36d0c4abd889a7ae31100d4",
+    "solution/solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97",
+    "task.toml": "2441cae1763aa67cb6ebc057b1311e9681ce8458483635b84a4080eab4ee6f5c",
+    "tests/Dockerfile": "0ac4b878fa8d96bfc469e92b8d3f8ebc07a4c9f0fb5c6b3b58dd3d3a8b02556a",
+    "tests/config.json": "2b29e4d3b4e74302222b7313f5ce27556d994551081866c0aa2968af5176b9b3",
+    "tests/official-test.sh": "b6f26eecd87c1696a3702ee115d31f9d42f4704cf2116419cd879f66b60976d0",
+    "tests/parser.py": "5bd3590c174898489d8bf55c60c7938cb8b32806ce812ad6e192651419396b6c",
+    "tests/run_script.sh": "6266fd04d263adc7fe7356680ccc934e5a1d9668898e553c54671104487dc0f8",
+    "tests/test.sh": "2600fb35376b35b0c03021f21d444ccc5a34015b3aa30d51983936fbab771f83",
+    "tests/test_patch.patch": "b3fe1898df0c7269a91cda3b71ff2113a8022bda3eb3d816b52b71a4c881f6de"
+  },
+  "category_ids": [
+    "UTIL",
+    "UTIL.filesystem",
+    "UTIL.filesystem.operations"
+  ],
+  "classification_basis": "Task objective, mapped to frozen three-level taxonomy with recorded leaf extensions.",
+  "instance_commit_component": "e64c6c1ca50d7d26a8e7747d8eb87642e767cd74",
+  "task_action": "repair"
+}

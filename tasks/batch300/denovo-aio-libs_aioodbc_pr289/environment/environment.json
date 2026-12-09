@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/aioodbc",
+  "parent_commit": "5f23dfb227fd07654aa94f5059354efe65423158",
+  "distributions": [
+    "aioodbc"
+  ],
+  "imports": [
+    "aioodbc"
+  ]
+}

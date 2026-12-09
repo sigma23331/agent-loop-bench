@@ -1,0 +1,50 @@
+{
+  "difficulty": "hard",
+  "anchor_id": "carbonplan_xarray-schema_pr38",
+  "goal": "实现 YAML/JSON 的规则驱动结构校验器",
+  "difficulty_basis": "嵌套序列、正则规则、自定义约束和错误定位交织",
+  "anchor_basis": "锚也按 schema 校验数据，候选针对通用 YAML 规则语言",
+  "category_ids": [
+    "UTIL",
+    "UTIL.validation",
+    "UTIL.validation.schema"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-grokzen_pykwalify_pr188",
+  "instance_id": "grokzen_pykwalify_pr188",
+  "task_path": "denovo/denovo-grokzen_pykwalify_pr188",
+  "benchmark": "DeNovoSWE",
+  "repository": "grokzen/pykwalify",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 169,
+  "source_byte_offset": 45123207,
+  "source_byte_length": 293029,
+  "source_row_sha256": "a5e652002c82add445e781cc1e4b10f4916948788677d3d5b9bd2c490007dc7d",
+  "document_sha256": "4783443494434a08ee5b7ba76451b5e6107b120f7615aa68e1ec6e4a0806359a",
+  "test_patch_sha256": "5ce63d0888841429ef84831638eae9f74c57be095260a7202c6cf419383b38d8",
+  "upstream_image": "aweaiteam/denovoswe:grokzen_pykwalify_pr188",
+  "base_image": "aweaiteam/denovoswe@sha256:b3f076a72b9ec41795ac8adc59692ecdbecbb6f6e8816462e442c4c4543ca077",
+  "parent_commit": "e643328db991a2e4f359e7d53f54e99685fcb4b5",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 48,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 67896,
+    "offset": 254013480,
+    "sha256": "35d6fba85d0f7021fae28837a48af79c8ee2e2596717793a6bb13009d2bd1f03"
+  },
+  "original_license_spdx": "MIT",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "通用工具、配置与数据结构",
+    "数据与类型校验",
+    "结构校验"
+  ],
+  "catalogue_functional_type": "data_structures_validation_config"
+}

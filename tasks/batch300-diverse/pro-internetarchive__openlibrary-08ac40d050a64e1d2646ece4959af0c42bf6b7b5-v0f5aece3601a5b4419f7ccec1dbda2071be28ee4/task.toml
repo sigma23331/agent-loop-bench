@@ -1,0 +1,29 @@
+schema_version = "1.4"
+artifacts = ["/logs/artifacts/submission.patch"]
+
+[metadata]
+benchmark = "SWE-bench Pro V2"
+instance_id = "instance_internetarchive__openlibrary-08ac40d050a64e1d2646ece4959af0c42bf6b7b5-v0f5aece3601a5b4419f7ccec1dbda2071be28ee4"
+delivery_status = "static_only"
+
+[agent]
+network_mode = "no-network"
+timeout_sec = 3000.0
+
+
+[verifier]
+user = "root"
+network_mode = "public"
+environment_mode = "separate"
+timeout_sec = 3000.0
+[[verifier.collect]]
+command = "/opt/diverse/collect.sh"
+user = "root"
+
+[environment]
+network_mode = "public"
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240
+build_timeout_sec = 1500.0
+

@@ -1,0 +1,50 @@
+{
+  "difficulty": "hard",
+  "anchor_id": "ami-iit_liecasadi_pr-1",
+  "goal": "实现 URDF 描述载入、布局验证及模型序列化",
+  "difficulty_basis": "链接和关节拓扑、坐标变换与资源路径解析需保持图结构一致",
+  "anchor_basis": "锚同为机器人学数学接口，候选主要处理民用机器人描述格式和模型关系",
+  "category_ids": [
+    "SCI",
+    "SCI.expressions",
+    "SCI.expressions.spatial_models"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-clemense_yourdfpy_pr51",
+  "instance_id": "clemense_yourdfpy_pr51",
+  "task_path": "denovo/denovo-clemense_yourdfpy_pr51",
+  "benchmark": "DeNovoSWE",
+  "repository": "clemense/yourdfpy",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 456,
+  "source_byte_offset": 213853416,
+  "source_byte_length": 93377,
+  "source_row_sha256": "39e11fd6f0ad941d68daecc4bcfde8c4455acef79ee75a0ed6eebf6f4f70fa86",
+  "document_sha256": "3903e918fd4683daca2fdcf1684c91c3b298ee42137f76d07630922329755609",
+  "test_patch_sha256": "903a4fb489b50af02db3fa09b46e1221821fdc4799adf1178b3a4fa3a5a2d032",
+  "upstream_image": "aweaiteam/denovoswe:clemense_yourdfpy_pr51",
+  "base_image": "aweaiteam/denovoswe@sha256:711657aedae7a3482b3f31ef3d5bd3311193e4c4a68a851ce4277c4bd0a59ad1",
+  "parent_commit": "01f2b81d80222aaf9e01ab57418908003817b6e0",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 18,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 91705,
+    "offset": 3632971659,
+    "sha256": "1c320f96ac3aa30126bb5f9257af88c66d5fcd332a63d29a455badca8ce1fe09"
+  },
+  "original_license_spdx": "MIT",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "科学计算、数据分析与处理",
+    "数值表达式与计算",
+    "空间几何与模型"
+  ],
+  "catalogue_functional_type": "scientific_data_analysis"
+}

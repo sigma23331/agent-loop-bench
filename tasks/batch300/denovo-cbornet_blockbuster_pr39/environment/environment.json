@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/blockbuster",
+  "parent_commit": "d909c781efe557d006fff4fde6fe5b5b18981d2a",
+  "distributions": [
+    "blockbuster"
+  ],
+  "imports": [
+    "blockbuster"
+  ]
+}

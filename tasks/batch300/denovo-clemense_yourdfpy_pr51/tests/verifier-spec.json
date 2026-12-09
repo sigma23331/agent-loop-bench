@@ -1,0 +1,33 @@
+{
+  "workspace": "/workspace/yourdfpy",
+  "archive_sha256": "faeff802b35e761bc621ce82b25c953935be9f021c4d56b7d0bd5ba86914dec4",
+  "trusted_files": {
+    ".coveragerc": "34ebdd727956b7671f172c949b847b7b9afec07dc96ec5a727a4d770f901e46a",
+    "README.md": "42910c9f9492613a96207eecbabbabc7fa7a2e6f533e0d926638b00bd3bd7399",
+    "tests/conftest.py": "3626f493dced8507bbb4ea4188575373484bdc7716902412edcef32f3bf3f215",
+    "tests/models/franka/franka.urdf": "637429d1d85fc6532a9374bca5fe1d3bac1961486b641dc911c6359845cf348e",
+    "tests/test_urdf.py": "fae705743b55b205789761d22b3035555bd3227548b458dd10f7e7d85f098e05",
+    "tests/test_utils.py": "c78d13d0c8f4c93672ff402d4a0bf7cbf841755082c77297c44e0eb20e42e65f",
+    "tests/test_viz.py": "68ff8a7fb9598592366dce412a50c32126aea0bad80560f86d418ebbe878f667"
+  },
+  "passed_ptp": [
+    "tests/test_urdf.py::test_robot",
+    "tests/test_urdf.py::test_validate",
+    "tests/test_urdf.py::test_equality_different_link_order",
+    "tests/test_urdf.py::test_single_link_urdf",
+    "tests/test_urdf.py::test_material_color",
+    "tests/test_urdf.py::test_material_mapping",
+    "tests/test_urdf.py::test_geometric_primitives",
+    "tests/test_utils.py::test_filename_handler_absolute2relative",
+    "tests/test_utils.py::test_filename_handler_add_prefix",
+    "tests/test_utils.py::test_filename_handler_ignore_directive",
+    "tests/test_utils.py::test_filename_handler_ignore_directive_package",
+    "tests/test_utils.py::test_filename_handler_magic",
+    "tests/test_utils.py::test_filename_handler_meta",
+    "tests/test_utils.py::test_filename_handler_null",
+    "tests/test_utils.py::test_filename_handler_relative",
+    "tests/test_utils.py::test_filename_handler_relative_to_urdf_file",
+    "tests/test_utils.py::test_filename_handler_relative_to_urdf_file_recursive",
+    "tests/test_viz.py::test_main"
+  ]
+}

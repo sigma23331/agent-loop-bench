@@ -1,0 +1,29 @@
+schema_version = "1.4"
+artifacts = ["/logs/artifacts/submission.patch"]
+
+[metadata]
+benchmark = "SWE-bench Pro V2"
+instance_id = "instance_qutebrowser__qutebrowser-9b71c1ea67a9e7eb70dd83214d881c2031db6541-v363c8a7e5ccdf6968fc7ab84a2053ac78036691d"
+delivery_status = "static_only"
+
+[agent]
+network_mode = "no-network"
+timeout_sec = 3000.0
+
+
+[verifier]
+user = "root"
+network_mode = "public"
+environment_mode = "separate"
+timeout_sec = 3000.0
+[[verifier.collect]]
+command = "/opt/diverse/collect.sh"
+user = "root"
+
+[environment]
+network_mode = "public"
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240
+build_timeout_sec = 1500.0
+

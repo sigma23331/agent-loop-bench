@@ -1,0 +1,29 @@
+schema_version = "1.4"
+artifacts = ["/logs/artifacts/submission.patch"]
+
+[metadata]
+benchmark = "SWE-bench Pro V2"
+instance_id = "instance_ansible__ansible-be2c376ab87e3e872ca21697508f12c6909cf85a-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5"
+delivery_status = "static_only"
+
+[agent]
+network_mode = "no-network"
+timeout_sec = 3000.0
+
+
+[verifier]
+user = "root"
+network_mode = "public"
+environment_mode = "separate"
+timeout_sec = 3000.0
+[[verifier.collect]]
+command = "/opt/diverse/collect.sh"
+user = "root"
+
+[environment]
+network_mode = "public"
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240
+build_timeout_sec = 1500.0
+

@@ -1,0 +1,105 @@
+{
+  "task_id": "pro-element-hq__element-web-4fec436883b601a3cac2d4a58067e597f737b817-vnan",
+  "display_id": "pro-element-hq__element-web-4fec436883b601a3cac2d4a58067e597f737b817-vnan",
+  "instance_id": "instance_element-hq__element-web-4fec436883b601a3cac2d4a58067e597f737b817-vnan",
+  "benchmark": "SWE-bench Pro V2",
+  "repository": "element-hq/element-web",
+  "repository_group": "element-hq/element-web",
+  "repository_family": "element-hq/element-web",
+  "task_form": "repository_change",
+  "task_path": "tasks/batch300-diverse/pro-element-hq__element-web-4fec436883b601a3cac2d4a58067e597f737b817-vnan",
+  "goal": "Title Rename Device Sessions",
+  "summary": "Title Rename Device Sessions",
+  "difficulty": "hard",
+  "difficulty_confidence": "medium",
+  "difficulty_basis": {
+    "patch_files": 10,
+    "patch_dirs": 5,
+    "patch_lines": 277,
+    "fail_to_pass": 13,
+    "pass_to_pass": 35,
+    "hard51": false
+  },
+  "metrics": {
+    "patch_files": 10,
+    "patch_dirs": 5,
+    "patch_lines": 277,
+    "fail_to_pass": 13,
+    "pass_to_pass": 35,
+    "hard51": false
+  },
+  "category_labels": [
+    "产品与业务应用",
+    "内容与业务平台",
+    "设备记录与展示"
+  ],
+  "taxon": "产品与业务应用",
+  "source": {
+    "repository": "scaleapi/SWE-bench_Pro-os",
+    "revision": "66f92766bba642462d4bbe5479e83f91f9211862",
+    "release": "v2.0.0",
+    "task_directory": "v2/tasks/instance_element-hq__element-web-4fec436883b601a3cac2d4a58067e597f737b817-vnan",
+    "official_asset_sha256": {
+      "instruction.md": "5ab49aeff28a5f809cc0776a12f1f247200a4fe963e717b05a02db187d56a563",
+      "task.toml": "bd23552eb042a415e869702657f6bbbb7222967a8bbd737e80cb6a59cdd9e40f",
+      "environment/Dockerfile": "bfcd58fc55e62ab3f5d349e510d60eab496d9832dd005691c116c223fc4d5a2a",
+      "solution/gold_patch.diff": "425cc3ffead1df88f8553189c2f76c192147e8ae2a0c034500a5008ed2747a97",
+      "solution/solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97",
+      "tests/test_patch.patch": "b40af129314e99f5a7f5ad4cec9a2f815f7e70eb20d3e189afcd3a8a92c5624a",
+      "tests/test.sh": "b6f26eecd87c1696a3702ee115d31f9d42f4704cf2116419cd879f66b60976d0",
+      "tests/config.json": "469dcc3ecd52b3e6bf34673283c3db87278040920cf7869a378243fb91e81a33",
+      "tests/parser.py": "53aff51506358c3895f23046a9e1e374fff838d4110b4355e6dea257efe54db2",
+      "tests/run_script.sh": "8fa955298afd7223f9d1f7196c614de668ce66e77799fe2ec6d6f43d41082246"
+    },
+    "upstream_hard51": false
+  },
+  "reference_status": "not_run",
+  "preflight_status": "static_only",
+  "execution_status": "not_run",
+  "controls": {},
+  "model_calls": 0,
+  "eligible": true,
+  "reasons": [],
+  "selection_status": "candidate",
+  "image_lock": {
+    "image": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_element-hq__element-web-4fec436883b601a3cac2d4a58067e597f737b817-vnan",
+    "status": "resolved",
+    "tag_manifest_sha256": "sha256:70faf2058bbd4c8380bfe83575849c524ae97824ccf4272f327802089b407267",
+    "platform_digest": "sha256:70faf2058bbd4c8380bfe83575849c524ae97824ccf4272f327802089b407267",
+    "platform": "linux/amd64",
+    "reference": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_element-hq__element-web-4fec436883b601a3cac2d4a58067e597f737b817-vnan@sha256:70faf2058bbd4c8380bfe83575849c524ae97824ccf4272f327802089b407267"
+  },
+  "reference_available": true,
+  "reference_kind": "official_gold_patch",
+  "upstream_controls": {
+    "scope": "publisher release-gate aggregate",
+    "oracle_resolved": 642,
+    "nop_resolved": 0,
+    "total": 642
+  },
+  "scoring_risk": "official F2P and P2P",
+  "file_sha256": {
+    "environment/Dockerfile": "4e86a21bd53e51e543a23bb113bfe4d5fb702ccdc8041db03bd451f3e8d1f5b8",
+    "environment/collect.sh": "5289d29517418f84119eab2ff65647dfe6dd51013e4653992c5993c0190a9dfd",
+    "instruction.md": "5ab49aeff28a5f809cc0776a12f1f247200a4fe963e717b05a02db187d56a563",
+    "preflight-case.json": "ecd9e5a6e55ffd60f82065f6a14acf76900fadedb34e0ef38f60b4e0bda14e7b",
+    "solution/gold_patch.diff": "425cc3ffead1df88f8553189c2f76c192147e8ae2a0c034500a5008ed2747a97",
+    "solution/solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97",
+    "task.toml": "b2eeec48ad4be60b46e90975d736c32e2c2752df6b18f9b3f5518d37cd5056b9",
+    "tests/Dockerfile": "fdd72dca93134763594b05f9d55b7c4695275bc138092e9235e20144576e62c2",
+    "tests/config.json": "469dcc3ecd52b3e6bf34673283c3db87278040920cf7869a378243fb91e81a33",
+    "tests/official-test.sh": "b6f26eecd87c1696a3702ee115d31f9d42f4704cf2116419cd879f66b60976d0",
+    "tests/parser.py": "53aff51506358c3895f23046a9e1e374fff838d4110b4355e6dea257efe54db2",
+    "tests/run_script.sh": "8fa955298afd7223f9d1f7196c614de668ce66e77799fe2ec6d6f43d41082246",
+    "tests/test.sh": "2600fb35376b35b0c03021f21d444ccc5a34015b3aa30d51983936fbab771f83",
+    "tests/test_patch.patch": "b40af129314e99f5a7f5ad4cec9a2f815f7e70eb20d3e189afcd3a8a92c5624a"
+  },
+  "category_ids": [
+    "APP",
+    "APP.content",
+    "APP.content.device_management"
+  ],
+  "classification_basis": "Task objective, mapped to frozen three-level taxonomy with recorded leaf extensions.",
+  "instance_commit_component": "4fec436883b601a3cac2d4a58067e597f737b817",
+  "task_action": "feature/change"
+}

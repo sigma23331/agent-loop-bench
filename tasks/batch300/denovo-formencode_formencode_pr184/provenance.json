@@ -1,0 +1,50 @@
+{
+  "difficulty": "hard",
+  "anchor_id": "allrod5_parameters-validation_pr-1",
+  "goal": "实现表单数据的结构化校验、转换及错误处理",
+  "difficulty_basis": "多个验证器、结构化输入组合、往返转换和错误表示互相约束",
+  "anchor_basis": "锚也校验应用参数，候选包含完整双向表单转换框架",
+  "category_ids": [
+    "UTIL",
+    "UTIL.validation",
+    "UTIL.validation.pipeline"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-formencode_formencode_pr184",
+  "instance_id": "formencode_formencode_pr184",
+  "task_path": "denovo/denovo-formencode_formencode_pr184",
+  "benchmark": "DeNovoSWE",
+  "repository": "formencode/formencode",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 420,
+  "source_byte_offset": 206656254,
+  "source_byte_length": 284019,
+  "source_row_sha256": "84859495c56a3f1dc15aeacc31414444b2d1896dbd92ec7c2bc5f56feb17d2ad",
+  "document_sha256": "64bce99decfdba01e431aed7b19de91b3c19f964e866017fe618360c9cc44b0a",
+  "test_patch_sha256": "8fcd2f6455d73abc2c6c504e610eb4b58982ed5bc7e4ccf8701369fbdbe2a3f9",
+  "upstream_image": "aweaiteam/denovoswe:formencode_formencode_pr184",
+  "base_image": "aweaiteam/denovoswe@sha256:b6270db5aed528cd9e111bf01018435a0c297f5c1934c2e899516342b88bee95",
+  "parent_commit": "43edbb5fd007ff352a6b75719aee466ae916dbab",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 268,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 84890,
+    "offset": 1895194928,
+    "sha256": "8781960139c1595f5e89b1f5c463f7cf5312f82ba622eecd33d94f5dc55fcbb3"
+  },
+  "original_license_spdx": "MIT",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "通用工具、配置与数据结构",
+    "数据与类型校验",
+    "数据校验流水线"
+  ],
+  "catalogue_functional_type": "data_structures_validation_config"
+}

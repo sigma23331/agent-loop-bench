@@ -1,0 +1,50 @@
+{
+  "difficulty": "medium",
+  "anchor_id": "getsentry_pytest-responses_pr13",
+  "goal": "实现 pytest 的本地 HTTP/HTTPS 测试服务及会话 fixture",
+  "difficulty_basis": "协同服务线程、证书、端口、pytest 生命周期与清理",
+  "anchor_basis": "同为 pytest 资源扩展；锚管理 HTTP mock，本题启动真实本地服务",
+  "category_ids": [
+    "DEV",
+    "DEV.testing",
+    "DEV.testing.pytest_plugins"
+  ],
+  "difficulty_confidence": "high",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-kevin1024_pytest-httpbin_pr80",
+  "instance_id": "kevin1024_pytest-httpbin_pr80",
+  "task_path": "denovo/denovo-kevin1024_pytest-httpbin_pr80",
+  "benchmark": "DeNovoSWE",
+  "repository": "kevin1024/pytest-httpbin",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 3,
+  "source_byte_offset": 279690,
+  "source_byte_length": 68945,
+  "source_row_sha256": "a0e67cce37f3a908b7019fa2eb51d90bde5c1364b15c2914de09be92d811c4ad",
+  "document_sha256": "81476aad8ba4191fc7c30dcf1e0c403f3e7c7bfb47b3a7e4ed9d246c0f69e41f",
+  "test_patch_sha256": "66dff13533b25bab3fcea8ed09192c7bf9670eeed6e3201dbb654ebb5e93fef0",
+  "upstream_image": "aweaiteam/denovoswe:kevin1024_pytest-httpbin_pr80",
+  "base_image": "aweaiteam/denovoswe@sha256:355bf0ff732623547de465f0f5e0c964f471bfdbf721458ca8954498b9030860",
+  "parent_commit": "43df3d6c8608dbbfbe620d5ded1384039855242f",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 20,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 26762,
+    "offset": 1925977860,
+    "sha256": "da4772a3a0024be23d3702a8de1cc65ba3c6f978e0b2b5c84ee958b40b9d92c8"
+  },
+  "original_license_spdx": "MIT",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "测试工具",
+    "pytest 插件与 fixture"
+  ],
+  "catalogue_functional_type": "developer_tools_languages"
+}

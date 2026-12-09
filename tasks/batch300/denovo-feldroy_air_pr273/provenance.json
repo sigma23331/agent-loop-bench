@@ -1,0 +1,50 @@
+{
+  "difficulty": "medium",
+  "anchor_id": "edmondchuc_flask-htmx_pr30",
+  "goal": "实现 Python 的轻量 Web 及 HTML 组件框架",
+  "difficulty_basis": "路由、模板标签、响应和页面组合跨多个接口",
+  "anchor_basis": "锚将 HTMX 约定接入 Flask，本题包含 HTML 构建和框架入口",
+  "category_ids": [
+    "NET",
+    "NET.framework",
+    "NET.framework.web_validation"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-feldroy_air_pr273",
+  "instance_id": "feldroy_air_pr273",
+  "task_path": "denovo/denovo-feldroy_air_pr273",
+  "benchmark": "DeNovoSWE",
+  "repository": "feldroy/air",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 115,
+  "source_byte_offset": 28409872,
+  "source_byte_length": 124789,
+  "source_row_sha256": "1bbf1163d282763369fa0aa6d7b72f5d7156b4ee81d31e0bbaf1bf05eda75c9a",
+  "document_sha256": "499e0e3db4500caecd5d56f7c10d6139e151a5259460bf5e8278400b6a78422f",
+  "test_patch_sha256": "e9ced0293d7e2dd92cab803c04c4d6d2d2e24c2704bcaa058bc8442df2cae010",
+  "upstream_image": "aweaiteam/denovoswe:feldroy_air_pr273",
+  "base_image": "aweaiteam/denovoswe@sha256:f57788cf758557dc3e14d872ce72c3d125edf28de3f39472315ed891725ab0bc",
+  "parent_commit": "d5dbb480e8453115ebbe4d66b187f4672990ed48",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 70,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 47602,
+    "offset": 201083123,
+    "sha256": "febd0971caad20dfd355759bb7aa2f5174e46fae5b475362503899e820226c07"
+  },
+  "original_license_spdx": "MIT",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "网络协议、Web框架与接口",
+    "Web框架与接口",
+    "Web 接口、校验与序列化"
+  ],
+  "catalogue_functional_type": "application_network"
+}

@@ -1,0 +1,50 @@
+{
+  "difficulty": "hard",
+  "anchor_id": "levlaz_circleci.py_pr-1",
+  "goal": "实现 Evergreen 持续集成的 Python API 客户端和命令工具",
+  "difficulty_basis": "同时维持构建/任务/项目模型、分页和 CLI 状态",
+  "anchor_basis": "锚也包装持续集成服务 API，本题有 Evergreen 任务及项目生命周期",
+  "category_ids": [
+    "OPS",
+    "OPS.automation",
+    "OPS.automation.workflow_integration"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-evergreen-ci_evergreen.py_pr138",
+  "instance_id": "evergreen-ci_evergreen.py_pr138",
+  "task_path": "denovo/denovo-evergreen-ci_evergreen.py_pr138",
+  "benchmark": "DeNovoSWE",
+  "repository": "evergreen-ci/evergreen.py",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 79,
+  "source_byte_offset": 12135073,
+  "source_byte_length": 10845263,
+  "source_row_sha256": "6988eec05635cd4402f78d12279ec5c200729829a288467006c735163e1abbe9",
+  "document_sha256": "a3b254fdaac854b7228dbddfaf7570794f81aed3639ac0d7e263b360a77312d2",
+  "test_patch_sha256": "2fd5fb7a05ca8cad40a0f07d19e1595f3cdd03e2c8439c6389188e5cc03f08ab",
+  "upstream_image": "aweaiteam/denovoswe:evergreen-ci_evergreen.py_pr138",
+  "base_image": "aweaiteam/denovoswe@sha256:b39d206dbce74bdec81454a20b3f13d3eb31fec2e8b7a1787c8cf971085440dd",
+  "parent_commit": "fad46327f3a9e8dbd7e9e214fa81a37478d73d8a",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 302,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 254606,
+    "offset": 1979852321,
+    "sha256": "e4824e5eb997960f4fdbd310832a7d79b462b9dc12590134f5cac8471d73197a"
+  },
+  "original_license_spdx": "Apache-2.0",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "安全、身份与运维",
+    "自动化与任务调度",
+    "基础设施与持续集成"
+  ],
+  "catalogue_functional_type": "systems_execution"
+}

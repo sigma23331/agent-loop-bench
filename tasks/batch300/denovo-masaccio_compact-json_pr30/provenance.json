@@ -1,0 +1,50 @@
+{
+  "difficulty": "easy",
+  "anchor_id": "cobaltine_json-fingerprint_pr-1",
+  "goal": "实现保留结构且控制换行的紧凑 JSON 格式器",
+  "difficulty_basis": "小型输出 API，主要约束为缩进和换行规则",
+  "anchor_basis": "锚也处理 JSON 表示，本题按可读性和行宽格式化",
+  "category_ids": [
+    "TEXT",
+    "TEXT.encoding",
+    "TEXT.encoding.serialization"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-masaccio_compact-json_pr30",
+  "instance_id": "masaccio_compact-json_pr30",
+  "task_path": "denovo/denovo-masaccio_compact-json_pr30",
+  "benchmark": "DeNovoSWE",
+  "repository": "masaccio/compact-json",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 44,
+  "source_byte_offset": 6004223,
+  "source_byte_length": 151349,
+  "source_row_sha256": "db60ea7ae8622d4b83b9c307543c7fb93c6788c119191889a0219e69f01fa596",
+  "document_sha256": "598b651e9598d9bd3c3afc31e9562e198e91c6634cf7a0f5b18a432abefa916d",
+  "test_patch_sha256": "83502e7332249bc188ff95b8b243bb665fb879686449a20c9c959980ed24dad0",
+  "upstream_image": "aweaiteam/denovoswe:masaccio_compact-json_pr30",
+  "base_image": "aweaiteam/denovoswe@sha256:862e0a2f1e87ba8e7a755e9fc3d63662a41ab265dfb2cb1382398e9000284b19",
+  "parent_commit": "7f4e35ceffd31d3f9f665a003ba0c3b56fc1e84d",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 14,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 129757,
+    "offset": 3211321925,
+    "sha256": "8ea47a64dadadcf0ea7be53e0336c623261efb787bb9c69e505cfe99b77367bf"
+  },
+  "original_license_spdx": "MIT",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "文本、文档与编解码",
+    "转义与编解码",
+    "结构化文本与对象编解码"
+  ],
+  "catalogue_functional_type": "text_document_codec"
+}

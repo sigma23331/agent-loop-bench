@@ -1,0 +1,105 @@
+{
+  "task_id": "pro-ansible__ansible-be2c376ab87e3e872ca21697508f12c6909cf85a-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+  "display_id": "pro-ansible__ansible-be2c376ab87e3e872ca21697508f12c6909cf85a-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+  "instance_id": "instance_ansible__ansible-be2c376ab87e3e872ca21697508f12c6909cf85a-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+  "benchmark": "SWE-bench Pro V2",
+  "repository": "ansible/ansible",
+  "repository_group": "ansible/ansible",
+  "repository_family": "ansible/ansible",
+  "task_form": "repository_change",
+  "task_path": "tasks/batch300-diverse/pro-ansible__ansible-be2c376ab87e3e872ca21697508f12c6909cf85a-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+  "goal": "Title: Role documentation building is embedded inside a method of RoleMixin",
+  "summary": "Title: Role documentation building is embedded inside a method of RoleMixin",
+  "difficulty": "medium",
+  "difficulty_confidence": "medium",
+  "difficulty_basis": {
+    "patch_files": 2,
+    "patch_dirs": 2,
+    "patch_lines": 59,
+    "fail_to_pass": 2,
+    "pass_to_pass": 14,
+    "hard51": false
+  },
+  "metrics": {
+    "patch_files": 2,
+    "patch_dirs": 2,
+    "patch_lines": 59,
+    "fail_to_pass": 2,
+    "pass_to_pass": 14,
+    "hard51": false
+  },
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "文档开发工具",
+    "自动化工具文档生成"
+  ],
+  "taxon": "系统操作与执行控制",
+  "source": {
+    "repository": "scaleapi/SWE-bench_Pro-os",
+    "revision": "66f92766bba642462d4bbe5479e83f91f9211862",
+    "release": "v2.0.0",
+    "task_directory": "v2/tasks/instance_ansible__ansible-be2c376ab87e3e872ca21697508f12c6909cf85a-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+    "official_asset_sha256": {
+      "instruction.md": "2447384b58e9dae3c65cf79073728ac4db2e13e2f811b8226c5a421d52095df3",
+      "task.toml": "e2a5bb7ddc85b2728467b96cbebcbcc6a9500124ca333314988530b247bbd3dc",
+      "environment/Dockerfile": "90cbd86fea55844041bea2290fe1b7f4b76ed4fde13b7c6f2414316567e3fdd0",
+      "solution/gold_patch.diff": "3f96d8a6270dc2112927820a8eaeadaa1b346fe27236219ad8d6ee623d3aeb44",
+      "solution/solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97",
+      "tests/test_patch.patch": "b02094484aae6bf53802c04e68653c272917336012fa1a84d6cc28382d4e78f9",
+      "tests/test.sh": "b6f26eecd87c1696a3702ee115d31f9d42f4704cf2116419cd879f66b60976d0",
+      "tests/config.json": "d176c61764a7b1ef3744d6feca9bf0cb89f2798ef1745e6eb8242ff6615c1aa3",
+      "tests/parser.py": "3bb7f471aa61ea90f7c8992cb901f61c14efc2a703dee9a14cd682840006c2dd",
+      "tests/run_script.sh": "4194d6f1b638b5475c58b11a36cda2637b7001993d5171233ef11aab6bf726f9"
+    },
+    "upstream_hard51": false
+  },
+  "reference_status": "not_run",
+  "preflight_status": "static_only",
+  "execution_status": "not_run",
+  "controls": {},
+  "model_calls": 0,
+  "eligible": true,
+  "reasons": [],
+  "selection_status": "candidate",
+  "image_lock": {
+    "image": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_ansible__ansible-be2c376ab87e3e872ca21697508f12c6909cf85a-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+    "status": "resolved",
+    "tag_manifest_sha256": "sha256:0d27bbdf3e80220896aeec1dcac2a59fa768dccc2c9f90117a12d144b4e556f0",
+    "platform_digest": "sha256:dfb48770298819dbf87d408773446098c915c650c92046ae8003becdac10d507",
+    "platform": "linux/amd64",
+    "reference": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_ansible__ansible-be2c376ab87e3e872ca21697508f12c6909cf85a-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5@sha256:dfb48770298819dbf87d408773446098c915c650c92046ae8003becdac10d507"
+  },
+  "reference_available": true,
+  "reference_kind": "official_gold_patch",
+  "upstream_controls": {
+    "scope": "publisher release-gate aggregate",
+    "oracle_resolved": 642,
+    "nop_resolved": 0,
+    "total": 642
+  },
+  "scoring_risk": "official F2P and P2P",
+  "file_sha256": {
+    "environment/Dockerfile": "0d048a6670212240c73fb32e9a43a328fd85ce1ea7d308881e38b5a5ab1d5760",
+    "environment/collect.sh": "5289d29517418f84119eab2ff65647dfe6dd51013e4653992c5993c0190a9dfd",
+    "instruction.md": "2447384b58e9dae3c65cf79073728ac4db2e13e2f811b8226c5a421d52095df3",
+    "preflight-case.json": "ecd9e5a6e55ffd60f82065f6a14acf76900fadedb34e0ef38f60b4e0bda14e7b",
+    "solution/gold_patch.diff": "3f96d8a6270dc2112927820a8eaeadaa1b346fe27236219ad8d6ee623d3aeb44",
+    "solution/solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97",
+    "task.toml": "2d6a51c605542eac64d158c7edafe7bd9170e849f6344982d086a9620646de9c",
+    "tests/Dockerfile": "fbca7f2dde74c69354564f6d7f44cd42769bd5167206ba5bcbeab4f850ba773f",
+    "tests/config.json": "d176c61764a7b1ef3744d6feca9bf0cb89f2798ef1745e6eb8242ff6615c1aa3",
+    "tests/official-test.sh": "b6f26eecd87c1696a3702ee115d31f9d42f4704cf2116419cd879f66b60976d0",
+    "tests/parser.py": "3bb7f471aa61ea90f7c8992cb901f61c14efc2a703dee9a14cd682840006c2dd",
+    "tests/run_script.sh": "4194d6f1b638b5475c58b11a36cda2637b7001993d5171233ef11aab6bf726f9",
+    "tests/test.sh": "2600fb35376b35b0c03021f21d444ccc5a34015b3aa30d51983936fbab771f83",
+    "tests/test_patch.patch": "b02094484aae6bf53802c04e68653c272917336012fa1a84d6cc28382d4e78f9"
+  },
+  "category_ids": [
+    "DEV",
+    "DEV.documentation",
+    "DEV.documentation.automation_docs"
+  ],
+  "classification_basis": "Task objective, mapped to frozen three-level taxonomy with recorded leaf extensions.",
+  "instance_commit_component": "be2c376ab87e3e872ca21697508f12c6909cf85a",
+  "task_action": "feature/change"
+}

@@ -1,0 +1,50 @@
+{
+  "difficulty": "hard",
+  "anchor_id": "precice-forschungsprojekt_config-graph_pr-1",
+  "goal": "实现基于依赖计算图的 Python 工作流库",
+  "difficulty_basis": "节点更新、优先顺序、状态传播与图重写共同决定行为",
+  "anchor_basis": "锚也构建依赖图，候选执行图上计算并更新状态",
+  "category_ids": [
+    "OPS",
+    "OPS.automation",
+    "OPS.automation.scheduling"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-janusassetallocation_loman_pr86",
+  "instance_id": "janusassetallocation_loman_pr86",
+  "task_path": "denovo/denovo-janusassetallocation_loman_pr86",
+  "benchmark": "DeNovoSWE",
+  "repository": "janusassetallocation/loman",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 98,
+  "source_byte_offset": 25782619,
+  "source_byte_length": 741223,
+  "source_row_sha256": "06ad7f38f800d4229ec679d1a125791039c62b0c9f2fce5c9ee9a4a28d72ee92",
+  "document_sha256": "09b67050eb8eb5ce0066793358d9558323e7c7e559302ad486e43fe4c8084940",
+  "test_patch_sha256": "e8ac405a7686f5cc9862352ade1a090c9b8f144a74c1db61c43fb977da6ace40",
+  "upstream_image": "aweaiteam/denovoswe:janusassetallocation_loman_pr86",
+  "base_image": "aweaiteam/denovoswe@sha256:e5da7f28c2313969453b95397ba6c3ca88003ebeccacce7eaac8ad52a0c8a25b",
+  "parent_commit": "362860f54b85a75dd9446ed77a30da4a37672b67",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 287,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 136547,
+    "offset": 4035498606,
+    "sha256": "bcfc4e85adf793e0bd9c89250ef0372bd1f2a631dc9e8950dcee7489815b9536"
+  },
+  "original_license_spdx": "BSD-3-Clause",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "安全、身份与运维",
+    "自动化与任务调度",
+    "任务调度"
+  ],
+  "catalogue_functional_type": "systems_execution"
+}

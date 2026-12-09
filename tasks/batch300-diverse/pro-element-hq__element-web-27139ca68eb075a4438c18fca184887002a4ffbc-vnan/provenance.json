@@ -1,0 +1,105 @@
+{
+  "task_id": "pro-element-hq__element-web-27139ca68eb075a4438c18fca184887002a4ffbc-vnan",
+  "display_id": "pro-element-hq__element-web-27139ca68eb075a4438c18fca184887002a4ffbc-vnan",
+  "instance_id": "instance_element-hq__element-web-27139ca68eb075a4438c18fca184887002a4ffbc-vnan",
+  "benchmark": "SWE-bench Pro V2",
+  "repository": "element-hq/element-web",
+  "repository_group": "element-hq/element-web",
+  "repository_family": "element-hq/element-web",
+  "task_form": "repository_change",
+  "task_path": "tasks/batch300-diverse/pro-element-hq__element-web-27139ca68eb075a4438c18fca184887002a4ffbc-vnan",
+  "goal": "Title: Selection restoration in the WYSIWYG composer is not available as a reusable utility",
+  "summary": "Title: Selection restoration in the WYSIWYG composer is not available as a reusable utility",
+  "difficulty": "medium",
+  "difficulty_confidence": "medium",
+  "difficulty_basis": {
+    "patch_files": 2,
+    "patch_dirs": 2,
+    "patch_lines": 40,
+    "fail_to_pass": 3,
+    "pass_to_pass": 149,
+    "hard51": false
+  },
+  "metrics": {
+    "patch_files": 2,
+    "patch_dirs": 2,
+    "patch_lines": 40,
+    "fail_to_pass": 3,
+    "pass_to_pass": 149,
+    "hard51": false
+  },
+  "category_labels": [
+    "产品与业务应用",
+    "内容与业务平台",
+    "消息编辑与引用格式"
+  ],
+  "taxon": "产品与业务应用",
+  "source": {
+    "repository": "scaleapi/SWE-bench_Pro-os",
+    "revision": "66f92766bba642462d4bbe5479e83f91f9211862",
+    "release": "v2.0.0",
+    "task_directory": "v2/tasks/instance_element-hq__element-web-27139ca68eb075a4438c18fca184887002a4ffbc-vnan",
+    "official_asset_sha256": {
+      "instruction.md": "4441e9580f097a00faa80f9690cd5d22e46e53319bdad4b240756105789db4ae",
+      "task.toml": "ae9bc92cf672dad519c4135a81c75909a3f414e94a219382e36d3ad7189285cb",
+      "environment/Dockerfile": "9e65f3fd0483a09b6181abcedcc5a23836126769d7936b184c660cc4e5e4a098",
+      "solution/gold_patch.diff": "97c046ba7b6d8118a2b8791d4efeff45d25c816e862d57b8032e779838e7cbd5",
+      "solution/solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97",
+      "tests/test_patch.patch": "aadaa1abb1fd3fc5732bf0747f6442ded42da6520b9a54fb5fe844adea049f4d",
+      "tests/test.sh": "b6f26eecd87c1696a3702ee115d31f9d42f4704cf2116419cd879f66b60976d0",
+      "tests/config.json": "acf3b60ecc17923064065f9a4d9e688f800b90d55284f1eb55ce4a68d141fa13",
+      "tests/parser.py": "53aff51506358c3895f23046a9e1e374fff838d4110b4355e6dea257efe54db2",
+      "tests/run_script.sh": "8fa955298afd7223f9d1f7196c614de668ce66e77799fe2ec6d6f43d41082246"
+    },
+    "upstream_hard51": false
+  },
+  "reference_status": "not_run",
+  "preflight_status": "static_only",
+  "execution_status": "not_run",
+  "controls": {},
+  "model_calls": 0,
+  "eligible": true,
+  "reasons": [],
+  "selection_status": "candidate",
+  "image_lock": {
+    "image": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_element-hq__element-web-27139ca68eb075a4438c18fca184887002a4ffbc-vnan",
+    "status": "resolved",
+    "tag_manifest_sha256": "sha256:321aba556aa0cfe3236987016708c35080df91797da17c3c3bc197ea8c75636c",
+    "platform_digest": "sha256:321aba556aa0cfe3236987016708c35080df91797da17c3c3bc197ea8c75636c",
+    "platform": "linux/amd64",
+    "reference": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_element-hq__element-web-27139ca68eb075a4438c18fca184887002a4ffbc-vnan@sha256:321aba556aa0cfe3236987016708c35080df91797da17c3c3bc197ea8c75636c"
+  },
+  "reference_available": true,
+  "reference_kind": "official_gold_patch",
+  "upstream_controls": {
+    "scope": "publisher release-gate aggregate",
+    "oracle_resolved": 642,
+    "nop_resolved": 0,
+    "total": 642
+  },
+  "scoring_risk": "official F2P and P2P",
+  "file_sha256": {
+    "environment/Dockerfile": "60cbb8044fb60f75adc25ecad303ca5290eb8faefa4b2fb4ff9af7ad494ae0b3",
+    "environment/collect.sh": "5289d29517418f84119eab2ff65647dfe6dd51013e4653992c5993c0190a9dfd",
+    "instruction.md": "4441e9580f097a00faa80f9690cd5d22e46e53319bdad4b240756105789db4ae",
+    "preflight-case.json": "ecd9e5a6e55ffd60f82065f6a14acf76900fadedb34e0ef38f60b4e0bda14e7b",
+    "solution/gold_patch.diff": "97c046ba7b6d8118a2b8791d4efeff45d25c816e862d57b8032e779838e7cbd5",
+    "solution/solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97",
+    "task.toml": "c95bea63e5ee8aa74cb9db07c9ce995d864aba5f5d089b031b042088bfc0ef72",
+    "tests/Dockerfile": "6d5b800d8885099316eae705c2b87fa37df828a53e7919f940f5bb4fbb158ea1",
+    "tests/config.json": "acf3b60ecc17923064065f9a4d9e688f800b90d55284f1eb55ce4a68d141fa13",
+    "tests/official-test.sh": "b6f26eecd87c1696a3702ee115d31f9d42f4704cf2116419cd879f66b60976d0",
+    "tests/parser.py": "53aff51506358c3895f23046a9e1e374fff838d4110b4355e6dea257efe54db2",
+    "tests/run_script.sh": "8fa955298afd7223f9d1f7196c614de668ce66e77799fe2ec6d6f43d41082246",
+    "tests/test.sh": "2600fb35376b35b0c03021f21d444ccc5a34015b3aa30d51983936fbab771f83",
+    "tests/test_patch.patch": "aadaa1abb1fd3fc5732bf0747f6442ded42da6520b9a54fb5fe844adea049f4d"
+  },
+  "category_ids": [
+    "APP",
+    "APP.content",
+    "APP.content.message_composer"
+  ],
+  "classification_basis": "Task objective, mapped to frozen three-level taxonomy with recorded leaf extensions.",
+  "instance_commit_component": "27139ca68eb075a4438c18fca184887002a4ffbc",
+  "task_action": "feature/change"
+}

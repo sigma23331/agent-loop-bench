@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/wakepy",
+  "parent_commit": "67fa21f61000b8fc3bdc199f338352ed82aae6f2",
+  "distributions": [
+    "wakepy"
+  ],
+  "imports": [
+    "wakepy"
+  ]
+}

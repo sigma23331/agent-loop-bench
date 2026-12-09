@@ -1,0 +1,50 @@
+{
+  "difficulty": "easy",
+  "anchor_id": "coddingtonbear_python-measurement_pr60",
+  "goal": "实现车辆 VIN 字段解释与格式验证工具",
+  "difficulty_basis": "固定位置与地区码映射直接受规格约束",
+  "anchor_basis": "锚也把输入转成领域模型，候选解码固定编码顺序",
+  "category_ids": [
+    "TEXT",
+    "TEXT.parsing",
+    "TEXT.parsing.format_matching"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-idlesign_vininfo_pr30",
+  "instance_id": "idlesign_vininfo_pr30",
+  "task_path": "denovo/denovo-idlesign_vininfo_pr30",
+  "benchmark": "DeNovoSWE",
+  "repository": "idlesign/vininfo",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 167,
+  "source_byte_offset": 44864832,
+  "source_byte_length": 84763,
+  "source_row_sha256": "62208827fefce43d997e54d85f310ee85e73f1ec9737bba2c24f441ff98a417b",
+  "document_sha256": "39c16ee0eda666d991136622aa6fa6ed4dc42340bcd816733e7679791b121057",
+  "test_patch_sha256": "21c1b9f9f6bc33ec927694eaa5e4815cabe0d0080d1cd373c85a62e0d1a6465b",
+  "upstream_image": "aweaiteam/denovoswe:idlesign_vininfo_pr30",
+  "base_image": "aweaiteam/denovoswe@sha256:aeed5031fcd10e205cd5b587d0d6d8c691f4007e024cf84d4b82fbace2f4fce1",
+  "parent_commit": "ccbb1bebd812cbc7aacc41bef2b3749c18bf2b52",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 13,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 98113,
+    "offset": 1027552235,
+    "sha256": "089952b4d5e8a356d3c83db70f362810efea00cad518a15db07f2f83dfb202e8"
+  },
+  "original_license_spdx": "BSD-3-Clause",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "文本、文档与编解码",
+    "文本解析与匹配",
+    "格式模板解析"
+  ],
+  "catalogue_functional_type": "text_document_codec"
+}

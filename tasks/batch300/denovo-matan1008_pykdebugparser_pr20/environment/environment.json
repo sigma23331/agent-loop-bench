@@ -1,0 +1,11 @@
+{
+  "workspace": "/workspace/pykdebugparser",
+  "parent_commit": "1379775a0f1d869894a41afbb2c9dbc05b324cdd",
+  "distributions": [
+    "pykdebugparser"
+  ],
+  "imports": [
+    "gifs",
+    "pykdebugparser"
+  ]
+}

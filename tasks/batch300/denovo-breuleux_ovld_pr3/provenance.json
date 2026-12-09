@@ -1,0 +1,50 @@
+{
+  "difficulty": "hard",
+  "anchor_id": "matthewwardrop_interface_meta_pr2",
+  "goal": "实现 Python 函数方法的类型驱动多重派发",
+  "difficulty_basis": "类型关系、重载分辨、缓存与方法描述符相互制约",
+  "anchor_basis": "锚使用 Python 元类管理接口规则，候选实现动态分派",
+  "category_ids": [
+    "DEV",
+    "DEV.language",
+    "DEV.language.type_tools"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-breuleux_ovld_pr3",
+  "instance_id": "breuleux_ovld_pr3",
+  "task_path": "denovo/denovo-breuleux_ovld_pr3",
+  "benchmark": "DeNovoSWE",
+  "repository": "breuleux/ovld",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 91,
+  "source_byte_offset": 24821778,
+  "source_byte_length": 164515,
+  "source_row_sha256": "474837ee61a938c43a23907a3340302e73e7b5bee05ef7ca2339b97c04f58eb0",
+  "document_sha256": "7d4cd117f51cce40d2f5747ffed74e53a6b8723ee77477477df82e7f7b166bd2",
+  "test_patch_sha256": "3b77242cb8cbb90e41505bf199b539c163d112b329f39818f6984c16c7c9b784",
+  "upstream_image": "aweaiteam/denovoswe:breuleux_ovld_pr3",
+  "base_image": "aweaiteam/denovoswe@sha256:365779a2c19bec974007be34507704c2090375ad090a86083c8b3d498b16f927",
+  "parent_commit": "3cc73435d2110957ebc3e05370943842d5933dc7",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 144,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 83354,
+    "offset": 1874540456,
+    "sha256": "6a97a261b79c1b4ee102d68ec7339c182c3277d61426362620d7aeb212ad1645"
+  },
+  "original_license_spdx": "MIT",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "语言与代码分析",
+    "类型分析与注解工具"
+  ],
+  "catalogue_functional_type": "developer_tools_languages"
+}

@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/formulae",
+  "parent_commit": "cda9895a65f60e7324a5e2e1477612ca8d99c2e8",
+  "distributions": [
+    "formulae"
+  ],
+  "imports": [
+    "formulae"
+  ]
+}

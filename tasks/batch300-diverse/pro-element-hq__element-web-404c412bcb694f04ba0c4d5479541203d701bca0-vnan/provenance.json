@@ -1,0 +1,105 @@
+{
+  "task_id": "pro-element-hq__element-web-404c412bcb694f04ba0c4d5479541203d701bca0-vnan",
+  "display_id": "pro-element-hq__element-web-404c412bcb694f04ba0c4d5479541203d701bca0-vnan",
+  "instance_id": "instance_element-hq__element-web-404c412bcb694f04ba0c4d5479541203d701bca0-vnan",
+  "benchmark": "SWE-bench Pro V2",
+  "repository": "element-hq/element-web",
+  "repository_group": "element-hq/element-web",
+  "repository_family": "element-hq/element-web",
+  "task_form": "repository_change",
+  "task_path": "tasks/batch300-diverse/pro-element-hq__element-web-404c412bcb694f04ba0c4d5479541203d701bca0-vnan",
+  "goal": "Title: IndexedDB store closes unexpectedly",
+  "summary": "Title: IndexedDB store closes unexpectedly",
+  "difficulty": "easy",
+  "difficulty_confidence": "medium",
+  "difficulty_basis": {
+    "patch_files": 2,
+    "patch_dirs": 2,
+    "patch_lines": 28,
+    "fail_to_pass": 6,
+    "pass_to_pass": 62,
+    "hard51": false
+  },
+  "metrics": {
+    "patch_files": 2,
+    "patch_dirs": 2,
+    "patch_lines": 28,
+    "fail_to_pass": 6,
+    "pass_to_pass": 62,
+    "hard51": false
+  },
+  "category_labels": [
+    "数据库与存储",
+    "存储组件",
+    "浏览器本地存储"
+  ],
+  "taxon": "产品与业务应用",
+  "source": {
+    "repository": "scaleapi/SWE-bench_Pro-os",
+    "revision": "66f92766bba642462d4bbe5479e83f91f9211862",
+    "release": "v2.0.0",
+    "task_directory": "v2/tasks/instance_element-hq__element-web-404c412bcb694f04ba0c4d5479541203d701bca0-vnan",
+    "official_asset_sha256": {
+      "instruction.md": "d7aa883acc5481981a65e28ce5ad7b5ef29c3f3c72ec436869e7034f374c4201",
+      "task.toml": "cb2280bed815d15bf1ed2151e9c39545a1b7852ae0a00c22f29a6354bce4c23d",
+      "environment/Dockerfile": "f4264d664bb46fd801bbc5a0d9066b7684e113ac519a016aa836912f42334fc9",
+      "solution/gold_patch.diff": "4b29c702dff620d0544772e528ba7c064a67c1dfc609b9bafa8b4c2e170f4a61",
+      "solution/solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97",
+      "tests/test_patch.patch": "a85bffb1626258505287cff9337296b5a56ecdb0eb3d871212b75c421ab9dbc2",
+      "tests/test.sh": "b6f26eecd87c1696a3702ee115d31f9d42f4704cf2116419cd879f66b60976d0",
+      "tests/config.json": "708b257d71232d39a9330349a9d6faee22f56ae35796bed3c3577439cbc050e7",
+      "tests/parser.py": "53aff51506358c3895f23046a9e1e374fff838d4110b4355e6dea257efe54db2",
+      "tests/run_script.sh": "8fa955298afd7223f9d1f7196c614de668ce66e77799fe2ec6d6f43d41082246"
+    },
+    "upstream_hard51": false
+  },
+  "reference_status": "not_run",
+  "preflight_status": "static_only",
+  "execution_status": "not_run",
+  "controls": {},
+  "model_calls": 0,
+  "eligible": true,
+  "reasons": [],
+  "selection_status": "candidate",
+  "image_lock": {
+    "image": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_element-hq__element-web-404c412bcb694f04ba0c4d5479541203d701bca0-vnan",
+    "status": "resolved",
+    "tag_manifest_sha256": "sha256:52f0479ca7ac8549b8e32ae51b904fb16ed7368084ee118bd55f66d7aded801b",
+    "platform_digest": "sha256:52f0479ca7ac8549b8e32ae51b904fb16ed7368084ee118bd55f66d7aded801b",
+    "platform": "linux/amd64",
+    "reference": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_element-hq__element-web-404c412bcb694f04ba0c4d5479541203d701bca0-vnan@sha256:52f0479ca7ac8549b8e32ae51b904fb16ed7368084ee118bd55f66d7aded801b"
+  },
+  "reference_available": true,
+  "reference_kind": "official_gold_patch",
+  "upstream_controls": {
+    "scope": "publisher release-gate aggregate",
+    "oracle_resolved": 642,
+    "nop_resolved": 0,
+    "total": 642
+  },
+  "scoring_risk": "official F2P and P2P",
+  "file_sha256": {
+    "environment/Dockerfile": "1840a2076bd75d1fc07f428722e4bbd46ad47c8fd799e3d67be181ae65d63f8f",
+    "environment/collect.sh": "5289d29517418f84119eab2ff65647dfe6dd51013e4653992c5993c0190a9dfd",
+    "instruction.md": "d7aa883acc5481981a65e28ce5ad7b5ef29c3f3c72ec436869e7034f374c4201",
+    "preflight-case.json": "ecd9e5a6e55ffd60f82065f6a14acf76900fadedb34e0ef38f60b4e0bda14e7b",
+    "solution/gold_patch.diff": "4b29c702dff620d0544772e528ba7c064a67c1dfc609b9bafa8b4c2e170f4a61",
+    "solution/solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97",
+    "task.toml": "6b40d642d63752ce20cce036c3460fd57357d7a10eed1e9e4801a6cd6a563e1c",
+    "tests/Dockerfile": "91ed17e13036c79199c52c2f4629b5498146cb0271b2c291c47baf0ae3542e9a",
+    "tests/config.json": "708b257d71232d39a9330349a9d6faee22f56ae35796bed3c3577439cbc050e7",
+    "tests/official-test.sh": "b6f26eecd87c1696a3702ee115d31f9d42f4704cf2116419cd879f66b60976d0",
+    "tests/parser.py": "53aff51506358c3895f23046a9e1e374fff838d4110b4355e6dea257efe54db2",
+    "tests/run_script.sh": "8fa955298afd7223f9d1f7196c614de668ce66e77799fe2ec6d6f43d41082246",
+    "tests/test.sh": "2600fb35376b35b0c03021f21d444ccc5a34015b3aa30d51983936fbab771f83",
+    "tests/test_patch.patch": "a85bffb1626258505287cff9337296b5a56ecdb0eb3d871212b75c421ab9dbc2"
+  },
+  "category_ids": [
+    "DATA",
+    "DATA.storage",
+    "DATA.storage.browser_storage"
+  ],
+  "classification_basis": "Task objective, mapped to frozen three-level taxonomy with recorded leaf extensions.",
+  "instance_commit_component": "404c412bcb694f04ba0c4d5479541203d701bca0",
+  "task_action": "repair"
+}

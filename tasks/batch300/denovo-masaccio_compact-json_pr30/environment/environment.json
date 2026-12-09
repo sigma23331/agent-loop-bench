@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/compact-json",
+  "parent_commit": "7f4e35ceffd31d3f9f665a003ba0c3b56fc1e84d",
+  "distributions": [
+    "compact-json"
+  ],
+  "imports": [
+    "compact_json"
+  ]
+}

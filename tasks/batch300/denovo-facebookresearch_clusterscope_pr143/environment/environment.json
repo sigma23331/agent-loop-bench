@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/clusterscope",
+  "parent_commit": "862ace261f10b69d5d8c7ebc574cc3c901122ccc",
+  "distributions": [
+    "clusterscope"
+  ],
+  "imports": [
+    "clusterscope"
+  ]
+}

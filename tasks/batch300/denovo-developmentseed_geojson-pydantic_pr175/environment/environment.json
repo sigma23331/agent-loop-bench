@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/geojson-pydantic",
+  "parent_commit": "32e37c8a180194607926ee1f99af66bb8e9b30ec",
+  "distributions": [
+    "geojson-pydantic"
+  ],
+  "imports": [
+    "geojson_pydantic"
+  ]
+}

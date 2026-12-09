@@ -1,0 +1,105 @@
+{
+  "task_id": "pro-protonmail__webclients-b530a3db50cb33e5064464addbcbef1465856ce6",
+  "display_id": "pro-protonmail__webclients-b530a3db50cb33e5064464addbcbef1465856ce6",
+  "instance_id": "instance_protonmail__webclients-b530a3db50cb33e5064464addbcbef1465856ce6",
+  "benchmark": "SWE-bench Pro V2",
+  "repository": "protonmail/webclients",
+  "repository_group": "protonmail/webclients",
+  "repository_family": "protonmail/webclients",
+  "task_form": "repository_change",
+  "task_path": "tasks/batch300-diverse/pro-protonmail__webclients-b530a3db50cb33e5064464addbcbef1465856ce6",
+  "goal": "Title: Refactor Logic for Checking if a User Can Mark Items in the Onboarding Checklist",
+  "summary": "Title: Refactor Logic for Checking if a User Can Mark Items in the Onboarding Checklist",
+  "difficulty": "easy",
+  "difficulty_confidence": "medium",
+  "difficulty_basis": {
+    "patch_files": 2,
+    "patch_dirs": 2,
+    "patch_lines": 30,
+    "fail_to_pass": 9,
+    "pass_to_pass": 0,
+    "hard51": false
+  },
+  "metrics": {
+    "patch_files": 2,
+    "patch_dirs": 2,
+    "patch_lines": 30,
+    "fail_to_pass": 9,
+    "pass_to_pass": 0,
+    "hard51": false
+  },
+  "category_labels": [
+    "产品与业务应用",
+    "内容与业务平台",
+    "用户引导清单"
+  ],
+  "taxon": "产品与业务应用",
+  "source": {
+    "repository": "scaleapi/SWE-bench_Pro-os",
+    "revision": "66f92766bba642462d4bbe5479e83f91f9211862",
+    "release": "v2.0.0",
+    "task_directory": "v2/tasks/instance_protonmail__webclients-b530a3db50cb33e5064464addbcbef1465856ce6",
+    "official_asset_sha256": {
+      "instruction.md": "e7776c862d1c01582780568fada4556bfd577665e208bb7d1e24def0241c2e44",
+      "task.toml": "e37de959569e26dc265170b77022088c266cbcf262d2af25b2723b4178773747",
+      "environment/Dockerfile": "a23c5ad8ffccff743b29d811bdb05cfe0d337458857251f8055f5e34783fadb1",
+      "solution/gold_patch.diff": "71bbb7ebbe397d39bde4af47e67354b1d293a49ae6dffad2dd5fc5d867546680",
+      "solution/solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97",
+      "tests/test_patch.patch": "8ec15a18969f7a987832c0c171d6b6550be7a80585b334eb92fa29c1bf7f68ba",
+      "tests/test.sh": "b6f26eecd87c1696a3702ee115d31f9d42f4704cf2116419cd879f66b60976d0",
+      "tests/config.json": "dc1a4cb564c908b356bcebd3df4ad234d2b4c583ad0011537bd52d35570090d5",
+      "tests/parser.py": "b9ab810bdad23626e75fd4e831e5cbb93656775b107904c147353b27eec1c2e2",
+      "tests/run_script.sh": "9310a87b6e012c3fa937de4cb10fd4d72a69df9555f37bf2a338cc494ec238c6"
+    },
+    "upstream_hard51": false
+  },
+  "reference_status": "not_run",
+  "preflight_status": "static_only",
+  "execution_status": "not_run",
+  "controls": {},
+  "model_calls": 0,
+  "eligible": true,
+  "reasons": [],
+  "selection_status": "candidate",
+  "image_lock": {
+    "image": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_protonmail__webclients-b530a3db50cb33e5064464addbcbef1465856ce6",
+    "status": "resolved",
+    "tag_manifest_sha256": "sha256:6126eb3d5bd42e81a2ad3a1e6a679b776b597738db0ca87a421bade55b77fba1",
+    "platform_digest": "sha256:0c430b5fd9e1a96687b8406aad4a56bcfddd28e605b79f5e3f42f6a62649d658",
+    "platform": "linux/amd64",
+    "reference": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_protonmail__webclients-b530a3db50cb33e5064464addbcbef1465856ce6@sha256:0c430b5fd9e1a96687b8406aad4a56bcfddd28e605b79f5e3f42f6a62649d658"
+  },
+  "reference_available": true,
+  "reference_kind": "official_gold_patch",
+  "upstream_controls": {
+    "scope": "publisher release-gate aggregate",
+    "oracle_resolved": 642,
+    "nop_resolved": 0,
+    "total": 642
+  },
+  "scoring_risk": "Publisher F2P only; selected P2P list empty",
+  "file_sha256": {
+    "environment/Dockerfile": "247ad4f3625e4a72380e2446908d52411c2f065fdb1370597e8f6dfe3dfc8122",
+    "environment/collect.sh": "5289d29517418f84119eab2ff65647dfe6dd51013e4653992c5993c0190a9dfd",
+    "instruction.md": "e7776c862d1c01582780568fada4556bfd577665e208bb7d1e24def0241c2e44",
+    "preflight-case.json": "ecd9e5a6e55ffd60f82065f6a14acf76900fadedb34e0ef38f60b4e0bda14e7b",
+    "solution/gold_patch.diff": "71bbb7ebbe397d39bde4af47e67354b1d293a49ae6dffad2dd5fc5d867546680",
+    "solution/solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97",
+    "task.toml": "7850e823c94ff760a23c4a370ae7dfd11d927b8d5042d293ed83036dd9ab3309",
+    "tests/Dockerfile": "46c34632a70ab5be21f700fb779419b58a6900ebd52886c302ad69e10ef31be8",
+    "tests/config.json": "dc1a4cb564c908b356bcebd3df4ad234d2b4c583ad0011537bd52d35570090d5",
+    "tests/official-test.sh": "b6f26eecd87c1696a3702ee115d31f9d42f4704cf2116419cd879f66b60976d0",
+    "tests/parser.py": "b9ab810bdad23626e75fd4e831e5cbb93656775b107904c147353b27eec1c2e2",
+    "tests/run_script.sh": "9310a87b6e012c3fa937de4cb10fd4d72a69df9555f37bf2a338cc494ec238c6",
+    "tests/test.sh": "2600fb35376b35b0c03021f21d444ccc5a34015b3aa30d51983936fbab771f83",
+    "tests/test_patch.patch": "8ec15a18969f7a987832c0c171d6b6550be7a80585b334eb92fa29c1bf7f68ba"
+  },
+  "category_ids": [
+    "APP",
+    "APP.content",
+    "APP.content.user_onboarding"
+  ],
+  "classification_basis": "Task objective, mapped to frozen three-level taxonomy with recorded leaf extensions.",
+  "instance_commit_component": "b530a3db50cb33e5064464addbcbef1465856ce6",
+  "task_action": "feature/change"
+}

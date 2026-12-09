@@ -1,0 +1,50 @@
+{
+  "difficulty": "medium",
+  "anchor_id": "bluetooth-devices_async_interrupt_pr13",
+  "goal": "实现 asyncio 阻塞调用检测辅助工具",
+  "difficulty_basis": "包装器、异常报告、事件循环范围和还原状态共同影响行为",
+  "anchor_basis": "锚也维护异步调用状态，候选检查同步阻塞",
+  "category_ids": [
+    "DEV",
+    "DEV.language",
+    "DEV.language.runtime_inspection"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-cbornet_blockbuster_pr39",
+  "instance_id": "cbornet_blockbuster_pr39",
+  "task_path": "denovo/denovo-cbornet_blockbuster_pr39",
+  "benchmark": "DeNovoSWE",
+  "repository": "cbornet/blockbuster",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 263,
+  "source_byte_offset": 107233277,
+  "source_byte_length": 74878,
+  "source_row_sha256": "435d4f994e2c5ac2a82781335e077a0bd2519ac4d63ac0f00096106f2e00966d",
+  "document_sha256": "56ad26241b2b94b4232e5eda6f28bbb6155cd3c7ba5e4d3e51e6c79e11b2e7f2",
+  "test_patch_sha256": "91bb683e4c01399d2139efc344e210bf4f45e88ac8f0165f28a87a38a3afbf3e",
+  "upstream_image": "aweaiteam/denovoswe:cbornet_blockbuster_pr39",
+  "base_image": "aweaiteam/denovoswe@sha256:85933b8d2b6c8ee9f72870e0bd2a60ce91a3f7b243b8803d3880ebdffd053a4a",
+  "parent_commit": "d909c781efe557d006fff4fde6fe5b5b18981d2a",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 53,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 44386,
+    "offset": 1967139447,
+    "sha256": "3b01800bcd0cc0b9d17aad3d1deb5ac916006f94689abdd688ec2d326b7e3423"
+  },
+  "original_license_spdx": "Apache-2.0",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "语言与代码分析",
+    "运行时检查与调试"
+  ],
+  "catalogue_functional_type": "developer_tools_languages"
+}

@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/geomet",
+  "parent_commit": "633bc5b450803b44fcc1dc6a69bfb99e216c9782",
+  "distributions": [
+    "geomet"
+  ],
+  "imports": [
+    "geomet"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "workspace": "/workspace/jinjanator-plugins",
+  "parent_commit": "8e0a4d7674979c80dff1eb4ce7bcb6d94c228970",
+  "distributions": [
+    "jinjanator-plugins"
+  ],
+  "imports": [
+    "jinjanator_plugin_example",
+    "jinjanator_plugins"
+  ]
+}

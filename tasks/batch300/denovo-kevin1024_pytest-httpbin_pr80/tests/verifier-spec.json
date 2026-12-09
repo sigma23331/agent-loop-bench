@@ -1,0 +1,33 @@
+{
+  "workspace": "/workspace/pytest-httpbin",
+  "archive_sha256": "248e9577dccdf6371a33290fc06cd886232811b44cc57a490fdbad282a50d066",
+  "trusted_files": {
+    "README.md": "6891b7157366dfd0118de714d188d61e59cf05f45a2417fdaf63f48f7f74c139",
+    "tests/conftest.py": "4aa6714c4fd3133dc198395af852e3c164660acc6e1861d1f09ecc30953161a9",
+    "tests/test_httpbin.py": "ce69bbb710dc3547fcab8f57f017d0e14678cf1971a1d18e6cd440aa3f00d709",
+    "tests/test_server.py": "6af9876537f4334c90d86e9d47c5070e7aef8ea4af8d1299fae741b84112ac82",
+    "tests/util.py": "3e67c304a89985c36a47d0efbf2536a3badc8137d4e285d1c2b879e1f75c5908"
+  },
+  "passed_ptp": [
+    "tests/test_httpbin.py::test_httpbin_gets_injected",
+    "tests/test_httpbin.py::test_httpbin_accepts_get_requests",
+    "tests/test_httpbin.py::test_httpbin_secure_accepts_get_requests",
+    "tests/test_httpbin.py::test_httpbin_secure_accepts_lots_of_get_requests",
+    "tests/test_httpbin.py::test_httpbin_accepts_lots_of_get_requests_in_single_session",
+    "tests/test_httpbin.py::test_httpbin_both[http]",
+    "tests/test_httpbin.py::test_httpbin_both[https]",
+    "tests/test_httpbin.py::test_httpbin_join",
+    "tests/test_httpbin.py::test_httpbin_str",
+    "tests/test_httpbin.py::test_chunked_encoding",
+    "tests/test_httpbin.py::TestClassBassedTests::test_http",
+    "tests/test_httpbin.py::TestClassBassedTests::test_http_secure",
+    "tests/test_server.py::test_content_type_header_not_automatically_added",
+    "tests/test_server.py::test_unicode_data",
+    "tests/test_server.py::test_server_should_be_http_1_1",
+    "tests/test_server.py::test_dont_crash_on_certificate_problems",
+    "tests/test_server.py::test_dont_crash_on_handshake_timeout",
+    "tests/test_server.py::test_fixed_port_environment_variables[http]",
+    "tests/test_server.py::test_fixed_port_environment_variables[https]",
+    "tests/test_server.py::test_redirect_location_is_https_for_secure_server"
+  ]
+}

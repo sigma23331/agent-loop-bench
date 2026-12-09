@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/pykwalify",
+  "parent_commit": "e643328db991a2e4f359e7d53f54e99685fcb4b5",
+  "distributions": [
+    "pykwalify"
+  ],
+  "imports": [
+    "pykwalify"
+  ]
+}

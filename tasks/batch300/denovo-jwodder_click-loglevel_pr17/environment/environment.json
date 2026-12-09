@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/click-loglevel",
+  "parent_commit": "6fc39a9d2a59ed6725bc5aedc211eecb30ab81c2",
+  "distributions": [
+    "click-loglevel"
+  ],
+  "imports": [
+    "click_loglevel"
+  ]
+}

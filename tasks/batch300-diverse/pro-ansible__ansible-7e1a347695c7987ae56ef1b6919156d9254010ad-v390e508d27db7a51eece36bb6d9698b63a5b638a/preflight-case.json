@@ -1,0 +1,18 @@
+{
+  "status": "static_only",
+  "image_pulled": false,
+  "container_built": false,
+  "tasks_run": false,
+  "model_calls": 0,
+  "reference_control": "not_run",
+  "empty_control": "not_run",
+  "official_source_shas_checked": true,
+  "hidden_test_restored_by_original_verifier": true,
+  "verification": "fresh container patch replay",
+  "upstream_controls": {
+    "scope": "publisher release-gate aggregate",
+    "oracle_resolved": 642,
+    "nop_resolved": 0,
+    "total": 642
+  }
+}

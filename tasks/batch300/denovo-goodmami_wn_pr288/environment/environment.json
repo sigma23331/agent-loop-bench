@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/wn",
+  "parent_commit": "40949b8bf5c9b3e95075f4a99c6dbb7ec21d47e7",
+  "distributions": [
+    "wn"
+  ],
+  "imports": [
+    "wn"
+  ]
+}

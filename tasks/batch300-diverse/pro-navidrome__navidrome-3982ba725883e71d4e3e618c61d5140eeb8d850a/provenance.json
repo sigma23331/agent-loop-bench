@@ -1,0 +1,105 @@
+{
+  "task_id": "pro-navidrome__navidrome-3982ba725883e71d4e3e618c61d5140eeb8d850a",
+  "display_id": "pro-navidrome__navidrome-3982ba725883e71d4e3e618c61d5140eeb8d850a",
+  "instance_id": "instance_navidrome__navidrome-3982ba725883e71d4e3e618c61d5140eeb8d850a",
+  "benchmark": "SWE-bench Pro V2",
+  "repository": "navidrome/navidrome",
+  "repository_group": "navidrome/navidrome",
+  "repository_family": "navidrome/navidrome",
+  "task_form": "repository_change",
+  "task_path": "tasks/batch300-diverse/pro-navidrome__navidrome-3982ba725883e71d4e3e618c61d5140eeb8d850a",
+  "goal": "Title: Architectural Complexity and Reduced Clarity Due to Separated Read/Write Database Connections",
+  "summary": "Title: Architectural Complexity and Reduced Clarity Due to Separated Read/Write Database Connections",
+  "difficulty": "hard",
+  "difficulty_confidence": "medium",
+  "difficulty_basis": {
+    "patch_files": 6,
+    "patch_dirs": 4,
+    "patch_lines": 174,
+    "fail_to_pass": 2,
+    "pass_to_pass": 0,
+    "hard51": false
+  },
+  "metrics": {
+    "patch_files": 6,
+    "patch_dirs": 4,
+    "patch_lines": 174,
+    "fail_to_pass": 2,
+    "pass_to_pass": 0,
+    "hard51": false
+  },
+  "category_labels": [
+    "数据库与存储",
+    "数据库",
+    "异步数据库访问"
+  ],
+  "taxon": "产品与业务应用",
+  "source": {
+    "repository": "scaleapi/SWE-bench_Pro-os",
+    "revision": "66f92766bba642462d4bbe5479e83f91f9211862",
+    "release": "v2.0.0",
+    "task_directory": "v2/tasks/instance_navidrome__navidrome-3982ba725883e71d4e3e618c61d5140eeb8d850a",
+    "official_asset_sha256": {
+      "instruction.md": "781eacf083c08d210fee6613f21ae2d833eda2d279377413ba91bd9c55adf970",
+      "task.toml": "06f0b6ace06c1848dd550a7c1135f8ef036fc90de90306f1d06449b6a6011d6b",
+      "environment/Dockerfile": "26146a8fc098ac8b26e3096327df7bd069df31f28530b2f475711df098a88d9f",
+      "solution/gold_patch.diff": "24b238a1def8b5379d3ab782643273fcf7d8231dfdf6f49ac33dc91c8b62b820",
+      "solution/solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97",
+      "tests/test_patch.patch": "ac2c16e2e86649313ed1776055cede3f62aeedbd3ed4a4db432d4123fb137555",
+      "tests/test.sh": "b6f26eecd87c1696a3702ee115d31f9d42f4704cf2116419cd879f66b60976d0",
+      "tests/config.json": "c41ff5addea6692b3a0b7b4eda65a76d2d0ac77f46a497d73fd0f2d6b6c224f3",
+      "tests/parser.py": "b1c0279417bc528109d5022e6ac4e0ba27899b09dfc7500e020be0754ee21039",
+      "tests/run_script.sh": "7eb45884ea635d7877e5edd496c65cd8a2e206cef91f75d73b18e473da2676ad"
+    },
+    "upstream_hard51": false
+  },
+  "reference_status": "not_run",
+  "preflight_status": "static_only",
+  "execution_status": "not_run",
+  "controls": {},
+  "model_calls": 0,
+  "eligible": true,
+  "reasons": [],
+  "selection_status": "candidate",
+  "image_lock": {
+    "image": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_navidrome__navidrome-3982ba725883e71d4e3e618c61d5140eeb8d850a",
+    "status": "resolved",
+    "tag_manifest_sha256": "sha256:4d5e16da8a4e552a4381aeceeeabb488bfce312c18511ba406aa61da370a03cc",
+    "platform_digest": "sha256:9308e08726041f9823b4834b8746371d285a8fca1dbc107d0532f379347d29ae",
+    "platform": "linux/amd64",
+    "reference": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_navidrome__navidrome-3982ba725883e71d4e3e618c61d5140eeb8d850a@sha256:9308e08726041f9823b4834b8746371d285a8fca1dbc107d0532f379347d29ae"
+  },
+  "reference_available": true,
+  "reference_kind": "official_gold_patch",
+  "upstream_controls": {
+    "scope": "publisher release-gate aggregate",
+    "oracle_resolved": 642,
+    "nop_resolved": 0,
+    "total": 642
+  },
+  "scoring_risk": "Publisher F2P only; selected P2P list empty",
+  "file_sha256": {
+    "environment/Dockerfile": "831a140dc729e471b40df93c52a9a579c5fab890159f56068b74c6becfcd4ed5",
+    "environment/collect.sh": "5289d29517418f84119eab2ff65647dfe6dd51013e4653992c5993c0190a9dfd",
+    "instruction.md": "781eacf083c08d210fee6613f21ae2d833eda2d279377413ba91bd9c55adf970",
+    "preflight-case.json": "ecd9e5a6e55ffd60f82065f6a14acf76900fadedb34e0ef38f60b4e0bda14e7b",
+    "solution/gold_patch.diff": "24b238a1def8b5379d3ab782643273fcf7d8231dfdf6f49ac33dc91c8b62b820",
+    "solution/solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97",
+    "task.toml": "730c4a5c0eb85fc3a50d63c6c434539990d746a56b8003d75649a29d11abc397",
+    "tests/Dockerfile": "b014222b3c5b1b38f611313af3a27bed9f1dfb12293a08b5f8712b82ff9f19c9",
+    "tests/config.json": "c41ff5addea6692b3a0b7b4eda65a76d2d0ac77f46a497d73fd0f2d6b6c224f3",
+    "tests/official-test.sh": "b6f26eecd87c1696a3702ee115d31f9d42f4704cf2116419cd879f66b60976d0",
+    "tests/parser.py": "b1c0279417bc528109d5022e6ac4e0ba27899b09dfc7500e020be0754ee21039",
+    "tests/run_script.sh": "7eb45884ea635d7877e5edd496c65cd8a2e206cef91f75d73b18e473da2676ad",
+    "tests/test.sh": "2600fb35376b35b0c03021f21d444ccc5a34015b3aa30d51983936fbab771f83",
+    "tests/test_patch.patch": "ac2c16e2e86649313ed1776055cede3f62aeedbd3ed4a4db432d4123fb137555"
+  },
+  "category_ids": [
+    "DATA",
+    "DATA.database",
+    "DATA.database.async_connectors"
+  ],
+  "classification_basis": "Task objective, mapped to frozen three-level taxonomy with recorded leaf extensions.",
+  "instance_commit_component": "3982ba725883e71d4e3e618c61d5140eeb8d850a",
+  "task_action": "feature/change"
+}

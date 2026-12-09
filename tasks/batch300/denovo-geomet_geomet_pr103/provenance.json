@@ -1,0 +1,50 @@
+{
+  "difficulty": "hard",
+  "anchor_id": "mapbox_pygeobuf_pr50",
+  "goal": "实现地理几何在 GeoJSON、WKT 和 WKB 等表示间的转换",
+  "difficulty_basis": "多种几何层级、维度、端序和往返一致性互相约束",
+  "anchor_basis": "锚也是地理数据编解码，候选要求多个 GIS 文件格式",
+  "category_ids": [
+    "SCI",
+    "SCI.expressions",
+    "SCI.expressions.spatial_models"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-geomet_geomet_pr103",
+  "instance_id": "geomet_geomet_pr103",
+  "task_path": "denovo/denovo-geomet_geomet_pr103",
+  "benchmark": "DeNovoSWE",
+  "repository": "geomet/geomet",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 386,
+  "source_byte_offset": 199156651,
+  "source_byte_length": 246458,
+  "source_row_sha256": "09959c0630b68ccecd539847318284c6764b2e697d0fd6c143b6015a5ce15590",
+  "document_sha256": "ae1d8480a2fc5141d875501e7e610187b69e9cc44013fcf442e50d96edab6db3",
+  "test_patch_sha256": "292473edf98452393e4a7c02e2df984c733826291ee6fe93b8ec3d44f25127db",
+  "upstream_image": "aweaiteam/denovoswe:geomet_geomet_pr103",
+  "base_image": "aweaiteam/denovoswe@sha256:404421cc70c441edf578e88fe4f32857f48d3a256ca3ee886766a37db9439f3c",
+  "parent_commit": "633bc5b450803b44fcc1dc6a69bfb99e216c9782",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 234,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 169640,
+    "offset": 424034511,
+    "sha256": "c1441abceddaaf08257358ee55e7086d5bccc80c7c533a9f82378be37c173191"
+  },
+  "original_license_spdx": "Apache-2.0",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "科学计算、数据分析与处理",
+    "数值表达式与计算",
+    "空间几何与模型"
+  ],
+  "catalogue_functional_type": "scientific_data_analysis"
+}

@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/django-safedelete",
+  "parent_commit": "fd3f94e783b55b9b3a4befbc6ed51bceb5c542b0",
+  "distributions": [
+    "django-safedelete"
+  ],
+  "imports": [
+    "safedelete"
+  ]
+}

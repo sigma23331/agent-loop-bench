@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/awesomeversion",
+  "parent_commit": "6be0fe2a6f4b61dde9cec1996c1ea3fb6f7fb41a",
+  "distributions": [
+    "awesomeversion"
+  ],
+  "imports": [
+    "awesomeversion"
+  ]
+}

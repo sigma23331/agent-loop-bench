@@ -1,0 +1,105 @@
+{
+  "task_id": "pro-protonmail__webclients-944adbfe06644be0789f59b78395bdd8567d8547",
+  "display_id": "pro-protonmail__webclients-944adbfe06644be0789f59b78395bdd8567d8547",
+  "instance_id": "instance_protonmail__webclients-944adbfe06644be0789f59b78395bdd8567d8547",
+  "benchmark": "SWE-bench Pro V2",
+  "repository": "protonmail/webclients",
+  "repository_group": "protonmail/webclients",
+  "repository_family": "protonmail/webclients",
+  "task_form": "repository_change",
+  "task_path": "tasks/batch300-diverse/pro-protonmail__webclients-944adbfe06644be0789f59b78395bdd8567d8547",
+  "goal": "Title: API error metrics",
+  "summary": "Title: API error metrics",
+  "difficulty": "easy",
+  "difficulty_confidence": "medium",
+  "difficulty_basis": {
+    "patch_files": 2,
+    "patch_dirs": 2,
+    "patch_lines": 20,
+    "fail_to_pass": 10,
+    "pass_to_pass": 0,
+    "hard51": false
+  },
+  "metrics": {
+    "patch_files": 2,
+    "patch_dirs": 2,
+    "patch_lines": 20,
+    "fail_to_pass": 10,
+    "pass_to_pass": 0,
+    "hard51": false
+  },
+  "category_labels": [
+    "网络协议、Web框架与接口",
+    "Web框架与接口",
+    "服务测试与可观测性"
+  ],
+  "taxon": "产品与业务应用",
+  "source": {
+    "repository": "scaleapi/SWE-bench_Pro-os",
+    "revision": "66f92766bba642462d4bbe5479e83f91f9211862",
+    "release": "v2.0.0",
+    "task_directory": "v2/tasks/instance_protonmail__webclients-944adbfe06644be0789f59b78395bdd8567d8547",
+    "official_asset_sha256": {
+      "instruction.md": "d6b0b77993148ea38650fcbbe4c0f8ec27d3dc8d13122f16df5d5aaacfff2102",
+      "task.toml": "d1305729cf33ad23175f029b0e181b75e4c1bb81d3d5461fba0fa1e0598bce40",
+      "environment/Dockerfile": "42ba5cfcf9b540d2cbbcee88b85273165d57ebf1d0d71059d1c871890f724a65",
+      "solution/gold_patch.diff": "10f17809d05d280eebc5ff3d6c24b6275633c6aa596b1b11a519f844326d8b5e",
+      "solution/solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97",
+      "tests/test_patch.patch": "6cb142f72acf9f935a63e6be0fccdf384f4ca9073a82e9ed83e1fd01b28aebb7",
+      "tests/test.sh": "b6f26eecd87c1696a3702ee115d31f9d42f4704cf2116419cd879f66b60976d0",
+      "tests/config.json": "390aa8a3eaef95bd1e8b6e8843fb4e581f52234230b03c008fcdd9a28a53f8a7",
+      "tests/parser.py": "4dc24e96fd53b54d4a97b72918ce52675775694dc741ef3decd40dda1b3eb1b3",
+      "tests/run_script.sh": "92fd55753dec94b45fc2a655946dc9513fb8e508d889487ee8e6e7180e7e6818"
+    },
+    "upstream_hard51": false
+  },
+  "reference_status": "not_run",
+  "preflight_status": "static_only",
+  "execution_status": "not_run",
+  "controls": {},
+  "model_calls": 0,
+  "eligible": true,
+  "reasons": [],
+  "selection_status": "candidate",
+  "image_lock": {
+    "image": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_protonmail__webclients-944adbfe06644be0789f59b78395bdd8567d8547",
+    "status": "resolved",
+    "tag_manifest_sha256": "sha256:8f2bec714ebaeca5db3e8a6ffb433e562db4d10b678301b44d06c64c8d542a25",
+    "platform_digest": "sha256:8f2bec714ebaeca5db3e8a6ffb433e562db4d10b678301b44d06c64c8d542a25",
+    "platform": "linux/amd64",
+    "reference": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_protonmail__webclients-944adbfe06644be0789f59b78395bdd8567d8547@sha256:8f2bec714ebaeca5db3e8a6ffb433e562db4d10b678301b44d06c64c8d542a25"
+  },
+  "reference_available": true,
+  "reference_kind": "official_gold_patch",
+  "instance_commit_component": "944adbfe06644be0789f59b78395bdd8567d8547",
+  "upstream_controls": {
+    "scope": "publisher release-gate aggregate",
+    "oracle_resolved": 642,
+    "nop_resolved": 0,
+    "total": 642
+  },
+  "scoring_risk": "Publisher F2P only; selected P2P list empty",
+  "file_sha256": {
+    "environment/Dockerfile": "5b307da8678aa2130c9e21d70765bf1673b7ade1a51958be5d6b6565843cd7ef",
+    "environment/collect.sh": "5289d29517418f84119eab2ff65647dfe6dd51013e4653992c5993c0190a9dfd",
+    "instruction.md": "d6b0b77993148ea38650fcbbe4c0f8ec27d3dc8d13122f16df5d5aaacfff2102",
+    "preflight-case.json": "ecd9e5a6e55ffd60f82065f6a14acf76900fadedb34e0ef38f60b4e0bda14e7b",
+    "solution/gold_patch.diff": "10f17809d05d280eebc5ff3d6c24b6275633c6aa596b1b11a519f844326d8b5e",
+    "solution/solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97",
+    "task.toml": "2cdbfe67c075d68e81532958bcf2cddcb136cce42a06a44f94d9a614585b5888",
+    "tests/Dockerfile": "8aa87ef0d824bdfc47e1dc9872f109c62c88386a0bfb2c207c66016d12b96901",
+    "tests/config.json": "390aa8a3eaef95bd1e8b6e8843fb4e581f52234230b03c008fcdd9a28a53f8a7",
+    "tests/official-test.sh": "b6f26eecd87c1696a3702ee115d31f9d42f4704cf2116419cd879f66b60976d0",
+    "tests/parser.py": "4dc24e96fd53b54d4a97b72918ce52675775694dc741ef3decd40dda1b3eb1b3",
+    "tests/run_script.sh": "92fd55753dec94b45fc2a655946dc9513fb8e508d889487ee8e6e7180e7e6818",
+    "tests/test.sh": "2600fb35376b35b0c03021f21d444ccc5a34015b3aa30d51983936fbab771f83",
+    "tests/test_patch.patch": "6cb142f72acf9f935a63e6be0fccdf384f4ca9073a82e9ed83e1fd01b28aebb7"
+  },
+  "category_ids": [
+    "NET",
+    "NET.framework",
+    "NET.framework.service_observability"
+  ],
+  "classification_basis": "Task objective, mapped to frozen three-level taxonomy with recorded leaf extensions.",
+  "task_action": "feature/change"
+}

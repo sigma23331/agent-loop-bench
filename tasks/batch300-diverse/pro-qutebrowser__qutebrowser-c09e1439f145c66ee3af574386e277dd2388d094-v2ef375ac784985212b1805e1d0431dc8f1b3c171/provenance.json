@@ -1,0 +1,105 @@
+{
+  "task_id": "pro-qutebrowser__qutebrowser-c09e1439f145c66ee3af574386e277dd2388d094-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+  "display_id": "pro-qutebrowser__qutebrowser-c09e1439f145c66ee3af574386e277dd2388d094-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+  "instance_id": "instance_qutebrowser__qutebrowser-c09e1439f145c66ee3af574386e277dd2388d094-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+  "benchmark": "SWE-bench Pro V2",
+  "repository": "qutebrowser/qutebrowser",
+  "repository_group": "qutebrowser/qutebrowser",
+  "repository_family": "qutebrowser/qutebrowser",
+  "task_form": "repository_change",
+  "task_path": "tasks/batch300-diverse/pro-qutebrowser__qutebrowser-c09e1439f145c66ee3af574386e277dd2388d094-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+  "goal": "Title: Successful process data is retained indefinitely",
+  "summary": "Title: Successful process data is retained indefinitely",
+  "difficulty": "hard",
+  "difficulty_confidence": "medium",
+  "difficulty_basis": {
+    "patch_files": 4,
+    "patch_dirs": 4,
+    "patch_lines": 45,
+    "fail_to_pass": 5,
+    "pass_to_pass": 100,
+    "hard51": true
+  },
+  "metrics": {
+    "patch_files": 4,
+    "patch_dirs": 4,
+    "patch_lines": 45,
+    "fail_to_pass": 5,
+    "pass_to_pass": 100,
+    "hard51": true
+  },
+  "category_labels": [
+    "操作系统与底层系统",
+    "Unix系统工具",
+    "进程状态跟踪"
+  ],
+  "taxon": "应用规则与网络接口",
+  "source": {
+    "repository": "scaleapi/SWE-bench_Pro-os",
+    "revision": "66f92766bba642462d4bbe5479e83f91f9211862",
+    "release": "v2.0.0",
+    "task_directory": "v2/tasks/instance_qutebrowser__qutebrowser-c09e1439f145c66ee3af574386e277dd2388d094-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+    "official_asset_sha256": {
+      "instruction.md": "8d42bdcc4b79b34a3f3e265f98901f4a5ee980cf76953ddde6e721a0b1f70411",
+      "task.toml": "5ce863f36fc4132e57b174538448a5cd239ce2fce93cc0aa612d3e00924dd027",
+      "environment/Dockerfile": "42b5271fdd0032656246857d6bdfeea017fb7590fe1b75e7c5aaf75010630089",
+      "solution/gold_patch.diff": "9a5adbba1dddb3cf7ea7349714d30cf2814c1ffb1757f27b88385489e1af47dd",
+      "solution/solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97",
+      "tests/test_patch.patch": "fb22c8030c340594f9b3554af4f64ab438dd7cdcc57534222d8e97c18a7745d8",
+      "tests/test.sh": "b6f26eecd87c1696a3702ee115d31f9d42f4704cf2116419cd879f66b60976d0",
+      "tests/config.json": "5ddd3bf2da2f8be41695af3d9d45ec1088f97939a50d0b251c4219821c0bf65e",
+      "tests/parser.py": "eedbb04d9f71f140c4af38043d3bddb0fc6374799d2b84c95c5b8c8214efd4d6",
+      "tests/run_script.sh": "3d56cf4e07b5f0fe2f78edc6c759fa2bcb9d2422af64d51b91dc0d676c8f1505"
+    },
+    "upstream_hard51": true
+  },
+  "reference_status": "not_run",
+  "preflight_status": "static_only",
+  "execution_status": "not_run",
+  "controls": {},
+  "model_calls": 0,
+  "eligible": true,
+  "reasons": [],
+  "selection_status": "candidate",
+  "image_lock": {
+    "image": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_qutebrowser__qutebrowser-c09e1439f145c66ee3af574386e277dd2388d094-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+    "status": "resolved",
+    "tag_manifest_sha256": "sha256:a67d0f526e5ea0fd7feadab688cb31865a3029c62c89fbf7439f26d14f488127",
+    "platform_digest": "sha256:f2d98fc1a5c7fdb7a90fb16001e8b79a5a9ff86b0290bbcfbfd9c274b40c6ddb",
+    "platform": "linux/amd64",
+    "reference": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_qutebrowser__qutebrowser-c09e1439f145c66ee3af574386e277dd2388d094-v2ef375ac784985212b1805e1d0431dc8f1b3c171@sha256:f2d98fc1a5c7fdb7a90fb16001e8b79a5a9ff86b0290bbcfbfd9c274b40c6ddb"
+  },
+  "reference_available": true,
+  "reference_kind": "official_gold_patch",
+  "upstream_controls": {
+    "scope": "publisher release-gate aggregate",
+    "oracle_resolved": 642,
+    "nop_resolved": 0,
+    "total": 642
+  },
+  "scoring_risk": "official F2P and P2P",
+  "file_sha256": {
+    "environment/Dockerfile": "32af0e0750ce76bce4eff334a558de6bb41c28c4e6e7a9212c2edb04a40e70ae",
+    "environment/collect.sh": "5289d29517418f84119eab2ff65647dfe6dd51013e4653992c5993c0190a9dfd",
+    "instruction.md": "8d42bdcc4b79b34a3f3e265f98901f4a5ee980cf76953ddde6e721a0b1f70411",
+    "preflight-case.json": "ecd9e5a6e55ffd60f82065f6a14acf76900fadedb34e0ef38f60b4e0bda14e7b",
+    "solution/gold_patch.diff": "9a5adbba1dddb3cf7ea7349714d30cf2814c1ffb1757f27b88385489e1af47dd",
+    "solution/solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97",
+    "task.toml": "0c561a509df01b19398717548294a7687c93e09a53a2146e9ed62448f46a35bd",
+    "tests/Dockerfile": "c35b1ee497a53253de756279245a7b155cf3dc6b5c4b358b82a808f0da1d75d6",
+    "tests/config.json": "5ddd3bf2da2f8be41695af3d9d45ec1088f97939a50d0b251c4219821c0bf65e",
+    "tests/official-test.sh": "b6f26eecd87c1696a3702ee115d31f9d42f4704cf2116419cd879f66b60976d0",
+    "tests/parser.py": "eedbb04d9f71f140c4af38043d3bddb0fc6374799d2b84c95c5b8c8214efd4d6",
+    "tests/run_script.sh": "3d56cf4e07b5f0fe2f78edc6c759fa2bcb9d2422af64d51b91dc0d676c8f1505",
+    "tests/test.sh": "2600fb35376b35b0c03021f21d444ccc5a34015b3aa30d51983936fbab771f83",
+    "tests/test_patch.patch": "fb22c8030c340594f9b3554af4f64ab438dd7cdcc57534222d8e97c18a7745d8"
+  },
+  "category_ids": [
+    "SYS",
+    "SYS.utilities",
+    "SYS.utilities.process_tracking"
+  ],
+  "classification_basis": "Task objective, mapped to frozen three-level taxonomy with recorded leaf extensions.",
+  "instance_commit_component": "c09e1439f145c66ee3af574386e277dd2388d094",
+  "task_action": "repair"
+}

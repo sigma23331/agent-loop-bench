@@ -1,0 +1,105 @@
+{
+  "task_id": "pro-qutebrowser__qutebrowser-96b997802e942937e81d2b8a32d08f00d3f4bc4e-v5fc38aaf22415ab0b70567368332beee7955b367",
+  "display_id": "pro-qutebrowser__qutebrowser-96b997802e942937e81d2b8a32d08f00d3f4bc4e-v5fc38aaf22415ab0b70567368332beee7955b367",
+  "instance_id": "instance_qutebrowser__qutebrowser-96b997802e942937e81d2b8a32d08f00d3f4bc4e-v5fc38aaf22415ab0b70567368332beee7955b367",
+  "benchmark": "SWE-bench Pro V2",
+  "repository": "qutebrowser/qutebrowser",
+  "repository_group": "qutebrowser/qutebrowser",
+  "repository_family": "qutebrowser/qutebrowser",
+  "task_form": "repository_change",
+  "task_path": "tasks/batch300-diverse/pro-qutebrowser__qutebrowser-96b997802e942937e81d2b8a32d08f00d3f4bc4e-v5fc38aaf22415ab0b70567368332beee7955b367",
+  "goal": "Title: Bug Report: `parse_duration` accepts invalid formats and miscalculates durations",
+  "summary": "Title: Bug Report: `parse_duration` accepts invalid formats and miscalculates durations",
+  "difficulty": "easy",
+  "difficulty_confidence": "medium",
+  "difficulty_basis": {
+    "patch_files": 2,
+    "patch_dirs": 2,
+    "patch_lines": 24,
+    "fail_to_pass": 17,
+    "pass_to_pass": 161,
+    "hard51": false
+  },
+  "metrics": {
+    "patch_files": 2,
+    "patch_dirs": 2,
+    "patch_lines": 24,
+    "fail_to_pass": 17,
+    "pass_to_pass": 161,
+    "hard51": false
+  },
+  "category_labels": [
+    "文本、文档与编解码",
+    "文本解析与匹配",
+    "格式模板解析"
+  ],
+  "taxon": "应用规则与网络接口",
+  "source": {
+    "repository": "scaleapi/SWE-bench_Pro-os",
+    "revision": "66f92766bba642462d4bbe5479e83f91f9211862",
+    "release": "v2.0.0",
+    "task_directory": "v2/tasks/instance_qutebrowser__qutebrowser-96b997802e942937e81d2b8a32d08f00d3f4bc4e-v5fc38aaf22415ab0b70567368332beee7955b367",
+    "official_asset_sha256": {
+      "instruction.md": "b7e27170f9f51f1ca299a35a2bb072d881ed79c896c26c14e8155df2bcb2708b",
+      "task.toml": "799102a6bdfb01d7cdb6b582bac02c5dbb924526315764d866d52893f296dee9",
+      "environment/Dockerfile": "a7fde096ddda52262dc87a01761c56845018eb9cdf04d436925aef9167e27af0",
+      "solution/gold_patch.diff": "bc2d56375567df37583e32fcc31a77bf2594296e0638be651c29e43f1dbb4b87",
+      "solution/solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97",
+      "tests/test_patch.patch": "fe2fb5f8b17048b6082119aa9c14a5fc821a1bcebf2ecfc6af8091e4978beb8d",
+      "tests/test.sh": "b6f26eecd87c1696a3702ee115d31f9d42f4704cf2116419cd879f66b60976d0",
+      "tests/config.json": "91dd3c30832f1378f7f5ee9a76c310047601545ef419f14241466dd354cf6367",
+      "tests/parser.py": "dd9e16f9758617a0147b23dca25de01e1b8879c2f2cea60f07ea3bde80f56bdd",
+      "tests/run_script.sh": "558053613e52511b2f5dbb46919c2578b2369952a26efd0033e3bc75a9e6d9a1"
+    },
+    "upstream_hard51": false
+  },
+  "reference_status": "not_run",
+  "preflight_status": "static_only",
+  "execution_status": "not_run",
+  "controls": {},
+  "model_calls": 0,
+  "eligible": true,
+  "reasons": [],
+  "selection_status": "candidate",
+  "image_lock": {
+    "image": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_qutebrowser__qutebrowser-96b997802e942937e81d2b8a32d08f00d3f4bc4e-v5fc38aaf22415ab0b70567368332beee7955b367",
+    "status": "resolved",
+    "tag_manifest_sha256": "sha256:19bb9d9ad2670ee924dc75a69f6ba215ff9fa32d93874009d2d105d9368be9f0",
+    "platform_digest": "sha256:0836db35697777cbd5d8b206f885e1e2a574337f604bca5fef72be5023210fac",
+    "platform": "linux/amd64",
+    "reference": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_qutebrowser__qutebrowser-96b997802e942937e81d2b8a32d08f00d3f4bc4e-v5fc38aaf22415ab0b70567368332beee7955b367@sha256:0836db35697777cbd5d8b206f885e1e2a574337f604bca5fef72be5023210fac"
+  },
+  "reference_available": true,
+  "reference_kind": "official_gold_patch",
+  "upstream_controls": {
+    "scope": "publisher release-gate aggregate",
+    "oracle_resolved": 642,
+    "nop_resolved": 0,
+    "total": 642
+  },
+  "scoring_risk": "official F2P and P2P",
+  "file_sha256": {
+    "environment/Dockerfile": "6bdd012849a9ea487d0f7a3e20a01061f9a298d0987df4c6c4a59aaea971cb08",
+    "environment/collect.sh": "5289d29517418f84119eab2ff65647dfe6dd51013e4653992c5993c0190a9dfd",
+    "instruction.md": "b7e27170f9f51f1ca299a35a2bb072d881ed79c896c26c14e8155df2bcb2708b",
+    "preflight-case.json": "ecd9e5a6e55ffd60f82065f6a14acf76900fadedb34e0ef38f60b4e0bda14e7b",
+    "solution/gold_patch.diff": "bc2d56375567df37583e32fcc31a77bf2594296e0638be651c29e43f1dbb4b87",
+    "solution/solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97",
+    "task.toml": "c481bb7ffa1387dde7dda81ef8ee109f2e76da0071a89b7f1dc4f4cc510977b2",
+    "tests/Dockerfile": "1767cc6ac39587cbee12193f1dce2f9ed1542c82871f861fc039cc2a5fec76df",
+    "tests/config.json": "91dd3c30832f1378f7f5ee9a76c310047601545ef419f14241466dd354cf6367",
+    "tests/official-test.sh": "b6f26eecd87c1696a3702ee115d31f9d42f4704cf2116419cd879f66b60976d0",
+    "tests/parser.py": "dd9e16f9758617a0147b23dca25de01e1b8879c2f2cea60f07ea3bde80f56bdd",
+    "tests/run_script.sh": "558053613e52511b2f5dbb46919c2578b2369952a26efd0033e3bc75a9e6d9a1",
+    "tests/test.sh": "2600fb35376b35b0c03021f21d444ccc5a34015b3aa30d51983936fbab771f83",
+    "tests/test_patch.patch": "fe2fb5f8b17048b6082119aa9c14a5fc821a1bcebf2ecfc6af8091e4978beb8d"
+  },
+  "category_ids": [
+    "TEXT",
+    "TEXT.parsing",
+    "TEXT.parsing.format_matching"
+  ],
+  "classification_basis": "Task objective, mapped to frozen three-level taxonomy with recorded leaf extensions.",
+  "instance_commit_component": "96b997802e942937e81d2b8a32d08f00d3f4bc4e",
+  "task_action": "repair"
+}

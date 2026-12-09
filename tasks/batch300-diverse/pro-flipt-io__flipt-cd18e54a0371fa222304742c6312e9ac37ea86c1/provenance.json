@@ -1,0 +1,105 @@
+{
+  "task_id": "pro-flipt-io__flipt-cd18e54a0371fa222304742c6312e9ac37ea86c1",
+  "display_id": "pro-flipt-io__flipt-cd18e54a0371fa222304742c6312e9ac37ea86c1",
+  "instance_id": "instance_flipt-io__flipt-cd18e54a0371fa222304742c6312e9ac37ea86c1",
+  "benchmark": "SWE-bench Pro V2",
+  "repository": "flipt-io/flipt",
+  "repository_group": "flipt-io/flipt",
+  "repository_family": "flipt-io/flipt",
+  "task_form": "repository_change",
+  "task_path": "tasks/batch300-diverse/pro-flipt-io__flipt-cd18e54a0371fa222304742c6312e9ac37ea86c1",
+  "goal": "Default Flipt configuration does not validate against the CUE schema",
+  "summary": "Default Flipt configuration does not validate against the CUE schema",
+  "difficulty": "hard",
+  "difficulty_confidence": "medium",
+  "difficulty_basis": {
+    "patch_files": 6,
+    "patch_dirs": 3,
+    "patch_lines": 239,
+    "fail_to_pass": 15,
+    "pass_to_pass": 0,
+    "hard51": true
+  },
+  "metrics": {
+    "patch_files": 6,
+    "patch_dirs": 3,
+    "patch_lines": 239,
+    "fail_to_pass": 15,
+    "pass_to_pass": 0,
+    "hard51": true
+  },
+  "category_labels": [
+    "通用工具、配置与数据结构",
+    "数据与类型校验",
+    "结构校验"
+  ],
+  "taxon": "数据结构、校验与配置",
+  "source": {
+    "repository": "scaleapi/SWE-bench_Pro-os",
+    "revision": "66f92766bba642462d4bbe5479e83f91f9211862",
+    "release": "v2.0.0",
+    "task_directory": "v2/tasks/instance_flipt-io__flipt-cd18e54a0371fa222304742c6312e9ac37ea86c1",
+    "official_asset_sha256": {
+      "instruction.md": "2309d9d2d04455c1575a2aa75311dfeab1b036706af5bb3539b0287a48a77153",
+      "task.toml": "36bc4f688bb4d31777d574155482479435274060bce41dd63a66b210058ca55e",
+      "environment/Dockerfile": "c599428a1ccd8649e7a5ed387a2048b4dbf4f93f39fc6ab606b56b17b3bf8b04",
+      "solution/gold_patch.diff": "d2a46cc75d4e39874f360df9b81ba82dee2507cddd8239231da263682c40588b",
+      "solution/solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97",
+      "tests/test_patch.patch": "f8aeabb877f1bbf39c74cdb5a0da9b3ecdbf212954fcbbf9ba26a658550b8e3b",
+      "tests/test.sh": "92bf02068676b61c79f4415241b94705d8bd3c431e5f18eeef4d3fbaae238e32",
+      "tests/config.json": "f19af7aa3b9418ac8fdd535d75afa280e2d293641805154a0855395223a9f110",
+      "tests/parser.py": "fedec88f7bb3094f8c694a517fc4894d26cc508a5e932fd2099a0355dbcbd81a",
+      "tests/run_script.sh": "6ae13eba754c34ee3f3e0f82578b57d1e5c21be29270507c7bc76052cfd4648e"
+    },
+    "upstream_hard51": true
+  },
+  "reference_status": "not_run",
+  "preflight_status": "static_only",
+  "execution_status": "not_run",
+  "controls": {},
+  "model_calls": 0,
+  "eligible": true,
+  "reasons": [],
+  "selection_status": "candidate",
+  "image_lock": {
+    "image": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_flipt-io__flipt-cd18e54a0371fa222304742c6312e9ac37ea86c1",
+    "status": "resolved",
+    "tag_manifest_sha256": "sha256:1ce633a2fdcfdf5e73d2edef59ce2c45d1cc9671e4bbfd7bd041187e5851974f",
+    "platform_digest": "sha256:58487e5228163329485953a68e912a8e07ce196858b1343320516b2d0b5de5b0",
+    "platform": "linux/amd64",
+    "reference": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_flipt-io__flipt-cd18e54a0371fa222304742c6312e9ac37ea86c1@sha256:58487e5228163329485953a68e912a8e07ce196858b1343320516b2d0b5de5b0"
+  },
+  "reference_available": true,
+  "reference_kind": "official_gold_patch",
+  "upstream_controls": {
+    "scope": "publisher release-gate aggregate",
+    "oracle_resolved": 642,
+    "nop_resolved": 0,
+    "total": 642
+  },
+  "scoring_risk": "Publisher F2P only; selected P2P list empty",
+  "file_sha256": {
+    "environment/Dockerfile": "903b0603f2a82e06193e7871352a62c85bf3ae6ae108dfc3ff7f6b0e8a282850",
+    "environment/collect.sh": "5289d29517418f84119eab2ff65647dfe6dd51013e4653992c5993c0190a9dfd",
+    "instruction.md": "2309d9d2d04455c1575a2aa75311dfeab1b036706af5bb3539b0287a48a77153",
+    "preflight-case.json": "ecd9e5a6e55ffd60f82065f6a14acf76900fadedb34e0ef38f60b4e0bda14e7b",
+    "solution/gold_patch.diff": "d2a46cc75d4e39874f360df9b81ba82dee2507cddd8239231da263682c40588b",
+    "solution/solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97",
+    "task.toml": "c44f90b7b1a0c4e45cb45126597ea55ec6ba906d18fd18deac8689fe35bc2df5",
+    "tests/Dockerfile": "84844fd1b25cf305c4e39079139bfaf26383a004b5ddd4587ebe471180aedcd6",
+    "tests/config.json": "f19af7aa3b9418ac8fdd535d75afa280e2d293641805154a0855395223a9f110",
+    "tests/official-test.sh": "92bf02068676b61c79f4415241b94705d8bd3c431e5f18eeef4d3fbaae238e32",
+    "tests/parser.py": "fedec88f7bb3094f8c694a517fc4894d26cc508a5e932fd2099a0355dbcbd81a",
+    "tests/run_script.sh": "6ae13eba754c34ee3f3e0f82578b57d1e5c21be29270507c7bc76052cfd4648e",
+    "tests/test.sh": "2600fb35376b35b0c03021f21d444ccc5a34015b3aa30d51983936fbab771f83",
+    "tests/test_patch.patch": "f8aeabb877f1bbf39c74cdb5a0da9b3ecdbf212954fcbbf9ba26a658550b8e3b"
+  },
+  "category_ids": [
+    "UTIL",
+    "UTIL.validation",
+    "UTIL.validation.schema"
+  ],
+  "classification_basis": "Task objective, mapped to frozen three-level taxonomy with recorded leaf extensions.",
+  "instance_commit_component": "cd18e54a0371fa222304742c6312e9ac37ea86c1",
+  "task_action": "repair"
+}

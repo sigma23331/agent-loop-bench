@@ -1,0 +1,29 @@
+{
+  "workspace": "/workspace/vininfo",
+  "archive_sha256": "518dd1c184ab2e14461e95c05aa6f79d60606106524921282e719d4164d17eac",
+  "trusted_files": {
+    "README.md": "d09cdcf4838000bcb65c5073317c4ac67fbb0789a2e51918005ba5f5835a5b1c",
+    "tests/test_bajaj.py": "3da997926af6710b08b331b77f3102acc80cafd61996e098ddbe59340e07ce97",
+    "tests/test_dafra.py": "3d09c3f34cae2c0b6a86a41747285221de36318f0925221e582147fc3ffd5682",
+    "tests/test_lada.py": "5b0b58a9262573015c7c92e6b68d45c71be4b476be7a3c6aaee926c1c2218e95",
+    "tests/test_module.py": "457983325a1accf417d575ef9906c5fe216ffa1be7b44fc3db060d175161f9a7",
+    "tests/test_nissan.py": "25477c113cd246bf8ab046159d5bdc8f320c14c3cc81e11eebe231f1b7aa09d1",
+    "tests/test_opel.py": "21998e9d1997b75c69796d3ac6578cbf78c75f4b84face2c26b746caedbef7ec",
+    "tests/test_renault.py": "a309530581d0670da3cb3bde7ddab07caf9480be74620aa0c9f3f476db795c4a"
+  },
+  "passed_ptp": [
+    "tests/test_bajaj.py::test_bajaj",
+    "tests/test_dafra.py::test_dafra",
+    "tests/test_lada.py::test_lada",
+    "tests/test_module.py::test_validation",
+    "tests/test_module.py::test_basic",
+    "tests/test_module.py::test_checksum",
+    "tests/test_module.py::test_unsupported_brand",
+    "tests/test_module.py::test_merge_wmi",
+    "tests/test_module.py::test_squish_vin",
+    "tests/test_nissan.py::test_nissan",
+    "tests/test_opel.py::test_opel",
+    "tests/test_renault.py::test_renault",
+    "tests/test_renault.py::test_bogus"
+  ]
+}

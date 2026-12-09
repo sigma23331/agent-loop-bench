@@ -1,0 +1,10 @@
+{
+  "task_id": "scicode-8",
+  "verifier_entrypoint": "/tests/test.sh",
+  "environment_mode": "separate",
+  "execution": "not_run",
+  "runtime_evidence": null,
+  "expected_numerical_groups": [
+    "8.1"
+  ]
+}

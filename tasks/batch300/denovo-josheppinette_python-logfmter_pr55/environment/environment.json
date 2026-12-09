@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/python-logfmter",
+  "parent_commit": "7b7155445aabfbe6950b5211af7f81569aa06cd0",
+  "distributions": [
+    "logfmter"
+  ],
+  "imports": [
+    "logfmter"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "task_id": "scicode-54",
+  "verifier_entrypoint": "/tests/test.sh",
+  "environment_mode": "separate",
+  "execution": "not_run",
+  "runtime_evidence": null,
+  "expected_numerical_groups": [
+    "54.1",
+    "54.2",
+    "54.3",
+    "54.4"
+  ]
+}

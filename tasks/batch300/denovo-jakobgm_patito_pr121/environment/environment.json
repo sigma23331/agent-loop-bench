@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/patito",
+  "parent_commit": "f5792d664f459bb1ce783398c79d76e737013ed6",
+  "distributions": [
+    "patito"
+  ],
+  "imports": [
+    "patito"
+  ]
+}

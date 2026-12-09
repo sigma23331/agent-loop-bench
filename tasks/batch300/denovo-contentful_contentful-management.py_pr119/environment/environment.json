@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/contentful-management.py",
+  "parent_commit": "d5540027868fdcd6d3f37859ab7da3c9c2adcdb3",
+  "distributions": [
+    "contentful_management"
+  ],
+  "imports": [
+    "contentful_management"
+  ]
+}

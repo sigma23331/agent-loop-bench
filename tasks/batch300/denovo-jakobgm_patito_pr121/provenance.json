@@ -1,0 +1,50 @@
+{
+  "difficulty": "hard",
+  "anchor_id": "carbonplan_xarray-schema_pr38",
+  "goal": "实现 Polars 表格验证及 Pydantic 模型约束",
+  "difficulty_basis": "类型表达式、数据模型、校验、惰性表和报错联动",
+  "anchor_basis": "锚也协调数组数据与模式，候选处理 Polars 表格",
+  "category_ids": [
+    "UTIL",
+    "UTIL.validation",
+    "UTIL.validation.pipeline"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-jakobgm_patito_pr121",
+  "instance_id": "jakobgm_patito_pr121",
+  "task_path": "denovo/denovo-jakobgm_patito_pr121",
+  "benchmark": "DeNovoSWE",
+  "repository": "jakobgm/patito",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 197,
+  "source_byte_offset": 56578385,
+  "source_byte_length": 206171,
+  "source_row_sha256": "d3452eb91e23a369cc213781ce8ae1e35a255bd7ed85856a823a571f62c464f3",
+  "document_sha256": "f612133f12edf7c71183429be7d99fe17b05c3b7d618510536d92ce4fd40edec",
+  "test_patch_sha256": "7f71a77dbad42e72fff6e6895d40c692b7f4feb79a4f686f74d78bd27e285c75",
+  "upstream_image": "aweaiteam/denovoswe:jakobgm_patito_pr121",
+  "base_image": "aweaiteam/denovoswe@sha256:d4afc9e590df16957d099c096a3b3f49718dc7962f672cc507bee7e24d66a8cb",
+  "parent_commit": "f5792d664f459bb1ce783398c79d76e737013ed6",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 98,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 67896,
+    "offset": 254013480,
+    "sha256": "35d6fba85d0f7021fae28837a48af79c8ee2e2596717793a6bb13009d2bd1f03"
+  },
+  "original_license_spdx": "MIT",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "通用工具、配置与数据结构",
+    "数据与类型校验",
+    "数据校验流水线"
+  ],
+  "catalogue_functional_type": "data_structures_validation_config"
+}

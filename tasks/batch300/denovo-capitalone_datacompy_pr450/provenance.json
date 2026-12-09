@@ -1,0 +1,50 @@
+{
+  "difficulty": "hard",
+  "anchor_id": "machow_databackend_pr4",
+  "goal": "实现多个 DataFrame 后端的数据比较与报告工具",
+  "difficulty_basis": "对齐键列、容差、差异报告及不同后端行为需保持一致",
+  "anchor_basis": "锚也整合多个表格后端，候选进行比较报告",
+  "category_ids": [
+    "SCI",
+    "SCI.dataframe",
+    "SCI.dataframe.analysis"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-capitalone_datacompy_pr450",
+  "instance_id": "capitalone_datacompy_pr450",
+  "task_path": "denovo/denovo-capitalone_datacompy_pr450",
+  "benchmark": "DeNovoSWE",
+  "repository": "capitalone/datacompy",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 223,
+  "source_byte_offset": 60075334,
+  "source_byte_length": 492748,
+  "source_row_sha256": "cb14a295b4a25ee85c5f0211f215a75195653116be67fd40f54a75e1390b4abc",
+  "document_sha256": "3941440c7a2f2f3477df2796eda609460b88df2d91583729ac2789f1207f776a",
+  "test_patch_sha256": "78b197271cea6683c16c9a163f67c8657a628b0480b9cffc94580e3a842ddb8c",
+  "upstream_image": "aweaiteam/denovoswe:capitalone_datacompy_pr450",
+  "base_image": "aweaiteam/denovoswe@sha256:32dc3eb39e8c10fb428eed9b9c683dd9fa571263431b55bf5a8b11ad18878228",
+  "parent_commit": "ce3bbfa323675efe5e05635f45ebacd5d78d65c8",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 259,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 55685,
+    "offset": 1899438557,
+    "sha256": "be9fcc189d6def35fe263d189a11b11d49750be0e3e645461a90db86125d7b04"
+  },
+  "original_license_spdx": "Apache-2.0",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "科学计算、数据分析与处理",
+    "数据处理",
+    "统计建模与数据比较"
+  ],
+  "catalogue_functional_type": "scientific_data_analysis"
+}

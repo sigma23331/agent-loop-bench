@@ -1,0 +1,50 @@
+{
+  "difficulty": "medium",
+  "anchor_id": "benhoyt_graphyte_pr18",
+  "goal": "实现 CloudWatch Embedded Metrics 的日志事件输出",
+  "difficulty_basis": "指标、维度、上下文、异步清理和序列化要一致",
+  "anchor_basis": "锚也发送指标，候选输出 CloudWatch 指定的日志格式",
+  "category_ids": [
+    "OPS",
+    "OPS.system_management",
+    "OPS.system_management.observability"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-awslabs_aws-embedded-metrics-python_pr113",
+  "instance_id": "awslabs_aws-embedded-metrics-python_pr113",
+  "task_path": "denovo/denovo-awslabs_aws-embedded-metrics-python_pr113",
+  "benchmark": "DeNovoSWE",
+  "repository": "awslabs/aws-embedded-metrics-python",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 331,
+  "source_byte_offset": 123909199,
+  "source_byte_length": 194221,
+  "source_row_sha256": "df50572138f9368227e96d6d64f8c61acffe38832fc7c3ae6bd78ee55ffbde9b",
+  "document_sha256": "b890e79e2d8e4f525e1a5f8a0e8290dd205d90995c5cc5eed6a53e26c9ececa7",
+  "test_patch_sha256": "09d5c3f27eb6f944fc19a914793c31632802e94f5c4d8943d99a357dabc53a0f",
+  "upstream_image": "aweaiteam/denovoswe:awslabs_aws-embedded-metrics-python_pr113",
+  "base_image": "aweaiteam/denovoswe@sha256:508eb930ca92bc2df1ab4833446c8e864ee576806b696e712b151618586ba58f",
+  "parent_commit": "66e8b6b2ad7c02fa03ae094e9355b4f810d2512b",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 152,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 59589,
+    "offset": 346961603,
+    "sha256": "2b766437cf2a63b472fae74c0b04303fb9629751e3711f436675c5d53ba6ab09"
+  },
+  "original_license_spdx": "Apache-2.0",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "安全、身份与运维",
+    "主机与系统管理",
+    "日志、指标与错误报告"
+  ],
+  "catalogue_functional_type": "systems_execution"
+}

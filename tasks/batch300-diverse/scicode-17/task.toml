@@ -1,0 +1,23 @@
+schema_version = "1.4"
+source = "SciCode/17"
+artifacts = [{source = "/app", exclude = ["__pycache__", "*.pyc", ".git", ".pytest_cache"]}]
+
+[metadata]
+benchmark = "SciCode"
+instance_id = "17"
+
+[agent]
+timeout_sec = 5400
+user = "1000:1000"
+
+[verifier]
+timeout_sec = 2400
+environment_mode = "separate"
+user = "root"
+
+[environment]
+build_timeout_sec = 900
+cpus = 2
+memory_mb = 8192
+workdir = "/app"
+allow_internet = false

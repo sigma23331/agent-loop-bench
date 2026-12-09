@@ -1,0 +1,105 @@
+{
+  "task_id": "pro-flipt-io__flipt-b2393f07d893024ab1e47ea2081e0289e1f9d56f",
+  "display_id": "pro-flipt-io__flipt-b2393f07d893024ab1e47ea2081e0289e1f9d56f",
+  "instance_id": "instance_flipt-io__flipt-b2393f07d893024ab1e47ea2081e0289e1f9d56f",
+  "benchmark": "SWE-bench Pro V2",
+  "repository": "flipt-io/flipt",
+  "repository_group": "flipt-io/flipt",
+  "repository_family": "flipt-io/flipt",
+  "task_form": "repository_change",
+  "task_path": "tasks/batch300-diverse/pro-flipt-io__flipt-b2393f07d893024ab1e47ea2081e0289e1f9d56f",
+  "goal": "Lack of Warning or Prevention When Deleting a Segment Currently in Use by Feature Flags",
+  "summary": "Lack of Warning or Prevention When Deleting a Segment Currently in Use by Feature Flags",
+  "difficulty": "hard",
+  "difficulty_confidence": "medium",
+  "difficulty_basis": {
+    "patch_files": 9,
+    "patch_dirs": 9,
+    "patch_lines": 152,
+    "fail_to_pass": 1,
+    "pass_to_pass": 0,
+    "hard51": false
+  },
+  "metrics": {
+    "patch_files": 9,
+    "patch_dirs": 9,
+    "patch_lines": 152,
+    "fail_to_pass": 1,
+    "pass_to_pass": 0,
+    "hard51": false
+  },
+  "category_labels": [
+    "网络协议、Web框架与接口",
+    "Web框架与接口",
+    "功能开关服务"
+  ],
+  "taxon": "数据结构、校验与配置",
+  "source": {
+    "repository": "scaleapi/SWE-bench_Pro-os",
+    "revision": "66f92766bba642462d4bbe5479e83f91f9211862",
+    "release": "v2.0.0",
+    "task_directory": "v2/tasks/instance_flipt-io__flipt-b2393f07d893024ab1e47ea2081e0289e1f9d56f",
+    "official_asset_sha256": {
+      "instruction.md": "29c800089c7f59b5adc7a37bc635a0e762cc2e0a79ab218ccfbb481c6041fc7f",
+      "task.toml": "76943b3c64ab891cb2c6405da31df3e58b441b35276f40c676ad628e92e69187",
+      "environment/Dockerfile": "527c6775608a78b8a2939bde5f6a570db689b5b99d5bcf9142128787b078f972",
+      "solution/gold_patch.diff": "ac21bd58cdd5cbafd33dc123efa9fdc568d12f6cd0b789c54777620a01e6e183",
+      "solution/solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97",
+      "tests/test_patch.patch": "0cd59d3c1783b6d5440053b03b16e45ac0c2be15a4159558712239798bf9de05",
+      "tests/test.sh": "b6f26eecd87c1696a3702ee115d31f9d42f4704cf2116419cd879f66b60976d0",
+      "tests/config.json": "d3221f83d15a87181e4c7ae5c052981d38016bad2be26236a06961fa4a221207",
+      "tests/parser.py": "fedec88f7bb3094f8c694a517fc4894d26cc508a5e932fd2099a0355dbcbd81a",
+      "tests/run_script.sh": "ea96bc2f438752341d460b41caee332754f6f9e2ef633686a6382ed7b3f693a5"
+    },
+    "upstream_hard51": false
+  },
+  "reference_status": "not_run",
+  "preflight_status": "static_only",
+  "execution_status": "not_run",
+  "controls": {},
+  "model_calls": 0,
+  "eligible": true,
+  "reasons": [],
+  "selection_status": "candidate",
+  "image_lock": {
+    "image": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_flipt-io__flipt-b2393f07d893024ab1e47ea2081e0289e1f9d56f",
+    "status": "resolved",
+    "tag_manifest_sha256": "sha256:0a13f0362c652d6e23ef422769e439154e0225ea620799aa818cb353ae9902cc",
+    "platform_digest": "sha256:331abbb1b4787ad1301a56a423d53971e100eae6e78edeffd9e20c9613f4adc5",
+    "platform": "linux/amd64",
+    "reference": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_flipt-io__flipt-b2393f07d893024ab1e47ea2081e0289e1f9d56f@sha256:331abbb1b4787ad1301a56a423d53971e100eae6e78edeffd9e20c9613f4adc5"
+  },
+  "reference_available": true,
+  "reference_kind": "official_gold_patch",
+  "upstream_controls": {
+    "scope": "publisher release-gate aggregate",
+    "oracle_resolved": 642,
+    "nop_resolved": 0,
+    "total": 642
+  },
+  "scoring_risk": "Publisher F2P only; selected P2P list empty",
+  "file_sha256": {
+    "environment/Dockerfile": "0362a60ee68aab8ae612da214082408b8103a05bbe17e026fdb913b76d8207c5",
+    "environment/collect.sh": "5289d29517418f84119eab2ff65647dfe6dd51013e4653992c5993c0190a9dfd",
+    "instruction.md": "29c800089c7f59b5adc7a37bc635a0e762cc2e0a79ab218ccfbb481c6041fc7f",
+    "preflight-case.json": "ecd9e5a6e55ffd60f82065f6a14acf76900fadedb34e0ef38f60b4e0bda14e7b",
+    "solution/gold_patch.diff": "ac21bd58cdd5cbafd33dc123efa9fdc568d12f6cd0b789c54777620a01e6e183",
+    "solution/solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97",
+    "task.toml": "6681dd3e2f03421ae06a864cc4421fdb10a1b59e72e83e172dc2b0587fa88d24",
+    "tests/Dockerfile": "01ee80e26f67b1f35ca658d45649ef312e5030f948d3484cbaa34d5373f374f3",
+    "tests/config.json": "d3221f83d15a87181e4c7ae5c052981d38016bad2be26236a06961fa4a221207",
+    "tests/official-test.sh": "b6f26eecd87c1696a3702ee115d31f9d42f4704cf2116419cd879f66b60976d0",
+    "tests/parser.py": "fedec88f7bb3094f8c694a517fc4894d26cc508a5e932fd2099a0355dbcbd81a",
+    "tests/run_script.sh": "ea96bc2f438752341d460b41caee332754f6f9e2ef633686a6382ed7b3f693a5",
+    "tests/test.sh": "2600fb35376b35b0c03021f21d444ccc5a34015b3aa30d51983936fbab771f83",
+    "tests/test_patch.patch": "0cd59d3c1783b6d5440053b03b16e45ac0c2be15a4159558712239798bf9de05"
+  },
+  "category_ids": [
+    "NET",
+    "NET.framework",
+    "NET.framework.flag_service"
+  ],
+  "classification_basis": "Task objective, mapped to frozen three-level taxonomy with recorded leaf extensions.",
+  "instance_commit_component": "b2393f07d893024ab1e47ea2081e0289e1f9d56f",
+  "task_action": "feature/change"
+}

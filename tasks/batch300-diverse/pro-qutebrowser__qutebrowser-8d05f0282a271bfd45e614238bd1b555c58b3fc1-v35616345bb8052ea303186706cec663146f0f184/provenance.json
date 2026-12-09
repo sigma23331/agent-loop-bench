@@ -1,0 +1,105 @@
+{
+  "task_id": "pro-qutebrowser__qutebrowser-8d05f0282a271bfd45e614238bd1b555c58b3fc1-v35616345bb8052ea303186706cec663146f0f184",
+  "display_id": "pro-qutebrowser__qutebrowser-8d05f0282a271bfd45e614238bd1b555c58b3fc1-v35616345bb8052ea303186706cec663146f0f184",
+  "instance_id": "instance_qutebrowser__qutebrowser-8d05f0282a271bfd45e614238bd1b555c58b3fc1-v35616345bb8052ea303186706cec663146f0f184",
+  "benchmark": "SWE-bench Pro V2",
+  "repository": "qutebrowser/qutebrowser",
+  "repository_group": "qutebrowser/qutebrowser",
+  "repository_family": "qutebrowser/qutebrowser",
+  "task_form": "repository_change",
+  "task_path": "tasks/batch300-diverse/pro-qutebrowser__qutebrowser-8d05f0282a271bfd45e614238bd1b555c58b3fc1-v35616345bb8052ea303186706cec663146f0f184",
+  "goal": "Configuration Migration Crashes When Settings Have Invalid Data Structures",
+  "summary": "Configuration Migration Crashes When Settings Have Invalid Data Structures",
+  "difficulty": "easy",
+  "difficulty_confidence": "medium",
+  "difficulty_basis": {
+    "patch_files": 1,
+    "patch_dirs": 1,
+    "patch_lines": 31,
+    "fail_to_pass": 2,
+    "pass_to_pass": 161,
+    "hard51": false
+  },
+  "metrics": {
+    "patch_files": 1,
+    "patch_dirs": 1,
+    "patch_lines": 31,
+    "fail_to_pass": 2,
+    "pass_to_pass": 161,
+    "hard51": false
+  },
+  "category_labels": [
+    "通用工具、配置与数据结构",
+    "配置管理",
+    "配置读取与转换"
+  ],
+  "taxon": "应用规则与网络接口",
+  "source": {
+    "repository": "scaleapi/SWE-bench_Pro-os",
+    "revision": "66f92766bba642462d4bbe5479e83f91f9211862",
+    "release": "v2.0.0",
+    "task_directory": "v2/tasks/instance_qutebrowser__qutebrowser-8d05f0282a271bfd45e614238bd1b555c58b3fc1-v35616345bb8052ea303186706cec663146f0f184",
+    "official_asset_sha256": {
+      "instruction.md": "64fddbe423b0a9e9ec6ba9d299d2b535e4ad21853e85c019338ab054d838ebc8",
+      "task.toml": "0938314e141f760dfeace77fbb38d4bbf131668d00e24cc70fad355a3ebdafdd",
+      "environment/Dockerfile": "c546a6d7c8248256515e1603e84d229382c34089962db48ed258521bb167c727",
+      "solution/gold_patch.diff": "5fa7bdd2e4d306ee635ce73442f847a10756a5cdcce3a18221aa2cff437bccb6",
+      "solution/solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97",
+      "tests/test_patch.patch": "4fc0f9207d9ef08bf7715a37721d8ac6b48908aa3cd162f2336a210532a567f9",
+      "tests/test.sh": "b6f26eecd87c1696a3702ee115d31f9d42f4704cf2116419cd879f66b60976d0",
+      "tests/config.json": "ccea601dcafab8e317b328d959b511400c50834f981df4bd46ae21ef440bf700",
+      "tests/parser.py": "dd9e16f9758617a0147b23dca25de01e1b8879c2f2cea60f07ea3bde80f56bdd",
+      "tests/run_script.sh": "871f9256d3ea1953a617ba07e7ea738f05e41cb53c9966be5575c88721ac20ac"
+    },
+    "upstream_hard51": false
+  },
+  "reference_status": "not_run",
+  "preflight_status": "static_only",
+  "execution_status": "not_run",
+  "controls": {},
+  "model_calls": 0,
+  "eligible": true,
+  "reasons": [],
+  "selection_status": "candidate",
+  "image_lock": {
+    "image": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_qutebrowser__qutebrowser-8d05f0282a271bfd45e614238bd1b555c58b3fc1-v35616345bb8052ea303186706cec663146f0f184",
+    "status": "resolved",
+    "tag_manifest_sha256": "sha256:9dfaa9354d9decb886fd8b4d87f15eb3c354deb9e75169b951f7a515f7d27b8f",
+    "platform_digest": "sha256:a00a16049562db79b767120bb1717e86d895bf0863986fb0e314ce6fad5b2971",
+    "platform": "linux/amd64",
+    "reference": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_qutebrowser__qutebrowser-8d05f0282a271bfd45e614238bd1b555c58b3fc1-v35616345bb8052ea303186706cec663146f0f184@sha256:a00a16049562db79b767120bb1717e86d895bf0863986fb0e314ce6fad5b2971"
+  },
+  "reference_available": true,
+  "reference_kind": "official_gold_patch",
+  "upstream_controls": {
+    "scope": "publisher release-gate aggregate",
+    "oracle_resolved": 642,
+    "nop_resolved": 0,
+    "total": 642
+  },
+  "scoring_risk": "official F2P and P2P",
+  "file_sha256": {
+    "environment/Dockerfile": "68a06b571c51e087f5c0cdf08d5d43ba2f1a19577473a8902509b865ae48092d",
+    "environment/collect.sh": "5289d29517418f84119eab2ff65647dfe6dd51013e4653992c5993c0190a9dfd",
+    "instruction.md": "64fddbe423b0a9e9ec6ba9d299d2b535e4ad21853e85c019338ab054d838ebc8",
+    "preflight-case.json": "ecd9e5a6e55ffd60f82065f6a14acf76900fadedb34e0ef38f60b4e0bda14e7b",
+    "solution/gold_patch.diff": "5fa7bdd2e4d306ee635ce73442f847a10756a5cdcce3a18221aa2cff437bccb6",
+    "solution/solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97",
+    "task.toml": "cced9df7e0bdbce630adeb4fa8397808cafae09d2bf5a18dd10bd1ed4e953e2e",
+    "tests/Dockerfile": "c1fb9aee1772a3ca1a4e4239d2074fa01be87a7dd3f98796903fb8604be68373",
+    "tests/config.json": "ccea601dcafab8e317b328d959b511400c50834f981df4bd46ae21ef440bf700",
+    "tests/official-test.sh": "b6f26eecd87c1696a3702ee115d31f9d42f4704cf2116419cd879f66b60976d0",
+    "tests/parser.py": "dd9e16f9758617a0147b23dca25de01e1b8879c2f2cea60f07ea3bde80f56bdd",
+    "tests/run_script.sh": "871f9256d3ea1953a617ba07e7ea738f05e41cb53c9966be5575c88721ac20ac",
+    "tests/test.sh": "2600fb35376b35b0c03021f21d444ccc5a34015b3aa30d51983936fbab771f83",
+    "tests/test_patch.patch": "4fc0f9207d9ef08bf7715a37721d8ac6b48908aa3cd162f2336a210532a567f9"
+  },
+  "category_ids": [
+    "UTIL",
+    "UTIL.config",
+    "UTIL.config.configuration_values"
+  ],
+  "classification_basis": "Task objective, mapped to frozen three-level taxonomy with recorded leaf extensions.",
+  "instance_commit_component": "8d05f0282a271bfd45e614238bd1b555c58b3fc1",
+  "task_action": "repair"
+}

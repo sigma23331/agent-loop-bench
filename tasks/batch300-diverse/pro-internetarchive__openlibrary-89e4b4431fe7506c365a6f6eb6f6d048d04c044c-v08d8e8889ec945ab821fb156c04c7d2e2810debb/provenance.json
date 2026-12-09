@@ -1,0 +1,105 @@
+{
+  "task_id": "pro-internetarchive__openlibrary-89e4b4431fe7506c365a6f6eb6f6d048d04c044c-v08d8e8889ec945ab821fb156c04c7d2e2810debb",
+  "display_id": "pro-internetarchive__openlibrary-89e4b4431fe7506c365a6f6eb6f6d048d04c044c-v08d8e8889ec945ab821fb156c04c7d2e2810debb",
+  "instance_id": "instance_internetarchive__openlibrary-89e4b4431fe7506c365a6f6eb6f6d048d04c044c-v08d8e8889ec945ab821fb156c04c7d2e2810debb",
+  "benchmark": "SWE-bench Pro V2",
+  "repository": "internetarchive/openlibrary",
+  "repository_group": "internetarchive/openlibrary",
+  "repository_family": "internetarchive/openlibrary",
+  "task_form": "repository_change",
+  "task_path": "tasks/batch300-diverse/pro-internetarchive__openlibrary-89e4b4431fe7506c365a6f6eb6f6d048d04c044c-v08d8e8889ec945ab821fb156c04c7d2e2810debb",
+  "goal": "KeyError in make_work() when processing documents without author fields",
+  "summary": "KeyError in make_work() when processing documents without author fields",
+  "difficulty": "easy",
+  "difficulty_confidence": "medium",
+  "difficulty_basis": {
+    "patch_files": 1,
+    "patch_dirs": 1,
+    "patch_lines": 32,
+    "fail_to_pass": 2,
+    "pass_to_pass": 12,
+    "hard51": false
+  },
+  "metrics": {
+    "patch_files": 1,
+    "patch_dirs": 1,
+    "patch_lines": 32,
+    "fail_to_pass": 2,
+    "pass_to_pass": 12,
+    "hard51": false
+  },
+  "category_labels": [
+    "数据库与存储",
+    "查询与SQL工具",
+    "记录键与标识归一化"
+  ],
+  "taxon": "数据访问与存储",
+  "source": {
+    "repository": "scaleapi/SWE-bench_Pro-os",
+    "revision": "66f92766bba642462d4bbe5479e83f91f9211862",
+    "release": "v2.0.0",
+    "task_directory": "v2/tasks/instance_internetarchive__openlibrary-89e4b4431fe7506c365a6f6eb6f6d048d04c044c-v08d8e8889ec945ab821fb156c04c7d2e2810debb",
+    "official_asset_sha256": {
+      "instruction.md": "d39f0d179bf288e389b9b7ef5e6e979a95e1fd91f024f1dd761940dcdde94b0c",
+      "task.toml": "b60c6fb71579c726f7cc6edd464e36e6be2cceac1a99e150e6310e1d2b1bb582",
+      "environment/Dockerfile": "09ad8882bccce46e48f6d5899b3b631c31a0ca542bdb5962ce1736bf18e493e8",
+      "solution/gold_patch.diff": "fe91ae342271b70409791b1c133a46d0a894408633ce2b170a0eff7f12bb4853",
+      "solution/solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97",
+      "tests/test_patch.patch": "aa2424ec06a892e63653692b92b7b6170084ebe73754129011dc6a3f6a4d7243",
+      "tests/test.sh": "b6f26eecd87c1696a3702ee115d31f9d42f4704cf2116419cd879f66b60976d0",
+      "tests/config.json": "08487c8425fce6190f8907fe554087903e3da502c54f8bc1f0375fd442cf3d6c",
+      "tests/parser.py": "954c0a68c4cd45d6848774a59b093b825333b2f8bc51b8393ebac77bd4ff91ca",
+      "tests/run_script.sh": "9426c5d3b174c487acc5d90873a7461c604cc23682c3809b418a50c0c3066875"
+    },
+    "upstream_hard51": false
+  },
+  "reference_status": "not_run",
+  "preflight_status": "static_only",
+  "execution_status": "not_run",
+  "controls": {},
+  "model_calls": 0,
+  "eligible": true,
+  "reasons": [],
+  "selection_status": "candidate",
+  "image_lock": {
+    "image": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_internetarchive__openlibrary-89e4b4431fe7506c365a6f6eb6f6d048d04c044c-v08d8e8889ec945ab821fb156c04c7d2e2810debb",
+    "status": "resolved",
+    "tag_manifest_sha256": "sha256:c682c95d9b2796695da9d5483a6cd3655ec2685543328bcd0aa3bfcec130ea5d",
+    "platform_digest": "sha256:c682c95d9b2796695da9d5483a6cd3655ec2685543328bcd0aa3bfcec130ea5d",
+    "platform": "linux/amd64",
+    "reference": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_internetarchive__openlibrary-89e4b4431fe7506c365a6f6eb6f6d048d04c044c-v08d8e8889ec945ab821fb156c04c7d2e2810debb@sha256:c682c95d9b2796695da9d5483a6cd3655ec2685543328bcd0aa3bfcec130ea5d"
+  },
+  "reference_available": true,
+  "reference_kind": "official_gold_patch",
+  "upstream_controls": {
+    "scope": "publisher release-gate aggregate",
+    "oracle_resolved": 642,
+    "nop_resolved": 0,
+    "total": 642
+  },
+  "scoring_risk": "official F2P and P2P",
+  "file_sha256": {
+    "environment/Dockerfile": "545f75e02d35a51268e6aae3748673add281450cefd7834fdb70947a6b79a59b",
+    "environment/collect.sh": "5289d29517418f84119eab2ff65647dfe6dd51013e4653992c5993c0190a9dfd",
+    "instruction.md": "d39f0d179bf288e389b9b7ef5e6e979a95e1fd91f024f1dd761940dcdde94b0c",
+    "preflight-case.json": "ecd9e5a6e55ffd60f82065f6a14acf76900fadedb34e0ef38f60b4e0bda14e7b",
+    "solution/gold_patch.diff": "fe91ae342271b70409791b1c133a46d0a894408633ce2b170a0eff7f12bb4853",
+    "solution/solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97",
+    "task.toml": "436ac3c68416b2feac029c73b89ddc6e4aa82581a0e37abc3232c4dd66d7fa98",
+    "tests/Dockerfile": "a5f12e4e2af8d0043394888c7f8e59725b95b5cee8fddd8e66bed9ffb93ed21c",
+    "tests/config.json": "08487c8425fce6190f8907fe554087903e3da502c54f8bc1f0375fd442cf3d6c",
+    "tests/official-test.sh": "b6f26eecd87c1696a3702ee115d31f9d42f4704cf2116419cd879f66b60976d0",
+    "tests/parser.py": "954c0a68c4cd45d6848774a59b093b825333b2f8bc51b8393ebac77bd4ff91ca",
+    "tests/run_script.sh": "9426c5d3b174c487acc5d90873a7461c604cc23682c3809b418a50c0c3066875",
+    "tests/test.sh": "2600fb35376b35b0c03021f21d444ccc5a34015b3aa30d51983936fbab771f83",
+    "tests/test_patch.patch": "aa2424ec06a892e63653692b92b7b6170084ebe73754129011dc6a3f6a4d7243"
+  },
+  "category_ids": [
+    "DATA",
+    "DATA.query",
+    "DATA.query.record_normalization"
+  ],
+  "classification_basis": "Task objective, mapped to frozen three-level taxonomy with recorded leaf extensions.",
+  "instance_commit_component": "89e4b4431fe7506c365a6f6eb6f6d048d04c044c",
+  "task_action": "repair"
+}

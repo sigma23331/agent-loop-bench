@@ -1,0 +1,48 @@
+{
+  "task_id": "scicode-45",
+  "task_path": "tasks/batch300-diverse/scicode-45",
+  "benchmark": "SciCode",
+  "instance_id": "45",
+  "original_instance_id": "45",
+  "repository": "scicode-bench/SciCode",
+  "repository_family": "scicode:45",
+  "task_form": "from_scratch",
+  "difficulty": "hard",
+  "difficulty_confidence": "medium",
+  "difficulty_basis": "网格、初边值与多步离散相互依赖",
+  "goal": "实现热方程的有限差分数值求解",
+  "base_image": "python@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016",
+  "reference_available": false,
+  "reference_kind": "unavailable",
+  "preflight_status": "static_checked_runtime_pending",
+  "model_calls": 0,
+  "fixed_source_line": 38,
+  "source_byte_offset": 478480,
+  "source_byte_length": 13165,
+  "original_row_sha256": "0082ea7f4e45271f4c728141ec73a21a60018214a36b5a178fb3f56188b7755d",
+  "original_parser_sha256": "8d65df1115c0a94012f1655887bb66db5c019c4433f341b58d3493bbbdb0cd85",
+  "test_subset_sha256": "116bf684b8ff4247957ff3a859a693eb9dbf34114664e8a615a8b1dda943a49b",
+  "test_files_count": 4,
+  "instruction_sha256": "c3255ebd0dd0ee1e8c95e650115c51be786d400e29f5681fef67846059a3d339",
+  "dataset_commit": "4510f6a6aa27c43fad7b43da2c59602a86e88480",
+  "source_revision": "e3158ea011d4235245a547460d3688d7ccbf9900",
+  "selection_status": "static_candidate",
+  "verification_status": "static_only",
+  "source_links": {
+    "dataset": "https://huggingface.co/datasets/SciCode1/SciCode/blob/4510f6a6aa27c43fad7b43da2c59602a86e88480/problems_test.jsonl",
+    "numeric": "https://drive.google.com/file/d/17G_k65N_6yFFZ2O-jQH00Lh6iaw3z-AW/view",
+    "runner": "https://github.com/scicode-bench/SciCode/tree/e3158ea011d4235245a547460d3688d7ccbf9900"
+  },
+  "scientific_family": "finite_difference_heat_equation",
+  "test_evidence": "original cases with unchanged HDF5 groups copied from public Drive byte ranges; full original SHA unavailable from ranges",
+  "category_ids": [
+    "SCI",
+    "SCI.expressions",
+    "SCI.expressions.differential_equations"
+  ],
+  "category_labels": [
+    "科学计算、数据分析与处理",
+    "数值表达式与计算",
+    "微分方程数值求解"
+  ]
+}

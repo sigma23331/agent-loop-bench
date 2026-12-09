@@ -1,0 +1,11 @@
+{
+  "workspace": "/workspace/amazon-textract-response-parser",
+  "parent_commit": "c49cca5053a4b053a6ff171fd0adeb31586d053f",
+  "distributions": [
+    "amazon-textract-response-parser"
+  ],
+  "imports": [
+    "a2i",
+    "trp"
+  ]
+}

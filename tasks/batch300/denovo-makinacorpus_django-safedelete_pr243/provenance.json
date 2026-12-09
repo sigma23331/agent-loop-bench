@@ -1,0 +1,50 @@
+{
+  "difficulty": "medium",
+  "anchor_id": "bhomnick_django-nonrelated-inlines_pr2",
+  "goal": "实现 Django 模型软删除策略与查询 API",
+  "difficulty_basis": "软删除标记、关联对象、管理器和恢复行为要保持一致",
+  "anchor_basis": "锚也修改 Django ORM 的表现，候选关注对象生命周期",
+  "category_ids": [
+    "DATA",
+    "DATA.database",
+    "DATA.database.orm"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-makinacorpus_django-safedelete_pr243",
+  "instance_id": "makinacorpus_django-safedelete_pr243",
+  "task_path": "denovo/denovo-makinacorpus_django-safedelete_pr243",
+  "benchmark": "DeNovoSWE",
+  "repository": "makinacorpus/django-safedelete",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 206,
+  "source_byte_offset": 57819082,
+  "source_byte_length": 168986,
+  "source_row_sha256": "ac85a68b5af18dc9ab0ec2bfd2bcb2fe19e2b220f7c242bf0224be6704289fd3",
+  "document_sha256": "adaf629ce5ac0da290ed17f90d7d637301f0f3c80be227e81f2f00851b719d7d",
+  "test_patch_sha256": "19a83d52e846cd7635397d0839531685bb10767846212468c36b118c1d6fb09e",
+  "upstream_image": "aweaiteam/denovoswe:makinacorpus_django-safedelete_pr243",
+  "base_image": "aweaiteam/denovoswe@sha256:9cf0079a23aa5b426545a226af2be5224d35bb2f0b4b2b26fe48cf4ff4cacc83",
+  "parent_commit": "fd3f94e783b55b9b3a4befbc6ed51bceb5c542b0",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 98,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 53730,
+    "offset": 1981413061,
+    "sha256": "7db3021d0d3680d7ab6468f1e7443b4b7099eff4f373c52e536afa136b32433b"
+  },
+  "original_license_spdx": "BSD-3-Clause",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "数据库与存储",
+    "数据库",
+    "对象关系映射与迁移"
+  ],
+  "catalogue_functional_type": "data_access_storage"
+}

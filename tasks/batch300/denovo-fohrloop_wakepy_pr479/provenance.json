@@ -1,0 +1,50 @@
+{
+  "difficulty": "medium",
+  "anchor_id": "jupyterhub_simpervisor_pr19",
+  "goal": "实现跨平台保持 CPU 或屏幕唤醒的 Python 上下文 API",
+  "difficulty_basis": "模式切换、平台后端和上下文清理相互配合",
+  "anchor_basis": "锚也控制平台进程状态，候选控制电源管理生命周期",
+  "category_ids": [
+    "SYS",
+    "SYS.utilities",
+    "SYS.utilities.execution"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-fohrloop_wakepy_pr479",
+  "instance_id": "fohrloop_wakepy_pr479",
+  "task_path": "denovo/denovo-fohrloop_wakepy_pr479",
+  "benchmark": "DeNovoSWE",
+  "repository": "fohrloop/wakepy",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 219,
+  "source_byte_offset": 59439581,
+  "source_byte_length": 333482,
+  "source_row_sha256": "5287ad82c3627268f2635acfe7f150e6eb4c2b2925a3e7138d3d099fd737809d",
+  "document_sha256": "376ddfa83a462251377b2470cc058375bcab1ad578ddc40cdb8b6406e72caa13",
+  "test_patch_sha256": "6275fb48bc05a08f776e38534c8cc94b2eff45427bae1e973726db70065e1840",
+  "upstream_image": "aweaiteam/denovoswe:fohrloop_wakepy_pr479",
+  "base_image": "aweaiteam/denovoswe@sha256:7e96fab16bfe0eb325d39358035f4684b5c680a15b9306b396f914bb280e43e2",
+  "parent_commit": "67fa21f61000b8fc3bdc199f338352ed82aae6f2",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 316,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 54039,
+    "offset": 284773850,
+    "sha256": "6ea0812582e52e3bacbb9c3135ff7abc172037edef483bf2d027ce3e2cc2a066"
+  },
+  "original_license_spdx": "MIT",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "操作系统与底层系统",
+    "Unix系统工具",
+    "进程与运行时控制"
+  ],
+  "catalogue_functional_type": "systems_execution"
+}

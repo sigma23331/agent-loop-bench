@@ -1,0 +1,50 @@
+{
+  "difficulty": "hard",
+  "anchor_id": "iris-hep_qastle_pr-1",
+  "goal": "实现统计公式表达式解析及模型/设计矩阵生成",
+  "difficulty_basis": "表达式解析、交互项、类别编码和混合效应结构需在矩阵中保持一致",
+  "anchor_basis": "锚也处理科学计算查询 AST，候选把统计公式映射为设计矩阵",
+  "category_ids": [
+    "SCI",
+    "SCI.dataframe",
+    "SCI.dataframe.analysis"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-bambinos_formulae_pr115",
+  "instance_id": "bambinos_formulae_pr115",
+  "task_path": "denovo/denovo-bambinos_formulae_pr115",
+  "benchmark": "DeNovoSWE",
+  "repository": "bambinos/formulae",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 403,
+  "source_byte_offset": 202607017,
+  "source_byte_length": 233835,
+  "source_row_sha256": "5d91782fafdde72f46cf8d3f623561ffcda0dcfcec362de827d68a2871f3cf6f",
+  "document_sha256": "191c331b8068ca16dd146fc15a2a80a6a2b491fa36dfdc7c5a8dc2fd8f5f6af9",
+  "test_patch_sha256": "12ff97c816c3f997b7fca88fb93a5f0ff399be6364e9910d722fc88bd4756a19",
+  "upstream_image": "aweaiteam/denovoswe:bambinos_formulae_pr115",
+  "base_image": "aweaiteam/denovoswe@sha256:7bb78a42ca7fcafece3139ae4fc15049ca12d6d2f87df5284e1cb210dbf6a034",
+  "parent_commit": "cda9895a65f60e7324a5e2e1477612ca8d99c2e8",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 137,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 115539,
+    "offset": 1984983425,
+    "sha256": "14d6c6bbb6deb7b712394f728a49757bae2e8d1f739349faa6992375e2fb99f8"
+  },
+  "original_license_spdx": "MIT",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "科学计算、数据分析与处理",
+    "数据处理",
+    "统计建模与数据比较"
+  ],
+  "catalogue_functional_type": "scientific_data_analysis"
+}

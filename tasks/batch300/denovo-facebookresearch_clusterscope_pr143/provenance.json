@@ -1,0 +1,50 @@
+{
+  "difficulty": "hard",
+  "anchor_id": "jupyterhub_simpervisor_pr19",
+  "goal": "实现 HPC 集群与节点资源形状的 API 和命令",
+  "difficulty_basis": "解析 Slurm 集群环境、单节点配置和资源层次，并进行约束校验",
+  "anchor_basis": "锚也读取或管理运行环境状态，候选重点为集群级资源探查",
+  "category_ids": [
+    "SYS",
+    "SYS.utilities",
+    "SYS.utilities.execution"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-facebookresearch_clusterscope_pr143",
+  "instance_id": "facebookresearch_clusterscope_pr143",
+  "task_path": "denovo/denovo-facebookresearch_clusterscope_pr143",
+  "benchmark": "DeNovoSWE",
+  "repository": "facebookresearch/clusterscope",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 266,
+  "source_byte_offset": 110834306,
+  "source_byte_length": 134372,
+  "source_row_sha256": "2c3381f4fed39cb3a860e3cc475c70fcc4b46233c86775f202f117ef7678f520",
+  "document_sha256": "00c1deff03e742c7789d44780de8ee6dd830ce22d0439b4a5296bc425eefc86e",
+  "test_patch_sha256": "a41e03a3d05af1ad72b9bfbae2bba693b07d2f37fcff99c25428694a635bc1cd",
+  "upstream_image": "aweaiteam/denovoswe:facebookresearch_clusterscope_pr143",
+  "base_image": "aweaiteam/denovoswe@sha256:38d5a5d3f18bff5270b6efc9ddb64f80f81fe43172e56aa24e64146764bcd543",
+  "parent_commit": "862ace261f10b69d5d8c7ebc574cc3c901122ccc",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 88,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 54039,
+    "offset": 284773850,
+    "sha256": "6ea0812582e52e3bacbb9c3135ff7abc172037edef483bf2d027ce3e2cc2a066"
+  },
+  "original_license_spdx": "MIT",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "操作系统与底层系统",
+    "Unix系统工具",
+    "进程与运行时控制"
+  ],
+  "catalogue_functional_type": "systems_execution"
+}

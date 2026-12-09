@@ -1,0 +1,48 @@
+{
+  "task_id": "scicode-55",
+  "task_path": "tasks/batch300-diverse/scicode-55",
+  "benchmark": "SciCode",
+  "instance_id": "55",
+  "original_instance_id": "55",
+  "repository": "scicode-bench/SciCode",
+  "repository_family": "scicode:55",
+  "task_form": "from_scratch",
+  "difficulty": "hard",
+  "difficulty_confidence": "medium",
+  "difficulty_basis": "谱离散、更新和初始条件处理等多个步骤须保持一致",
+  "goal": "实现 Swift–Hohenberg 方程的图样演化程序",
+  "base_image": "python@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016",
+  "reference_available": false,
+  "reference_kind": "unavailable",
+  "preflight_status": "static_checked_runtime_pending",
+  "model_calls": 0,
+  "fixed_source_line": 47,
+  "source_byte_offset": 591657,
+  "source_byte_length": 16860,
+  "original_row_sha256": "35b0f4426a3b9f53591cd2dc8c64af4e7e2aab0587d37475106c31a1f0f22570",
+  "original_parser_sha256": "8d65df1115c0a94012f1655887bb66db5c019c4433f341b58d3493bbbdb0cd85",
+  "test_subset_sha256": "3b47bc72f310681bf6bae0618b987ec6b68c5bbea6aee65e6de69b6d8b554976",
+  "test_files_count": 4,
+  "instruction_sha256": "86595c966dbd2c7759851a1d8f537564f54248bffa53bf82d6026bc9624048e2",
+  "dataset_commit": "4510f6a6aa27c43fad7b43da2c59602a86e88480",
+  "source_revision": "e3158ea011d4235245a547460d3688d7ccbf9900",
+  "selection_status": "static_candidate",
+  "verification_status": "static_only",
+  "source_links": {
+    "dataset": "https://huggingface.co/datasets/SciCode1/SciCode/blob/4510f6a6aa27c43fad7b43da2c59602a86e88480/problems_test.jsonl",
+    "numeric": "https://drive.google.com/file/d/17G_k65N_6yFFZ2O-jQH00Lh6iaw3z-AW/view",
+    "runner": "https://github.com/scicode-bench/SciCode/tree/e3158ea011d4235245a547460d3688d7ccbf9900"
+  },
+  "scientific_family": "Swift_Hohenberg",
+  "test_evidence": "original cases with unchanged HDF5 groups copied from public Drive byte ranges; full original SHA unavailable from ranges",
+  "category_ids": [
+    "SCI",
+    "SCI.expressions",
+    "SCI.expressions.differential_equations"
+  ],
+  "category_labels": [
+    "科学计算、数据分析与处理",
+    "数值表达式与计算",
+    "微分方程数值求解"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "difficulty": "medium",
+  "anchor_id": "mikeckennedy_jinja_partials_pr6",
+  "goal": "实现 Jinjanator 构建插件的接口与加载约定",
+  "difficulty_basis": "插件发现、协议数据模型与模板集成需要分别兼容",
+  "anchor_basis": "锚也扩展 Jinja 的渲染机制，本题提供多个插件能力",
+  "category_ids": [
+    "DEV",
+    "DEV.packaging",
+    "DEV.packaging.extension_integration"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-kpfleming_jinjanator-plugins_pr29",
+  "instance_id": "kpfleming_jinjanator-plugins_pr29",
+  "task_path": "denovo/denovo-kpfleming_jinjanator-plugins_pr29",
+  "benchmark": "DeNovoSWE",
+  "repository": "kpfleming/jinjanator-plugins",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 52,
+  "source_byte_offset": 7297277,
+  "source_byte_length": 72996,
+  "source_row_sha256": "25d90605b8a297b36c240fea2c7e6c2114941d249c740a5b72af3045f5a90822",
+  "document_sha256": "d295b64a06c7bd9faaf95db7fb1221c6cb9b3828c708c0b89a64e93892a1fd05",
+  "test_patch_sha256": "e3774dbe7af36837d11b0f2943a9e260ff7470920b789a3ab516c40cae01d634",
+  "upstream_image": "aweaiteam/denovoswe:kpfleming_jinjanator-plugins_pr29",
+  "base_image": "aweaiteam/denovoswe@sha256:890b9414d509f0d92cc628d060bdbfefa22ad7532e12db773fa11e6670bd2d72",
+  "parent_commit": "8e0a4d7674979c80dff1eb4ce7bcb6d94c228970",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 19,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 68102,
+    "offset": 1932984926,
+    "sha256": "440334aacdf9d028e4fb591d2d377317b136a1bf82eacb904154b0fdd1055717"
+  },
+  "original_license_spdx": "Apache-2.0",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "构建与包管理",
+    "插件发现与集成"
+  ],
+  "catalogue_functional_type": "developer_tools_languages"
+}

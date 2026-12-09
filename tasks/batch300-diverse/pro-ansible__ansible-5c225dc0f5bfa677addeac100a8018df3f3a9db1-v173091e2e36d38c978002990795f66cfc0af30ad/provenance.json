@@ -1,0 +1,105 @@
+{
+  "task_id": "pro-ansible__ansible-5c225dc0f5bfa677addeac100a8018df3f3a9db1-v173091e2e36d38c978002990795f66cfc0af30ad",
+  "display_id": "pro-ansible__ansible-5c225dc0f5bfa677addeac100a8018df3f3a9db1-v173091e2e36d38c978002990795f66cfc0af30ad",
+  "instance_id": "instance_ansible__ansible-5c225dc0f5bfa677addeac100a8018df3f3a9db1-v173091e2e36d38c978002990795f66cfc0af30ad",
+  "benchmark": "SWE-bench Pro V2",
+  "repository": "ansible/ansible",
+  "repository_group": "ansible/ansible",
+  "repository_family": "ansible/ansible",
+  "task_form": "repository_change",
+  "task_path": "tasks/batch300-diverse/pro-ansible__ansible-5c225dc0f5bfa677addeac100a8018df3f3a9db1-v173091e2e36d38c978002990795f66cfc0af30ad",
+  "goal": "Introduce public methods to access PlayIterator._host_states",
+  "summary": "Introduce public methods to access PlayIterator._host_states",
+  "difficulty": "medium",
+  "difficulty_confidence": "medium",
+  "difficulty_basis": {
+    "patch_files": 3,
+    "patch_dirs": 3,
+    "patch_lines": 38,
+    "fail_to_pass": 1,
+    "pass_to_pass": 7,
+    "hard51": false
+  },
+  "metrics": {
+    "patch_files": 3,
+    "patch_dirs": 3,
+    "patch_lines": 38,
+    "fail_to_pass": 1,
+    "pass_to_pass": 7,
+    "hard51": false
+  },
+  "category_labels": [
+    "安全、身份与运维",
+    "自动化与任务调度",
+    "自动化执行状态访问"
+  ],
+  "taxon": "系统操作与执行控制",
+  "source": {
+    "repository": "scaleapi/SWE-bench_Pro-os",
+    "revision": "66f92766bba642462d4bbe5479e83f91f9211862",
+    "release": "v2.0.0",
+    "task_directory": "v2/tasks/instance_ansible__ansible-5c225dc0f5bfa677addeac100a8018df3f3a9db1-v173091e2e36d38c978002990795f66cfc0af30ad",
+    "official_asset_sha256": {
+      "instruction.md": "3d0a7454d2d09a99e5858275da48220b1438f5daeabc173d1a67acbd234d5a74",
+      "task.toml": "827fc23165955ceb70998ac726945afcdace1c3bf0e55bbbb419e1bc4c1d2a95",
+      "environment/Dockerfile": "3499b712be35dff80f368641e111e375b8efa5888f876580c5c5eccbaa884fca",
+      "solution/gold_patch.diff": "864cfa5bed7c1e83e851fdcefabbbf2de4b3096f0783bc8c0ea4208d48dd094d",
+      "solution/solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97",
+      "tests/test_patch.patch": "8f9794a4ec0d74b180074f3760723d91f0e1f7544b4064ebe9d955e9f2942748",
+      "tests/test.sh": "b6f26eecd87c1696a3702ee115d31f9d42f4704cf2116419cd879f66b60976d0",
+      "tests/config.json": "83160a92565079196cf9d68246bb0185141b2b3f58a8fdb5d84aa6670d3ff856",
+      "tests/parser.py": "ef9009236ba7c5a223a54945216bc93ba4bf05ee596670fe41d90d99f3a615c8",
+      "tests/run_script.sh": "6d44de29af0fbc1c2a92b051e38c9e028ae10a2a0b18d813ef03c6461b6285e8"
+    },
+    "upstream_hard51": false
+  },
+  "reference_status": "not_run",
+  "preflight_status": "static_only",
+  "execution_status": "not_run",
+  "controls": {},
+  "model_calls": 0,
+  "eligible": true,
+  "reasons": [],
+  "selection_status": "candidate",
+  "image_lock": {
+    "image": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_ansible__ansible-5c225dc0f5bfa677addeac100a8018df3f3a9db1-v173091e2e36d38c978002990795f66cfc0af30ad",
+    "status": "resolved",
+    "tag_manifest_sha256": "sha256:00ddbeecd8d351882ea3c2868f4194c51afffc48ff1386f4387f904f28a815b9",
+    "platform_digest": "sha256:229c138495122e3a9a8476154bbba2bb764ff5bf097e56c741e5e9bdaf3f6da4",
+    "platform": "linux/amd64",
+    "reference": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_ansible__ansible-5c225dc0f5bfa677addeac100a8018df3f3a9db1-v173091e2e36d38c978002990795f66cfc0af30ad@sha256:229c138495122e3a9a8476154bbba2bb764ff5bf097e56c741e5e9bdaf3f6da4"
+  },
+  "reference_available": true,
+  "reference_kind": "official_gold_patch",
+  "upstream_controls": {
+    "scope": "publisher release-gate aggregate",
+    "oracle_resolved": 642,
+    "nop_resolved": 0,
+    "total": 642
+  },
+  "scoring_risk": "official F2P and P2P",
+  "file_sha256": {
+    "environment/Dockerfile": "f9b93688e05c1156d38e1e75fa699c51fa2360192e50425bcecc5530946f8d6a",
+    "environment/collect.sh": "5289d29517418f84119eab2ff65647dfe6dd51013e4653992c5993c0190a9dfd",
+    "instruction.md": "3d0a7454d2d09a99e5858275da48220b1438f5daeabc173d1a67acbd234d5a74",
+    "preflight-case.json": "ecd9e5a6e55ffd60f82065f6a14acf76900fadedb34e0ef38f60b4e0bda14e7b",
+    "solution/gold_patch.diff": "864cfa5bed7c1e83e851fdcefabbbf2de4b3096f0783bc8c0ea4208d48dd094d",
+    "solution/solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97",
+    "task.toml": "ec4b83c38de61edce0a64bc013fdeeb88ba221025598f37721225bd0c0b36be3",
+    "tests/Dockerfile": "4cdb406d9cfb55d0e6192eed9f09dc36dfa9a376290af3789c58d840b9864cb8",
+    "tests/config.json": "83160a92565079196cf9d68246bb0185141b2b3f58a8fdb5d84aa6670d3ff856",
+    "tests/official-test.sh": "b6f26eecd87c1696a3702ee115d31f9d42f4704cf2116419cd879f66b60976d0",
+    "tests/parser.py": "ef9009236ba7c5a223a54945216bc93ba4bf05ee596670fe41d90d99f3a615c8",
+    "tests/run_script.sh": "6d44de29af0fbc1c2a92b051e38c9e028ae10a2a0b18d813ef03c6461b6285e8",
+    "tests/test.sh": "2600fb35376b35b0c03021f21d444ccc5a34015b3aa30d51983936fbab771f83",
+    "tests/test_patch.patch": "8f9794a4ec0d74b180074f3760723d91f0e1f7544b4064ebe9d955e9f2942748"
+  },
+  "category_ids": [
+    "OPS",
+    "OPS.automation",
+    "OPS.automation.execution_state"
+  ],
+  "classification_basis": "Task objective, mapped to frozen three-level taxonomy with recorded leaf extensions.",
+  "instance_commit_component": "5c225dc0f5bfa677addeac100a8018df3f3a9db1",
+  "task_action": "feature/change"
+}

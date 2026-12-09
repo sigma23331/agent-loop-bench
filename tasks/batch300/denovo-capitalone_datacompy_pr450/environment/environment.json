@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/datacompy",
+  "parent_commit": "ce3bbfa323675efe5e05635f45ebacd5d78d65c8",
+  "distributions": [
+    "datacompy"
+  ],
+  "imports": [
+    "datacompy"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "dependencies": "import sympy as sp\nimport numpy as np",
+  "steps": [
+    {
+      "number": "17.1",
+      "function": "init_eji_array",
+      "tests": [
+        "from scicode.compare.cmp import cmp_tuple_or_list\nassert cmp_tuple_or_list(init_eji_array(10,[4,6,8,10]), target)",
+        "from scicode.compare.cmp import cmp_tuple_or_list\nassert cmp_tuple_or_list(init_eji_array(1,[1,2,3,4]), target)",
+        "from scicode.compare.cmp import cmp_tuple_or_list\nassert cmp_tuple_or_list(init_eji_array(2.2,[1.2,2.2,3.4,5.5]), target)"
+      ]
+    },
+    {
+      "number": "17.2",
+      "function": "integrate_DOS",
+      "tests": [
+        "energy = 1.5\nenergy_vertices = [1, 2, 3, 4] #e1-e4\nassert np.allclose(float(integrate_DOS(energy, energy_vertices)), target)",
+        "energy = 2.7\nenergy_vertices = [1, 2, 3, 4] #e1-e4\nassert np.allclose(float(integrate_DOS(energy, energy_vertices)), target)",
+        "energy = 3.6\nenergy_vertices = [1, 2, 3, 4] #e1-e4\nassert np.allclose(float(integrate_DOS(energy, energy_vertices)), target)",
+        "energy = 5\nenergy_vertices = [1, 2, 3, 4] #e1-e4\nassert np.allclose(float(integrate_DOS(energy, energy_vertices)), target)",
+        "energy = 0.9\nenergy_vertices = [1, 2, 3, 4] #e1-e4\nassert (float(integrate_DOS(energy, energy_vertices)) == 0) == target"
+      ]
+    }
+  ]
+}

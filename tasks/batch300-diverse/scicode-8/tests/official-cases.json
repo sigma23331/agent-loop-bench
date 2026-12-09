@@ -1,0 +1,15 @@
+{
+  "dependencies": "import numpy as np\nfrom numpy.fft import fft2, ifft2, fftshift, ifftshift",
+  "steps": [
+    {
+      "number": "8.1",
+      "function": "apply_cshband_pass_filter",
+      "tests": [
+        "from scicode.compare.cmp import cmp_tuple_or_list\nmatrix = np.array([[1, 0,0,0], [0,0, 0,1]])\nbandwidth = 40\nimage_array = np.tile(matrix, (400, 200))\nassert cmp_tuple_or_list(apply_cshband_pass_filter(image_array, bandwidth), target)",
+        "from scicode.compare.cmp import cmp_tuple_or_list\nmatrix = np.array([[1, 0,1,0], [1,0, 1,0]])\nbandwidth = 40\nimage_array = np.tile(matrix, (400, 200))\nassert cmp_tuple_or_list(apply_cshband_pass_filter(image_array, bandwidth), target)",
+        "from scicode.compare.cmp import cmp_tuple_or_list\nmatrix = np.array([[1, 0,1,0], [1,0, 1,0]])\nbandwidth = 20\nimage_array = np.tile(matrix, (400, 200))\nassert cmp_tuple_or_list(apply_cshband_pass_filter(image_array, bandwidth), target)",
+        "matrix = np.array([[1, 0,1,0], [1,0, 1,0]])\nbandwidth = 20\nimage_array = np.tile(matrix, (400, 200))\nT1, filtered_image1 = apply_cshband_pass_filter(image_array, bandwidth)\nmatrix = np.array([[1, 0,1,0], [1,0, 1,0]])\nbandwidth = 30\nimage_array = np.tile(matrix, (400, 200))\nT2, filtered_image2 = apply_cshband_pass_filter(image_array, bandwidth)\nassert (np.sum(T1)>np.sum(T2)) == target"
+      ]
+    }
+  ]
+}

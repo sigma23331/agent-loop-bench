@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/mangum",
+  "parent_commit": "4147a9096fd3c8bafff2674e62059fb217b255a1",
+  "distributions": [
+    "mangum"
+  ],
+  "imports": [
+    "mangum"
+  ]
+}

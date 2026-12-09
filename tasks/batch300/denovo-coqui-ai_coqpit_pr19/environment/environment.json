@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/coqpit",
+  "parent_commit": "5379c810900d61ae19d79b73b03890fa103487dd",
+  "distributions": [
+    "coqpit"
+  ],
+  "imports": [
+    "coqpit"
+  ]
+}

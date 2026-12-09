@@ -1,0 +1,105 @@
+{
+  "task_id": "pro-protonmail__webclients-1501eb765873b2884b6f1944fd242ecfc9d6b103",
+  "display_id": "pro-protonmail__webclients-1501eb765873b2884b6f1944fd242ecfc9d6b103",
+  "instance_id": "instance_protonmail__webclients-1501eb765873b2884b6f1944fd242ecfc9d6b103",
+  "benchmark": "SWE-bench Pro V2",
+  "repository": "protonmail/webclients",
+  "repository_group": "protonmail/webclients",
+  "repository_family": "protonmail/webclients",
+  "task_form": "repository_change",
+  "task_path": "tasks/batch300-diverse/pro-protonmail__webclients-1501eb765873b2884b6f1944fd242ecfc9d6b103",
+  "goal": "Title: Display SmartBanner on all mobile browsers for Proton Mail and Proton Calendar ** **Description** The Proton Mail and Proton Calendar web clients currently do not consistently display a promotional banner (\"SmartBanner\") on Android a",
+  "summary": "Title: Display SmartBanner on all mobile browsers for Proton Mail and Proton Calendar ** **Description** The Proton Mail and Proton Calendar web clients currently do not consistently display a promotional banner (\"SmartBanner\") on Android a",
+  "difficulty": "hard",
+  "difficulty_confidence": "medium",
+  "difficulty_basis": {
+    "patch_files": 8,
+    "patch_dirs": 5,
+    "patch_lines": 78,
+    "fail_to_pass": 10,
+    "pass_to_pass": 0,
+    "hard51": false
+  },
+  "metrics": {
+    "patch_files": 8,
+    "patch_dirs": 5,
+    "patch_lines": 78,
+    "fail_to_pass": 10,
+    "pass_to_pass": 0,
+    "hard51": false
+  },
+  "category_labels": [
+    "产品与业务应用",
+    "内容与业务平台",
+    "用户引导清单"
+  ],
+  "taxon": "产品与业务应用",
+  "source": {
+    "repository": "scaleapi/SWE-bench_Pro-os",
+    "revision": "66f92766bba642462d4bbe5479e83f91f9211862",
+    "release": "v2.0.0",
+    "task_directory": "v2/tasks/instance_protonmail__webclients-1501eb765873b2884b6f1944fd242ecfc9d6b103",
+    "official_asset_sha256": {
+      "instruction.md": "f41ac6c38ee92d981b58098e68ab649d42e5620562d463b5c85fc5569e708030",
+      "task.toml": "2d446f1aac9155a95ffb6127df16ab4996ad3dee64faa371be8b265d02599eff",
+      "environment/Dockerfile": "1ddcde839400a6d9114c3498c4a13ff65d6b886361d6071c7604b1b7820e14fc",
+      "solution/gold_patch.diff": "f821e8363a4b6a9741adcf498fd121ac486f1c44fb74c5e9d2d600f083228f62",
+      "solution/solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97",
+      "tests/test_patch.patch": "cd2668328aef2fd8c3b9504d78862128554fc29ac9a2a7918308f630e5f909ef",
+      "tests/test.sh": "ee057636d692395e47a223960778c97348d26c181b723395648e879a5f270c68",
+      "tests/config.json": "5761fe6a70c4f1a16f1105c60ecd50a37c4e0cdd4b3b6a5ae001dbed2188edd8",
+      "tests/parser.py": "b9ab810bdad23626e75fd4e831e5cbb93656775b107904c147353b27eec1c2e2",
+      "tests/run_script.sh": "9310a87b6e012c3fa937de4cb10fd4d72a69df9555f37bf2a338cc494ec238c6"
+    },
+    "upstream_hard51": false
+  },
+  "reference_status": "not_run",
+  "preflight_status": "static_only",
+  "execution_status": "not_run",
+  "controls": {},
+  "model_calls": 0,
+  "eligible": true,
+  "reasons": [],
+  "selection_status": "candidate",
+  "image_lock": {
+    "image": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_protonmail__webclients-1501eb765873b2884b6f1944fd242ecfc9d6b103",
+    "status": "resolved",
+    "tag_manifest_sha256": "sha256:784cb1977e2cf574d44ea7056affd800e806e6c81a8a2f57643c045b4c449dcd",
+    "platform_digest": "sha256:a4d312571a4242c3ab4d63001cde22821b28e11bb89a8c91c84bf4cca4304de7",
+    "platform": "linux/amd64",
+    "reference": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_protonmail__webclients-1501eb765873b2884b6f1944fd242ecfc9d6b103@sha256:a4d312571a4242c3ab4d63001cde22821b28e11bb89a8c91c84bf4cca4304de7"
+  },
+  "reference_available": true,
+  "reference_kind": "official_gold_patch",
+  "upstream_controls": {
+    "scope": "publisher release-gate aggregate",
+    "oracle_resolved": 642,
+    "nop_resolved": 0,
+    "total": 642
+  },
+  "scoring_risk": "Publisher F2P only; selected P2P list empty",
+  "file_sha256": {
+    "environment/Dockerfile": "1f4b1048ee1a7c66458810fb001ff0224c1b4ac4daab87c6888881cab948a417",
+    "environment/collect.sh": "5289d29517418f84119eab2ff65647dfe6dd51013e4653992c5993c0190a9dfd",
+    "instruction.md": "f41ac6c38ee92d981b58098e68ab649d42e5620562d463b5c85fc5569e708030",
+    "preflight-case.json": "ecd9e5a6e55ffd60f82065f6a14acf76900fadedb34e0ef38f60b4e0bda14e7b",
+    "solution/gold_patch.diff": "f821e8363a4b6a9741adcf498fd121ac486f1c44fb74c5e9d2d600f083228f62",
+    "solution/solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97",
+    "task.toml": "d2b4a99b776696691b72cac55a467c7eafcbd2eae2d51b6bbd68d94fa8abadae",
+    "tests/Dockerfile": "6e46da0de4963db63b4766fe7e6e9f37d6a8a12373f254cd79c34d688d89c3fb",
+    "tests/config.json": "5761fe6a70c4f1a16f1105c60ecd50a37c4e0cdd4b3b6a5ae001dbed2188edd8",
+    "tests/official-test.sh": "ee057636d692395e47a223960778c97348d26c181b723395648e879a5f270c68",
+    "tests/parser.py": "b9ab810bdad23626e75fd4e831e5cbb93656775b107904c147353b27eec1c2e2",
+    "tests/run_script.sh": "9310a87b6e012c3fa937de4cb10fd4d72a69df9555f37bf2a338cc494ec238c6",
+    "tests/test.sh": "2600fb35376b35b0c03021f21d444ccc5a34015b3aa30d51983936fbab771f83",
+    "tests/test_patch.patch": "cd2668328aef2fd8c3b9504d78862128554fc29ac9a2a7918308f630e5f909ef"
+  },
+  "category_ids": [
+    "APP",
+    "APP.content",
+    "APP.content.user_onboarding"
+  ],
+  "classification_basis": "Task objective, mapped to frozen three-level taxonomy with recorded leaf extensions.",
+  "instance_commit_component": "1501eb765873b2884b6f1944fd242ecfc9d6b103",
+  "task_action": "feature/change"
+}

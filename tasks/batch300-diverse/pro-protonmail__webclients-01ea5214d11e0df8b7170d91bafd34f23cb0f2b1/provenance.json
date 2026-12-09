@@ -1,0 +1,105 @@
+{
+  "task_id": "pro-protonmail__webclients-01ea5214d11e0df8b7170d91bafd34f23cb0f2b1",
+  "display_id": "pro-protonmail__webclients-01ea5214d11e0df8b7170d91bafd34f23cb0f2b1",
+  "instance_id": "instance_protonmail__webclients-01ea5214d11e0df8b7170d91bafd34f23cb0f2b1",
+  "benchmark": "SWE-bench Pro V2",
+  "repository": "protonmail/webclients",
+  "repository_group": "protonmail/webclients",
+  "repository_family": "protonmail/webclients",
+  "task_form": "repository_change",
+  "task_path": "tasks/batch300-diverse/pro-protonmail__webclients-01ea5214d11e0df8b7170d91bafd34f23cb0f2b1",
+  "goal": "Move-out logic should be based on element IDs rather than labels",
+  "summary": "Move-out logic should be based on element IDs rather than labels",
+  "difficulty": "medium",
+  "difficulty_confidence": "medium",
+  "difficulty_basis": {
+    "patch_files": 4,
+    "patch_dirs": 4,
+    "patch_lines": 268,
+    "fail_to_pass": 5,
+    "pass_to_pass": 10,
+    "hard51": false
+  },
+  "metrics": {
+    "patch_files": 4,
+    "patch_dirs": 4,
+    "patch_lines": 268,
+    "fail_to_pass": 5,
+    "pass_to_pass": 10,
+    "hard51": false
+  },
+  "category_labels": [
+    "产品与业务应用",
+    "内容与业务平台",
+    "邮件与会话导航"
+  ],
+  "taxon": "产品与业务应用",
+  "source": {
+    "repository": "scaleapi/SWE-bench_Pro-os",
+    "revision": "66f92766bba642462d4bbe5479e83f91f9211862",
+    "release": "v2.0.0",
+    "task_directory": "v2/tasks/instance_protonmail__webclients-01ea5214d11e0df8b7170d91bafd34f23cb0f2b1",
+    "official_asset_sha256": {
+      "instruction.md": "268e49f40fcd1205a5228f5d4f91d8830825f1474e393bf83db337e39427faa5",
+      "task.toml": "5d756feed8676055543a9dc9d705d2cd2049ac54a9e3adb5f0396735b37fc063",
+      "environment/Dockerfile": "45b43602fe833162387704a544ee7c059e727512aee27a740c9423cb1b568629",
+      "solution/gold_patch.diff": "ca5c81ff8dd8bed78e0eee1513c0eb828d01b6ff41b46e05a049dffcec1264b0",
+      "solution/solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97",
+      "tests/test_patch.patch": "7820712348dcc9da0bef59191e66bb9e90b3aedecfd4417bd2ef4793f90360d6",
+      "tests/test.sh": "b6f26eecd87c1696a3702ee115d31f9d42f4704cf2116419cd879f66b60976d0",
+      "tests/config.json": "dae879bea1167857346196f0733334191177dbe149c7e71061b0b31bda4afbfc",
+      "tests/parser.py": "ed9fdce7768825057db4726a21a7545863df541ec25e64e0cd6c566097534142",
+      "tests/run_script.sh": "11d00d8f7dbe86bbccbcae84466db6da990fa22a3ad76a65387817dddfdfed50"
+    },
+    "upstream_hard51": false
+  },
+  "reference_status": "not_run",
+  "preflight_status": "static_only",
+  "execution_status": "not_run",
+  "controls": {},
+  "model_calls": 0,
+  "eligible": true,
+  "reasons": [],
+  "selection_status": "candidate",
+  "image_lock": {
+    "image": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_protonmail__webclients-01ea5214d11e0df8b7170d91bafd34f23cb0f2b1",
+    "status": "resolved",
+    "tag_manifest_sha256": "sha256:84fa9e56b011360705a3996f2459b53228051c0ded8719ddf76823aa97d0000d",
+    "platform_digest": "sha256:84fa9e56b011360705a3996f2459b53228051c0ded8719ddf76823aa97d0000d",
+    "platform": "linux/amd64",
+    "reference": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_protonmail__webclients-01ea5214d11e0df8b7170d91bafd34f23cb0f2b1@sha256:84fa9e56b011360705a3996f2459b53228051c0ded8719ddf76823aa97d0000d"
+  },
+  "reference_available": true,
+  "reference_kind": "official_gold_patch",
+  "upstream_controls": {
+    "scope": "publisher release-gate aggregate",
+    "oracle_resolved": 642,
+    "nop_resolved": 0,
+    "total": 642
+  },
+  "scoring_risk": "official F2P and P2P",
+  "file_sha256": {
+    "environment/Dockerfile": "75dbd7e129725ccf05a0c1630e89c9ff368e1c4572da23c9bf64741106584b0c",
+    "environment/collect.sh": "5289d29517418f84119eab2ff65647dfe6dd51013e4653992c5993c0190a9dfd",
+    "instruction.md": "268e49f40fcd1205a5228f5d4f91d8830825f1474e393bf83db337e39427faa5",
+    "preflight-case.json": "ecd9e5a6e55ffd60f82065f6a14acf76900fadedb34e0ef38f60b4e0bda14e7b",
+    "solution/gold_patch.diff": "ca5c81ff8dd8bed78e0eee1513c0eb828d01b6ff41b46e05a049dffcec1264b0",
+    "solution/solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97",
+    "task.toml": "bbd3671c4de6eb5617db9e49024f196a98457c803c4f1f565bf1fc10dc11ac45",
+    "tests/Dockerfile": "b8888fe2d5f42f05ba027091a9611cba5cab48839bbd5def6b244cc94e459c0b",
+    "tests/config.json": "dae879bea1167857346196f0733334191177dbe149c7e71061b0b31bda4afbfc",
+    "tests/official-test.sh": "b6f26eecd87c1696a3702ee115d31f9d42f4704cf2116419cd879f66b60976d0",
+    "tests/parser.py": "ed9fdce7768825057db4726a21a7545863df541ec25e64e0cd6c566097534142",
+    "tests/run_script.sh": "11d00d8f7dbe86bbccbcae84466db6da990fa22a3ad76a65387817dddfdfed50",
+    "tests/test.sh": "2600fb35376b35b0c03021f21d444ccc5a34015b3aa30d51983936fbab771f83",
+    "tests/test_patch.patch": "7820712348dcc9da0bef59191e66bb9e90b3aedecfd4417bd2ef4793f90360d6"
+  },
+  "category_ids": [
+    "APP",
+    "APP.content",
+    "APP.content.mail_navigation"
+  ],
+  "classification_basis": "Task objective, mapped to frozen three-level taxonomy with recorded leaf extensions.",
+  "instance_commit_component": "01ea5214d11e0df8b7170d91bafd34f23cb0f2b1",
+  "task_action": "repair"
+}

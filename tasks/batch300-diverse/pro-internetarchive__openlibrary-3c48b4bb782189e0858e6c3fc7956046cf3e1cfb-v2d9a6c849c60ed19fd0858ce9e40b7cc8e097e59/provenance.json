@@ -1,0 +1,105 @@
+{
+  "task_id": "pro-internetarchive__openlibrary-3c48b4bb782189e0858e6c3fc7956046cf3e1cfb-v2d9a6c849c60ed19fd0858ce9e40b7cc8e097e59",
+  "display_id": "pro-internetarchive__openlibrary-3c48b4bb782189e0858e6c3fc7956046cf3e1cfb-v2d9a6c849c60ed19fd0858ce9e40b7cc8e097e59",
+  "instance_id": "instance_internetarchive__openlibrary-3c48b4bb782189e0858e6c3fc7956046cf3e1cfb-v2d9a6c849c60ed19fd0858ce9e40b7cc8e097e59",
+  "benchmark": "SWE-bench Pro V2",
+  "repository": "internetarchive/openlibrary",
+  "repository_group": "internetarchive/openlibrary",
+  "repository_family": "internetarchive/openlibrary",
+  "task_form": "repository_change",
+  "task_path": "tasks/batch300-diverse/pro-internetarchive__openlibrary-3c48b4bb782189e0858e6c3fc7956046cf3e1cfb-v2d9a6c849c60ed19fd0858ce9e40b7cc8e097e59",
+  "goal": "Title: MARC import misses languages when a record has more than one",
+  "summary": "Title: MARC import misses languages when a record has more than one",
+  "difficulty": "easy",
+  "difficulty_confidence": "medium",
+  "difficulty_basis": {
+    "patch_files": 1,
+    "patch_dirs": 1,
+    "patch_lines": 27,
+    "fail_to_pass": 3,
+    "pass_to_pass": 51,
+    "hard51": false
+  },
+  "metrics": {
+    "patch_files": 1,
+    "patch_dirs": 1,
+    "patch_lines": 27,
+    "fail_to_pass": 3,
+    "pass_to_pass": 51,
+    "hard51": false
+  },
+  "category_labels": [
+    "文本、文档与编解码",
+    "文本解析与匹配",
+    "书目记录解析"
+  ],
+  "taxon": "数据访问与存储",
+  "source": {
+    "repository": "scaleapi/SWE-bench_Pro-os",
+    "revision": "66f92766bba642462d4bbe5479e83f91f9211862",
+    "release": "v2.0.0",
+    "task_directory": "v2/tasks/instance_internetarchive__openlibrary-3c48b4bb782189e0858e6c3fc7956046cf3e1cfb-v2d9a6c849c60ed19fd0858ce9e40b7cc8e097e59",
+    "official_asset_sha256": {
+      "instruction.md": "ff41cf6e54a0a9f1fc899e5506af7e67fab9fe8d36772c9907bc252971686160",
+      "task.toml": "2d1c18f2d37128f27dac1d442adbac4e1654830a98e8d0a69d1a360c1f02bb04",
+      "environment/Dockerfile": "c056bb7b470541b9ba7dc236d43f2455f22ab29e79dc59d2ba229b689b58a92a",
+      "solution/gold_patch.diff": "50741a3d3a587318353f64ba3fd3a5d8cd489c543ea2d789ba51d5653ee47f44",
+      "solution/solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97",
+      "tests/test_patch.patch": "76b10396ef117fbe783b5a43ad3a9e67852bd0bdc96ac834666aadf1e4628327",
+      "tests/test.sh": "b6f26eecd87c1696a3702ee115d31f9d42f4704cf2116419cd879f66b60976d0",
+      "tests/config.json": "d85ab81b9fe2186111fe53c72343d1d35959913c8aeec0f57cd94d0d5acf5a06",
+      "tests/parser.py": "86c163ab2b1732bc41c95ffec34ea221086a1e0e8d64981aed4310daafbfc241",
+      "tests/run_script.sh": "2b0d5c5faa75910185f2e082fd90567f6cde67eb252b446174a6421795c01b1c"
+    },
+    "upstream_hard51": false
+  },
+  "reference_status": "not_run",
+  "preflight_status": "static_only",
+  "execution_status": "not_run",
+  "controls": {},
+  "model_calls": 0,
+  "eligible": true,
+  "reasons": [],
+  "selection_status": "candidate",
+  "image_lock": {
+    "image": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_internetarchive__openlibrary-3c48b4bb782189e0858e6c3fc7956046cf3e1cfb-v2d9a6c849c60ed19fd0858ce9e40b7cc8e097e59",
+    "status": "resolved",
+    "tag_manifest_sha256": "sha256:37560f5f833c5175f0f85cda80ed03eac054fb40b9700633acc3c5381f5d996b",
+    "platform_digest": "sha256:bd2c7e7dd1b84a4ed8c0a2d26cca952f3fd28d19919e21d5a04262f10ebb71c6",
+    "platform": "linux/amd64",
+    "reference": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_internetarchive__openlibrary-3c48b4bb782189e0858e6c3fc7956046cf3e1cfb-v2d9a6c849c60ed19fd0858ce9e40b7cc8e097e59@sha256:bd2c7e7dd1b84a4ed8c0a2d26cca952f3fd28d19919e21d5a04262f10ebb71c6"
+  },
+  "reference_available": true,
+  "reference_kind": "official_gold_patch",
+  "upstream_controls": {
+    "scope": "publisher release-gate aggregate",
+    "oracle_resolved": 642,
+    "nop_resolved": 0,
+    "total": 642
+  },
+  "scoring_risk": "official F2P and P2P",
+  "file_sha256": {
+    "environment/Dockerfile": "923f9bcef88230bc22288966bd0070d112e2805cf4bf3439ef548a7fe86df366",
+    "environment/collect.sh": "5289d29517418f84119eab2ff65647dfe6dd51013e4653992c5993c0190a9dfd",
+    "instruction.md": "ff41cf6e54a0a9f1fc899e5506af7e67fab9fe8d36772c9907bc252971686160",
+    "preflight-case.json": "ecd9e5a6e55ffd60f82065f6a14acf76900fadedb34e0ef38f60b4e0bda14e7b",
+    "solution/gold_patch.diff": "50741a3d3a587318353f64ba3fd3a5d8cd489c543ea2d789ba51d5653ee47f44",
+    "solution/solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97",
+    "task.toml": "6bd19ec08c9fb16eed61b8f6de68f674aff150d1a6965ff760a33129bdac66f0",
+    "tests/Dockerfile": "ab7e04f03422297675b4294e80fac53655ccd60ba685fd8d12fa08a11902fc80",
+    "tests/config.json": "d85ab81b9fe2186111fe53c72343d1d35959913c8aeec0f57cd94d0d5acf5a06",
+    "tests/official-test.sh": "b6f26eecd87c1696a3702ee115d31f9d42f4704cf2116419cd879f66b60976d0",
+    "tests/parser.py": "86c163ab2b1732bc41c95ffec34ea221086a1e0e8d64981aed4310daafbfc241",
+    "tests/run_script.sh": "2b0d5c5faa75910185f2e082fd90567f6cde67eb252b446174a6421795c01b1c",
+    "tests/test.sh": "2600fb35376b35b0c03021f21d444ccc5a34015b3aa30d51983936fbab771f83",
+    "tests/test_patch.patch": "76b10396ef117fbe783b5a43ad3a9e67852bd0bdc96ac834666aadf1e4628327"
+  },
+  "category_ids": [
+    "TEXT",
+    "TEXT.parsing",
+    "TEXT.parsing.marc_records"
+  ],
+  "classification_basis": "Task objective, mapped to frozen three-level taxonomy with recorded leaf extensions.",
+  "instance_commit_component": "3c48b4bb782189e0858e6c3fc7956046cf3e1cfb",
+  "task_action": "repair"
+}

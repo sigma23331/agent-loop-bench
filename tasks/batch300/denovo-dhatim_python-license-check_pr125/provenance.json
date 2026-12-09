@@ -1,0 +1,50 @@
+{
+  "difficulty": "easy",
+  "anchor_id": "lord63_choosealicense-cli_pr-1",
+  "goal": "实现 Python 项目许可证元数据检查命令",
+  "difficulty_basis": "读取包元数据、识别许可证与简单报告",
+  "anchor_basis": "锚也处理软件许可证，候选自动检查依赖元数据",
+  "category_ids": [
+    "DEV",
+    "DEV.packaging",
+    "DEV.packaging.metadata"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-dhatim_python-license-check_pr125",
+  "instance_id": "dhatim_python-license-check_pr125",
+  "task_path": "denovo/denovo-dhatim_python-license-check_pr125",
+  "benchmark": "DeNovoSWE",
+  "repository": "dhatim/python-license-check",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 257,
+  "source_byte_offset": 104199899,
+  "source_byte_length": 76746,
+  "source_row_sha256": "2f7bef9ea325332e0e9eb85c88b370b365989a5bacd768d32ea4304112e83dd9",
+  "document_sha256": "764af9589d2568f3bc095b188de9216096e7e46d1a24fc4cb925bfb6b9a0b728",
+  "test_patch_sha256": "d1d79fbe5fecc2c59a39663395c0b7e810972ffec75d0a62ff601f323a3f110e",
+  "upstream_image": "aweaiteam/denovoswe:dhatim_python-license-check_pr125",
+  "base_image": "aweaiteam/denovoswe@sha256:924423fb9923713609b56d223e00fcd6b6fd9cd9435005a3c3a0863104b7c5e0",
+  "parent_commit": "22b17db55c8d304a97a10c001eb214bc8ad8243f",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 28,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 296249,
+    "offset": 3835870759,
+    "sha256": "ca4d3ab1e233804a0600f8ad2ab6288704ea4a2dc2a9bac17c0f8dc6351c0a75"
+  },
+  "original_license_spdx": "Apache-2.0",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "构建与包管理",
+    "Python 项目工具／metadata"
+  ],
+  "catalogue_functional_type": "developer_tools_languages"
+}

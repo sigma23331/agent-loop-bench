@@ -1,0 +1,50 @@
+{
+  "difficulty": "hard",
+  "anchor_id": "disqus_python-phabricator_pr-1",
+  "goal": "实现 Contentful 内容管理 SDK 的 API 和对象资源生命周期",
+  "difficulty_basis": "空间、环境、内容模型和嵌套资源的状态与 API 层相互制约",
+  "anchor_basis": "锚也是应用服务客户端，候选管理维度更多的内容资源和版本",
+  "category_ids": [
+    "APP",
+    "APP.content",
+    "APP.content.content_management"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-contentful_contentful-management.py_pr119",
+  "instance_id": "contentful_contentful-management.py_pr119",
+  "task_path": "denovo/denovo-contentful_contentful-management.py_pr119",
+  "benchmark": "DeNovoSWE",
+  "repository": "contentful/contentful-management.py",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 335,
+  "source_byte_offset": 182805048,
+  "source_byte_length": 1750272,
+  "source_row_sha256": "b48db9283d64f2dfa33679d63fdc9b320298992951e00f1f1d6adf8b31b74146",
+  "document_sha256": "f3d459a3dea17186ad5cd379d88d0688c384c929a2d9ec31b66fe7069c85f5e6",
+  "test_patch_sha256": "88ff1d59c8bbdd82bf839ed63ae999246f3d3fc7e48fefcdf3d25e88b7b44808",
+  "upstream_image": "aweaiteam/denovoswe:contentful_contentful-management.py_pr119",
+  "base_image": "aweaiteam/denovoswe@sha256:b25ffb1e2685730b3af2127097a77bf150d65c04b832b11d58d67baecbd73704",
+  "parent_commit": "d5540027868fdcd6d3f37859ab7da3c9c2adcdb3",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 322,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 61578,
+    "offset": 1874623810,
+    "sha256": "9052ae41372b9ed9f0ca961c04e443c4343c2b8a79eaac25f17deaf62323c391"
+  },
+  "original_license_spdx": "MIT",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "产品与业务应用",
+    "内容与业务平台",
+    "内容管理与资源接口"
+  ],
+  "catalogue_functional_type": "application_network"
+}

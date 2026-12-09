@@ -1,0 +1,105 @@
+{
+  "task_id": "pro-element-hq__element-web-dae13ac8522fc6d41e64d1ac6e3174486fdcce0c-vnan",
+  "display_id": "pro-element-hq__element-web-dae13ac8522fc6d41e64d1ac6e3174486fdcce0c-vnan",
+  "instance_id": "instance_element-hq__element-web-dae13ac8522fc6d41e64d1ac6e3174486fdcce0c-vnan",
+  "benchmark": "SWE-bench Pro V2",
+  "repository": "element-hq/element-web",
+  "repository_group": "element-hq/element-web",
+  "repository_family": "element-hq/element-web",
+  "task_form": "repository_change",
+  "task_path": "tasks/batch300-diverse/pro-element-hq__element-web-dae13ac8522fc6d41e64d1ac6e3174486fdcce0c-vnan",
+  "goal": "Unread indicators diverge between room and thread timelines",
+  "summary": "Unread indicators diverge between room and thread timelines",
+  "difficulty": "medium",
+  "difficulty_confidence": "medium",
+  "difficulty_basis": {
+    "patch_files": 1,
+    "patch_dirs": 1,
+    "patch_lines": 45,
+    "fail_to_pass": 19,
+    "pass_to_pass": 30,
+    "hard51": false
+  },
+  "metrics": {
+    "patch_files": 1,
+    "patch_dirs": 1,
+    "patch_lines": 45,
+    "fail_to_pass": 19,
+    "pass_to_pass": 30,
+    "hard51": false
+  },
+  "category_labels": [
+    "产品与业务应用",
+    "内容与业务平台",
+    "消息时间线与未读状态"
+  ],
+  "taxon": "产品与业务应用",
+  "source": {
+    "repository": "scaleapi/SWE-bench_Pro-os",
+    "revision": "66f92766bba642462d4bbe5479e83f91f9211862",
+    "release": "v2.0.0",
+    "task_directory": "v2/tasks/instance_element-hq__element-web-dae13ac8522fc6d41e64d1ac6e3174486fdcce0c-vnan",
+    "official_asset_sha256": {
+      "instruction.md": "e11feb766e5b6a7179f64a04020b1974570018d8b3f43afb8044a5cbafeb7740",
+      "task.toml": "12fe859b7ea1460acc5a38988d59bbb8e784e92632023277fa6e2af585ef9261",
+      "environment/Dockerfile": "921dd2bfd59e0c9b65134ce6173287ba88dadff2cebd21b0a3f152042c5d1026",
+      "solution/gold_patch.diff": "5529a8572ca30185c93aaf1ae099a1392e9477b1e64755d5ecfec787b1700539",
+      "solution/solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97",
+      "tests/test_patch.patch": "87ad20aca16753fd06ebf9cc870282edcce355f1aa6723b425a79fffd3b612ed",
+      "tests/test.sh": "b6f26eecd87c1696a3702ee115d31f9d42f4704cf2116419cd879f66b60976d0",
+      "tests/config.json": "e2d0141926a32c8a8a7d4d2eb031a9f2ec1314dd444b137cd2d3094ffd0c73ba",
+      "tests/parser.py": "53aff51506358c3895f23046a9e1e374fff838d4110b4355e6dea257efe54db2",
+      "tests/run_script.sh": "8fa955298afd7223f9d1f7196c614de668ce66e77799fe2ec6d6f43d41082246"
+    },
+    "upstream_hard51": false
+  },
+  "reference_status": "not_run",
+  "preflight_status": "static_only",
+  "execution_status": "not_run",
+  "controls": {},
+  "model_calls": 0,
+  "eligible": true,
+  "reasons": [],
+  "selection_status": "candidate",
+  "image_lock": {
+    "image": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_element-hq__element-web-dae13ac8522fc6d41e64d1ac6e3174486fdcce0c-vnan",
+    "status": "resolved",
+    "tag_manifest_sha256": "sha256:2d8a4aee32b33c2a1fdabea8a22f8d1e29b9fe19a168a8551bdc450fd2ab9af7",
+    "platform_digest": "sha256:2d8a4aee32b33c2a1fdabea8a22f8d1e29b9fe19a168a8551bdc450fd2ab9af7",
+    "platform": "linux/amd64",
+    "reference": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_element-hq__element-web-dae13ac8522fc6d41e64d1ac6e3174486fdcce0c-vnan@sha256:2d8a4aee32b33c2a1fdabea8a22f8d1e29b9fe19a168a8551bdc450fd2ab9af7"
+  },
+  "reference_available": true,
+  "reference_kind": "official_gold_patch",
+  "upstream_controls": {
+    "scope": "publisher release-gate aggregate",
+    "oracle_resolved": 642,
+    "nop_resolved": 0,
+    "total": 642
+  },
+  "scoring_risk": "official F2P and P2P",
+  "file_sha256": {
+    "environment/Dockerfile": "66d7dd37be0220c2e358d1635244a8a7059c92bda47f48481b944a24d077da54",
+    "environment/collect.sh": "5289d29517418f84119eab2ff65647dfe6dd51013e4653992c5993c0190a9dfd",
+    "instruction.md": "e11feb766e5b6a7179f64a04020b1974570018d8b3f43afb8044a5cbafeb7740",
+    "preflight-case.json": "ecd9e5a6e55ffd60f82065f6a14acf76900fadedb34e0ef38f60b4e0bda14e7b",
+    "solution/gold_patch.diff": "5529a8572ca30185c93aaf1ae099a1392e9477b1e64755d5ecfec787b1700539",
+    "solution/solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97",
+    "task.toml": "ed9c812898fe3381e8b6696cef3cd0019952e90c79c6378c9fd28d7759b63d74",
+    "tests/Dockerfile": "ba17886cd1d7814cc4e3e0cb5ce3d1efe211a06f2894bd1d68eac9bfd1b754ea",
+    "tests/config.json": "e2d0141926a32c8a8a7d4d2eb031a9f2ec1314dd444b137cd2d3094ffd0c73ba",
+    "tests/official-test.sh": "b6f26eecd87c1696a3702ee115d31f9d42f4704cf2116419cd879f66b60976d0",
+    "tests/parser.py": "53aff51506358c3895f23046a9e1e374fff838d4110b4355e6dea257efe54db2",
+    "tests/run_script.sh": "8fa955298afd7223f9d1f7196c614de668ce66e77799fe2ec6d6f43d41082246",
+    "tests/test.sh": "2600fb35376b35b0c03021f21d444ccc5a34015b3aa30d51983936fbab771f83",
+    "tests/test_patch.patch": "87ad20aca16753fd06ebf9cc870282edcce355f1aa6723b425a79fffd3b612ed"
+  },
+  "category_ids": [
+    "APP",
+    "APP.content",
+    "APP.content.message_timeline"
+  ],
+  "classification_basis": "Task objective, mapped to frozen three-level taxonomy with recorded leaf extensions.",
+  "instance_commit_component": "dae13ac8522fc6d41e64d1ac6e3174486fdcce0c",
+  "task_action": "repair"
+}

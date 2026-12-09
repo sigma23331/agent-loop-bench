@@ -1,0 +1,105 @@
+{
+  "task_id": "pro-navidrome__navidrome-56303cde23a4122d2447cbb266f942601a78d7e4",
+  "display_id": "pro-navidrome__navidrome-56303cde23a4122d2447cbb266f942601a78d7e4",
+  "instance_id": "instance_navidrome__navidrome-56303cde23a4122d2447cbb266f942601a78d7e4",
+  "benchmark": "SWE-bench Pro V2",
+  "repository": "navidrome/navidrome",
+  "repository_group": "navidrome/navidrome",
+  "repository_family": "navidrome/navidrome",
+  "task_form": "repository_change",
+  "task_path": "tasks/batch300-diverse/pro-navidrome__navidrome-56303cde23a4122d2447cbb266f942601a78d7e4",
+  "goal": "Scanner does not support R128 gain tags for track and album",
+  "summary": "Scanner does not support R128 gain tags for track and album",
+  "difficulty": "medium",
+  "difficulty_confidence": "medium",
+  "difficulty_basis": {
+    "patch_files": 1,
+    "patch_dirs": 1,
+    "patch_lines": 46,
+    "fail_to_pass": 1,
+    "pass_to_pass": 0,
+    "hard51": false
+  },
+  "metrics": {
+    "patch_files": 1,
+    "patch_dirs": 1,
+    "patch_lines": 46,
+    "fail_to_pass": 1,
+    "pass_to_pass": 0,
+    "hard51": false
+  },
+  "category_labels": [
+    "产品与业务应用",
+    "内容与业务平台",
+    "音乐库服务"
+  ],
+  "taxon": "产品与业务应用",
+  "source": {
+    "repository": "scaleapi/SWE-bench_Pro-os",
+    "revision": "66f92766bba642462d4bbe5479e83f91f9211862",
+    "release": "v2.0.0",
+    "task_directory": "v2/tasks/instance_navidrome__navidrome-56303cde23a4122d2447cbb266f942601a78d7e4",
+    "official_asset_sha256": {
+      "instruction.md": "8cfe29e7a61272543f978a4335cfc1f112f4582d89b17580b6541d0b4a5e2fae",
+      "task.toml": "4995412bdcd05b630eee4b13edc357ca7b4ec3a1b54deff941091c13a6a9b0ec",
+      "environment/Dockerfile": "b0d33eb1b3810c3bac2184e691dc587350bdfd5f4abec1fb0433518c01def97b",
+      "solution/gold_patch.diff": "de1004825a450d9671cb10ef57c9c26389685e4d53b51a900f0bb30f0a480bad",
+      "solution/solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97",
+      "tests/test_patch.patch": "00c1c8f8fd2a7e9d7cd0757f08b6db85a3df9f2ae38d5a0c610afd2f1b99743e",
+      "tests/test.sh": "b6f26eecd87c1696a3702ee115d31f9d42f4704cf2116419cd879f66b60976d0",
+      "tests/config.json": "c78973b14159982a7d20f52d50b8def3d4f5571226034d1b58841947d08233e1",
+      "tests/parser.py": "b1c0279417bc528109d5022e6ac4e0ba27899b09dfc7500e020be0754ee21039",
+      "tests/run_script.sh": "571657c0a261197d75d5c30cb4435d4c498c20aa7f4052b42ebe6a43008d7c40"
+    },
+    "upstream_hard51": false
+  },
+  "reference_status": "not_run",
+  "preflight_status": "static_only",
+  "execution_status": "not_run",
+  "controls": {},
+  "model_calls": 0,
+  "eligible": true,
+  "reasons": [],
+  "selection_status": "candidate",
+  "image_lock": {
+    "image": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_navidrome__navidrome-56303cde23a4122d2447cbb266f942601a78d7e4",
+    "status": "resolved",
+    "tag_manifest_sha256": "sha256:c83f58dc3955bdd52052acdbffeca18ae51f15c6c159358d1686b68b7210b49f",
+    "platform_digest": "sha256:e910e8a403de66c3029861c6c16d8474ae665062c34371579e626c91c08c08c7",
+    "platform": "linux/amd64",
+    "reference": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_navidrome__navidrome-56303cde23a4122d2447cbb266f942601a78d7e4@sha256:e910e8a403de66c3029861c6c16d8474ae665062c34371579e626c91c08c08c7"
+  },
+  "reference_available": true,
+  "reference_kind": "official_gold_patch",
+  "upstream_controls": {
+    "scope": "publisher release-gate aggregate",
+    "oracle_resolved": 642,
+    "nop_resolved": 0,
+    "total": 642
+  },
+  "scoring_risk": "Publisher F2P only; selected P2P list empty",
+  "file_sha256": {
+    "environment/Dockerfile": "c45de863dffb3cd6a4fa02292f0251786f7dd7a0190b134a4c7ac629e3e50cd8",
+    "environment/collect.sh": "5289d29517418f84119eab2ff65647dfe6dd51013e4653992c5993c0190a9dfd",
+    "instruction.md": "8cfe29e7a61272543f978a4335cfc1f112f4582d89b17580b6541d0b4a5e2fae",
+    "preflight-case.json": "ecd9e5a6e55ffd60f82065f6a14acf76900fadedb34e0ef38f60b4e0bda14e7b",
+    "solution/gold_patch.diff": "de1004825a450d9671cb10ef57c9c26389685e4d53b51a900f0bb30f0a480bad",
+    "solution/solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97",
+    "task.toml": "298f67065502efab986663ef21b4dc97808d82e2e59772fc213c245df982ec23",
+    "tests/Dockerfile": "7a34b76b946622cc5444ab744e7d010a959ba929c5999fdf8b475f5996684e84",
+    "tests/config.json": "c78973b14159982a7d20f52d50b8def3d4f5571226034d1b58841947d08233e1",
+    "tests/official-test.sh": "b6f26eecd87c1696a3702ee115d31f9d42f4704cf2116419cd879f66b60976d0",
+    "tests/parser.py": "b1c0279417bc528109d5022e6ac4e0ba27899b09dfc7500e020be0754ee21039",
+    "tests/run_script.sh": "571657c0a261197d75d5c30cb4435d4c498c20aa7f4052b42ebe6a43008d7c40",
+    "tests/test.sh": "2600fb35376b35b0c03021f21d444ccc5a34015b3aa30d51983936fbab771f83",
+    "tests/test_patch.patch": "00c1c8f8fd2a7e9d7cd0757f08b6db85a3df9f2ae38d5a0c610afd2f1b99743e"
+  },
+  "category_ids": [
+    "APP",
+    "APP.content",
+    "APP.content.music_library"
+  ],
+  "classification_basis": "Task objective, mapped to frozen three-level taxonomy with recorded leaf extensions.",
+  "instance_commit_component": "56303cde23a4122d2447cbb266f942601a78d7e4",
+  "task_action": "feature/change"
+}

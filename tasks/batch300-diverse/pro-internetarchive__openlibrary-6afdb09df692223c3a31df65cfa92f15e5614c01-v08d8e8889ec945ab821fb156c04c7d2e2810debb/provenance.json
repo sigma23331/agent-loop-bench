@@ -1,0 +1,105 @@
+{
+  "task_id": "pro-internetarchive__openlibrary-6afdb09df692223c3a31df65cfa92f15e5614c01-v08d8e8889ec945ab821fb156c04c7d2e2810debb",
+  "display_id": "pro-internetarchive__openlibrary-6afdb09df692223c3a31df65cfa92f15e5614c01-v08d8e8889ec945ab821fb156c04c7d2e2810debb",
+  "instance_id": "instance_internetarchive__openlibrary-6afdb09df692223c3a31df65cfa92f15e5614c01-v08d8e8889ec945ab821fb156c04c7d2e2810debb",
+  "benchmark": "SWE-bench Pro V2",
+  "repository": "internetarchive/openlibrary",
+  "repository_group": "internetarchive/openlibrary",
+  "repository_family": "internetarchive/openlibrary",
+  "task_form": "repository_change",
+  "task_path": "tasks/batch300-diverse/pro-internetarchive__openlibrary-6afdb09df692223c3a31df65cfa92f15e5614c01-v08d8e8889ec945ab821fb156c04c7d2e2810debb",
+  "goal": "Title: Add support for `Path` and typed lists in `FnToCLI` arguments",
+  "summary": "Title: Add support for `Path` and typed lists in `FnToCLI` arguments",
+  "difficulty": "easy",
+  "difficulty_confidence": "medium",
+  "difficulty_basis": {
+    "patch_files": 1,
+    "patch_dirs": 1,
+    "patch_lines": 30,
+    "fail_to_pass": 5,
+    "pass_to_pass": 4,
+    "hard51": false
+  },
+  "metrics": {
+    "patch_files": 1,
+    "patch_dirs": 1,
+    "patch_lines": 30,
+    "fail_to_pass": 5,
+    "pass_to_pass": 4,
+    "hard51": false
+  },
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "构建与包管理",
+    "命令行参数类型映射"
+  ],
+  "taxon": "数据访问与存储",
+  "source": {
+    "repository": "scaleapi/SWE-bench_Pro-os",
+    "revision": "66f92766bba642462d4bbe5479e83f91f9211862",
+    "release": "v2.0.0",
+    "task_directory": "v2/tasks/instance_internetarchive__openlibrary-6afdb09df692223c3a31df65cfa92f15e5614c01-v08d8e8889ec945ab821fb156c04c7d2e2810debb",
+    "official_asset_sha256": {
+      "instruction.md": "b6f9ee55887db817aa031c1e6770475ef1745da173b9907befb576ea6d66b545",
+      "task.toml": "fda10fb3b4c4b75650bfb4c05cc7a566ca9e96cb9b90e24a11443a05e79127ea",
+      "environment/Dockerfile": "2601961542a4b4c3d4bc851082ae9cdc1447c7a6c43668d18c93992facc7279f",
+      "solution/gold_patch.diff": "1706657372328a92e38a85a5fa8cdca8eb88eb4e5c2c8dbfa7f7242e46bdf2b3",
+      "solution/solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97",
+      "tests/test_patch.patch": "16850070af656be92a6dd84735cc6d00a869edd7f7b8435f515504cf87ff0e06",
+      "tests/test.sh": "b6f26eecd87c1696a3702ee115d31f9d42f4704cf2116419cd879f66b60976d0",
+      "tests/config.json": "857e1a645162723f3f84f1e9ab508b30f58ce2b0d11debdb3817517e57a07802",
+      "tests/parser.py": "954c0a68c4cd45d6848774a59b093b825333b2f8bc51b8393ebac77bd4ff91ca",
+      "tests/run_script.sh": "9426c5d3b174c487acc5d90873a7461c604cc23682c3809b418a50c0c3066875"
+    },
+    "upstream_hard51": false
+  },
+  "reference_status": "not_run",
+  "preflight_status": "static_only",
+  "execution_status": "not_run",
+  "controls": {},
+  "model_calls": 0,
+  "eligible": true,
+  "reasons": [],
+  "selection_status": "candidate",
+  "image_lock": {
+    "image": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_internetarchive__openlibrary-6afdb09df692223c3a31df65cfa92f15e5614c01-v08d8e8889ec945ab821fb156c04c7d2e2810debb",
+    "status": "resolved",
+    "tag_manifest_sha256": "sha256:60e7e8c1690181e417c2c37a02e9c1e0bb12d8d7d37da5895acf5e84e0bae073",
+    "platform_digest": "sha256:60e7e8c1690181e417c2c37a02e9c1e0bb12d8d7d37da5895acf5e84e0bae073",
+    "platform": "linux/amd64",
+    "reference": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_internetarchive__openlibrary-6afdb09df692223c3a31df65cfa92f15e5614c01-v08d8e8889ec945ab821fb156c04c7d2e2810debb@sha256:60e7e8c1690181e417c2c37a02e9c1e0bb12d8d7d37da5895acf5e84e0bae073"
+  },
+  "reference_available": true,
+  "reference_kind": "official_gold_patch",
+  "instance_commit_component": "6afdb09df692223c3a31df65cfa92f15e5614c01",
+  "upstream_controls": {
+    "scope": "publisher release-gate aggregate",
+    "oracle_resolved": 642,
+    "nop_resolved": 0,
+    "total": 642
+  },
+  "scoring_risk": "official F2P and P2P",
+  "file_sha256": {
+    "environment/Dockerfile": "f1b1910ee0d4966e0820f6106baf53bc87722dd2b73a2913d1713399f8592840",
+    "environment/collect.sh": "5289d29517418f84119eab2ff65647dfe6dd51013e4653992c5993c0190a9dfd",
+    "instruction.md": "b6f9ee55887db817aa031c1e6770475ef1745da173b9907befb576ea6d66b545",
+    "preflight-case.json": "ecd9e5a6e55ffd60f82065f6a14acf76900fadedb34e0ef38f60b4e0bda14e7b",
+    "solution/gold_patch.diff": "1706657372328a92e38a85a5fa8cdca8eb88eb4e5c2c8dbfa7f7242e46bdf2b3",
+    "solution/solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97",
+    "task.toml": "a7ce4683e9c03ca09cbfdd246f45f242e167219b96a8068122e53b314aac1784",
+    "tests/Dockerfile": "c71885509c2339acf1ed19d467391fd5fb64f89f47d49c803f849ea0866faac7",
+    "tests/config.json": "857e1a645162723f3f84f1e9ab508b30f58ce2b0d11debdb3817517e57a07802",
+    "tests/official-test.sh": "b6f26eecd87c1696a3702ee115d31f9d42f4704cf2116419cd879f66b60976d0",
+    "tests/parser.py": "954c0a68c4cd45d6848774a59b093b825333b2f8bc51b8393ebac77bd4ff91ca",
+    "tests/run_script.sh": "9426c5d3b174c487acc5d90873a7461c604cc23682c3809b418a50c0c3066875",
+    "tests/test.sh": "2600fb35376b35b0c03021f21d444ccc5a34015b3aa30d51983936fbab771f83",
+    "tests/test_patch.patch": "16850070af656be92a6dd84735cc6d00a869edd7f7b8435f515504cf87ff0e06"
+  },
+  "category_ids": [
+    "DEV",
+    "DEV.packaging",
+    "DEV.packaging.command_line_types"
+  ],
+  "classification_basis": "Task objective, mapped to frozen three-level taxonomy with recorded leaf extensions.",
+  "task_action": "feature/change"
+}

@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/formencode",
+  "parent_commit": "43edbb5fd007ff352a6b75719aee466ae916dbab",
+  "distributions": [
+    "FormEncode"
+  ],
+  "imports": [
+    "formencode"
+  ]
+}

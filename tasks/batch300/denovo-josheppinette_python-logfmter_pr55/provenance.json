@@ -1,0 +1,50 @@
+{
+  "difficulty": "easy",
+  "anchor_id": "metwork-framework_mflog_pr-1",
+  "goal": "实现 Python logging 的 logfmt 格式器",
+  "difficulty_basis": "键值转义、日志字段和异常文本的格式窄且明确",
+  "anchor_basis": "锚也构建日志输出工具，候选专门实现 logfmt",
+  "category_ids": [
+    "OPS",
+    "OPS.system_management",
+    "OPS.system_management.observability"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-josheppinette_python-logfmter_pr55",
+  "instance_id": "josheppinette_python-logfmter_pr55",
+  "task_path": "denovo/denovo-josheppinette_python-logfmter_pr55",
+  "benchmark": "DeNovoSWE",
+  "repository": "josheppinette/python-logfmter",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 151,
+  "source_byte_offset": 37744102,
+  "source_byte_length": 98310,
+  "source_row_sha256": "0be39bdc8f677ba6190d4bcce1ef64e554cf3066d40a1ddcd7a355b9909f7d6f",
+  "document_sha256": "df40f69f805e8752b1c9f1945c072cb5919af3a8eb5edf0410c5f5c77aef325f",
+  "test_patch_sha256": "577366e546521bddfb0c36433c7cca68c935b562b9cbf991099d236e1c294841",
+  "upstream_image": "aweaiteam/denovoswe:josheppinette_python-logfmter_pr55",
+  "base_image": "aweaiteam/denovoswe@sha256:66221f5821a77ee198f80b07b0302833c8122d0d52b4f9fcd9d01b4416655e4b",
+  "parent_commit": "7b7155445aabfbe6950b5211af7f81569aa06cd0",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 87,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 111934,
+    "offset": 3611909164,
+    "sha256": "b0ca8cd869e06baeda18a730bc5f4ee8cedacd72460872d71fe502f4664fd830"
+  },
+  "original_license_spdx": "MIT",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "安全、身份与运维",
+    "主机与系统管理",
+    "日志、指标与错误报告"
+  ],
+  "catalogue_functional_type": "systems_execution"
+}

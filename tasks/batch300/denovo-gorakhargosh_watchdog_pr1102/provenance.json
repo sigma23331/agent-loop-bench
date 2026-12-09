@@ -1,0 +1,50 @@
+{
+  "difficulty": "hard",
+  "anchor_id": "kennethreitz_delegator_pr68",
+  "goal": "实现跨平台文件系统事件监控和分发",
+  "difficulty_basis": "事件生产、线程调度、目录过滤、平台差异共同约束多个模块",
+  "anchor_basis": "锚也包装系统级交互；候选维护文件事件流和平台后端",
+  "category_ids": [
+    "UTIL",
+    "UTIL.filesystem",
+    "UTIL.filesystem.operations"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-gorakhargosh_watchdog_pr1102",
+  "instance_id": "gorakhargosh_watchdog_pr1102",
+  "task_path": "denovo/denovo-gorakhargosh_watchdog_pr1102",
+  "benchmark": "DeNovoSWE",
+  "repository": "gorakhargosh/watchdog",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 24,
+  "source_byte_offset": 2162887,
+  "source_byte_length": 244894,
+  "source_row_sha256": "08393004b74cfdf93b4866db8cb38ab52248ff21939643cbd9054d531e14e76e",
+  "document_sha256": "ced402bd998c499b1b0b7e14bbdc061f305d0765fedab180273c41b83889c35d",
+  "test_patch_sha256": "09a4bea4bb4dd589d923e982be8e620e8775de65558052a9557c725c1c0164de",
+  "upstream_image": "aweaiteam/denovoswe:gorakhargosh_watchdog_pr1102",
+  "base_image": "aweaiteam/denovoswe@sha256:8f7a94b2ff771b1fd874e7b16fd51b4a88b9cb224d52668929e2c3d9ac557c01",
+  "parent_commit": "9c772bc8ec453f7125997d45df6024053a131779",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 158,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 43354,
+    "offset": 1858662749,
+    "sha256": "a7084215ccf16a989723beed235baf902ac4af8057153b2a9db3d66e9d250654"
+  },
+  "original_license_spdx": "Apache-2.0",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "通用工具、配置与数据结构",
+    "文件操作",
+    "文件操作"
+  ],
+  "catalogue_functional_type": "data_structures_validation_config"
+}

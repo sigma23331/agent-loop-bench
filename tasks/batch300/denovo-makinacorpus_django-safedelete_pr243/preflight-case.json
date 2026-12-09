@@ -1,0 +1,17 @@
+{
+  "task_id": "denovo-makinacorpus_django-safedelete_pr243",
+  "verifier_entrypoint": "/tests/test.sh",
+  "environment_mode": "separate",
+  "passed_ptp_count": 98,
+  "reward_path": "/logs/verifier/reward.txt",
+  "expected_range": [
+    0.0,
+    1.0
+  ],
+  "expected_empty_reward": 0.0,
+  "expected_full_reward": 1.0,
+  "scoring": "per-file official passed_ptp ID intersection; passed / original expected",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "runtime_evidence": null
+}

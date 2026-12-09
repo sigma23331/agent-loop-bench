@@ -1,0 +1,41 @@
+{
+  "dependencies": "import numpy as np",
+  "steps": [
+    {
+      "number": "45.1",
+      "function": "init_grid",
+      "tests": [
+        "from scicode.compare.cmp import cmp_tuple_or_list\nassert cmp_tuple_or_list(init_grid(2, 10, 5, 2, 100, 1, 50, 2), target)",
+        "from scicode.compare.cmp import cmp_tuple_or_list\nassert cmp_tuple_or_list(init_grid(3, 3, 3, 1, 100, 1, 50, 2), target)",
+        "from scicode.compare.cmp import cmp_tuple_or_list\nassert cmp_tuple_or_list(init_grid(3, 5, 5, 1, 100, 1, 50, 2), target)"
+      ]
+    },
+    {
+      "number": "45.2",
+      "function": "add_dirichlet_bc",
+      "tests": [
+        "assert np.allclose(add_dirichlet_bc(init_grid(2, 10, 5, 2, 100, 1, 50, 2)[0], 0, [[1, 0, 20]]), target)",
+        "assert np.allclose(add_dirichlet_bc(init_grid(2, 10, 5, 2, 100, 1, 50, 2)[0], 0, np.array([[0, j, 40] for j in range(0, 10)])), target)",
+        "assert np.allclose(add_dirichlet_bc(init_grid(2, 10, 5, 2, 10, 1, 20, 2)[0], 0, np.array([[i, 0, 100] for i in range(0, 5)])), target)"
+      ]
+    },
+    {
+      "number": "45.3",
+      "function": "add_neumann_bc",
+      "tests": [
+        "assert np.allclose(add_neumann_bc(init_grid(2, 10, 5, 2, 100, 1, 50, 2)[0], 0, [[1, 0, 20]]), target)",
+        "assert np.allclose(add_neumann_bc(init_grid(2, 10, 5, 2, 100, 1, 50, 2)[0], 0, np.array([[0, j, 40] for j in range(0, 10)])), target)",
+        "assert np.allclose(add_neumann_bc(init_grid(2, 10, 5, 2, 10, 1, 20, 2)[0], 0, np.array([[i, 0, 100] for i in range(0, 5)])), target)"
+      ]
+    },
+    {
+      "number": "45.4",
+      "function": "heat_equation",
+      "tests": [
+        "Nt = 200\nNx = 20\nNy = 20\nx_split = Nx//3\nT1 = 100\nalpha1 = 20\nT2 = 100\nalpha2 = 20\nbc_dirichlet = np.array([[3, 3, 200], [3, 4, 200], [4, 3, 200], [4, 4, 200]])\nbc_neumann = np.concatenate((np.array([[0, j, 10] for j in range(0, Nx)]),np.array([[i, 0, 10] for i in range(0, Ny)]), np.array([[i, Nx-1, 0] for i in range(0, Ny)]), np.array([[Ny-1, j, 0] for j in range(0, Nx)])), axis=0)\nresult = heat_equation(Nt, Nx, Ny, x_split, T1, alpha1, T2, alpha2, bc_dirichlet, bc_neumann)\nassert np.allclose(result[190], target)",
+        "Nt = 200\nNx = 20\nNy = 20\nx_split = Nx//2\nT1 = 80\nalpha1 = 10\nT2 = 100\nalpha2 = 20\nbc_dirichlet = np.array([])\nbc_neumann = np.concatenate((np.array([[0, j, -10] for j in range(0, Nx)]),np.array([[i, 0, -10] for i in range(0, Ny)]), np.array([[i, Nx-1, 10] for i in range(0, Ny)]), np.array([[Ny-1, j, 10] for j in range(0, Nx)])), axis=0)\nresult = heat_equation(Nt, Nx, Ny, x_split, T1, alpha1, T2, alpha2, bc_dirichlet, bc_neumann)\nassert np.allclose(result[190], target)",
+        "Nt = 200\nNx = 20\nNy = 20\nx_split = Nx//3\nT1 = 100\nalpha1 = 20\nT2 = 50\nalpha2 = 10\nbc_dirichlet = np.concatenate((np.array([[0, j, 10] for j in range(0, Nx)]),np.array([[i, 0, 10] for i in range(0, Ny)]), np.array([[i, Nx-1, 20] for i in range(0, Ny)]), np.array([[Ny-1, j, 20] for j in range(0, Nx)])), axis=0)\nbc_neumann = np.array([])\nresult = heat_equation(Nt, Nx, Ny, x_split, T1, alpha1, T2, alpha2, bc_dirichlet, bc_neumann)\nassert np.allclose(result[190], target)"
+      ]
+    }
+  ]
+}

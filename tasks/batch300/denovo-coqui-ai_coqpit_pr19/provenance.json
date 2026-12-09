@@ -1,0 +1,50 @@
+{
+  "difficulty": "medium",
+  "anchor_id": "malte-soe_dataclass-cli_pr-1",
+  "goal": "实现以 dataclass 表达分层应用配置的库",
+  "difficulty_basis": "配置更新、嵌套结构、序列化和命令行覆盖需要协调",
+  "anchor_basis": "锚也从 dataclass 推导 CLI，候选合并多来源配置",
+  "category_ids": [
+    "UTIL",
+    "UTIL.config",
+    "UTIL.config.configuration_values"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-coqui-ai_coqpit_pr19",
+  "instance_id": "coqui-ai_coqpit_pr19",
+  "task_path": "denovo/denovo-coqui-ai_coqpit_pr19",
+  "benchmark": "DeNovoSWE",
+  "repository": "coqui-ai/coqpit",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 111,
+  "source_byte_offset": 27936053,
+  "source_byte_length": 95754,
+  "source_row_sha256": "a7251eb2d7a086cb20ab5c7b0e8d69f1f1a35837a07d3fffd22504e2decf00a9",
+  "document_sha256": "a90f547c518b4039facb42a7c171545cb3547e2d1076d1712fba45b518ad84a9",
+  "test_patch_sha256": "c4877550d07eee1d86893cf3b48b70576fbbf2a6ffd55cadd8ce4a1b0e1c969c",
+  "upstream_image": "aweaiteam/denovoswe:coqui-ai_coqpit_pr19",
+  "base_image": "aweaiteam/denovoswe@sha256:c87f946596c6aeec46f4c5716ae9f923b73b60e5c8841780f10cdecb0ca6cc84",
+  "parent_commit": "5379c810900d61ae19d79b73b03890fa103487dd",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 10,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 49292,
+    "offset": 3641546473,
+    "sha256": "79b7fe4ef730f9c550e56bccec044a9bcb31efc29c5999f76033b636d3bef332"
+  },
+  "original_license_spdx": "MIT",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "通用工具、配置与数据结构",
+    "配置管理",
+    "配置读取与转换"
+  ],
+  "catalogue_functional_type": "data_structures_validation_config"
+}

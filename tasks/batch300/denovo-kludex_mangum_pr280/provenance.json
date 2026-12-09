@@ -1,0 +1,50 @@
+{
+  "difficulty": "hard",
+  "anchor_id": "hde_python-lambda-local_pr82",
+  "goal": "实现 AWS Lambda 事件与 ASGI 请求响应之间的适配",
+  "difficulty_basis": "兼容多种网关事件结构、二进制响应与 ASGI lifecycle",
+  "anchor_basis": "锚也运行 Lambda 接口，本题把真实网关协议和 ASGI 生命周期对接",
+  "category_ids": [
+    "NET",
+    "NET.framework",
+    "NET.framework.compat"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-kludex_mangum_pr280",
+  "instance_id": "kludex_mangum_pr280",
+  "task_path": "denovo/denovo-kludex_mangum_pr280",
+  "benchmark": "DeNovoSWE",
+  "repository": "Kludex/mangum",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 383,
+  "source_byte_offset": 198723606,
+  "source_byte_length": 206087,
+  "source_row_sha256": "75034ad30684b32e3bae207cab3ac9888c6d509dfdcd5862efdede6aaa0545bf",
+  "document_sha256": "bdb3f2c5d1e35e4e3bb56cce12392f600800728710ff5184443e6ddb5b5cb0d9",
+  "test_patch_sha256": "621ff00bea7313d18ab2edaa6b8eea4442106f91adaf45adf31ba3128e7e53dd",
+  "upstream_image": "aweaiteam/denovoswe:kludex_mangum_pr280",
+  "base_image": "aweaiteam/denovoswe@sha256:29b11de938ed309f4fac2b7ed5461f17a8bd45f69338064099b464137ab59781",
+  "parent_commit": "4147a9096fd3c8bafff2674e62059fb217b255a1",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 97,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 64876,
+    "offset": 2018832732,
+    "sha256": "03865c7983811e72cecebea5a3d260cf17b0f6257a024fedd2912bbd9bf4e413"
+  },
+  "original_license_spdx": "MIT",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "网络协议、Web框架与接口",
+    "Web框架与接口",
+    "Web 框架兼容层"
+  ],
+  "catalogue_functional_type": "application_network"
+}

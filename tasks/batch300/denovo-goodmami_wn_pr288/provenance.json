@@ -1,0 +1,50 @@
+{
+  "difficulty": "hard",
+  "anchor_id": "diaoul_babelfish_pr-1",
+  "goal": "实现从 WordNet 格式加载并查询词汇关系的工具",
+  "difficulty_basis": "数据索引、语义关系、查询、I/O 和数据库生命周期共同影响结果",
+  "anchor_basis": "锚提供语言标识转换，候选查询多语词汇图",
+  "category_ids": [
+    "TEXT",
+    "TEXT.parsing",
+    "TEXT.parsing.format_matching"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-goodmami_wn_pr288",
+  "instance_id": "goodmami_wn_pr288",
+  "task_path": "denovo/denovo-goodmami_wn_pr288",
+  "benchmark": "DeNovoSWE",
+  "repository": "goodmami/wn",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 315,
+  "source_byte_offset": 120808548,
+  "source_byte_length": 242891,
+  "source_row_sha256": "16f630405f798f7a1046c494b5ae1c251ff2c45a8ea2341f51cffdbeac48d7df",
+  "document_sha256": "9826a2d7b7489b5ca960cff7b50f5b34e16cf3f765ba40a7c21667216909da34",
+  "test_patch_sha256": "d0044e6c6a244aa9653238252fbc97e5448128fd0db7d4be4f1e54d37f54b22e",
+  "upstream_image": "aweaiteam/denovoswe:goodmami_wn_pr288",
+  "base_image": "aweaiteam/denovoswe@sha256:d8ba803e58e40e96f4568bcf1447cb60ceee8ea7ca7bee766cc04587a22a3a43",
+  "parent_commit": "40949b8bf5c9b3e95075f4a99c6dbb7ec21d47e7",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 122,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 85785,
+    "offset": 1932654114,
+    "sha256": "4004ed7fc13637aaead8da5df93cfd980dc8d62666e9970d1ef3693deedaea95"
+  },
+  "original_license_spdx": "MIT",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "文本、文档与编解码",
+    "文本解析与匹配",
+    "格式模板解析"
+  ],
+  "catalogue_functional_type": "text_document_codec"
+}

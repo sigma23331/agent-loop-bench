@@ -1,0 +1,11 @@
+{
+  "workspace": "/workspace/handcalcs",
+  "parent_commit": "4a1250d58d2f1ce492f06269e6ddd5969e206fc8",
+  "distributions": [
+    "handcalcs"
+  ],
+  "imports": [
+    "handcalcs",
+    "test_handcalcs"
+  ]
+}

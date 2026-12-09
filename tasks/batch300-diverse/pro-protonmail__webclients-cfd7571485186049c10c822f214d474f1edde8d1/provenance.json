@@ -1,0 +1,105 @@
+{
+  "task_id": "pro-protonmail__webclients-cfd7571485186049c10c822f214d474f1edde8d1",
+  "display_id": "pro-protonmail__webclients-cfd7571485186049c10c822f214d474f1edde8d1",
+  "instance_id": "instance_protonmail__webclients-cfd7571485186049c10c822f214d474f1edde8d1",
+  "benchmark": "SWE-bench Pro V2",
+  "repository": "protonmail/webclients",
+  "repository_group": "protonmail/webclients",
+  "repository_family": "protonmail/webclients",
+  "task_form": "repository_change",
+  "task_path": "tasks/batch300-diverse/pro-protonmail__webclients-cfd7571485186049c10c822f214d474f1edde8d1",
+  "goal": "Address parsing normalizes separators and bracketed emails",
+  "summary": "Address parsing normalizes separators and bracketed emails",
+  "difficulty": "medium",
+  "difficulty_confidence": "medium",
+  "difficulty_basis": {
+    "patch_files": 2,
+    "patch_dirs": 1,
+    "patch_lines": 47,
+    "fail_to_pass": 3,
+    "pass_to_pass": 0,
+    "hard51": false
+  },
+  "metrics": {
+    "patch_files": 2,
+    "patch_dirs": 1,
+    "patch_lines": 47,
+    "fail_to_pass": 3,
+    "pass_to_pass": 0,
+    "hard51": false
+  },
+  "category_labels": [
+    "文本、文档与编解码",
+    "文本解析与匹配",
+    "格式模板解析"
+  ],
+  "taxon": "产品与业务应用",
+  "source": {
+    "repository": "scaleapi/SWE-bench_Pro-os",
+    "revision": "66f92766bba642462d4bbe5479e83f91f9211862",
+    "release": "v2.0.0",
+    "task_directory": "v2/tasks/instance_protonmail__webclients-cfd7571485186049c10c822f214d474f1edde8d1",
+    "official_asset_sha256": {
+      "instruction.md": "ca98e7ac3f5a76d03d0ad44a0e79b3b3e2e497d9373c6856229a7d5bad7483cf",
+      "task.toml": "e53ca18f106a1475d020e22ffd4ac479725e8b0712a9cd330a41f421a7f7b3e5",
+      "environment/Dockerfile": "ab92425650dbc6d7b295856cb46d63122bf6c99a37b01d44ff1cbd02dde6e201",
+      "solution/gold_patch.diff": "978f464233b6667fe90921bbaaca00b668c2d27b00ff5e4106fc3b6a8335e580",
+      "solution/solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97",
+      "tests/test_patch.patch": "2f08d1fc87ecfd5836b772af1d426809165fd3006f1823a62aa3d581dd768f45",
+      "tests/test.sh": "b6f26eecd87c1696a3702ee115d31f9d42f4704cf2116419cd879f66b60976d0",
+      "tests/config.json": "43f7d8f820328b4ae39fa01e782adb7540070a5dac89c234a71378f16e7fc757",
+      "tests/parser.py": "b9ab810bdad23626e75fd4e831e5cbb93656775b107904c147353b27eec1c2e2",
+      "tests/run_script.sh": "7e358838119f5b23adb4fb5d54434eebc65fbcedf26a10dd0ca247dec42a305f"
+    },
+    "upstream_hard51": false
+  },
+  "reference_status": "not_run",
+  "preflight_status": "static_only",
+  "execution_status": "not_run",
+  "controls": {},
+  "model_calls": 0,
+  "eligible": true,
+  "reasons": [],
+  "selection_status": "candidate",
+  "image_lock": {
+    "image": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_protonmail__webclients-cfd7571485186049c10c822f214d474f1edde8d1",
+    "status": "resolved",
+    "tag_manifest_sha256": "sha256:87d7f92608068e8d087675e7def9fea933c3d583cd08f480b1890b4a3105dfb0",
+    "platform_digest": "sha256:87d7f92608068e8d087675e7def9fea933c3d583cd08f480b1890b4a3105dfb0",
+    "platform": "linux/amd64",
+    "reference": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_protonmail__webclients-cfd7571485186049c10c822f214d474f1edde8d1@sha256:87d7f92608068e8d087675e7def9fea933c3d583cd08f480b1890b4a3105dfb0"
+  },
+  "reference_available": true,
+  "reference_kind": "official_gold_patch",
+  "upstream_controls": {
+    "scope": "publisher release-gate aggregate",
+    "oracle_resolved": 642,
+    "nop_resolved": 0,
+    "total": 642
+  },
+  "scoring_risk": "Publisher F2P only; selected P2P list empty",
+  "file_sha256": {
+    "environment/Dockerfile": "3561492b3fe656935cece8e7ef5c13ff31f5696287eaa99f0fab8ea8b87b5aa8",
+    "environment/collect.sh": "5289d29517418f84119eab2ff65647dfe6dd51013e4653992c5993c0190a9dfd",
+    "instruction.md": "ca98e7ac3f5a76d03d0ad44a0e79b3b3e2e497d9373c6856229a7d5bad7483cf",
+    "preflight-case.json": "ecd9e5a6e55ffd60f82065f6a14acf76900fadedb34e0ef38f60b4e0bda14e7b",
+    "solution/gold_patch.diff": "978f464233b6667fe90921bbaaca00b668c2d27b00ff5e4106fc3b6a8335e580",
+    "solution/solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97",
+    "task.toml": "bfe6ceaa42721fe564b8a36b217546dc593ab4c640c5a27acc19d5a6187f3622",
+    "tests/Dockerfile": "d95258c36e6deba3b80fea44278b01efbcf9acaafc98a2d2e6fe36d2bcccf445",
+    "tests/config.json": "43f7d8f820328b4ae39fa01e782adb7540070a5dac89c234a71378f16e7fc757",
+    "tests/official-test.sh": "b6f26eecd87c1696a3702ee115d31f9d42f4704cf2116419cd879f66b60976d0",
+    "tests/parser.py": "b9ab810bdad23626e75fd4e831e5cbb93656775b107904c147353b27eec1c2e2",
+    "tests/run_script.sh": "7e358838119f5b23adb4fb5d54434eebc65fbcedf26a10dd0ca247dec42a305f",
+    "tests/test.sh": "2600fb35376b35b0c03021f21d444ccc5a34015b3aa30d51983936fbab771f83",
+    "tests/test_patch.patch": "2f08d1fc87ecfd5836b772af1d426809165fd3006f1823a62aa3d581dd768f45"
+  },
+  "category_ids": [
+    "TEXT",
+    "TEXT.parsing",
+    "TEXT.parsing.format_matching"
+  ],
+  "classification_basis": "Task objective, mapped to frozen three-level taxonomy with recorded leaf extensions.",
+  "instance_commit_component": "cfd7571485186049c10c822f214d474f1edde8d1",
+  "task_action": "repair"
+}

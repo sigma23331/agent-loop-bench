@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/evergreen.py",
+  "parent_commit": "fad46327f3a9e8dbd7e9e214fa81a37478d73d8a",
+  "distributions": [
+    "evergreen.py"
+  ],
+  "imports": [
+    "evergreen"
+  ]
+}

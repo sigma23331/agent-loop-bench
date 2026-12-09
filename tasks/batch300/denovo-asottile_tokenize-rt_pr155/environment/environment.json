@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/tokenize-rt",
+  "parent_commit": "09fb26dd2c0910cf39c0d887c7f3e05a067ca36d",
+  "distributions": [
+    "tokenize_rt"
+  ],
+  "imports": [
+    "tokenize_rt"
+  ]
+}

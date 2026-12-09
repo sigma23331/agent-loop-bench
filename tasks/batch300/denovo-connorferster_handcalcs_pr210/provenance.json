@@ -1,0 +1,50 @@
+{
+  "difficulty": "hard",
+  "anchor_id": "pnkraemer_tueplots_pr154",
+  "goal": "实现将 Python 数学计算渲染成 LaTeX 的工具",
+  "difficulty_basis": "AST 分类、数值和符号转换、环境格式与用户配置相互作用",
+  "anchor_basis": "锚提供科学演示排版配置，本题从语言结构生成公式",
+  "category_ids": [
+    "TEXT",
+    "TEXT.conversion",
+    "TEXT.conversion.document_transform"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-connorferster_handcalcs_pr210",
+  "instance_id": "connorferster_handcalcs_pr210",
+  "task_path": "denovo/denovo-connorferster_handcalcs_pr210",
+  "benchmark": "DeNovoSWE",
+  "repository": "connorferster/handcalcs",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 73,
+  "source_byte_offset": 10251156,
+  "source_byte_length": 209144,
+  "source_row_sha256": "aaf2e3f90e1d7c1fc4aef7c41551001df1bc4edf0a4ce59502b2452444831e1c",
+  "document_sha256": "56d19f8e2e68f9e58ec8b75abfacb997ae0c419d90d7a9da49a090909c5b8641",
+  "test_patch_sha256": "aa4ad6fae5480444a9d8f46486c74c2883a12b38878b0f9f2a1590b6541fffe9",
+  "upstream_image": "aweaiteam/denovoswe:connorferster_handcalcs_pr210",
+  "base_image": "aweaiteam/denovoswe@sha256:ce745f57368d65859a70ca9dcd48f90b1b906d5fac3876802c5a66e24f0c445d",
+  "parent_commit": "4a1250d58d2f1ce492f06269e6ddd5969e206fc8",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 59,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 113564,
+    "offset": 306724635,
+    "sha256": "a554b4f71871aa2e1925aaac64e3abb8976a1a7fc69ec4a810a663406cafc192"
+  },
+  "original_license_spdx": "Apache-2.0",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "文本、文档与编解码",
+    "格式转换",
+    "文档内容与样式转换"
+  ],
+  "catalogue_functional_type": "text_document_codec"
+}

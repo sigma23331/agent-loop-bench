@@ -1,0 +1,50 @@
+{
+  "difficulty": "hard",
+  "anchor_id": "cneud_alto-tools_pr-1",
+  "goal": "实现 Textract JSON 输出的文档对象与查询层",
+  "difficulty_basis": "维护页面、布局、文字、表格和块关系的多阶段映射，同时支持不同入口",
+  "anchor_basis": "锚也解析页面版面和 OCR 数据结构，候选针对 Textract 的关系块",
+  "category_ids": [
+    "DATA",
+    "DATA.storage",
+    "DATA.storage.data_interchange"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-aws-samples_amazon-textract-response-parser_pr181",
+  "instance_id": "aws-samples_amazon-textract-response-parser_pr181",
+  "task_path": "denovo/denovo-aws-samples_amazon-textract-response-parser_pr181",
+  "benchmark": "DeNovoSWE",
+  "repository": "aws-samples/amazon-textract-response-parser",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 332,
+  "source_byte_offset": 124103420,
+  "source_byte_length": 56294539,
+  "source_row_sha256": "ce30f76198513fb5359876712660d70b3a42f749c00edc5c342864b4ae04aa37",
+  "document_sha256": "84e2b78fda12829b4d261608006d211a7e25f92c6f63e9b0fd99767a3ae5e960",
+  "test_patch_sha256": "e1c78ce7557995742a682bbcb792f67dd1725d9ec15b23c80599aab8339a2f75",
+  "upstream_image": "aweaiteam/denovoswe:aws-samples_amazon-textract-response-parser_pr181",
+  "base_image": "aweaiteam/denovoswe@sha256:664b8e86a55e61f33672909d290bdbf60188744f027f2b1f86ae3100555a5cee",
+  "parent_commit": "c49cca5053a4b053a6ff171fd0adeb31586d053f",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 69,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 134835,
+    "offset": 1923388666,
+    "sha256": "8642dddf8cced3fd9516b4e6d4f4754b270d4f8b9daca6312454278dd8a48837"
+  },
+  "original_license_spdx": "Apache-2.0",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "数据库与存储",
+    "存储组件",
+    "数据记录与交换格式"
+  ],
+  "catalogue_functional_type": "data_access_storage"
+}

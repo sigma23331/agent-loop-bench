@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/aws-embedded-metrics-python",
+  "parent_commit": "66e8b6b2ad7c02fa03ae094e9355b4f810d2512b",
+  "distributions": [
+    "aws-embedded-metrics"
+  ],
+  "imports": [
+    "aws_embedded_metrics"
+  ]
+}

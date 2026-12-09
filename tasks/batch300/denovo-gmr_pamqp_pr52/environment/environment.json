@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/pamqp",
+  "parent_commit": "8e72f7b258789c879c3a80226c4d349bbb3a10e3",
+  "distributions": [
+    "pamqp"
+  ],
+  "imports": [
+    "pamqp"
+  ]
+}

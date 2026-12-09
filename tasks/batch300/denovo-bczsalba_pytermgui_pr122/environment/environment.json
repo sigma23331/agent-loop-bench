@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/pytermgui",
+  "parent_commit": "eb2a612b2b7dd1139b6677f9c11e08bcae239294",
+  "distributions": [
+    "PyTermGUI"
+  ],
+  "imports": [
+    "pytermgui"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/yourdfpy",
+  "parent_commit": "01f2b81d80222aaf9e01ab57418908003817b6e0",
+  "distributions": [
+    "yourdfpy"
+  ],
+  "imports": [
+    "yourdfpy"
+  ]
+}

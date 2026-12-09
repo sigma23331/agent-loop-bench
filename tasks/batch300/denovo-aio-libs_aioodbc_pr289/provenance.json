@@ -1,0 +1,50 @@
+{
+  "difficulty": "hard",
+  "anchor_id": "narendrans_sqlalchemy_dremio_pr55",
+  "goal": "实现 asyncio ODBC 连接、游标和连接池接口",
+  "difficulty_basis": "跨线程同步驱动调用、事务、连接池和异步清理需协调",
+  "anchor_basis": "锚也实现数据库驱动适配，候选增加异步资源生命周期",
+  "category_ids": [
+    "DATA",
+    "DATA.database",
+    "DATA.database.async_connectors"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-aio-libs_aioodbc_pr289",
+  "instance_id": "aio-libs_aioodbc_pr289",
+  "task_path": "denovo/denovo-aio-libs_aioodbc_pr289",
+  "benchmark": "DeNovoSWE",
+  "repository": "aio-libs/aioodbc",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 342,
+  "source_byte_offset": 186627388,
+  "source_byte_length": 113156,
+  "source_row_sha256": "1063421279aaf1e9dbb8163326b4f0870018224ade5633879c500e57df54b24e",
+  "document_sha256": "dcb09aaf6f7e9076aa879bab65b17e4be536945f83fb000779229dff4ae3b306",
+  "test_patch_sha256": "ce1278ae61147d3a369607805789c41137880c72549947afc94934f8fb79f9e0",
+  "upstream_image": "aweaiteam/denovoswe:aio-libs_aioodbc_pr289",
+  "base_image": "aweaiteam/denovoswe@sha256:7054492f98ef2c8c5525d730c014356fad14d5fec01b241e52a4b7e4b3c826e0",
+  "parent_commit": "5f23dfb227fd07654aa94f5059354efe65423158",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 128,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 75650,
+    "offset": 2435337308,
+    "sha256": "35a4cf29ba42be1b772f812aa1995f90b936331f85392ce8a94e528afae1265f"
+  },
+  "original_license_spdx": "Apache-2.0",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "数据库与存储",
+    "数据库",
+    "异步数据库访问"
+  ],
+  "catalogue_functional_type": "data_access_storage"
+}

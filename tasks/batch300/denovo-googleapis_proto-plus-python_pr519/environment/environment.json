@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/proto-plus-python",
+  "parent_commit": "c54b31d71489785f20e5f140b8c43c7311fbfd97",
+  "distributions": [
+    "proto-plus"
+  ],
+  "imports": [
+    "proto"
+  ]
+}

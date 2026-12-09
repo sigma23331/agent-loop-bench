@@ -1,0 +1,51 @@
+{
+  "dependencies": "import numpy as np\nimport scipy as sp\nimport scipy.integrate as si",
+  "steps": [
+    {
+      "number": "58.1",
+      "function": "eos_press_from_rho",
+      "tests": [
+        "rho = 0.1\neos_Gamma = 2.0\neos_kappa = 100.\nassert np.allclose(eos_press_from_rho(rho, eos_Gamma, eos_kappa), target)",
+        "rho = 0.2\neos_Gamma = 3./5.\neos_kappa = 80\nassert np.allclose(eos_press_from_rho(rho, eos_Gamma, eos_kappa), target)",
+        "rho = 1.1\neos_Gamma = 1.8\neos_kappa = 20\nassert np.allclose(eos_press_from_rho(rho, eos_Gamma, eos_kappa), target)"
+      ]
+    },
+    {
+      "number": "58.2",
+      "function": "eos_rho_from_press",
+      "tests": [
+        "press = 10\neos_Gamma = 20\neos_kappa = 30\nassert np.allclose(eos_rho_from_press(press, eos_Gamma, eos_kappa), target)",
+        "press = 1000\neos_Gamma = 50\neos_kappa = 80\nassert np.allclose(eos_rho_from_press(press, eos_Gamma, eos_kappa), target)",
+        "press = 20000\neos_Gamma = 2.\neos_kappa = 100.\nassert np.allclose(eos_rho_from_press(press, eos_Gamma, eos_kappa), target)"
+      ]
+    },
+    {
+      "number": "58.3",
+      "function": "eos_eps_from_press",
+      "tests": [
+        "press = 10\neos_Gamma = 15\neos_kappa = 20\nassert np.allclose(eos_rho_from_press(press, eos_Gamma, eos_kappa), target)",
+        "press = 10000\neos_Gamma = 3./5.\neos_kappa = 80\nassert np.allclose(eos_rho_from_press(press, eos_Gamma, eos_kappa), target)",
+        "press = 100\neos_Gamma = 2.\neos_kappa = 100.\nassert np.allclose(eos_rho_from_press(press, eos_Gamma, eos_kappa), target)"
+      ]
+    },
+    {
+      "number": "58.4",
+      "function": "tov_RHS",
+      "tests": [
+        "data = (1e35, 0.0, 0.0)  # High pressure, mass = 0, phi = 0 at the origin\nr = 0.0\neos_Gamma = 2.0\neos_kappa = 1e-10\nassert np.allclose(tov_RHS(data, r, eos_Gamma, eos_kappa), target)",
+        "data = (10, 20, 1.0)  # Moderate pressure, some mass, some phi inside the star\nr = 1e3\neos_Gamma = 2.0\neos_kappa = 1e-3\nassert np.allclose(tov_RHS(data, r, eos_Gamma, eos_kappa), target)",
+        "data = (0.3, 1e3, 1.0)\nr = 20\neos_Gamma = 2\neos_kappa = 100\nassert np.allclose(tov_RHS(data, r, eos_Gamma, eos_kappa), target)"
+      ]
+    },
+    {
+      "number": "58.5",
+      "function": "tov",
+      "tests": [
+        "rhoc = 0.3\neos_Gamma = 2.1\neos_kappa = 30\nnpoints = 200\nrmax = 100000.\nassert np.allclose(tov(rhoc, eos_Gamma, eos_kappa, npoints, rmax), target)",
+        "rhoc = 2e-5\neos_Gamma = 1.8\neos_kappa = 20\nnpoints = 2000\nrmax = 100.\nassert np.allclose(tov(rhoc, eos_Gamma, eos_kappa, npoints, rmax), target)",
+        "rhoc = 1.28e-3\neos_Gamma = 5./3.\neos_kappa = 80.\nnpoints = 200000\nrmax = 100.\nassert np.allclose(tov(rhoc, eos_Gamma, eos_kappa, npoints, rmax), target)",
+        "rhoc = 1.28e-3\n# equation of state\neos_Gamma = 2.0\neos_kappa = 100.\n# grid for integration\nrmax = 100.\nnpoints = 200000\nassert np.allclose(tov(rhoc, eos_Gamma, eos_kappa, npoints, rmax), target)"
+      ]
+    }
+  ]
+}

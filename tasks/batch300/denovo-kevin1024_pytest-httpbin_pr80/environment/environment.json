@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/pytest-httpbin",
+  "parent_commit": "43df3d6c8608dbbfbe620d5ded1384039855242f",
+  "distributions": [
+    "pytest-httpbin"
+  ],
+  "imports": [
+    "pytest_httpbin"
+  ]
+}

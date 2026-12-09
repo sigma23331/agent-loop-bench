@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/loman",
+  "parent_commit": "362860f54b85a75dd9446ed77a30da4a37672b67",
+  "distributions": [
+    "loman"
+  ],
+  "imports": [
+    "loman"
+  ]
+}

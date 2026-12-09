@@ -1,0 +1,50 @@
+{
+  "difficulty": "hard",
+  "anchor_id": "dephell_dephell_specifier_pr-1",
+  "goal": "实现跨格式版本比较和分类工具",
+  "difficulty_basis": "多个版本方言、正规化、比较、有效性与差异分类需保持一致",
+  "anchor_basis": "锚分析依赖版本规格，候选比较更宽的版本类型",
+  "category_ids": [
+    "DEV",
+    "DEV.packaging",
+    "DEV.packaging.metadata"
+  ],
+  "difficulty_confidence": "medium",
+  "anchor_evidence": "frozen_cloud_task_locator_and_repository_identity",
+  "test_provenance": "exact_add_only_official_test_patch",
+  "deduplication": "source_id_repository_and_package_identity_fingerprints_with_manual_near_neighbor_review",
+  "task_id": "denovo-ludeeus_awesomeversion_pr423",
+  "instance_id": "ludeeus_awesomeversion_pr423",
+  "task_path": "denovo/denovo-ludeeus_awesomeversion_pr423",
+  "benchmark": "DeNovoSWE",
+  "repository": "ludeeus/awesomeversion",
+  "task_form": "from_scratch",
+  "source_file": "denovoswe_public.jsonl",
+  "source_revision": "287448712ca9669feff3c128631de15a9de9ede9",
+  "source_line": 181,
+  "source_byte_offset": 54395058,
+  "source_byte_length": 298925,
+  "source_row_sha256": "f0c9235950076c73f579fff838db11bd12a5351e716919378bea74bc02d58d8d",
+  "document_sha256": "5ca90e8060fed8b94dea430c5c333404aedea9c4ef49039b9592a918c1466885",
+  "test_patch_sha256": "04505cc15f34a523f063e605475d8734e68a0c202cd68c29557f5d0bbecc2e01",
+  "upstream_image": "aweaiteam/denovoswe:ludeeus_awesomeversion_pr423",
+  "base_image": "aweaiteam/denovoswe@sha256:d109890ecf48278f5baa1e73426905a62d569f92e403711e1e526b4ec762e2e2",
+  "parent_commit": "6be0fe2a6f4b61dde9cec1996c1ea3fb6f7fb41a",
+  "harness_revision": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1",
+  "passed_ptp_count": 422,
+  "anchor_source": {
+    "file": "denovoswe_public.jsonl",
+    "length": 99666,
+    "offset": 1923523501,
+    "sha256": "36a4910d448cfc52c1939649bdc2d9d001cddc2ef72d0b038a6f6dc8f7a7f742"
+  },
+  "original_license_spdx": "MIT",
+  "verification_status": "static_only",
+  "execution": "not_run",
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "构建与包管理",
+    "Python 项目工具／metadata"
+  ],
+  "catalogue_functional_type": "developer_tools_languages"
+}

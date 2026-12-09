@@ -1,0 +1,105 @@
+{
+  "task_id": "pro-flipt-io__flipt-e594593dae52badf80ffd27878d2275c7f0b20e9",
+  "display_id": "pro-flipt-io__flipt-e594593dae52badf80ffd27878d2275c7f0b20e9",
+  "instance_id": "instance_flipt-io__flipt-e594593dae52badf80ffd27878d2275c7f0b20e9",
+  "benchmark": "SWE-bench Pro V2",
+  "repository": "flipt-io/flipt",
+  "repository_group": "flipt-io/flipt",
+  "repository_family": "flipt-io/flipt",
+  "task_form": "repository_change",
+  "task_path": "tasks/batch300-diverse/pro-flipt-io__flipt-e594593dae52badf80ffd27878d2275c7f0b20e9",
+  "goal": "Validator errors do not report accurate line numbers when using extended CUE schemas",
+  "summary": "Validator errors do not report accurate line numbers when using extended CUE schemas",
+  "difficulty": "easy",
+  "difficulty_confidence": "medium",
+  "difficulty_basis": {
+    "patch_files": 2,
+    "patch_dirs": 1,
+    "patch_lines": 34,
+    "fail_to_pass": 1,
+    "pass_to_pass": 0,
+    "hard51": false
+  },
+  "metrics": {
+    "patch_files": 2,
+    "patch_dirs": 1,
+    "patch_lines": 34,
+    "fail_to_pass": 1,
+    "pass_to_pass": 0,
+    "hard51": false
+  },
+  "category_labels": [
+    "通用工具、配置与数据结构",
+    "数据与类型校验",
+    "结构校验"
+  ],
+  "taxon": "数据结构、校验与配置",
+  "source": {
+    "repository": "scaleapi/SWE-bench_Pro-os",
+    "revision": "66f92766bba642462d4bbe5479e83f91f9211862",
+    "release": "v2.0.0",
+    "task_directory": "v2/tasks/instance_flipt-io__flipt-e594593dae52badf80ffd27878d2275c7f0b20e9",
+    "official_asset_sha256": {
+      "instruction.md": "d5ff9a44a6b03ead71f757911e7d4428fdb2fdb8a60583394999fa550c431a70",
+      "task.toml": "58a6b8722cd0495578bfd3f8a33b07f6c1b7d1d608ef6c1e0e359f1fca783d31",
+      "environment/Dockerfile": "7d5e380ebc19fb5ceb4b6a082c15ac8273e0d302e46bf49488d7e662068e0745",
+      "solution/gold_patch.diff": "a14335575cc719946ade2873992f25f1128588abec06ed8269320505883d64de",
+      "solution/solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97",
+      "tests/test_patch.patch": "407ecbe843bc16b7318175f43d2bb89e7b8540028bc2085b4fff218b4b90c8fa",
+      "tests/test.sh": "b6f26eecd87c1696a3702ee115d31f9d42f4704cf2116419cd879f66b60976d0",
+      "tests/config.json": "fd85f201573f34c568c7d1e52c44ba924cb8aa489e73c094a9f65d8d979a6795",
+      "tests/parser.py": "fedec88f7bb3094f8c694a517fc4894d26cc508a5e932fd2099a0355dbcbd81a",
+      "tests/run_script.sh": "d1b3e130878b640bb51f84366378a3333cd4dc96e1d86c1c08710be15b95e518"
+    },
+    "upstream_hard51": false
+  },
+  "reference_status": "not_run",
+  "preflight_status": "static_only",
+  "execution_status": "not_run",
+  "controls": {},
+  "model_calls": 0,
+  "eligible": true,
+  "reasons": [],
+  "selection_status": "candidate",
+  "image_lock": {
+    "image": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_flipt-io__flipt-e594593dae52badf80ffd27878d2275c7f0b20e9",
+    "status": "resolved",
+    "tag_manifest_sha256": "sha256:dd96ae1190dae566c026d4e14020f4d5dce71bb84358ad895ee4a44800a3bb23",
+    "platform_digest": "sha256:cde460912a891f033f5c2b15926659c908ab0b8c6f71630caed646981dfac905",
+    "platform": "linux/amd64",
+    "reference": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_flipt-io__flipt-e594593dae52badf80ffd27878d2275c7f0b20e9@sha256:cde460912a891f033f5c2b15926659c908ab0b8c6f71630caed646981dfac905"
+  },
+  "reference_available": true,
+  "reference_kind": "official_gold_patch",
+  "upstream_controls": {
+    "scope": "publisher release-gate aggregate",
+    "oracle_resolved": 642,
+    "nop_resolved": 0,
+    "total": 642
+  },
+  "scoring_risk": "Publisher F2P only; selected P2P list empty",
+  "file_sha256": {
+    "environment/Dockerfile": "2777f5f4c852cbf16f2ce02ced565ca27be32c3b89e611aeea09bfc47a2dadc9",
+    "environment/collect.sh": "5289d29517418f84119eab2ff65647dfe6dd51013e4653992c5993c0190a9dfd",
+    "instruction.md": "d5ff9a44a6b03ead71f757911e7d4428fdb2fdb8a60583394999fa550c431a70",
+    "preflight-case.json": "ecd9e5a6e55ffd60f82065f6a14acf76900fadedb34e0ef38f60b4e0bda14e7b",
+    "solution/gold_patch.diff": "a14335575cc719946ade2873992f25f1128588abec06ed8269320505883d64de",
+    "solution/solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97",
+    "task.toml": "b44cff34425b9e19dcb6d687998b8f488f0c2e7f8d5686789b917d32894fceda",
+    "tests/Dockerfile": "5e2b3071660b277f7959123afb03303e486e703bc48c876a534c837a7765ce9b",
+    "tests/config.json": "fd85f201573f34c568c7d1e52c44ba924cb8aa489e73c094a9f65d8d979a6795",
+    "tests/official-test.sh": "b6f26eecd87c1696a3702ee115d31f9d42f4704cf2116419cd879f66b60976d0",
+    "tests/parser.py": "fedec88f7bb3094f8c694a517fc4894d26cc508a5e932fd2099a0355dbcbd81a",
+    "tests/run_script.sh": "d1b3e130878b640bb51f84366378a3333cd4dc96e1d86c1c08710be15b95e518",
+    "tests/test.sh": "2600fb35376b35b0c03021f21d444ccc5a34015b3aa30d51983936fbab771f83",
+    "tests/test_patch.patch": "407ecbe843bc16b7318175f43d2bb89e7b8540028bc2085b4fff218b4b90c8fa"
+  },
+  "category_ids": [
+    "UTIL",
+    "UTIL.validation",
+    "UTIL.validation.schema"
+  ],
+  "classification_basis": "Task objective, mapped to frozen three-level taxonomy with recorded leaf extensions.",
+  "instance_commit_component": "e594593dae52badf80ffd27878d2275c7f0b20e9",
+  "task_action": "repair"
+}

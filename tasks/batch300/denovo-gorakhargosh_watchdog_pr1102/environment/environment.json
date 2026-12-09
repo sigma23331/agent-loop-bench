@@ -1,0 +1,10 @@
+{
+  "workspace": "/workspace/watchdog",
+  "parent_commit": "9c772bc8ec453f7125997d45df6024053a131779",
+  "distributions": [
+    "watchdog"
+  ],
+  "imports": [
+    "watchdog"
+  ]
+}
