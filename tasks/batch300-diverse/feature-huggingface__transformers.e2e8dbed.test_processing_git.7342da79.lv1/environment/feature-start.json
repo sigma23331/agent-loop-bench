@@ -1,0 +1,30 @@
+{
+  "original_source_file_sha256": {
+    "src/transformers/convert_slow_tokenizer.py": "250ac97a31c14342be5ccf7426c121bfe8e26f50568e7187f2a43db1ef24410f",
+    "src/transformers/image_processing_utils_fast.py": "c87b1f2c96b8b0383ffe4b10392fb29ffc801db35396c49a69ddc5a3bff38c10",
+    "src/transformers/image_transforms.py": "579294212bfd594402f37f1db449d0f9b60d71e851f02c516484b2b972d37ddc",
+    "src/transformers/models/auto/tokenization_auto.py": "4cd09aff36799823de5ebb7b9565b632667b04a323ad6b950414573b3a3f0635",
+    "src/transformers/models/clip/image_processing_clip.py": "802a7475d921a2aee48d1bad156c8a5e0112e193b01e3e5e50c9193904765e88",
+    "src/transformers/models/video_llama_3/image_processing_video_llama_3.py": "31d2401db7b37621a4dcfa6b28d682f45dbff068ce5b15eb4a0ba25a9c877e4f",
+    "src/transformers/models/videomae/image_processing_videomae.py": "5a75db4eb8a948ac9a97a8f8ecaacd41e73211e637be0b3f62b96255756b3d2c",
+    "src/transformers/tokenization_utils_fast.py": "558e454ee6850e90e8bc5d1782e35878dfda1da9bfdf997ae113fa7ff771a0f3",
+    "tests/models/git/test_processing_git.py": "44bc667907acc044b4585f7a8b109764de2496ef29124123d694bd502803eca0"
+  },
+  "mask_deleted_files": [],
+  "withheld_test_files": [
+    "tests/models/git/test_processing_git.py"
+  ],
+  "masked_file_sha256": {
+    "src/transformers/convert_slow_tokenizer.py": "c33a4bb00cfd3e96cae561602d28ebd13c37381b1983c61f9aba85dd15715f9e",
+    "src/transformers/image_processing_utils_fast.py": "e585ac584d0ddfc27f2fdaf78a58505d31aa8fc9e8db96e2b3cd99d345e70a9e",
+    "src/transformers/image_transforms.py": "1498b60fd7e29edb1f032b9cf53292738063466f6d90952be560579250724e9a",
+    "src/transformers/models/auto/tokenization_auto.py": "1c0ddadcd4a3ea0bd4a6a818924c2016e0779ba452b6253b1733d1ea780c1281",
+    "src/transformers/models/clip/image_processing_clip.py": "d550248950327d4cc8ec2b03e1074fd671218fe5d5f2184b5435f1548ce91834",
+    "src/transformers/models/video_llama_3/image_processing_video_llama_3.py": "7273ba440e904b431908f0e325669d58debde7a7df816a0f9ca83a39d3710e16",
+    "src/transformers/models/videomae/image_processing_videomae.py": "84d10a1f26e6292412443b7dbdcc7108c7608273317820995bef5968c90207a2",
+    "src/transformers/tokenization_utils_fast.py": "9be10f619254d899e9f1572c8b073b7a1f7a4c57507fd062aa0ff5886d150064"
+  },
+  "editable_packages": [
+    "src/transformers"
+  ]
+}

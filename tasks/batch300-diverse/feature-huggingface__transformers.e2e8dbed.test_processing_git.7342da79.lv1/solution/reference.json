@@ -1,0 +1,13 @@
+{
+  "files": {
+    "src/transformers/convert_slow_tokenizer.py": "250ac97a31c14342be5ccf7426c121bfe8e26f50568e7187f2a43db1ef24410f",
+    "src/transformers/image_processing_utils_fast.py": "c87b1f2c96b8b0383ffe4b10392fb29ffc801db35396c49a69ddc5a3bff38c10",
+    "src/transformers/image_transforms.py": "579294212bfd594402f37f1db449d0f9b60d71e851f02c516484b2b972d37ddc",
+    "src/transformers/models/auto/tokenization_auto.py": "4cd09aff36799823de5ebb7b9565b632667b04a323ad6b950414573b3a3f0635",
+    "src/transformers/models/clip/image_processing_clip.py": "802a7475d921a2aee48d1bad156c8a5e0112e193b01e3e5e50c9193904765e88",
+    "src/transformers/models/video_llama_3/image_processing_video_llama_3.py": "31d2401db7b37621a4dcfa6b28d682f45dbff068ce5b15eb4a0ba25a9c877e4f",
+    "src/transformers/models/videomae/image_processing_videomae.py": "5a75db4eb8a948ac9a97a8f8ecaacd41e73211e637be0b3f62b96255756b3d2c",
+    "src/transformers/tokenization_utils_fast.py": "558e454ee6850e90e8bc5d1782e35878dfda1da9bfdf997ae113fa7ff771a0f3"
+  },
+  "remove": []
+}

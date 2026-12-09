@@ -1,0 +1,22 @@
+{
+  "original_source_file_sha256": {
+    "src/transformers/models/perceiver/modeling_perceiver.py": "fb5e1139b10b937039ecf3a34aae7d8b3c24717fe87df9a858eff9061ab4f9bf",
+    "src/transformers/models/swin2sr/configuration_swin2sr.py": "ccafd6714ed138ec0141fa9a4293f216db72caf7509ab55d4aa40ca88aa5316a",
+    "src/transformers/models/swin2sr/modeling_swin2sr.py": "991a8ea179adfea60785053d2bf38d043a3e2e4aeef1a935ac90208139d031d2",
+    "src/transformers/pytorch_utils.py": "502ddb4e95bcb9a17c7e4c9eae0fff30469eba04058894170d14dd7e5cdcb818",
+    "tests/models/swin2sr/test_modeling_swin2sr.py": "f034986699f75f23b8ed0867910823a23c3eb203d7b7389a04b4f093204a9a73"
+  },
+  "mask_deleted_files": [],
+  "withheld_test_files": [
+    "tests/models/swin2sr/test_modeling_swin2sr.py"
+  ],
+  "masked_file_sha256": {
+    "src/transformers/models/perceiver/modeling_perceiver.py": "7fdbfd558756022ebe5861629beeb4923271c72fc551afb2d64ef806c6eda05f",
+    "src/transformers/models/swin2sr/configuration_swin2sr.py": "6bec768e74b65cf96755453d5e191cfdf57df79242b4fb0f9534aeab9f6d4d70",
+    "src/transformers/models/swin2sr/modeling_swin2sr.py": "61fc1574ea5e4e63b2c6ab16d6427c2c036d5bb06a3ff77c0be199981574d6fb",
+    "src/transformers/pytorch_utils.py": "08e31a18ea625bb825a968d79bcfda570ba4342493bcedd8bb7551e76c3ccfd1"
+  },
+  "editable_packages": [
+    "src/transformers"
+  ]
+}

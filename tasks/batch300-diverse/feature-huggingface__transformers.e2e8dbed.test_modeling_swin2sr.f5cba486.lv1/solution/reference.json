@@ -1,0 +1,9 @@
+{
+  "files": {
+    "src/transformers/models/perceiver/modeling_perceiver.py": "fb5e1139b10b937039ecf3a34aae7d8b3c24717fe87df9a858eff9061ab4f9bf",
+    "src/transformers/models/swin2sr/configuration_swin2sr.py": "ccafd6714ed138ec0141fa9a4293f216db72caf7509ab55d4aa40ca88aa5316a",
+    "src/transformers/models/swin2sr/modeling_swin2sr.py": "991a8ea179adfea60785053d2bf38d043a3e2e4aeef1a935ac90208139d031d2",
+    "src/transformers/pytorch_utils.py": "502ddb4e95bcb9a17c7e4c9eae0fff30469eba04058894170d14dd7e5cdcb818"
+  },
+  "remove": []
+}

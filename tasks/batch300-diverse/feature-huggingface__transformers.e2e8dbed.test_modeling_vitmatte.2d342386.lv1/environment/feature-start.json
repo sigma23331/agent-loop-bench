@@ -1,0 +1,28 @@
+{
+  "original_source_file_sha256": {
+    "src/transformers/configuration_utils.py": "68da9d2acbc2f535cc8ded823db4abdd347a94572bb5b92b2da15d2c2a1d3e18",
+    "src/transformers/models/dinov2/configuration_dinov2.py": "11e3d7b5775d8efb504845c41a4887670cae47c4dad8bffdc1f1fd35fba8fc4a",
+    "src/transformers/models/timm_backbone/modeling_timm_backbone.py": "2ea901c7066248a8c9dd65ddcb6f61591a8b3b5a97facca0ecb8f9cda8411d9f",
+    "src/transformers/models/vitdet/configuration_vitdet.py": "96eb1c832058f0353bc6ccabd1c4a4b24c8a8a202dc275419c20651cb7d075a2",
+    "src/transformers/models/vitdet/modeling_vitdet.py": "58c22e6eb8ec3568077533f21285ff92297c76b683a6bb5d1ffd8b3af352809c",
+    "src/transformers/models/vitmatte/configuration_vitmatte.py": "943727f3cc6b9ef1b64b2db568086345ca681b534194f287c64ea38c6262b2f5",
+    "src/transformers/models/vitmatte/modeling_vitmatte.py": "3969750d3dafa815536bbf5c5530c8cc102a18daa8c616cc4c80ea3caf020e9f",
+    "tests/models/vitmatte/test_modeling_vitmatte.py": "dba559646ef7654e6951cdca3efdd844ab69a5531e3eff3d331624b233f75c97"
+  },
+  "mask_deleted_files": [],
+  "withheld_test_files": [
+    "tests/models/vitmatte/test_modeling_vitmatte.py"
+  ],
+  "masked_file_sha256": {
+    "src/transformers/configuration_utils.py": "c7dfd39e31ad8b29ea5a5abb4b1ead38cec6d5603504ba4379a04d97bad5ca15",
+    "src/transformers/models/dinov2/configuration_dinov2.py": "7527f9a5bed181be2414a4baec526437261daa6ed2b3cf2cfdcda2d896e20f3f",
+    "src/transformers/models/timm_backbone/modeling_timm_backbone.py": "e9f8a6412b25162ca947089e9812a4fe6a1c59d010723d978c79cfcc1c3d605a",
+    "src/transformers/models/vitdet/configuration_vitdet.py": "395a18fbed4193fd3606896aab7868577ef6f8a05d63fbed6092f85c1df14829",
+    "src/transformers/models/vitdet/modeling_vitdet.py": "745004ffcc44770281ccff31283b630f423989a9b00bbe386e800aa664536208",
+    "src/transformers/models/vitmatte/configuration_vitmatte.py": "d43229bd835963dae3c35f8b0d95cc88f53651af5417c8d87a1aeaa5f62f0e6e",
+    "src/transformers/models/vitmatte/modeling_vitmatte.py": "7e5a3b949536647c12e16c594edab9becafd9f63c741a007d36da16d82f10628"
+  },
+  "editable_packages": [
+    "src/transformers"
+  ]
+}
