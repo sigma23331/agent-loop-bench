@@ -1,0 +1,52 @@
+{
+  "task_id": "nl2-pyautogui",
+  "instance_id": "pyautogui",
+  "original_instance_id": "pyautogui",
+  "benchmark": "NL2RepoBench",
+  "repository": "pyautogui",
+  "repository_family": "pyautogui",
+  "task_path": "tasks/batch300-diverse/nl2-pyautogui",
+  "task_form": "from_scratch",
+  "difficulty": "hard",
+  "difficulty_confidence": "medium",
+  "difficulty_basis": "输入动作和平台差异需要共同适配，并处理防误触与坐标问题",
+  "goal": "实现跨平台桌面自动化、鼠标键盘和截图接口",
+  "category_ids": [
+    "SYS",
+    "SYS.devices",
+    "SYS.devices.desktop_controls"
+  ],
+  "reference_available": false,
+  "reference_kind": "unavailable",
+  "preflight_status": "static_checked_runtime_pending",
+  "reference_evidence": "not_replayed",
+  "selection_status": "static_candidate",
+  "model_calls": 0,
+  "source_revision": "781a1da1ee41fb8edb0bed22f586d69111610edf",
+  "source_links": {
+    "dataset": "https://github.com/multimodal-art-projection/NL2RepoBench/tree/781a1da1ee41fb8edb0bed22f586d69111610edf/test_files/pyautogui",
+    "environment": "ghcr.io/multimodal-art-projection/nl2repobench/pyautogui:1.0"
+  },
+  "source_files_sha256": {
+    "start.md": "f10b25e0752d7be902fa372453b9c04dbfdabb273e9e1e5837d6489a50aac173",
+    "test_case_count.txt": "59e19706d51d39f66711c2653cd7eb1291c94d9b55eb14bda74ce4dc636d015a",
+    "test_commands.json": "a66262100dcc498c176a8efc3370f0266166213b7c9a88f2a82d61662e4e7552",
+    "test_files.json": "af7f0b2bd342822f2fa8e6a9fda610570f911f30d3108379ea4184c0866727c3"
+  },
+  "instruction_sha256": "f10b25e0752d7be902fa372453b9c04dbfdabb273e9e1e5837d6489a50aac173",
+  "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/pyautogui@sha256:806aaeb2ed7a61abbdff6d1a9b6ba2dedd146bb6b345842b8c8d61ae75732259",
+  "official_test_paths": [
+    "tests"
+  ],
+  "official_test_commands": [
+    "pip install .",
+    "xvfb-run -a pytest --continue-on-collection-errors tests"
+  ],
+  "test_evidence": "official path list plus OCI manifest; tests seal during separate verifier image build",
+  "verification_status": "Harbor 0.26.0 config syntax checked, no image build or score run",
+  "category_labels": [
+    "操作系统与底层系统",
+    "设备与外设",
+    "桌面输入与剪贴板"
+  ]
+}

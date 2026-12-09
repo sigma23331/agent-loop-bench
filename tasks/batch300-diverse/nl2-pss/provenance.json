@@ -1,0 +1,52 @@
+{
+  "task_id": "nl2-pss",
+  "instance_id": "pss",
+  "original_instance_id": "pss",
+  "benchmark": "NL2RepoBench",
+  "repository": "pss",
+  "repository_family": "pss",
+  "task_path": "tasks/batch300-diverse/nl2-pss",
+  "task_form": "from_scratch",
+  "difficulty": "medium",
+  "difficulty_confidence": "medium",
+  "difficulty_basis": "目录遍历、搜索范围和输出模式之间存在组合约束",
+  "goal": "实现受忽略规则和文件类型过滤的目录文本搜索",
+  "category_ids": [
+    "DEV",
+    "DEV.language",
+    "DEV.language.path_matching"
+  ],
+  "reference_available": false,
+  "reference_kind": "unavailable",
+  "preflight_status": "static_checked_runtime_pending",
+  "reference_evidence": "not_replayed",
+  "selection_status": "static_candidate",
+  "model_calls": 0,
+  "source_revision": "781a1da1ee41fb8edb0bed22f586d69111610edf",
+  "source_links": {
+    "dataset": "https://github.com/multimodal-art-projection/NL2RepoBench/tree/781a1da1ee41fb8edb0bed22f586d69111610edf/test_files/pss",
+    "environment": "ghcr.io/multimodal-art-projection/nl2repobench/pss:1.0"
+  },
+  "source_files_sha256": {
+    "start.md": "c3184e68a707bb8f6196973fbe0cd50c0cc135a2b2d24aebd93f5c53efdf65e7",
+    "test_case_count.txt": "25fc0e7096fc653718202dc30b0c580b8ab87eac11a700cba03a7c021bc35b0c",
+    "test_commands.json": "69c951a45d31bb01099b9f222f19e8682b19c94407e0436fe85ece8248ca92b7",
+    "test_files.json": "ecfd160805b1b0481fd0793c745be3b45d2054582de1c4df5d9b8fa4d78e7fbc"
+  },
+  "instruction_sha256": "c3184e68a707bb8f6196973fbe0cd50c0cc135a2b2d24aebd93f5c53efdf65e7",
+  "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/pss@sha256:38e0fcf6fb1a74781d6d57c524c750be9e56f0173193733c4a23cf6e8c8d1459",
+  "official_test_paths": [
+    "test"
+  ],
+  "official_test_commands": [
+    "pip install -e .",
+    "pytest --continue-on-collection-errors test"
+  ],
+  "test_evidence": "official path list plus OCI manifest; tests seal during separate verifier image build",
+  "verification_status": "Harbor 0.26.0 config syntax checked, no image build or score run",
+  "category_labels": [
+    "开发、构建、测试及语言工具",
+    "语言与代码分析",
+    "路径匹配规则"
+  ]
+}

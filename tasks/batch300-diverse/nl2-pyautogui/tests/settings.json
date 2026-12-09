@@ -1,0 +1,12 @@
+{
+  "distribution_names": [
+    "pyautogui"
+  ],
+  "module_names": [
+    "pyautogui"
+  ],
+  "test_roots": [
+    "tests"
+  ],
+  "require_modules": []
+}

@@ -1,0 +1,24 @@
+schema_version = "1.4"
+source = "NL2RepoBench/pss"
+artifacts = [{source = "/workspace", exclude = [".git", "__pycache__", "*.pyc", ".pytest_cache", ".venv"]}]
+
+[metadata]
+benchmark = "NL2RepoBench"
+instance_id = "pss"
+difficulty = "medium"
+
+[agent]
+timeout_sec = 3600
+user = "1000:1000"
+
+[verifier]
+timeout_sec = 1200
+environment_mode = "separate"
+user = "root"
+
+[environment]
+build_timeout_sec = 900
+cpus = 2
+memory_mb = 4096
+workdir = "/workspace"
+allow_internet = false
