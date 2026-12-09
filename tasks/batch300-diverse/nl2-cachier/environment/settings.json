@@ -1,0 +1,10 @@
+{
+  "distribution_names": [
+    "cachier"
+  ],
+  "module_names": [
+    "cachier"
+  ],
+  "test_roots": [],
+  "require_modules": []
+}

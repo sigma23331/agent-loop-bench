@@ -1,0 +1,52 @@
+{
+  "task_id": "nl2-cachier",
+  "instance_id": "cachier",
+  "original_instance_id": "cachier",
+  "benchmark": "NL2RepoBench",
+  "repository": "cachier",
+  "repository_family": "cachier",
+  "task_path": "tasks/batch300-diverse/nl2-cachier",
+  "task_form": "from_scratch",
+  "difficulty": "medium",
+  "difficulty_confidence": "medium",
+  "difficulty_basis": "需处理参数键、持久缓存、失效和缓存后端的并发行为",
+  "goal": "实现持久 Python 函数结果缓存与失效机制",
+  "category_ids": [
+    "UTIL",
+    "UTIL.structures",
+    "UTIL.structures.function_cache"
+  ],
+  "reference_available": false,
+  "reference_kind": "unavailable",
+  "preflight_status": "static_checked_runtime_pending",
+  "reference_evidence": "not_replayed",
+  "selection_status": "static_candidate",
+  "model_calls": 0,
+  "source_revision": "781a1da1ee41fb8edb0bed22f586d69111610edf",
+  "source_links": {
+    "dataset": "https://github.com/multimodal-art-projection/NL2RepoBench/tree/781a1da1ee41fb8edb0bed22f586d69111610edf/test_files/cachier",
+    "environment": "ghcr.io/multimodal-art-projection/nl2repobench/cachier:1.0"
+  },
+  "source_files_sha256": {
+    "start.md": "969ca5c1234dd69f23ca16e8bd0b4d5420a23543daa61f725c327487ad5d62f6",
+    "test_case_count.txt": "7b69759630f869f2723875f873935fed29d2d12b10ef763c1c33b8e0004cb405",
+    "test_commands.json": "3bd822b96ae432d75e8a3d09a40c856f17f3164f200f1eb0fee6b684be49ace9",
+    "test_files.json": "af7f0b2bd342822f2fa8e6a9fda610570f911f30d3108379ea4184c0866727c3"
+  },
+  "instruction_sha256": "969ca5c1234dd69f23ca16e8bd0b4d5420a23543daa61f725c327487ad5d62f6",
+  "base_image": "ghcr.io/multimodal-art-projection/nl2repobench/cachier@sha256:310c22efd29951e65bc94945448158fc8c79db716ae8954cbf0e5f1c3359d9cd",
+  "official_test_paths": [
+    "tests"
+  ],
+  "official_test_commands": [
+    "pip install -e .",
+    "pytest --continue-on-collection-errors tests"
+  ],
+  "test_evidence": "official path list plus OCI manifest; tests seal during separate verifier image build",
+  "verification_status": "Harbor 0.26.0 config syntax checked, no image build or score run",
+  "category_labels": [
+    "通用工具、配置与数据结构",
+    "数据结构与函数工具",
+    "函数结果缓存"
+  ]
+}
