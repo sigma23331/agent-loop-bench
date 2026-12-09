@@ -1,0 +1,92 @@
+{
+  "display_id": "T95",
+  "task_id": "nl2-ipytest",
+  "kind": "matched_upstream_release",
+  "adapted": true,
+  "origin": {
+    "name": "ipytest",
+    "version": "0.14.2",
+    "task_id": "nl2-ipytest",
+    "modules": [
+      "ipytest"
+    ],
+    "source": "https://files.pythonhosted.org/packages/c2/2e/f54f63c0423c025c81874d4e83220f357bd6408cf985beb59151dc6bf81b/ipytest-0.14.2.tar.gz",
+    "sha256": "936ab65044e1f9365a8be3f0f1f4b4c086bad44da65844934ea99701413f17d6",
+    "release": "https://pypi.org/project/ipytest/0.14.2/",
+    "status": "located",
+    "source_metadata": null,
+    "frozen_test_functions": 29,
+    "exact_test_files": 0,
+    "exact_test_function_asts": 0,
+    "upstream_test_functions_in_sdist": 0,
+    "upload_time": "2024-04-21T15:58:17.825936Z",
+    "evidence_note": "Ranked by frozen exact test file and function signature overlap, then release shortlist.",
+    "build_backend_adapter": "setuptools-metadata"
+  },
+  "production_files_before_packaging": {
+    "ipytest/__init__.py": "4c311572fd829f1e92f2a4bceb86b3055cdc5cc312a6d16244951a4c9290c4c4",
+    "ipytest/_config.py": "46b5e5d5e810c89bb5248339ac668f06c3aa67d3ba2f1ed14472a53c3d71586b",
+    "ipytest/_impl.py": "1bc6e1fe9d29d7eabf12360bef42da8374aceb1beb9ce68aa1fb2aa1d279b7f0",
+    "ipytest/cov.py": "a2735fea9fcf4969734d0d0631bd9266edd2e25d6525f9493fc941f82e20b281",
+    "ipytest/coveragerc": "84ea235435ffd3b65cb72dede46618aad632ce53fba97c25aee36c47045e7586",
+    "pyproject.toml": "05bb8475cd753719179f913ca5f6835f54b41da0998d4694dc3787e704ed6ce5"
+  },
+  "archive_sha256": "66576f86dd05dd5732d2daac81ae50a59c0aff39851e95f5b07d131c8d387903",
+  "status": "validated",
+  "model_calls": 0,
+  "adaptation_path": "resources/batch100/references/T95/packaging-adaptation.patch",
+  "adaptation_sha256": "a4864c0eb4bccac1696fb67406c5305bc375e0a8fa3c6e0ec0e9fdd968d95b30",
+  "previous_searches": [
+    {
+      "status": "failed_setup",
+      "errors": [
+        "ValueError: Publisher image has no complete, single installed target distribution"
+      ]
+    }
+  ],
+  "attempt": 1,
+  "errors": [],
+  "solution": "resources/batch100/references/T95/solution",
+  "solution_sha256": {
+    "solve.sh": "1decf06ba44fa842064940e1b322e06d51989f3aafc25ed4b7c7abdb4e006492",
+    "upstream-production.tar.gz": "66576f86dd05dd5732d2daac81ae50a59c0aff39851e95f5b07d131c8d387903"
+  },
+  "controls": {
+    "nop": {
+      "summary": "runs/batch100-preflight/controls/nl2-ipytest/nop/summary.json",
+      "reused_frozen_baseline": true,
+      "reward": 0.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 1,
+        "tests": 1,
+        "failures": 0,
+        "errors": 1,
+        "skipped": 0,
+        "passed": 0
+      }
+    },
+    "oracle": {
+      "summary": "runs/batch100-references/controls/b100-reference-t95/oracle/summary.json",
+      "reward": 1.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 0,
+        "tests": 74,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 74
+      }
+    }
+  },
+  "submitted_diffs": [
+    "ipytest/__init__.py",
+    "ipytest/_config.py",
+    "ipytest/_impl.py",
+    "ipytest/cov.py",
+    "ipytest/coveragerc",
+    "setup.py"
+  ],
+  "release_search_evidence": "runs/batch100-references/supplement-20261127/source-search.json"
+}

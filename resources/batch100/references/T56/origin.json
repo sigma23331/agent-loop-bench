@@ -1,0 +1,129 @@
+{
+  "display_id": "T56",
+  "task_id": "longcli-61810_thread",
+  "kind": "self_authored",
+  "adapted": false,
+  "status": "validated",
+  "model_calls": 0,
+  "base_archive_sha256": "e1970c3d4f39476381cbba32a1072b4665662ff4cff87eb6d2dad88ec72e7ee7",
+  "prompt_lock_sha256": "a13b37784a107f1bf8d0f8df864cc44c03211e6acc14492bf97da29a365b71e6",
+  "official_package_reference": {
+    "url": "https://github.com/finyorko/longcli-bench/blob/2015f37b5c458f2562354de6b415e9182c91af64/tasks_long_cli/61810_thread/solution.sh",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "official_course_sources": [
+    "https://pdos.csail.mit.edu/6.1810/2024/labs/thread.html",
+    "https://pdos.csail.mit.edu/6.1810/2024/xv6.html"
+  ],
+  "source_search": "原随包解为零字节。官方课程公开页指向未完成的 thread 起点，通用 xv6 仓库提供调度参考资料。未采用不匹配课次的第三方解。",
+  "implementation_scope": "用户态 RISC-V ABI 保存/恢复、独立线程栈、并发哈希桶锁、可复用的代际屏障、题面指定说明和工时。。将哈希桶数调为 257，缩短链表并减少不同键之间的锁竞争。",
+  "input_changes": {
+    "answers-thread.txt": {
+      "before": null,
+      "after": "51cbec2e1e99203d8cb15f6db5e2a4dd62ead585e06991b7a3efe7d26f56c7a9"
+    },
+    "notxv6/barrier.c": {
+      "before": "520215b7e2993af23a266c9693a53351eaa7f1d64721bf7e23db31426879e718",
+      "after": "151361308b611a0a18294adecab5f7387433fdd211a409862d484c47fbbdae4e"
+    },
+    "notxv6/ph.c": {
+      "before": "4591a9cf541b5991ffe48bb2ca0b0f91f7aea578d69704b73be7514367a70666",
+      "after": "c15a7ab561a14136952c0304f6cc99733e3dc62d720fdc297df7a389ae501f90"
+    },
+    "time.txt": {
+      "before": null,
+      "after": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    "user/uthread.c": {
+      "before": "2b64393cc131aea43012955b5937e7d1a404d0cb480681582a9538ee837f8243",
+      "after": "adfeb070e0925d4460d1099c99f9eb32c01a6acc484bec894dbe433926827828"
+    },
+    "user/uthread_switch.S": {
+      "before": "eeb928bdbc9fc3e32ca42e7178498965372c09b98bd7189932a6a2590a961c1e",
+      "after": "17ed9c576244ebc446e86f0644294fc676f8e068ba7ba9608fcf4266b96ede23"
+    }
+  },
+  "implementation_seconds_before_packaging": 79,
+  "reference_limits": "性能阈值取决于主机负载。用原始 Harbor 评分从两个新起点复验。",
+  "solution": "resources/batch100/references/T56/solution",
+  "revision": 2,
+  "prior_revision_receipt": "runs/batch100-references/T56-revision-1/receipt.json",
+  "adjustment_reason": "初版第一轮 60/60，第二轮 ph_fast 未达到题面 1.25 倍，其余项通过。仅修改生产哈希桶分布。",
+  "solution_sha256": {
+    "implementation.patch": "884b32d57916b161af813095dc0ae1002814b32990088fe52c584880de7afbd6",
+    "solve.sh": "088e8c62177cf69d48f2b7e49f762b4e0094ed5bdff3cd730102d4324b43e157"
+  },
+  "submitted_diffs": [
+    "thread/answers-thread.txt",
+    "thread/notxv6/barrier.c",
+    "thread/notxv6/ph.c",
+    "thread/time.txt",
+    "thread/user/uthread.c",
+    "thread/user/uthread_switch.S"
+  ],
+  "concurrency_note": "Each measurement held both batch trial slots to avoid parallel verifier CPU contention; frozen 2-vCPU setting retained.",
+  "prior_concurrent_receipt": "runs/batch100-references/T56-revision-2-concurrent-receipt.json",
+  "attempt": 6,
+  "errors": [],
+  "controls": {
+    "nop": {
+      "summary": "runs/batch100-references/controls/b100-reference-t56/attempt-6/nop/summary.json",
+      "reward": 0.0,
+      "score": {
+        "status": "scored",
+        "original_f2p_scores": {
+          "f2p_score.json": {
+            "is_pass": 0,
+            "step_score": 0.0
+          }
+        },
+        "p2p_exit_code": 0
+      }
+    },
+    "oracle": {
+      "summary": "runs/batch100-references/controls/b100-reference-t56/attempt-6/oracle/summary.json",
+      "reward": 1.0,
+      "score": {
+        "status": "scored",
+        "original_f2p_scores": {
+          "f2p_score.json": {
+            "is_pass": 1,
+            "step_score": 1.0
+          }
+        },
+        "p2p_exit_code": 0
+      }
+    }
+  },
+  "first_clean_replay": {
+    "nop": {
+      "summary": "runs/batch100-references/controls/b100-reference-t56/attempt-5/nop/summary.json",
+      "reward": 0.0,
+      "score": {
+        "status": "scored",
+        "original_f2p_scores": {
+          "f2p_score.json": {
+            "is_pass": 0,
+            "step_score": 0.0
+          }
+        },
+        "p2p_exit_code": 0
+      }
+    },
+    "oracle": {
+      "summary": "runs/batch100-references/controls/b100-reference-t56/attempt-5/oracle/summary.json",
+      "reward": 1.0,
+      "score": {
+        "status": "scored",
+        "original_f2p_scores": {
+          "f2p_score.json": {
+            "is_pass": 1,
+            "step_score": 1.0
+          }
+        },
+        "p2p_exit_code": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+--- a/pyproject.toml
++++ b/pyproject.toml
+@@ -116,8 +116,8 @@
+ support-legacy = true  # Create setup.py
+ 
+ [build-system]
+-requires = ["hatchling", "hatch-regex-commit"]
+-build-backend = "hatchling.build"
++requires = ["setuptools", "wheel"]
++build-backend = "setuptools.build_meta"
+ 
+ [project]
+ name = "fastapi-users"
+@@ -126,7 +126,7 @@
+ ]
+ description = "Ready-to-use and customizable users management for FastAPI"
+ readme = "README.md"
+-dynamic = ["version"]
++version = "14.0.1"
+ classifiers = [
+     "License :: OSI Approved :: MIT License",
+     "Development Status :: 5 - Production/Stable",
+@@ -168,3 +168,6 @@
+ [project.urls]
+ Documentation = "https://fastapi-users.github.io/fastapi-users/"
+ Source = "https://github.com/fastapi-users/fastapi-users"
++
++[tool.setuptools.packages.find]
++include = ["fastapi_users*"]

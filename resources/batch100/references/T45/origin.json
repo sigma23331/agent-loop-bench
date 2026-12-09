@@ -1,0 +1,235 @@
+{
+  "display_id": "T45",
+  "task_id": "nl2-voluptuous",
+  "kind": "matched_upstream_release",
+  "adapted": false,
+  "origin": {
+    "name": "voluptuous",
+    "version": "0.16.0",
+    "task_id": "nl2-voluptuous",
+    "modules": [
+      "voluptuous"
+    ],
+    "source": "https://files.pythonhosted.org/packages/92/f4/0738e6849858deae22218be3bbb8207ba83a96e9d0ec7e8e8cd67b30e5ca/voluptuous-0.16.0.tar.gz",
+    "sha256": "006535e22fed944aec17bef6e8725472476194743c87bd233e912eb463f8ff05",
+    "release": "https://pypi.org/project/voluptuous/0.16.0/",
+    "status": "located",
+    "source_metadata": {
+      "Download": "https://pypi.python.org/pypi/voluptuous",
+      "Homepage": "https://github.com/alecthomas/voluptuous"
+    },
+    "frozen_test_functions": 145,
+    "exact_test_files": 0,
+    "exact_test_function_asts": 145,
+    "upstream_test_functions_in_sdist": 161,
+    "upload_time": "2025-12-18T23:18:46.080396Z",
+    "evidence_note": "Ranked by frozen exact test file and function signature overlap, then release shortlist."
+  },
+  "production_files_before_packaging": {
+    "CHANGELOG.md": "dc04197758c93d4ed30b818c5eaa640173dcaf4af74ab0883de9bbd7563d2e9a",
+    "COPYING": "247b4976b7a7fa4d89d9587caa5095561eb46dc5457f2279f62a62b5452adea9",
+    "MANIFEST.in": "ff8d6339c415c8a8b414a82c7ccd3d637d2eec41753713b38b7ad5feb2eb96d7",
+    "README.md": "9b07ea335bdede9f9a117ffb45d7f9370544d4cc81e2a1321b74b0b5bf47ac5b",
+    "pyproject.toml": "b0b4c4afbe3f943c2a462f3b6ad471dda3eaf99695570ac5e2e058d72bc4827a",
+    "setup.cfg": "1c473cbaee8da5fc46e7f0158794af5cea4414c34a3cf3f180c2001f5e38bd3e",
+    "setup.py": "1640b735850c7e56ed4bff1c805b85dfcc49de49e745e5aacbac3d3eda15e0db",
+    "voluptuous/__init__.py": "2b4fbf8179d09731bb40ee67f23fb9511b11f2fffd5ae9acb5e37c005135f869",
+    "voluptuous/error.py": "aa2a6669d2612f2717e33223bba8fc4fcae32478a210b543bf7092a010839f03",
+    "voluptuous/humanize.py": "09606bac4e9f2bbde238cd7dc3508af7f7ff42b73ddaed8f4088e7806f3e102d",
+    "voluptuous/py.typed": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "voluptuous/schema_builder.py": "95644646caa7ca3a97dcf395b89a0691e953bb91da8b57c865f0bdd1a368dfc6",
+    "voluptuous/util.py": "04dc6454967aa9b83ca43598fd338c9682cb80d8338b1575650f6b85375b160b",
+    "voluptuous/validators.py": "590a459186f2db35afff0858eda47bb94e6f8a6eede83a024030d6f89acc4f37"
+  },
+  "archive_sha256": "0b738e0e6ef9f80e4ab72f213151c8111898c72090a1102ceccca4dfb1c9bc3d",
+  "status": "validated",
+  "model_calls": 0,
+  "previous_searches": [
+    {
+      "status": "failed_setup",
+      "errors": [
+        "ValueError: Publisher image has no complete, single installed target distribution"
+      ]
+    },
+    {
+      "status": "failed_harbor",
+      "kind": "matched_upstream_release",
+      "errors": [
+        "nop: zero lacks evidence of the missing target",
+        "oracle: completed, reward 0.0"
+      ],
+      "controls": {
+        "nop": {
+          "summary": "runs/batch50-preflight/nl2-voluptuous/attempt-2/nop/summary.json",
+          "reused_frozen_baseline": true,
+          "reward": 0.0,
+          "score": {
+            "status": "scored",
+            "install_exit_code": 1,
+            "tests": 0,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "passed": 0
+          }
+        },
+        "oracle": {
+          "summary": "runs/batch100-references/controls/b100-reference-t45/oracle/summary.json",
+          "reward": 0.0,
+          "score": {
+            "status": "scored",
+            "install_exit_code": 0,
+            "tests": 152,
+            "failures": 1,
+            "errors": 0,
+            "skipped": 0,
+            "passed": 151
+          }
+        }
+      },
+      "origin": {
+        "name": "voluptuous",
+        "version": "0.15.2",
+        "task_id": "nl2-voluptuous",
+        "modules": [
+          "voluptuous"
+        ],
+        "source": "https://files.pythonhosted.org/packages/91/af/a54ce0fb6f1d867e0b9f0efe5f082a691f51ccf705188fca67a3ecefd7f4/voluptuous-0.15.2.tar.gz",
+        "sha256": "6ffcab32c4d3230b4d2af3a577c87e1908a714a11f6f95570456b1849b0279aa",
+        "release": "https://pypi.org/project/voluptuous/0.15.2/",
+        "status": "located",
+        "source_metadata": {
+          "Download": "https://pypi.python.org/pypi/voluptuous",
+          "Homepage": "https://github.com/alecthomas/voluptuous"
+        },
+        "frozen_test_functions": 145,
+        "exact_test_files": 0,
+        "exact_test_function_asts": 141,
+        "upstream_test_functions_in_sdist": 142,
+        "upload_time": "2024-07-02T19:10:00.528732Z",
+        "evidence_note": "Ranked by frozen exact test file and function signature overlap, then release shortlist."
+      },
+      "solution_sha256": {
+        "solve.sh": "1decf06ba44fa842064940e1b322e06d51989f3aafc25ed4b7c7abdb4e006492",
+        "upstream-production.tar.gz": "a53dbd1af9300bbf608a648b0db6cf16b754f05254d5ac602e1108dd0fefea77"
+      },
+      "saved_payload": "resources/batch100/references/T45/attempt-payloads/release-1"
+    },
+    {
+      "status": "failed_harbor",
+      "kind": "matched_upstream_release",
+      "errors": [
+        "nop: zero lacks evidence of the missing target"
+      ],
+      "controls": {
+        "nop": {
+          "summary": "runs/batch50-preflight/nl2-voluptuous/attempt-2/nop/summary.json",
+          "reused_frozen_baseline": true,
+          "reward": 0.0,
+          "score": {
+            "status": "scored",
+            "install_exit_code": 1,
+            "tests": 0,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "passed": 0
+          }
+        },
+        "oracle": {
+          "summary": "runs/batch100-references/controls/b100-reference-t45/attempt-2/oracle/summary.json",
+          "reward": 1.0,
+          "score": {
+            "status": "scored",
+            "install_exit_code": 0,
+            "tests": 152,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "passed": 152
+          }
+        }
+      },
+      "origin": {
+        "name": "voluptuous",
+        "version": "0.16.0",
+        "task_id": "nl2-voluptuous",
+        "modules": [
+          "voluptuous"
+        ],
+        "source": "https://files.pythonhosted.org/packages/92/f4/0738e6849858deae22218be3bbb8207ba83a96e9d0ec7e8e8cd67b30e5ca/voluptuous-0.16.0.tar.gz",
+        "sha256": "006535e22fed944aec17bef6e8725472476194743c87bd233e912eb463f8ff05",
+        "release": "https://pypi.org/project/voluptuous/0.16.0/",
+        "status": "located",
+        "source_metadata": {
+          "Download": "https://pypi.python.org/pypi/voluptuous",
+          "Homepage": "https://github.com/alecthomas/voluptuous"
+        },
+        "frozen_test_functions": 145,
+        "exact_test_files": 0,
+        "exact_test_function_asts": 145,
+        "upstream_test_functions_in_sdist": 161,
+        "upload_time": "2025-12-18T23:18:46.080396Z",
+        "evidence_note": "Ranked by frozen exact test file and function signature overlap, then release shortlist."
+      },
+      "solution_sha256": {
+        "solve.sh": "1decf06ba44fa842064940e1b322e06d51989f3aafc25ed4b7c7abdb4e006492",
+        "upstream-production.tar.gz": "0fdec16d620a6e0e16d4ff44a6d907342bcb96138af45357a4f29c86f20feba6"
+      },
+      "saved_payload": "resources/batch100/references/T45/attempt-payloads/release-2"
+    }
+  ],
+  "attempt": 3,
+  "errors": [],
+  "solution": "resources/batch100/references/T45/solution",
+  "solution_sha256": {
+    "solve.sh": "1decf06ba44fa842064940e1b322e06d51989f3aafc25ed4b7c7abdb4e006492",
+    "upstream-production.tar.gz": "0b738e0e6ef9f80e4ab72f213151c8111898c72090a1102ceccca4dfb1c9bc3d"
+  },
+  "controls": {
+    "nop": {
+      "summary": "runs/batch50-preflight/nl2-voluptuous/attempt-2/nop/summary.json",
+      "reused_frozen_baseline": true,
+      "reward": 0.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 1,
+        "tests": 0,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 0
+      }
+    },
+    "oracle": {
+      "summary": "runs/batch100-references/controls/b100-reference-t45/attempt-3/oracle/summary.json",
+      "reward": 1.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 0,
+        "tests": 152,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 152
+      }
+    }
+  },
+  "submitted_diffs": [
+    "CHANGELOG.md",
+    "COPYING",
+    "MANIFEST.in",
+    "README.md",
+    "pyproject.toml",
+    "setup.cfg",
+    "setup.py",
+    "voluptuous/__init__.py",
+    "voluptuous/error.py",
+    "voluptuous/humanize.py",
+    "voluptuous/py.typed",
+    "voluptuous/schema_builder.py",
+    "voluptuous/util.py",
+    "voluptuous/validators.py"
+  ],
+  "release_search_evidence": "runs/batch100-references/supplement-20261127/source-search.json"
+}

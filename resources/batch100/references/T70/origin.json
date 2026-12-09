@@ -1,0 +1,82 @@
+{
+  "display_id": "T70",
+  "task_id": "nl2-sortedcontainers",
+  "kind": "matched_upstream_release",
+  "adapted": false,
+  "origin": {
+    "status": "located",
+    "task_id": "nl2-sortedcontainers",
+    "name": "sortedcontainers",
+    "version": "2.4.0",
+    "modules": [
+      "sortedcontainers"
+    ],
+    "release": "https://pypi.org/project/sortedcontainers/2.4.0/",
+    "source": "https://files.pythonhosted.org/packages/e8/c4/ba2f8066cceb6f23394729afe52f3bf7adec04bf9ed2c820b39e19299111/sortedcontainers-2.4.0.tar.gz",
+    "sha256": "25caa5a06cc30b6b83d11423433f65d1f9d76c4c6a0c90e3379eaa43b9bfdb88",
+    "explicit_frozen_version": true,
+    "source_metadata": {
+      "Homepage": "http://www.grantjenks.com/docs/sortedcontainers/"
+    }
+  },
+  "production_files_before_packaging": {
+    "LICENSE": "1db7cae7fce6452e2e608e401a0f953e0133e4c2d75db69fb8ae851d2086f5b6",
+    "MANIFEST.in": "2c8bcb001cf85195f3a1521c58d1c63f53da3fc7f29bc752551e0e754c32fa31",
+    "README.rst": "9658943f2d67dfe6bdd50d9b5ec4ddb0ac34d5e2abbad6392936a663b8d2177a",
+    "setup.cfg": "1c473cbaee8da5fc46e7f0158794af5cea4414c34a3cf3f180c2001f5e38bd3e",
+    "setup.py": "411d9c239ff43a5af1ca13ebb209751432513ce31143b26ad5b4d0e27500cd0e",
+    "sortedcontainers/__init__.py": "5ff5f92ee463bdeefb2b0b8942b0d44aed13f39e7d61ca28c106c09e3b8ced31",
+    "sortedcontainers/sorteddict.py": "cdae4b9c43593063c89ff25912bd12d2d0d77c4b3126c7c49da9e1ea52e54d93",
+    "sortedcontainers/sortedlist.py": "af003574cf1c7b4f5e6f60cc8cb39f1e88a4842c7f45f9399ee13f352b1faf72",
+    "sortedcontainers/sortedset.py": "e51236094246326d62837f9d85b3abcc397c68fa8378f92824f428ab444e4bb3"
+  },
+  "archive_sha256": "57e07a69ddf81b6490962a8bdc06235c3397a436d9c290fc3aa79164eea3c3d3",
+  "status": "validated",
+  "model_calls": 0,
+  "attempt": 2,
+  "errors": [],
+  "solution": "resources/batch100/references/T70/solution",
+  "solution_sha256": {
+    "solve.sh": "1decf06ba44fa842064940e1b322e06d51989f3aafc25ed4b7c7abdb4e006492",
+    "upstream-production.tar.gz": "57e07a69ddf81b6490962a8bdc06235c3397a436d9c290fc3aa79164eea3c3d3"
+  },
+  "controls": {
+    "nop": {
+      "summary": "runs/batch100-references/controls/b100-reference-t70/attempt-2/nop/summary.json",
+      "reward": 0.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 1,
+        "tests": 9,
+        "failures": 0,
+        "errors": 9,
+        "skipped": 0,
+        "passed": 0
+      }
+    },
+    "oracle": {
+      "summary": "runs/batch100-references/controls/b100-reference-t70/attempt-2/oracle/summary.json",
+      "reward": 1.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 0,
+        "tests": 296,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 296
+      }
+    }
+  },
+  "submitted_diffs": [
+    "LICENSE",
+    "MANIFEST.in",
+    "README.rst",
+    "setup.cfg",
+    "setup.py",
+    "sortedcontainers/__init__.py",
+    "sortedcontainers/sorteddict.py",
+    "sortedcontainers/sortedlist.py",
+    "sortedcontainers/sortedset.py"
+  ]
+}

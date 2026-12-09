@@ -1,0 +1,687 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 353B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.12-slim
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [stage-0 1/2] FROM docker.io/library/python:3.12-slim@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b
+#4 resolve docker.io/library/python:3.12-slim@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b done
+#4 CACHED
+
+#5 [stage-0 2/2] RUN --mount=type=cache,id=agent-loop-batch100-wheels,target=/root/.cache/pip python -m pip install --retries 3 --timeout 35 'dvc[s3,ssh,gs,azure]==3.15.1' pytest==8.4.1 pytest-xdist pytest-mock pytest-timeout pytest-cov pytest-test-utils 'moto[s3]' mock pytest-benchmark pytest-lazy-fixtures
+#5 1.714 Collecting dvc==3.15.1 (from dvc[azure,gs,s3,ssh]==3.15.1)
+#5 3.522   Downloading dvc-3.15.1-py3-none-any.whl.metadata (17 kB)
+#5 3.750 Collecting pytest==8.4.1
+#5 3.751   Using cached pytest-8.4.1-py3-none-any.whl.metadata (7.7 kB)
+#5 4.085 Collecting pytest-xdist
+#5 4.086   Using cached pytest_xdist-3.8.0-py3-none-any.whl.metadata (3.0 kB)
+#5 4.324 Collecting pytest-mock
+#5 4.327   Using cached pytest_mock-3.17.0-py3-none-any.whl.metadata (3.9 kB)
+#5 4.531 Collecting pytest-timeout
+#5 4.534   Using cached pytest_timeout-2.4.0-py3-none-any.whl.metadata (20 kB)
+#5 4.802 Collecting pytest-cov
+#5 4.804   Using cached pytest_cov-7.1.0-py3-none-any.whl.metadata (32 kB)
+#5 4.926 Collecting pytest-test-utils
+#5 4.930   Using cached pytest_test_utils-0.1.0-py3-none-any.whl.metadata (987 bytes)
+#5 5.087 Collecting mock
+#5 5.091   Using cached mock-5.2.0-py3-none-any.whl.metadata (3.1 kB)
+#5 5.273 Collecting pytest-benchmark
+#5 5.275   Using cached pytest_benchmark-5.3.1-py3-none-any.whl.metadata (32 kB)
+#5 5.566 Collecting pytest-lazy-fixtures
+#5 5.573   Using cached pytest_lazy_fixtures-1.4.1-py3-none-any.whl.metadata (6.8 kB)
+#5 5.833 Collecting moto[s3]
+#5 5.834   Using cached moto-5.2.6-py3-none-any.whl.metadata (11 kB)
+#5 6.084 Collecting colorama>=0.3.9 (from dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 6.088   Using cached colorama-0.4.6-py2.py3-none-any.whl.metadata (17 kB)
+#5 6.407 Collecting configobj>=5.0.6 (from dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 6.411   Using cached configobj-5.0.9-py2.py3-none-any.whl.metadata (3.2 kB)
+#5 6.548 Collecting distro>=1.3 (from dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 6.551   Using cached distro-1.9.0-py3-none-any.whl.metadata (6.8 kB)
+#5 6.852 Collecting dpath<3,>=2.1.0 (from dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 6.857   Using cached dpath-2.2.0-py3-none-any.whl.metadata (15 kB)
+#5 7.134 Collecting dvc-data<2.14.0,>=2.13.1 (from dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 7.468   Downloading dvc_data-2.13.1-py3-none-any.whl.metadata (5.4 kB)
+#5 7.585 Collecting dvc-http>=2.29.0 (from dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 7.589   Using cached dvc_http-2.32.0-py3-none-any.whl.metadata (1.3 kB)
+#5 7.913 Collecting dvc-render<1,>=0.3.1 (from dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 8.178   Downloading dvc_render-0.7.0-py3-none-any.whl.metadata (6.4 kB)
+#5 8.355 Collecting dvc-studio-client<1,>=0.9.2 (from dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 8.358   Using cached dvc_studio_client-0.23.0-py3-none-any.whl.metadata (4.4 kB)
+#5 8.596 Collecting dvc-task<1,>=0.3.0 (from dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 8.598   Using cached dvc_task-0.40.2-py3-none-any.whl.metadata (10.0 kB)
+#5 8.733 Collecting flatten-dict<1,>=0.4.1 (from dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 8.735   Using cached flatten_dict-0.6.0-py3-none-any.whl.metadata (9.4 kB)
+#5 8.871 Collecting flufl.lock<8,>=5 (from dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 8.875   Using cached flufl.lock-7.1.1-py3-none-any.whl.metadata (3.3 kB)
+#5 9.121 Collecting funcy>=1.14 (from dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 9.125   Using cached funcy-2.1-py3-none-any.whl.metadata (6.3 kB)
+#5 9.237 Collecting grandalf<1,>=0.7 (from dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 9.240   Using cached grandalf-0.8-py3-none-any.whl.metadata (1.7 kB)
+#5 9.628 Collecting hydra-core>=1.1 (from dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 9.632   Using cached hydra_core-1.3.8-py3-none-any.whl.metadata (5.7 kB)
+#5 9.976 Collecting iterative-telemetry>=0.0.7 (from dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 9.979   Using cached iterative_telemetry-0.0.10-py3-none-any.whl.metadata (4.1 kB)
+#5 10.34 Collecting networkx>=2.5 (from dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 10.35   Using cached networkx-3.7-py3-none-any.whl.metadata (6.7 kB)
+#5 10.63 Collecting packaging>=19 (from dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 10.64   Using cached packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+#5 10.89 Collecting pathspec>=0.10.3 (from dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 10.89   Using cached pathspec-1.1.1-py3-none-any.whl.metadata (14 kB)
+#5 11.19 Collecting platformdirs<4,>=3.1.1 (from dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 11.20   Using cached platformdirs-3.11.0-py3-none-any.whl.metadata (11 kB)
+#5 11.63 Collecting psutil>=5.8 (from dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 11.64   Using cached psutil-7.2.2-cp36-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl.metadata (22 kB)
+#5 11.79 Collecting pydot>=1.2.4 (from dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 11.79   Using cached pydot-4.0.1-py3-none-any.whl.metadata (11 kB)
+#5 12.43 Collecting pygtrie>=2.3.2 (from dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 12.44   Using cached pygtrie-2.6.2-py3-none-any.whl.metadata (12 kB)
+#5 12.63 Collecting pyparsing>=2.4.7 (from dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 12.63   Using cached pyparsing-3.3.3-py3-none-any.whl.metadata (5.9 kB)
+#5 12.75 Collecting requests>=2.22 (from dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 12.76   Using cached requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+#5 13.10 Collecting rich>=12 (from dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 13.11   Using cached rich-15.0.0-py3-none-any.whl.metadata (18 kB)
+#5 13.33 Collecting ruamel.yaml>=0.17.11 (from dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 13.33   Using cached ruamel_yaml-0.19.1-py3-none-any.whl.metadata (16 kB)
+#5 13.58 Collecting scmrepo<2,>=1.2.1 (from dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 13.78   Downloading scmrepo-1.6.0-py3-none-any.whl.metadata (4.8 kB)
+#5 14.11 Collecting shortuuid>=0.5 (from dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 14.11   Using cached shortuuid-1.0.13-py3-none-any.whl.metadata (5.8 kB)
+#5 14.49 Collecting shtab<2,>=1.3.4 (from dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 14.49   Using cached shtab-1.13.0-py3-none-any.whl.metadata (7.6 kB)
+#5 14.60 Collecting tabulate>=0.8.7 (from dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 14.60   Using cached tabulate-0.10.0-py3-none-any.whl.metadata (40 kB)
+#5 14.86 Collecting tomlkit>=0.11.1 (from dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 14.86   Using cached tomlkit-0.15.3-py3-none-any.whl.metadata (3.4 kB)
+#5 14.98 Collecting tqdm<5,>=4.63.1 (from dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 14.98   Using cached tqdm-4.70.1-py3-none-any.whl.metadata (57 kB)
+#5 15.42 Collecting voluptuous>=0.11.7 (from dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 15.42   Using cached voluptuous-0.16.0-py3-none-any.whl.metadata (20 kB)
+#5 15.84 Collecting zc.lockfile>=1.2.1 (from dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 15.84   Using cached zc_lockfile-4.1-py3-none-any.whl.metadata (6.8 kB)
+#5 16.40 Collecting iniconfig>=1 (from pytest==8.4.1)
+#5 16.41   Using cached iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+#5 16.69 Collecting pluggy<2,>=1.5 (from pytest==8.4.1)
+#5 16.69   Using cached pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+#5 16.83 Collecting pygments>=2.7.2 (from pytest==8.4.1)
+#5 16.83   Using cached pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+#5 17.28 Collecting dvc-azure>=2.21.2 (from dvc[azure,gs,s3,ssh]==3.15.1)
+#5 17.28   Using cached dvc_azure-3.1.1-py3-none-any.whl.metadata (1.3 kB)
+#5 17.39 Collecting dvc-gs==2.22.1 (from dvc[azure,gs,s3,ssh]==3.15.1)
+#5 17.89   Downloading dvc_gs-2.22.1-py3-none-any.whl.metadata (2.1 kB)
+#5 18.29 Collecting dvc-s3==2.23.0 (from dvc[azure,gs,s3,ssh]==3.15.1)
+#5 18.54   Downloading dvc_s3-2.23.0-py3-none-any.whl.metadata (2.4 kB)
+#5 18.72 Collecting dvc-ssh<3,>=2.22.1 (from dvc[azure,gs,s3,ssh]==3.15.1)
+#5 19.17   Downloading dvc_ssh-2.22.2-py3-none-any.whl.metadata (2.1 kB)
+#5 19.34 Collecting gcsfs>=2022.11.0 (from dvc-gs==2.22.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 19.34   Using cached gcsfs-2026.10.1-py3-none-any.whl.metadata (4.6 kB)
+#5 19.47 Collecting s3fs>=2023.6.0 (from dvc-s3==2.23.0->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 19.47   Using cached s3fs-2026.9.0-py3-none-any.whl.metadata (1.2 kB)
+#5 19.62 Collecting aiobotocore>=2.5.0 (from aiobotocore[boto3]>=2.5.0->dvc-s3==2.23.0->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 19.62   Using cached aiobotocore-3.10.0-py3-none-any.whl.metadata (32 kB)
+#5 19.75 Collecting execnet>=2.1 (from pytest-xdist)
+#5 19.75   Using cached execnet-2.1.2-py3-none-any.whl.metadata (2.9 kB)
+#5 20.08 Collecting coverage>=7.10.6 (from coverage[toml]>=7.10.6->pytest-cov)
+#5 20.08   Using cached coverage-7.17.5-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl.metadata (8.3 kB)
+#5 20.38 Collecting boto3>=1.9.201 (from moto[s3])
+#5 20.38   Using cached boto3-1.44.12-py3-none-any.whl.metadata (6.6 kB)
+#5 20.69 Collecting botocore!=1.35.45,!=1.35.46,>=1.20.88 (from moto[s3])
+#5 20.69   Using cached botocore-1.44.12-py3-none-any.whl.metadata (5.6 kB)
+#5 20.85 Collecting cryptography>=35.0.0 (from moto[s3])
+#5 20.86   Using cached cryptography-50.0.2-cp311-abi3-manylinux_2_34_aarch64.whl.metadata (4.4 kB)
+#5 20.97 Collecting xmltodict (from moto[s3])
+#5 20.97   Using cached xmltodict-1.0.4-py3-none-any.whl.metadata (14 kB)
+#5 21.09 Collecting werkzeug!=2.2.0,!=2.2.1,>=0.5 (from moto[s3])
+#5 21.09   Using cached werkzeug-3.1.9-py3-none-any.whl.metadata (4.1 kB)
+#5 21.24 Collecting responses!=0.25.5,>=0.15.0 (from moto[s3])
+#5 21.24   Using cached responses-0.26.3-py3-none-any.whl.metadata (48 kB)
+#5 21.59 Collecting PyYAML>=5.1 (from moto[s3])
+#5 21.59   Using cached pyyaml-6.0.4-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl.metadata (2.3 kB)
+#5 21.73 Collecting py-partiql-parser==0.6.3 (from moto[s3])
+#5 21.73   Using cached py_partiql_parser-0.6.3-py2.py3-none-any.whl.metadata (2.9 kB)
+#5 21.91 Collecting py-cpuinfo2>=10.1 (from pytest-benchmark)
+#5 21.92   Using cached py_cpuinfo2-10.1.1-py3-none-any.whl.metadata (7.5 kB)
+#5 22.30 Collecting jmespath<2.0.0,>=0.7.1 (from boto3>=1.9.201->moto[s3])
+#5 22.30   Using cached jmespath-1.1.0-py3-none-any.whl.metadata (7.6 kB)
+#5 22.68 Collecting s3transfer<0.20.0,>=0.19.0 (from boto3>=1.9.201->moto[s3])
+#5 22.68   Using cached s3transfer-0.19.3-py3-none-any.whl.metadata (1.7 kB)
+#5 23.15 Collecting python-dateutil<3.0.0,>=2.1 (from botocore!=1.35.45,!=1.35.46,>=1.20.88->moto[s3])
+#5 23.16   Using cached python_dateutil-2.9.0.post0-py2.py3-none-any.whl.metadata (8.4 kB)
+#5 23.56 Collecting urllib3!=2.2.0,<3,>=1.25.4 (from botocore!=1.35.45,!=1.35.46,>=1.20.88->moto[s3])
+#5 23.56   Using cached urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)
+#5 23.81 Collecting cffi>=2.0.0 (from cryptography>=35.0.0->moto[s3])
+#5 23.81   Using cached cffi-2.1.1-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.whl.metadata (2.5 kB)
+#5 23.94 Collecting adlfs>=2023.12.0 (from dvc-azure>=2.21.2->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 23.94   Using cached adlfs-2026.8.0-py3-none-any.whl.metadata (7.6 kB)
+#5 24.11 Collecting azure-identity>=1.4.0 (from dvc-azure>=2.21.2->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 24.11   Using cached azure_identity-1.27.0-py3-none-any.whl.metadata (96 kB)
+#5 24.25 Collecting knack (from dvc-azure>=2.21.2->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 24.25   Using cached knack-0.14.0-py3-none-any.whl.metadata (5.4 kB)
+#5 24.42 Collecting dictdiffer>=0.8.1 (from dvc-data<2.14.0,>=2.13.1->dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 24.42   Using cached dictdiffer-0.10.0-py3-none-any.whl.metadata (2.9 kB)
+#5 24.73 Collecting dvc-objects<1,>=0.24.1 (from dvc-data<2.14.0,>=2.13.1->dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 24.91   Downloading dvc_objects-0.25.0-py3-none-any.whl.metadata (4.0 kB)
+#5 25.16 Collecting diskcache>=5.2.1 (from dvc-data<2.14.0,>=2.13.1->dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 25.16   Using cached diskcache-5.6.3-py3-none-any.whl.metadata (20 kB)
+#5 25.34 Collecting attrs>=21.3.0 (from dvc-data<2.14.0,>=2.13.1->dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 25.34   Using cached attrs-26.1.0-py3-none-any.whl.metadata (8.8 kB)
+#5 25.57 Collecting sqltrie<1,>=0.6.0 (from dvc-data<2.14.0,>=2.13.1->dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 25.58   Using cached sqltrie-0.11.3-py3-none-any.whl.metadata (3.5 kB)
+#5 25.75 Collecting fsspec[http] (from dvc-http>=2.29.0->dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 25.75   Using cached fsspec-2026.9.0-py3-none-any.whl.metadata (10 kB)
+#5 26.00 Collecting aiohttp-retry>=2.5.0 (from dvc-http>=2.29.0->dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 26.00   Using cached aiohttp_retry-2.9.1-py3-none-any.whl.metadata (8.8 kB)
+#5 26.13 Collecting sshfs>=2023.4.1 (from sshfs[bcrypt]>=2023.4.1->dvc-ssh<3,>=2.22.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 26.13   Using cached sshfs-2026.11.0-py3-none-any.whl.metadata (4.2 kB)
+#5 26.42 Collecting dulwich (from dvc-studio-client<1,>=0.9.2->dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 26.42   Using cached dulwich-1.2.22-cp312-cp312-manylinux_2_28_aarch64.whl.metadata (6.2 kB)
+#5 26.58 Collecting celery<6,>=5.3.0 (from dvc-task<1,>=0.3.0->dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 26.58   Using cached celery-5.7.0-py3-none-any.whl.metadata (23 kB)
+#5 26.79 Collecting kombu<6,>=5.3.0 (from dvc-task<1,>=0.3.0->dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 26.79   Using cached kombu-5.7.0-py3-none-any.whl.metadata (17 kB)
+#5 26.94 Collecting atpublic>=2.3 (from flufl.lock<8,>=5->dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 26.94   Using cached atpublic-9.0.0-py3-none-any.whl.metadata (2.6 kB)
+#5 27.09 Collecting omegaconf<2.4,>=2.2 (from hydra-core>=1.1->dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 27.09   Using cached omegaconf-2.3.1-py3-none-any.whl.metadata (4.5 kB)
+#5 27.22 Collecting antlr4-python3-runtime==4.9.* (from hydra-core>=1.1->dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 27.22   Using cached antlr4-python3-runtime-4.9.3.tar.gz (117 kB)
+#5 27.25   Installing build dependencies: started
+#5 28.37   Installing build dependencies: finished with status 'done'
+#5 28.37   Getting requirements to build wheel: started
+#5 28.46   Getting requirements to build wheel: finished with status 'done'
+#5 28.47   Preparing metadata (pyproject.toml): started
+#5 28.53   Preparing metadata (pyproject.toml): finished with status 'done'
+#5 28.66 Collecting appdirs (from iterative-telemetry>=0.0.7->dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 28.66   Using cached appdirs-1.4.4-py2.py3-none-any.whl.metadata (9.0 kB)
+#5 28.85 Collecting filelock (from iterative-telemetry>=0.0.7->dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 28.86   Using cached filelock-4.3.1-py3-none-any.whl.metadata (2.3 kB)
+#5 29.08 Collecting charset_normalizer<4,>=2 (from requests>=2.22->dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 29.08   Using cached charset_normalizer-3.5.3-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl.metadata (43 kB)
+#5 29.29 Collecting idna<4,>=2.5 (from requests>=2.22->dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 29.29   Using cached idna-3.20-py3-none-any.whl.metadata (7.2 kB)
+#5 29.53 Collecting certifi>=2023.5.7 (from requests>=2.22->dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 29.53   Using cached certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+#5 29.68 Collecting markdown-it-py>=2.2.0 (from rich>=12->dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 29.68   Using cached markdown_it_py-4.3.0-py3-none-any.whl.metadata (7.9 kB)
+#5 29.86 Collecting gitpython>3 (from scmrepo<2,>=1.2.1->dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 29.86   Using cached gitpython-3.2.1-py3-none-any.whl.metadata (13 kB)
+#5 30.06 Collecting pygit2>=1.13.3 (from scmrepo<2,>=1.2.1->dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 30.06   Using cached pygit2-1.21.0-cp312-cp312-manylinux_2_26_aarch64.manylinux_2_28_aarch64.whl.metadata (3.7 kB)
+#5 30.24 Collecting asyncssh<3,>=2.13.1 (from scmrepo<2,>=1.2.1->dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 30.24   Using cached asyncssh-2.24.1-py3-none-any.whl.metadata (9.8 kB)
+#5 30.25 INFO: pip is looking at multiple versions of scmrepo to determine which version is compatible with other requirements. This could take a while.
+#5 30.25 Collecting scmrepo<2,>=1.2.1 (from dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 30.55   Downloading scmrepo-1.5.0-py3-none-any.whl.metadata (5.6 kB)
+#5 30.74   Downloading scmrepo-1.4.1-py3-none-any.whl.metadata (5.5 kB)
+#5 30.95 Collecting markupsafe>=2.1.1 (from werkzeug!=2.2.0,!=2.2.1,>=0.5->moto[s3])
+#5 30.95   Using cached markupsafe-3.0.4-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl.metadata (2.7 kB)
+#5 31.08 Collecting azure-core<2.0.0,>=1.28.0 (from adlfs>=2023.12.0->dvc-azure>=2.21.2->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 31.08   Using cached azure_core-1.41.0-py3-none-any.whl.metadata (49 kB)
+#5 31.22 Collecting azure-storage-blob>=12.17.0 (from azure-storage-blob[aio]>=12.17.0->adlfs>=2023.12.0->dvc-azure>=2.21.2->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 31.22   Using cached azure_storage_blob-12.31.1-py3-none-any.whl.metadata (26 kB)
+#5 31.90 Collecting aiohttp<4.0.0,>=3.14.0 (from aiobotocore>=2.5.0->aiobotocore[boto3]>=2.5.0->dvc-s3==2.23.0->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 31.90   Using cached aiohttp-3.14.5-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl.metadata (8.3 kB)
+#5 32.11 Collecting aioitertools<1.0.0,>=0.5.1 (from aiobotocore>=2.5.0->aiobotocore[boto3]>=2.5.0->dvc-s3==2.23.0->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 32.11   Using cached aioitertools-0.13.0-py3-none-any.whl.metadata (3.3 kB)
+#5 32.23 INFO: pip is looking at multiple versions of aiobotocore to determine which version is compatible with other requirements. This could take a while.
+#5 32.23 Collecting aiobotocore>=2.5.0 (from aiobotocore[boto3]>=2.5.0->dvc-s3==2.23.0->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 32.23   Using cached aiobotocore-3.9.2-py3-none-any.whl.metadata (32 kB)
+#5 32.31   Using cached aiobotocore-3.9.1-py3-none-any.whl.metadata (31 kB)
+#5 32.41   Using cached aiobotocore-3.9.0-py3-none-any.whl.metadata (30 kB)
+#5 32.51   Using cached aiobotocore-3.8.0-py3-none-any.whl.metadata (29 kB)
+#5 32.61   Using cached aiobotocore-3.7.0-py3-none-any.whl.metadata (28 kB)
+#5 32.72   Using cached aiobotocore-3.6.0-py3-none-any.whl.metadata (27 kB)
+#5 32.72   Using cached aiobotocore-3.5.0-py3-none-any.whl.metadata (27 kB)
+#5 32.84 INFO: pip is still looking at multiple versions of aiobotocore to determine which version is compatible with other requirements. This could take a while.
+#5 32.84   Using cached aiobotocore-3.4.0-py3-none-any.whl.metadata (27 kB)
+#5 32.88   Using cached aiobotocore-3.3.0-py3-none-any.whl.metadata (26 kB)
+#5 32.98   Using cached aiobotocore-3.2.1-py3-none-any.whl.metadata (26 kB)
+#5 33.09   Using cached aiobotocore-3.2.0-py3-none-any.whl.metadata (26 kB)
+#5 33.20   Using cached aiobotocore-3.1.3-py3-none-any.whl.metadata (26 kB)
+#5 33.30 INFO: This is taking longer than usual. You might need to provide the dependency resolver with stricter constraints to reduce runtime. See https://pip.pypa.io/warnings/backtracking for guidance. If you want to abort this run, press Ctrl + C.
+#5 33.30   Using cached aiobotocore-3.1.2-py3-none-any.whl.metadata (26 kB)
+#5 33.40   Using cached aiobotocore-3.1.1-py3-none-any.whl.metadata (26 kB)
+#5 33.49   Using cached aiobotocore-3.1.0-py3-none-any.whl.metadata (26 kB)
+#5 33.60   Using cached aiobotocore-3.0.0-py3-none-any.whl.metadata (25 kB)
+#5 33.69   Using cached aiobotocore-2.26.0-py3-none-any.whl.metadata (25 kB)
+#5 33.78   Using cached aiobotocore-2.25.2-py3-none-any.whl.metadata (25 kB)
+#5 33.89   Using cached aiobotocore-2.25.1-py3-none-any.whl.metadata (25 kB)
+#5 33.98   Using cached aiobotocore-2.25.0-py3-none-any.whl.metadata (25 kB)
+#5 34.10   Using cached aiobotocore-2.24.3-py3-none-any.whl.metadata (25 kB)
+#5 34.19   Using cached aiobotocore-2.24.2-py3-none-any.whl.metadata (25 kB)
+#5 34.28   Using cached aiobotocore-2.24.1-py3-none-any.whl.metadata (25 kB)
+#5 34.38   Using cached aiobotocore-2.24.0-py3-none-any.whl.metadata (25 kB)
+#5 34.38   Using cached aiobotocore-2.23.2-py3-none-any.whl.metadata (25 kB)
+#5 34.44   Using cached aiobotocore-2.23.1-py3-none-any.whl.metadata (25 kB)
+#5 34.49   Using cached aiobotocore-2.23.0-py3-none-any.whl.metadata (24 kB)
+#5 34.60   Using cached aiobotocore-2.22.0-py3-none-any.whl.metadata (24 kB)
+#5 34.70   Using cached aiobotocore-2.21.1-py3-none-any.whl.metadata (24 kB)
+#5 34.79   Using cached aiobotocore-2.21.0-py3-none-any.whl.metadata (24 kB)
+#5 34.79   Using cached aiobotocore-2.20.0-py3-none-any.whl.metadata (23 kB)
+#5 34.86   Using cached aiobotocore-2.19.0-py3-none-any.whl.metadata (23 kB)
+#5 34.93   Using cached aiobotocore-2.18.0-py3-none-any.whl.metadata (23 kB)
+#5 34.99   Using cached aiobotocore-2.17.0-py3-none-any.whl.metadata (23 kB)
+#5 35.08   Using cached aiobotocore-2.16.1-py3-none-any.whl.metadata (23 kB)
+#5 35.18   Using cached aiobotocore-2.16.0-py3-none-any.whl.metadata (23 kB)
+#5 35.27   Using cached aiobotocore-2.15.2-py3-none-any.whl.metadata (23 kB)
+#5 35.36   Using cached aiobotocore-2.15.1-py3-none-any.whl.metadata (23 kB)
+#5 35.49   Using cached aiobotocore-2.15.0-py3-none-any.whl.metadata (23 kB)
+#5 35.58   Using cached aiobotocore-2.14.0-py3-none-any.whl.metadata (23 kB)
+#5 35.67   Using cached aiobotocore-2.13.3-py3-none-any.whl.metadata (22 kB)
+#5 35.77   Using cached aiobotocore-2.13.2-py3-none-any.whl.metadata (22 kB)
+#5 35.86   Using cached aiobotocore-2.13.1-py3-none-any.whl.metadata (22 kB)
+#5 35.87   Using cached aiobotocore-2.13.0-py3-none-any.whl.metadata (21 kB)
+#5 35.95   Using cached aiobotocore-2.12.4-py3-none-any.whl.metadata (21 kB)
+#5 35.96   Using cached aiobotocore-2.12.3-py3-none-any.whl.metadata (21 kB)
+#5 36.03   Using cached aiobotocore-2.12.2-py3-none-any.whl.metadata (21 kB)
+#5 36.14   Using cached aiobotocore-2.12.1-py3-none-any.whl.metadata (21 kB)
+#5 36.14   Using cached aiobotocore-2.12.0-py3-none-any.whl.metadata (21 kB)
+#5 36.15   Using cached aiobotocore-2.11.2-py3-none-any.whl.metadata (21 kB)
+#5 36.26   Using cached aiobotocore-2.11.1-py3-none-any.whl.metadata (21 kB)
+#5 36.36   Using cached aiobotocore-2.11.0-py3-none-any.whl.metadata (21 kB)
+#5 36.44   Using cached aiobotocore-2.10.0-py3-none-any.whl.metadata (20 kB)
+#5 36.45   Using cached aiobotocore-2.9.1-py3-none-any.whl.metadata (20 kB)
+#5 36.54   Using cached aiobotocore-2.9.0-py3-none-any.whl.metadata (20 kB)
+#5 36.55   Using cached aiobotocore-2.8.0-py3-none-any.whl.metadata (20 kB)
+#5 36.64   Using cached aiobotocore-2.7.0-py3-none-any.whl.metadata (20 kB)
+#5 36.73   Using cached aiobotocore-2.6.0-py3-none-any.whl.metadata (19 kB)
+#5 36.79   Using cached aiobotocore-2.5.4-py3-none-any.whl.metadata (19 kB)
+#5 36.79   Using cached aiobotocore-2.5.3-py3-none-any.whl.metadata (19 kB)
+#5 36.79   Using cached aiobotocore-2.5.2-py3-none-any.whl.metadata (19 kB)
+#5 36.88   Using cached aiobotocore-2.5.1-py3-none-any.whl.metadata (19 kB)
+#5 36.89   Using cached aiobotocore-2.5.0-py3-none-any.whl.metadata (19 kB)
+#5 36.99 Collecting boto3>=1.9.201 (from moto[s3])
+#5 36.99   Using cached boto3-1.44.11-py3-none-any.whl.metadata (6.6 kB)
+#5 41.72   Using cached boto3-1.44.10-py3-none-any.whl.metadata (6.6 kB)
+#5 43.92   Using cached boto3-1.44.9-py3-none-any.whl.metadata (6.6 kB)
+#5 48.46   Using cached boto3-1.44.8-py3-none-any.whl.metadata (6.6 kB)
+#5 53.25   Using cached boto3-1.44.7-py3-none-any.whl.metadata (6.6 kB)
+#5 55.43   Using cached boto3-1.44.6-py3-none-any.whl.metadata (6.6 kB)
+#5 58.67   Using cached boto3-1.44.5-py3-none-any.whl.metadata (6.6 kB)
+#5 63.11   Using cached boto3-1.44.4-py3-none-any.whl.metadata (6.6 kB)
+#5 67.74   Using cached boto3-1.44.3-py3-none-any.whl.metadata (6.6 kB)
+#5 72.32   Using cached boto3-1.44.2-py3-none-any.whl.metadata (6.6 kB)
+#5 76.85   Using cached boto3-1.44.1-py3-none-any.whl.metadata (6.6 kB)
+#5 81.39   Using cached boto3-1.44.0-py3-none-any.whl.metadata (6.6 kB)
+#5 85.69   Using cached boto3-1.43.127-py3-none-any.whl.metadata (6.6 kB)
+#5 85.80 Collecting botocore!=1.35.45,!=1.35.46,>=1.20.88 (from moto[s3])
+#5 85.80   Using cached botocore-1.43.127-py3-none-any.whl.metadata (5.6 kB)
+#5 90.32 Collecting boto3>=1.9.201 (from moto[s3])
+#5 90.32   Using cached boto3-1.43.126-py3-none-any.whl.metadata (6.6 kB)
+#5 94.64   Using cached boto3-1.43.125-py3-none-any.whl.metadata (6.6 kB)
+#5 99.43   Using cached boto3-1.43.124-py3-none-any.whl.metadata (6.6 kB)
+#5 103.9   Using cached boto3-1.43.123-py3-none-any.whl.metadata (6.6 kB)
+#5 108.3   Using cached boto3-1.43.122-py3-none-any.whl.metadata (6.6 kB)
+#5 111.3   Using cached boto3-1.43.121-py3-none-any.whl.metadata (6.6 kB)
+#5 115.8   Using cached boto3-1.43.120-py3-none-any.whl.metadata (6.6 kB)
+#5 120.2   Using cached boto3-1.43.119-py3-none-any.whl.metadata (6.6 kB)
+#5 122.3   Using cached boto3-1.43.118-py3-none-any.whl.metadata (6.6 kB)
+#5 126.7   Using cached boto3-1.43.117-py3-none-any.whl.metadata (6.6 kB)
+#5 126.9 Collecting botocore!=1.35.45,!=1.35.46,>=1.20.88 (from moto[s3])
+#5 126.9   Using cached botocore-1.43.117-py3-none-any.whl.metadata (5.6 kB)
+#5 127.1 Collecting multidict<8.0.0,>=6.0.0 (from aiobotocore>=2.5.0->aiobotocore[boto3]>=2.5.0->dvc-s3==2.23.0->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 127.1   Using cached multidict-7.2.1-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl.metadata (6.1 kB)
+#5 127.4 Collecting wrapt<3.0.0,>=1.10.10 (from aiobotocore>=2.5.0->aiobotocore[boto3]>=2.5.0->dvc-s3==2.23.0->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 127.4   Using cached wrapt-2.5.2-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl.metadata (7.6 kB)
+#5 127.8 WARNING: aiobotocore 3.10.0 does not provide the extra 'boto3'
+#5 127.9 Collecting typing_extensions>=4.0.0 (from asyncssh<3,>=2.13.1->scmrepo<2,>=1.2.1->dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 127.9   Using cached typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+#5 128.1 Collecting msal>=1.39.0 (from azure-identity>=1.4.0->dvc-azure>=2.21.2->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 128.1   Using cached msal-1.39.0-py3-none-any.whl.metadata (11 kB)
+#5 128.7 Collecting msal-extensions>=1.2.0 (from azure-identity>=1.4.0->dvc-azure>=2.21.2->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 128.7   Using cached msal_extensions-1.3.1-py3-none-any.whl.metadata (7.8 kB)
+#5 128.9 Collecting billiard>=4.3.2 (from celery<6,>=5.3.0->dvc-task<1,>=0.3.0->dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 128.9   Using cached billiard-4.3.2-py3-none-any.whl.metadata (5.0 kB)
+#5 129.1 Collecting vine<6.0,>=5.1.0 (from celery<6,>=5.3.0->dvc-task<1,>=0.3.0->dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 129.2   Using cached vine-5.1.0-py3-none-any.whl.metadata (2.7 kB)
+#5 129.3 Collecting click<9.0,>=8.3.1 (from celery<6,>=5.3.0->dvc-task<1,>=0.3.0->dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 129.3   Using cached click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+#5 129.4 Collecting click-didyoumean>=0.3.1 (from celery<6,>=5.3.0->dvc-task<1,>=0.3.0->dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 129.4   Using cached click_didyoumean-0.3.1-py3-none-any.whl.metadata (3.9 kB)
+#5 129.5 Collecting click-repl>=0.4.1 (from celery<6,>=5.3.0->dvc-task<1,>=0.3.0->dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 129.5   Using cached click_repl-0.4.1-py3-none-any.whl.metadata (3.7 kB)
+#5 129.7 Collecting click-plugins>=1.1.1.2 (from celery<6,>=5.3.0->dvc-task<1,>=0.3.0->dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 129.7   Using cached click_plugins-1.1.1.2-py2.py3-none-any.whl.metadata (6.5 kB)
+#5 129.8 Collecting tzlocal (from celery<6,>=5.3.0->dvc-task<1,>=0.3.0->dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 129.8   Using cached tzlocal-5.4.5-py3-none-any.whl.metadata (7.7 kB)
+#5 129.9 Collecting six>=1.5 (from python-dateutil<3.0.0,>=2.1->botocore!=1.35.45,!=1.35.46,>=1.20.88->moto[s3])
+#5 129.9   Using cached six-1.17.0-py2.py3-none-any.whl.metadata (1.7 kB)
+#5 130.1 Collecting pycparser (from cffi>=2.0.0->cryptography>=35.0.0->moto[s3])
+#5 130.1   Using cached pycparser-3.12-py3-none-any.whl.metadata (9.7 kB)
+#5 130.3 Collecting decorator>4.1.2 (from gcsfs>=2022.11.0->dvc-gs==2.22.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 130.3   Using cached decorator-5.3.2-py3-none-any.whl.metadata (4.1 kB)
+#5 130.6 Collecting google-auth-oauthlib (from gcsfs>=2022.11.0->dvc-gs==2.22.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 130.6   Using cached google_auth_oauthlib-1.5.0-py3-none-any.whl.metadata (2.6 kB)
+#5 131.2 Collecting google-auth>=1.2 (from gcsfs>=2022.11.0->dvc-gs==2.22.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 131.2   Using cached google_auth-2.63.1-py3-none-any.whl.metadata (6.0 kB)
+#5 131.4 Collecting google-cloud-storage-control (from gcsfs>=2022.11.0->dvc-gs==2.22.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 131.4   Using cached google_cloud_storage_control-1.17.0-py3-none-any.whl.metadata (9.8 kB)
+#5 131.8 Collecting google-cloud-storage>=3.14.1 (from gcsfs>=2022.11.0->dvc-gs==2.22.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 131.8   Using cached google_cloud_storage-3.17.2-py3-none-any.whl.metadata (14 kB)
+#5 132.0 Collecting gitdb<5,>=4.0.1 (from gitpython>3->scmrepo<2,>=1.2.1->dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 132.0   Using cached gitdb-4.0.12-py3-none-any.whl.metadata (1.2 kB)
+#5 132.3 Collecting amqp>=5.4.2 (from kombu<6,>=5.3.0->dvc-task<1,>=0.3.0->dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 132.3   Using cached amqp-5.4.2-py3-none-any.whl.metadata (9.4 kB)
+#5 132.5 Collecting mdurl~=0.1 (from markdown-it-py>=2.2.0->rich>=12->dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 132.5   Using cached mdurl-0.1.2-py3-none-any.whl.metadata (1.6 kB)
+#5 132.8 Collecting orjson (from sqltrie<1,>=0.6.0->dvc-data<2.14.0,>=2.13.1->dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 132.8   Using cached orjson-3.13.0-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl.metadata (42 kB)
+#5 133.3 Collecting argcomplete (from knack->dvc-azure>=2.21.2->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 133.3   Using cached argcomplete-3.8.0-py3-none-any.whl.metadata (16 kB)
+#5 133.5 Collecting aiohappyeyeballs>=2.5.0 (from aiohttp<4.0.0,>=3.14.0->aiobotocore>=2.5.0->aiobotocore[boto3]>=2.5.0->dvc-s3==2.23.0->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 133.5   Using cached aiohappyeyeballs-2.7.1-py3-none-any.whl.metadata (5.9 kB)
+#5 133.8 Collecting aiosignal>=1.4.0 (from aiohttp<4.0.0,>=3.14.0->aiobotocore>=2.5.0->aiobotocore[boto3]>=2.5.0->dvc-s3==2.23.0->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 133.8   Using cached aiosignal-1.4.0-py3-none-any.whl.metadata (3.7 kB)
+#5 134.0 Collecting frozenlist>=1.1.1 (from aiohttp<4.0.0,>=3.14.0->aiobotocore>=2.5.0->aiobotocore[boto3]>=2.5.0->dvc-s3==2.23.0->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 134.0   Using cached frozenlist-1.8.0-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl.metadata (20 kB)
+#5 134.2 Collecting propcache>=0.2.0 (from aiohttp<4.0.0,>=3.14.0->aiobotocore>=2.5.0->aiobotocore[boto3]>=2.5.0->dvc-s3==2.23.0->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 134.2   Using cached propcache-0.5.4-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl.metadata (25 kB)
+#5 134.5 Collecting yarl<2.0,>=1.25.1 (from aiohttp<4.0.0,>=3.14.0->aiobotocore>=2.5.0->aiobotocore[boto3]>=2.5.0->dvc-s3==2.23.0->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 134.5   Using cached yarl-1.25.1-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl.metadata (111 kB)
+#5 134.8 Collecting isodate>=0.6.1 (from azure-storage-blob>=12.17.0->azure-storage-blob[aio]>=12.17.0->adlfs>=2023.12.0->dvc-azure>=2.21.2->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 134.8   Using cached isodate-0.7.2-py3-none-any.whl.metadata (11 kB)
+#5 135.0 Collecting prompt_toolkit>=3.0.36 (from click-repl>=0.4.1->celery<6,>=5.3.0->dvc-task<1,>=0.3.0->dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 135.0   Using cached prompt_toolkit-3.0.53-py3-none-any.whl.metadata (6.4 kB)
+#5 135.2 Collecting smmap<6,>=3.0.1 (from gitdb<5,>=4.0.1->gitpython>3->scmrepo<2,>=1.2.1->dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 135.2   Using cached smmap-5.0.3-py3-none-any.whl.metadata (4.6 kB)
+#5 135.3 Collecting pyasn1-modules>=0.2.1 (from google-auth>=1.2->gcsfs>=2022.11.0->dvc-gs==2.22.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 135.3   Using cached pyasn1_modules-0.4.2-py3-none-any.whl.metadata (3.5 kB)
+#5 135.6 Collecting google-api-core<3.0.0,>=2.27.0 (from google-cloud-storage>=3.14.1->gcsfs>=2022.11.0->dvc-gs==2.22.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 135.6   Using cached google_api_core-2.44.0-py3-none-any.whl.metadata (3.2 kB)
+#5 135.8 Collecting google-cloud-core<3.0.0,>=2.4.2 (from google-cloud-storage>=3.14.1->gcsfs>=2022.11.0->dvc-gs==2.22.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 135.8   Using cached google_cloud_core-2.8.0-py3-none-any.whl.metadata (2.9 kB)
+#5 136.1 Collecting google-resumable-media<3.0.0,>=2.7.2 (from google-cloud-storage>=3.14.1->gcsfs>=2022.11.0->dvc-gs==2.22.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 136.1   Using cached google_resumable_media-2.11.0-py3-none-any.whl.metadata (2.3 kB)
+#5 136.4 Collecting google-crc32c<2.0.0,>=1.6.0 (from google-cloud-storage>=3.14.1->gcsfs>=2022.11.0->dvc-gs==2.22.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 136.4   Using cached google_crc32c-1.9.0-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.whl.metadata (2.2 kB)
+#5 136.6 Collecting PyJWT<3,>=1.0.0 (from PyJWT[crypto]<3,>=1.0.0->msal>=1.39.0->azure-identity>=1.4.0->dvc-azure>=2.21.2->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 136.6   Using cached pyjwt-2.15.1-py3-none-any.whl.metadata (3.5 kB)
+#5 137.0 Collecting bcrypt>=3.1.3 (from asyncssh[bcrypt]; extra == "bcrypt"->sshfs[bcrypt]>=2023.4.1->dvc-ssh<3,>=2.22.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 137.0   Using cached bcrypt-5.0.0-cp39-abi3-manylinux_2_34_aarch64.whl.metadata (10 kB)
+#5 137.2 Collecting requests-oauthlib>=0.7.0 (from google-auth-oauthlib->gcsfs>=2022.11.0->dvc-gs==2.22.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 137.2   Using cached requests_oauthlib-2.0.0-py2.py3-none-any.whl.metadata (11 kB)
+#5 137.7 Collecting grpcio<2.0.0,>=1.59.0 (from google-cloud-storage-control->gcsfs>=2022.11.0->dvc-gs==2.22.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 137.7   Using cached grpcio-1.85.4-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.whl.metadata (3.8 kB)
+#5 137.8 Collecting proto-plus<2.0.0,>=1.26.1 (from google-cloud-storage-control->gcsfs>=2022.11.0->dvc-gs==2.22.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 137.9   Using cached proto_plus-1.29.0-py3-none-any.whl.metadata (2.2 kB)
+#5 138.1 Collecting protobuf<8.0.0,>=6.33.5 (from google-cloud-storage-control->gcsfs>=2022.11.0->dvc-gs==2.22.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 138.1   Using cached protobuf-7.36.2-cp310-abi3-manylinux2014_aarch64.whl.metadata (595 bytes)
+#5 138.2 Collecting grpc-google-iam-v1<1.0.0,>=0.14.2 (from google-cloud-storage-control->gcsfs>=2022.11.0->dvc-gs==2.22.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 138.2   Using cached grpc_google_iam_v1-0.14.6-py3-none-any.whl.metadata (8.9 kB)
+#5 139.3 Collecting googleapis-common-protos<2.0.0,>=1.69.2 (from google-api-core<3.0.0,>=2.27.0->google-cloud-storage>=3.14.1->gcsfs>=2022.11.0->dvc-gs==2.22.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 139.3   Using cached googleapis_common_protos-1.76.0-py3-none-any.whl.metadata (8.5 kB)
+#5 139.4 Collecting opentelemetry-api<2.0.0,>=1.44.0 (from google-api-core<3.0.0,>=2.27.0->google-cloud-storage>=3.14.1->gcsfs>=2022.11.0->dvc-gs==2.22.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 139.4   Using cached opentelemetry_api-1.45.2-py3-none-any.whl.metadata (1.4 kB)
+#5 139.5 Collecting grpcio-status<2.0.0,>=1.59.0 (from google-api-core[grpc]<3.0.0,>=2.28.0->google-cloud-storage-control->gcsfs>=2022.11.0->dvc-gs==2.22.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 139.5   Using cached grpcio_status-1.85.4-py3-none-any.whl.metadata (1.3 kB)
+#5 139.9 Collecting wcwidth>=0.1.4 (from prompt_toolkit>=3.0.36->click-repl>=0.4.1->celery<6,>=5.3.0->dvc-task<1,>=0.3.0->dvc==3.15.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 139.9   Using cached wcwidth-0.9.5-cp310-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl.metadata (26 kB)
+#5 140.1 Collecting pyasn1<0.7.0,>=0.6.1 (from pyasn1-modules>=0.2.1->google-auth>=1.2->gcsfs>=2022.11.0->dvc-gs==2.22.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 140.1   Using cached pyasn1-0.6.5-py3-none-any.whl.metadata (8.4 kB)
+#5 140.2 Collecting oauthlib>=3.0.0 (from requests-oauthlib>=0.7.0->google-auth-oauthlib->gcsfs>=2022.11.0->dvc-gs==2.22.1->dvc[azure,gs,s3,ssh]==3.15.1)
+#5 140.2   Using cached oauthlib-4.0.1-py3-none-any.whl.metadata (8.6 kB)
+#5 140.8 Downloading dvc-3.15.1-py3-none-any.whl (420 kB)
+#5 146.1 Using cached pytest-8.4.1-py3-none-any.whl (365 kB)
+#5 153.7 Downloading dvc_gs-2.22.1-py3-none-any.whl (10 kB)
+#5 154.4 Downloading dvc_s3-2.23.0-py3-none-any.whl (12 kB)
+#5 154.4 Using cached pytest_xdist-3.8.0-py3-none-any.whl (46 kB)
+#5 154.4 Using cached pytest_mock-3.17.0-py3-none-any.whl (11 kB)
+#5 154.4 Using cached pytest_timeout-2.4.0-py3-none-any.whl (14 kB)
+#5 154.4 Using cached pytest_cov-7.1.0-py3-none-any.whl (22 kB)
+#5 154.4 Using cached pytest_test_utils-0.1.0-py3-none-any.whl (11 kB)
+#5 154.4 Using cached py_partiql_parser-0.6.3-py2.py3-none-any.whl (23 kB)
+#5 154.4 Using cached mock-5.2.0-py3-none-any.whl (31 kB)
+#5 154.4 Using cached pytest_benchmark-5.3.1-py3-none-any.whl (49 kB)
+#5 154.4 Using cached pytest_lazy_fixtures-1.4.1-py3-none-any.whl (10 kB)
+#5 154.4 Using cached boto3-1.43.117-py3-none-any.whl (140 kB)
+#5 154.5 Using cached moto-5.2.6-py3-none-any.whl (7.7 MB)
+#5 154.5 Using cached aiobotocore-3.10.0-py3-none-any.whl (102 kB)
+#5 154.5 Using cached botocore-1.43.117-py3-none-any.whl (16.1 MB)
+#5 154.6 Using cached colorama-0.4.6-py2.py3-none-any.whl (25 kB)
+#5 154.6 Using cached configobj-5.0.9-py2.py3-none-any.whl (35 kB)
+#5 154.6 Using cached coverage-7.17.5-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (266 kB)
+#5 154.6 Using cached cryptography-50.0.2-cp311-abi3-manylinux_2_34_aarch64.whl (4.7 MB)
+#5 154.6 Using cached distro-1.9.0-py3-none-any.whl (20 kB)
+#5 154.6 Using cached dpath-2.2.0-py3-none-any.whl (17 kB)
+#5 154.6 Using cached dvc_azure-3.1.1-py3-none-any.whl (13 kB)
+#5 155.3 Downloading dvc_data-2.13.1-py3-none-any.whl (66 kB)
+#5 155.4 Using cached dvc_http-2.32.0-py3-none-any.whl (12 kB)
+#5 156.2 Downloading dvc_render-0.7.0-py3-none-any.whl (19 kB)
+#5 157.1 Downloading dvc_ssh-2.22.2-py3-none-any.whl (14 kB)
+#5 157.2 Using cached dvc_studio_client-0.23.0-py3-none-any.whl (16 kB)
+#5 157.2 Using cached dvc_task-0.40.2-py3-none-any.whl (21 kB)
+#5 157.2 Using cached execnet-2.1.2-py3-none-any.whl (40 kB)
+#5 157.2 Using cached flatten_dict-0.6.0-py3-none-any.whl (11 kB)
+#5 157.2 Using cached flufl.lock-7.1.1-py3-none-any.whl (11 kB)
+#5 157.2 Using cached funcy-2.1-py3-none-any.whl (29 kB)
+#5 157.2 Using cached grandalf-0.8-py3-none-any.whl (41 kB)
+#5 157.2 Using cached hydra_core-1.3.8-py3-none-any.whl (168 kB)
+#5 157.2 Using cached iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+#5 157.2 Using cached iterative_telemetry-0.0.10-py3-none-any.whl (10 kB)
+#5 157.2 Using cached networkx-3.7-py3-none-any.whl (2.1 MB)
+#5 157.2 Using cached packaging-26.4-py3-none-any.whl (140 kB)
+#5 157.2 Using cached pathspec-1.1.1-py3-none-any.whl (57 kB)
+#5 157.2 Using cached platformdirs-3.11.0-py3-none-any.whl (17 kB)
+#5 157.2 Using cached pluggy-1.7.0-py3-none-any.whl (27 kB)
+#5 157.2 Using cached psutil-7.2.2-cp36-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (156 kB)
+#5 157.2 Using cached py_cpuinfo2-10.1.1-py3-none-any.whl (23 kB)
+#5 157.2 Using cached pydot-4.0.1-py3-none-any.whl (37 kB)
+#5 157.2 Using cached pygments-2.21.0-py3-none-any.whl (1.3 MB)
+#5 157.2 Using cached pygtrie-2.6.2-py3-none-any.whl (33 kB)
+#5 157.3 Using cached pyparsing-3.3.3-py3-none-any.whl (126 kB)
+#5 157.3 Using cached pyyaml-6.0.4-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (814 kB)
+#5 157.3 Using cached requests-2.34.2-py3-none-any.whl (73 kB)
+#5 157.3 Using cached responses-0.26.3-py3-none-any.whl (36 kB)
+#5 157.3 Using cached rich-15.0.0-py3-none-any.whl (310 kB)
+#5 157.3 Using cached ruamel_yaml-0.19.1-py3-none-any.whl (118 kB)
+#5 157.6 Downloading scmrepo-1.4.1-py3-none-any.whl (58 kB)
+#5 157.8 Using cached shortuuid-1.0.13-py3-none-any.whl (10 kB)
+#5 157.8 Using cached shtab-1.13.0-py3-none-any.whl (22 kB)
+#5 157.8 Using cached tabulate-0.10.0-py3-none-any.whl (39 kB)
+#5 157.8 Using cached tomlkit-0.15.3-py3-none-any.whl (55 kB)
+#5 157.8 Using cached tqdm-4.70.1-py3-none-any.whl (80 kB)
+#5 157.8 Using cached voluptuous-0.16.0-py3-none-any.whl (31 kB)
+#5 157.8 Using cached werkzeug-3.1.9-py3-none-any.whl (228 kB)
+#5 157.8 Using cached zc_lockfile-4.1-py3-none-any.whl (9.2 kB)
+#5 157.8 Using cached xmltodict-1.0.4-py3-none-any.whl (13 kB)
+#5 157.8 Using cached adlfs-2026.8.0-py3-none-any.whl (46 kB)
+#5 157.8 Using cached aiohttp_retry-2.9.1-py3-none-any.whl (10.0 kB)
+#5 157.8 Using cached asyncssh-2.24.1-py3-none-any.whl (382 kB)
+#5 157.8 Using cached atpublic-9.0.0-py3-none-any.whl (11 kB)
+#5 157.8 Using cached attrs-26.1.0-py3-none-any.whl (67 kB)
+#5 157.8 Using cached azure_identity-1.27.0-py3-none-any.whl (203 kB)
+#5 157.8 Using cached celery-5.7.0-py3-none-any.whl (519 kB)
+#5 157.8 Using cached python_dateutil-2.9.0.post0-py2.py3-none-any.whl (229 kB)
+#5 157.8 Using cached certifi-2026.11.20-py3-none-any.whl (127 kB)
+#5 157.8 Using cached cffi-2.1.1-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.whl (222 kB)
+#5 157.8 Using cached charset_normalizer-3.5.3-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (239 kB)
+#5 157.8 Using cached dictdiffer-0.10.0-py3-none-any.whl (16 kB)
+#5 157.8 Using cached diskcache-5.6.3-py3-none-any.whl (45 kB)
+#5 157.8 Using cached dulwich-1.2.22-cp312-cp312-manylinux_2_28_aarch64.whl (1.6 MB)
+#5 158.4 Downloading dvc_objects-0.25.0-py3-none-any.whl (37 kB)
+#5 158.6 Using cached fsspec-2026.9.0-py3-none-any.whl (221 kB)
+#5 158.7 Using cached gcsfs-2026.10.1-py3-none-any.whl (88 kB)
+#5 158.7 Using cached gitpython-3.2.1-py3-none-any.whl (231 kB)
+#5 158.7 Using cached idna-3.20-py3-none-any.whl (69 kB)
+#5 158.7 Using cached jmespath-1.1.0-py3-none-any.whl (20 kB)
+#5 158.7 Using cached kombu-5.7.0-py3-none-any.whl (266 kB)
+#5 158.7 Using cached vine-5.1.0-py3-none-any.whl (9.6 kB)
+#5 158.7 Using cached markdown_it_py-4.3.0-py3-none-any.whl (96 kB)
+#5 158.7 Using cached markupsafe-3.0.4-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (24 kB)
+#5 158.7 Using cached omegaconf-2.3.1-py3-none-any.whl (79 kB)
+#5 158.7 Using cached pygit2-1.21.0-cp312-cp312-manylinux_2_26_aarch64.manylinux_2_28_aarch64.whl (5.2 MB)
+#5 158.7 Using cached s3fs-2026.9.0-py3-none-any.whl (33 kB)
+#5 158.7 Using cached s3transfer-0.19.3-py3-none-any.whl (90 kB)
+#5 158.7 Using cached sqltrie-0.11.3-py3-none-any.whl (17 kB)
+#5 158.7 Using cached sshfs-2026.11.0-py3-none-any.whl (17 kB)
+#5 158.7 Using cached urllib3-2.8.0-py3-none-any.whl (135 kB)
+#5 158.7 Using cached appdirs-1.4.4-py2.py3-none-any.whl (9.6 kB)
+#5 158.7 Using cached filelock-4.3.1-py3-none-any.whl (244 kB)
+#5 158.7 Using cached knack-0.14.0-py3-none-any.whl (61 kB)
+#5 158.7 Using cached aiohttp-3.14.5-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (1.9 MB)
+#5 158.7 Using cached aioitertools-0.13.0-py3-none-any.whl (24 kB)
+#5 158.7 Using cached amqp-5.4.2-py3-none-any.whl (51 kB)
+#5 158.7 Using cached azure_core-1.41.0-py3-none-any.whl (220 kB)
+#5 158.7 Using cached azure_storage_blob-12.31.1-py3-none-any.whl (455 kB)
+#5 158.7 Using cached billiard-4.3.2-py3-none-any.whl (90 kB)
+#5 158.7 Using cached click-8.5.1-py3-none-any.whl (126 kB)
+#5 158.7 Using cached click_didyoumean-0.3.1-py3-none-any.whl (3.6 kB)
+#5 158.7 Using cached click_plugins-1.1.1.2-py2.py3-none-any.whl (11 kB)
+#5 158.7 Using cached click_repl-0.4.1-py3-none-any.whl (14 kB)
+#5 158.7 Using cached decorator-5.3.2-py3-none-any.whl (11 kB)
+#5 158.7 Using cached gitdb-4.0.12-py3-none-any.whl (62 kB)
+#5 158.7 Using cached google_auth-2.63.1-py3-none-any.whl (271 kB)
+#5 158.7 Using cached google_cloud_storage-3.17.2-py3-none-any.whl (346 kB)
+#5 158.7 Using cached mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+#5 158.7 Using cached msal-1.39.0-py3-none-any.whl (131 kB)
+#5 158.7 Using cached msal_extensions-1.3.1-py3-none-any.whl (20 kB)
+#5 158.7 Using cached multidict-7.2.1-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (506 kB)
+#5 158.7 Using cached six-1.17.0-py2.py3-none-any.whl (11 kB)
+#5 158.7 Using cached typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+#5 158.7 Using cached wrapt-2.5.2-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (250 kB)
+#5 158.7 Using cached argcomplete-3.8.0-py3-none-any.whl (45 kB)
+#5 158.7 Using cached google_auth_oauthlib-1.5.0-py3-none-any.whl (20 kB)
+#5 158.7 Using cached google_cloud_storage_control-1.17.0-py3-none-any.whl (115 kB)
+#5 158.7 Using cached orjson-3.13.0-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl (129 kB)
+#5 158.7 Using cached pycparser-3.12-py3-none-any.whl (62 kB)
+#5 158.7 Using cached tzlocal-5.4.5-py3-none-any.whl (18 kB)
+#5 158.7 Using cached aiohappyeyeballs-2.7.1-py3-none-any.whl (15 kB)
+#5 158.7 Using cached aiosignal-1.4.0-py3-none-any.whl (7.5 kB)
+#5 158.7 Using cached bcrypt-5.0.0-cp39-abi3-manylinux_2_34_aarch64.whl (275 kB)
+#5 158.7 Using cached frozenlist-1.8.0-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (243 kB)
+#5 158.7 Using cached google_api_core-2.44.0-py3-none-any.whl (225 kB)
+#5 158.7 Using cached google_cloud_core-2.8.0-py3-none-any.whl (31 kB)
+#5 158.7 Using cached google_crc32c-1.9.0-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.whl (37 kB)
+#5 158.7 Using cached google_resumable_media-2.11.0-py3-none-any.whl (81 kB)
+#5 158.7 Using cached grpc_google_iam_v1-0.14.6-py3-none-any.whl (33 kB)
+#5 158.7 Using cached grpcio-1.85.4-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.whl (7.2 MB)
+#5 158.8 Using cached isodate-0.7.2-py3-none-any.whl (22 kB)
+#5 158.8 Using cached prompt_toolkit-3.0.53-py3-none-any.whl (392 kB)
+#5 158.8 Using cached propcache-0.5.4-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (251 kB)
+#5 158.8 Using cached proto_plus-1.29.0-py3-none-any.whl (50 kB)
+#5 158.8 Using cached protobuf-7.36.2-cp310-abi3-manylinux2014_aarch64.whl (344 kB)
+#5 158.8 Using cached pyasn1_modules-0.4.2-py3-none-any.whl (181 kB)
+#5 158.8 Using cached pyjwt-2.15.1-py3-none-any.whl (33 kB)
+#5 158.8 Using cached requests_oauthlib-2.0.0-py2.py3-none-any.whl (24 kB)
+#5 158.8 Using cached smmap-5.0.3-py3-none-any.whl (24 kB)
+#5 158.8 Using cached yarl-1.25.1-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (115 kB)
+#5 158.8 Using cached googleapis_common_protos-1.76.0-py3-none-any.whl (307 kB)
+#5 158.8 Using cached grpcio_status-1.85.4-py3-none-any.whl (14 kB)
+#5 158.8 Using cached oauthlib-4.0.1-py3-none-any.whl (161 kB)
+#5 158.8 Using cached opentelemetry_api-1.45.2-py3-none-any.whl (60 kB)
+#5 158.8 Using cached pyasn1-0.6.5-py3-none-any.whl (84 kB)
+#5 158.8 Using cached wcwidth-0.9.5-cp310-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl (826 kB)
+#5 158.8 
+#5 158.8 [notice] A new release of pip is available: 25.0.1 -> 26.3
+#5 158.8 [notice] To update, run: pip install --upgrade pip
+#5 158.8 ERROR: THESE PACKAGES DO NOT MATCH THE HASHES FROM THE REQUIREMENTS FILE. If you have updated the package versions, please update the hashes. Otherwise, examine the package contents carefully; someone may have tampered with them.
+#5 158.8     unknown package:
+#5 158.8         Expected sha256 3462db93f176c801571d293de20acc120e1e5c5e2b0d02df43c22a5e39eb4eb8
+#5 158.8              Got        ea95af30b588b15e84f8337f86f71d63f272d705658fd539baa5946ba7f4d2cb
+#5 158.8 
+#5 ERROR: process "/bin/sh -c python -m pip install --retries 3 --timeout 35 'dvc[s3,ssh,gs,azure]==3.15.1' pytest==8.4.1 pytest-xdist pytest-mock pytest-timeout pytest-cov pytest-test-utils 'moto[s3]' mock pytest-benchmark pytest-lazy-fixtures" did not complete successfully: exit code: 1
+------
+ > [stage-0 2/2] RUN --mount=type=cache,id=agent-loop-batch100-wheels,target=/root/.cache/pip python -m pip install --retries 3 --timeout 35 'dvc[s3,ssh,gs,azure]==3.15.1' pytest==8.4.1 pytest-xdist pytest-mock pytest-timeout pytest-cov pytest-test-utils 'moto[s3]' mock pytest-benchmark pytest-lazy-fixtures:
+158.8 Using cached pyasn1-0.6.5-py3-none-any.whl (84 kB)
+158.8 Using cached wcwidth-0.9.5-cp310-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl (826 kB)
+158.8 
+158.8 [notice] A new release of pip is available: 25.0.1 -> 26.3
+158.8 [notice] To update, run: pip install --upgrade pip
+158.8 ERROR: THESE PACKAGES DO NOT MATCH THE HASHES FROM THE REQUIREMENTS FILE. If you have updated the package versions, please update the hashes. Otherwise, examine the package contents carefully; someone may have tampered with them.
+158.8     unknown package:
+158.8         Expected sha256 3462db93f176c801571d293de20acc120e1e5c5e2b0d02df43c22a5e39eb4eb8
+158.8              Got        ea95af30b588b15e84f8337f86f71d63f272d705658fd539baa5946ba7f4d2cb
+158.8 
+------
+Dockerfile:2
+--------------------
+   1 |     FROM python:3.12-slim
+   2 | >>> RUN --mount=type=cache,id=agent-loop-batch100-wheels,target=/root/.cache/pip python -m pip install --retries 3 --timeout 35 'dvc[s3,ssh,gs,azure]==3.15.1' pytest==8.4.1 pytest-xdist pytest-mock pytest-timeout pytest-cov pytest-test-utils 'moto[s3]' mock pytest-benchmark pytest-lazy-fixtures
+   3 |     
+--------------------
+ERROR: failed to build: failed to solve: process "/bin/sh -c python -m pip install --retries 3 --timeout 35 'dvc[s3,ssh,gs,azure]==3.15.1' pytest==8.4.1 pytest-xdist pytest-mock pytest-timeout pytest-cov pytest-test-utils 'moto[s3]' mock pytest-benchmark pytest-lazy-fixtures" did not complete successfully: exit code: 1
+65041 v0.33.0-desktop.1 /Users/sigma2331/.docker/cli-plugins/docker-buildx buildx build --pull=false -t agent-loop-batch100-deps:evo-dvc-3.15.1 /Users/sigma2331/Desktop/代码/agent-loop-bench/resources/batch100/runtime/evo-dvc-3.15.1
+github.com/docker/buildx/commands.runBuildWithOptions
+	github.com/docker/buildx/commands/build.go:484
+github.com/docker/buildx/commands.runBuild
+	github.com/docker/buildx/commands/build.go:399
+github.com/docker/buildx/commands.buildCmd.func1
+	github.com/docker/buildx/commands/build.go:520
+github.com/docker/cli/cli-plugins/plugin.RunPlugin.func1.1.2
+	github.com/docker/cli@v29.3.1+incompatible/cli-plugins/plugin/plugin.go:65
+github.com/spf13/cobra.(*Command).execute
+	github.com/spf13/cobra@v1.10.2/command.go:1015
+github.com/spf13/cobra.(*Command).ExecuteC
+	github.com/spf13/cobra@v1.10.2/command.go:1148
+github.com/spf13/cobra.(*Command).Execute
+	github.com/spf13/cobra@v1.10.2/command.go:1071
+github.com/docker/cli/cli-plugins/plugin.RunPlugin
+	github.com/docker/cli@v29.3.1+incompatible/cli-plugins/plugin/plugin.go:80
+main.runPlugin
+	github.com/docker/buildx/cmd/buildx/main.go:66
+main.run
+	github.com/docker/buildx/cmd/buildx/main.go:80
+main.main
+	github.com/docker/buildx/cmd/buildx/main.go:90
+runtime.main
+	runtime/proc.go:285
+runtime.goexit
+	runtime/asm_arm64.s:1268
+
+300  /usr/local/bin/dockerd --config-file /run/config/docker/daemon.json
+github.com/moby/buildkit/executor/runcexecutor.exitError
+	/root/build-deb/engine/vendor/github.com/moby/buildkit/executor/runcexecutor/executor.go:403
+github.com/moby/buildkit/executor/runcexecutor.(*runcExecutor).Run
+	/root/build-deb/engine/vendor/github.com/moby/buildkit/executor/runcexecutor/executor.go:351
+github.com/moby/buildkit/solver/llbsolver/ops.(*ExecOp).Exec
+	/root/build-deb/engine/vendor/github.com/moby/buildkit/solver/llbsolver/ops/exec.go:498
+github.com/moby/buildkit/solver.(*sharedOp).Exec.func2
+	/root/build-deb/engine/vendor/github.com/moby/buildkit/solver/jobs.go:1182
+github.com/moby/buildkit/util/flightcontrol.(*call[...]).run
+	/root/build-deb/engine/vendor/github.com/moby/buildkit/util/flightcontrol/flightcontrol.go:122
+sync.(*Once).doSlow
+	/usr/local/go/src/sync/once.go:78
+sync.(*Once).Do
+	/usr/local/go/src/sync/once.go:69
+runtime.goexit
+	/usr/local/go/src/runtime/asm_arm64.s:1447
+
+65041 v0.33.0-desktop.1 /Users/sigma2331/.docker/cli-plugins/docker-buildx buildx build --pull=false -t agent-loop-batch100-deps:evo-dvc-3.15.1 /Users/sigma2331/Desktop/代码/agent-loop-bench/resources/batch100/runtime/evo-dvc-3.15.1
+google.golang.org/grpc.(*ClientConn).Invoke
+	google.golang.org/grpc@v1.79.3/call.go:35
+github.com/moby/buildkit/api/services/control.(*controlClient).Solve
+	github.com/moby/buildkit@v0.29.0/api/services/control/control_grpc.pb.go:88
+github.com/moby/buildkit/client.(*Client).solve.func2
+	github.com/moby/buildkit@v0.29.0/client/solve.go:320
+golang.org/x/sync/errgroup.(*Group).Go.func1
+	golang.org/x/sync@v0.19.0/errgroup/errgroup.go:93
+runtime.goexit
+	runtime/asm_arm64.s:1268
+
+300  /usr/local/bin/dockerd --config-file /run/config/docker/daemon.json
+github.com/moby/buildkit/solver.(*edge).execOp
+	/root/build-deb/engine/vendor/github.com/moby/buildkit/solver/edge.go:963
+github.com/moby/buildkit/solver/internal/pipe.NewWithFunction[...].func2
+	/root/build-deb/engine/vendor/github.com/moby/buildkit/solver/internal/pipe/pipe.go:78
+runtime.goexit
+	/usr/local/go/src/runtime/asm_arm64.s:1447
+
+65041 v0.33.0-desktop.1 /Users/sigma2331/.docker/cli-plugins/docker-buildx buildx build --pull=false -t agent-loop-batch100-deps:evo-dvc-3.15.1 /Users/sigma2331/Desktop/代码/agent-loop-bench/resources/batch100/runtime/evo-dvc-3.15.1
+github.com/moby/buildkit/client.(*Client).solve.func2
+	github.com/moby/buildkit@v0.29.0/client/solve.go:322
+golang.org/x/sync/errgroup.(*Group).Go.func1
+	golang.org/x/sync@v0.19.0/errgroup/errgroup.go:93
+
+300  /usr/local/bin/dockerd --config-file /run/config/docker/daemon.json
+github.com/moby/buildkit/solver/llbsolver/ops.(*ExecOp).Exec
+	/root/build-deb/engine/vendor/github.com/moby/buildkit/solver/llbsolver/ops/exec.go:519
+github.com/moby/buildkit/solver.(*sharedOp).Exec.func2
+	/root/build-deb/engine/vendor/github.com/moby/buildkit/solver/jobs.go:1182
+

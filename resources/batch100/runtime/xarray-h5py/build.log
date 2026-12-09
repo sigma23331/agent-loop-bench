@@ -1,0 +1,41 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 213B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/agent-loop-batch100-deps:xarray
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [stage-0 1/2] FROM docker.io/library/agent-loop-batch100-deps:xarray@sha256:b4a3d10dfbca564e14b0ea2cf8f0c3d4fbcb666399ad295d07db33422e08a660
+#4 resolve docker.io/library/agent-loop-batch100-deps:xarray@sha256:b4a3d10dfbca564e14b0ea2cf8f0c3d4fbcb666399ad295d07db33422e08a660 0.0s done
+#4 CACHED
+
+#5 [stage-0 2/2] RUN --mount=type=cache,id=agent-loop-batch100-wheels,target=/root/.cache/pip python -m pip install --retries 3 --timeout 35 h5py==3.12.1
+#5 4.183 Collecting h5py==3.12.1
+#5 4.186   Using cached h5py-3.12.1-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl.metadata (2.5 kB)
+#5 4.188 Requirement already satisfied: numpy>=1.19.3 in /usr/local/lib/python3.12/site-packages (from h5py==3.12.1) (1.26.4)
+#5 4.201 Using cached h5py-3.12.1-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl (5.2 MB)
+#5 4.359 Installing collected packages: h5py
+#5 4.561 Successfully installed h5py-3.12.1
+#5 4.561 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#5 4.570 
+#5 4.570 [notice] A new release of pip is available: 25.0.1 -> 26.3
+#5 4.570 [notice] To update, run: pip install --upgrade pip
+#5 DONE 4.7s
+
+#6 exporting to image
+#6 exporting layers
+#6 exporting layers 0.6s done
+#6 exporting manifest sha256:36b55bfd9f5cef5135f8c174625a7a91e99ba40c5371ec6a3d17a1fd554ccd2c
+#6 exporting manifest sha256:36b55bfd9f5cef5135f8c174625a7a91e99ba40c5371ec6a3d17a1fd554ccd2c done
+#6 exporting config sha256:b1b15d34d5e238fb96580cf716c06a5954e7be32214be27b4eeb2ccee4cd14f5 done
+#6 exporting attestation manifest sha256:de4c939cbff93512dee0d7cc833b2d81de524714d75f23616d72290c791a4afa 0.0s done
+#6 exporting manifest list sha256:ca0971bb041544feb1169cec1a825820277bbecc8ceb8b0de149cab1b8b6ccc2 done
+#6 naming to docker.io/library/agent-loop-batch100-deps:xarray-h5py done
+#6 unpacking to docker.io/library/agent-loop-batch100-deps:xarray-h5py 0.1s done
+#6 DONE 0.8s

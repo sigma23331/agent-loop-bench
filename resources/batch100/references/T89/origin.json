@@ -1,0 +1,117 @@
+{
+  "display_id": "T89",
+  "task_id": "nl2-ftfy",
+  "kind": "matched_upstream_release",
+  "adapted": true,
+  "origin": {
+    "name": "ftfy",
+    "version": "6.3.1",
+    "task_id": "nl2-ftfy",
+    "modules": [
+      "ftfy"
+    ],
+    "source": "https://files.pythonhosted.org/packages/a5/d3/8650919bc3c7c6e90ee3fa7fd618bf373cbbe55dff043bd67353dbb20cd8/ftfy-6.3.1.tar.gz",
+    "sha256": "9b3c3d90f84fb267fe64d375a07b7f8912d817cf86009ae134aa03e1819506ec",
+    "release": "https://pypi.org/project/ftfy/6.3.1/",
+    "status": "located",
+    "source_metadata": {
+      "Blog": "https://posts.arborelia.net",
+      "Changelog": "https://github.com/rspeer/python-ftfy/blob/main/CHANGELOG.md",
+      "Documentation": "https://ftfy.readthedocs.io/en/latest/",
+      "Homepage": "https://ftfy.readthedocs.io/en/latest/",
+      "Issues": "https://github.com/rspeer/python-ftfy/issues/",
+      "Repository": "https://github.com/rspeer/python-ftfy"
+    },
+    "frozen_test_functions": 23,
+    "exact_test_files": 4,
+    "exact_test_function_asts": 22,
+    "upstream_test_functions_in_sdist": 23,
+    "upload_time": "2024-10-26T00:50:35.149078Z",
+    "evidence_note": "Ranked by frozen exact test file and function signature overlap, then release shortlist.",
+    "build_backend_adapter": "setuptools-metadata"
+  },
+  "production_files_before_packaging": {
+    "CHANGELOG.md": "b8daa7e50995af931ae7ea7d69cf4c66d8dd7fddf63ab6c25a8cc600b7d04b01",
+    "LICENSE.txt": "a0bfc5020bc2e1e820551a0625c70c95faa898c15e737100ff4880aa10197857",
+    "MANIFEST.in": "be2e684a03dc6337c4a534448844e21426ea598468384b02dd2d0a64943a9f58",
+    "README.md": "51471e535769d089e31ba2ccfc711e9c634d3de2aee4a1ca16ebbfd5a1cc5184",
+    "ftfy/__init__.py": "7a45fa65b2674775319a05b0a4cdbfd04a22ce7f36ba4098411bf9ec1b22cb3c",
+    "ftfy/bad_codecs/__init__.py": "b0f29669ef7be2f8dcdc978eb06859f1914d5283d3212c7df3ccc16f127b4884",
+    "ftfy/bad_codecs/sloppy.py": "6f3828640408af3454c5bfaa2660d55fafc4876975e3722ab2d7451456b24c82",
+    "ftfy/bad_codecs/utf8_variants.py": "5a5c8c6ceb5415fb5e3c48ff4a9c434d78ab3c08fc1dcbb1559d5a498029561d",
+    "ftfy/badness.py": "8ce47eb9c01f5fa2d38e650fe047474bde5537beba5971b722ca6b4079df6fd3",
+    "ftfy/chardata.py": "b405eaad7d98df306c9406688fab45072f989feffe530175baccef28dedc55c9",
+    "ftfy/cli.py": "abd0cd8b82ee84a1ab95ea07fd9dda07a274a124f7e1ad9659ab5aa7b39dafbb",
+    "ftfy/fixes.py": "1bc5d02b332572cc3868f851ad081cc0031cc6a6ad7fb10398d68eaec63e0ba5",
+    "ftfy/formatting.py": "a5b981ba76327603ecddbc4c8425c5b5a4ccd3fdea4ffca9e9eb19be3bce2999",
+    "ftfy/py.typed": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "pyproject.toml": "dccbc9bae1db66ef918351fcb37ed4304c941624e5ad3e09c7a9e5e48f298f8d"
+  },
+  "archive_sha256": "be2d50019aacea418629cc8d8445090c17a614c83239dae38ae0253ea643396d",
+  "status": "validated",
+  "model_calls": 0,
+  "adaptation_path": "resources/batch100/references/T89/packaging-adaptation.patch",
+  "adaptation_sha256": "ee93b6272c9e9d3f4c67d348f83b25c99737f7e47c19708ec5e48d7311f29d2b",
+  "previous_searches": [
+    {
+      "status": "failed_setup",
+      "errors": [
+        "ValueError: Publisher image has no complete, single installed target distribution"
+      ]
+    }
+  ],
+  "attempt": 1,
+  "errors": [],
+  "solution": "resources/batch100/references/T89/solution",
+  "solution_sha256": {
+    "solve.sh": "1decf06ba44fa842064940e1b322e06d51989f3aafc25ed4b7c7abdb4e006492",
+    "upstream-production.tar.gz": "be2d50019aacea418629cc8d8445090c17a614c83239dae38ae0253ea643396d"
+  },
+  "controls": {
+    "nop": {
+      "summary": "runs/batch100-preflight/controls/nl2-ftfy/attempt-3/nop/summary.json",
+      "reused_frozen_baseline": true,
+      "reward": 0.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 1,
+        "tests": 11,
+        "failures": 6,
+        "errors": 5,
+        "skipped": 0,
+        "passed": 0
+      }
+    },
+    "oracle": {
+      "summary": "runs/batch100-references/controls/b100-reference-t89/oracle/summary.json",
+      "reward": 1.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 0,
+        "tests": 346,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 10,
+        "passed": 336
+      }
+    }
+  },
+  "submitted_diffs": [
+    "CHANGELOG.md",
+    "LICENSE.txt",
+    "MANIFEST.in",
+    "README.md",
+    "ftfy/__init__.py",
+    "ftfy/bad_codecs/__init__.py",
+    "ftfy/bad_codecs/sloppy.py",
+    "ftfy/bad_codecs/utf8_variants.py",
+    "ftfy/badness.py",
+    "ftfy/chardata.py",
+    "ftfy/cli.py",
+    "ftfy/fixes.py",
+    "ftfy/formatting.py",
+    "ftfy/py.typed",
+    "setup.py"
+  ],
+  "release_search_evidence": "runs/batch100-references/supplement-20261127/source-search.json"
+}

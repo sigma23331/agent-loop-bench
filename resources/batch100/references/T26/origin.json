@@ -1,0 +1,101 @@
+{
+  "display_id": "T26",
+  "task_id": "nl2-math-verify",
+  "kind": "matched_upstream_release",
+  "adapted": false,
+  "origin": {
+    "name": "math-verify",
+    "version": "0.8.0",
+    "task_id": "nl2-math-verify",
+    "modules": [
+      "math_verify"
+    ],
+    "source": "https://files.pythonhosted.org/packages/35/b5/b1db6fa6b6c28ebbe1889ee11a4703a72a2ca7750ec415f4559c758cf01a/math_verify-0.8.0.tar.gz",
+    "sha256": "3295e0adb94bfe553ff6e3189c44f1916a85aa24ab5d1900f2086a706e28f7c4",
+    "release": "https://pypi.org/project/math-verify/0.8.0/",
+    "status": "located",
+    "source_metadata": {
+      "Repository": "https://github.com/huggingface/math-verify"
+    },
+    "frozen_test_functions": 28,
+    "exact_test_files": 9,
+    "exact_test_function_asts": 27,
+    "upstream_test_functions_in_sdist": 28,
+    "upload_time": "2025-07-02T15:52:07.209507Z",
+    "evidence_note": "Ranked by frozen exact test file and function signature overlap, then release shortlist."
+  },
+  "production_files_before_packaging": {
+    "README.md": "c801a0fb11466e5d02fd3b5d1b673058244ae8286377d108915b5e1e3a615225",
+    "pyproject.toml": "7834768d30f799d3f8024901093676a0c5e16e1f96a6c59319115b8d77e3e502",
+    "setup.cfg": "1c473cbaee8da5fc46e7f0158794af5cea4414c34a3cf3f180c2001f5e38bd3e",
+    "src/math_verify/__init__.py": "b98dfd79aa33cbb6ee36476a717aca4546b56704af6343b9eb790dca9960c706",
+    "src/math_verify/errors.py": "9f2a6839452d578e13ed733c4226e31b5f5b353fb7321a0c4bde2b13d18e9fc8",
+    "src/math_verify/few_shots.py": "5dd832b0b54f26b30d2c53190f7ac154d87e36e29325ff8d0d284bd870be1bb1",
+    "src/math_verify/grader.py": "ba0c46b6b3b5da72c41c4f795f3cdc4e67d0cbb77a8680c9305e6dbb058a002b",
+    "src/math_verify/metric.py": "c0d180b032ff28a220c13a1d157e59a3d28e924703d44c85a5d442d183e24396",
+    "src/math_verify/parser.py": "c8713776788882544f52d9e2a2e21b19d2f0a361ba6ee7e1f8848dd98489b507",
+    "src/math_verify/tasks.py": "6fe980beec136539ba43498372c2301b0f652ee2c9f6819b54ad489848af2392",
+    "src/math_verify/utils.py": "1e063890e13d78b7489b5f10808f4d345836acfeb7e74c91d3106baf32fb17e8"
+  },
+  "archive_sha256": "4d819784a5323e90e32d3e71f9afe8b54e255e0f0acf96a21c889719416f46a0",
+  "status": "validated",
+  "model_calls": 0,
+  "previous_searches": [
+    {
+      "status": "failed_setup",
+      "errors": [
+        "ValueError: Publisher image has no complete, single installed target distribution"
+      ]
+    }
+  ],
+  "attempt": 1,
+  "errors": [],
+  "solution": "resources/batch100/references/T26/solution",
+  "solution_sha256": {
+    "solve.sh": "1decf06ba44fa842064940e1b322e06d51989f3aafc25ed4b7c7abdb4e006492",
+    "upstream-production.tar.gz": "4d819784a5323e90e32d3e71f9afe8b54e255e0f0acf96a21c889719416f46a0"
+  },
+  "controls": {
+    "nop": {
+      "summary": "runs/batch50-preflight/nl2-math-verify/nop/summary.json",
+      "reused_frozen_baseline": true,
+      "reward": 0.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 1,
+        "tests": 261,
+        "failures": 256,
+        "errors": 5,
+        "skipped": 0,
+        "passed": 0
+      }
+    },
+    "oracle": {
+      "summary": "runs/batch100-references/controls/b100-reference-t26/oracle/summary.json",
+      "reward": 1.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 0,
+        "tests": 283,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 283
+      }
+    }
+  },
+  "submitted_diffs": [
+    "README.md",
+    "pyproject.toml",
+    "setup.cfg",
+    "src/math_verify/__init__.py",
+    "src/math_verify/errors.py",
+    "src/math_verify/few_shots.py",
+    "src/math_verify/grader.py",
+    "src/math_verify/metric.py",
+    "src/math_verify/parser.py",
+    "src/math_verify/tasks.py",
+    "src/math_verify/utils.py"
+  ],
+  "release_search_evidence": "runs/batch100-references/supplement-20261127/source-search.json"
+}

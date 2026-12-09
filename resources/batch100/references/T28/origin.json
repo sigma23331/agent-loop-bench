@@ -1,0 +1,118 @@
+{
+  "display_id": "T28",
+  "task_id": "nl2-python-pathspec",
+  "kind": "matched_upstream_release",
+  "adapted": true,
+  "origin": {
+    "name": "pathspec",
+    "version": "0.12.1",
+    "task_id": "nl2-python-pathspec",
+    "modules": [
+      "pathspec"
+    ],
+    "source": "https://files.pythonhosted.org/packages/ca/bc/f35b8446f4531a7cb215605d100cd88b7ac6f44ab3fc94870c120ab3adbf/pathspec-0.12.1.tar.gz",
+    "sha256": "a482d51503a1ab33b1c67a6c3813a26953dbdc71c31dacaef9a838c4e29f5712",
+    "release": "https://pypi.org/project/pathspec/0.12.1/",
+    "status": "located",
+    "source_metadata": {
+      "Change Log": "https://python-path-specification.readthedocs.io/en/latest/changes.html",
+      "Documentation": "https://python-path-specification.readthedocs.io/en/latest/index.html",
+      "Issue Tracker": "https://github.com/cpburnz/python-pathspec/issues",
+      "Source Code": "https://github.com/cpburnz/python-pathspec"
+    },
+    "frozen_test_functions": 119,
+    "exact_test_files": 0,
+    "exact_test_function_asts": 117,
+    "upstream_test_functions_in_sdist": 119,
+    "upload_time": "2023-12-10T22:30:45.000082Z",
+    "evidence_note": "Ranked by frozen exact test file and function signature overlap, then release shortlist.",
+    "build_backend_adapter": "setuptools-metadata"
+  },
+  "production_files_before_packaging": {
+    "CHANGES.rst": "004b52adb27734843c9915429333dfd25d6cb76c27318594b5c8583156b4c867",
+    "LICENSE": "fab3dd6bdab226f1c08630b1dd917e11fcb4ec5e1e020e2c16f83a0a13863e85",
+    "MANIFEST.in": "10f5772adda3b63cf2808590b0ea4819652f196e88a9077734c246144b25ac95",
+    "README.rst": "6b0246f52dcfd18af59b3f0aa8589ec0eb9c430de0d7279e352c02cd2c307659",
+    "pathspec/__init__.py": "ed25f2b264be15b1a77e89ea5ed6929ba69429d7a94025ddbdde00ad600c25a9",
+    "pathspec/_meta.py": "0da4931c5fb29e4925bc105b2884029cd6125b4c9725a2940d8124bd61c16161",
+    "pathspec/gitignore.py": "f3db15e7753d64c1f06a40b27f3e88484e5a43444dbd246415b57db5491621d7",
+    "pathspec/pathspec.py": "9832e9603dff64409885eefbe2e8d234a14971accbd501355cf496939afbaefd",
+    "pathspec/pattern.py": "7dcbdc4e170be5cf8424fd969d8b85578b73a0bee6ce8390316d3d7ad0ab935e",
+    "pathspec/patterns/__init__.py": "bc0cc812a05cd8ab2f5ac8accec2c2798430415597207cdb1cd82ae5336b3dd9",
+    "pathspec/patterns/gitwildmatch.py": "ee0a5a2aca0b1fc0186c543832aca3db0c42108df35ce563d467bec7a46db116",
+    "pathspec/py.typed": "c2aef0c037b206e9e02ba0ec895e0ef88ba380acc04701f3f78b90b217697445",
+    "pathspec/util.py": "1bedbab59070f29f790fd144ae66f96a5a50e209738c29a96e767570148a2fd9",
+    "pyproject.toml": "37149eb06d8b709eeb20bf0ae435b0726639f78ce06202b05ef3623045c97c6d",
+    "setup.cfg": "6f62b3a133aa6b678f889e0e411d3c6421ff2083f7643b2cf4b4a82ad50a3739",
+    "setup.py": "987da970f15fea9ef749ecc51a466c49f819776f4e8343dfa0c4b35b4e6bbb24"
+  },
+  "archive_sha256": "57a8deaf92bfea2768362e96b5ba79b5c73190a4c177f0815b8aaf41257435b7",
+  "status": "failed_harbor",
+  "model_calls": 0,
+  "adaptation_path": "resources/batch100/references/T28/packaging-adaptation.patch",
+  "adaptation_sha256": "a0455d09e98229e6a2512f4aeab0b55b6201618dd36227e1fdd736a50dc1fe18",
+  "previous_searches": [
+    {
+      "status": "failed_setup",
+      "errors": [
+        "ValueError: Publisher image has no complete, single installed target distribution"
+      ]
+    }
+  ],
+  "attempt": 1,
+  "errors": [
+    "oracle: completed, reward 0.0"
+  ],
+  "solution": "resources/batch100/references/T28/solution",
+  "solution_sha256": {
+    "solve.sh": "1decf06ba44fa842064940e1b322e06d51989f3aafc25ed4b7c7abdb4e006492",
+    "upstream-production.tar.gz": "57a8deaf92bfea2768362e96b5ba79b5c73190a4c177f0815b8aaf41257435b7"
+  },
+  "controls": {
+    "nop": {
+      "summary": "runs/batch50-preflight/nl2-python-pathspec/attempt-2/nop/summary.json",
+      "reused_frozen_baseline": true,
+      "reward": 0.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 1,
+        "tests": 4,
+        "failures": 0,
+        "errors": 4,
+        "skipped": 0,
+        "passed": 0
+      }
+    },
+    "oracle": {
+      "summary": "runs/batch100-references/controls/b100-reference-t28/oracle/summary.json",
+      "reward": 0.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 0,
+        "tests": 53,
+        "failures": 0,
+        "errors": 3,
+        "skipped": 0,
+        "passed": 50
+      }
+    }
+  },
+  "submitted_diffs": [
+    "CHANGES.rst",
+    "LICENSE",
+    "MANIFEST.in",
+    "README.rst",
+    "pathspec/__init__.py",
+    "pathspec/_meta.py",
+    "pathspec/gitignore.py",
+    "pathspec/pathspec.py",
+    "pathspec/pattern.py",
+    "pathspec/patterns/__init__.py",
+    "pathspec/patterns/gitwildmatch.py",
+    "pathspec/py.typed",
+    "pathspec/util.py",
+    "setup.py"
+  ],
+  "reason_zh": "已安装上游版本，50 项通过；原验收包少了三个测试模块要导入的辅助文件 tests.util。",
+  "release_search_evidence": "runs/batch100-references/supplement-20261127/source-search.json"
+}

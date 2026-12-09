@@ -1,0 +1,108 @@
+{
+  "display_id": "T82",
+  "task_id": "nl2-markupsafe",
+  "kind": "matched_upstream_release",
+  "adapted": true,
+  "origin": {
+    "name": "MarkupSafe",
+    "version": "3.0.2",
+    "task_id": "nl2-markupsafe",
+    "modules": [
+      "markupsafe"
+    ],
+    "source": "https://files.pythonhosted.org/packages/b2/97/5d42485e71dfc078108a86d6de8fa46db44a1a9295e89c5d6d4a06e23a62/markupsafe-3.0.2.tar.gz",
+    "sha256": "ee55d3edf80167e48ea11a923c7386f4669df67d7994554387f84e7d8b0a2bf0",
+    "release": "https://pypi.org/project/MarkupSafe/3.0.2/",
+    "status": "located",
+    "source_metadata": {
+      "Changes": "https://markupsafe.palletsprojects.com/page/changes/",
+      "Chat": "https://discord.gg/pallets",
+      "Documentation": "https://markupsafe.palletsprojects.com/",
+      "Donate": "https://palletsprojects.com/donate",
+      "Source": "https://github.com/pallets/markupsafe/"
+    },
+    "frozen_test_functions": 26,
+    "exact_test_files": 1,
+    "exact_test_function_asts": 25,
+    "upstream_test_functions_in_sdist": 25,
+    "upload_time": "2024-10-18T15:21:54.129138Z",
+    "evidence_note": "Ranked by frozen exact test file and function signature overlap, then release shortlist.",
+    "build_backend_adapter": "setuptools-metadata"
+  },
+  "production_files_before_packaging": {
+    "CHANGES.rst": "93a0f4151f4739297bd25cf79d0bbdf03269b66ed859deea3a628d465226f4ad",
+    "LICENSE.txt": "489a8e1108509ed98a37bb983e11e0f7e1d31f0bd8f99a79c8448e7ff37d07ea",
+    "MANIFEST.in": "2c8e1d8bd48a1858c556803f0cb76e8db8e47420c5b8bd9bbecd311d9500c01c",
+    "README.md": "3d6f49dc8ed9f0bd79394053f8e99034cd2dfd098e55d7290c039e73553dfce7",
+    "pyproject.toml": "fa7b3326d7c6890062477b4c545adc69cfc38648930774b04421f938a904a8e0",
+    "setup.cfg": "1c473cbaee8da5fc46e7f0158794af5cea4414c34a3cf3f180c2001f5e38bd3e",
+    "setup.py": "57071c6c2e562d69a96654d0f01625b9ea0980f3b905537d7d7178a4473fcc57",
+    "src/markupsafe/__init__.py": "b2bf94ebfdbb0df692ae3e639c763158dfa9be1336eec8e50e994c0cf64a9bb9",
+    "src/markupsafe/_native.py": "8522ecf099b3e5aa9acae7a780927791d4f93f0369056a4aae6412762a67742f",
+    "src/markupsafe/_speedups.c": "3bb5ee9664e8f9ea48ea7d85b4c54eac95e5f0401a2300f688d626048e521284",
+    "src/markupsafe/_speedups.pyi": "10d7756d87bb81b0547f6cb0c9858e194a675ce1cd27e7204cda9eb655bc8799",
+    "src/markupsafe/py.typed": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "archive_sha256": "27a760c18d43e001f2de14eb87b352a0c4f9c2d721683058ebd7f76475cf2760",
+  "status": "validated",
+  "model_calls": 0,
+  "adaptation_path": "resources/batch100/references/T82/packaging-adaptation.patch",
+  "adaptation_sha256": "f1590785d37181ccd981b6bd62dc738f9a616af3f4411ac777c63199b5f4f890",
+  "previous_searches": [
+    {
+      "status": "failed_setup",
+      "errors": [
+        "ValueError: Publisher image has no complete, single installed target distribution"
+      ]
+    }
+  ],
+  "attempt": 1,
+  "errors": [],
+  "solution": "resources/batch100/references/T82/solution",
+  "solution_sha256": {
+    "solve.sh": "1decf06ba44fa842064940e1b322e06d51989f3aafc25ed4b7c7abdb4e006492",
+    "upstream-production.tar.gz": "27a760c18d43e001f2de14eb87b352a0c4f9c2d721683058ebd7f76475cf2760"
+  },
+  "controls": {
+    "nop": {
+      "summary": "runs/batch100-preflight/controls/nl2-markupsafe/attempt-2/nop/summary.json",
+      "reused_frozen_baseline": true,
+      "reward": 0.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 1,
+        "tests": 1,
+        "failures": 0,
+        "errors": 1,
+        "skipped": 0,
+        "passed": 0
+      }
+    },
+    "oracle": {
+      "summary": "runs/batch100-references/controls/b100-reference-t82/oracle/summary.json",
+      "reward": 1.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 0,
+        "tests": 80,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 41,
+        "passed": 39
+      }
+    }
+  },
+  "submitted_diffs": [
+    "CHANGES.rst",
+    "LICENSE.txt",
+    "MANIFEST.in",
+    "README.md",
+    "setup.py",
+    "src/markupsafe/__init__.py",
+    "src/markupsafe/_native.py",
+    "src/markupsafe/_speedups.c",
+    "src/markupsafe/_speedups.pyi",
+    "src/markupsafe/py.typed"
+  ],
+  "release_search_evidence": "runs/batch100-references/supplement-20261127/source-search.json"
+}

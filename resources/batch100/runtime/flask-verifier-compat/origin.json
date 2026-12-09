@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Flask",
+    "version": "2.2.5",
+    "source": "https://files.pythonhosted.org/packages/9f/1a/8b6d48162861009d1e017a9740431c78d860809773b66cac220a11aa3310/Flask-2.2.5-py3-none-any.whl",
+    "sha256": "58107ed83443e86067e41eff4631b058178191a355886f8e479e347fa1285fdf",
+    "filename": "Flask-2.2.5-py3-none-any.whl",
+    "requires_python": ">=3.7"
+  },
+  {
+    "name": "Werkzeug",
+    "version": "2.2.3",
+    "source": "https://files.pythonhosted.org/packages/f6/f8/9da63c1617ae2a1dec2fbf6412f3a0cfe9d4ce029eccbda6e1e4258ca45f/Werkzeug-2.2.3-py3-none-any.whl",
+    "sha256": "56433961bc1f12533306c624f3be5e744389ac61d722175d543e1751285da612",
+    "filename": "Werkzeug-2.2.3-py3-none-any.whl",
+    "requires_python": ">=3.7"
+  },
+  {
+    "name": "Jinja2",
+    "version": "3.1.6",
+    "source": "https://files.pythonhosted.org/packages/62/a1/3d680cbfd5f4b8f15abc1d571870c5fc3e594bb582bc3b64ea099db13e56/jinja2-3.1.6-py3-none-any.whl",
+    "sha256": "85ece4451f492d0c13c5dd7c13a64681a86afae63a5f347908daf103ce6d2f67",
+    "filename": "jinja2-3.1.6-py3-none-any.whl",
+    "requires_python": ">=3.7"
+  },
+  {
+    "name": "itsdangerous",
+    "version": "2.1.2",
+    "source": "https://files.pythonhosted.org/packages/68/5f/447e04e828f47465eeab35b5d408b7ebaaaee207f48b7136c5a7267a30ae/itsdangerous-2.1.2-py3-none-any.whl",
+    "sha256": "2c2349112351b88699d8d4b6b075022c0808887cb7ad10069318a8b0bc88db44",
+    "filename": "itsdangerous-2.1.2-py3-none-any.whl",
+    "requires_python": ">=3.7"
+  },
+  {
+    "name": "click",
+    "version": "8.1.8",
+    "source": "https://files.pythonhosted.org/packages/7e/d4/7ebdbd03970677812aac39c869717059dbb71a4cfc033ca6e5221787892c/click-8.1.8-py3-none-any.whl",
+    "sha256": "63c132bbbed01578a06712a2d1f497bb62d9c1c0d329b7903a866228027263b2",
+    "filename": "click-8.1.8-py3-none-any.whl",
+    "requires_python": ">=3.7"
+  }
+]

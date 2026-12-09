@@ -1,0 +1,91 @@
+{
+  "display_id": "T27",
+  "task_id": "nl2-six",
+  "kind": "matched_upstream_release",
+  "adapted": false,
+  "origin": {
+    "name": "six",
+    "version": "1.17.0",
+    "task_id": "nl2-six",
+    "modules": [
+      "six"
+    ],
+    "source": "https://files.pythonhosted.org/packages/94/e7/b2c673351809dca68a0e064b6af791aa332cf192da575fd474ed7d6f16a2/six-1.17.0.tar.gz",
+    "sha256": "ff70335d468e7eb6ec65b95b99d3a2836546063f63acc5171de367e834932a81",
+    "release": "https://pypi.org/project/six/1.17.0/",
+    "status": "located",
+    "source_metadata": {
+      "Homepage": "https://github.com/benjaminp/six"
+    },
+    "frozen_test_functions": 83,
+    "exact_test_files": 1,
+    "exact_test_function_asts": 83,
+    "upstream_test_functions_in_sdist": 83,
+    "upload_time": "2024-12-04T17:35:28.174320Z",
+    "evidence_note": "Ranked by frozen exact test file and function signature overlap, then release shortlist."
+  },
+  "production_files_before_packaging": {
+    "LICENSE": "4375ba20e2b9c6c4e7cad2940a628fd90e95cc3d50ee92aae755715d8ba1fbd0",
+    "MANIFEST.in": "e18c7205486527268826a438e7efa721d330d77956f8bfff28b212ddafd7f3d9",
+    "README.rst": "ca64c34dcb4a98cc79cef7f9cd34bfc939ffcfd9a1b1643121c20e9dae049c97",
+    "setup.cfg": "b70fb5639c6ca54bf963764afe5565e63ee0021129b0a98331fe0a43a16a6988",
+    "setup.py": "317ace0d106fbffce6d754a2454b0e38b345105f298e8e5614bea48516a268d9",
+    "six.py": "c51c91f703d3d4b3696c923cb5fec213e05e75d9215393befac7f2fa6a3904df"
+  },
+  "archive_sha256": "ba7c56820bc78599100f6e3cec1c46811408ebd659a144ee3744dc7878f4239d",
+  "status": "validated",
+  "model_calls": 0,
+  "previous_searches": [
+    {
+      "status": "failed_setup",
+      "errors": [
+        "ValueError: Publisher image has no complete, single installed target distribution"
+      ]
+    }
+  ],
+  "attempt": 1,
+  "errors": [],
+  "solution": "resources/batch100/references/T27/solution",
+  "solution_sha256": {
+    "solve.sh": "1decf06ba44fa842064940e1b322e06d51989f3aafc25ed4b7c7abdb4e006492",
+    "upstream-production.tar.gz": "ba7c56820bc78599100f6e3cec1c46811408ebd659a144ee3744dc7878f4239d"
+  },
+  "controls": {
+    "nop": {
+      "summary": "runs/batch50-preflight/nl2-six/nop/summary.json",
+      "reused_frozen_baseline": true,
+      "reward": 0.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 1,
+        "tests": 1,
+        "failures": 0,
+        "errors": 1,
+        "skipped": 0,
+        "passed": 0
+      }
+    },
+    "oracle": {
+      "summary": "runs/batch100-references/controls/b100-reference-t27/oracle/summary.json",
+      "reward": 1.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 0,
+        "tests": 200,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 200
+      }
+    }
+  },
+  "submitted_diffs": [
+    "LICENSE",
+    "MANIFEST.in",
+    "README.rst",
+    "setup.cfg",
+    "setup.py",
+    "six.py"
+  ],
+  "release_search_evidence": "runs/batch100-references/supplement-20261127/source-search.json"
+}

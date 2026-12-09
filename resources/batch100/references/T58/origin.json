@@ -1,0 +1,40 @@
+{
+  "display_id": "T58",
+  "task_id": "feature-Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1",
+  "kind": "original_complete_base_before_mask",
+  "source_links": {
+    "paper": "https://arxiv.org/abs/2602.10975",
+    "code": "https://github.com/LiberCoders/FeatureBench",
+    "dataset": "https://huggingface.co/datasets/LiberCoders/FeatureBench"
+  },
+  "source_commit": "08b25d95421f65d4600d387c5cf74e5bb3756a20",
+  "base_commit": "b390a8d4459fed4c5e13271a434f9d77e756164c",
+  "reference_source": null,
+  "original_reference_sha256": null,
+  "solution": "resources/batch100/references/T58/solution",
+  "solution_sha256": {
+    "reference.tar.gz": "a0091e2e94d8018d07989e3b5026dd3d3d1938a0e968189ce1f4ab9c5cf084c7",
+    "solve.sh": "32553be1959f39351915e66db1390cb0977bdec6ad3757d340b3121c7d807e9c"
+  },
+  "controls": {
+    "nop": {
+      "summary": "runs/batch100-preflight/controls/feature-Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/nop/summary.json",
+      "reward": 0.0,
+      "status": "completed"
+    },
+    "oracle": {
+      "summary": "runs/batch100-preflight/controls/feature-Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/oracle/summary.json",
+      "reward": 1.0,
+      "status": "completed"
+    }
+  },
+  "status": "validated",
+  "model_calls": 0,
+  "adapted": true,
+  "adaptation_notes": [
+    "Native CPU environment reconstructed; dependency lock recorded.",
+    "Original Lv1 mask applied; F2P files removed at start and restored only by independent verifier.",
+    "Original prompt, test bytes and pass requirements retained; no task repair.",
+    "Bind-mount pinned source at build time; no complete source archive in layers."
+  ]
+}

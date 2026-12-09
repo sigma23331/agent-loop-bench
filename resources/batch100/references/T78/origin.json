@@ -1,0 +1,43 @@
+{
+  "display_id": "T78",
+  "task_id": "marathon-zstd-decoder",
+  "kind": "official_task_solution",
+  "source_links": {
+    "paper": "https://www.swe-marathon.org/swe-marathon-paper.pdf",
+    "code": "https://github.com/abundant-ai/swe-marathon/tree/9a7083e30059b04b73108708834a8cee4b21b15a",
+    "dataset": "https://github.com/abundant-ai/swe-marathon/tree/9a7083e30059b04b73108708834a8cee4b21b15a/tasks"
+  },
+  "source_commit": "9a7083e30059b04b73108708834a8cee4b21b15a",
+  "base_commit": null,
+  "reference_source": null,
+  "original_reference_sha256": {
+    "solve.sh": "d15d26dee55b0058f3556841e2337fade956d7a37d06e23e2598b7389114c5e6",
+    "zstd_decompress.c": "78666a61ec2a267fcaad427e1584b4d58674748a27558e907afa8dd43b0dd8d2"
+  },
+  "solution": "resources/batch100/references/T78/solution",
+  "solution_sha256": {
+    "solve.sh": "d15d26dee55b0058f3556841e2337fade956d7a37d06e23e2598b7389114c5e6",
+    "zstd_decompress.c": "78666a61ec2a267fcaad427e1584b4d58674748a27558e907afa8dd43b0dd8d2"
+  },
+  "controls": {
+    "nop": {
+      "summary": "runs/batch100-preflight/controls/marathon-zstd-decoder/attempt-2/nop/summary.json",
+      "reward": 0.0,
+      "status": "completed"
+    },
+    "oracle": {
+      "summary": "runs/batch100-preflight/controls/marathon-zstd-decoder/attempt-2/oracle/summary.json",
+      "reward": 1.0,
+      "status": "completed"
+    }
+  },
+  "status": "validated",
+  "model_calls": 0,
+  "adapted": false,
+  "adaptation_notes": [
+    "Preserve upstream Dockerfile and verifier body; pin the resolved base digest and append a UID 1000 work area.",
+    "Use HTTPS for the same signed Ubuntu package archive with the existing Debian CA bundle and bounded retries.",
+    "Native Harbor separate root verifier consumes an isolated copy of /app.",
+    "Package install uses networking only during Docker image build. Both trial phases are offline."
+  ]
+}

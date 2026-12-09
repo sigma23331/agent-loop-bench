@@ -1,0 +1,167 @@
+{
+  "display_id": "T94",
+  "task_id": "nl2-retrying",
+  "kind": "matched_upstream_release",
+  "adapted": false,
+  "origin": {
+    "name": "retrying",
+    "version": "1.4.0",
+    "task_id": "nl2-retrying",
+    "modules": [
+      "retrying"
+    ],
+    "source": "https://files.pythonhosted.org/packages/4e/e5/986cabb44cc073a8bf50c3d8d4c85514c6741fff78ebf853a0ebcd441a97/retrying-1.4.0.tar.gz",
+    "sha256": "efa99c78bf4fbdbe6f0cba4101470fbc684b93d30ca45ffa1288443a9805172f",
+    "release": "https://pypi.org/project/retrying/1.4.0/",
+    "status": "located",
+    "source_metadata": {
+      "Homepage": "https://github.com/groodt/retrying",
+      "Repository": "https://github.com/groodt/retrying"
+    },
+    "frozen_test_functions": 23,
+    "exact_test_files": 0,
+    "exact_test_function_asts": 0,
+    "upstream_test_functions_in_sdist": 0,
+    "upload_time": "2025-06-24T10:08:59.091707Z",
+    "evidence_note": "Ranked by frozen exact test file and function signature overlap, then release shortlist."
+  },
+  "production_files_before_packaging": {
+    "AUTHORS.rst": "fcbe03aef962cf6fb7acd0020f10219464719bb04a5c919ccab6c2d78135e5b0",
+    "HISTORY.rst": "2aad3f100b9e2129968211d64dac614dcaaaca4558b30883dae8f3c8d04c9ce7",
+    "LICENSE": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
+    "MANIFEST.in": "101953cf5dfe2053ae63c5abf82a12fdf738f6c67e0bef91a20fd6b082cdc392",
+    "README.rst": "b601fe28f44dc87d39f292ce3c9f733cec54eb9998f464cb3f872e69b8e52731",
+    "retrying.py": "36fc733d1473ec95d2fc40db69fce02dd49c886f8565951dcd4866c626e75910",
+    "setup.cfg": "1c473cbaee8da5fc46e7f0158794af5cea4414c34a3cf3f180c2001f5e38bd3e",
+    "setup.py": "9e676b4ebf2dceaf9bbfd355221b2a88a1fb3bdaa17dfef3ff9f28238873c725"
+  },
+  "archive_sha256": "09a9f03355edbbac5bb6a6878610ca8e5a73f67983f613c1e565d8ec554f1fac",
+  "status": "validated",
+  "model_calls": 0,
+  "previous_searches": [
+    {
+      "status": "failed_setup",
+      "errors": [
+        "ValueError: Publisher image has no complete, single installed target distribution"
+      ]
+    },
+    {
+      "status": "failed_harbor",
+      "kind": "matched_upstream_release",
+      "errors": [
+        "oracle: completed, reward 0.0",
+        "oracle: no passing independently installed test cases"
+      ],
+      "controls": {
+        "nop": {
+          "summary": "runs/batch100-preflight/controls/nl2-retrying/nop/summary.json",
+          "reused_frozen_baseline": true,
+          "reward": 0.0,
+          "score": {
+            "status": "scored",
+            "install_exit_code": 1,
+            "tests": 1,
+            "failures": 0,
+            "errors": 1,
+            "skipped": 0,
+            "passed": 0
+          }
+        },
+        "oracle": {
+          "summary": "runs/batch100-references/controls/b100-reference-t94/oracle/summary.json",
+          "reward": 0.0,
+          "score": {
+            "status": "scored",
+            "install_exit_code": 1,
+            "tests": 23,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "passed": 23
+          }
+        }
+      },
+      "origin": {
+        "name": "retrying",
+        "version": "1.4.0",
+        "task_id": "nl2-retrying",
+        "modules": [
+          "retrying"
+        ],
+        "source": "https://files.pythonhosted.org/packages/4e/e5/986cabb44cc073a8bf50c3d8d4c85514c6741fff78ebf853a0ebcd441a97/retrying-1.4.0.tar.gz",
+        "sha256": "efa99c78bf4fbdbe6f0cba4101470fbc684b93d30ca45ffa1288443a9805172f",
+        "release": "https://pypi.org/project/retrying/1.4.0/",
+        "status": "located",
+        "source_metadata": {
+          "Homepage": "https://github.com/groodt/retrying",
+          "Repository": "https://github.com/groodt/retrying"
+        },
+        "frozen_test_functions": 23,
+        "exact_test_files": 0,
+        "exact_test_function_asts": 0,
+        "upstream_test_functions_in_sdist": 0,
+        "upload_time": "2025-06-24T10:08:59.091707Z",
+        "evidence_note": "Ranked by frozen exact test file and function signature overlap, then release shortlist."
+      },
+      "solution_sha256": {
+        "solve.sh": "1decf06ba44fa842064940e1b322e06d51989f3aafc25ed4b7c7abdb4e006492",
+        "upstream-production.tar.gz": "93ac9a3e0323925247f1de0f07cedfc9a545ff77d478d43d419a036deceaec2d"
+      },
+      "saved_payload": "resources/batch100/references/T94/attempt-payloads/release-1"
+    }
+  ],
+  "attempt": 2,
+  "errors": [],
+  "solution": "resources/batch100/references/T94/solution",
+  "solution_sha256": {
+    "solve.sh": "1decf06ba44fa842064940e1b322e06d51989f3aafc25ed4b7c7abdb4e006492",
+    "upstream-production.tar.gz": "09a9f03355edbbac5bb6a6878610ca8e5a73f67983f613c1e565d8ec554f1fac"
+  },
+  "controls": {
+    "nop": {
+      "summary": "runs/batch100-preflight/controls/nl2-retrying/nop/summary.json",
+      "reused_frozen_baseline": true,
+      "reward": 0.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 1,
+        "tests": 1,
+        "failures": 0,
+        "errors": 1,
+        "skipped": 0,
+        "passed": 0
+      }
+    },
+    "oracle": {
+      "summary": "runs/batch100-references/controls/b100-reference-t94/attempt-2/oracle/summary.json",
+      "reward": 1.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 0,
+        "tests": 23,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 23
+      }
+    }
+  },
+  "submitted_diffs": [
+    "AUTHORS.rst",
+    "HISTORY.rst",
+    "LICENSE",
+    "MANIFEST.in",
+    "README.rst",
+    "retrying.py",
+    "setup.cfg",
+    "setup.py"
+  ],
+  "release_search_evidence": "runs/batch100-references/supplement-20261127/source-search.json",
+  "historical_source_also_found": {
+    "source_path": "reference_bench/NL2RepoBench/result/retrying_bo1_9a430512.json",
+    "sha256": "a093d56e6aa3c66598544d5b43aeee41472acf85cee1c48f888e2da08edbdb5c",
+    "previous_score": 23,
+    "case_count": 23,
+    "note": "This historical model submission was located; the stronger upstream source was used for the reference."
+  }
+}

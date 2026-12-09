@@ -1,0 +1,134 @@
+{
+  "display_id": "T47",
+  "task_id": "nl2-sqlparse",
+  "kind": "matched_upstream_release",
+  "adapted": true,
+  "origin": {
+    "name": "sqlparse",
+    "version": "0.5.3",
+    "task_id": "nl2-sqlparse",
+    "modules": [
+      "sqlparse"
+    ],
+    "source": "https://files.pythonhosted.org/packages/e5/40/edede8dd6977b0d3da179a342c198ed100dd2aba4be081861ee5911e4da4/sqlparse-0.5.3.tar.gz",
+    "sha256": "09f67787f56a0b16ecdbde1bfc7f5d9c3371ca683cfeaa8e6ff60b4807ec9272",
+    "release": "https://pypi.org/project/sqlparse/0.5.3/",
+    "status": "located",
+    "source_metadata": {
+      "Documentation": "https://sqlparse.readthedocs.io/",
+      "Home": "https://github.com/andialbrecht/sqlparse",
+      "Release Notes": "https://sqlparse.readthedocs.io/en/latest/changes.html",
+      "Source": "https://github.com/andialbrecht/sqlparse",
+      "Tracker": "https://github.com/andialbrecht/sqlparse/issues"
+    },
+    "frozen_test_functions": 281,
+    "exact_test_files": 3,
+    "exact_test_function_asts": 255,
+    "upstream_test_functions_in_sdist": 281,
+    "upload_time": "2024-12-10T12:05:30.728955Z",
+    "evidence_note": "Ranked by frozen exact test file and function signature overlap, then release shortlist.",
+    "build_backend_adapter": "setuptools-metadata"
+  },
+  "production_files_before_packaging": {
+    "LICENSE": "c1938235b80d39e93138eae89edc3af67e18ecbc40d266529fa57b2dce426310",
+    "README.rst": "2314b3e72aa29f4d9b6bab0bc14d89e03a2dc7bd914aab38d85dc2cf64b48051",
+    "pyproject.toml": "f45ed1a6a2c302a1b5a63cba825e9ad451c511427317faf52cf94492cb9f3144",
+    "sqlparse/__init__.py": "5c81db373409aedf5dc63396d329601b78f380e5411151c8ae3a69238a59b0b8",
+    "sqlparse/__main__.py": "d6385514b1e566ce0d509a00b87bd040a5a0ca43d54dd81e13c5785c1e56433c",
+    "sqlparse/cli.py": "0f6114197afd90cceb34e23ec95167c0f9ce79f79dffd377854d87809dd3ec29",
+    "sqlparse/engine/__init__.py": "8bd921d1448c8e4d5bc0a3c54e7e8ad0f282e791ceaaf9e4a311e2d6ded871c1",
+    "sqlparse/engine/filter_stack.py": "a80d0c95a4d2377ac36b76944ec5be1b9c976d9b7ac67099944b0a4c630ef949",
+    "sqlparse/engine/grouping.py": "079f164517efd1711c6575dd091c5a5720a7248e8a1b5717cb47bc45be4c0f08",
+    "sqlparse/engine/statement_splitter.py": "881f8f732d3f3a6f5d1a74c53fb16fc0dcad95bd3bac60e114d1ceb45be7011b",
+    "sqlparse/exceptions.py": "43267d4ca4efce0726b90d5c264c408fd4a8030e0cd36f817f409250d58d0ca3",
+    "sqlparse/filters/__init__.py": "1d2959223989054c23c107f4d0a0e9a24d5acca3b31555165c1369b152ca6776",
+    "sqlparse/filters/aligned_indent.py": "92f3794d5331a2fc97e9c0e79b117eb7e294cf6467cdb4357c8433748c586368",
+    "sqlparse/filters/others.py": "da6fce5dc7c8b2e7090cf2be49eb49ddd3bb13a4776f0f9d612999e4a0dc7011",
+    "sqlparse/filters/output.py": "38c49a9523efab7b37fabdbaf138eff809ad8d33427e12dac96b5014ee68c951",
+    "sqlparse/filters/reindent.py": "7208933927d6d362e5daf974a47a52b5b62da73b26a5306b785ac50c88d7c538",
+    "sqlparse/filters/right_margin.py": "1e297af76241dd992230fa4f3d970c5224548c3a668458ae01152ee7f8a6ca6f",
+    "sqlparse/filters/tokens.py": "099c03c0ccf339dab4aaf4d120889cef0e7d839e108701603363a9f7ddf666f9",
+    "sqlparse/formatter.py": "09ffef00a99c48df96abfe87cf5341b458f1265f1dc98c1c65fefbd84732e0c5",
+    "sqlparse/keywords.py": "962a1f866be174a2aeac9d307fd704d67c91f3c3bd3d0aa27dff88671599b620",
+    "sqlparse/lexer.py": "20e7f0653c6fc348527c009103bdac6d66f029391a552342cca8d1f373d3a270",
+    "sqlparse/sql.py": "15a666f39bae54a2a6a897e9294edff79038e335c5573a0082c80ee357c3d44f",
+    "sqlparse/tokens.py": "83d8b064c2c66e84ae4505077d52d275d0b976fe373e4c493aee3eb6484cb34a",
+    "sqlparse/utils.py": "6ca1646add4aa39c1f1083e10ff16f651301186f4e26dbfd7502c1a192a76e87"
+  },
+  "archive_sha256": "43568c4a2e873ec87617f6229a542d07eec823734abd36b5c33590529adc3ddb",
+  "status": "validated",
+  "model_calls": 0,
+  "adaptation_path": "resources/batch100/references/T47/packaging-adaptation.patch",
+  "adaptation_sha256": "0f84120beb673e2369292e3e8ef459953aee2e6f7334a967f2dda8b7c9335771",
+  "previous_searches": [
+    {
+      "status": "failed_setup",
+      "errors": [
+        "ValueError: Publisher image has no complete, single installed target distribution"
+      ]
+    }
+  ],
+  "attempt": 1,
+  "errors": [],
+  "solution": "resources/batch100/references/T47/solution",
+  "solution_sha256": {
+    "solve.sh": "1decf06ba44fa842064940e1b322e06d51989f3aafc25ed4b7c7abdb4e006492",
+    "upstream-production.tar.gz": "43568c4a2e873ec87617f6229a542d07eec823734abd36b5c33590529adc3ddb"
+  },
+  "controls": {
+    "nop": {
+      "summary": "runs/batch50-preflight/nl2-sqlparse/attempt-2/nop/summary.json",
+      "reused_frozen_baseline": true,
+      "reward": 0.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 1,
+        "tests": 12,
+        "failures": 4,
+        "errors": 8,
+        "skipped": 0,
+        "passed": 0
+      }
+    },
+    "oracle": {
+      "summary": "runs/batch100-references/controls/b100-reference-t47/oracle/summary.json",
+      "reward": 1.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 0,
+        "tests": 464,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 2,
+        "passed": 462
+      }
+    }
+  },
+  "submitted_diffs": [
+    "LICENSE",
+    "README.rst",
+    "setup.py",
+    "sqlparse/__init__.py",
+    "sqlparse/__main__.py",
+    "sqlparse/cli.py",
+    "sqlparse/engine/__init__.py",
+    "sqlparse/engine/filter_stack.py",
+    "sqlparse/engine/grouping.py",
+    "sqlparse/engine/statement_splitter.py",
+    "sqlparse/exceptions.py",
+    "sqlparse/filters/__init__.py",
+    "sqlparse/filters/aligned_indent.py",
+    "sqlparse/filters/others.py",
+    "sqlparse/filters/output.py",
+    "sqlparse/filters/reindent.py",
+    "sqlparse/filters/right_margin.py",
+    "sqlparse/filters/tokens.py",
+    "sqlparse/formatter.py",
+    "sqlparse/keywords.py",
+    "sqlparse/lexer.py",
+    "sqlparse/sql.py",
+    "sqlparse/tokens.py",
+    "sqlparse/utils.py"
+  ],
+  "release_search_evidence": "runs/batch100-references/supplement-20261127/source-search.json"
+}

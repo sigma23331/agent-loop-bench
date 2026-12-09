@@ -1,0 +1,55 @@
+--- a/flask_restful/reqparse.py
++++ b/flask_restful/reqparse.py
+@@ -33,7 +33,7 @@
+     u'files': u'an uploaded file',
+ }
+ 
+-text_type = lambda x: six.text_type(x)
++text_type = six.text_type
+ 
+ 
+ class Argument(object):
+@@ -109,22 +109,27 @@
+                 self.type, self.choices, self.action, self.help, self.case_sensitive,
+                 self.operators, self.store_missing, self.trim, self.nullable)
+ 
++    @staticmethod
++    def _source_value(request, location):
++        if location == 'json':
++            loader = getattr(request, 'get_json', None)
++            if callable(loader):
++                return loader(silent=True)
++        value = getattr(request, location, None)
++        return value() if callable(value) else value
++
+     def source(self, request):
+         """Pulls values off the request in the provided location
+         :param request: The flask request object to parse arguments from
+         """
+         if isinstance(self.location, six.string_types):
+-            value = getattr(request, self.location, MultiDict())
+-            if callable(value):
+-                value = value()
++            value = self._source_value(request, self.location)
+             if value is not None:
+                 return value
+         else:
+             values = MultiDict()
+             for l in self.location:
+-                value = getattr(request, l, None)
+-                if callable(value):
+-                    value = value()
++                value = self._source_value(request, l)
+                 if value is not None:
+                     values.update(value)
+             return values
+@@ -143,6 +148,9 @@
+         # (required because the below instantiation isn't valid for FileStorage)
+         elif isinstance(value, FileStorage) and self.type == FileStorage:
+             return value
++
++        if self.type is text_type:
++            return text_type(value)
+ 
+         try:
+             return self.type(value, self.name, op)

@@ -1,0 +1,232 @@
+{
+  "display_id": "T90",
+  "task_id": "nl2-python-dotenv",
+  "kind": "matched_upstream_release",
+  "adapted": true,
+  "origin": {
+    "name": "python-dotenv",
+    "version": "1.2.1",
+    "task_id": "nl2-python-dotenv",
+    "modules": [
+      "dotenv"
+    ],
+    "source": "https://files.pythonhosted.org/packages/f0/26/19cadc79a718c5edbec86fd4919a6b6d3f681039a2f6d66d14be94e75fb9/python_dotenv-1.2.1.tar.gz",
+    "sha256": "42667e897e16ab0d66954af0e60a9caa94f0fd4ecf3aaf6d2d260eec1aa36ad6",
+    "release": "https://pypi.org/project/python-dotenv/1.2.1/",
+    "status": "located",
+    "source_metadata": {
+      "Source": "https://github.com/theskumar/python-dotenv"
+    },
+    "frozen_test_functions": 75,
+    "exact_test_files": 3,
+    "exact_test_function_asts": 57,
+    "upstream_test_functions_in_sdist": 76,
+    "upload_time": "2025-10-26T15:12:10.434266Z",
+    "evidence_note": "Ranked by frozen exact test file and function signature overlap, then release shortlist.",
+    "build_backend_adapter": "setuptools-metadata"
+  },
+  "production_files_before_packaging": {
+    "CHANGELOG.md": "6ae2c5da5dc6e1e66860dbc7c7307c4d6766b0e99d95990ca44cf7290f01a4b5",
+    "LICENSE": "80619b7049f08c81683ad0e01f08f257a840652dd71ee83146d36658c7d2c2b9",
+    "MANIFEST.in": "7010f25e274a8127650b35a35a963cef33a1120f93c249cf8c64be4de271e74a",
+    "README.md": "f3ce294815c1ddc0d869af19c2f6ff1ddf99d5593b1e99f402ac72c4f0668916",
+    "pyproject.toml": "9de43ed053ff30a47fcc75e62b45c89e5322029d103f44e60274abf01ee8c407",
+    "setup.cfg": "1c473cbaee8da5fc46e7f0158794af5cea4414c34a3cf3f180c2001f5e38bd3e",
+    "src/dotenv/__init__.py": "6e163e88aeb0c0765a996208e9e482b820165d435d9f64d016610eb97494ed23",
+    "src/dotenv/__main__.py": "3744612c6ee71c8aad9491f0c1ea48a3ecdb24f371f6c7b0082446639dbc87fe",
+    "src/dotenv/cli.py": "841fb331d5d47a49120f5891f6d92139dae2e4518c03e992ec919ac8b1c33fe0",
+    "src/dotenv/ipython.py": "74740177d3dc7425298466faed7c32dc6914a8c49d7fd5d4522358c53677b585",
+    "src/dotenv/main.py": "a2e260a51fca18997d174f6fc22835c33b8ad0db09da20f74d60b5199692465c",
+    "src/dotenv/parser.py": "25226977de2d1a1be7ccebf83cbdc3ade5352ede6feab4caee9a7c1ba4677cbe",
+    "src/dotenv/py.typed": "f0f8f2675695a10a5156fb7bd66bafbaae6a13e8d315990af862c792175e6e67",
+    "src/dotenv/variables.py": "083d2a5cebefa41deae51a4140c0fda97eaf1d7ed2c96f92ba2c063054a5b74f",
+    "src/dotenv/version.py": "3259b81af99bffac90c7051bbf62ac73e0491572cf83d1f556dda257bc17ac0e"
+  },
+  "archive_sha256": "f0ad4c7767ab737415289ea96a425d835665be3e2825a88629b7c4b6d0f697c4",
+  "status": "validated",
+  "model_calls": 0,
+  "adaptation_path": "resources/batch100/references/T90/packaging-adaptation.patch",
+  "adaptation_sha256": "72e8405c446d171adce13e4c29c4123e274e7501ecf343c2c555246dae393ee8",
+  "previous_searches": [
+    {
+      "status": "failed_setup",
+      "errors": [
+        "ValueError: Publisher image has no complete, single installed target distribution"
+      ]
+    },
+    {
+      "status": "failed_harbor",
+      "kind": "matched_upstream_release",
+      "errors": [
+        "oracle: completed, reward 0.0"
+      ],
+      "controls": {
+        "nop": {
+          "summary": "runs/batch100-references/controls/b100-reference-t90/nop/summary.json",
+          "reward": 0.0,
+          "score": {
+            "status": "scored",
+            "install_exit_code": 1,
+            "tests": 11,
+            "failures": 6,
+            "errors": 5,
+            "skipped": 0,
+            "passed": 0
+          }
+        },
+        "oracle": {
+          "summary": "runs/batch100-references/controls/b100-reference-t90/oracle/summary.json",
+          "reward": 0.0,
+          "score": {
+            "status": "scored",
+            "install_exit_code": 0,
+            "tests": 209,
+            "failures": 24,
+            "errors": 0,
+            "skipped": 2,
+            "passed": 183
+          }
+        }
+      },
+      "origin": {
+        "name": "python-dotenv",
+        "version": "1.1.1",
+        "modules": [
+          "dotenv"
+        ],
+        "release": "https://pypi.org/project/python-dotenv/1.1.1/",
+        "source": "https://files.pythonhosted.org/packages/f6/b0/4bc07ccd3572a2f9df7e6782f52b0c6c90dcbb803ac4a167702d7d0dfe1e/python_dotenv-1.1.1.tar.gz",
+        "sha256": "a8a6399716257f45be6a007360200409fce5cda2661e3dec71d23dc15f6189ab",
+        "source_metadata": {
+          "Homepage": "https://github.com/theskumar/python-dotenv"
+        },
+        "frozen_test_functions": 75,
+        "upstream_test_functions_in_sdist": 70,
+        "exact_test_function_asts": 49,
+        "explicit_frozen_version": true,
+        "status": "located"
+      },
+      "solution_sha256": {
+        "solve.sh": "1decf06ba44fa842064940e1b322e06d51989f3aafc25ed4b7c7abdb4e006492",
+        "upstream-production.tar.gz": "d23e5c9f60e53aa443e43a36d63a061fd1f2f0ba5020590f9a5e4b86cfaac4f9"
+      },
+      "saved_payload": "resources/batch100/references/T90/attempt-payloads/before-1.1.1"
+    },
+    {
+      "status": "failed_harbor",
+      "kind": "matched_upstream_release",
+      "errors": [
+        "oracle: completed, reward 0.0",
+        "oracle: no passing independently installed test cases"
+      ],
+      "controls": {
+        "nop": {
+          "summary": "runs/batch100-preflight/controls/nl2-python-dotenv/attempt-2/nop/summary.json",
+          "reused_frozen_baseline": true,
+          "reward": 0.0,
+          "score": {
+            "status": "scored",
+            "install_exit_code": 1,
+            "tests": 11,
+            "failures": 6,
+            "errors": 5,
+            "skipped": 0,
+            "passed": 0
+          }
+        },
+        "oracle": {
+          "summary": "runs/batch100-references/controls/b100-reference-t90/attempt-2/oracle/summary.json",
+          "reward": 0.0,
+          "score": {
+            "status": "scored",
+            "install_exit_code": 1,
+            "tests": 11,
+            "failures": 6,
+            "errors": 5,
+            "skipped": 0,
+            "passed": 0
+          }
+        }
+      },
+      "origin": {
+        "name": "python-dotenv",
+        "version": "1.2.1",
+        "task_id": "nl2-python-dotenv",
+        "modules": [
+          "dotenv"
+        ],
+        "source": "https://files.pythonhosted.org/packages/f0/26/19cadc79a718c5edbec86fd4919a6b6d3f681039a2f6d66d14be94e75fb9/python_dotenv-1.2.1.tar.gz",
+        "sha256": "42667e897e16ab0d66954af0e60a9caa94f0fd4ecf3aaf6d2d260eec1aa36ad6",
+        "release": "https://pypi.org/project/python-dotenv/1.2.1/",
+        "status": "located",
+        "source_metadata": {
+          "Source": "https://github.com/theskumar/python-dotenv"
+        },
+        "frozen_test_functions": 75,
+        "exact_test_files": 3,
+        "exact_test_function_asts": 57,
+        "upstream_test_functions_in_sdist": 76,
+        "upload_time": "2025-10-26T15:12:10.434266Z",
+        "evidence_note": "Ranked by frozen exact test file and function signature overlap, then release shortlist."
+      },
+      "solution_sha256": {
+        "solve.sh": "1decf06ba44fa842064940e1b322e06d51989f3aafc25ed4b7c7abdb4e006492",
+        "upstream-production.tar.gz": "60129a50a197336c11f41f2c707892023843cb5021ab48500b3abc3d53016951"
+      },
+      "saved_payload": "resources/batch100/references/T90/attempt-payloads/release-2"
+    }
+  ],
+  "attempt": 3,
+  "errors": [],
+  "solution": "resources/batch100/references/T90/solution",
+  "solution_sha256": {
+    "solve.sh": "1decf06ba44fa842064940e1b322e06d51989f3aafc25ed4b7c7abdb4e006492",
+    "upstream-production.tar.gz": "f0ad4c7767ab737415289ea96a425d835665be3e2825a88629b7c4b6d0f697c4"
+  },
+  "controls": {
+    "nop": {
+      "summary": "runs/batch100-preflight/controls/nl2-python-dotenv/attempt-2/nop/summary.json",
+      "reused_frozen_baseline": true,
+      "reward": 0.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 1,
+        "tests": 11,
+        "failures": 6,
+        "errors": 5,
+        "skipped": 0,
+        "passed": 0
+      }
+    },
+    "oracle": {
+      "summary": "runs/batch100-references/controls/b100-reference-t90/attempt-3/oracle/summary.json",
+      "reward": 1.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 0,
+        "tests": 209,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 2,
+        "passed": 207
+      }
+    }
+  },
+  "submitted_diffs": [
+    "CHANGELOG.md",
+    "LICENSE",
+    "MANIFEST.in",
+    "README.md",
+    "setup.py",
+    "src/dotenv/__init__.py",
+    "src/dotenv/__main__.py",
+    "src/dotenv/cli.py",
+    "src/dotenv/ipython.py",
+    "src/dotenv/main.py",
+    "src/dotenv/parser.py",
+    "src/dotenv/py.typed",
+    "src/dotenv/variables.py",
+    "src/dotenv/version.py"
+  ],
+  "release_search_evidence": "runs/batch100-references/supplement-20261127/source-search.json"
+}

@@ -1,0 +1,42 @@
+{
+  "display_id": "T66",
+  "task_id": "pro-navidrome__navidrome-0130c6dc13438b48cf0fdfab08a89e357b5517c9",
+  "kind": "official_gold_patch",
+  "source_links": {
+    "paper": "https://arxiv.org/abs/2509.16941",
+    "code": "https://github.com/scaleapi/SWE-bench_Pro-os",
+    "dataset": "https://huggingface.co/datasets/ScaleAI/SWE-bench_Pro"
+  },
+  "source_commit": "66f92766bba642462d4bbe5479e83f91f9211862",
+  "base_commit": null,
+  "reference_source": null,
+  "original_reference_sha256": {
+    "gold_patch.diff": "5eeb938dcfb539b0c65b1f53fab8caac3d2f2222838c723ecb188a43bfa91682",
+    "solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97"
+  },
+  "solution": "resources/batch100/references/T66/solution",
+  "solution_sha256": {
+    "gold_patch.diff": "5eeb938dcfb539b0c65b1f53fab8caac3d2f2222838c723ecb188a43bfa91682",
+    "solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97"
+  },
+  "controls": {
+    "nop": {
+      "summary": "runs/batch100-preflight/controls/pro-navidrome__navidrome-0130c6dc13438b48cf0fdfab08a89e357b5517c9/nop/summary.json",
+      "reward": 0.0,
+      "status": "completed"
+    },
+    "oracle": {
+      "summary": "runs/batch100-preflight/controls/pro-navidrome__navidrome-0130c6dc13438b48cf0fdfab08a89e357b5517c9/oracle/summary.json",
+      "reward": 1.0,
+      "status": "completed"
+    }
+  },
+  "status": "validated",
+  "model_calls": 0,
+  "adapted": false,
+  "adaptation_notes": [
+    "Native Harbor local Docker, offline UID1000 agent and separate root verifier.",
+    "Original test.sh, parser, config, run_script and test patch preserved byte-for-byte.",
+    "Local preflight verifier cap1200s; original timeout preserved in provenance."
+  ]
+}

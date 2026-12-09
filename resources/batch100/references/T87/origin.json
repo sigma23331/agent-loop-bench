@@ -1,0 +1,186 @@
+{
+  "display_id": "T87",
+  "task_id": "nl2-funcy",
+  "kind": "matched_upstream_release",
+  "adapted": false,
+  "origin": {
+    "name": "funcy",
+    "version": "2.0",
+    "task_id": "nl2-funcy",
+    "modules": [
+      "funcy"
+    ],
+    "source": "https://files.pythonhosted.org/packages/70/b8/c6081521ff70afdff55cd9512b2220bbf4fa88804dae51d1b57b4b58ef32/funcy-2.0.tar.gz",
+    "sha256": "3963315d59d41c6f30c04bc910e10ab50a3ac4a225868bfa96feed133df075cb",
+    "release": "https://pypi.org/project/funcy/2.0/",
+    "status": "located",
+    "source_metadata": {
+      "Homepage": "https://github.com/Suor/funcy"
+    },
+    "frozen_test_functions": 198,
+    "exact_test_files": 6,
+    "exact_test_function_asts": 190,
+    "upstream_test_functions_in_sdist": 197,
+    "upload_time": "2023-03-28T06:22:46.764877Z",
+    "evidence_note": "Ranked by frozen exact test file and function signature overlap, then release shortlist."
+  },
+  "production_files_before_packaging": {
+    "LICENSE": "119d1e64928ac56cf9ee5c0b618668fb98001fcacb83b89d74419782bc279448",
+    "MANIFEST.in": "ef2c0fa8a10454a5ba8b3bcdd553936d6a70ce625c8a0ab9265c4e0f7eaae5e2",
+    "README.rst": "fa159d69b46b9599666e654052614cc2008eb2b5ba27b5d650f0ccd58e26d655",
+    "VERSION": "d526eb4e878a23ef26ae190031b4efd2d58ed66789ac049ea3dbaf74c9df7402",
+    "funcy/__init__.py": "2993c479a7a312a76a30565e50e30492058930081ef83dabf71ec891a6479a8f",
+    "funcy/_inspect.py": "e3609d691169d70b7543d8f548f74b52e316d0a020666cd936ce91f181f27614",
+    "funcy/calc.py": "303a1611f1ab7ed44f56703733fbecfebabc46465ad3f90ed67f6bbfde1cce2b",
+    "funcy/colls.py": "897448bb249ffd532685528c24354cc5a8ce5d4cf81ba20d421ef73a389bf4f7",
+    "funcy/debug.py": "a4436fdf3ca18a7a49b9b93b3a9689da3bbfb91b738e4f66d429bf6f40fcf0bb",
+    "funcy/decorators.py": "57fe29540df40ecd8a3d9494ee428e382b6d54c3f4e747e0d4c579e9316deab6",
+    "funcy/flow.py": "52ac87901b3fcbf6662cdb8d8c2f0d586085c074eb0ec8d109a87cde8e18af27",
+    "funcy/funcmakers.py": "fbeb456d7e8cc22c2c3b3cf965329d2a1222fc3b3e6d47aae892aae5245cf953",
+    "funcy/funcolls.py": "7df238435d650138fc3fe06ed4f46485776623f46ef6d4e4ec077ffe5506ceef",
+    "funcy/funcs.py": "50a6e9f8cd9a0565e101e2ea624bab14a5c21156bf1d40d38be4b2cbb1aa830a",
+    "funcy/objects.py": "8aa5012dcbae06adb6b03bf11ce647941c2b8926b61c25911d8076b96c2ffd7f",
+    "funcy/primitives.py": "67dd4be73f3063797d0dac6934427aa5030448514134a34a08c6a5c37a96c9df",
+    "funcy/seqs.py": "ae761c0d44fce6834e40bf6737a4b3296b34769b338a84cf0a04c4f2d9b1d4a0",
+    "funcy/strings.py": "1989770f2e4be9616b8d467c91333cd45d11b5f07a08618029bd1d54b125d20f",
+    "funcy/tree.py": "48df6aec601171de7fa7291c1ccae51f88259271d974c822ffff009f62302a8a",
+    "funcy/types.py": "bf44df1be7a5390e70c1578de1066f78e14c469ad57c1d608e23c0b4d2744ae3",
+    "setup.cfg": "b6353a8e43d8328eeb1cef210891066bf418183ee6ec1d03df4a4302957e00c9",
+    "setup.py": "dcdce3987979ad7caf009813067cb1bfe1d43117652f148a643e119c718d79ad"
+  },
+  "archive_sha256": "d59ca3cd98bf6067d735bd691a3170d0af1cb008d08d2a9911e2323b6daa3f3c",
+  "status": "validated",
+  "model_calls": 0,
+  "previous_searches": [
+    {
+      "status": "failed_setup",
+      "errors": [
+        "ValueError: Publisher image has no complete, single installed target distribution"
+      ]
+    },
+    {
+      "status": "failed_harbor",
+      "kind": "matched_upstream_release",
+      "errors": [
+        "oracle: completed, reward 0.0",
+        "oracle: no passing independently installed test cases"
+      ],
+      "controls": {
+        "nop": {
+          "summary": "runs/batch100-preflight/controls/nl2-funcy/attempt-4/nop/summary.json",
+          "reused_frozen_baseline": true,
+          "reward": 0.0,
+          "score": {
+            "status": "scored",
+            "install_exit_code": 1,
+            "tests": 14,
+            "failures": 1,
+            "errors": 13,
+            "skipped": 0,
+            "passed": 0
+          }
+        },
+        "oracle": {
+          "summary": "runs/batch100-references/controls/b100-reference-t87/oracle/summary.json",
+          "reward": 0.0,
+          "score": {
+            "status": "scored",
+            "install_exit_code": 1,
+            "tests": 203,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "passed": 203
+          }
+        }
+      },
+      "origin": {
+        "name": "funcy",
+        "version": "2.0",
+        "task_id": "nl2-funcy",
+        "modules": [
+          "funcy"
+        ],
+        "source": "https://files.pythonhosted.org/packages/70/b8/c6081521ff70afdff55cd9512b2220bbf4fa88804dae51d1b57b4b58ef32/funcy-2.0.tar.gz",
+        "sha256": "3963315d59d41c6f30c04bc910e10ab50a3ac4a225868bfa96feed133df075cb",
+        "release": "https://pypi.org/project/funcy/2.0/",
+        "status": "located",
+        "source_metadata": {
+          "Homepage": "https://github.com/Suor/funcy"
+        },
+        "frozen_test_functions": 198,
+        "exact_test_files": 6,
+        "exact_test_function_asts": 190,
+        "upstream_test_functions_in_sdist": 197,
+        "upload_time": "2023-03-28T06:22:46.764877Z",
+        "evidence_note": "Ranked by frozen exact test file and function signature overlap, then release shortlist."
+      },
+      "solution_sha256": {
+        "solve.sh": "1decf06ba44fa842064940e1b322e06d51989f3aafc25ed4b7c7abdb4e006492",
+        "upstream-production.tar.gz": "9982ae8b80228f981b479a1c2620f087a8c1f6d9616b737f052e41a86b3f88c9"
+      },
+      "saved_payload": "resources/batch100/references/T87/attempt-payloads/release-1"
+    }
+  ],
+  "attempt": 2,
+  "errors": [],
+  "solution": "resources/batch100/references/T87/solution",
+  "solution_sha256": {
+    "solve.sh": "1decf06ba44fa842064940e1b322e06d51989f3aafc25ed4b7c7abdb4e006492",
+    "upstream-production.tar.gz": "d59ca3cd98bf6067d735bd691a3170d0af1cb008d08d2a9911e2323b6daa3f3c"
+  },
+  "controls": {
+    "nop": {
+      "summary": "runs/batch100-preflight/controls/nl2-funcy/attempt-4/nop/summary.json",
+      "reused_frozen_baseline": true,
+      "reward": 0.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 1,
+        "tests": 14,
+        "failures": 1,
+        "errors": 13,
+        "skipped": 0,
+        "passed": 0
+      }
+    },
+    "oracle": {
+      "summary": "runs/batch100-references/controls/b100-reference-t87/attempt-2/oracle/summary.json",
+      "reward": 1.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 0,
+        "tests": 203,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 203
+      }
+    }
+  },
+  "submitted_diffs": [
+    "LICENSE",
+    "MANIFEST.in",
+    "README.rst",
+    "VERSION",
+    "funcy/__init__.py",
+    "funcy/_inspect.py",
+    "funcy/calc.py",
+    "funcy/colls.py",
+    "funcy/debug.py",
+    "funcy/decorators.py",
+    "funcy/flow.py",
+    "funcy/funcmakers.py",
+    "funcy/funcolls.py",
+    "funcy/funcs.py",
+    "funcy/objects.py",
+    "funcy/primitives.py",
+    "funcy/seqs.py",
+    "funcy/strings.py",
+    "funcy/tree.py",
+    "funcy/types.py",
+    "setup.cfg",
+    "setup.py"
+  ],
+  "release_search_evidence": "runs/batch100-references/supplement-20261127/source-search.json"
+}

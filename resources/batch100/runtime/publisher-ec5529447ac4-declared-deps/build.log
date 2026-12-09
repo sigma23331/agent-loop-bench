@@ -1,0 +1,58 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 509B done
+#1 WARN: FromPlatformFlagConstDisallowed: FROM --platform flag should not use constant value "linux/amd64" (line 1)
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/agent-loop-batch100-deps:publisher-ec5529447ac4
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [1/2] FROM docker.io/library/agent-loop-batch100-deps:publisher-ec5529447ac4@sha256:ec5529447ac44ca5836d4b9fbf5a86eaa869dd5ca4c5e2601aaedffe89a4101b
+#4 resolve docker.io/library/agent-loop-batch100-deps:publisher-ec5529447ac4@sha256:ec5529447ac44ca5836d4b9fbf5a86eaa869dd5ca4c5e2601aaedffe89a4101b done
+#4 CACHED
+
+#5 [2/2] RUN /opt/miniconda3/envs/testbed/bin/python -m pip download --no-deps --retries 3 --timeout 30 --dest /opt/dvc-release-wheels dvc-data==3.11.0 dvc-objects==4.0.1 scmrepo==3.0.0     && /opt/miniconda3/envs/testbed/bin/python -m pip install --no-deps --retries 3 --timeout 30 pygit2==1.14.1     && /opt/miniconda3/envs/testbed/bin/python -c 'import pygit2; assert pygit2.GIT_OBJ_COMMIT == 1'
+#5 1.948 Collecting dvc-data==3.11.0
+#5 2.963   Downloading dvc_data-3.11.0-py3-none-any.whl.metadata (5.0 kB)
+#5 3.367 Collecting dvc-objects==4.0.1
+#5 3.837   Downloading dvc_objects-4.0.1-py3-none-any.whl.metadata (3.9 kB)
+#5 4.072 Collecting scmrepo==3.0.0
+#5 4.426   Downloading scmrepo-3.0.0-py3-none-any.whl.metadata (4.8 kB)
+#5 4.904 Downloading dvc_data-3.11.0-py3-none-any.whl (71 kB)
+#5 5.889 Downloading dvc_objects-4.0.1-py3-none-any.whl (36 kB)
+#5 6.413 Downloading scmrepo-3.0.0-py3-none-any.whl (70 kB)
+#5 6.916 Saved /opt/dvc-release-wheels/dvc_data-3.11.0-py3-none-any.whl
+#5 6.916 Saved /opt/dvc-release-wheels/dvc_objects-4.0.1-py3-none-any.whl
+#5 6.917 Saved /opt/dvc-release-wheels/scmrepo-3.0.0-py3-none-any.whl
+#5 6.918 Successfully downloaded dvc-data dvc-objects scmrepo
+#5 10.28 Collecting pygit2==1.14.1
+#5 11.42   Downloading pygit2-1.14.1-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (3.4 kB)
+#5 11.57 Downloading pygit2-1.14.1-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (5.1 MB)
+#5 15.41    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.1/5.1 MB 1.4 MB/s eta 0:00:00
+#5 15.43 Installing collected packages: pygit2
+#5 15.43   Attempting uninstall: pygit2
+#5 15.43     Found existing installation: pygit2 1.15.1
+#5 15.44     Uninstalling pygit2-1.15.1:
+#5 15.55       Successfully uninstalled pygit2-1.15.1
+#5 15.65 Successfully installed pygit2-1.14.1
+#5 15.65 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable.It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#5 DONE 15.8s
+
+#6 exporting to image
+#6 exporting layers
+#6 exporting layers 0.5s done
+#6 exporting manifest sha256:488ac6586f0f3ecb73412c7f119c6af129a286f9fae99e09a68bcefeeb955a5c
+#6 exporting manifest sha256:488ac6586f0f3ecb73412c7f119c6af129a286f9fae99e09a68bcefeeb955a5c done
+#6 exporting config sha256:91b14b3a58a09d0aea410999f088e61b215e53b6edd93a5c5befa3a23b07cfa4 done
+#6 exporting attestation manifest sha256:801233e00ed248fd6c75793dc31ea6d10851e83c496e45ceae6ba4afe7a05e58 done
+#6 exporting manifest list sha256:c4f76ecedec58ee38eea44ef5e110835ab25db29bfb3211cf63c02cd3a70aca8 done
+#6 naming to docker.io/library/agent-loop-batch100-deps:publisher-ec5529447ac4-declared-deps done
+#6 DONE 0.5s
+
+ [33m1 warning found (use docker --debug to expand):
+[0m - FromPlatformFlagConstDisallowed: FROM --platform flag should not use constant value "linux/amd64" (line 1)

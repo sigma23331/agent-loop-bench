@@ -1,0 +1,11 @@
+--- a/frontmatter/default_handlers.py
++++ b/frontmatter/default_handlers.py
+@@ -278,7 +278,7 @@
+     Note that changing ``START_DELIMITER`` or ``END_DELIMITER`` may break JSON parsing.
+     """
+ 
+-    FM_BOUNDARY = re.compile(r"^(?:{|})$", re.MULTILINE)
++    FM_BOUNDARY = re.compile(r"^(?:{|})\r?$", re.MULTILINE)
+     START_DELIMITER = ""
+     END_DELIMITER = ""
+ 

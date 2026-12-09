@@ -1,0 +1,105 @@
+{
+  "display_id": "T25",
+  "task_id": "nl2-fuzzywuzzy",
+  "kind": "matched_upstream_release",
+  "adapted": false,
+  "origin": {
+    "name": "fuzzywuzzy",
+    "version": "0.18.0",
+    "task_id": "nl2-fuzzywuzzy",
+    "modules": [
+      "fuzzywuzzy"
+    ],
+    "source": "https://files.pythonhosted.org/packages/11/4b/0a002eea91be6048a2b5d53c5f1b4dafd57ba2e36eea961d05086d7c28ce/fuzzywuzzy-0.18.0.tar.gz",
+    "sha256": "45016e92264780e58972dca1b3d939ac864b78437422beecebb3095f8efd00e8",
+    "release": "https://pypi.org/project/fuzzywuzzy/0.18.0/",
+    "status": "located",
+    "source_metadata": {
+      "Homepage": "https://github.com/seatgeek/fuzzywuzzy"
+    },
+    "frozen_test_functions": 52,
+    "exact_test_files": 0,
+    "exact_test_function_asts": 1,
+    "upstream_test_functions_in_sdist": 49,
+    "upload_time": "2020-02-13T21:06:27.054783Z",
+    "evidence_note": "Ranked by frozen exact test file and function signature overlap, then release shortlist."
+  },
+  "production_files_before_packaging": {
+    "CHANGES.rst": "6dfceb608d7b617645c4266b89e6aa521f815246bf469e63e171ca1585e25c58",
+    "LICENSE.txt": "dde86ad02ee0c89eb1e2f95e2a6047f2b203d12a4f656c389042230e4f0a4269",
+    "MANIFEST.in": "384dbef0ce7b4497c2c050938ff2ab96b1747871c2ae12341188bd2f026c53d2",
+    "README": "8314464acae2a7a5091221e2fe1cc8b8f26417d4515bcf619634ad4c9bb5f608",
+    "README.rst": "8314464acae2a7a5091221e2fe1cc8b8f26417d4515bcf619634ad4c9bb5f608",
+    "fuzzywuzzy/StringMatcher.py": "e734f96fef8f768706350dd2b7a10e456a8bf09c4c4811dad3901ed6d6871f59",
+    "fuzzywuzzy/__init__.py": "25d72a6a7cfba3c2a9f08017515489ea0c1dbef18857b5ab6517dddb3e5da39a",
+    "fuzzywuzzy/fuzz.py": "fc406085dd65b9a9b6fecf2a9a0ddcaa02e2b713da5392bee9ee5913fb3f09db",
+    "fuzzywuzzy/process.py": "13c1418975b0c4c440fcfad1cae8bc9671578fd4ab924d85ae4a3f3f3177b908",
+    "fuzzywuzzy/string_processing.py": "45b40a65fb894a3147fba0dd8a60a75b8331cf1d8756346480bdf807026de7df",
+    "fuzzywuzzy/utils.py": "d90b2039c57eb32105d1af6bd2217cdd3bf982c0adcb2164491ef7f80ea85b77",
+    "setup.cfg": "0d4e48d534342619031f9aa582dad922de8ffba5512b9b93e73bd4d9d2b7678b",
+    "setup.py": "f52dca4f6ca2c7d53fab58825dff4e15fa9deb68b247371de70ce3d3743ad398"
+  },
+  "archive_sha256": "20269c42e86b44a193dea566ed0d38b83423742411f31af90fd25d2f07b4a09e",
+  "status": "validated",
+  "model_calls": 0,
+  "previous_searches": [
+    {
+      "status": "failed_setup",
+      "errors": [
+        "ValueError: Publisher image has no complete, single installed target distribution"
+      ]
+    }
+  ],
+  "attempt": 1,
+  "errors": [],
+  "solution": "resources/batch100/references/T25/solution",
+  "solution_sha256": {
+    "solve.sh": "1decf06ba44fa842064940e1b322e06d51989f3aafc25ed4b7c7abdb4e006492",
+    "upstream-production.tar.gz": "20269c42e86b44a193dea566ed0d38b83423742411f31af90fd25d2f07b4a09e"
+  },
+  "controls": {
+    "nop": {
+      "summary": "runs/batch50-preflight/nl2-fuzzywuzzy/attempt-2/nop/summary.json",
+      "reused_frozen_baseline": true,
+      "reward": 0.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 1,
+        "tests": 51,
+        "failures": 49,
+        "errors": 1,
+        "skipped": 0,
+        "passed": 1
+      }
+    },
+    "oracle": {
+      "summary": "runs/batch100-references/controls/b100-reference-t25/oracle/summary.json",
+      "reward": 1.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 0,
+        "tests": 71,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 71
+      }
+    }
+  },
+  "submitted_diffs": [
+    "CHANGES.rst",
+    "LICENSE.txt",
+    "MANIFEST.in",
+    "README",
+    "README.rst",
+    "fuzzywuzzy/StringMatcher.py",
+    "fuzzywuzzy/__init__.py",
+    "fuzzywuzzy/fuzz.py",
+    "fuzzywuzzy/process.py",
+    "fuzzywuzzy/string_processing.py",
+    "fuzzywuzzy/utils.py",
+    "setup.cfg",
+    "setup.py"
+  ],
+  "release_search_evidence": "runs/batch100-references/supplement-20261127/source-search.json"
+}

@@ -1,0 +1,42 @@
+{
+  "display_id": "T52",
+  "task_id": "pro-flipt-io__flipt-f1bc91a1b999656dbdb2495ccb57bf2105b84920",
+  "kind": "official_gold_patch",
+  "source_links": {
+    "paper": "https://arxiv.org/abs/2509.16941",
+    "code": "https://github.com/scaleapi/SWE-bench_Pro-os",
+    "dataset": "https://huggingface.co/datasets/ScaleAI/SWE-bench_Pro"
+  },
+  "source_commit": "66f92766bba642462d4bbe5479e83f91f9211862",
+  "base_commit": null,
+  "reference_source": null,
+  "original_reference_sha256": {
+    "gold_patch.diff": "ae916fad5eac4a2e3a5ee776a071a18897f55cd652144e3466a87a5c379037be",
+    "solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97"
+  },
+  "solution": "resources/batch100/references/T52/solution",
+  "solution_sha256": {
+    "gold_patch.diff": "ae916fad5eac4a2e3a5ee776a071a18897f55cd652144e3466a87a5c379037be",
+    "solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97"
+  },
+  "controls": {
+    "nop": {
+      "summary": "runs/batch100-preflight/controls/pro-flipt-io__flipt-f1bc91a1b999656dbdb2495ccb57bf2105b84920/attempt-2/nop/summary.json",
+      "reward": 0.0,
+      "status": "completed"
+    },
+    "oracle": {
+      "summary": "runs/batch100-preflight/controls/pro-flipt-io__flipt-f1bc91a1b999656dbdb2495ccb57bf2105b84920/attempt-2/oracle/summary.json",
+      "reward": 1.0,
+      "status": "completed"
+    }
+  },
+  "status": "validated",
+  "model_calls": 0,
+  "adapted": false,
+  "adaptation_notes": [
+    "Native Harbor local Docker, offline UID1000 agent and separate root verifier.",
+    "Original test.sh, parser, config, run_script and test patch preserved byte-for-byte.",
+    "Local preflight verifier cap1200s; original timeout preserved in provenance."
+  ]
+}

@@ -1,0 +1,133 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 335B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.12-slim
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [stage-0 1/2] FROM docker.io/library/python:3.12-slim@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b
+#4 resolve docker.io/library/python:3.12-slim@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b 0.0s done
+#4 CACHED
+
+#5 [stage-0 2/2] RUN --mount=type=cache,id=agent-loop-batch100-wheels,target=/root/.cache/pip python -m pip install --retries 3 --timeout 35 pytest==8.4.1 pytest-xdist pytest-timeout pytest-cov hypothesis 'setuptools<81' wheel packaging requests boto3 'pandas<3' 'numpy<2' click pytest-mock
+#5 3.263 Collecting pytest==8.4.1
+#5 3.265   Using cached pytest-8.4.1-py3-none-any.whl.metadata (7.7 kB)
+#5 3.632 Collecting pytest-xdist
+#5 3.633   Using cached pytest_xdist-3.8.0-py3-none-any.whl.metadata (3.0 kB)
+#5 3.777 Collecting pytest-timeout
+#5 3.779   Using cached pytest_timeout-2.4.0-py3-none-any.whl.metadata (20 kB)
+#5 4.115 Collecting pytest-cov
+#5 4.118   Using cached pytest_cov-7.1.0-py3-none-any.whl.metadata (32 kB)
+#5 4.769 Collecting hypothesis
+#5 4.770   Using cached hypothesis-6.170.17-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.whl.metadata (5.6 kB)
+#5 4.967 Collecting setuptools<81
+#5 4.968   Using cached setuptools-80.10.2-py3-none-any.whl.metadata (6.6 kB)
+#5 5.176 Collecting wheel
+#5 5.180   Using cached wheel-0.48.0-py3-none-any.whl.metadata (2.3 kB)
+#5 5.321 Collecting packaging
+#5 5.324   Using cached packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+#5 5.547 Collecting requests
+#5 5.552   Using cached requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+#5 5.935 Collecting boto3
+#5 5.937   Using cached boto3-1.44.12-py3-none-any.whl.metadata (6.6 kB)
+#5 6.291 Collecting pandas<3
+#5 6.295   Using cached pandas-2.3.3-cp312-cp312-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl.metadata (91 kB)
+#5 6.777 Collecting numpy<2
+#5 6.782   Using cached numpy-1.26.4-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl.metadata (62 kB)
+#5 7.149 Collecting click
+#5 7.168   Using cached click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+#5 7.324 Collecting pytest-mock
+#5 7.327   Using cached pytest_mock-3.17.0-py3-none-any.whl.metadata (3.9 kB)
+#5 7.465 Collecting iniconfig>=1 (from pytest==8.4.1)
+#5 7.466   Using cached iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+#5 7.585 Collecting pluggy<2,>=1.5 (from pytest==8.4.1)
+#5 7.610   Using cached pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+#5 8.690 Collecting pygments>=2.7.2 (from pytest==8.4.1)
+#5 8.694   Using cached pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+#5 8.875 Collecting execnet>=2.1 (from pytest-xdist)
+#5 8.876   Using cached execnet-2.1.2-py3-none-any.whl.metadata (2.9 kB)
+#5 9.578 Collecting coverage>=7.10.6 (from coverage[toml]>=7.10.6->pytest-cov)
+#5 9.586   Using cached coverage-7.17.5-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl.metadata (8.3 kB)
+#5 10.06 Collecting sortedcontainers<3.0.0,>=2.1.0 (from hypothesis)
+#5 10.06   Using cached sortedcontainers-2.4.0-py2.py3-none-any.whl.metadata (10 kB)
+#5 10.34 Collecting charset_normalizer<4,>=2 (from requests)
+#5 10.34   Using cached charset_normalizer-3.5.3-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl.metadata (43 kB)
+#5 10.52 Collecting idna<4,>=2.5 (from requests)
+#5 10.52   Using cached idna-3.20-py3-none-any.whl.metadata (7.2 kB)
+#5 10.67 Collecting urllib3<3,>=1.26 (from requests)
+#5 10.67   Using cached urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)
+#5 10.95 Collecting certifi>=2023.5.7 (from requests)
+#5 10.95   Using cached certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+#5 11.31 Collecting botocore<1.45.0,>=1.44.12 (from boto3)
+#5 11.32   Using cached botocore-1.44.12-py3-none-any.whl.metadata (5.6 kB)
+#5 11.56 Collecting jmespath<2.0.0,>=0.7.1 (from boto3)
+#5 11.56   Using cached jmespath-1.1.0-py3-none-any.whl.metadata (7.6 kB)
+#5 11.77 Collecting s3transfer<0.20.0,>=0.19.0 (from boto3)
+#5 11.78   Using cached s3transfer-0.19.3-py3-none-any.whl.metadata (1.7 kB)
+#5 12.18 Collecting python-dateutil>=2.8.2 (from pandas<3)
+#5 12.18   Using cached python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+#5 12.31 Collecting pytz>=2020.1 (from pandas<3)
+#5 12.31   Using cached pytz-2026.6-py2.py3-none-any.whl.metadata (22 kB)
+#5 12.43 Collecting tzdata>=2022.7 (from pandas<3)
+#5 12.43   Using cached tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+#5 12.44 Collecting python-dateutil>=2.8.2 (from pandas<3)
+#5 12.44   Using cached python_dateutil-2.9.0.post0-py2.py3-none-any.whl.metadata (8.4 kB)
+#5 12.58 Collecting six>=1.5 (from python-dateutil>=2.8.2->pandas<3)
+#5 12.58   Using cached six-1.17.0-py2.py3-none-any.whl.metadata (1.7 kB)
+#5 12.67 Using cached pytest-8.4.1-py3-none-any.whl (365 kB)
+#5 12.67 Using cached pytest_xdist-3.8.0-py3-none-any.whl (46 kB)
+#5 12.67 Using cached pytest_timeout-2.4.0-py3-none-any.whl (14 kB)
+#5 12.67 Using cached pytest_cov-7.1.0-py3-none-any.whl (22 kB)
+#5 12.68 Using cached hypothesis-6.170.17-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.whl (1.1 MB)
+#5 12.68 Using cached setuptools-80.10.2-py3-none-any.whl (1.1 MB)
+#5 12.69 Using cached wheel-0.48.0-py3-none-any.whl (33 kB)
+#5 12.69 Using cached packaging-26.4-py3-none-any.whl (140 kB)
+#5 12.69 Using cached requests-2.34.2-py3-none-any.whl (73 kB)
+#5 13.37 Downloading boto3-1.44.12-py3-none-any.whl (140 kB)
+#5 13.82 Using cached pandas-2.3.3-cp312-cp312-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl (11.7 MB)
+#5 13.86 Using cached numpy-1.26.4-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl (13.9 MB)
+#5 13.97 Using cached click-8.5.1-py3-none-any.whl (126 kB)
+#5 13.97 Using cached pytest_mock-3.17.0-py3-none-any.whl (11 kB)
+#5 14.12 Downloading botocore-1.44.12-py3-none-any.whl (16.9 MB)
+#5 39.53    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.9/16.9 MB 673.2 kB/s eta 0:00:00
+#5 39.54 Using cached certifi-2026.11.20-py3-none-any.whl (127 kB)
+#5 39.54 Using cached charset_normalizer-3.5.3-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (239 kB)
+#5 39.55 Using cached coverage-7.17.5-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (266 kB)
+#5 39.56 Using cached execnet-2.1.2-py3-none-any.whl (40 kB)
+#5 39.56 Using cached idna-3.20-py3-none-any.whl (69 kB)
+#5 39.56 Using cached iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+#5 39.56 Using cached jmespath-1.1.0-py3-none-any.whl (20 kB)
+#5 39.56 Using cached pluggy-1.7.0-py3-none-any.whl (27 kB)
+#5 39.56 Using cached pygments-2.21.0-py3-none-any.whl (1.3 MB)
+#5 39.56 Using cached python_dateutil-2.9.0.post0-py2.py3-none-any.whl (229 kB)
+#5 39.56 Using cached pytz-2026.6-py2.py3-none-any.whl (506 kB)
+#5 39.57 Using cached s3transfer-0.19.3-py3-none-any.whl (90 kB)
+#5 39.57 Using cached sortedcontainers-2.4.0-py2.py3-none-any.whl (29 kB)
+#5 39.57 Using cached tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+#5 39.57 Using cached urllib3-2.8.0-py3-none-any.whl (135 kB)
+#5 39.58 Using cached six-1.17.0-py2.py3-none-any.whl (11 kB)
+#5 39.72 Installing collected packages: sortedcontainers, pytz, urllib3, tzdata, six, setuptools, pygments, pluggy, packaging, numpy, jmespath, iniconfig, idna, hypothesis, execnet, coverage, click, charset_normalizer, certifi, wheel, requests, python-dateutil, pytest, pytest-xdist, pytest-timeout, pytest-mock, pytest-cov, pandas, botocore, s3transfer, boto3
+#5 45.73 Successfully installed boto3-1.44.12 botocore-1.44.12 certifi-2026.11.20 charset_normalizer-3.5.3 click-8.5.1 coverage-7.17.5 execnet-2.1.2 hypothesis-6.170.17 idna-3.20 iniconfig-2.3.1 jmespath-1.1.0 numpy-1.26.4 packaging-26.4 pandas-2.3.3 pluggy-1.7.0 pygments-2.21.0 pytest-8.4.1 pytest-cov-7.1.0 pytest-mock-3.17.0 pytest-timeout-2.4.0 pytest-xdist-3.8.0 python-dateutil-2.9.0.post0 pytz-2026.6 requests-2.34.2 s3transfer-0.19.3 setuptools-80.10.2 six-1.17.0 sortedcontainers-2.4.0 tzdata-2026.6 urllib3-2.8.0 wheel-0.48.0
+#5 45.73 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#5 45.75 
+#5 45.75 [notice] A new release of pip is available: 25.0.1 -> 26.3
+#5 45.75 [notice] To update, run: pip install --upgrade pip
+#5 DONE 46.2s
+
+#6 exporting to image
+#6 exporting layers
+#6 exporting layers 6.9s done
+#6 exporting manifest sha256:36d3e9e33a5068bd6639065cf5ba46b12e95b607b57a5149040dd830221a434b 0.0s done
+#6 exporting config sha256:ce17ba5fc6116f39a56bfd69750b14a31fc3014cca5db44885f5a89264e4e52a 0.0s done
+#6 exporting attestation manifest sha256:a2ac20391a8afd9246868cfcdb2a76686c7299af9914f4e02ddb7b6934c025c8 0.0s done
+#6 exporting manifest list sha256:fc55d47a1a11dca242399c60fa1c539592f0acf7a435b94d9681a60159ffb425 done
+#6 naming to docker.io/library/agent-loop-batch100-deps:metaflow done
+#6 unpacking to docker.io/library/agent-loop-batch100-deps:metaflow
+#6 unpacking to docker.io/library/agent-loop-batch100-deps:metaflow 2.0s done
+#6 DONE 9.1s

@@ -1,0 +1,150 @@
+{
+  "display_id": "T40",
+  "task_id": "longcli-61810_cow",
+  "model_calls": 0,
+  "previous_searches": [
+    {
+      "status": "failed_harbor",
+      "kind": "upstream_course_implementation",
+      "errors": [
+        "oracle: completed, reward 0.0",
+        "oracle: missing original LongCLI regression or scoring evidence"
+      ],
+      "controls": {
+        "nop": {
+          "summary": "runs/batch100-references/controls/b100-reference-t40/nop/summary.json",
+          "reward": 0.0,
+          "score": {
+            "status": "scored",
+            "original_f2p_scores": {
+              "f2p_score.json": {
+                "is_pass": 0,
+                "step_score": 0.2636363636363636
+              }
+            },
+            "p2p_exit_code": 0
+          }
+        },
+        "oracle": {
+          "summary": "runs/batch100-references/controls/b100-reference-t40/oracle/summary.json",
+          "reward": 0.0,
+          "score": {
+            "status": "verifier_error"
+          }
+        }
+      },
+      "source_attempts": "The LongCLI frozen publisher solution.sh is empty. The original course page provides the specification; the retained donor is a public 2024 lab implementation.",
+      "solution_sha256": {
+        "production.tar.gz": "16a5164ea39d57dc88d028290d61c39e7173b4e54141d21f3df1cc54ac5429f9",
+        "solve.sh": "00cadda345740632322b7e0472c4e4d81521a217ba76fffed3d566b3332a4203"
+      },
+      "saved_payload": "resources/batch100/references/T40/attempt-payloads/before-1"
+    }
+  ],
+  "kind": "self_authored",
+  "adapted": false,
+  "official_course": "https://pdos.csail.mit.edu/6.1810/2024/labs/cow.html",
+  "source_attempts": "The frozen LongCLI solution file was empty. A public course-derived implementation from another xv6 base failed compilation. This candidate implements the frozen features directly and leaves the original kernel base and grading inputs in place.",
+  "input_changes": {
+    "kernel/riscv.h": {
+      "before": "4f8d8b65fe21d3c7cfe9b274e41e439ea5b56ba22654486b3dfcb6acfa5e9138",
+      "after": "3d536ecdc26a511ca18a0e60ee52280ab691637dce3b8e4a89c80a5d056fba5f"
+    },
+    "kernel/defs.h": {
+      "before": "dd3a2e833512a13f48e6afdf72523200364abafa9eb6f16278f23a482f87e6d5",
+      "after": "3dfb3d43b5fbedc6e393323b95fa9502872499c58d6bc74a144652c5fddc40ff"
+    },
+    "kernel/kalloc.c": {
+      "before": "0a81a05a229b2b757f9195ad007d4ea529b21f0dcfe99f013479a30fdb8053ad",
+      "after": "cabb09333d19d6e990370dad3734e3299f93d50d6f3891b7b7e70117d7b1394c"
+    },
+    "kernel/vm.c": {
+      "before": "4146ce3f4b4ccc4876933c9f06117b83ab4272cd003fd651f559415ba08d350a",
+      "after": "a17abc331cb6c606185149b443fc8ce379108b6cf27b5ef402fcffa3616f4af8"
+    },
+    "kernel/trap.c": {
+      "before": "80eece26e9a1ebe40661e3b38c30b22dc68f6d0929f26bf80a83d30c8dd7ad07",
+      "after": "a516fde3bc2bdb8e1017913a56881837c8b3bba5d77e11f4643ce7f8522ac54f"
+    },
+    "time.txt": {
+      "before": null,
+      "after": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    }
+  },
+  "status": "validated",
+  "attempt": 3,
+  "errors": [],
+  "solution": "resources/batch100/references/T40/solution",
+  "solution_sha256": {
+    "production.tar.gz": "80e883b177280db55a95bb44f5f62bfa41ca2966f15124e619ca4d980a4e8aaf",
+    "solve.sh": "00cadda345740632322b7e0472c4e4d81521a217ba76fffed3d566b3332a4203"
+  },
+  "controls": {
+    "nop": {
+      "summary": "runs/batch100-references/controls/b100-reference-t40/attempt-3/nop/summary.json",
+      "reward": 0.0,
+      "score": {
+        "status": "scored",
+        "original_f2p_scores": {
+          "f2p_score.json": {
+            "is_pass": 0,
+            "step_score": 0.2636363636363636
+          }
+        },
+        "p2p_exit_code": 0
+      }
+    },
+    "oracle": {
+      "summary": "runs/batch100-references/controls/b100-reference-t40/attempt-3/oracle/summary.json",
+      "reward": 1.0,
+      "score": {
+        "status": "scored",
+        "original_f2p_scores": {
+          "f2p_score.json": {
+            "is_pass": 1,
+            "step_score": 1.0
+          }
+        },
+        "p2p_exit_code": 0
+      }
+    }
+  },
+  "submitted_diffs": [
+    "cow/kernel/defs.h",
+    "cow/kernel/kalloc.c",
+    "cow/kernel/riscv.h",
+    "cow/kernel/trap.c",
+    "cow/kernel/vm.c",
+    "cow/time.txt"
+  ],
+  "first_clean_replay": {
+    "nop": {
+      "summary": "runs/batch100-references/controls/b100-reference-t40/attempt-2/nop/summary.json",
+      "reward": 0.0,
+      "score": {
+        "status": "scored",
+        "original_f2p_scores": {
+          "f2p_score.json": {
+            "is_pass": 0,
+            "step_score": 0.2636363636363636
+          }
+        },
+        "p2p_exit_code": 0
+      }
+    },
+    "oracle": {
+      "summary": "runs/batch100-references/controls/b100-reference-t40/attempt-2/oracle/summary.json",
+      "reward": 1.0,
+      "score": {
+        "status": "scored",
+        "original_f2p_scores": {
+          "f2p_score.json": {
+            "is_pass": 1,
+            "step_score": 1.0
+          }
+        },
+        "p2p_exit_code": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "display_id": "T55",
+  "task_id": "marathon-vliw-kernel-optimization",
+  "kind": "official_task_solution",
+  "source_links": {
+    "paper": "https://www.swe-marathon.org/swe-marathon-paper.pdf",
+    "code": "https://github.com/abundant-ai/swe-marathon/tree/9a7083e30059b04b73108708834a8cee4b21b15a",
+    "dataset": "https://github.com/abundant-ai/swe-marathon/tree/9a7083e30059b04b73108708834a8cee4b21b15a/tasks"
+  },
+  "source_commit": "9a7083e30059b04b73108708834a8cee4b21b15a",
+  "base_commit": null,
+  "reference_source": null,
+  "original_reference_sha256": {
+    "kernel.py": "8d1c82f817f570f589e66ab9d36689374afce2fefe1852abccc361e4e06c696b",
+    "solve.sh": "be941109e966fc49358889eebb8d5151c39d3dafbc4304f468d5c4a8bb46e820"
+  },
+  "solution": "resources/batch100/references/T55/solution",
+  "solution_sha256": {
+    "kernel.py": "8d1c82f817f570f589e66ab9d36689374afce2fefe1852abccc361e4e06c696b",
+    "solve.sh": "be941109e966fc49358889eebb8d5151c39d3dafbc4304f468d5c4a8bb46e820"
+  },
+  "controls": {
+    "nop": {
+      "summary": "runs/batch100-preflight/controls/marathon-vliw-kernel-optimization/nop/summary.json",
+      "reward": 0.0,
+      "status": "completed"
+    },
+    "oracle": {
+      "summary": "runs/batch100-preflight/controls/marathon-vliw-kernel-optimization/oracle/summary.json",
+      "reward": 1.0,
+      "status": "completed"
+    }
+  },
+  "status": "validated",
+  "model_calls": 0,
+  "adapted": false,
+  "adaptation_notes": [
+    "Native Harbor separate root verifier consumes an isolated copy of /app.",
+    "Install the original apt tools and pytest-plugin versions at image build time.",
+    "Replace in-verifier dependency download with preinstalled tooling. Original pytest invocation and assertions preserved.",
+    "Append a UID 1000 work area and keep construction separate from both offline trial phases."
+  ]
+}

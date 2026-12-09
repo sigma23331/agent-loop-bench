@@ -1,0 +1,78 @@
+{
+  "display_id": "T83",
+  "task_id": "nl2-databases",
+  "kind": "official_publisher_installation",
+  "adapted": true,
+  "status": "validated",
+  "model_calls": 0,
+  "package": {
+    "name": "databases",
+    "version": "0.9.0",
+    "console_scripts": {}
+  },
+  "source_image": "ghcr.io/multimodal-art-projection/nl2repobench/databases:1.0",
+  "source_image_id": "sha256:dd74f0c7837985a4d6a122a9ddc7101f58cfdbc0114dd626a8a38ca841a12891",
+  "source_registry_digests": [
+    "ghcr.io/multimodal-art-projection/nl2repobench/databases@sha256:dd74f0c7837985a4d6a122a9ddc7101f58cfdbc0114dd626a8a38ca841a12891"
+  ],
+  "source_path_by_module": {
+    "databases": "/usr/local/lib/python3.11/site-packages/databases"
+  },
+  "production_files_before_packaging": {
+    "databases/__init__.py": "3a620c267f5051ff2e80323b67bb5c330933e358a5bcba0773c64722e1d99e99",
+    "databases/backends/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "databases/backends/aiopg.py": "62c5b799b00e19a8b40d4e0b9e430c813cc5c9ae4b0427b06cf6e9f2222af315",
+    "databases/backends/asyncmy.py": "fddce71d5e6abe977da98bc3fa3fd0b04c42a8dee7aa8f157687de2e61011b42",
+    "databases/backends/common/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "databases/backends/common/records.py": "66292b13abcc03972af554c7efa30e273be902f7ac6d7ae8f38b6e7fec966cdb",
+    "databases/backends/compilers/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "databases/backends/compilers/psycopg.py": "093dd02f519134168df2d4483c00b2fac38ec2379f7c0b9c21058be27274831c",
+    "databases/backends/dialects/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "databases/backends/dialects/psycopg.py": "d0e89b5db75aa3fc601583c9bae29e1f5cdf4cdac32975503b1917eb6a89d83e",
+    "databases/backends/mysql.py": "b9e35be0400dde04dc1122296311b71b0232bb7350c69757ecf0c0739264a654",
+    "databases/backends/postgres.py": "9bb3836f32eeb6d975ced6d8251cf9eb8980b04b8c0af68e453b832efabced06",
+    "databases/backends/sqlite.py": "12c1b82b161b9398c2d7f3a12495607cd213281883d0d47354becf3be426e109",
+    "databases/core.py": "85c4702952be4a82a3d9336d7fb0b5cb329dc7f7eef609768690ed7d2a13efe8",
+    "databases/importer.py": "51e5398f3c9b3d82834cb0a78a9d120fe349e895749aa48f2036081c66c2d5f3",
+    "databases/interfaces.py": "e7361d794dc1ff8079f02afc21887b7067e2abaaabc9740e033d9b1ea519a992",
+    "databases/py.typed": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  "adaptation_path": "resources/batch100/references/T83/packaging-adaptation.toml",
+  "adaptation_note": "Package the original installed production files as an offline editable project. No modification to the recovered production modules.",
+  "archive_sha256": "f2f758c10d61dc130eda3227e01fbbc5c91b6a2009c754d2f596d1128108640d",
+  "attempt": 1,
+  "errors": [],
+  "solution": "resources/batch100/references/T83/solution",
+  "solution_sha256": {
+    "publisher-package.tar.gz": "f2f758c10d61dc130eda3227e01fbbc5c91b6a2009c754d2f596d1128108640d",
+    "solve.sh": "89ead626d35fb8e40daa6234c71487d2f429a0f853a8f53e553541f5fe7fa010"
+  },
+  "controls": {
+    "nop": {
+      "summary": "runs/batch100-references/controls/b100-reference-t83/nop/summary.json",
+      "reward": 0.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 1,
+        "tests": 5,
+        "failures": 0,
+        "errors": 5,
+        "skipped": 0,
+        "passed": 0
+      }
+    },
+    "oracle": {
+      "summary": "runs/batch100-references/controls/b100-reference-t83/oracle/summary.json",
+      "reward": 1.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 0,
+        "tests": 154,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 12,
+        "passed": 142
+      }
+    }
+  }
+}

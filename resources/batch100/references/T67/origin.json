@@ -1,0 +1,156 @@
+{
+  "display_id": "T67",
+  "task_id": "nl2-flask-restful",
+  "model_calls": 0,
+  "previous_searches": [
+    {
+      "status": "failed_harbor",
+      "evidence": "runs/batch100-references/T67-environment-recovery.json"
+    },
+    {
+      "status": "failed_harbor",
+      "kind": "matched_upstream_release",
+      "origin": {
+        "name": "Flask-RESTful",
+        "version": "0.3.10",
+        "modules": [
+          "flask_restful"
+        ],
+        "release": "https://pypi.org/project/Flask-RESTful/0.3.10/",
+        "source": "https://files.pythonhosted.org/packages/c0/ce/a0a133db616ea47f78a41e15c4c68b9f08cab3df31eb960f61899200a119/Flask-RESTful-0.3.10.tar.gz",
+        "sha256": "fe4af2ef0027df8f9b4f797aba20c5566801b6ade995ac63b588abf1a59cec37",
+        "source_metadata": {
+          "Homepage": "https://www.github.com/flask-restful/flask-restful/",
+          "Source": "https://github.com/flask-restful/flask-restful"
+        },
+        "frozen_test_functions": 321,
+        "upstream_test_functions_in_sdist": 322,
+        "exact_test_function_asts": 89,
+        "explicit_frozen_version": false,
+        "status": "located"
+      },
+      "errors": [
+        "oracle: completed, reward 0.0"
+      ],
+      "controls": {
+        "nop": {
+          "summary": "runs/batch100-references/controls/b100-reference-t67/attempt-2/nop/summary.json",
+          "reward": 0.0,
+          "score": {
+            "status": "scored",
+            "install_exit_code": 1,
+            "tests": 248,
+            "failures": 244,
+            "errors": 4,
+            "skipped": 0,
+            "passed": 0
+          }
+        },
+        "oracle": {
+          "summary": "runs/batch100-references/controls/b100-reference-t67/attempt-2/oracle/summary.json",
+          "reward": 0.0,
+          "score": {
+            "status": "scored",
+            "install_exit_code": 0,
+            "tests": 362,
+            "failures": 35,
+            "errors": 0,
+            "skipped": 0,
+            "passed": 327
+          }
+        }
+      },
+      "solution_sha256": {
+        "solve.sh": "1decf06ba44fa842064940e1b322e06d51989f3aafc25ed4b7c7abdb4e006492",
+        "upstream-production.tar.gz": "294f40752e54de917ac2104bb1f0df54542f88037847f147f15b0d89deeed679"
+      },
+      "saved_payload": "resources/batch100/references/T67/attempt-payloads/before-2"
+    }
+  ],
+  "adaptation_note": "Use the Flask/Werkzeug JSON loader without raising on non-JSON bodies, and restore the text-converter contract.",
+  "kind": "upstream_with_compatibility",
+  "adapted": true,
+  "origin": {
+    "name": "Flask-RESTful",
+    "version": "0.3.10",
+    "modules": [
+      "flask_restful"
+    ],
+    "release": "https://pypi.org/project/Flask-RESTful/0.3.10/",
+    "source": "https://files.pythonhosted.org/packages/c0/ce/a0a133db616ea47f78a41e15c4c68b9f08cab3df31eb960f61899200a119/Flask-RESTful-0.3.10.tar.gz",
+    "sha256": "fe4af2ef0027df8f9b4f797aba20c5566801b6ade995ac63b588abf1a59cec37",
+    "source_metadata": {
+      "Homepage": "https://www.github.com/flask-restful/flask-restful/",
+      "Source": "https://github.com/flask-restful/flask-restful"
+    },
+    "frozen_test_functions": 321,
+    "upstream_test_functions_in_sdist": 322,
+    "exact_test_function_asts": 89,
+    "explicit_frozen_version": false,
+    "status": "located"
+  },
+  "upstream_original_archive_sha256": "294f40752e54de917ac2104bb1f0df54542f88037847f147f15b0d89deeed679",
+  "adaptation_path": "resources/batch100/references/T67/adaptation.patch",
+  "adaptation_sha256": "beb0302a31d7a9c1794c7feec731769a8c604329b3c5cffe9d2d7f9e3cd268a0",
+  "status": "validated",
+  "attempt": 3,
+  "errors": [],
+  "solution": "resources/batch100/references/T67/solution",
+  "solution_sha256": {
+    "production.tar.gz": "dd39c53c03a5ca16167994079c52822ac6886b0e55cd10371b2ec574ce05ab42",
+    "solve.sh": "261ade56731c1afe0e104833fc47ad8741cf0a57bb8711966c8830ffcd704467"
+  },
+  "controls": {
+    "nop": {
+      "summary": "runs/batch100-preflight/controls/nl2-flask-restful/attempt-4/nop/summary.json",
+      "reused_frozen_baseline": true,
+      "reward": 0.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 1,
+        "tests": 248,
+        "failures": 244,
+        "errors": 4,
+        "skipped": 0,
+        "passed": 0
+      }
+    },
+    "oracle": {
+      "summary": "runs/batch100-references/controls/b100-reference-t67/attempt-3/oracle/summary.json",
+      "reward": 1.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 0,
+        "tests": 362,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 362
+      }
+    }
+  },
+  "submitted_diffs": [
+    "LICENSE",
+    "MANIFEST.in",
+    "README.md",
+    "flask_restful/__init__.py",
+    "flask_restful/__version__.py",
+    "flask_restful/fields.py",
+    "flask_restful/inputs.py",
+    "flask_restful/representations/__init__.py",
+    "flask_restful/representations/json.py",
+    "flask_restful/reqparse.py",
+    "flask_restful/utils/__init__.py",
+    "flask_restful/utils/cors.py",
+    "flask_restful/utils/crypto.py",
+    "setup.cfg",
+    "setup.py"
+  ],
+  "release_search_evidence": "runs/batch100-references/supplement-20261127/source-search.json",
+  "previous_upstream_commit_checked": {
+    "commit": "88cce53a8cd65830bf1815185a42ba24e5db78c6",
+    "sha256": "986e0f5e3c15e77f8deed18da7b42c7b76352ceb094b2c2d2a1adb7bdb65652a",
+    "archive_url": "https://codeload.github.com/flask-restful/flask-restful/tar.gz/88cce53a8cd65830bf1815185a42ba24e5db78c6",
+    "checked_source": "https://github.com/flask-restful/flask-restful/tree/88cce53a8cd65830bf1815185a42ba24e5db78c6"
+  }
+}

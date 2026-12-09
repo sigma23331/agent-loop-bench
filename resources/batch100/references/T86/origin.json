@@ -1,0 +1,93 @@
+{
+  "display_id": "T86",
+  "task_id": "nl2-jsonlines",
+  "kind": "matched_upstream_release",
+  "adapted": false,
+  "origin": {
+    "name": "jsonlines",
+    "version": "4.0.0",
+    "task_id": "nl2-jsonlines",
+    "modules": [
+      "jsonlines"
+    ],
+    "source": "https://files.pythonhosted.org/packages/35/87/bcda8e46c88d0e34cad2f09ee2d0c7f5957bccdb9791b0b934ec84d84be4/jsonlines-4.0.0.tar.gz",
+    "sha256": "0c6d2c09117550c089995247f605ae4cf77dd1533041d366351f6f298822ea74",
+    "release": "https://pypi.org/project/jsonlines/4.0.0/",
+    "status": "located",
+    "source_metadata": {
+      "Homepage": "https://github.com/wbolster/jsonlines"
+    },
+    "frozen_test_functions": 27,
+    "exact_test_files": 0,
+    "exact_test_function_asts": 27,
+    "upstream_test_functions_in_sdist": 27,
+    "upload_time": "2023-09-01T12:34:44.187864Z",
+    "evidence_note": "Ranked by frozen exact test file and function signature overlap, then release shortlist."
+  },
+  "production_files_before_packaging": {
+    "MANIFEST.in": "4b85f8dfdf25a0fd575f2b74ce40803b1ca908cf34be377d78f68de3839aee23",
+    "README.rst": "c5f326e89ae93cb5fc98cebefd8a712dca07ddc8698d444f015fcb297fce5534",
+    "jsonlines/__init__.py": "ed1ea8869224f799b3f77aed91640b48ad7fd5441651df5c91a571805c9f86c0",
+    "jsonlines/jsonlines.py": "3e92d56255b01a20785284d5ab6864769f682748a848eea05b493cffe3fdefec",
+    "jsonlines/py.typed": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "setup.cfg": "89661e3872d6d32cdfcddef95f75823c34c760a4be78165d328ddc35bfe56b31",
+    "setup.py": "843ac26c38a41abae578250bc0f9419194b320a0f67327d941037a4268f6cfe7"
+  },
+  "archive_sha256": "5b1230632df8f28cd23cff75f448e3fc3e9156ab34fc5b66f31d6e2ab16555f6",
+  "status": "validated",
+  "model_calls": 0,
+  "previous_searches": [
+    {
+      "status": "failed_setup",
+      "errors": [
+        "ValueError: Publisher image has no complete, single installed target distribution"
+      ]
+    }
+  ],
+  "attempt": 1,
+  "errors": [],
+  "solution": "resources/batch100/references/T86/solution",
+  "solution_sha256": {
+    "solve.sh": "1decf06ba44fa842064940e1b322e06d51989f3aafc25ed4b7c7abdb4e006492",
+    "upstream-production.tar.gz": "5b1230632df8f28cd23cff75f448e3fc3e9156ab34fc5b66f31d6e2ab16555f6"
+  },
+  "controls": {
+    "nop": {
+      "summary": "runs/batch100-preflight/controls/nl2-jsonlines/nop/summary.json",
+      "reused_frozen_baseline": true,
+      "reward": 0.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 1,
+        "tests": 2,
+        "failures": 0,
+        "errors": 2,
+        "skipped": 0,
+        "passed": 0
+      }
+    },
+    "oracle": {
+      "summary": "runs/batch100-references/controls/b100-reference-t86/oracle/summary.json",
+      "reward": 1.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 0,
+        "tests": 27,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 27
+      }
+    }
+  },
+  "submitted_diffs": [
+    "MANIFEST.in",
+    "README.rst",
+    "jsonlines/__init__.py",
+    "jsonlines/jsonlines.py",
+    "jsonlines/py.typed",
+    "setup.cfg",
+    "setup.py"
+  ],
+  "release_search_evidence": "runs/batch100-references/supplement-20261127/source-search.json"
+}

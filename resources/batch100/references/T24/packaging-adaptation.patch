@@ -1,0 +1,65 @@
+--- a/pyproject.toml
++++ b/pyproject.toml
+@@ -1,38 +1,4 @@
+ [build-system]
+-requires = ["setuptools>=61.2"]
+-build-backend = "setuptools.build_meta"
+-
+-[project]
+-name = "parse"
+-dynamic = ["version"]
+-readme = "README.rst"
+-description = "parse() is the opposite of format()"
+-license = {file = "LICENSE"}
+-classifiers = [
+-    "Environment :: Web Environment",
+-    "Intended Audience :: Developers",
+-    "Programming Language :: Python :: 3",
+-    "Topic :: Software Development :: Code Generators",
+-    "Topic :: Software Development :: Libraries :: Python Modules",
+-    "License :: OSI Approved :: MIT License",
+-]
+-
+-[[project.authors]]
+-name = "Richard Jones"
+-email = "richard@python.org"
+-
+-[[project.maintainers]]
+-name = "Wim Glenn"
+-email = "hey@wimglenn.com"
+-
+-[project.urls]
+-homepage = "https://github.com/r1chardj0n3s/parse"
+-
+-[tool.setuptools]
+-py-modules = ["parse"]
+-
+-[tool.setuptools.dynamic]
+-version = {attr = "parse.__version__"}
+-
+-[tool.distutils.bdist_wheel]
+-universal = true
++requires = []
++build-backend = "loader"
++backend-path = ["_offline_build"]
+--- a/setup.py
++++ b/setup.py
+@@ -0,0 +1,11 @@
++from setuptools import find_packages, setup
++
++packages = find_packages('.', include=[])
++setup(
++    name='parse',
++    version='1.20.2',
++    packages=packages, py_modules=['parse'],
++    package_dir={"": '.'},
++    package_data={"": ["*", "**/*"]}, include_package_data=True,
++    entry_points={"console_scripts": []},
++)
+--- a/setup.cfg
++++ b/setup.cfg
+@@ -1,4 +0,0 @@
+-[egg_info]
+-tag_build = 
+-tag_date = 0
+-

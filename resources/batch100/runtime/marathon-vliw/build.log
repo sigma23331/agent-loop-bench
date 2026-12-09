@@ -1,0 +1,150 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 362B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.12-slim
+#2 DONE 0.2s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [stage-0 1/3] FROM docker.io/library/python:3.12-slim@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b
+#4 resolve docker.io/library/python:3.12-slim@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b 0.0s done
+#4 CACHED
+
+#5 [stage-0 2/3] RUN apt-get -o Acquire::Retries=3 update && apt-get install -y --no-install-recommends gpg gpg-agent procps && rm -rf /var/lib/apt/lists/*
+#5 1.741 Get:1 http://deb.debian.org/debian trixie InRelease [140 kB]
+#5 2.921 Get:2 http://deb.debian.org/debian trixie-updates InRelease [47.3 kB]
+#5 3.584 Get:3 http://deb.debian.org/debian-security trixie-security InRelease [43.4 kB]
+#5 7.471 Get:4 http://deb.debian.org/debian trixie/main arm64 Packages [9615 kB]
+#5 8.304 Get:5 http://deb.debian.org/debian trixie-updates/main arm64 Packages [1108 B]
+#5 10.22 Get:6 http://deb.debian.org/debian-security trixie-security/main arm64 Packages [312 kB]
+#5 10.25 Fetched 10.2 MB in 10s (1014 kB/s)
+#5 10.25 Reading package lists...
+#5 10.75 Reading package lists...
+#5 11.21 Building dependency tree...
+#5 11.33 Reading state information...
+#5 11.51 The following additional packages will be installed:
+#5 11.51   gpgconf libassuan9 libgcrypt20 libgpg-error0 libksba8 libnpth0t64 libproc2-0
+#5 11.51   pinentry-curses
+#5 11.51 Suggested packages:
+#5 11.51   dbus-user-session libpam-systemd pinentry-gnome3 scdaemon tpm2daemon
+#5 11.51   rng-tools pinentry-doc
+#5 11.51 Recommended packages:
+#5 11.51   gnupg libgpg-error-l10n psmisc linux-sysctl-defaults
+#5 11.58 The following NEW packages will be installed:
+#5 11.58   gpg gpg-agent gpgconf libassuan9 libgcrypt20 libgpg-error0 libksba8
+#5 11.58   libnpth0t64 libproc2-0 pinentry-curses procps
+#5 13.21 0 upgraded, 11 newly installed, 0 to remove and 10 not upgraded.
+#5 13.21 Need to get 2994 kB of archives.
+#5 13.21 After this operation, 9177 kB of additional disk space will be used.
+#5 13.21 Get:1 http://deb.debian.org/debian trixie/main arm64 libproc2-0 arm64 2:4.0.4-9 [62.8 kB]
+#5 14.77 Get:2 http://deb.debian.org/debian trixie/main arm64 procps arm64 2:4.0.4-9 [871 kB]
+#5 15.79 Get:3 http://deb.debian.org/debian trixie/main arm64 libgpg-error0 arm64 1.51-4 [78.5 kB]
+#5 17.63 Get:4 http://deb.debian.org/debian trixie/main arm64 libassuan9 arm64 3.0.2-2 [59.1 kB]
+#5 18.85 Get:5 http://deb.debian.org/debian trixie/main arm64 libgcrypt20 arm64 1.11.0-7+deb13u1 [741 kB]
+#5 19.98 Get:6 http://deb.debian.org/debian trixie/main arm64 gpgconf arm64 2.4.7-21+deb13u1+b5 [122 kB]
+#5 21.02 Get:7 http://deb.debian.org/debian trixie/main arm64 libksba8 arm64 1.6.7-2+b1 [125 kB]
+#5 21.91 Get:8 http://deb.debian.org/debian trixie/main arm64 libnpth0t64 arm64 1.8-3 [22.9 kB]
+#5 23.44 Get:9 http://deb.debian.org/debian trixie/main arm64 gpg arm64 2.4.7-21+deb13u1+b5 [578 kB]
+#5 24.19 Get:10 http://deb.debian.org/debian trixie/main arm64 pinentry-curses arm64 1.3.1-2 [83.5 kB]
+#5 25.16 Get:11 http://deb.debian.org/debian trixie/main arm64 gpg-agent arm64 2.4.7-21+deb13u1+b5 [250 kB]
+#5 25.39 debconf: unable to initialize frontend: Dialog
+#5 25.39 debconf: (TERM is not set, so the dialog frontend is not usable.)
+#5 25.39 debconf: falling back to frontend: Readline
+#5 25.39 debconf: unable to initialize frontend: Readline
+#5 25.39 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/aarch64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/aarch64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/aarch64-linux-gnu/perl-base /usr/lib/aarch64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 11.)
+#5 25.39 debconf: falling back to frontend: Teletype
+#5 25.39 debconf: unable to initialize frontend: Teletype
+#5 25.39 debconf: (This frontend requires a controlling tty.)
+#5 25.39 debconf: falling back to frontend: Noninteractive
+#5 26.24 Fetched 2994 kB in 14s (221 kB/s)
+#5 26.26 Selecting previously unselected package libproc2-0:arm64.
+#5 26.26 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 5655 files and directories currently installed.)
+#5 26.29 Preparing to unpack .../00-libproc2-0_2%3a4.0.4-9_arm64.deb ...
+#5 26.30 Unpacking libproc2-0:arm64 (2:4.0.4-9) ...
+#5 26.33 Selecting previously unselected package procps.
+#5 26.33 Preparing to unpack .../01-procps_2%3a4.0.4-9_arm64.deb ...
+#5 26.34 Unpacking procps (2:4.0.4-9) ...
+#5 26.43 Selecting previously unselected package libgpg-error0:arm64.
+#5 26.43 Preparing to unpack .../02-libgpg-error0_1.51-4_arm64.deb ...
+#5 26.43 Unpacking libgpg-error0:arm64 (1.51-4) ...
+#5 26.47 Selecting previously unselected package libassuan9:arm64.
+#5 26.47 Preparing to unpack .../03-libassuan9_3.0.2-2_arm64.deb ...
+#5 26.47 Unpacking libassuan9:arm64 (3.0.2-2) ...
+#5 26.54 Selecting previously unselected package libgcrypt20:arm64.
+#5 26.54 Preparing to unpack .../04-libgcrypt20_1.11.0-7+deb13u1_arm64.deb ...
+#5 26.54 Unpacking libgcrypt20:arm64 (1.11.0-7+deb13u1) ...
+#5 26.61 Selecting previously unselected package gpgconf.
+#5 26.61 Preparing to unpack .../05-gpgconf_2.4.7-21+deb13u1+b5_arm64.deb ...
+#5 26.61 Unpacking gpgconf (2.4.7-21+deb13u1+b5) ...
+#5 26.65 Selecting previously unselected package libksba8:arm64.
+#5 26.65 Preparing to unpack .../06-libksba8_1.6.7-2+b1_arm64.deb ...
+#5 26.65 Unpacking libksba8:arm64 (1.6.7-2+b1) ...
+#5 26.69 Selecting previously unselected package libnpth0t64:arm64.
+#5 26.69 Preparing to unpack .../07-libnpth0t64_1.8-3_arm64.deb ...
+#5 26.69 Unpacking libnpth0t64:arm64 (1.8-3) ...
+#5 26.72 Selecting previously unselected package gpg.
+#5 26.72 Preparing to unpack .../08-gpg_2.4.7-21+deb13u1+b5_arm64.deb ...
+#5 26.72 Unpacking gpg (2.4.7-21+deb13u1+b5) ...
+#5 26.77 Selecting previously unselected package pinentry-curses.
+#5 26.78 Preparing to unpack .../09-pinentry-curses_1.3.1-2_arm64.deb ...
+#5 26.78 Unpacking pinentry-curses (1.3.1-2) ...
+#5 26.81 Selecting previously unselected package gpg-agent.
+#5 26.81 Preparing to unpack .../10-gpg-agent_2.4.7-21+deb13u1+b5_arm64.deb ...
+#5 26.81 Unpacking gpg-agent (2.4.7-21+deb13u1+b5) ...
+#5 26.84 Setting up libnpth0t64:arm64 (1.8-3) ...
+#5 26.84 Setting up libgpg-error0:arm64 (1.51-4) ...
+#5 26.85 Setting up libgcrypt20:arm64 (1.11.0-7+deb13u1) ...
+#5 26.85 Setting up libproc2-0:arm64 (2:4.0.4-9) ...
+#5 26.86 Setting up libassuan9:arm64 (3.0.2-2) ...
+#5 26.86 Setting up procps (2:4.0.4-9) ...
+#5 26.89 Setting up gpgconf (2.4.7-21+deb13u1+b5) ...
+#5 26.89 Setting up libksba8:arm64 (1.6.7-2+b1) ...
+#5 26.90 Setting up pinentry-curses (1.3.1-2) ...
+#5 26.91 Setting up gpg-agent (2.4.7-21+deb13u1+b5) ...
+#5 27.28 Setting up gpg (2.4.7-21+deb13u1+b5) ...
+#5 27.35 Processing triggers for libc-bin (2.41-12+deb13u4) ...
+#5 DONE 27.4s
+
+#6 [stage-0 3/3] RUN --mount=type=cache,id=agent-loop-batch100-wheels,target=/root/.cache/pip python -m pip install --retries 3 --timeout 35 pytest==8.4.1 pytest-json-ctrf==0.3.5
+#6 2.267 Collecting pytest==8.4.1
+#6 2.269   Using cached pytest-8.4.1-py3-none-any.whl.metadata (7.7 kB)
+#6 2.792 Collecting pytest-json-ctrf==0.3.5
+#6 3.833   Downloading pytest_json_ctrf-0.3.5-py3-none-any.whl.metadata (3.3 kB)
+#6 4.075 Collecting iniconfig>=1 (from pytest==8.4.1)
+#6 4.077   Using cached iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+#6 4.322 Collecting packaging>=20 (from pytest==8.4.1)
+#6 4.325   Using cached packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+#6 4.448 Collecting pluggy<2,>=1.5 (from pytest==8.4.1)
+#6 4.449   Using cached pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+#6 4.621 Collecting pygments>=2.7.2 (from pytest==8.4.1)
+#6 4.623   Using cached pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+#6 4.632 Using cached pytest-8.4.1-py3-none-any.whl (365 kB)
+#6 4.792 Downloading pytest_json_ctrf-0.3.5-py3-none-any.whl (6.8 kB)
+#6 4.877 Using cached iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+#6 4.880 Using cached packaging-26.4-py3-none-any.whl (140 kB)
+#6 4.883 Using cached pluggy-1.7.0-py3-none-any.whl (27 kB)
+#6 4.886 Using cached pygments-2.21.0-py3-none-any.whl (1.3 MB)
+#6 4.920 Installing collected packages: pygments, pluggy, packaging, iniconfig, pytest, pytest-json-ctrf
+#6 5.823 Successfully installed iniconfig-2.3.1 packaging-26.4 pluggy-1.7.0 pygments-2.21.0 pytest-8.4.1 pytest-json-ctrf-0.3.5
+#6 5.824 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#6 5.840 
+#6 5.840 [notice] A new release of pip is available: 25.0.1 -> 26.3
+#6 5.840 [notice] To update, run: pip install --upgrade pip
+#6 DONE 6.0s
+
+#7 exporting to image
+#7 exporting layers
+#7 exporting layers 0.9s done
+#7 exporting manifest sha256:7c10a0f44cd9f00a40bfb7b03b84600c74a0f5ea996903b623398ca58d06a19a done
+#7 exporting config sha256:5b8a242aa4286b6e17f323660232b9a03d9d02ea08dd37d1eb648b46d322b91e done
+#7 exporting attestation manifest sha256:de9d8a29396f4c1eb0a2e1909a1db4473a34c57d4ec657282516c9dbcacf27e2 0.0s done
+#7 exporting manifest list sha256:bd9eeaebdc3270ce36384ccfa1bfb0b64963e65727fec8a6010cd9b3ea25a3e5 done
+#7 naming to docker.io/library/agent-loop-batch100-deps:marathon-vliw done
+#7 unpacking to docker.io/library/agent-loop-batch100-deps:marathon-vliw
+#7 unpacking to docker.io/library/agent-loop-batch100-deps:marathon-vliw 0.3s done
+#7 DONE 1.2s

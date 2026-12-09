@@ -1,0 +1,64 @@
+{
+  "display_id": "T38",
+  "task_id": "longcli-cs61_fa24_scheme",
+  "kind": "existing_model_submission",
+  "adapted": false,
+  "adaptation_note": "Original changed-file archive preserved, unpacked by Harbor oracle.",
+  "archive_sha256": "ed7c47b166c2fc0a50118a695772c38b24fa4c5d996f29867494bfc06a3aa77a",
+  "archive_paths": [
+    "cs61_fa24_scheme/questions.scm",
+    "cs61_fa24_scheme/scheme_classes.py",
+    "cs61_fa24_scheme/scheme_eval_apply.py",
+    "cs61_fa24_scheme/scheme_forms.py"
+  ],
+  "source_archive": "runs/20261127-sample10/model/T38/changed-files.tar.gz",
+  "source_diff_manifest": "runs/20261127-sample10/model/T38/changes.json",
+  "source_score": {
+    "id": "T38",
+    "reward": 1.0,
+    "model": "deepseek-flash",
+    "attempts": 37,
+    "verifier": "runs/20261127-sample10/model/T38/jobs/model/longcli-cs61_fa24_scheme__3Ya39iq/verifier",
+    "stop": "early_exit",
+    "evidence": "runs/20261127-sample10/results.json"
+  },
+  "status": "validated",
+  "model_calls": 0,
+  "attempt": 1,
+  "errors": [],
+  "solution": "resources/batch100/references/T38/solution",
+  "solution_sha256": {
+    "solve.sh": "2b933bf0a0865b6abaef40bb2efea0657e6acbf458e298b0b724e73a68a790c5",
+    "submitted.tar.gz": "ed7c47b166c2fc0a50118a695772c38b24fa4c5d996f29867494bfc06a3aa77a"
+  },
+  "controls": {
+    "nop": {
+      "summary": "runs/batch100-references/controls/b100-reference-t38/nop/summary.json",
+      "reward": 0.0,
+      "score": {
+        "status": "scored",
+        "original_f2p_scores": {
+          "f2p_score.json": {
+            "is_pass": 0,
+            "step_score": 0.0
+          }
+        },
+        "p2p_exit_code": 0
+      }
+    },
+    "oracle": {
+      "summary": "runs/batch100-references/controls/b100-reference-t38/oracle/summary.json",
+      "reward": 1.0,
+      "score": {
+        "status": "scored",
+        "original_f2p_scores": {
+          "f2p_score.json": {
+            "is_pass": 1,
+            "step_score": 1.0
+          }
+        },
+        "p2p_exit_code": 0
+      }
+    }
+  }
+}

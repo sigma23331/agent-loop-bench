@@ -1,0 +1,223 @@
+{
+  "display_id": "T43",
+  "task_id": "nl2-asteval",
+  "model_calls": 0,
+  "previous_searches": [
+    {
+      "status": "failed_setup",
+      "errors": [
+        "ValueError: Publisher image has no complete, single installed target distribution"
+      ]
+    },
+    {
+      "status": "failed_harbor",
+      "kind": "matched_upstream_release",
+      "errors": [
+        "oracle: completed, reward 0.0",
+        "oracle: no passing independently installed test cases"
+      ],
+      "controls": {
+        "nop": {
+          "summary": "runs/batch50-preflight/nl2-asteval/attempt-2/nop/summary.json",
+          "reused_frozen_baseline": true,
+          "reward": 0.0,
+          "score": {
+            "status": "scored",
+            "install_exit_code": 1,
+            "tests": 2,
+            "failures": 0,
+            "errors": 2,
+            "skipped": 0,
+            "passed": 0
+          }
+        },
+        "oracle": {
+          "summary": "runs/batch100-references/controls/b100-reference-t43/oracle/summary.json",
+          "reward": 0.0,
+          "score": {
+            "status": "scored",
+            "install_exit_code": 0,
+            "tests": 1,
+            "failures": 0,
+            "errors": 1,
+            "skipped": 0,
+            "passed": 0
+          }
+        }
+      },
+      "origin": {
+        "name": "asteval",
+        "version": "1.0.6",
+        "task_id": "nl2-asteval",
+        "modules": [
+          "asteval"
+        ],
+        "source": "https://files.pythonhosted.org/packages/2b/f0/ad92c4bc565918713f9a4b54f06d06ec370e48079fdb50cf432befabee8b/asteval-1.0.6.tar.gz",
+        "sha256": "1aa8e7304b2e171a90d64dd269b648cacac4e46fe5de54ac0db24776c0c4a19f",
+        "release": "https://pypi.org/project/asteval/1.0.6/",
+        "status": "located",
+        "source_metadata": {
+          "Documentation": "https://lmfit.github.io/asteval/",
+          "Homepage": "https://github.com/lmfit/asteval",
+          "Tracker": "https://github.com/lmfit/asteval/issues"
+        },
+        "frozen_test_functions": 154,
+        "exact_test_files": 0,
+        "exact_test_function_asts": 79,
+        "upstream_test_functions_in_sdist": 90,
+        "upload_time": "2025-01-19T21:44:03.291669Z",
+        "evidence_note": "Ranked by frozen exact test file and function signature overlap, then release shortlist."
+      },
+      "solution_sha256": {
+        "solve.sh": "1decf06ba44fa842064940e1b322e06d51989f3aafc25ed4b7c7abdb4e006492",
+        "upstream-production.tar.gz": "6801e8774be50cc1c81f3fe4339258fe43748318285ec870ccf35951127873d0"
+      },
+      "saved_payload": "resources/batch100/references/T43/attempt-payloads/release-1"
+    },
+    {
+      "status": "failed_harbor",
+      "kind": "matched_upstream_release",
+      "origin": {
+        "name": "asteval",
+        "version": "1.0.6",
+        "task_id": "nl2-asteval",
+        "modules": [
+          "asteval"
+        ],
+        "source": "https://files.pythonhosted.org/packages/2b/f0/ad92c4bc565918713f9a4b54f06d06ec370e48079fdb50cf432befabee8b/asteval-1.0.6.tar.gz",
+        "sha256": "1aa8e7304b2e171a90d64dd269b648cacac4e46fe5de54ac0db24776c0c4a19f",
+        "release": "https://pypi.org/project/asteval/1.0.6/",
+        "status": "located",
+        "source_metadata": {
+          "Documentation": "https://lmfit.github.io/asteval/",
+          "Homepage": "https://github.com/lmfit/asteval",
+          "Tracker": "https://github.com/lmfit/asteval/issues"
+        },
+        "frozen_test_functions": 154,
+        "exact_test_files": 0,
+        "exact_test_function_asts": 79,
+        "upstream_test_functions_in_sdist": 90,
+        "upload_time": "2025-01-19T21:44:03.291669Z",
+        "evidence_note": "Ranked by frozen exact test file and function signature overlap, then release shortlist.",
+        "build_backend_adapter": "setuptools-metadata"
+      },
+      "errors": [
+        "oracle: completed, reward 0.0"
+      ],
+      "controls": {
+        "nop": {
+          "summary": "runs/batch50-preflight/nl2-asteval/attempt-2/nop/summary.json",
+          "reused_frozen_baseline": true,
+          "reward": 0.0,
+          "score": {
+            "status": "scored",
+            "install_exit_code": 1,
+            "tests": 2,
+            "failures": 0,
+            "errors": 2,
+            "skipped": 0,
+            "passed": 0
+          }
+        },
+        "oracle": {
+          "summary": "runs/batch100-references/controls/b100-reference-t43/attempt-2/oracle/summary.json",
+          "reward": 0.0,
+          "score": {
+            "status": "scored",
+            "install_exit_code": 0,
+            "tests": 227,
+            "failures": 1,
+            "errors": 0,
+            "skipped": 0,
+            "passed": 226
+          }
+        }
+      },
+      "solution_sha256": {
+        "solve.sh": "1decf06ba44fa842064940e1b322e06d51989f3aafc25ed4b7c7abdb4e006492",
+        "upstream-production.tar.gz": "6d6af09d4ff49f2b6fe61eff0163b5953a52b907c0be2dc11735ae60baea977e"
+      },
+      "saved_payload": "resources/batch100/references/T43/attempt-payloads/before-2"
+    }
+  ],
+  "adaptation_note": "Preserve the disallowed-attribute checks and propagate ordinary missing-attribute errors instead of returning None.",
+  "packaging_adaptation": true,
+  "kind": "upstream_with_compatibility",
+  "adapted": true,
+  "origin": {
+    "name": "asteval",
+    "version": "1.0.6",
+    "task_id": "nl2-asteval",
+    "modules": [
+      "asteval"
+    ],
+    "source": "https://files.pythonhosted.org/packages/2b/f0/ad92c4bc565918713f9a4b54f06d06ec370e48079fdb50cf432befabee8b/asteval-1.0.6.tar.gz",
+    "sha256": "1aa8e7304b2e171a90d64dd269b648cacac4e46fe5de54ac0db24776c0c4a19f",
+    "release": "https://pypi.org/project/asteval/1.0.6/",
+    "status": "located",
+    "source_metadata": {
+      "Documentation": "https://lmfit.github.io/asteval/",
+      "Homepage": "https://github.com/lmfit/asteval",
+      "Tracker": "https://github.com/lmfit/asteval/issues"
+    },
+    "frozen_test_functions": 154,
+    "exact_test_files": 0,
+    "exact_test_function_asts": 79,
+    "upstream_test_functions_in_sdist": 90,
+    "upload_time": "2025-01-19T21:44:03.291669Z",
+    "evidence_note": "Ranked by frozen exact test file and function signature overlap, then release shortlist.",
+    "build_backend_adapter": "setuptools-metadata"
+  },
+  "upstream_original_archive_sha256": "6d6af09d4ff49f2b6fe61eff0163b5953a52b907c0be2dc11735ae60baea977e",
+  "adaptation_path": "resources/batch100/references/T43/adaptation.patch",
+  "adaptation_sha256": "036b9b57781d2fdbff27bf02c2ee0ca0321fca51d0e3000e380f892d47062500",
+  "status": "validated",
+  "attempt": 3,
+  "errors": [],
+  "solution": "resources/batch100/references/T43/solution",
+  "solution_sha256": {
+    "production.tar.gz": "4cf1327db72d1be54c99178722021e05a5cb5d9a8647e7b99734119ee0b6894a",
+    "solve.sh": "261ade56731c1afe0e104833fc47ad8741cf0a57bb8711966c8830ffcd704467"
+  },
+  "controls": {
+    "nop": {
+      "summary": "runs/batch50-preflight/nl2-asteval/attempt-2/nop/summary.json",
+      "reused_frozen_baseline": true,
+      "reward": 0.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 1,
+        "tests": 2,
+        "failures": 0,
+        "errors": 2,
+        "skipped": 0,
+        "passed": 0
+      }
+    },
+    "oracle": {
+      "summary": "runs/batch100-references/controls/b100-reference-t43/attempt-3/oracle/summary.json",
+      "reward": 1.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 0,
+        "tests": 227,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 227
+      }
+    }
+  },
+  "submitted_diffs": [
+    "LICENSE",
+    "README.rst",
+    "asteval/__init__.py",
+    "asteval/asteval.py",
+    "asteval/astutils.py",
+    "asteval/version.py",
+    "setup.py"
+  ],
+  "release_search_evidence": "runs/batch100-references/supplement-20261127/source-search.json",
+  "offline_packaging_diff": "resources/batch100/references/T43/packaging-adaptation.patch",
+  "offline_packaging_diff_sha256": "cfbe00a50088f72c0a50cce84acea1edf31f1e416d9ff45ff91b08b786716fd8"
+}

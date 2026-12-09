@@ -1,0 +1,89 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 208B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/agent-loop-batch100-deps:publisher-ec5529447ac4
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [1/2] FROM docker.io/library/agent-loop-batch100-deps:publisher-ec5529447ac4@sha256:ec5529447ac44ca5836d4b9fbf5a86eaa869dd5ca4c5e2601aaedffe89a4101b
+#4 resolve docker.io/library/agent-loop-batch100-deps:publisher-ec5529447ac4@sha256:ec5529447ac44ca5836d4b9fbf5a86eaa869dd5ca4c5e2601aaedffe89a4101b done
+#4 CACHED
+
+#5 [2/2] RUN /opt/miniconda3/envs/testbed/bin/python -m pip install --retries 3 --timeout 35 dvc-data==3.11.0 scmrepo==3.0.0
+#5 2.117 Collecting dvc-data==3.11.0
+#5 3.216   Downloading dvc_data-3.11.0-py3-none-any.whl.metadata (5.0 kB)
+#5 3.526 Collecting scmrepo==3.0.0
+#5 3.684   Downloading scmrepo-3.0.0-py3-none-any.whl.metadata (4.8 kB)
+#5 3.722 Requirement already satisfied: funcy>=1.14 in /opt/miniconda3/envs/testbed/lib/python3.10/site-packages (from dvc-data==3.11.0) (2.0)
+#5 3.722 Requirement already satisfied: dictdiffer>=0.8.1 in /opt/miniconda3/envs/testbed/lib/python3.10/site-packages (from dvc-data==3.11.0) (0.9.0)
+#5 3.723 Requirement already satisfied: pygtrie>=2.3.2 in /opt/miniconda3/envs/testbed/lib/python3.10/site-packages (from dvc-data==3.11.0) (2.5.0)
+#5 3.724 Requirement already satisfied: shortuuid>=0.5.0 in /opt/miniconda3/envs/testbed/lib/python3.10/site-packages (from dvc-data==3.11.0) (1.0.13)
+#5 4.075 Collecting dvc-objects<6,>=4.0.1 (from dvc-data==3.11.0)
+#5 4.230   Downloading dvc_objects-5.3.1-py3-none-any.whl.metadata (3.9 kB)
+#5 4.247 Requirement already satisfied: fsspec>=2024.2.0 in /opt/miniconda3/envs/testbed/lib/python3.10/site-packages (from dvc-data==3.11.0) (2024.6.1)
+#5 4.248 Requirement already satisfied: diskcache>=5.2.1 in /opt/miniconda3/envs/testbed/lib/python3.10/site-packages (from dvc-data==3.11.0) (5.6.3)
+#5 4.249 Requirement already satisfied: attrs>=21.3.0 in /opt/miniconda3/envs/testbed/lib/python3.10/site-packages (from dvc-data==3.11.0) (24.2.0)
+#5 4.250 Requirement already satisfied: sqltrie<1,>=0.11.0 in /opt/miniconda3/envs/testbed/lib/python3.10/site-packages (from dvc-data==3.11.0) (0.11.1)
+#5 4.251 Requirement already satisfied: tqdm<5,>=4.63.1 in /opt/miniconda3/envs/testbed/lib/python3.10/site-packages (from dvc-data==3.11.0) (4.66.5)
+#5 4.254 Requirement already satisfied: gitpython>3 in /opt/miniconda3/envs/testbed/lib/python3.10/site-packages (from scmrepo==3.0.0) (3.1.43)
+#5 4.255 Requirement already satisfied: dulwich>=0.21.6 in /opt/miniconda3/envs/testbed/lib/python3.10/site-packages (from scmrepo==3.0.0) (0.22.1)
+#5 4.256 Requirement already satisfied: pygit2>=1.14.0 in /opt/miniconda3/envs/testbed/lib/python3.10/site-packages (from scmrepo==3.0.0) (1.15.1)
+#5 4.257 Requirement already satisfied: pathspec>=0.9.0 in /opt/miniconda3/envs/testbed/lib/python3.10/site-packages (from scmrepo==3.0.0) (0.12.1)
+#5 4.258 Requirement already satisfied: asyncssh<3,>=2.13.1 in /opt/miniconda3/envs/testbed/lib/python3.10/site-packages (from scmrepo==3.0.0) (2.16.0)
+#5 4.482   Downloading dvc_objects-4.0.1-py3-none-any.whl.metadata (3.9 kB)
+#5 4.501 Requirement already satisfied: dvc-http>=2.29.0 in /opt/miniconda3/envs/testbed/lib/python3.10/site-packages (from scmrepo==3.0.0) (2.32.0)
+#5 4.506 Requirement already satisfied: cryptography>=39.0 in /opt/miniconda3/envs/testbed/lib/python3.10/site-packages (from asyncssh<3,>=2.13.1->scmrepo==3.0.0) (43.0.0)
+#5 4.507 Requirement already satisfied: typing-extensions>=4.0.0 in /opt/miniconda3/envs/testbed/lib/python3.10/site-packages (from asyncssh<3,>=2.13.1->scmrepo==3.0.0) (4.12.2)
+#5 4.532 Requirement already satisfied: urllib3>=1.25 in /opt/miniconda3/envs/testbed/lib/python3.10/site-packages (from dulwich>=0.21.6->scmrepo==3.0.0) (2.2.2)
+#5 4.535 Requirement already satisfied: aiohttp-retry>=2.5.0 in /opt/miniconda3/envs/testbed/lib/python3.10/site-packages (from dvc-http>=2.29.0->scmrepo==3.0.0) (2.8.3)
+#5 4.565 Requirement already satisfied: gitdb<5,>=4.0.1 in /opt/miniconda3/envs/testbed/lib/python3.10/site-packages (from gitpython>3->scmrepo==3.0.0) (4.0.11)
+#5 4.567 Requirement already satisfied: cffi>=1.16.0 in /opt/miniconda3/envs/testbed/lib/python3.10/site-packages (from pygit2>=1.14.0->scmrepo==3.0.0) (1.17.0)
+#5 4.571 Requirement already satisfied: orjson in /opt/miniconda3/envs/testbed/lib/python3.10/site-packages (from sqltrie<1,>=0.11.0->dvc-data==3.11.0) (3.10.7)
+#5 4.574 Requirement already satisfied: aiohttp in /opt/miniconda3/envs/testbed/lib/python3.10/site-packages (from aiohttp-retry>=2.5.0->dvc-http>=2.29.0->scmrepo==3.0.0) (3.10.5)
+#5 4.575 Requirement already satisfied: pycparser in /opt/miniconda3/envs/testbed/lib/python3.10/site-packages (from cffi>=1.16.0->pygit2>=1.14.0->scmrepo==3.0.0) (2.22)
+#5 4.579 Requirement already satisfied: smmap<6,>=3.0.1 in /opt/miniconda3/envs/testbed/lib/python3.10/site-packages (from gitdb<5,>=4.0.1->gitpython>3->scmrepo==3.0.0) (5.0.1)
+#5 4.586 Requirement already satisfied: aiohappyeyeballs>=2.3.0 in /opt/miniconda3/envs/testbed/lib/python3.10/site-packages (from aiohttp->aiohttp-retry>=2.5.0->dvc-http>=2.29.0->scmrepo==3.0.0) (2.4.0)
+#5 4.586 Requirement already satisfied: aiosignal>=1.1.2 in /opt/miniconda3/envs/testbed/lib/python3.10/site-packages (from aiohttp->aiohttp-retry>=2.5.0->dvc-http>=2.29.0->scmrepo==3.0.0) (1.3.1)
+#5 4.587 Requirement already satisfied: frozenlist>=1.1.1 in /opt/miniconda3/envs/testbed/lib/python3.10/site-packages (from aiohttp->aiohttp-retry>=2.5.0->dvc-http>=2.29.0->scmrepo==3.0.0) (1.4.1)
+#5 4.587 Requirement already satisfied: multidict<7.0,>=4.5 in /opt/miniconda3/envs/testbed/lib/python3.10/site-packages (from aiohttp->aiohttp-retry>=2.5.0->dvc-http>=2.29.0->scmrepo==3.0.0) (6.0.5)
+#5 4.588 Requirement already satisfied: yarl<2.0,>=1.0 in /opt/miniconda3/envs/testbed/lib/python3.10/site-packages (from aiohttp->aiohttp-retry>=2.5.0->dvc-http>=2.29.0->scmrepo==3.0.0) (1.9.4)
+#5 4.588 Requirement already satisfied: async-timeout<5.0,>=4.0 in /opt/miniconda3/envs/testbed/lib/python3.10/site-packages (from aiohttp->aiohttp-retry>=2.5.0->dvc-http>=2.29.0->scmrepo==3.0.0) (4.0.3)
+#5 4.595 Requirement already satisfied: idna>=2.0 in /opt/miniconda3/envs/testbed/lib/python3.10/site-packages (from yarl<2.0,>=1.0->aiohttp->aiohttp-retry>=2.5.0->dvc-http>=2.29.0->scmrepo==3.0.0) (3.8)
+#5 4.875 Downloading dvc_data-3.11.0-py3-none-any.whl (71 kB)
+#5 5.678 Downloading scmrepo-3.0.0-py3-none-any.whl (70 kB)
+#5 6.080 Downloading dvc_objects-4.0.1-py3-none-any.whl (36 kB)
+#5 6.359 Installing collected packages: dvc-objects, dvc-data, scmrepo
+#5 6.359   Attempting uninstall: dvc-objects
+#5 6.360     Found existing installation: dvc-objects 3.0.6
+#5 6.363     Uninstalling dvc-objects-3.0.6:
+#5 6.377       Successfully uninstalled dvc-objects-3.0.6
+#5 6.398   Attempting uninstall: dvc-data
+#5 6.398     Found existing installation: dvc-data 3.9.0
+#5 6.403     Uninstalling dvc-data-3.9.0:
+#5 6.426       Successfully uninstalled dvc-data-3.9.0
+#5 6.461   Attempting uninstall: scmrepo
+#5 6.462     Found existing installation: scmrepo 2.1.1
+#5 6.466     Uninstalling scmrepo-2.1.1:
+#5 6.483       Successfully uninstalled scmrepo-2.1.1
+#5 6.528 ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+#5 6.528 dvc 3.43.1 requires dvc-data<3.10,>=3.9, but you have dvc-data 3.11.0 which is incompatible.
+#5 6.528 dvc 3.43.1 requires scmrepo<3,>=2.0.2, but you have scmrepo 3.0.0 which is incompatible.
+#5 6.528 gto 1.6.2 requires scmrepo<3,>=1.4.0, but you have scmrepo 3.0.0 which is incompatible.
+#5 6.529 Successfully installed dvc-data-3.11.0 dvc-objects-4.0.1 scmrepo-3.0.0
+#5 6.529 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable.It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#5 DONE 8.0s
+
+#6 exporting to image
+#6 exporting layers 0.1s done
+#6 exporting manifest sha256:86a47af3468f0e0090459fb5cffe86d16b0254a373198913705d4b383faa11f6 done
+#6 exporting config sha256:9590e2f015c832113c2abef053a8ca540787e29d44197ecf3920efeb4aa71bb5 done
+#6 exporting attestation manifest sha256:958d35745444d2a0707aa0b70eacb77c638e53bc71bb9b1fc30fc6fe07a5972e done
+#6 exporting manifest list sha256:5e6a3f2e6e5df1e217f4cade7c2fc36d9e95198ffb39b13f8275c0c264f66215 done
+#6 naming to docker.io/library/agent-loop-batch100-deps:publisher-ec5529447ac4-release-deps done
+#6 DONE 0.1s

@@ -1,0 +1,105 @@
+{
+  "display_id": "T92",
+  "task_id": "nl2-freezegun",
+  "kind": "matched_upstream_release",
+  "adapted": false,
+  "origin": {
+    "name": "freezegun",
+    "version": "1.5.3",
+    "task_id": "nl2-freezegun",
+    "modules": [
+      "freezegun"
+    ],
+    "source": "https://files.pythonhosted.org/packages/e0/1a/99a52c2df5d1b9b20ca1b253beb1ea412cb263d9cc670edd5a52595b7083/freezegun-1.5.3.tar.gz",
+    "sha256": "d7c6204e33a50affd7c7aa284f4f92e04e96f72d63313b89ceaaf60d9c64bc5e",
+    "release": "https://pypi.org/project/freezegun/1.5.3/",
+    "status": "located",
+    "source_metadata": {
+      "Bug Tracker": "https://github.com/spulec/freezegun/issues",
+      "Changes": "https://github.com/spulec/freezegun/blob/master/CHANGELOG",
+      "Documentation": "https://github.com/spulec/freezegun/blob/master/README.rst",
+      "Homepage": "https://github.com/spulec/freezegun",
+      "Source Code": "https://github.com/spulec/freezegun"
+    },
+    "frozen_test_functions": 125,
+    "exact_test_files": 2,
+    "exact_test_function_asts": 125,
+    "upstream_test_functions_in_sdist": 125,
+    "upload_time": "2025-07-12T18:39:40.592174Z",
+    "evidence_note": "Ranked by frozen exact test file and function signature overlap, then release shortlist."
+  },
+  "production_files_before_packaging": {
+    "LICENSE": "f12ef9fd396a13e90878630b1b4fab471c6ed9cb7a48cf2abb2516281632218e",
+    "MANIFEST.in": "7a2bb83d62f970fa489f9040437342773e44d6cdcb070b26abddecf95668bb8a",
+    "README.rst": "3074d635f5f13b5523c26a9f4f12ca60f7ab2983b542b5d3ec0924301caafad6",
+    "freezegun/__init__.py": "702dd25c9ddc06925a643fdf4d547f9988f7f8542e6aa9d892b8004fb81aabbb",
+    "freezegun/_async.py": "a9fa227eb1405904b49c5838726d79c51a5a7a479de850b6026e5eba62ae860a",
+    "freezegun/api.py": "95083b78a36dda21d4aa56c465258deefb7da085e95643599a862fdb1e3c719e",
+    "freezegun/config.py": "765d995301b5f8623f1ce057fc55b52424ff64e3fa9c436511881b9d21f953ba",
+    "freezegun/py.typed": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "pyproject.toml": "29bc91e82280809a4f7f5fc4fe42cfcc92f756cad5e2a0baaf877cd0a2d37e0d",
+    "setup.cfg": "435feeb143a237d2a1165ee84124411a68332f2e4cd685c446cce85583811495",
+    "setup.py": "d7807f1fb801ed8e040b5241d1807b757b50a41754e89703deae226e1e827df2"
+  },
+  "archive_sha256": "c84c3b94e43cb92364c7e69920a1571e3787ec4e866e13f268a19c88b02db9c9",
+  "status": "validated",
+  "model_calls": 0,
+  "previous_searches": [
+    {
+      "status": "failed_setup",
+      "errors": [
+        "ValueError: Publisher image has no complete, single installed target distribution"
+      ]
+    }
+  ],
+  "attempt": 1,
+  "errors": [],
+  "solution": "resources/batch100/references/T92/solution",
+  "solution_sha256": {
+    "solve.sh": "1decf06ba44fa842064940e1b322e06d51989f3aafc25ed4b7c7abdb4e006492",
+    "upstream-production.tar.gz": "c84c3b94e43cb92364c7e69920a1571e3787ec4e866e13f268a19c88b02db9c9"
+  },
+  "controls": {
+    "nop": {
+      "summary": "runs/batch100-preflight/controls/nl2-freezegun/attempt-2/nop/summary.json",
+      "reused_frozen_baseline": true,
+      "reward": 0.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 1,
+        "tests": 14,
+        "failures": 0,
+        "errors": 14,
+        "skipped": 0,
+        "passed": 0
+      }
+    },
+    "oracle": {
+      "summary": "runs/batch100-references/controls/b100-reference-t92/oracle/summary.json",
+      "reward": 1.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 0,
+        "tests": 139,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 6,
+        "passed": 133
+      }
+    }
+  },
+  "submitted_diffs": [
+    "LICENSE",
+    "MANIFEST.in",
+    "README.rst",
+    "freezegun/__init__.py",
+    "freezegun/_async.py",
+    "freezegun/api.py",
+    "freezegun/config.py",
+    "freezegun/py.typed",
+    "pyproject.toml",
+    "setup.cfg",
+    "setup.py"
+  ],
+  "release_search_evidence": "runs/batch100-references/supplement-20261127/source-search.json"
+}

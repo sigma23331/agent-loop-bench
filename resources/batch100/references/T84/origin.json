@@ -1,0 +1,127 @@
+{
+  "display_id": "T84",
+  "task_id": "nl2-box",
+  "kind": "matched_upstream_release",
+  "adapted": true,
+  "origin": {
+    "name": "python-box",
+    "version": "7.3.2",
+    "task_id": "nl2-box",
+    "modules": [
+      "box"
+    ],
+    "source": "https://files.pythonhosted.org/packages/29/f7/635eed8c500adf26208e86e985bbffb6ff039cd8950e3a4749ceca904218/python_box-7.3.2.tar.gz",
+    "sha256": "028b9917129e67f311932d93347b8a4f1b500d7a5a2870ee3c035f4e7b19403b",
+    "release": "https://pypi.org/project/python-box/7.3.2/",
+    "status": "located",
+    "source_metadata": {
+      "Changelog": "https://github.com/cdgriffith/Box/blob/master/CHANGES.rst",
+      "Homepage": "https://github.com/cdgriffith/Box",
+      "Issues": "https://github.com/cdgriffith/Box/issues"
+    },
+    "frozen_test_functions": 147,
+    "exact_test_files": 0,
+    "exact_test_function_asts": 131,
+    "upstream_test_functions_in_sdist": 147,
+    "upload_time": "2025-01-16T19:10:05.221190Z",
+    "evidence_note": "Ranked by frozen exact test file and function signature overlap, then release shortlist.",
+    "build_backend_adapter": "setuptools-metadata"
+  },
+  "production_files_before_packaging": {
+    "CHANGES.rst": "7957e0cba4cdbd1c866780bf28abbd7a0773aa3475592996832076adad1af621",
+    "LICENSE": "f08f1cefc632f26fe8f46f7f3a05f91a8a9085bc2634a83a178efbe0332fb3c6",
+    "MANIFEST.in": "e4d4755a6210e29ef03d6f2a6b35c98c6e0fd8c1280a7cec56e0f14c0b54da1e",
+    "README.rst": "7c0cc0883a86c34e172b861d8be049330e91a817404809afc23542c9f2d843e4",
+    "box/__init__.py": "f13fe05f05fb1f1ecc374a51c81e98c146bd5050c993cd53a7cbf7e4583a5d08",
+    "box/box.py": "263b5ba5879df4f5d41d027cf80119ef07dcb2e94b794ea3b3e4951ce16914b9",
+    "box/box.pyi": "6c9e2965a48aea408f8ae75c71b1571bd9bcbc634364cbd04956f9f4a892b260",
+    "box/box_list.py": "2244e5fbcfa8c85c7ce373aeb8eb4fb8d367d1dc1e844b52ffddc51e223014c5",
+    "box/box_list.pyi": "c1aaf7a9a16b1ddd05aa74e5d58d1deac9ec7ce4ef25e193c3065b68da8fdc92",
+    "box/config_box.py": "bb7ecf1028fefd3a110da1c914d541864f8de8bd886f183fd9bdb45d8247fc68",
+    "box/config_box.pyi": "d1daccb09850386ff16df45d27ae172cd9184454952d7b5d9f12bfbe280ba275",
+    "box/converters.py": "88736d28de84849964c4f5502ba2cf9902a0a4f3414bd7f0918a580d03048622",
+    "box/converters.pyi": "b19ecf192615f1a1651dc91076e462bb12dec983c0f9852743c59be1846aa208",
+    "box/exceptions.py": "9c33a9af7e4fa0641669385b2ab849f5469b48801afdbe30dfd9a256f77c576e",
+    "box/exceptions.pyi": "abc4e178cce7c4cb3328d93e794c708d7d0b1562e02a9d289510ddb8b233903b",
+    "box/from_file.py": "e00853a4f5b7cde1ce3911db3c293ebcef52530bf9bcb553d9e011168537ced0",
+    "box/from_file.pyi": "49b763f3421bcedaf9cdeb7bd54ff92388a96854a043a9b73faa8d13abdc511b",
+    "box/py.typed": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "box/shorthand_box.py": "1d2802474d1f38d7ef6439163767f4f623d60085a8ac0581fe8cc12c9d366bb9",
+    "box/shorthand_box.pyi": "b3db83dc2a4b5819d0570fb7ff520dc76172614dbeb9d92cbc3e052d9c9e3bf5",
+    "setup.cfg": "1c473cbaee8da5fc46e7f0158794af5cea4414c34a3cf3f180c2001f5e38bd3e",
+    "setup.py": "e2f0b436861f3a24707dd413029dba7113ba28c200ead700836d93f11da433a3"
+  },
+  "archive_sha256": "4b8ee9a691a26a7a63a1f0f83e732e5e65b552ae1c7978075cef0f4fff08485e",
+  "status": "validated",
+  "model_calls": 0,
+  "adaptation_path": "resources/batch100/references/T84/packaging-adaptation.patch",
+  "adaptation_sha256": "6244a4dc526ca685bb3fc32b6fe70e9856cac9fd694e4ea11f7c200da0c99dcc",
+  "previous_searches": [
+    {
+      "status": "failed_setup",
+      "errors": [
+        "ValueError: Publisher image has no complete, single installed target distribution"
+      ]
+    }
+  ],
+  "attempt": 1,
+  "errors": [],
+  "solution": "resources/batch100/references/T84/solution",
+  "solution_sha256": {
+    "solve.sh": "1decf06ba44fa842064940e1b322e06d51989f3aafc25ed4b7c7abdb4e006492",
+    "upstream-production.tar.gz": "4b8ee9a691a26a7a63a1f0f83e732e5e65b552ae1c7978075cef0f4fff08485e"
+  },
+  "controls": {
+    "nop": {
+      "summary": "runs/batch100-preflight/controls/nl2-box/attempt-2/nop/summary.json",
+      "reused_frozen_baseline": true,
+      "reward": 0.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 1,
+        "tests": 6,
+        "failures": 0,
+        "errors": 6,
+        "skipped": 0,
+        "passed": 0
+      }
+    },
+    "oracle": {
+      "summary": "runs/batch100-references/controls/b100-reference-t84/oracle/summary.json",
+      "reward": 1.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 0,
+        "tests": 147,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 147
+      }
+    }
+  },
+  "submitted_diffs": [
+    "CHANGES.rst",
+    "LICENSE",
+    "MANIFEST.in",
+    "README.rst",
+    "box/__init__.py",
+    "box/box.py",
+    "box/box.pyi",
+    "box/box_list.py",
+    "box/box_list.pyi",
+    "box/config_box.py",
+    "box/config_box.pyi",
+    "box/converters.py",
+    "box/converters.pyi",
+    "box/exceptions.py",
+    "box/exceptions.pyi",
+    "box/from_file.py",
+    "box/from_file.pyi",
+    "box/py.typed",
+    "box/shorthand_box.py",
+    "box/shorthand_box.pyi",
+    "setup.py"
+  ],
+  "release_search_evidence": "runs/batch100-references/supplement-20261127/source-search.json"
+}

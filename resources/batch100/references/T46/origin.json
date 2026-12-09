@@ -1,0 +1,182 @@
+{
+  "display_id": "T46",
+  "task_id": "nl2-aiofiles",
+  "kind": "matched_upstream_release",
+  "adapted": true,
+  "origin": {
+    "name": "aiofiles",
+    "version": "24.1.0",
+    "task_id": "nl2-aiofiles",
+    "modules": [
+      "aiofiles"
+    ],
+    "source": "https://files.pythonhosted.org/packages/0b/03/a88171e277e8caa88a4c77808c20ebb04ba74cc4681bf1e9416c862de237/aiofiles-24.1.0.tar.gz",
+    "sha256": "22a075c9e5a3810f0c2e48f3008c94d68c65d763b9b03857924c99e57355166c",
+    "release": "https://pypi.org/project/aiofiles/24.1.0/",
+    "status": "located",
+    "source_metadata": {
+      "Bug Tracker": "https://github.com/Tinche/aiofiles/issues",
+      "Changelog": "https://github.com/Tinche/aiofiles#history",
+      "Repository": "https://github.com/Tinche/aiofiles"
+    },
+    "frozen_test_functions": 84,
+    "exact_test_files": 0,
+    "exact_test_function_asts": 67,
+    "upstream_test_functions_in_sdist": 82,
+    "upload_time": "2024-06-24T11:02:03.584750Z",
+    "evidence_note": "Ranked by frozen exact test file and function signature overlap, then release shortlist.",
+    "build_backend_adapter": "setuptools-metadata",
+    "keep_upstream_asyncio_mode": true
+  },
+  "production_files_before_packaging": {
+    "LICENSE": "cb5e8e7e5f4a3988e1063c142c60dc2df75605f4c46515e776e3aca6df976e14",
+    "MANIFEST.in": "ff7157a19d43c458aae5102117bdab1eb614ea7fde5fbeaa75d71988150c82c3",
+    "README.md": "ee38a15939a88d83d5497280fc2cc728abeacd1be14fccc7e0f481b68c403308",
+    "pyproject.toml": "83a77a495a960c4bfc7e3863600be9c490a1117fd82c7accb61e2400705f2a2f",
+    "src/aiofiles/__init__.py": "d6200c250c89b57dcb1884b402815325e3b5689fd12b68e905206183456822b1",
+    "src/aiofiles/base.py": "ce8d058240aa6796a8b23bf1a88bc37f6b7e4458352dce97f0feab679ea9e9f4",
+    "src/aiofiles/os.py": "d03aec1be787e21ef1473825bfda485ac42ecea7bb661558c391504b5f1f232b",
+    "src/aiofiles/ospath.py": "59a61e973fe4eb29001512d2b6be1ba9821f09543ee461b322a222cf291b6364",
+    "src/aiofiles/tempfile/__init__.py": "84548d4ce8ce52fdfbd4ecdd7f2e852317a59f8e8d9b7c4e561e1947743de15d",
+    "src/aiofiles/tempfile/temptypes.py": "75d12f36330b565afb59420b09eeb2a53ab0efbc9111e2289d3935e94c3f355b",
+    "src/aiofiles/threadpool/__init__.py": "92dd21c30c776cb898b6703548e4615bc989eb3e16f57afb31b63cd1420926b2",
+    "src/aiofiles/threadpool/binary.py": "869fa49bd54246ed0c2f3ff000451f6c2cfb38bef1b67f621806b069ba67a795",
+    "src/aiofiles/threadpool/text.py": "7cd9a9c363c4923d0165295d8a925702066a5462f100b71f38c8ae0d0e7811ab",
+    "src/aiofiles/threadpool/utils.py": "079f5d499c0efd666cd9d145c9c29e03dd620f65eada7370d44145f183012399"
+  },
+  "archive_sha256": "7605eb1df4107b9f45372d6961d8fcedbde51179938cc6d5a65e2fd254466b29",
+  "status": "failed_harbor",
+  "model_calls": 0,
+  "adaptation_path": "resources/batch100/references/T46/packaging-adaptation.patch",
+  "adaptation_sha256": "09e7b69ae4a0e5f955f620575bc62a369edf3ca39913deebc9ac83d75946dc52",
+  "previous_searches": [
+    {
+      "status": "failed_setup",
+      "errors": [
+        "ValueError: Publisher image has no complete, single installed target distribution"
+      ]
+    },
+    {
+      "status": "failed_harbor",
+      "kind": "matched_upstream_release",
+      "errors": [
+        "oracle: completed, reward 0.0"
+      ],
+      "controls": {
+        "nop": {
+          "summary": "runs/batch50-preflight/nl2-aiofiles/attempt-2/nop/summary.json",
+          "reused_frozen_baseline": true,
+          "reward": 0.0,
+          "score": {
+            "status": "scored",
+            "install_exit_code": 1,
+            "tests": 35,
+            "failures": 21,
+            "errors": 6,
+            "skipped": 8,
+            "passed": 0
+          }
+        },
+        "oracle": {
+          "summary": "runs/batch100-references/controls/b100-reference-t46/oracle/summary.json",
+          "reward": 0.0,
+          "score": {
+            "status": "scored",
+            "install_exit_code": 0,
+            "tests": 219,
+            "failures": 207,
+            "errors": 0,
+            "skipped": 8,
+            "passed": 4
+          }
+        }
+      },
+      "origin": {
+        "name": "aiofiles",
+        "version": "24.1.0",
+        "task_id": "nl2-aiofiles",
+        "modules": [
+          "aiofiles"
+        ],
+        "source": "https://files.pythonhosted.org/packages/0b/03/a88171e277e8caa88a4c77808c20ebb04ba74cc4681bf1e9416c862de237/aiofiles-24.1.0.tar.gz",
+        "sha256": "22a075c9e5a3810f0c2e48f3008c94d68c65d763b9b03857924c99e57355166c",
+        "release": "https://pypi.org/project/aiofiles/24.1.0/",
+        "status": "located",
+        "source_metadata": {
+          "Bug Tracker": "https://github.com/Tinche/aiofiles/issues",
+          "Changelog": "https://github.com/Tinche/aiofiles#history",
+          "Repository": "https://github.com/Tinche/aiofiles"
+        },
+        "frozen_test_functions": 84,
+        "exact_test_files": 0,
+        "exact_test_function_asts": 67,
+        "upstream_test_functions_in_sdist": 82,
+        "upload_time": "2024-06-24T11:02:03.584750Z",
+        "evidence_note": "Ranked by frozen exact test file and function signature overlap, then release shortlist.",
+        "build_backend_adapter": "setuptools-metadata"
+      },
+      "solution_sha256": {
+        "solve.sh": "1decf06ba44fa842064940e1b322e06d51989f3aafc25ed4b7c7abdb4e006492",
+        "upstream-production.tar.gz": "8bdeab504d61e9b63b7e0284a50c0fd6b9deb89e84dde41eb2810d124e117534"
+      },
+      "saved_payload": "resources/batch100/references/T46/attempt-payloads/release-1"
+    }
+  ],
+  "attempt": 2,
+  "errors": [
+    "oracle: completed, reward 0.0"
+  ],
+  "solution": "resources/batch100/references/T46/solution",
+  "solution_sha256": {
+    "solve.sh": "1decf06ba44fa842064940e1b322e06d51989f3aafc25ed4b7c7abdb4e006492",
+    "upstream-production.tar.gz": "7605eb1df4107b9f45372d6961d8fcedbde51179938cc6d5a65e2fd254466b29"
+  },
+  "controls": {
+    "nop": {
+      "summary": "runs/batch50-preflight/nl2-aiofiles/attempt-2/nop/summary.json",
+      "reused_frozen_baseline": true,
+      "reward": 0.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 1,
+        "tests": 35,
+        "failures": 21,
+        "errors": 6,
+        "skipped": 8,
+        "passed": 0
+      }
+    },
+    "oracle": {
+      "summary": "runs/batch100-references/controls/b100-reference-t46/attempt-2/oracle/summary.json",
+      "reward": 0.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 0,
+        "tests": 219,
+        "failures": 1,
+        "errors": 0,
+        "skipped": 8,
+        "passed": 210
+      }
+    }
+  },
+  "submitted_diffs": [
+    "LICENSE",
+    "MANIFEST.in",
+    "README.md",
+    "pytest.ini",
+    "setup.py",
+    "src/aiofiles/__init__.py",
+    "src/aiofiles/base.py",
+    "src/aiofiles/os.py",
+    "src/aiofiles/ospath.py",
+    "src/aiofiles/tempfile/__init__.py",
+    "src/aiofiles/tempfile/temptypes.py",
+    "src/aiofiles/threadpool/__init__.py",
+    "src/aiofiles/threadpool/binary.py",
+    "src/aiofiles/threadpool/text.py",
+    "src/aiofiles/threadpool/utils.py"
+  ],
+  "reason_zh": "上游实现有 210 项通过、8 项跳过、1 项失败。",
+  "release_search_evidence": "runs/batch100-references/supplement-20261127/source-search.json"
+}

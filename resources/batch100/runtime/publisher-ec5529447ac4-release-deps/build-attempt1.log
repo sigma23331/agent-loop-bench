@@ -1,0 +1,117 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 208B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/agent-loop-batch100-deps:publisher-ec5529447ac4
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [1/2] FROM docker.io/library/agent-loop-batch100-deps:publisher-ec5529447ac4@sha256:ec5529447ac44ca5836d4b9fbf5a86eaa869dd5ca4c5e2601aaedffe89a4101b
+#4 resolve docker.io/library/agent-loop-batch100-deps:publisher-ec5529447ac4@sha256:ec5529447ac44ca5836d4b9fbf5a86eaa869dd5ca4c5e2601aaedffe89a4101b done
+#4 CACHED
+
+#5 [2/2] RUN /opt/miniconda3/envs/testbed/bin/python -m pip install --retries 3 --timeout 35 dvc-data==3.11.0 scmrepo==3.0.1
+#5 2.457 Collecting dvc-data==3.11.0
+#5 3.240   Downloading dvc_data-3.11.0-py3-none-any.whl.metadata (5.0 kB)
+#5 3.466 ERROR: Ignored the following yanked versions: 0.0.1
+#5 3.466 ERROR: Could not find a version that satisfies the requirement scmrepo==3.0.1 (from versions: 0.0.2, 0.0.3, 0.0.4, 0.0.5, 0.0.6, 0.0.7, 0.0.8, 0.0.9, 0.0.10, 0.0.11, 0.0.12, 0.0.13, 0.0.14, 0.0.15, 0.0.16, 0.0.17, 0.0.18, 0.0.19, 0.0.20, 0.0.21, 0.0.22, 0.0.23, 0.0.24, 0.0.25, 0.1.0, 0.1.1, 0.1.2, 0.1.3, 0.1.4, 0.1.5, 0.1.6, 0.1.7, 0.1.8, 0.1.9, 0.1.10, 0.1.11, 0.1.12, 0.1.13, 0.1.14, 0.1.15, 0.1.16, 0.1.17, 0.2.0, 0.2.1, 1.0.0, 1.0.1, 1.0.2, 1.0.3, 1.0.4, 1.1.0, 1.2.0, 1.2.1, 1.3.0, 1.3.1, 1.4.0, 1.4.1, 1.5.0, 1.6.0, 2.0.0, 2.0.1, 2.0.2, 2.0.3, 2.0.4, 2.1.0, 2.1.1, 3.0.0, 3.1.0, 3.2.0, 3.3.0, 3.3.1, 3.3.2, 3.3.3, 3.3.4, 3.3.5, 3.3.6, 3.3.7, 3.3.8, 3.3.9, 3.3.10, 3.3.11, 3.3.12, 3.4.0, 3.5.0, 3.5.1, 3.5.2, 3.5.3, 3.5.4, 3.5.5, 3.5.6, 3.5.7, 3.5.8, 3.5.9, 3.6.0, 3.6.1, 3.6.2)
+#5 4.791 ERROR: No matching distribution found for scmrepo==3.0.1
+#5 ERROR: process "/bin/sh -c /opt/miniconda3/envs/testbed/bin/python -m pip install --retries 3 --timeout 35 dvc-data==3.11.0 scmrepo==3.0.1" did not complete successfully: exit code: 1
+------
+ > [2/2] RUN /opt/miniconda3/envs/testbed/bin/python -m pip install --retries 3 --timeout 35 dvc-data==3.11.0 scmrepo==3.0.1:
+2.457 Collecting dvc-data==3.11.0
+3.240   Downloading dvc_data-3.11.0-py3-none-any.whl.metadata (5.0 kB)
+3.466 ERROR: Ignored the following yanked versions: 0.0.1
+3.466 ERROR: Could not find a version that satisfies the requirement scmrepo==3.0.1 (from versions: 0.0.2, 0.0.3, 0.0.4, 0.0.5, 0.0.6, 0.0.7, 0.0.8, 0.0.9, 0.0.10, 0.0.11, 0.0.12, 0.0.13, 0.0.14, 0.0.15, 0.0.16, 0.0.17, 0.0.18, 0.0.19, 0.0.20, 0.0.21, 0.0.22, 0.0.23, 0.0.24, 0.0.25, 0.1.0, 0.1.1, 0.1.2, 0.1.3, 0.1.4, 0.1.5, 0.1.6, 0.1.7, 0.1.8, 0.1.9, 0.1.10, 0.1.11, 0.1.12, 0.1.13, 0.1.14, 0.1.15, 0.1.16, 0.1.17, 0.2.0, 0.2.1, 1.0.0, 1.0.1, 1.0.2, 1.0.3, 1.0.4, 1.1.0, 1.2.0, 1.2.1, 1.3.0, 1.3.1, 1.4.0, 1.4.1, 1.5.0, 1.6.0, 2.0.0, 2.0.1, 2.0.2, 2.0.3, 2.0.4, 2.1.0, 2.1.1, 3.0.0, 3.1.0, 3.2.0, 3.3.0, 3.3.1, 3.3.2, 3.3.3, 3.3.4, 3.3.5, 3.3.6, 3.3.7, 3.3.8, 3.3.9, 3.3.10, 3.3.11, 3.3.12, 3.4.0, 3.5.0, 3.5.1, 3.5.2, 3.5.3, 3.5.4, 3.5.5, 3.5.6, 3.5.7, 3.5.8, 3.5.9, 3.6.0, 3.6.1, 3.6.2)
+4.791 ERROR: No matching distribution found for scmrepo==3.0.1
+------
+Dockerfile:2
+--------------------
+   1 |     FROM agent-loop-batch100-deps:publisher-ec5529447ac4
+   2 | >>> RUN /opt/miniconda3/envs/testbed/bin/python -m pip install --retries 3 --timeout 35 dvc-data==3.11.0 scmrepo==3.0.1
+   3 |     
+--------------------
+ERROR: failed to build: failed to solve: process "/bin/sh -c /opt/miniconda3/envs/testbed/bin/python -m pip install --retries 3 --timeout 35 dvc-data==3.11.0 scmrepo==3.0.1" did not complete successfully: exit code: 1
+60606 v0.33.0-desktop.1 /Users/sigma2331/.docker/cli-plugins/docker-buildx buildx build --platform linux/amd64 --pull=false -t agent-loop-batch100-deps:publisher-ec5529447ac4-release-deps /Users/sigma2331/Desktop/代码/agent-loop-bench/resources/batch100/runtime/publisher-ec5529447ac4-release-deps
+github.com/docker/buildx/commands.runBuildWithOptions
+	github.com/docker/buildx/commands/build.go:484
+github.com/docker/buildx/commands.runBuild
+	github.com/docker/buildx/commands/build.go:399
+github.com/docker/buildx/commands.buildCmd.func1
+	github.com/docker/buildx/commands/build.go:520
+github.com/docker/cli/cli-plugins/plugin.RunPlugin.func1.1.2
+	github.com/docker/cli@v29.3.1+incompatible/cli-plugins/plugin/plugin.go:65
+github.com/spf13/cobra.(*Command).execute
+	github.com/spf13/cobra@v1.10.2/command.go:1015
+github.com/spf13/cobra.(*Command).ExecuteC
+	github.com/spf13/cobra@v1.10.2/command.go:1148
+github.com/spf13/cobra.(*Command).Execute
+	github.com/spf13/cobra@v1.10.2/command.go:1071
+github.com/docker/cli/cli-plugins/plugin.RunPlugin
+	github.com/docker/cli@v29.3.1+incompatible/cli-plugins/plugin/plugin.go:80
+main.runPlugin
+	github.com/docker/buildx/cmd/buildx/main.go:66
+main.run
+	github.com/docker/buildx/cmd/buildx/main.go:80
+main.main
+	github.com/docker/buildx/cmd/buildx/main.go:90
+runtime.main
+	runtime/proc.go:285
+runtime.goexit
+	runtime/asm_arm64.s:1268
+
+300  /usr/local/bin/dockerd --config-file /run/config/docker/daemon.json
+github.com/moby/buildkit/executor/runcexecutor.exitError
+	/root/build-deb/engine/vendor/github.com/moby/buildkit/executor/runcexecutor/executor.go:403
+github.com/moby/buildkit/executor/runcexecutor.(*runcExecutor).Run
+	/root/build-deb/engine/vendor/github.com/moby/buildkit/executor/runcexecutor/executor.go:351
+github.com/moby/buildkit/solver/llbsolver/ops.(*ExecOp).Exec
+	/root/build-deb/engine/vendor/github.com/moby/buildkit/solver/llbsolver/ops/exec.go:498
+github.com/moby/buildkit/solver.(*sharedOp).Exec.func2
+	/root/build-deb/engine/vendor/github.com/moby/buildkit/solver/jobs.go:1182
+github.com/moby/buildkit/util/flightcontrol.(*call[...]).run
+	/root/build-deb/engine/vendor/github.com/moby/buildkit/util/flightcontrol/flightcontrol.go:122
+sync.(*Once).doSlow
+	/usr/local/go/src/sync/once.go:78
+sync.(*Once).Do
+	/usr/local/go/src/sync/once.go:69
+runtime.goexit
+	/usr/local/go/src/runtime/asm_arm64.s:1447
+
+60606 v0.33.0-desktop.1 /Users/sigma2331/.docker/cli-plugins/docker-buildx buildx build --platform linux/amd64 --pull=false -t agent-loop-batch100-deps:publisher-ec5529447ac4-release-deps /Users/sigma2331/Desktop/代码/agent-loop-bench/resources/batch100/runtime/publisher-ec5529447ac4-release-deps
+google.golang.org/grpc.(*ClientConn).Invoke
+	google.golang.org/grpc@v1.79.3/call.go:35
+github.com/moby/buildkit/api/services/control.(*controlClient).Solve
+	github.com/moby/buildkit@v0.29.0/api/services/control/control_grpc.pb.go:88
+github.com/moby/buildkit/client.(*Client).solve.func2
+	github.com/moby/buildkit@v0.29.0/client/solve.go:320
+golang.org/x/sync/errgroup.(*Group).Go.func1
+	golang.org/x/sync@v0.19.0/errgroup/errgroup.go:93
+runtime.goexit
+	runtime/asm_arm64.s:1268
+
+300  /usr/local/bin/dockerd --config-file /run/config/docker/daemon.json
+github.com/moby/buildkit/solver.(*edge).execOp
+	/root/build-deb/engine/vendor/github.com/moby/buildkit/solver/edge.go:963
+github.com/moby/buildkit/solver/internal/pipe.NewWithFunction[...].func2
+	/root/build-deb/engine/vendor/github.com/moby/buildkit/solver/internal/pipe/pipe.go:78
+runtime.goexit
+	/usr/local/go/src/runtime/asm_arm64.s:1447
+
+60606 v0.33.0-desktop.1 /Users/sigma2331/.docker/cli-plugins/docker-buildx buildx build --platform linux/amd64 --pull=false -t agent-loop-batch100-deps:publisher-ec5529447ac4-release-deps /Users/sigma2331/Desktop/代码/agent-loop-bench/resources/batch100/runtime/publisher-ec5529447ac4-release-deps
+github.com/moby/buildkit/client.(*Client).solve.func2
+	github.com/moby/buildkit@v0.29.0/client/solve.go:322
+golang.org/x/sync/errgroup.(*Group).Go.func1
+	golang.org/x/sync@v0.19.0/errgroup/errgroup.go:93
+
+300  /usr/local/bin/dockerd --config-file /run/config/docker/daemon.json
+github.com/moby/buildkit/solver/llbsolver/ops.(*ExecOp).Exec
+	/root/build-deb/engine/vendor/github.com/moby/buildkit/solver/llbsolver/ops/exec.go:519
+github.com/moby/buildkit/solver.(*sharedOp).Exec.func2
+	/root/build-deb/engine/vendor/github.com/moby/buildkit/solver/jobs.go:1182
+

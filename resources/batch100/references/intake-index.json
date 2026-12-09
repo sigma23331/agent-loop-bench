@@ -1,0 +1,811 @@
+[
+  {
+    "display_id": "T51",
+    "task_id": "feature-sympy__sympy.c1097516.test_nullspace.f14fc970.lv1",
+    "kind": "original_complete_base_before_mask",
+    "source_links": {
+      "paper": "https://arxiv.org/abs/2602.10975",
+      "code": "https://github.com/LiberCoders/FeatureBench",
+      "dataset": "https://huggingface.co/datasets/LiberCoders/FeatureBench"
+    },
+    "source_commit": "08b25d95421f65d4600d387c5cf74e5bb3756a20",
+    "base_commit": "c1097516c793b0364c4f3fe2eeb66b15a94eedfd",
+    "reference_source": null,
+    "original_reference_sha256": null,
+    "solution": "resources/batch100/references/T51/solution",
+    "solution_sha256": {
+      "reference.tar.gz": "9aabfbb2cf98a42f5a06bcb250f9bbbdd6fa7e35f888fd2eabd31b23e3a3c1fa",
+      "solve.sh": "32553be1959f39351915e66db1390cb0977bdec6ad3757d340b3121c7d807e9c"
+    },
+    "controls": {
+      "nop": {
+        "summary": "runs/batch100-preflight/controls/feature-sympy__sympy.c1097516.test_nullspace.f14fc970.lv1/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      },
+      "oracle": {
+        "summary": "runs/batch100-preflight/controls/feature-sympy__sympy.c1097516.test_nullspace.f14fc970.lv1/oracle/summary.json",
+        "reward": 1.0,
+        "status": "completed"
+      }
+    },
+    "status": "validated",
+    "model_calls": 0,
+    "adapted": true,
+    "adaptation_notes": [
+      "Native CPU environment reconstructed; dependency lock recorded.",
+      "Original Lv1 mask applied; F2P files removed at start and restored only by independent verifier.",
+      "Original prompt, test bytes and pass requirements retained; no task repair.",
+      "Bind-mount pinned source at build time; no complete source archive in layers."
+    ]
+  },
+  {
+    "display_id": "T52",
+    "task_id": "pro-flipt-io__flipt-f1bc91a1b999656dbdb2495ccb57bf2105b84920",
+    "kind": "official_gold_patch",
+    "source_links": {
+      "paper": "https://arxiv.org/abs/2509.16941",
+      "code": "https://github.com/scaleapi/SWE-bench_Pro-os",
+      "dataset": "https://huggingface.co/datasets/ScaleAI/SWE-bench_Pro"
+    },
+    "source_commit": "66f92766bba642462d4bbe5479e83f91f9211862",
+    "base_commit": null,
+    "reference_source": null,
+    "original_reference_sha256": {
+      "gold_patch.diff": "ae916fad5eac4a2e3a5ee776a071a18897f55cd652144e3466a87a5c379037be",
+      "solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97"
+    },
+    "solution": "resources/batch100/references/T52/solution",
+    "solution_sha256": {
+      "gold_patch.diff": "ae916fad5eac4a2e3a5ee776a071a18897f55cd652144e3466a87a5c379037be",
+      "solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97"
+    },
+    "controls": {
+      "nop": {
+        "summary": "runs/batch100-preflight/controls/pro-flipt-io__flipt-f1bc91a1b999656dbdb2495ccb57bf2105b84920/attempt-2/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      },
+      "oracle": {
+        "summary": "runs/batch100-preflight/controls/pro-flipt-io__flipt-f1bc91a1b999656dbdb2495ccb57bf2105b84920/attempt-2/oracle/summary.json",
+        "reward": 1.0,
+        "status": "completed"
+      }
+    },
+    "status": "validated",
+    "model_calls": 0,
+    "adapted": false,
+    "adaptation_notes": [
+      "Native Harbor local Docker, offline UID1000 agent and separate root verifier.",
+      "Original test.sh, parser, config, run_script and test patch preserved byte-for-byte.",
+      "Local preflight verifier cap1200s; original timeout preserved in provenance."
+    ]
+  },
+  {
+    "display_id": "T53",
+    "task_id": "scicode-74",
+    "kind": "matched_upstream_adapter",
+    "source_links": {
+      "paper": "https://arxiv.org/abs/2407.13168",
+      "code": "https://github.com/scicode-bench/SciCode/tree/e3158ea011d4235245a547460d3688d7ccbf9900",
+      "dataset": "https://huggingface.co/datasets/SciCode1/SciCode/tree/4510f6a6aa27c43fad7b43da2c59602a86e88480"
+    },
+    "source_commit": "e3158ea011d4235245a547460d3688d7ccbf9900",
+    "base_commit": null,
+    "reference_source": "https://numpy.org/doc/1.26/reference/generated/numpy.linalg.qr.html",
+    "original_reference_sha256": null,
+    "solution": "resources/batch100/references/T53/solution",
+    "solution_sha256": {
+      "reference.py": "90a16e7bfb2c7b22a2a8451a9b6fd955671b268502d85853b798f7171315adc1",
+      "solve.sh": "d654099ab547c11cb85a09236c7fe67fb9d136003fa0ad290a0c004ad40da726"
+    },
+    "controls": {
+      "nop": {
+        "summary": "runs/batch100-preflight/controls/scicode-74/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      },
+      "oracle": {
+        "summary": "runs/batch100-preflight/controls/scicode-74/oracle/summary.json",
+        "reward": 1.0,
+        "status": "completed"
+      }
+    },
+    "status": "validated",
+    "model_calls": 0,
+    "adapted": true,
+    "adaptation_notes": [
+      "Publish original with-background descriptions in step order and add a fixed submission path.",
+      "Preserve all case statements and numeric targets verbatim; original HDF5 reader bundled with pinned fixtures.",
+      "A problem passes iff every included upstream step passes all of its original test cases."
+    ]
+  },
+  {
+    "display_id": "T55",
+    "task_id": "marathon-vliw-kernel-optimization",
+    "kind": "official_task_solution",
+    "source_links": {
+      "paper": "https://www.swe-marathon.org/swe-marathon-paper.pdf",
+      "code": "https://github.com/abundant-ai/swe-marathon/tree/9a7083e30059b04b73108708834a8cee4b21b15a",
+      "dataset": "https://github.com/abundant-ai/swe-marathon/tree/9a7083e30059b04b73108708834a8cee4b21b15a/tasks"
+    },
+    "source_commit": "9a7083e30059b04b73108708834a8cee4b21b15a",
+    "base_commit": null,
+    "reference_source": null,
+    "original_reference_sha256": {
+      "kernel.py": "8d1c82f817f570f589e66ab9d36689374afce2fefe1852abccc361e4e06c696b",
+      "solve.sh": "be941109e966fc49358889eebb8d5151c39d3dafbc4304f468d5c4a8bb46e820"
+    },
+    "solution": "resources/batch100/references/T55/solution",
+    "solution_sha256": {
+      "kernel.py": "8d1c82f817f570f589e66ab9d36689374afce2fefe1852abccc361e4e06c696b",
+      "solve.sh": "be941109e966fc49358889eebb8d5151c39d3dafbc4304f468d5c4a8bb46e820"
+    },
+    "controls": {
+      "nop": {
+        "summary": "runs/batch100-preflight/controls/marathon-vliw-kernel-optimization/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      },
+      "oracle": {
+        "summary": "runs/batch100-preflight/controls/marathon-vliw-kernel-optimization/oracle/summary.json",
+        "reward": 1.0,
+        "status": "completed"
+      }
+    },
+    "status": "validated",
+    "model_calls": 0,
+    "adapted": false,
+    "adaptation_notes": [
+      "Native Harbor separate root verifier consumes an isolated copy of /app.",
+      "Install the original apt tools and pytest-plugin versions at image build time.",
+      "Replace in-verifier dependency download with preinstalled tooling. Original pytest invocation and assertions preserved.",
+      "Append a UID 1000 work area and keep construction separate from both offline trial phases."
+    ]
+  },
+  {
+    "display_id": "T57",
+    "task_id": "feature-fastapi__fastapi.02e108d1.test_compat.71e8518f.lv1",
+    "kind": "original_complete_base_before_mask",
+    "source_links": {
+      "paper": "https://arxiv.org/abs/2602.10975",
+      "code": "https://github.com/LiberCoders/FeatureBench",
+      "dataset": "https://huggingface.co/datasets/LiberCoders/FeatureBench"
+    },
+    "source_commit": "08b25d95421f65d4600d387c5cf74e5bb3756a20",
+    "base_commit": "02e108d1663149faac4156dd23595cbdf74287c2",
+    "reference_source": null,
+    "original_reference_sha256": null,
+    "solution": "resources/batch100/references/T57/solution",
+    "solution_sha256": {
+      "reference.tar.gz": "ad59f49d2b0274b40d4c85c8a5b434c1ca865f6662f76510af7699488c807662",
+      "solve.sh": "32553be1959f39351915e66db1390cb0977bdec6ad3757d340b3121c7d807e9c"
+    },
+    "controls": {
+      "nop": {
+        "summary": "runs/batch100-preflight/controls/feature-fastapi__fastapi.02e108d1.test_compat.71e8518f.lv1/attempt-2/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      },
+      "oracle": {
+        "summary": "runs/batch100-preflight/controls/feature-fastapi__fastapi.02e108d1.test_compat.71e8518f.lv1/attempt-2/oracle/summary.json",
+        "reward": 1.0,
+        "status": "completed"
+      }
+    },
+    "status": "validated",
+    "model_calls": 0,
+    "adapted": true,
+    "adaptation_notes": [
+      "Native CPU environment reconstructed; dependency lock recorded.",
+      "Original Lv1 mask applied; F2P files removed at start and restored only by independent verifier.",
+      "Original prompt, test bytes and pass requirements retained; no task repair.",
+      "Bind-mount pinned source at build time; no complete source archive in layers."
+    ]
+  },
+  {
+    "display_id": "T58",
+    "task_id": "feature-Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1",
+    "kind": "original_complete_base_before_mask",
+    "source_links": {
+      "paper": "https://arxiv.org/abs/2602.10975",
+      "code": "https://github.com/LiberCoders/FeatureBench",
+      "dataset": "https://huggingface.co/datasets/LiberCoders/FeatureBench"
+    },
+    "source_commit": "08b25d95421f65d4600d387c5cf74e5bb3756a20",
+    "base_commit": "b390a8d4459fed4c5e13271a434f9d77e756164c",
+    "reference_source": null,
+    "original_reference_sha256": null,
+    "solution": "resources/batch100/references/T58/solution",
+    "solution_sha256": {
+      "reference.tar.gz": "a0091e2e94d8018d07989e3b5026dd3d3d1938a0e968189ce1f4ab9c5cf084c7",
+      "solve.sh": "32553be1959f39351915e66db1390cb0977bdec6ad3757d340b3121c7d807e9c"
+    },
+    "controls": {
+      "nop": {
+        "summary": "runs/batch100-preflight/controls/feature-Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      },
+      "oracle": {
+        "summary": "runs/batch100-preflight/controls/feature-Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/oracle/summary.json",
+        "reward": 1.0,
+        "status": "completed"
+      }
+    },
+    "status": "validated",
+    "model_calls": 0,
+    "adapted": true,
+    "adaptation_notes": [
+      "Native CPU environment reconstructed; dependency lock recorded.",
+      "Original Lv1 mask applied; F2P files removed at start and restored only by independent verifier.",
+      "Original prompt, test bytes and pass requirements retained; no task repair.",
+      "Bind-mount pinned source at build time; no complete source archive in layers."
+    ]
+  },
+  {
+    "display_id": "T59",
+    "task_id": "feature-sympy__sympy.c1097516.test_inverse.c240ffe7.lv1",
+    "kind": "original_complete_base_before_mask",
+    "source_links": {
+      "paper": "https://arxiv.org/abs/2602.10975",
+      "code": "https://github.com/LiberCoders/FeatureBench",
+      "dataset": "https://huggingface.co/datasets/LiberCoders/FeatureBench"
+    },
+    "source_commit": "08b25d95421f65d4600d387c5cf74e5bb3756a20",
+    "base_commit": "c1097516c793b0364c4f3fe2eeb66b15a94eedfd",
+    "reference_source": null,
+    "original_reference_sha256": null,
+    "solution": "resources/batch100/references/T59/solution",
+    "solution_sha256": {
+      "reference.tar.gz": "13e6ba58a8583304b78a2a3cb46746d5ed2a77f3fc9318c187129697571e0948",
+      "solve.sh": "32553be1959f39351915e66db1390cb0977bdec6ad3757d340b3121c7d807e9c"
+    },
+    "controls": {
+      "nop": {
+        "summary": "runs/batch100-preflight/controls/feature-sympy__sympy.c1097516.test_inverse.c240ffe7.lv1/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      },
+      "oracle": {
+        "summary": "runs/batch100-preflight/controls/feature-sympy__sympy.c1097516.test_inverse.c240ffe7.lv1/oracle/summary.json",
+        "reward": 1.0,
+        "status": "completed"
+      }
+    },
+    "status": "validated",
+    "model_calls": 0,
+    "adapted": true,
+    "adaptation_notes": [
+      "Native CPU environment reconstructed; dependency lock recorded.",
+      "Original Lv1 mask applied; F2P files removed at start and restored only by independent verifier.",
+      "Original prompt, test bytes and pass requirements retained; no task repair.",
+      "Bind-mount pinned source at build time; no complete source archive in layers."
+    ]
+  },
+  {
+    "display_id": "T60",
+    "task_id": "feature-sympy__sympy.c1097516.test_smtlib.69d52b90.lv1",
+    "kind": "original_complete_base_before_mask",
+    "source_links": {
+      "paper": "https://arxiv.org/abs/2602.10975",
+      "code": "https://github.com/LiberCoders/FeatureBench",
+      "dataset": "https://huggingface.co/datasets/LiberCoders/FeatureBench"
+    },
+    "source_commit": "08b25d95421f65d4600d387c5cf74e5bb3756a20",
+    "base_commit": "c1097516c793b0364c4f3fe2eeb66b15a94eedfd",
+    "reference_source": null,
+    "original_reference_sha256": null,
+    "solution": "resources/batch100/references/T60/solution",
+    "solution_sha256": {
+      "reference.tar.gz": "62e0713cadf93aefc5b349444dc7e0758a2b27b9f6f71b77da2b2eb883d6e0d8",
+      "solve.sh": "32553be1959f39351915e66db1390cb0977bdec6ad3757d340b3121c7d807e9c"
+    },
+    "controls": {
+      "nop": {
+        "summary": "runs/batch100-preflight/controls/feature-sympy__sympy.c1097516.test_smtlib.69d52b90.lv1/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      },
+      "oracle": {
+        "summary": "runs/batch100-preflight/controls/feature-sympy__sympy.c1097516.test_smtlib.69d52b90.lv1/oracle/summary.json",
+        "reward": 1.0,
+        "status": "completed"
+      }
+    },
+    "status": "validated",
+    "model_calls": 0,
+    "adapted": true,
+    "adaptation_notes": [
+      "Native CPU environment reconstructed; dependency lock recorded.",
+      "Original Lv1 mask applied; F2P files removed at start and restored only by independent verifier.",
+      "Original prompt, test bytes and pass requirements retained; no task repair.",
+      "Bind-mount pinned source at build time; no complete source archive in layers."
+    ]
+  },
+  {
+    "display_id": "T61",
+    "task_id": "feature-mwaskom__seaborn.7001ebe7.test_regression.ce8c62e2.lv1",
+    "kind": "original_complete_base_before_mask",
+    "source_links": {
+      "paper": "https://arxiv.org/abs/2602.10975",
+      "code": "https://github.com/LiberCoders/FeatureBench",
+      "dataset": "https://huggingface.co/datasets/LiberCoders/FeatureBench"
+    },
+    "source_commit": "08b25d95421f65d4600d387c5cf74e5bb3756a20",
+    "base_commit": "7001ebe72423238e99c0434a2ef0a0ebc9cb55c1",
+    "reference_source": null,
+    "original_reference_sha256": null,
+    "solution": "resources/batch100/references/T61/solution",
+    "solution_sha256": {
+      "reference.tar.gz": "9d5aa2cdd4b610f7ad75dc4c2c29d513558cd1ebf0ecb60f63ec48801668194f",
+      "solve.sh": "32553be1959f39351915e66db1390cb0977bdec6ad3757d340b3121c7d807e9c"
+    },
+    "controls": {
+      "nop": {
+        "summary": "runs/batch100-preflight/controls/feature-mwaskom__seaborn.7001ebe7.test_regression.ce8c62e2.lv1/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      },
+      "oracle": {
+        "summary": "runs/batch100-preflight/controls/feature-mwaskom__seaborn.7001ebe7.test_regression.ce8c62e2.lv1/oracle/summary.json",
+        "reward": 1.0,
+        "status": "completed"
+      }
+    },
+    "status": "validated",
+    "model_calls": 0,
+    "adapted": true,
+    "adaptation_notes": [
+      "Native CPU environment reconstructed; dependency lock recorded.",
+      "Original Lv1 mask applied; F2P files removed at start and restored only by independent verifier.",
+      "Original prompt, test bytes and pass requirements retained; no task repair.",
+      "Bind-mount pinned source at build time; no complete source archive in layers."
+    ]
+  },
+  {
+    "display_id": "T62",
+    "task_id": "feature-mwaskom__seaborn.7001ebe7.test_scales.d9dcdef6.lv1",
+    "kind": "original_complete_base_before_mask",
+    "source_links": {
+      "paper": "https://arxiv.org/abs/2602.10975",
+      "code": "https://github.com/LiberCoders/FeatureBench",
+      "dataset": "https://huggingface.co/datasets/LiberCoders/FeatureBench"
+    },
+    "source_commit": "08b25d95421f65d4600d387c5cf74e5bb3756a20",
+    "base_commit": "7001ebe72423238e99c0434a2ef0a0ebc9cb55c1",
+    "reference_source": null,
+    "original_reference_sha256": null,
+    "solution": "resources/batch100/references/T62/solution",
+    "solution_sha256": {
+      "reference.tar.gz": "206b7956b56b080271b0f9ff5b6c4d8741ccfd7e5bebd0ada33c54039fe01daf",
+      "solve.sh": "32553be1959f39351915e66db1390cb0977bdec6ad3757d340b3121c7d807e9c"
+    },
+    "controls": {
+      "nop": {
+        "summary": "runs/batch100-preflight/controls/feature-mwaskom__seaborn.7001ebe7.test_scales.d9dcdef6.lv1/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      },
+      "oracle": {
+        "summary": "runs/batch100-preflight/controls/feature-mwaskom__seaborn.7001ebe7.test_scales.d9dcdef6.lv1/oracle/summary.json",
+        "reward": 1.0,
+        "status": "completed"
+      }
+    },
+    "status": "validated",
+    "model_calls": 0,
+    "adapted": true,
+    "adaptation_notes": [
+      "Native CPU environment reconstructed; dependency lock recorded.",
+      "Original Lv1 mask applied; F2P files removed at start and restored only by independent verifier.",
+      "Original prompt, test bytes and pass requirements retained; no task repair.",
+      "Bind-mount pinned source at build time; no complete source archive in layers."
+    ]
+  },
+  {
+    "display_id": "T63",
+    "task_id": "feature-mwaskom__seaborn.7001ebe7.test_line.25304a8b.lv1",
+    "kind": "original_complete_base_before_mask",
+    "source_links": {
+      "paper": "https://arxiv.org/abs/2602.10975",
+      "code": "https://github.com/LiberCoders/FeatureBench",
+      "dataset": "https://huggingface.co/datasets/LiberCoders/FeatureBench"
+    },
+    "source_commit": "08b25d95421f65d4600d387c5cf74e5bb3756a20",
+    "base_commit": "7001ebe72423238e99c0434a2ef0a0ebc9cb55c1",
+    "reference_source": null,
+    "original_reference_sha256": null,
+    "solution": "resources/batch100/references/T63/solution",
+    "solution_sha256": {
+      "reference.tar.gz": "9eb27b2da31aa52ef2a75d9ad1fd80f7beb763ad43d63b3834af6cbccb7d0335",
+      "solve.sh": "32553be1959f39351915e66db1390cb0977bdec6ad3757d340b3121c7d807e9c"
+    },
+    "controls": {
+      "nop": {
+        "summary": "runs/batch100-preflight/controls/feature-mwaskom__seaborn.7001ebe7.test_line.25304a8b.lv1/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      },
+      "oracle": {
+        "summary": "runs/batch100-preflight/controls/feature-mwaskom__seaborn.7001ebe7.test_line.25304a8b.lv1/oracle/summary.json",
+        "reward": 1.0,
+        "status": "completed"
+      }
+    },
+    "status": "validated",
+    "model_calls": 0,
+    "adapted": true,
+    "adaptation_notes": [
+      "Native CPU environment reconstructed; dependency lock recorded.",
+      "Original Lv1 mask applied; F2P files removed at start and restored only by independent verifier.",
+      "Original prompt, test bytes and pass requirements retained; no task repair.",
+      "Bind-mount pinned source at build time; no complete source archive in layers."
+    ]
+  },
+  {
+    "display_id": "T64",
+    "task_id": "feature-mwaskom__seaborn.7001ebe7.test_bar.123ed709.lv1",
+    "kind": "original_complete_base_before_mask",
+    "source_links": {
+      "paper": "https://arxiv.org/abs/2602.10975",
+      "code": "https://github.com/LiberCoders/FeatureBench",
+      "dataset": "https://huggingface.co/datasets/LiberCoders/FeatureBench"
+    },
+    "source_commit": "08b25d95421f65d4600d387c5cf74e5bb3756a20",
+    "base_commit": "7001ebe72423238e99c0434a2ef0a0ebc9cb55c1",
+    "reference_source": null,
+    "original_reference_sha256": null,
+    "solution": "resources/batch100/references/T64/solution",
+    "solution_sha256": {
+      "reference.tar.gz": "87a132780d34a1fa06a5ecc09c1990b4b7a5ed0a2e25cff17c50072c87e64d67",
+      "solve.sh": "32553be1959f39351915e66db1390cb0977bdec6ad3757d340b3121c7d807e9c"
+    },
+    "controls": {
+      "nop": {
+        "summary": "runs/batch100-preflight/controls/feature-mwaskom__seaborn.7001ebe7.test_bar.123ed709.lv1/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      },
+      "oracle": {
+        "summary": "runs/batch100-preflight/controls/feature-mwaskom__seaborn.7001ebe7.test_bar.123ed709.lv1/oracle/summary.json",
+        "reward": 1.0,
+        "status": "completed"
+      }
+    },
+    "status": "validated",
+    "model_calls": 0,
+    "adapted": true,
+    "adaptation_notes": [
+      "Native CPU environment reconstructed; dependency lock recorded.",
+      "Original Lv1 mask applied; F2P files removed at start and restored only by independent verifier.",
+      "Original prompt, test bytes and pass requirements retained; no task repair.",
+      "Bind-mount pinned source at build time; no complete source archive in layers."
+    ]
+  },
+  {
+    "display_id": "T66",
+    "task_id": "pro-navidrome__navidrome-0130c6dc13438b48cf0fdfab08a89e357b5517c9",
+    "kind": "official_gold_patch",
+    "source_links": {
+      "paper": "https://arxiv.org/abs/2509.16941",
+      "code": "https://github.com/scaleapi/SWE-bench_Pro-os",
+      "dataset": "https://huggingface.co/datasets/ScaleAI/SWE-bench_Pro"
+    },
+    "source_commit": "66f92766bba642462d4bbe5479e83f91f9211862",
+    "base_commit": null,
+    "reference_source": null,
+    "original_reference_sha256": {
+      "gold_patch.diff": "5eeb938dcfb539b0c65b1f53fab8caac3d2f2222838c723ecb188a43bfa91682",
+      "solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97"
+    },
+    "solution": "resources/batch100/references/T66/solution",
+    "solution_sha256": {
+      "gold_patch.diff": "5eeb938dcfb539b0c65b1f53fab8caac3d2f2222838c723ecb188a43bfa91682",
+      "solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97"
+    },
+    "controls": {
+      "nop": {
+        "summary": "runs/batch100-preflight/controls/pro-navidrome__navidrome-0130c6dc13438b48cf0fdfab08a89e357b5517c9/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      },
+      "oracle": {
+        "summary": "runs/batch100-preflight/controls/pro-navidrome__navidrome-0130c6dc13438b48cf0fdfab08a89e357b5517c9/oracle/summary.json",
+        "reward": 1.0,
+        "status": "completed"
+      }
+    },
+    "status": "validated",
+    "model_calls": 0,
+    "adapted": false,
+    "adaptation_notes": [
+      "Native Harbor local Docker, offline UID1000 agent and separate root verifier.",
+      "Original test.sh, parser, config, run_script and test patch preserved byte-for-byte.",
+      "Local preflight verifier cap1200s; original timeout preserved in provenance."
+    ]
+  },
+  {
+    "display_id": "T75",
+    "task_id": "feature-pydantic__pydantic.e1dcaf9e.test_experimental_arguments_schema.00dc2dd4.lv1",
+    "kind": "original_complete_base_before_mask",
+    "source_links": {
+      "paper": "https://arxiv.org/abs/2602.10975",
+      "code": "https://github.com/LiberCoders/FeatureBench",
+      "dataset": "https://huggingface.co/datasets/LiberCoders/FeatureBench"
+    },
+    "source_commit": "08b25d95421f65d4600d387c5cf74e5bb3756a20",
+    "base_commit": "e1dcaf9e68fc89731b45235e53245447edf35084",
+    "reference_source": null,
+    "original_reference_sha256": null,
+    "solution": "resources/batch100/references/T75/solution",
+    "solution_sha256": {
+      "reference.tar.gz": "a3e652f9211d13dd4b4941b7aaab665fe39952e6e73630b0a8719883b4c67fc4",
+      "solve.sh": "32553be1959f39351915e66db1390cb0977bdec6ad3757d340b3121c7d807e9c"
+    },
+    "controls": {
+      "nop": {
+        "summary": "runs/batch100-preflight/controls/feature-pydantic__pydantic.e1dcaf9e.test_experimental_arguments_schema.00dc2dd4.lv1/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      },
+      "oracle": {
+        "summary": "runs/batch100-preflight/controls/feature-pydantic__pydantic.e1dcaf9e.test_experimental_arguments_schema.00dc2dd4.lv1/oracle/summary.json",
+        "reward": 1.0,
+        "status": "completed"
+      }
+    },
+    "status": "validated",
+    "model_calls": 0,
+    "adapted": true,
+    "adaptation_notes": [
+      "Native CPU environment reconstructed; dependency lock recorded.",
+      "Original Lv1 mask applied; F2P files removed at start and restored only by independent verifier.",
+      "Original prompt, test bytes and pass requirements retained; no task repair.",
+      "Bind-mount pinned source at build time; no complete source archive in layers."
+    ]
+  },
+  {
+    "display_id": "T76",
+    "task_id": "feature-sphinx-doc__sphinx.e347e59c.test_ext_math.96576214.lv1",
+    "kind": "original_complete_base_before_mask",
+    "source_links": {
+      "paper": "https://arxiv.org/abs/2602.10975",
+      "code": "https://github.com/LiberCoders/FeatureBench",
+      "dataset": "https://huggingface.co/datasets/LiberCoders/FeatureBench"
+    },
+    "source_commit": "08b25d95421f65d4600d387c5cf74e5bb3756a20",
+    "base_commit": "e347e59ccc27a646c974526252e39a63870f6ea3",
+    "reference_source": null,
+    "original_reference_sha256": null,
+    "solution": "resources/batch100/references/T76/solution",
+    "solution_sha256": {
+      "reference.tar.gz": "1b83dbb85222b5d19b6a8fce08bb94a7247baff968c12bc8f8737e36782529a0",
+      "solve.sh": "32553be1959f39351915e66db1390cb0977bdec6ad3757d340b3121c7d807e9c"
+    },
+    "controls": {
+      "nop": {
+        "summary": "runs/batch100-preflight/controls/feature-sphinx-doc__sphinx.e347e59c.test_ext_math.96576214.lv1/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      },
+      "oracle": {
+        "summary": "runs/batch100-preflight/controls/feature-sphinx-doc__sphinx.e347e59c.test_ext_math.96576214.lv1/oracle/summary.json",
+        "reward": 1.0,
+        "status": "completed"
+      }
+    },
+    "status": "validated",
+    "model_calls": 0,
+    "adapted": true,
+    "adaptation_notes": [
+      "Native CPU environment reconstructed; dependency lock recorded.",
+      "Original Lv1 mask applied; F2P files removed at start and restored only by independent verifier.",
+      "Original prompt, test bytes and pass requirements retained; no task repair.",
+      "Bind-mount pinned source at build time; no complete source archive in layers."
+    ]
+  },
+  {
+    "display_id": "T77",
+    "task_id": "feature-sphinx-doc__sphinx.e347e59c.test_ext_doctest.530dec5f.lv1",
+    "kind": "original_complete_base_before_mask",
+    "source_links": {
+      "paper": "https://arxiv.org/abs/2602.10975",
+      "code": "https://github.com/LiberCoders/FeatureBench",
+      "dataset": "https://huggingface.co/datasets/LiberCoders/FeatureBench"
+    },
+    "source_commit": "08b25d95421f65d4600d387c5cf74e5bb3756a20",
+    "base_commit": "e347e59ccc27a646c974526252e39a63870f6ea3",
+    "reference_source": null,
+    "original_reference_sha256": null,
+    "solution": "resources/batch100/references/T77/solution",
+    "solution_sha256": {
+      "reference.tar.gz": "f242fee97265de0d91343bf8b17185d007da1c5c554c806b1ee4268c9fd84f3c",
+      "solve.sh": "32553be1959f39351915e66db1390cb0977bdec6ad3757d340b3121c7d807e9c"
+    },
+    "controls": {
+      "nop": {
+        "summary": "runs/batch100-preflight/controls/feature-sphinx-doc__sphinx.e347e59c.test_ext_doctest.530dec5f.lv1/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      },
+      "oracle": {
+        "summary": "runs/batch100-preflight/controls/feature-sphinx-doc__sphinx.e347e59c.test_ext_doctest.530dec5f.lv1/oracle/summary.json",
+        "reward": 1.0,
+        "status": "completed"
+      }
+    },
+    "status": "validated",
+    "model_calls": 0,
+    "adapted": true,
+    "adaptation_notes": [
+      "Native CPU environment reconstructed; dependency lock recorded.",
+      "Original Lv1 mask applied; F2P files removed at start and restored only by independent verifier.",
+      "Original prompt, test bytes and pass requirements retained; no task repair.",
+      "Bind-mount pinned source at build time; no complete source archive in layers."
+    ]
+  },
+  {
+    "display_id": "T78",
+    "task_id": "marathon-zstd-decoder",
+    "kind": "official_task_solution",
+    "source_links": {
+      "paper": "https://www.swe-marathon.org/swe-marathon-paper.pdf",
+      "code": "https://github.com/abundant-ai/swe-marathon/tree/9a7083e30059b04b73108708834a8cee4b21b15a",
+      "dataset": "https://github.com/abundant-ai/swe-marathon/tree/9a7083e30059b04b73108708834a8cee4b21b15a/tasks"
+    },
+    "source_commit": "9a7083e30059b04b73108708834a8cee4b21b15a",
+    "base_commit": null,
+    "reference_source": null,
+    "original_reference_sha256": {
+      "solve.sh": "d15d26dee55b0058f3556841e2337fade956d7a37d06e23e2598b7389114c5e6",
+      "zstd_decompress.c": "78666a61ec2a267fcaad427e1584b4d58674748a27558e907afa8dd43b0dd8d2"
+    },
+    "solution": "resources/batch100/references/T78/solution",
+    "solution_sha256": {
+      "solve.sh": "d15d26dee55b0058f3556841e2337fade956d7a37d06e23e2598b7389114c5e6",
+      "zstd_decompress.c": "78666a61ec2a267fcaad427e1584b4d58674748a27558e907afa8dd43b0dd8d2"
+    },
+    "controls": {
+      "nop": {
+        "summary": "runs/batch100-preflight/controls/marathon-zstd-decoder/attempt-2/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      },
+      "oracle": {
+        "summary": "runs/batch100-preflight/controls/marathon-zstd-decoder/attempt-2/oracle/summary.json",
+        "reward": 1.0,
+        "status": "completed"
+      }
+    },
+    "status": "validated",
+    "model_calls": 0,
+    "adapted": false,
+    "adaptation_notes": [
+      "Preserve upstream Dockerfile and verifier body; pin the resolved base digest and append a UID 1000 work area.",
+      "Use HTTPS for the same signed Ubuntu package archive with the existing Debian CA bundle and bounded retries.",
+      "Native Harbor separate root verifier consumes an isolated copy of /app.",
+      "Package install uses networking only during Docker image build. Both trial phases are offline."
+    ]
+  },
+  {
+    "display_id": "T79",
+    "task_id": "feature-pypa__packaging.013f3b03.test_metadata.e00b5801.lv1",
+    "kind": "original_complete_base_before_mask",
+    "source_links": {
+      "paper": "https://arxiv.org/abs/2602.10975",
+      "code": "https://github.com/LiberCoders/FeatureBench",
+      "dataset": "https://huggingface.co/datasets/LiberCoders/FeatureBench"
+    },
+    "source_commit": "08b25d95421f65d4600d387c5cf74e5bb3756a20",
+    "base_commit": "013f3b03a61fb795587d2b6e0c288656abca1d45",
+    "reference_source": null,
+    "original_reference_sha256": null,
+    "solution": "resources/batch100/references/T79/solution",
+    "solution_sha256": {
+      "reference.tar.gz": "d77285e624467d30cef9f4b9a1442b871ea5d8a465010b6a72e5a561be9cfd7e",
+      "solve.sh": "32553be1959f39351915e66db1390cb0977bdec6ad3757d340b3121c7d807e9c"
+    },
+    "controls": {
+      "nop": {
+        "summary": "runs/batch100-preflight/controls/feature-pypa__packaging.013f3b03.test_metadata.e00b5801.lv1/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      },
+      "oracle": {
+        "summary": "runs/batch100-preflight/controls/feature-pypa__packaging.013f3b03.test_metadata.e00b5801.lv1/oracle/summary.json",
+        "reward": 1.0,
+        "status": "completed"
+      }
+    },
+    "status": "validated",
+    "model_calls": 0,
+    "adapted": true,
+    "adaptation_notes": [
+      "Native CPU environment reconstructed; dependency lock recorded.",
+      "Original Lv1 mask applied; F2P files removed at start and restored only by independent verifier.",
+      "Original prompt, test bytes and pass requirements retained; no task repair.",
+      "Bind-mount pinned source at build time; no complete source archive in layers."
+    ]
+  },
+  {
+    "display_id": "T80",
+    "task_id": "feature-sphinx-doc__sphinx.e347e59c.test_build_html.d253ea54.lv1",
+    "kind": "original_complete_base_before_mask",
+    "source_links": {
+      "paper": "https://arxiv.org/abs/2602.10975",
+      "code": "https://github.com/LiberCoders/FeatureBench",
+      "dataset": "https://huggingface.co/datasets/LiberCoders/FeatureBench"
+    },
+    "source_commit": "08b25d95421f65d4600d387c5cf74e5bb3756a20",
+    "base_commit": "e347e59ccc27a646c974526252e39a63870f6ea3",
+    "reference_source": null,
+    "original_reference_sha256": null,
+    "solution": "resources/batch100/references/T80/solution",
+    "solution_sha256": {
+      "reference.tar.gz": "832c05088b754e4d68221e95f2a717948889d4be4b8526304aeb3f33b151e04e",
+      "solve.sh": "32553be1959f39351915e66db1390cb0977bdec6ad3757d340b3121c7d807e9c"
+    },
+    "controls": {
+      "nop": {
+        "summary": "runs/batch100-preflight/controls/feature-sphinx-doc__sphinx.e347e59c.test_build_html.d253ea54.lv1/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      },
+      "oracle": {
+        "summary": "runs/batch100-preflight/controls/feature-sphinx-doc__sphinx.e347e59c.test_build_html.d253ea54.lv1/oracle/summary.json",
+        "reward": 1.0,
+        "status": "completed"
+      }
+    },
+    "status": "validated",
+    "model_calls": 0,
+    "adapted": true,
+    "adaptation_notes": [
+      "Native CPU environment reconstructed; dependency lock recorded.",
+      "Original Lv1 mask applied; F2P files removed at start and restored only by independent verifier.",
+      "Original prompt, test bytes and pass requirements retained; no task repair.",
+      "Bind-mount pinned source at build time; no complete source archive in layers."
+    ]
+  },
+  {
+    "display_id": "T81",
+    "task_id": "feature-sphinx-doc__sphinx.e347e59c.test_ext_intersphinx.04901873.lv1",
+    "kind": "original_complete_base_before_mask",
+    "source_links": {
+      "paper": "https://arxiv.org/abs/2602.10975",
+      "code": "https://github.com/LiberCoders/FeatureBench",
+      "dataset": "https://huggingface.co/datasets/LiberCoders/FeatureBench"
+    },
+    "source_commit": "08b25d95421f65d4600d387c5cf74e5bb3756a20",
+    "base_commit": "e347e59ccc27a646c974526252e39a63870f6ea3",
+    "reference_source": null,
+    "original_reference_sha256": null,
+    "solution": "resources/batch100/references/T81/solution",
+    "solution_sha256": {
+      "reference.tar.gz": "431d6ebc1eacf86ac8a1586d702cfd71696bf2ed05e3057af36540b2d7c34ed9",
+      "solve.sh": "32553be1959f39351915e66db1390cb0977bdec6ad3757d340b3121c7d807e9c"
+    },
+    "controls": {
+      "nop": {
+        "summary": "runs/batch100-preflight/controls/feature-sphinx-doc__sphinx.e347e59c.test_ext_intersphinx.04901873.lv1/nop/summary.json",
+        "reward": 0.0,
+        "status": "completed"
+      },
+      "oracle": {
+        "summary": "runs/batch100-preflight/controls/feature-sphinx-doc__sphinx.e347e59c.test_ext_intersphinx.04901873.lv1/oracle/summary.json",
+        "reward": 1.0,
+        "status": "completed"
+      }
+    },
+    "status": "validated",
+    "model_calls": 0,
+    "adapted": true,
+    "adaptation_notes": [
+      "Native CPU environment reconstructed; dependency lock recorded.",
+      "Original Lv1 mask applied; F2P files removed at start and restored only by independent verifier.",
+      "Original prompt, test bytes and pass requirements retained; no task repair.",
+      "Bind-mount pinned source at build time; no complete source archive in layers."
+    ]
+  }
+]

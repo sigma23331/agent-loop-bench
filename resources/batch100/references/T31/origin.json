@@ -1,0 +1,100 @@
+{
+  "display_id": "T31",
+  "task_id": "nl2-schedule-master",
+  "kind": "matched_upstream_release",
+  "adapted": false,
+  "origin": {
+    "name": "schedule",
+    "version": "1.2.2",
+    "task_id": "nl2-schedule-master",
+    "modules": [
+      "schedule"
+    ],
+    "source": "https://files.pythonhosted.org/packages/0c/91/b525790063015759f34447d4cf9d2ccb52cdee0f1dd6ff8764e863bcb74c/schedule-1.2.2.tar.gz",
+    "sha256": "15fe9c75fe5fd9b9627f3f19cc0ef1420508f9f9a46f45cd0769ef75ede5f0b7",
+    "release": "https://pypi.org/project/schedule/1.2.2/",
+    "status": "located",
+    "source_metadata": {
+      "Changelog": "https://github.com/dbader/schedule/blob/master/HISTORY.rst",
+      "Documentation": "https://schedule.readthedocs.io",
+      "Download": "https://github.com/dbader/schedule/tarball/1.2.2",
+      "Homepage": "https://github.com/dbader/schedule",
+      "Issues": "https://github.com/dbader/schedule/issues",
+      "Repository": "https://github.com/dbader/schedule.git"
+    },
+    "frozen_test_functions": 81,
+    "exact_test_files": 0,
+    "exact_test_function_asts": 81,
+    "upstream_test_functions_in_sdist": 81,
+    "upload_time": "2024-06-18T20:03:14.633651Z",
+    "evidence_note": "Ranked by frozen exact test file and function signature overlap, then release shortlist."
+  },
+  "production_files_before_packaging": {
+    "LICENSE.txt": "30a8352c318ce1b645acde0299697342d4380ed2637d7ca18a8ad25661e3b41b",
+    "MANIFEST.in": "774db24bac8ad199407b52e8e9c74d56c645b17f41248dcb7e34217c6fd786cf",
+    "README.rst": "9ea359c58146bed4be272a92ef4761a0a9585e801c0a69da4ad1ecfa6854b770",
+    "pyproject.toml": "a48c79e2096ac67baf58e1107adffbbae9a4d6479ed6c8528a5b97ff76c7d996",
+    "schedule/__init__.py": "b0c93f8ee84cbb8dbb98bcb8284864f4ea04012fdbc216de13f8ad2141d09efa",
+    "schedule/py.typed": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "setup.cfg": "77ae0ffca1e7aa0f4ecd34a66fbc58bd1c7d4987d7fb6d74f7746fda5c2bc42b",
+    "setup.py": "489d711917bac84051c6712d3941c00f199f43fc1b226e98f2cdccd6b1835336"
+  },
+  "archive_sha256": "2a7fef2b06b3a5372232c70efa031464f52a42dbbfa57f302d7814376b6ccc9e",
+  "status": "validated",
+  "model_calls": 0,
+  "previous_searches": [
+    {
+      "status": "failed_setup",
+      "errors": [
+        "ValueError: Publisher image has no complete, single installed target distribution"
+      ]
+    }
+  ],
+  "attempt": 1,
+  "errors": [],
+  "solution": "resources/batch100/references/T31/solution",
+  "solution_sha256": {
+    "solve.sh": "1decf06ba44fa842064940e1b322e06d51989f3aafc25ed4b7c7abdb4e006492",
+    "upstream-production.tar.gz": "2a7fef2b06b3a5372232c70efa031464f52a42dbbfa57f302d7814376b6ccc9e"
+  },
+  "controls": {
+    "nop": {
+      "summary": "runs/batch50-preflight/nl2-schedule-master/attempt-2/nop/summary.json",
+      "reused_frozen_baseline": true,
+      "reward": 0.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 1,
+        "tests": 1,
+        "failures": 0,
+        "errors": 1,
+        "skipped": 0,
+        "passed": 0
+      }
+    },
+    "oracle": {
+      "summary": "runs/batch100-references/controls/b100-reference-t31/oracle/summary.json",
+      "reward": 1.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 0,
+        "tests": 81,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 81
+      }
+    }
+  },
+  "submitted_diffs": [
+    "LICENSE.txt",
+    "MANIFEST.in",
+    "README.rst",
+    "pyproject.toml",
+    "schedule/__init__.py",
+    "schedule/py.typed",
+    "setup.cfg",
+    "setup.py"
+  ],
+  "release_search_evidence": "runs/batch100-references/supplement-20261127/source-search.json"
+}

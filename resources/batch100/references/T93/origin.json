@@ -1,0 +1,134 @@
+{
+  "display_id": "T93",
+  "task_id": "nl2-deepdiff",
+  "kind": "matched_upstream_release",
+  "adapted": true,
+  "origin": {
+    "name": "deepdiff",
+    "version": "8.5.0",
+    "task_id": "nl2-deepdiff",
+    "modules": [
+      "deepdiff"
+    ],
+    "source": "https://files.pythonhosted.org/packages/0a/0f/9cd2624f7dcd755cbf1fa21fb7234541f19a1be96a56f387ec9053ebe220/deepdiff-8.5.0.tar.gz",
+    "sha256": "a4dd3529fa8d4cd5b9cbb6e3ea9c95997eaa919ba37dac3966c1b8f872dc1cd1",
+    "release": "https://pypi.org/project/deepdiff/8.5.0/",
+    "status": "located",
+    "source_metadata": {
+      "Documentation": "https://zepworks.com/deepdiff/",
+      "Homepage": "https://zepworks.com/deepdiff/",
+      "Issues": "https://github.com/qlustered/deepdiff/issues",
+      "Qluster": "https://qluster.ai",
+      "Repository": "https://github.com/qlustered/deepdiff"
+    },
+    "frozen_test_functions": 611,
+    "exact_test_files": 0,
+    "exact_test_function_asts": 591,
+    "upstream_test_functions_in_sdist": 611,
+    "upload_time": "2025-05-09T18:44:10.035182Z",
+    "evidence_note": "Ranked by frozen exact test file and function signature overlap, then release shortlist.",
+    "build_backend_adapter": "setuptools-metadata"
+  },
+  "production_files_before_packaging": {
+    "CHANGELOG.md": "966f5345ddcba91334e91d768a36a122b8501347d9fb9406a5e85a800faa596c",
+    "LICENSE": "64e51909f73ac2891c05075c027018fc8d9f9f882c605f35461bef7df82feeea",
+    "MANIFEST.in": "9309eb098c8bdbd579a8397b9514a2e3e3e297688316de8c1c57f33dc760ee48",
+    "README.md": "3b1312b457faec8e88b88d0d35d127e9adbc58466ff17f818d87dc5f2594aa59",
+    "deepdiff/__init__.py": "db2ef397c16e5dd9a7e543f4038216ec305e4ac1a0870b664db040fdf14d850f",
+    "deepdiff/anyset.py": "ccdb134a4b4c401bc2515343d724e6f5a5ba9669dad58cca6c0acb7d8633263a",
+    "deepdiff/base.py": "cdbbcae5f004f7c58067ffa123c9f3d494cb51dde9607d156ffdb0bfe63e22d7",
+    "deepdiff/commands.py": "8a9b734dd7099386939cb125d3b86a069e6cc3f920a9d749cbaa3a7b7dd0ffc2",
+    "deepdiff/deephash.py": "97281ba97c87e211e7a324212ee55e8515e539c3d647330fd4aee070b231c1eb",
+    "deepdiff/delta.py": "a3cc819bcf8f3b6401939dffeff23f6bd8e78a6e4e63586e01ba1b876a168f44",
+    "deepdiff/diff.py": "20294ad61961154363d66efc42646f0320079dd8af13638a51bc4b6a546b7dab",
+    "deepdiff/distance.py": "283afa1fcb62569047a05da7cc781d26adf6af19a4956eaf1d76b32f796b7a79",
+    "deepdiff/helper.py": "d1657c7f0d3863dd5d916abebe8e2f48e4d13e26a5ca0c8182420bab5fd585a2",
+    "deepdiff/lfucache.py": "2c2d830906d26db4262015f4c2c227e73843fd497824aae34f77c34a961dda00",
+    "deepdiff/model.py": "b0184f23ddfd27e671ac4daab1c680d5e44baea418e19016acf6ad47bb570aac",
+    "deepdiff/operator.py": "6d3a2b508eeb9b216c531102c5cd3213448d608f6f0657538d2ad222828ea811",
+    "deepdiff/path.py": "ff8e7df74bd1431d19396deb69b9040130434b7e9279522a87c427b3b703c2ef",
+    "deepdiff/py.typed": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "deepdiff/search.py": "2b2f37a5688bc3e8f0ea3ce294679bb2866fca36dd372e84e327d57a4dda3af0",
+    "deepdiff/serialization.py": "ab3210c5dcbfa55da788029d9a8e9632fd86a154963d2a84e08cf01959cceb06",
+    "deepdiff/summarize.py": "96ca0c89e08fc5fad841060c60aa1f4f6a4a22b055b0dcebc1e54f18d8d545d7",
+    "pyproject.toml": "533ce9008cb64c42bc2b79d4b2744ba0a95541eb1dde72c01e03d9958e869d64"
+  },
+  "archive_sha256": "73187d99450a5e23e0dc7afec2ec7de899b1acd859315cafded1502e74f245ea",
+  "status": "failed_harbor",
+  "model_calls": 0,
+  "adaptation_path": "resources/batch100/references/T93/packaging-adaptation.patch",
+  "adaptation_sha256": "e7e659e9929656b15f53bfddc13fbb6b3e899e547e58e9580ec311df56df8d37",
+  "previous_searches": [
+    {
+      "status": "failed_setup",
+      "errors": [
+        "ValueError: Publisher image has no complete, single installed target distribution"
+      ]
+    }
+  ],
+  "attempt": 1,
+  "errors": [
+    "oracle: completed, reward 0.0",
+    "oracle: no passing independently installed test cases"
+  ],
+  "solution": "resources/batch100/references/T93/solution",
+  "solution_sha256": {
+    "solve.sh": "1decf06ba44fa842064940e1b322e06d51989f3aafc25ed4b7c7abdb4e006492",
+    "upstream-production.tar.gz": "73187d99450a5e23e0dc7afec2ec7de899b1acd859315cafded1502e74f245ea"
+  },
+  "controls": {
+    "nop": {
+      "summary": "runs/batch100-preflight/controls/nl2-deepdiff/nop/summary.json",
+      "reused_frozen_baseline": true,
+      "reward": 0.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 1,
+        "tests": 22,
+        "failures": 0,
+        "errors": 22,
+        "skipped": 0,
+        "passed": 0
+      }
+    },
+    "oracle": {
+      "summary": "runs/batch100-references/controls/b100-reference-t93/oracle/summary.json",
+      "reward": 0.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 0,
+        "tests": 1,
+        "failures": 0,
+        "errors": 1,
+        "skipped": 0,
+        "passed": 0
+      }
+    }
+  },
+  "submitted_diffs": [
+    "CHANGELOG.md",
+    "LICENSE",
+    "MANIFEST.in",
+    "README.md",
+    "deepdiff/__init__.py",
+    "deepdiff/anyset.py",
+    "deepdiff/base.py",
+    "deepdiff/commands.py",
+    "deepdiff/deephash.py",
+    "deepdiff/delta.py",
+    "deepdiff/diff.py",
+    "deepdiff/distance.py",
+    "deepdiff/helper.py",
+    "deepdiff/lfucache.py",
+    "deepdiff/model.py",
+    "deepdiff/operator.py",
+    "deepdiff/path.py",
+    "deepdiff/py.typed",
+    "deepdiff/search.py",
+    "deepdiff/serialization.py",
+    "deepdiff/summarize.py",
+    "setup.py"
+  ],
+  "reason_zh": "上游可安装，原功能用例尚未执行。",
+  "release_search_evidence": "runs/batch100-references/supplement-20261127/source-search.json"
+}

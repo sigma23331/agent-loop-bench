@@ -1,0 +1,38 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 232B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/agent-loop-batch100-deps:evo-pydantic-2.18.2
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [stage-0 1/2] FROM docker.io/library/agent-loop-batch100-deps:evo-pydantic-2.18.2@sha256:79b9ce6b7b30c4956fdd2279c182a5d3d6fc9754cdfe8e0c4ab117283c64c903
+#4 resolve docker.io/library/agent-loop-batch100-deps:evo-pydantic-2.18.2@sha256:79b9ce6b7b30c4956fdd2279c182a5d3d6fc9754cdfe8e0c4ab117283c64c903 done
+#4 CACHED
+
+#5 [stage-0 2/2] RUN --mount=type=cache,id=agent-loop-batch100-wheels,target=/root/.cache/pip python -m pip install --retries 3 --timeout 35 cloudpickle==3.0.0
+#5 1.847 Collecting cloudpickle==3.0.0
+#5 3.040   Downloading cloudpickle-3.0.0-py3-none-any.whl.metadata (7.0 kB)
+#5 3.296 Downloading cloudpickle-3.0.0-py3-none-any.whl (20 kB)
+#5 3.374 Installing collected packages: cloudpickle
+#5 3.384 Successfully installed cloudpickle-3.0.0
+#5 3.384 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#5 3.389 
+#5 3.389 [notice] A new release of pip is available: 25.0.1 -> 26.3
+#5 3.389 [notice] To update, run: pip install --upgrade pip
+#5 DONE 3.4s
+
+#6 exporting to image
+#6 exporting layers 0.0s done
+#6 exporting manifest sha256:af5cabbd860021387937944b48a8f3ec3a1a50fa571a081334e7857301195be9 done
+#6 exporting config sha256:107d874d059cba73dc5d7915d918850e36f627b64b2e8fb7f65d6f7f00a26b7c done
+#6 exporting attestation manifest sha256:251e460db2e0391071b249d1c6e83fc8fdbdab34142ef09b21660ec001a00a41 0.0s done
+#6 exporting manifest list sha256:31d233b59628d8202a5f3bd1bb895df7ccea95826fe55935207cc5b100e84fae done
+#6 naming to docker.io/library/agent-loop-batch100-deps:evo-pydantic-2.18.2-r3 done
+#6 unpacking to docker.io/library/agent-loop-batch100-deps:evo-pydantic-2.18.2-r3 done
+#6 DONE 0.1s

@@ -1,0 +1,218 @@
+{
+  "display_id": "T85",
+  "task_id": "nl2-tablib",
+  "kind": "matched_upstream_release",
+  "adapted": false,
+  "origin": {
+    "name": "tablib",
+    "version": "3.8.0",
+    "task_id": "nl2-tablib",
+    "modules": [
+      "tablib"
+    ],
+    "source": "https://files.pythonhosted.org/packages/09/cc/fe19d9c2ac1088794a51fc72f49b7226f88a0361f924fb3d17a9ec80e657/tablib-3.8.0.tar.gz",
+    "sha256": "94d8bcdc65a715a0024a6d5b701a5f31e45bd159269e62c73731de79f048db2b",
+    "release": "https://pypi.org/project/tablib/3.8.0/",
+    "status": "located",
+    "source_metadata": {
+      "changelog": "https://github.com/jazzband/tablib/blob/master/HISTORY.md",
+      "documentation": "https://tablib.readthedocs.io",
+      "homepage": "https://tablib.readthedocs.io",
+      "repository": "https://github.com/jazzband/tablib"
+    },
+    "frozen_test_functions": 172,
+    "exact_test_files": 0,
+    "exact_test_function_asts": 115,
+    "upstream_test_functions_in_sdist": 164,
+    "upload_time": "2025-01-22T15:29:27.276493Z",
+    "evidence_note": "Ranked by frozen exact test file and function signature overlap, then release shortlist."
+  },
+  "production_files_before_packaging": {
+    "AUTHORS": "532fba236aa9bf69e414c4bac90f56b1313905dc75e938072a16d92697334fd3",
+    "HISTORY.md": "7f42e75adce0ab9628b63f6c45357be0740b918d3f59c12e54cf60453a1b095b",
+    "LICENSE": "769bda4ac5c6956d72ec50285203501c5a528ad325ec5f14760c15d9875e02b3",
+    "README.md": "fabd3a94b089d8d7cd90b224e20a97f1ca68476b91209d15ce4bffd613608413",
+    "pyproject.toml": "506241b403980c6511ac06ea113e7118c2a47bed8f951c8af54d1ceec64cbf69",
+    "setup.cfg": "1c473cbaee8da5fc46e7f0158794af5cea4414c34a3cf3f180c2001f5e38bd3e",
+    "src/tablib/__init__.py": "f5da546a7ead9041d79135bdc5c63bf13d194075adc008d2b6628ee2688b52e7",
+    "src/tablib/_vendor/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/tablib/_vendor/dbfpy/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/tablib/_vendor/dbfpy/dbf.py": "68cc0d6de70809c2ed577acb1b515ec5c87d9de2e4dde07d3c1660f5c52985df",
+    "src/tablib/_vendor/dbfpy/dbfnew.py": "4de4cd5eaf3a81a1ca2e28481bee75542e5c7a6ff26376ed7d67bb762b457bd6",
+    "src/tablib/_vendor/dbfpy/fields.py": "1a774086590088ba812742a380a56d2dc2625cec407930b97d15231e9d836cdb",
+    "src/tablib/_vendor/dbfpy/header.py": "5f9d7a8512654a44841e4b437d6e509ce35f2d6fbeb6ce3dcc570382bbaa0a4a",
+    "src/tablib/_vendor/dbfpy/record.py": "0351969991f9434689625ead5f32e0a7c7eb75621b84bbcda32f354450cfce74",
+    "src/tablib/_vendor/dbfpy/utils.py": "717ef830ce2dbf24199c2f333602bea43c553fd5971ec4caba4029753a92e830",
+    "src/tablib/_version.py": "86f99a3b0f7279bff3b3f78f0744547989e10c77480d2a3f1715745fc4fb2c49",
+    "src/tablib/core.py": "704597250ae9a764d4ee0df516b9af0efabcab00ed5342c6dfcbd46faf428e5e",
+    "src/tablib/exceptions.py": "777dd9913943ac7cdfeae0410bcd259541480e8010e6f39cf857c492e7c25cff",
+    "src/tablib/formats/__init__.py": "c6d939b172e8d304f398aa4014df1045f68b7a6f7d2849da33edb5bc646be0cd",
+    "src/tablib/formats/_cli.py": "18dea025ad5ce5cfda6138d7c4242bc5bf2724293bd5778e94165d00fc8d4fab",
+    "src/tablib/formats/_csv.py": "60507b89d0cc1d3333f8342e1f35477e9cccfc07b8d8b0af5eccc273a8d8e948",
+    "src/tablib/formats/_dbf.py": "e285c00cbb9f4f9425652a6934bb9ef216cd72f2affe36dce775cc790468e579",
+    "src/tablib/formats/_df.py": "f0759ae10c494018b37ce2fdd377e2bb4640623e6f1db683911a7f2323f48a15",
+    "src/tablib/formats/_html.py": "d4b44007f12868befbfe3471fa1d5d55dbda874713aa83f34485be14f9ee0250",
+    "src/tablib/formats/_jira.py": "3f5bde1ab534662e4580e9baa96fd8fe2e5f922152b1e3b874aeec75ba5b9a45",
+    "src/tablib/formats/_json.py": "92a89d16cda1ad477795515b5fa05c4bf1415d9494476c16a4fe2c9d14222299",
+    "src/tablib/formats/_latex.py": "4304ded0719dbb6eb6345e28885c8c3db410b5c65674786998f1eb52690eb3f2",
+    "src/tablib/formats/_ods.py": "60803f93498b7e7a34909b8dba4a3aaf15adbf0b462aaf7e642bc58506d20fa4",
+    "src/tablib/formats/_rst.py": "dadd8782989cbe350c849ce580a7cd4c980d39b7d05defa85abe0fe36a3c4b02",
+    "src/tablib/formats/_tsv.py": "02b80d9802fe342ffba8e189d71c4d1b83eb5984a33c00edbfd1e6c1290ffd5e",
+    "src/tablib/formats/_xls.py": "7bcda2a266dd3b8a3ff2713cde591abdf012a44d535e50ae6e0227f3b4b12ba9",
+    "src/tablib/formats/_xlsx.py": "813cbd326d5f2259d86fa434c88c848abdbec58ac25e4e98dab46b74346fe46e",
+    "src/tablib/formats/_yaml.py": "57bbdd0b778a8852af14ce56aff4caee5ada6e460e8934378cf88dabd52c4984",
+    "src/tablib/utils.py": "668c7535425a9d94d1852353d3cebb129f940284b5fd95a16c9bf084d325aee6"
+  },
+  "archive_sha256": "302e1770e4739b4a5df267a174ccf2c16e6d3c360cd002b6e688cfe8263ab454",
+  "status": "failed_harbor",
+  "model_calls": 0,
+  "previous_searches": [
+    {
+      "status": "failed_setup",
+      "errors": [
+        "ValueError: Publisher image has no complete, single installed target distribution"
+      ]
+    },
+    {
+      "status": "failed_harbor",
+      "kind": "matched_upstream_release",
+      "errors": [
+        "oracle: completed, reward 0.0"
+      ],
+      "controls": {
+        "nop": {
+          "summary": "runs/batch100-preflight/controls/nl2-tablib/attempt-2/nop/summary.json",
+          "reused_frozen_baseline": true,
+          "reward": 0.0,
+          "score": {
+            "status": "scored",
+            "install_exit_code": 1,
+            "tests": 21,
+            "failures": 20,
+            "errors": 1,
+            "skipped": 0,
+            "passed": 0
+          }
+        },
+        "oracle": {
+          "summary": "runs/batch100-references/controls/b100-reference-t85/oracle/summary.json",
+          "reward": 0.0,
+          "score": {
+            "status": "scored",
+            "install_exit_code": 0,
+            "tests": 172,
+            "failures": 1,
+            "errors": 0,
+            "skipped": 0,
+            "passed": 171
+          }
+        }
+      },
+      "origin": {
+        "name": "tablib",
+        "version": "3.9.0",
+        "task_id": "nl2-tablib",
+        "modules": [
+          "tablib"
+        ],
+        "source": "https://files.pythonhosted.org/packages/11/00/416d2ba54d7d58a7f7c61bf62dfeb48fd553cf49614daf83312f2d2c156e/tablib-3.9.0.tar.gz",
+        "sha256": "1b6abd8edb0f35601e04c6161d79660fdcde4abb4a54f66cc9f9054bd55d5fe2",
+        "release": "https://pypi.org/project/tablib/3.9.0/",
+        "status": "located",
+        "source_metadata": {
+          "changelog": "https://github.com/jazzband/tablib/blob/master/HISTORY.md",
+          "documentation": "https://tablib.readthedocs.io",
+          "homepage": "https://tablib.readthedocs.io",
+          "repository": "https://github.com/jazzband/tablib"
+        },
+        "frozen_test_functions": 172,
+        "exact_test_files": 0,
+        "exact_test_function_asts": 134,
+        "upstream_test_functions_in_sdist": 173,
+        "upload_time": "2025-10-15T18:21:56.263761Z",
+        "evidence_note": "Ranked by frozen exact test file and function signature overlap, then release shortlist."
+      },
+      "solution_sha256": {
+        "solve.sh": "1decf06ba44fa842064940e1b322e06d51989f3aafc25ed4b7c7abdb4e006492",
+        "upstream-production.tar.gz": "e0b702eedd8b5d98fc0fbdb2b45db496c7ecff4ecf260f70a2ae3cfdf7fde088"
+      },
+      "saved_payload": "resources/batch100/references/T85/attempt-payloads/release-1"
+    }
+  ],
+  "attempt": 2,
+  "errors": [
+    "oracle: completed, reward 0.0"
+  ],
+  "solution": "resources/batch100/references/T85/solution",
+  "solution_sha256": {
+    "solve.sh": "1decf06ba44fa842064940e1b322e06d51989f3aafc25ed4b7c7abdb4e006492",
+    "upstream-production.tar.gz": "302e1770e4739b4a5df267a174ccf2c16e6d3c360cd002b6e688cfe8263ab454"
+  },
+  "controls": {
+    "nop": {
+      "summary": "runs/batch100-preflight/controls/nl2-tablib/attempt-2/nop/summary.json",
+      "reused_frozen_baseline": true,
+      "reward": 0.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 1,
+        "tests": 21,
+        "failures": 20,
+        "errors": 1,
+        "skipped": 0,
+        "passed": 0
+      }
+    },
+    "oracle": {
+      "summary": "runs/batch100-references/controls/b100-reference-t85/attempt-2/oracle/summary.json",
+      "reward": 0.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 0,
+        "tests": 172,
+        "failures": 10,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 162
+      }
+    }
+  },
+  "submitted_diffs": [
+    "AUTHORS",
+    "HISTORY.md",
+    "LICENSE",
+    "README.md",
+    "pyproject.toml",
+    "setup.cfg",
+    "src/tablib/__init__.py",
+    "src/tablib/_vendor/__init__.py",
+    "src/tablib/_vendor/dbfpy/__init__.py",
+    "src/tablib/_vendor/dbfpy/dbf.py",
+    "src/tablib/_vendor/dbfpy/dbfnew.py",
+    "src/tablib/_vendor/dbfpy/fields.py",
+    "src/tablib/_vendor/dbfpy/header.py",
+    "src/tablib/_vendor/dbfpy/record.py",
+    "src/tablib/_vendor/dbfpy/utils.py",
+    "src/tablib/_version.py",
+    "src/tablib/core.py",
+    "src/tablib/exceptions.py",
+    "src/tablib/formats/__init__.py",
+    "src/tablib/formats/_cli.py",
+    "src/tablib/formats/_csv.py",
+    "src/tablib/formats/_dbf.py",
+    "src/tablib/formats/_df.py",
+    "src/tablib/formats/_html.py",
+    "src/tablib/formats/_jira.py",
+    "src/tablib/formats/_json.py",
+    "src/tablib/formats/_latex.py",
+    "src/tablib/formats/_ods.py",
+    "src/tablib/formats/_rst.py",
+    "src/tablib/formats/_tsv.py",
+    "src/tablib/formats/_xls.py",
+    "src/tablib/formats/_xlsx.py",
+    "src/tablib/formats/_yaml.py",
+    "src/tablib/utils.py"
+  ],
+  "reason_zh": "3.9.0 通过 171/172 项，较早版本也未全过。",
+  "release_search_evidence": "runs/batch100-references/supplement-20261127/source-search.json"
+}

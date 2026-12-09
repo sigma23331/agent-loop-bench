@@ -1,0 +1,42 @@
+--- a/pandarallel/core.py
++++ b/pandarallel/core.py
+@@ -222,6 +222,12 @@
+                 user_defined_function_kwargs=user_defined_function_kwargs,
+             )
+         )
++
++        if not chunks:
++            return data_type.work(
++                data, user_defined_function, user_defined_function_args,
++                user_defined_function_kwargs, data_type.get_work_extra(data),
++            )
+ 
+         nb_workers = len(chunks)
+ 
+@@ -363,9 +369,6 @@
+         **user_defined_function_kwargs: Dict[str, Any],
+     ):
+         wrapped_work_function = WrapWorkFunctionForPipe(data_type.work)
+-        dilled_user_defined_function = dill.dumps(user_defined_function)
+-        manager: SyncManager = CONTEXT.Manager()
+-        master_workers_queue = manager.Queue()
+ 
+         chunks = list(
+             data_type.get_chunks(
+@@ -374,6 +377,16 @@
+                 user_defined_function_kwargs=user_defined_function_kwargs,
+             )
+         )
++
++        if not chunks:
++            return data_type.work(
++                data, user_defined_function, user_defined_function_args,
++                user_defined_function_kwargs, data_type.get_work_extra(data),
++            )
++
++        dilled_user_defined_function = dill.dumps(user_defined_function)
++        manager: SyncManager = CONTEXT.Manager()
++        master_workers_queue = manager.Queue()
+ 
+         nb_workers = len(chunks)
+ 

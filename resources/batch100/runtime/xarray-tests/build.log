@@ -1,0 +1,114 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 258B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/agent-loop-batch100-deps:xarray-h5py
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [stage-0 1/2] FROM docker.io/library/agent-loop-batch100-deps:xarray-h5py@sha256:ca0971bb041544feb1169cec1a825820277bbecc8ceb8b0de149cab1b8b6ccc2
+#4 resolve docker.io/library/agent-loop-batch100-deps:xarray-h5py@sha256:ca0971bb041544feb1169cec1a825820277bbecc8ceb8b0de149cab1b8b6ccc2 done
+#4 CACHED
+
+#5 [stage-0 2/2] RUN --mount=type=cache,id=agent-loop-batch100-wheels,target=/root/.cache/pip python -m pip install --retries 3 --timeout 35 pytest-mypy-plugins pytest-env pytest-asyncio jinja2
+#5 3.002 Collecting pytest-mypy-plugins
+#5 4.469   Downloading pytest_mypy_plugins-4.1.0-py3-none-any.whl.metadata (11 kB)
+#5 4.978 Collecting pytest-env
+#5 5.198   Downloading pytest_env-1.8.8-py3-none-any.whl.metadata (15 kB)
+#5 5.864 Collecting pytest-asyncio
+#5 6.164   Downloading pytest_asyncio-1.5.0-py3-none-any.whl.metadata (4.4 kB)
+#5 6.533 Collecting jinja2
+#5 6.964   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+#5 7.430 Collecting decorator (from pytest-mypy-plugins)
+#5 7.699   Downloading decorator-5.3.2-py3-none-any.whl.metadata (4.1 kB)
+#5 8.142 Collecting jsonschema (from pytest-mypy-plugins)
+#5 8.460   Downloading jsonschema-4.26.0-py3-none-any.whl.metadata (7.6 kB)
+#5 10.11 Collecting mypy>=1.3 (from pytest-mypy-plugins)
+#5 10.41   Downloading mypy-2.4.1-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl.metadata (2.4 kB)
+#5 10.42 Requirement already satisfied: packaging in /usr/local/lib/python3.12/site-packages (from pytest-mypy-plugins) (26.4)
+#5 10.42 Requirement already satisfied: pytest>=7.0.0 in /usr/local/lib/python3.12/site-packages (from pytest-mypy-plugins) (8.4.1)
+#5 10.42 Requirement already satisfied: pyyaml in /usr/local/lib/python3.12/site-packages (from pytest-mypy-plugins) (6.0.4)
+#5 12.64 Collecting regex (from pytest-mypy-plugins)
+#5 12.89   Downloading regex-2026.11.25-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl.metadata (40 kB)
+#5 13.48 Collecting tomlkit>=0.11 (from pytest-mypy-plugins)
+#5 13.74   Downloading tomlkit-0.15.3-py3-none-any.whl.metadata (3.4 kB)
+#5 14.18 Collecting pytest>=7.0.0 (from pytest-mypy-plugins)
+#5 14.40   Downloading pytest-9.2.0-py3-none-any.whl.metadata (7.9 kB)
+#5 14.71 Collecting python-dotenv>=1.2.4 (from pytest-env)
+#5 15.03   Downloading python_dotenv-1.2.4-py3-none-any.whl.metadata (29 kB)
+#5 15.54 Collecting typing-extensions>=4.12 (from pytest-asyncio)
+#5 15.88   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+#5 16.42 Collecting MarkupSafe>=2.0 (from jinja2)
+#5 16.65   Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl.metadata (2.7 kB)
+#5 16.94 Collecting mypy_extensions>=1.0.0 (from mypy>=1.3->pytest-mypy-plugins)
+#5 17.16   Downloading mypy_extensions-1.2.0-py3-none-any.whl.metadata (1.1 kB)
+#5 17.42 Collecting pathspec>=1.0.0 (from mypy>=1.3->pytest-mypy-plugins)
+#5 17.69   Downloading pathspec-1.1.1-py3-none-any.whl.metadata (14 kB)
+#5 18.75 Collecting librt>=0.16.0 (from mypy>=1.3->pytest-mypy-plugins)
+#5 18.96   Downloading librt-0.17.0-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl.metadata (1.3 kB)
+#5 19.86 Collecting ast-serialize<1.0.0,>=0.12.1 (from mypy>=1.3->pytest-mypy-plugins)
+#5 20.15   Downloading ast_serialize-0.13.1-cp39-abi3-manylinux_2_17_aarch64.manylinux2014_aarch64.whl.metadata (1.4 kB)
+#5 20.17 Requirement already satisfied: iniconfig>=2 in /usr/local/lib/python3.12/site-packages (from pytest>=7.0.0->pytest-mypy-plugins) (2.3.1)
+#5 20.17 Requirement already satisfied: pluggy<2,>=1.6 in /usr/local/lib/python3.12/site-packages (from pytest>=7.0.0->pytest-mypy-plugins) (1.7.0)
+#5 20.17 Requirement already satisfied: pygments>=2.15 in /usr/local/lib/python3.12/site-packages (from pytest>=7.0.0->pytest-mypy-plugins) (2.21.0)
+#5 20.35 Collecting attrs>=22.2.0 (from jsonschema->pytest-mypy-plugins)
+#5 20.51   Downloading attrs-26.1.0-py3-none-any.whl.metadata (8.8 kB)
+#5 20.86 Collecting jsonschema-specifications>=2023.03.6 (from jsonschema->pytest-mypy-plugins)
+#5 21.01   Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl.metadata (2.9 kB)
+#5 21.25 Collecting referencing>=0.28.4 (from jsonschema->pytest-mypy-plugins)
+#5 21.73   Downloading referencing-0.37.0-py3-none-any.whl.metadata (2.8 kB)
+#5 24.06 Collecting rpds-py>=0.25.0 (from jsonschema->pytest-mypy-plugins)
+#5 24.29   Downloading rpds_py-2026.9.1-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl.metadata (4.1 kB)
+#5 24.71 Downloading pytest_mypy_plugins-4.1.0-py3-none-any.whl (36 kB)
+#5 25.00 Downloading pytest_env-1.8.8-py3-none-any.whl (64 kB)
+#5 25.22 Downloading pytest_asyncio-1.5.0-py3-none-any.whl (17 kB)
+#5 25.34 Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+#5 25.61 Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (24 kB)
+#5 25.77 Downloading mypy-2.4.1-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (14.5 MB)
+#5 44.68    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 14.5/14.5 MB 758.1 kB/s eta 0:00:00
+#5 44.91 Downloading pytest-9.2.0-py3-none-any.whl (411 kB)
+#5 45.45 Downloading python_dotenv-1.2.4-py3-none-any.whl (23 kB)
+#5 45.63 Downloading tomlkit-0.15.3-py3-none-any.whl (55 kB)
+#5 45.99 Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+#5 46.48 Downloading decorator-5.3.2-py3-none-any.whl (11 kB)
+#5 47.10 Downloading jsonschema-4.26.0-py3-none-any.whl (90 kB)
+#5 47.44 Downloading regex-2026.11.25-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (815 kB)
+#5 47.86    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 815.5/815.5 kB 1.8 MB/s eta 0:00:00
+#5 48.20 Downloading ast_serialize-0.13.1-cp39-abi3-manylinux_2_17_aarch64.manylinux2014_aarch64.whl (1.3 MB)
+#5 48.85    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 2.2 MB/s eta 0:00:00
+#5 49.09 Downloading attrs-26.1.0-py3-none-any.whl (67 kB)
+#5 49.80 Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl (18 kB)
+#5 50.95 Downloading librt-0.17.0-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (590 kB)
+#5 53.14    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 590.4/590.4 kB 597.7 kB/s eta 0:00:00
+#5 53.63 Downloading mypy_extensions-1.2.0-py3-none-any.whl (5.1 kB)
+#5 54.06 Downloading pathspec-1.1.1-py3-none-any.whl (57 kB)
+#5 54.55 Downloading referencing-0.37.0-py3-none-any.whl (26 kB)
+#5 55.33 Downloading rpds_py-2026.9.1-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl (373 kB)
+#5 56.28 Installing collected packages: typing-extensions, tomlkit, rpds-py, regex, python-dotenv, pytest, pathspec, mypy_extensions, MarkupSafe, decorator, attrs, ast-serialize, referencing, pytest-env, pytest-asyncio, librt, jinja2, mypy, jsonschema-specifications, jsonschema, pytest-mypy-plugins
+#5 56.42   Attempting uninstall: pytest
+#5 56.42     Found existing installation: pytest 8.4.1
+#5 56.44     Uninstalling pytest-8.4.1:
+#5 56.69       Successfully uninstalled pytest-8.4.1
+#5 57.96 Successfully installed MarkupSafe-3.0.4 ast-serialize-0.13.1 attrs-26.1.0 decorator-5.3.2 jinja2-3.1.6 jsonschema-4.26.0 jsonschema-specifications-2025.9.1 librt-0.17.0 mypy-2.4.1 mypy_extensions-1.2.0 pathspec-1.1.1 pytest-9.2.0 pytest-asyncio-1.5.0 pytest-env-1.8.8 pytest-mypy-plugins-4.1.0 python-dotenv-1.2.4 referencing-0.37.0 regex-2026.11.25 rpds-py-2026.9.1 tomlkit-0.15.3 typing-extensions-4.16.0
+#5 57.96 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#5 57.97 
+#5 57.97 [notice] A new release of pip is available: 25.0.1 -> 26.3
+#5 57.97 [notice] To update, run: pip install --upgrade pip
+#5 DONE 58.2s
+
+#6 exporting to image
+#6 exporting layers
+#6 exporting layers 1.5s done
+#6 exporting manifest sha256:2e90253dee067e02ecdb7f8dad49e750491fe6e4baa5d93beaf686aa20af3902 0.0s done
+#6 exporting config sha256:8d55b24b03a082274ab2ba4269f324162ad0ce585bc2f569ce63c0a46c31da0c done
+#6 exporting attestation manifest sha256:dde7c47481fccad43cd12906b1a7e96e6c4c1698c173c3b22637d9bbb413780f done
+#6 exporting manifest list sha256:f51604b247f7188502412ad64cd8106827b87901aa222f2a5dd2fa81cb02df2e done
+#6 naming to docker.io/library/agent-loop-batch100-deps:xarray-tests done
+#6 unpacking to docker.io/library/agent-loop-batch100-deps:xarray-tests
+#6 unpacking to docker.io/library/agent-loop-batch100-deps:xarray-tests 0.3s done
+#6 DONE 1.8s

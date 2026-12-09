@@ -1,0 +1,152 @@
+{
+  "display_id": "T72",
+  "task_id": "nl2-pandarallel",
+  "model_calls": 0,
+  "previous_searches": [
+    {
+      "status": "failed_setup",
+      "errors": [
+        "ValueError: Publisher image has no complete, single installed target distribution"
+      ]
+    },
+    {
+      "status": "failed_harbor",
+      "kind": "matched_upstream_release",
+      "origin": {
+        "name": "pandarallel",
+        "version": "1.6.5",
+        "modules": [
+          "pandarallel"
+        ],
+        "release": "https://pypi.org/project/pandarallel/1.6.5/",
+        "source": "https://files.pythonhosted.org/packages/6e/c5/787365399cc7262e20d1d9f42ba202018c2191e6cd5b1a2a10f9161dae35/pandarallel-1.6.5.tar.gz",
+        "sha256": "1c2df98ff6441e8ae13ff428ceebaa7ec42d731f7f972c41ce4fdef1d3adf640",
+        "source_metadata": {
+          "Homepage": "https://nalepae.github.io/pandarallel"
+        },
+        "frozen_test_functions": 18,
+        "upstream_test_functions_in_sdist": 15,
+        "exact_test_function_asts": 15,
+        "explicit_frozen_version": false,
+        "status": "located"
+      },
+      "errors": [
+        "oracle: completed, reward 0.0"
+      ],
+      "controls": {
+        "nop": {
+          "summary": "runs/batch100-references/controls/b100-reference-t72/nop/summary.json",
+          "reward": 0.0,
+          "score": {
+            "status": "scored",
+            "install_exit_code": 1,
+            "tests": 217,
+            "failures": 1,
+            "errors": 216,
+            "skipped": 0,
+            "passed": 0
+          }
+        },
+        "oracle": {
+          "summary": "runs/batch100-references/controls/b100-reference-t72/oracle/summary.json",
+          "reward": 0.0,
+          "score": {
+            "status": "scored",
+            "install_exit_code": 0,
+            "tests": 217,
+            "failures": 24,
+            "errors": 0,
+            "skipped": 0,
+            "passed": 193
+          }
+        }
+      },
+      "solution_sha256": {
+        "solve.sh": "1decf06ba44fa842064940e1b322e06d51989f3aafc25ed4b7c7abdb4e006492",
+        "upstream-production.tar.gz": "7d2bf34fd5efd9565ba9185db0da1121990261c48fb195f46b7ff348d300b4f3"
+      },
+      "saved_payload": "resources/batch100/references/T72/attempt-payloads/before-1"
+    }
+  ],
+  "adaptation_note": "Run the ordinary pandas operation when there are no chunks in either multiprocessing transport.",
+  "kind": "upstream_with_compatibility",
+  "adapted": true,
+  "origin": {
+    "name": "pandarallel",
+    "version": "1.6.5",
+    "modules": [
+      "pandarallel"
+    ],
+    "release": "https://pypi.org/project/pandarallel/1.6.5/",
+    "source": "https://files.pythonhosted.org/packages/6e/c5/787365399cc7262e20d1d9f42ba202018c2191e6cd5b1a2a10f9161dae35/pandarallel-1.6.5.tar.gz",
+    "sha256": "1c2df98ff6441e8ae13ff428ceebaa7ec42d731f7f972c41ce4fdef1d3adf640",
+    "source_metadata": {
+      "Homepage": "https://nalepae.github.io/pandarallel"
+    },
+    "frozen_test_functions": 18,
+    "upstream_test_functions_in_sdist": 15,
+    "exact_test_function_asts": 15,
+    "explicit_frozen_version": false,
+    "status": "located"
+  },
+  "upstream_original_archive_sha256": "7d2bf34fd5efd9565ba9185db0da1121990261c48fb195f46b7ff348d300b4f3",
+  "adaptation_path": "resources/batch100/references/T72/adaptation.patch",
+  "adaptation_sha256": "782c8555a79e497fbd8f83f95dad67e8a1042da9d3bcaceaaf64641d8f7fc363",
+  "status": "validated",
+  "attempt": 2,
+  "errors": [],
+  "solution": "resources/batch100/references/T72/solution",
+  "solution_sha256": {
+    "production.tar.gz": "b64811d7dde62b1661dd4512b751d9b6a0b1e0ac6e63871290760aa4ce81929f",
+    "solve.sh": "261ade56731c1afe0e104833fc47ad8741cf0a57bb8711966c8830ffcd704467"
+  },
+  "controls": {
+    "nop": {
+      "summary": "runs/batch100-preflight/controls/nl2-pandarallel/nop/summary.json",
+      "reused_frozen_baseline": true,
+      "reward": 0.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 1,
+        "tests": 217,
+        "failures": 1,
+        "errors": 216,
+        "skipped": 0,
+        "passed": 0
+      }
+    },
+    "oracle": {
+      "summary": "runs/batch100-references/controls/b100-reference-t72/attempt-2/oracle/summary.json",
+      "reward": 1.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 0,
+        "tests": 217,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 217
+      }
+    }
+  },
+  "submitted_diffs": [
+    "LICENSE",
+    "MANIFEST.in",
+    "README.md",
+    "pandarallel/__init__.py",
+    "pandarallel/core.py",
+    "pandarallel/data_types/__init__.py",
+    "pandarallel/data_types/dataframe.py",
+    "pandarallel/data_types/dataframe_groupby.py",
+    "pandarallel/data_types/expanding_groupby.py",
+    "pandarallel/data_types/generic.py",
+    "pandarallel/data_types/rolling_groupby.py",
+    "pandarallel/data_types/series.py",
+    "pandarallel/data_types/series_rolling.py",
+    "pandarallel/progress_bars.py",
+    "pandarallel/utils.py",
+    "setup.cfg",
+    "setup.py"
+  ],
+  "release_search_evidence": "runs/batch100-references/supplement-20261127/source-search.json"
+}

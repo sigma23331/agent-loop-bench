@@ -1,0 +1,63 @@
+{
+  "display_id": "T39",
+  "task_id": "longcli-cs61_fa24_ants",
+  "model_calls": 0,
+  "previous_searches": [],
+  "kind": "upstream_course_implementation",
+  "adapted": false,
+  "origin": {
+    "source": "https://raw.githubusercontent.com/EndeavourChiu/CS61A/893605483446dcd1168f1a5058f5cce7e06579ef/projects/ants/ants.py",
+    "commit": "893605483446dcd1168f1a5058f5cce7e06579ef",
+    "repository": "EndeavourChiu/CS61A",
+    "path": "projects/ants/ants.py",
+    "blob_sha": "ec53f133a37839121495dc3f6c655b3c264a7aa1"
+  },
+  "source_sha256": "5b7fce429c35f7c43ae5b2099fc6da3aaac9b5a1331593a76f5c9cb886a043ab",
+  "official_course": "https://www-inst.eecs.berkeley.edu/~cs61a/fa24/proj/ants/",
+  "course_archive": "https://insideempire.github.io/CS61A-Website-Archive/proj/ants/",
+  "source_attempts": "Frozen publisher solution is empty. The archived course page points to starters. Recovered only the implementation file with signatures matching the frozen course project from a public Fall 2024 submission.",
+  "included_files": [
+    "ants.py"
+  ],
+  "status": "validated",
+  "attempt": 1,
+  "errors": [],
+  "solution": "resources/batch100/references/T39/solution",
+  "solution_sha256": {
+    "production.tar.gz": "a55a31d734d3bcd7d035591e1a24c27a47263313dbca1d23af5377ceab835ec7",
+    "solve.sh": "3752538df3d1097a274e6c910c51b16cd9fd785936b9fb58afa4ce7f26ce15ea"
+  },
+  "controls": {
+    "nop": {
+      "summary": "runs/batch100-references/controls/b100-reference-t39/nop/summary.json",
+      "reward": 0.0,
+      "score": {
+        "status": "scored",
+        "original_f2p_scores": {
+          "f2p_score.json": {
+            "is_pass": 0,
+            "step_score": 0.03014025663980901
+          }
+        },
+        "p2p_exit_code": 0
+      }
+    },
+    "oracle": {
+      "summary": "runs/batch100-references/controls/b100-reference-t39/oracle/summary.json",
+      "reward": 1.0,
+      "score": {
+        "status": "scored",
+        "original_f2p_scores": {
+          "f2p_score.json": {
+            "is_pass": 1,
+            "step_score": 1.0
+          }
+        },
+        "p2p_exit_code": 0
+      }
+    }
+  },
+  "submitted_diffs": [
+    "cs61_fa24_ants/ants.py"
+  ]
+}

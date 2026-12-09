@@ -1,0 +1,86 @@
+{
+  "display_id": "T96",
+  "task_id": "nl2-decouple",
+  "kind": "matched_upstream_release",
+  "adapted": false,
+  "origin": {
+    "name": "python-decouple",
+    "version": "3.8",
+    "modules": [
+      "decouple"
+    ],
+    "release": "https://pypi.org/project/python-decouple/3.8/",
+    "source": "https://files.pythonhosted.org/packages/e1/97/373dcd5844ec0ea5893e13c39a2c67e7537987ad8de3842fe078db4582fa/python-decouple-3.8.tar.gz",
+    "sha256": "ba6e2657d4f376ecc46f77a3a615e058d93ba5e465c01bbe57289bfb7cce680f",
+    "source_metadata": {
+      "Homepage": "http://github.com/henriquebastos/python-decouple/"
+    },
+    "frozen_test_functions": 57,
+    "upstream_test_functions_in_sdist": 0,
+    "exact_test_function_asts": 0,
+    "explicit_frozen_version": false,
+    "status": "located"
+  },
+  "production_files_before_packaging": {
+    "LICENSE": "4d6e3c2ef229ec3c1a486f52c9d76235e9eb7c94db8ec71a8bff0af60e4f0aa4",
+    "MANIFEST.in": "ff7157a19d43c458aae5102117bdab1eb614ea7fde5fbeaa75d71988150c82c3",
+    "README.rst": "a13296504b265c938e8feef70057495476e6ff64d0aa8a28f96a08be6488e2d3",
+    "decouple.py": "e9c49ff164726df3abf6d9571f0005555fda1fc36d41e61e2595360394c18765",
+    "setup.cfg": "db5952370a324c46547137e3d938bd1d8a700499a55b3b503878caae35b65206",
+    "setup.py": "84dcc1cd967548ed4924fd87540ce964e7744f330586663dcca55cbe246b8ab6"
+  },
+  "archive_sha256": "ad29b58b1b635450df12455b8340985925b0010ef6f5742c57e74350efde3670",
+  "status": "validated",
+  "model_calls": 0,
+  "attempt": 1,
+  "errors": [],
+  "solution": "resources/batch100/references/T96/solution",
+  "solution_sha256": {
+    "solve.sh": "1decf06ba44fa842064940e1b322e06d51989f3aafc25ed4b7c7abdb4e006492",
+    "upstream-production.tar.gz": "ad29b58b1b635450df12455b8340985925b0010ef6f5742c57e74350efde3670"
+  },
+  "controls": {
+    "nop": {
+      "summary": "runs/batch100-references/controls/b100-reference-t96/nop/summary.json",
+      "reward": 0.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 1,
+        "tests": 7,
+        "failures": 0,
+        "errors": 7,
+        "skipped": 0,
+        "passed": 0
+      }
+    },
+    "oracle": {
+      "summary": "runs/batch100-references/controls/b100-reference-t96/oracle/summary.json",
+      "reward": 1.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 0,
+        "tests": 67,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 67
+      }
+    }
+  },
+  "submitted_diffs": [
+    "LICENSE",
+    "MANIFEST.in",
+    "README.rst",
+    "decouple.py",
+    "setup.cfg",
+    "setup.py"
+  ],
+  "previous_searches": [
+    {
+      "status": "failed_setup",
+      "errors": [
+        "ValueError: Publisher image has no complete, single installed target distribution"
+      ]
+    }
+  ]
+}

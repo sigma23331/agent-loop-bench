@@ -1,0 +1,322 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 362B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.12-slim
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [stage-0 1/2] FROM docker.io/library/python:3.12-slim@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b
+#4 resolve docker.io/library/python:3.12-slim@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b done
+#4 CACHED
+
+#5 [stage-0 2/2] RUN --mount=type=cache,id=agent-loop-batch100-wheels,target=/root/.cache/pip python -m pip install --retries 3 --timeout 35 'dask[dataframe,array,distributed]==2024.4.0' 'numpy<2' 'pandas<3' pytest==8.4.1 pytest-xdist pytest-mock pytest-timeout pytest-cov scipy 'bokeh<3' psutil hypothesis s3fs numba
+#5 1.733 Collecting dask==2024.4.0 (from dask[array,dataframe,distributed]==2024.4.0)
+#5 2.428   Downloading dask-2024.4.0-py3-none-any.whl.metadata (3.8 kB)
+#5 2.652 Collecting numpy<2
+#5 2.653   Using cached numpy-1.26.4-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl.metadata (62 kB)
+#5 2.963 Collecting pandas<3
+#5 2.964   Using cached pandas-2.3.3-cp312-cp312-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl.metadata (91 kB)
+#5 3.180 Collecting pytest==8.4.1
+#5 3.181   Using cached pytest-8.4.1-py3-none-any.whl.metadata (7.7 kB)
+#5 3.309 Collecting pytest-xdist
+#5 3.310   Using cached pytest_xdist-3.8.0-py3-none-any.whl.metadata (3.0 kB)
+#5 3.436 Collecting pytest-mock
+#5 3.438   Using cached pytest_mock-3.17.0-py3-none-any.whl.metadata (3.9 kB)
+#5 3.612 Collecting pytest-timeout
+#5 3.615   Using cached pytest_timeout-2.4.0-py3-none-any.whl.metadata (20 kB)
+#5 3.742 Collecting pytest-cov
+#5 3.745   Using cached pytest_cov-7.1.0-py3-none-any.whl.metadata (32 kB)
+#5 3.920 Collecting scipy
+#5 3.921   Using cached scipy-1.18.1-cp312-cp312-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl.metadata (62 kB)
+#5 4.220 Collecting bokeh<3
+#5 4.338   Downloading bokeh-2.4.3-py3-none-any.whl.metadata (14 kB)
+#5 4.581 Collecting psutil
+#5 4.584   Using cached psutil-7.2.2-cp36-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl.metadata (22 kB)
+#5 4.893 Collecting hypothesis
+#5 4.894   Using cached hypothesis-6.170.17-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.whl.metadata (5.6 kB)
+#5 5.070 Collecting s3fs
+#5 5.071   Using cached s3fs-2026.9.0-py3-none-any.whl.metadata (1.2 kB)
+#5 5.472 Collecting numba
+#5 5.646   Downloading numba-0.68.1-cp312-cp312-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl.metadata (2.8 kB)
+#5 5.877 Collecting click>=8.1 (from dask==2024.4.0->dask[array,dataframe,distributed]==2024.4.0)
+#5 5.879   Using cached click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+#5 5.998 Collecting cloudpickle>=1.5.0 (from dask==2024.4.0->dask[array,dataframe,distributed]==2024.4.0)
+#5 6.009   Using cached cloudpickle-3.1.3-py3-none-any.whl.metadata (7.1 kB)
+#5 6.151 Collecting fsspec>=2021.09.0 (from dask==2024.4.0->dask[array,dataframe,distributed]==2024.4.0)
+#5 6.153   Using cached fsspec-2026.9.0-py3-none-any.whl.metadata (10 kB)
+#5 6.291 Collecting packaging>=20.0 (from dask==2024.4.0->dask[array,dataframe,distributed]==2024.4.0)
+#5 6.292   Using cached packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+#5 6.411 Collecting partd>=1.2.0 (from dask==2024.4.0->dask[array,dataframe,distributed]==2024.4.0)
+#5 6.415   Using cached partd-1.4.2-py3-none-any.whl.metadata (4.6 kB)
+#5 6.570 Collecting pyyaml>=5.3.1 (from dask==2024.4.0->dask[array,dataframe,distributed]==2024.4.0)
+#5 6.572   Using cached pyyaml-6.0.4-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl.metadata (2.3 kB)
+#5 7.505 Collecting toolz>=0.10.0 (from dask==2024.4.0->dask[array,dataframe,distributed]==2024.4.0)
+#5 7.509   Using cached toolz-1.2.0-py3-none-any.whl.metadata (5.2 kB)
+#5 7.698 Collecting iniconfig>=1 (from pytest==8.4.1)
+#5 7.701   Using cached iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+#5 7.844 Collecting pluggy<2,>=1.5 (from pytest==8.4.1)
+#5 7.847   Using cached pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+#5 8.021 Collecting pygments>=2.7.2 (from pytest==8.4.1)
+#5 8.022   Using cached pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+#5 8.220 Collecting dask-expr<1.1,>=1.0 (from dask[array,dataframe,distributed]==2024.4.0)
+#5 8.810   Downloading dask_expr-1.0.14-py3-none-any.whl.metadata (2.4 kB)
+#5 9.176 Collecting distributed==2024.4.0 (from dask[array,dataframe,distributed]==2024.4.0)
+#5 9.396   Downloading distributed-2024.4.0-py3-none-any.whl.metadata (3.4 kB)
+#5 9.546 Collecting jinja2>=2.10.3 (from distributed==2024.4.0->dask[array,dataframe,distributed]==2024.4.0)
+#5 9.548   Using cached jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+#5 9.753 Collecting locket>=1.0.0 (from distributed==2024.4.0->dask[array,dataframe,distributed]==2024.4.0)
+#5 9.756   Using cached locket-1.0.0-py2.py3-none-any.whl.metadata (2.8 kB)
+#5 10.26 Collecting msgpack>=1.0.0 (from distributed==2024.4.0->dask[array,dataframe,distributed]==2024.4.0)
+#5 10.47   Downloading msgpack-1.2.4-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl.metadata (8.3 kB)
+#5 10.95 Collecting sortedcontainers>=2.0.5 (from distributed==2024.4.0->dask[array,dataframe,distributed]==2024.4.0)
+#5 10.95   Using cached sortedcontainers-2.4.0-py2.py3-none-any.whl.metadata (10 kB)
+#5 11.16 Collecting tblib>=1.6.0 (from distributed==2024.4.0->dask[array,dataframe,distributed]==2024.4.0)
+#5 11.35   Downloading tblib-3.2.2-py3-none-any.whl.metadata (27 kB)
+#5 11.81 Collecting tornado>=6.0.4 (from distributed==2024.4.0->dask[array,dataframe,distributed]==2024.4.0)
+#5 12.04   Downloading tornado-6.6.1-cp311-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl.metadata (2.6 kB)
+#5 12.24 Collecting urllib3>=1.24.3 (from distributed==2024.4.0->dask[array,dataframe,distributed]==2024.4.0)
+#5 12.24   Using cached urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)
+#5 12.38 Collecting zict>=3.0.0 (from distributed==2024.4.0->dask[array,dataframe,distributed]==2024.4.0)
+#5 12.52   Downloading zict-3.0.0-py2.py3-none-any.whl.metadata (899 bytes)
+#5 12.71 Collecting python-dateutil>=2.8.2 (from pandas<3)
+#5 12.71   Using cached python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+#5 12.85 Collecting pytz>=2020.1 (from pandas<3)
+#5 12.85   Using cached pytz-2026.6-py2.py3-none-any.whl.metadata (22 kB)
+#5 13.32 Collecting tzdata>=2022.7 (from pandas<3)
+#5 13.32   Using cached tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+#5 13.66 Collecting execnet>=2.1 (from pytest-xdist)
+#5 13.66   Using cached execnet-2.1.2-py3-none-any.whl.metadata (2.9 kB)
+#5 14.00 Collecting coverage>=7.10.6 (from coverage[toml]>=7.10.6->pytest-cov)
+#5 14.00   Using cached coverage-7.17.5-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl.metadata (8.3 kB)
+#5 14.01 INFO: pip is looking at multiple versions of scipy to determine which version is compatible with other requirements. This could take a while.
+#5 14.01 Collecting scipy
+#5 14.01   Using cached scipy-1.18.0-cp312-cp312-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl.metadata (62 kB)
+#5 14.02   Using cached scipy-1.17.1-cp312-cp312-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl.metadata (62 kB)
+#5 14.45 Collecting pillow>=7.1.0 (from bokeh<3)
+#5 14.45   Using cached pillow-13.0.0-cp312-cp312-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl.metadata (9.1 kB)
+#5 14.70 Collecting typing-extensions>=3.10.0 (from bokeh<3)
+#5 14.71   Using cached typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+#5 14.88 Collecting aiobotocore<4.0.0,>=2.19.0 (from s3fs)
+#5 14.88   Using cached aiobotocore-3.10.0-py3-none-any.whl.metadata (32 kB)
+#5 15.23 Collecting aiohttp!=4.0.0a0,!=4.0.0a1,>=3.9.0 (from s3fs)
+#5 15.23   Using cached aiohttp-3.14.5-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl.metadata (8.3 kB)
+#5 15.81 Collecting llvmlite<0.51,>=0.50.0dev0 (from numba)
+#5 16.00   Downloading llvmlite-0.50.0-cp312-cp312-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl.metadata (5.1 kB)
+#5 16.18 Collecting aioitertools<1.0.0,>=0.5.1 (from aiobotocore<4.0.0,>=2.19.0->s3fs)
+#5 16.18   Using cached aioitertools-0.13.0-py3-none-any.whl.metadata (3.3 kB)
+#5 16.62 Collecting botocore<1.43.118,>=1.43.115 (from aiobotocore<4.0.0,>=2.19.0->s3fs)
+#5 16.62   Using cached botocore-1.43.117-py3-none-any.whl.metadata (5.6 kB)
+#5 16.75 Collecting jmespath<2.0.0,>=0.7.1 (from aiobotocore<4.0.0,>=2.19.0->s3fs)
+#5 16.75   Using cached jmespath-1.1.0-py3-none-any.whl.metadata (7.6 kB)
+#5 17.06 Collecting multidict<8.0.0,>=6.0.0 (from aiobotocore<4.0.0,>=2.19.0->s3fs)
+#5 17.06   Using cached multidict-7.2.1-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl.metadata (6.1 kB)
+#5 17.06 Collecting python-dateutil>=2.8.2 (from pandas<3)
+#5 17.06   Using cached python_dateutil-2.9.0.post0-py2.py3-none-any.whl.metadata (8.4 kB)
+#5 17.40 Collecting wrapt<3.0.0,>=1.10.10 (from aiobotocore<4.0.0,>=2.19.0->s3fs)
+#5 17.40   Using cached wrapt-2.5.2-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl.metadata (7.6 kB)
+#5 17.57 Collecting aiohappyeyeballs>=2.5.0 (from aiohttp!=4.0.0a0,!=4.0.0a1,>=3.9.0->s3fs)
+#5 17.57   Using cached aiohappyeyeballs-2.7.1-py3-none-any.whl.metadata (5.9 kB)
+#5 18.07 Collecting aiosignal>=1.4.0 (from aiohttp!=4.0.0a0,!=4.0.0a1,>=3.9.0->s3fs)
+#5 18.07   Using cached aiosignal-1.4.0-py3-none-any.whl.metadata (3.7 kB)
+#5 18.23 Collecting attrs>=17.3.0 (from aiohttp!=4.0.0a0,!=4.0.0a1,>=3.9.0->s3fs)
+#5 18.23   Using cached attrs-26.1.0-py3-none-any.whl.metadata (8.8 kB)
+#5 18.39 Collecting frozenlist>=1.1.1 (from aiohttp!=4.0.0a0,!=4.0.0a1,>=3.9.0->s3fs)
+#5 18.39   Using cached frozenlist-1.8.0-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl.metadata (20 kB)
+#5 18.76 Collecting propcache>=0.2.0 (from aiohttp!=4.0.0a0,!=4.0.0a1,>=3.9.0->s3fs)
+#5 18.76   Using cached propcache-0.5.4-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl.metadata (25 kB)
+#5 19.33 Collecting yarl<2.0,>=1.25.1 (from aiohttp!=4.0.0a0,!=4.0.0a1,>=3.9.0->s3fs)
+#5 19.33   Using cached yarl-1.25.1-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl.metadata (111 kB)
+#5 19.34 INFO: pip is looking at multiple versions of dask-expr to determine which version is compatible with other requirements. This could take a while.
+#5 19.34 Collecting dask-expr<1.1,>=1.0 (from dask[array,dataframe,distributed]==2024.4.0)
+#5 19.47   Downloading dask_expr-1.0.13-py3-none-any.whl.metadata (2.4 kB)
+#5 19.72   Downloading dask_expr-1.0.12-py3-none-any.whl.metadata (2.4 kB)
+#5 19.99   Downloading dask_expr-1.0.11-py3-none-any.whl.metadata (2.4 kB)
+#5 20.20   Downloading dask_expr-1.0.10-py3-none-any.whl.metadata (2.4 kB)
+#5 20.32   Downloading dask_expr-1.0.9-py3-none-any.whl.metadata (2.4 kB)
+#5 21.02 Collecting pyarrow>=7.0.0 (from dask-expr<1.1,>=1.0->dask[array,dataframe,distributed]==2024.4.0)
+#5 21.26   Downloading pyarrow-26.0.1-cp312-cp312-manylinux_2_28_aarch64.whl.metadata (3.0 kB)
+#5 21.46 Collecting MarkupSafe>=2.0 (from jinja2>=2.10.3->distributed==2024.4.0->dask[array,dataframe,distributed]==2024.4.0)
+#5 21.46   Using cached markupsafe-3.0.4-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl.metadata (2.7 kB)
+#5 21.58 Collecting six>=1.5 (from python-dateutil>=2.8.2->pandas<3)
+#5 21.59   Using cached six-1.17.0-py2.py3-none-any.whl.metadata (1.7 kB)
+#5 21.74 Collecting idna>=2.0 (from yarl<2.0,>=1.25.1->aiohttp!=4.0.0a0,!=4.0.0a1,>=3.9.0->s3fs)
+#5 21.74   Using cached idna-3.20-py3-none-any.whl.metadata (7.2 kB)
+#5 21.87 Downloading dask-2024.4.0-py3-none-any.whl (1.2 MB)
+#5 22.76    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.2/1.2 MB 1.7 MB/s eta 0:00:00
+#5 22.76 Using cached pytest-8.4.1-py3-none-any.whl (365 kB)
+#5 22.91 Downloading distributed-2024.4.0-py3-none-any.whl (1.0 MB)
+#5 23.54    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.0/1.0 MB 1.9 MB/s eta 0:00:00
+#5 23.54 Using cached numpy-1.26.4-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl (13.9 MB)
+#5 23.58 Using cached pandas-2.3.3-cp312-cp312-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl (11.7 MB)
+#5 23.60 Using cached pytest_xdist-3.8.0-py3-none-any.whl (46 kB)
+#5 23.60 Using cached pytest_mock-3.17.0-py3-none-any.whl (11 kB)
+#5 23.60 Using cached pytest_timeout-2.4.0-py3-none-any.whl (14 kB)
+#5 23.60 Using cached pytest_cov-7.1.0-py3-none-any.whl (22 kB)
+#5 23.60 Using cached scipy-1.17.1-cp312-cp312-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl (32.9 MB)
+#5 23.81 Downloading bokeh-2.4.3-py3-none-any.whl (18.5 MB)
+#5 36.82    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 18.5/18.5 MB 1.4 MB/s eta 0:00:00
+#5 36.82 Using cached psutil-7.2.2-cp36-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (156 kB)
+#5 36.82 Using cached hypothesis-6.170.17-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.whl (1.1 MB)
+#5 36.82 Using cached s3fs-2026.9.0-py3-none-any.whl (33 kB)
+#5 37.08 Downloading numba-0.68.1-cp312-cp312-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl (3.6 MB)
+#5 40.58    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.6/3.6 MB 996.0 kB/s eta 0:00:00
+#5 40.59 Using cached aiobotocore-3.10.0-py3-none-any.whl (102 kB)
+#5 40.59 Using cached aiohttp-3.14.5-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (1.9 MB)
+#5 40.61 Using cached click-8.5.1-py3-none-any.whl (126 kB)
+#5 40.61 Using cached cloudpickle-3.1.3-py3-none-any.whl (22 kB)
+#5 40.61 Using cached coverage-7.17.5-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (266 kB)
+#5 41.10 Downloading dask_expr-1.0.9-py3-none-any.whl (184 kB)
+#5 41.31 Using cached execnet-2.1.2-py3-none-any.whl (40 kB)
+#5 41.31 Using cached fsspec-2026.9.0-py3-none-any.whl (221 kB)
+#5 41.31 Using cached iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+#5 41.32 Using cached jinja2-3.1.6-py3-none-any.whl (134 kB)
+#5 41.53 Downloading llvmlite-0.50.0-cp312-cp312-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl (58.3 MB)
+#5 47.14    ━━━╸                                     5.3/58.3 MB 948.9 kB/s eta 0:00:56
+#5 47.15 Using cached packaging-26.4-py3-none-any.whl (140 kB)
+#5 47.15 Using cached partd-1.4.2-py3-none-any.whl (18 kB)
+#5 47.16 Using cached pillow-13.0.0-cp312-cp312-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl (6.5 MB)
+#5 47.22 Using cached pluggy-1.7.0-py3-none-any.whl (27 kB)
+#5 47.22 Using cached pygments-2.21.0-py3-none-any.whl (1.3 MB)
+#5 47.22 Using cached python_dateutil-2.9.0.post0-py2.py3-none-any.whl (229 kB)
+#5 47.23 Using cached pytz-2026.6-py2.py3-none-any.whl (506 kB)
+#5 47.23 Using cached pyyaml-6.0.4-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (814 kB)
+#5 47.24 Using cached sortedcontainers-2.4.0-py2.py3-none-any.whl (29 kB)
+#5 47.24 Using cached toolz-1.2.0-py3-none-any.whl (60 kB)
+#5 52.33 Downloading tornado-6.6.1-cp311-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (535 kB)
+#5 53.51    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 535.4/535.4 kB 380.2 kB/s eta 0:00:00
+#5 53.52 Using cached typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+#5 53.52 Using cached tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+#5 53.52 Using cached aiohappyeyeballs-2.7.1-py3-none-any.whl (15 kB)
+#5 53.52 Using cached aioitertools-0.13.0-py3-none-any.whl (24 kB)
+#5 53.52 Using cached aiosignal-1.4.0-py3-none-any.whl (7.5 kB)
+#5 53.52 Using cached attrs-26.1.0-py3-none-any.whl (67 kB)
+#5 53.53 Using cached botocore-1.43.117-py3-none-any.whl (16.1 MB)
+#5 53.83 Downloading frozenlist-1.8.0-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (243 kB)
+#5 54.20 Using cached jmespath-1.1.0-py3-none-any.whl (20 kB)
+#5 54.21 Using cached locket-1.0.0-py2.py3-none-any.whl (4.4 kB)
+#5 54.21 Using cached markupsafe-3.0.4-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (24 kB)
+#5 54.45 Downloading msgpack-1.2.4-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (461 kB)
+#5 55.11 Using cached multidict-7.2.1-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (506 kB)
+#5 55.12 Using cached propcache-0.5.4-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (251 kB)
+#5 55.28 Downloading pyarrow-26.0.1-cp312-cp312-manylinux_2_28_aarch64.whl (51.8 MB)
+#5 141.4    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 51.8/51.8 MB 385.4 kB/s eta 0:00:00
+#5 141.4 Using cached six-1.17.0-py2.py3-none-any.whl (11 kB)
+#5 141.5 Downloading tblib-3.2.2-py3-none-any.whl (12 kB)
+#5 141.5 Using cached urllib3-2.8.0-py3-none-any.whl (135 kB)
+#5 141.5 Using cached wrapt-2.5.2-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (250 kB)
+#5 141.5 Using cached yarl-1.25.1-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (115 kB)
+#5 141.7 Downloading zict-3.0.0-py2.py3-none-any.whl (43 kB)
+#5 141.7 Using cached idna-3.20-py3-none-any.whl (69 kB)
+#5 141.9 
+#5 141.9 [notice] A new release of pip is available: 25.0.1 -> 26.3
+#5 141.9 [notice] To update, run: pip install --upgrade pip
+#5 141.9 ERROR: THESE PACKAGES DO NOT MATCH THE HASHES FROM THE REQUIREMENTS FILE. If you have updated the package versions, please update the hashes. Otherwise, examine the package contents carefully; someone may have tampered with them.
+#5 141.9     unknown package:
+#5 141.9         Expected sha256 6e8df54380110ea5e9127386e739d2b0829cc6dfa4a24a9195226336c91b06d5
+#5 141.9              Got        e38debe587035b955437d14c4a7405724f95840cccfde905686d9a406df35842
+#5 141.9 
+#5 ERROR: process "/bin/sh -c python -m pip install --retries 3 --timeout 35 'dask[dataframe,array,distributed]==2024.4.0' 'numpy<2' 'pandas<3' pytest==8.4.1 pytest-xdist pytest-mock pytest-timeout pytest-cov scipy 'bokeh<3' psutil hypothesis s3fs numba" did not complete successfully: exit code: 1
+------
+ > [stage-0 2/2] RUN --mount=type=cache,id=agent-loop-batch100-wheels,target=/root/.cache/pip python -m pip install --retries 3 --timeout 35 'dask[dataframe,array,distributed]==2024.4.0' 'numpy<2' 'pandas<3' pytest==8.4.1 pytest-xdist pytest-mock pytest-timeout pytest-cov scipy 'bokeh<3' psutil hypothesis s3fs numba:
+141.7 Downloading zict-3.0.0-py2.py3-none-any.whl (43 kB)
+141.7 Using cached idna-3.20-py3-none-any.whl (69 kB)
+141.9 
+141.9 [notice] A new release of pip is available: 25.0.1 -> 26.3
+141.9 [notice] To update, run: pip install --upgrade pip
+141.9 ERROR: THESE PACKAGES DO NOT MATCH THE HASHES FROM THE REQUIREMENTS FILE. If you have updated the package versions, please update the hashes. Otherwise, examine the package contents carefully; someone may have tampered with them.
+141.9     unknown package:
+141.9         Expected sha256 6e8df54380110ea5e9127386e739d2b0829cc6dfa4a24a9195226336c91b06d5
+141.9              Got        e38debe587035b955437d14c4a7405724f95840cccfde905686d9a406df35842
+141.9 
+------
+Dockerfile:2
+--------------------
+   1 |     FROM python:3.12-slim
+   2 | >>> RUN --mount=type=cache,id=agent-loop-batch100-wheels,target=/root/.cache/pip python -m pip install --retries 3 --timeout 35 'dask[dataframe,array,distributed]==2024.4.0' 'numpy<2' 'pandas<3' pytest==8.4.1 pytest-xdist pytest-mock pytest-timeout pytest-cov scipy 'bokeh<3' psutil hypothesis s3fs numba
+   3 |     
+--------------------
+ERROR: failed to build: failed to solve: process "/bin/sh -c python -m pip install --retries 3 --timeout 35 'dask[dataframe,array,distributed]==2024.4.0' 'numpy<2' 'pandas<3' pytest==8.4.1 pytest-xdist pytest-mock pytest-timeout pytest-cov scipy 'bokeh<3' psutil hypothesis s3fs numba" did not complete successfully: exit code: 1
+64451 v0.33.0-desktop.1 /Users/sigma2331/.docker/cli-plugins/docker-buildx buildx build --pull=false -t agent-loop-batch100-deps:evo-dask-2024.4.0 /Users/sigma2331/Desktop/代码/agent-loop-bench/resources/batch100/runtime/evo-dask-2024.4.0
+github.com/docker/buildx/commands.runBuildWithOptions
+	github.com/docker/buildx/commands/build.go:484
+github.com/docker/buildx/commands.runBuild
+	github.com/docker/buildx/commands/build.go:399
+github.com/docker/buildx/commands.buildCmd.func1
+	github.com/docker/buildx/commands/build.go:520
+github.com/docker/cli/cli-plugins/plugin.RunPlugin.func1.1.2
+	github.com/docker/cli@v29.3.1+incompatible/cli-plugins/plugin/plugin.go:65
+github.com/spf13/cobra.(*Command).execute
+	github.com/spf13/cobra@v1.10.2/command.go:1015
+github.com/spf13/cobra.(*Command).ExecuteC
+	github.com/spf13/cobra@v1.10.2/command.go:1148
+github.com/spf13/cobra.(*Command).Execute
+	github.com/spf13/cobra@v1.10.2/command.go:1071
+github.com/docker/cli/cli-plugins/plugin.RunPlugin
+	github.com/docker/cli@v29.3.1+incompatible/cli-plugins/plugin/plugin.go:80
+main.runPlugin
+	github.com/docker/buildx/cmd/buildx/main.go:66
+main.run
+	github.com/docker/buildx/cmd/buildx/main.go:80
+main.main
+	github.com/docker/buildx/cmd/buildx/main.go:90
+runtime.main
+	runtime/proc.go:285
+runtime.goexit
+	runtime/asm_arm64.s:1268
+
+300  /usr/local/bin/dockerd --config-file /run/config/docker/daemon.json
+github.com/moby/buildkit/executor/runcexecutor.exitError
+	/root/build-deb/engine/vendor/github.com/moby/buildkit/executor/runcexecutor/executor.go:403
+github.com/moby/buildkit/executor/runcexecutor.(*runcExecutor).Run
+	/root/build-deb/engine/vendor/github.com/moby/buildkit/executor/runcexecutor/executor.go:351
+github.com/moby/buildkit/solver/llbsolver/ops.(*ExecOp).Exec
+	/root/build-deb/engine/vendor/github.com/moby/buildkit/solver/llbsolver/ops/exec.go:498
+github.com/moby/buildkit/solver.(*sharedOp).Exec.func2
+	/root/build-deb/engine/vendor/github.com/moby/buildkit/solver/jobs.go:1182
+github.com/moby/buildkit/util/flightcontrol.(*call[...]).run
+	/root/build-deb/engine/vendor/github.com/moby/buildkit/util/flightcontrol/flightcontrol.go:122
+sync.(*Once).doSlow
+	/usr/local/go/src/sync/once.go:78
+sync.(*Once).Do
+	/usr/local/go/src/sync/once.go:69
+runtime.goexit
+	/usr/local/go/src/runtime/asm_arm64.s:1447
+
+64451 v0.33.0-desktop.1 /Users/sigma2331/.docker/cli-plugins/docker-buildx buildx build --pull=false -t agent-loop-batch100-deps:evo-dask-2024.4.0 /Users/sigma2331/Desktop/代码/agent-loop-bench/resources/batch100/runtime/evo-dask-2024.4.0
+google.golang.org/grpc.(*ClientConn).Invoke
+	google.golang.org/grpc@v1.79.3/call.go:35
+github.com/moby/buildkit/api/services/control.(*controlClient).Solve
+	github.com/moby/buildkit@v0.29.0/api/services/control/control_grpc.pb.go:88
+github.com/moby/buildkit/client.(*Client).solve.func2
+	github.com/moby/buildkit@v0.29.0/client/solve.go:320
+golang.org/x/sync/errgroup.(*Group).Go.func1
+	golang.org/x/sync@v0.19.0/errgroup/errgroup.go:93
+runtime.goexit
+	runtime/asm_arm64.s:1268
+
+300  /usr/local/bin/dockerd --config-file /run/config/docker/daemon.json
+github.com/moby/buildkit/solver.(*edge).execOp
+	/root/build-deb/engine/vendor/github.com/moby/buildkit/solver/edge.go:963
+github.com/moby/buildkit/solver/internal/pipe.NewWithFunction[...].func2
+	/root/build-deb/engine/vendor/github.com/moby/buildkit/solver/internal/pipe/pipe.go:78
+runtime.goexit
+	/usr/local/go/src/runtime/asm_arm64.s:1447
+
+64451 v0.33.0-desktop.1 /Users/sigma2331/.docker/cli-plugins/docker-buildx buildx build --pull=false -t agent-loop-batch100-deps:evo-dask-2024.4.0 /Users/sigma2331/Desktop/代码/agent-loop-bench/resources/batch100/runtime/evo-dask-2024.4.0
+github.com/moby/buildkit/client.(*Client).solve.func2
+	github.com/moby/buildkit@v0.29.0/client/solve.go:322
+golang.org/x/sync/errgroup.(*Group).Go.func1
+	golang.org/x/sync@v0.19.0/errgroup/errgroup.go:93
+
+300  /usr/local/bin/dockerd --config-file /run/config/docker/daemon.json
+github.com/moby/buildkit/solver/llbsolver/ops.(*ExecOp).Exec
+	/root/build-deb/engine/vendor/github.com/moby/buildkit/solver/llbsolver/ops/exec.go:519
+github.com/moby/buildkit/solver.(*sharedOp).Exec.func2
+	/root/build-deb/engine/vendor/github.com/moby/buildkit/solver/jobs.go:1182
+

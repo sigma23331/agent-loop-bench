@@ -1,0 +1,14 @@
+--- a/asteval/astutils.py
++++ b/asteval/astutils.py
+@@ -290,10 +290,7 @@
+         msg = f"no safe attribute '{attr}' for {repr(obj)}"
+         raise_exc(node, exc=AttributeError, msg=msg)
+     else:
+-        try:
+-            return getattr(obj, attr)
+-        except AttributeError:
+-            pass
++        return getattr(obj, attr)
+ 
+ class SafeFormatter(Formatter):
+     def __init__(self, raise_exc, node):

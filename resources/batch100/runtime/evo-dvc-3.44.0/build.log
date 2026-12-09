@@ -1,0 +1,727 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 353B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.12-slim
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [stage-0 1/2] FROM docker.io/library/python:3.12-slim@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b
+#4 resolve docker.io/library/python:3.12-slim@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b done
+#4 CACHED
+
+#5 [stage-0 2/2] RUN --mount=type=cache,id=agent-loop-batch100-wheels,target=/root/.cache/pip python -m pip install --retries 3 --timeout 35 'dvc[s3,ssh,gs,azure]==3.44.0' pytest==8.4.1 pytest-xdist pytest-mock pytest-timeout pytest-cov pytest-test-utils 'moto[s3]' mock pytest-benchmark pytest-lazy-fixtures
+#5 2.319 Collecting dvc==3.44.0 (from dvc[azure,gs,s3,ssh]==3.44.0)
+#5 3.271   Downloading dvc-3.44.0-py3-none-any.whl.metadata (17 kB)
+#5 3.473 Collecting pytest==8.4.1
+#5 3.475   Using cached pytest-8.4.1-py3-none-any.whl.metadata (7.7 kB)
+#5 3.667 Collecting pytest-xdist
+#5 3.668   Using cached pytest_xdist-3.8.0-py3-none-any.whl.metadata (3.0 kB)
+#5 3.866 Collecting pytest-mock
+#5 4.020   Downloading pytest_mock-3.17.0-py3-none-any.whl.metadata (3.9 kB)
+#5 4.160 Collecting pytest-timeout
+#5 4.162   Using cached pytest_timeout-2.4.0-py3-none-any.whl.metadata (20 kB)
+#5 4.335 Collecting pytest-cov
+#5 4.337   Using cached pytest_cov-7.1.0-py3-none-any.whl.metadata (32 kB)
+#5 4.685 Collecting pytest-test-utils
+#5 4.868   Downloading pytest_test_utils-0.1.0-py3-none-any.whl.metadata (987 bytes)
+#5 5.018 Collecting mock
+#5 5.139   Downloading mock-5.2.0-py3-none-any.whl.metadata (3.1 kB)
+#5 5.287 Collecting pytest-benchmark
+#5 5.399   Downloading pytest_benchmark-5.3.1-py3-none-any.whl.metadata (32 kB)
+#5 6.086 Collecting pytest-lazy-fixtures
+#5 6.196   Downloading pytest_lazy_fixtures-1.4.1-py3-none-any.whl.metadata (6.8 kB)
+#5 9.109 Collecting moto[s3]
+#5 9.252   Downloading moto-5.2.6-py3-none-any.whl.metadata (11 kB)
+#5 9.541 Collecting colorama>=0.3.9 (from dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 9.791   Downloading colorama-0.4.6-py2.py3-none-any.whl.metadata (17 kB)
+#5 10.40 Collecting configobj>=5.0.6 (from dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 10.68   Downloading configobj-5.0.9-py2.py3-none-any.whl.metadata (3.2 kB)
+#5 10.88 Collecting distro>=1.3 (from dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 11.01   Downloading distro-1.9.0-py3-none-any.whl.metadata (6.8 kB)
+#5 11.24 Collecting dpath<3,>=2.1.0 (from dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 11.44   Downloading dpath-2.2.0-py3-none-any.whl.metadata (15 kB)
+#5 12.44 Collecting dvc-data<3.12,>=3.10 (from dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 12.57   Downloading dvc_data-3.11.0-py3-none-any.whl.metadata (5.0 kB)
+#5 13.06 Collecting dvc-http>=2.29.0 (from dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 13.37   Downloading dvc_http-2.32.0-py3-none-any.whl.metadata (1.3 kB)
+#5 14.40 Collecting dvc-render<2,>=1.0.1 (from dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 14.82   Downloading dvc_render-1.0.2-py3-none-any.whl.metadata (5.4 kB)
+#5 15.35 Collecting dvc-studio-client<1,>=0.17.1 (from dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 15.74   Downloading dvc_studio_client-0.23.0-py3-none-any.whl.metadata (4.4 kB)
+#5 16.31 Collecting dvc-task<1,>=0.3.0 (from dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 16.54   Downloading dvc_task-0.40.2-py3-none-any.whl.metadata (10.0 kB)
+#5 17.12 Collecting flatten-dict<1,>=0.4.1 (from dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 17.66   Downloading flatten_dict-0.6.0-py3-none-any.whl.metadata (9.4 kB)
+#5 18.39 Collecting flufl.lock<8,>=5 (from dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 18.53   Downloading flufl.lock-7.1.1-py3-none-any.whl.metadata (3.3 kB)
+#5 18.82 Collecting funcy>=1.14 (from dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 18.92   Downloading funcy-2.1-py3-none-any.whl.metadata (6.3 kB)
+#5 19.43 Collecting grandalf<1,>=0.7 (from dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 19.74   Downloading grandalf-0.8-py3-none-any.whl.metadata (1.7 kB)
+#5 20.45 Collecting gto<2,>=1.6.0 (from dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 20.60   Downloading gto-1.10.1-py3-none-any.whl.metadata (4.8 kB)
+#5 20.92 Collecting hydra-core>=1.1 (from dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 21.26   Downloading hydra_core-1.3.8-py3-none-any.whl.metadata (5.7 kB)
+#5 22.03 Collecting iterative-telemetry>=0.0.7 (from dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 22.16   Downloading iterative_telemetry-0.0.10-py3-none-any.whl.metadata (4.1 kB)
+#5 22.95 Collecting networkx>=2.5 (from dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 23.10   Downloading networkx-3.7-py3-none-any.whl.metadata (6.7 kB)
+#5 23.55 Collecting packaging>=19 (from dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 23.55   Using cached packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+#5 23.67 Collecting pathspec>=0.10.3 (from dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 23.67   Using cached pathspec-1.1.1-py3-none-any.whl.metadata (14 kB)
+#5 24.29 Collecting platformdirs<4,>=3.1.1 (from dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 24.56   Downloading platformdirs-3.11.0-py3-none-any.whl.metadata (11 kB)
+#5 25.36 Collecting psutil>=5.8 (from dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 25.46   Downloading psutil-7.2.2-cp36-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl.metadata (22 kB)
+#5 25.99 Collecting pydot>=1.2.4 (from dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 26.10   Downloading pydot-4.0.1-py3-none-any.whl.metadata (11 kB)
+#5 26.74 Collecting pygtrie>=2.3.2 (from dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 26.96   Downloading pygtrie-2.6.2-py3-none-any.whl.metadata (12 kB)
+#5 27.14 Collecting pyparsing>=2.4.7 (from dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 27.14   Using cached pyparsing-3.3.3-py3-none-any.whl.metadata (5.9 kB)
+#5 28.12 Collecting requests>=2.22 (from dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 28.31   Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+#5 29.79 Collecting rich>=12 (from dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 30.07   Downloading rich-15.0.0-py3-none-any.whl.metadata (18 kB)
+#5 32.61 Collecting ruamel.yaml>=0.17.11 (from dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 32.77   Downloading ruamel_yaml-0.19.1-py3-none-any.whl.metadata (16 kB)
+#5 33.70 Collecting scmrepo<4,>=3 (from dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 33.93   Downloading scmrepo-3.6.2-py3-none-any.whl.metadata (4.8 kB)
+#5 34.12 Collecting shortuuid>=0.5 (from dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 34.45   Downloading shortuuid-1.0.13-py3-none-any.whl.metadata (5.8 kB)
+#5 35.89 Collecting shtab<2,>=1.3.4 (from dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 36.10   Downloading shtab-1.13.0-py3-none-any.whl.metadata (7.6 kB)
+#5 36.43 Collecting tabulate>=0.8.7 (from dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 36.64   Downloading tabulate-0.10.0-py3-none-any.whl.metadata (40 kB)
+#5 36.95 Collecting tomlkit>=0.11.1 (from dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 36.96   Using cached tomlkit-0.15.3-py3-none-any.whl.metadata (3.4 kB)
+#5 37.32 Collecting tqdm<5,>=4.63.1 (from dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 37.44   Downloading tqdm-4.70.1-py3-none-any.whl.metadata (57 kB)
+#5 38.24 WARNING: Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))': /simple/voluptuous/
+#5 44.81 Collecting voluptuous>=0.11.7 (from dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 46.15   Downloading voluptuous-0.16.0-py3-none-any.whl.metadata (20 kB)
+#5 46.42 Collecting zc.lockfile>=1.2.1 (from dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 46.57   Downloading zc_lockfile-4.1-py3-none-any.whl.metadata (6.8 kB)
+#5 46.81 Collecting iniconfig>=1 (from pytest==8.4.1)
+#5 46.81   Using cached iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+#5 46.93 Collecting pluggy<2,>=1.5 (from pytest==8.4.1)
+#5 46.94   Using cached pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+#5 47.09 Collecting pygments>=2.7.2 (from pytest==8.4.1)
+#5 47.09   Using cached pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+#5 47.65 Collecting dvc-azure<4,>=3.1.0 (from dvc[azure,gs,s3,ssh]==3.44.0)
+#5 47.84   Downloading dvc_azure-3.1.1-py3-none-any.whl.metadata (1.3 kB)
+#5 48.44 Collecting dvc-gs<4,>=3 (from dvc[azure,gs,s3,ssh]==3.44.0)
+#5 48.84   Downloading dvc_gs-3.1.0-py3-none-any.whl.metadata (1.3 kB)
+#5 49.30 Collecting dvc-s3<4,>=3 (from dvc[azure,gs,s3,ssh]==3.44.0)
+#5 49.42   Downloading dvc_s3-3.3.0-py3-none-any.whl.metadata (1.6 kB)
+#5 49.81 Collecting dvc-ssh<5,>=4 (from dvc[azure,gs,s3,ssh]==3.44.0)
+#5 49.96   Downloading dvc_ssh-4.3.0-py3-none-any.whl.metadata (1.4 kB)
+#5 50.17 Collecting execnet>=2.1 (from pytest-xdist)
+#5 50.17   Using cached execnet-2.1.2-py3-none-any.whl.metadata (2.9 kB)
+#5 50.57 Collecting coverage>=7.10.6 (from coverage[toml]>=7.10.6->pytest-cov)
+#5 50.57   Using cached coverage-7.17.5-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl.metadata (8.3 kB)
+#5 52.05 Collecting boto3>=1.9.201 (from moto[s3])
+#5 52.36   Downloading boto3-1.44.12-py3-none-any.whl.metadata (6.6 kB)
+#5 53.12 Collecting botocore!=1.35.45,!=1.35.46,>=1.20.88 (from moto[s3])
+#5 53.42   Downloading botocore-1.44.12-py3-none-any.whl.metadata (5.6 kB)
+#5 54.14 Collecting cryptography>=35.0.0 (from moto[s3])
+#5 54.38   Downloading cryptography-50.0.2-cp311-abi3-manylinux_2_34_aarch64.whl.metadata (4.4 kB)
+#5 54.55 Collecting xmltodict (from moto[s3])
+#5 54.75   Downloading xmltodict-1.0.4-py3-none-any.whl.metadata (14 kB)
+#5 54.99 Collecting werkzeug!=2.2.0,!=2.2.1,>=0.5 (from moto[s3])
+#5 55.10   Downloading werkzeug-3.1.9-py3-none-any.whl.metadata (4.1 kB)
+#5 55.69 Collecting responses!=0.25.5,>=0.15.0 (from moto[s3])
+#5 55.87   Downloading responses-0.26.3-py3-none-any.whl.metadata (48 kB)
+#5 56.17 Collecting PyYAML>=5.1 (from moto[s3])
+#5 56.17   Using cached pyyaml-6.0.4-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl.metadata (2.3 kB)
+#5 56.36 Collecting py-partiql-parser==0.6.3 (from moto[s3])
+#5 56.64   Downloading py_partiql_parser-0.6.3-py2.py3-none-any.whl.metadata (2.9 kB)
+#5 56.75 Collecting py-cpuinfo2>=10.1 (from pytest-benchmark)
+#5 56.87   Downloading py_cpuinfo2-10.1.1-py3-none-any.whl.metadata (7.5 kB)
+#5 57.39 Collecting jmespath<2.0.0,>=0.7.1 (from boto3>=1.9.201->moto[s3])
+#5 57.55   Downloading jmespath-1.1.0-py3-none-any.whl.metadata (7.6 kB)
+#5 57.88 Collecting s3transfer<0.20.0,>=0.19.0 (from boto3>=1.9.201->moto[s3])
+#5 58.00   Downloading s3transfer-0.19.3-py3-none-any.whl.metadata (1.7 kB)
+#5 58.35 Collecting python-dateutil<3.0.0,>=2.1 (from botocore!=1.35.45,!=1.35.46,>=1.20.88->moto[s3])
+#5 58.46   Downloading python_dateutil-2.9.0.post0-py2.py3-none-any.whl.metadata (8.4 kB)
+#5 58.71 Collecting urllib3!=2.2.0,<3,>=1.25.4 (from botocore!=1.35.45,!=1.35.46,>=1.20.88->moto[s3])
+#5 58.91   Downloading urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)
+#5 59.51 Collecting cffi>=2.0.0 (from cryptography>=35.0.0->moto[s3])
+#5 59.70   Downloading cffi-2.1.1-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.whl.metadata (2.5 kB)
+#5 60.11 Collecting adlfs>=2023.12.0 (from dvc-azure<4,>=3.1.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 60.28   Downloading adlfs-2026.8.0-py3-none-any.whl.metadata (7.6 kB)
+#5 60.56 Collecting azure-identity>=1.4.0 (from dvc-azure<4,>=3.1.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 61.01   Downloading azure_identity-1.27.0-py3-none-any.whl.metadata (96 kB)
+#5 61.41 Collecting knack (from dvc-azure<4,>=3.1.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 61.57   Downloading knack-0.14.0-py3-none-any.whl.metadata (5.4 kB)
+#5 61.81 Collecting dictdiffer>=0.8.1 (from dvc-data<3.12,>=3.10->dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 61.95   Downloading dictdiffer-0.10.0-py3-none-any.whl.metadata (2.9 kB)
+#5 62.19 Collecting dvc-objects<6,>=4.0.1 (from dvc-data<3.12,>=3.10->dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 62.33   Downloading dvc_objects-5.3.1-py3-none-any.whl.metadata (3.9 kB)
+#5 62.51 Collecting fsspec>=2024.2.0 (from dvc-data<3.12,>=3.10->dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 62.51   Using cached fsspec-2026.9.0-py3-none-any.whl.metadata (10 kB)
+#5 62.92 Collecting diskcache>=5.2.1 (from dvc-data<3.12,>=3.10->dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 63.05   Downloading diskcache-5.6.3-py3-none-any.whl.metadata (20 kB)
+#5 63.36 Collecting attrs>=21.3.0 (from dvc-data<3.12,>=3.10->dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 63.36   Using cached attrs-26.1.0-py3-none-any.whl.metadata (8.8 kB)
+#5 63.58 Collecting sqltrie<1,>=0.11.0 (from dvc-data<3.12,>=3.10->dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 63.80   Downloading sqltrie-0.11.3-py3-none-any.whl.metadata (3.5 kB)
+#5 64.21 Collecting gcsfs>=2022.11.0 (from dvc-gs<4,>=3->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 64.50   Downloading gcsfs-2026.10.1-py3-none-any.whl.metadata (4.6 kB)
+#5 64.72 Collecting aiohttp-retry>=2.5.0 (from dvc-http>=2.29.0->dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 64.85   Downloading aiohttp_retry-2.9.1-py3-none-any.whl.metadata (8.8 kB)
+#5 65.35 Collecting s3fs>=2024.12.0 (from dvc-s3<4,>=3->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 65.54   Downloading s3fs-2026.9.0-py3-none-any.whl.metadata (1.2 kB)
+#5 65.84 Collecting aiobotocore>=2.5.0 (from dvc-s3<4,>=3->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 66.04   Downloading aiobotocore-3.10.0-py3-none-any.whl.metadata (32 kB)
+#5 66.33 Collecting sshfs>=2023.4.1 (from sshfs[bcrypt]>=2023.4.1->dvc-ssh<5,>=4->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 66.55   Downloading sshfs-2026.11.0-py3-none-any.whl.metadata (4.2 kB)
+#5 67.25 Collecting dulwich (from dvc-studio-client<1,>=0.17.1->dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 67.62   Downloading dulwich-1.2.22-cp312-cp312-manylinux_2_28_aarch64.whl.metadata (6.2 kB)
+#5 68.03 Collecting celery<6,>=5.3.0 (from dvc-task<1,>=0.3.0->dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 68.16   Downloading celery-5.7.0-py3-none-any.whl.metadata (23 kB)
+#5 68.54 Collecting kombu<6,>=5.3.0 (from dvc-task<1,>=0.3.0->dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 68.68   Downloading kombu-5.7.0-py3-none-any.whl.metadata (17 kB)
+#5 69.01 Collecting atpublic>=2.3 (from flufl.lock<8,>=5->dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 69.66   Downloading atpublic-9.0.0-py3-none-any.whl.metadata (2.6 kB)
+#5 69.85 Collecting click<9,>=8.2 (from gto<2,>=1.6.0->dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 69.85   Using cached click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+#5 70.01 Collecting entrypoints (from gto<2,>=1.6.0->dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 70.15   Downloading entrypoints-0.4.2-py3-none-any.whl.metadata (2.6 kB)
+#5 70.49 Collecting pydantic>=2 (from gto<2,>=1.6.0->dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 70.65   Downloading pydantic-2.14.4-py3-none-any.whl.metadata (143 kB)
+#5 70.97 Collecting pydantic-settings>=2 (from gto<2,>=1.6.0->dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 71.09   Downloading pydantic_settings-2.16.3-py3-none-any.whl.metadata (4.0 kB)
+#5 71.30 Collecting semver>=2.13.0 (from gto<2,>=1.6.0->dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 71.45   Downloading semver-3.2.0-py3-none-any.whl.metadata (5.1 kB)
+#5 71.76 Collecting omegaconf<2.4,>=2.2 (from hydra-core>=1.1->dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 71.88   Downloading omegaconf-2.3.1-py3-none-any.whl.metadata (4.5 kB)
+#5 72.07 Collecting antlr4-python3-runtime==4.9.* (from hydra-core>=1.1->dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 72.27   Downloading antlr4-python3-runtime-4.9.3.tar.gz (117 kB)
+#5 72.83   Installing build dependencies: started
+#5 74.01   Installing build dependencies: finished with status 'done'
+#5 74.01   Getting requirements to build wheel: started
+#5 74.11   Getting requirements to build wheel: finished with status 'done'
+#5 74.12   Preparing metadata (pyproject.toml): started
+#5 74.21   Preparing metadata (pyproject.toml): finished with status 'done'
+#5 74.37 Collecting appdirs (from iterative-telemetry>=0.0.7->dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 74.62   Downloading appdirs-1.4.4-py2.py3-none-any.whl.metadata (9.0 kB)
+#5 74.89 Collecting filelock (from iterative-telemetry>=0.0.7->dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 75.01   Downloading filelock-4.3.1-py3-none-any.whl.metadata (2.3 kB)
+#5 75.68 Collecting charset_normalizer<4,>=2 (from requests>=2.22->dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 75.84   Downloading charset_normalizer-3.5.3-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl.metadata (43 kB)
+#5 76.04 Collecting idna<4,>=2.5 (from requests>=2.22->dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 76.25   Downloading idna-3.20-py3-none-any.whl.metadata (7.2 kB)
+#5 76.41 Collecting certifi>=2023.5.7 (from requests>=2.22->dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 76.41   Using cached certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+#5 76.57 Collecting markdown-it-py>=2.2.0 (from rich>=12->dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 76.78   Downloading markdown_it_py-4.3.0-py3-none-any.whl.metadata (7.9 kB)
+#5 77.01 Collecting gitpython>3 (from scmrepo<4,>=3->dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 77.26   Downloading gitpython-3.2.1-py3-none-any.whl.metadata (13 kB)
+#5 77.85 Collecting pygit2>=1.14.0 (from scmrepo<4,>=3->dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 77.96   Downloading pygit2-1.21.0-cp312-cp312-manylinux_2_26_aarch64.manylinux_2_28_aarch64.whl.metadata (3.7 kB)
+#5 78.28 Collecting asyncssh<3,>=2.13.1 (from scmrepo<4,>=3->dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 78.43   Downloading asyncssh-2.24.1-py3-none-any.whl.metadata (9.8 kB)
+#5 78.67 Collecting markupsafe>=2.1.1 (from werkzeug!=2.2.0,!=2.2.1,>=0.5->moto[s3])
+#5 78.68   Using cached markupsafe-3.0.4-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl.metadata (2.7 kB)
+#5 79.17 Collecting azure-core<2.0.0,>=1.28.0 (from adlfs>=2023.12.0->dvc-azure<4,>=3.1.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 79.29   Downloading azure_core-1.41.0-py3-none-any.whl.metadata (49 kB)
+#5 80.15 Collecting azure-storage-blob>=12.17.0 (from azure-storage-blob[aio]>=12.17.0->adlfs>=2023.12.0->dvc-azure<4,>=3.1.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 80.32   Downloading azure_storage_blob-12.31.1-py3-none-any.whl.metadata (26 kB)
+#5 81.73 Collecting aiohttp<4.0.0,>=3.14.0 (from aiobotocore>=2.5.0->dvc-s3<4,>=3->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 82.09   Downloading aiohttp-3.14.5-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl.metadata (8.3 kB)
+#5 82.24 Collecting aioitertools<1.0.0,>=0.5.1 (from aiobotocore>=2.5.0->dvc-s3<4,>=3->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 82.38   Downloading aioitertools-0.13.0-py3-none-any.whl.metadata (3.3 kB)
+#5 82.50 INFO: pip is looking at multiple versions of aiobotocore to determine which version is compatible with other requirements. This could take a while.
+#5 82.50 Collecting aiobotocore>=2.5.0 (from dvc-s3<4,>=3->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 82.60   Downloading aiobotocore-3.9.2-py3-none-any.whl.metadata (32 kB)
+#5 83.22   Downloading aiobotocore-3.9.1-py3-none-any.whl.metadata (31 kB)
+#5 83.57   Downloading aiobotocore-3.9.0-py3-none-any.whl.metadata (30 kB)
+#5 83.77   Downloading aiobotocore-3.8.0-py3-none-any.whl.metadata (29 kB)
+#5 83.95   Downloading aiobotocore-3.7.0-py3-none-any.whl.metadata (28 kB)
+#5 84.13   Downloading aiobotocore-3.6.0-py3-none-any.whl.metadata (27 kB)
+#5 84.30   Downloading aiobotocore-3.5.0-py3-none-any.whl.metadata (27 kB)
+#5 84.44 INFO: pip is still looking at multiple versions of aiobotocore to determine which version is compatible with other requirements. This could take a while.
+#5 84.63   Downloading aiobotocore-3.4.0-py3-none-any.whl.metadata (27 kB)
+#5 84.96   Downloading aiobotocore-3.3.0-py3-none-any.whl.metadata (26 kB)
+#5 85.38   Downloading aiobotocore-3.2.1-py3-none-any.whl.metadata (26 kB)
+#5 85.82   Downloading aiobotocore-3.2.0-py3-none-any.whl.metadata (26 kB)
+#5 86.13   Downloading aiobotocore-3.1.3-py3-none-any.whl.metadata (26 kB)
+#5 86.29 INFO: This is taking longer than usual. You might need to provide the dependency resolver with stricter constraints to reduce runtime. See https://pip.pypa.io/warnings/backtracking for guidance. If you want to abort this run, press Ctrl + C.
+#5 86.46   Downloading aiobotocore-3.1.2-py3-none-any.whl.metadata (26 kB)
+#5 86.73   Downloading aiobotocore-3.1.1-py3-none-any.whl.metadata (26 kB)
+#5 86.97   Downloading aiobotocore-3.1.0-py3-none-any.whl.metadata (26 kB)
+#5 87.48   Downloading aiobotocore-3.0.0-py3-none-any.whl.metadata (25 kB)
+#5 87.91   Downloading aiobotocore-2.26.0-py3-none-any.whl.metadata (25 kB)
+#5 88.19   Downloading aiobotocore-2.25.2-py3-none-any.whl.metadata (25 kB)
+#5 88.45   Downloading aiobotocore-2.25.1-py3-none-any.whl.metadata (25 kB)
+#5 89.02   Downloading aiobotocore-2.25.0-py3-none-any.whl.metadata (25 kB)
+#5 89.51   Downloading aiobotocore-2.24.3-py3-none-any.whl.metadata (25 kB)
+#5 90.04   Downloading aiobotocore-2.24.2-py3-none-any.whl.metadata (25 kB)
+#5 90.52   Downloading aiobotocore-2.24.1-py3-none-any.whl.metadata (25 kB)
+#5 90.76   Downloading aiobotocore-2.24.0-py3-none-any.whl.metadata (25 kB)
+#5 91.44   Downloading aiobotocore-2.23.2-py3-none-any.whl.metadata (25 kB)
+#5 91.81   Downloading aiobotocore-2.23.1-py3-none-any.whl.metadata (25 kB)
+#5 92.10   Downloading aiobotocore-2.23.0-py3-none-any.whl.metadata (24 kB)
+#5 92.51   Downloading aiobotocore-2.22.0-py3-none-any.whl.metadata (24 kB)
+#5 92.86   Downloading aiobotocore-2.21.1-py3-none-any.whl.metadata (24 kB)
+#5 93.14   Downloading aiobotocore-2.21.0-py3-none-any.whl.metadata (24 kB)
+#5 93.34   Downloading aiobotocore-2.20.0-py3-none-any.whl.metadata (23 kB)
+#5 93.82   Downloading aiobotocore-2.19.0-py3-none-any.whl.metadata (23 kB)
+#5 94.18   Downloading aiobotocore-2.18.0-py3-none-any.whl.metadata (23 kB)
+#5 94.54   Downloading aiobotocore-2.17.0-py3-none-any.whl.metadata (23 kB)
+#5 94.79   Downloading aiobotocore-2.16.1-py3-none-any.whl.metadata (23 kB)
+#5 95.15   Downloading aiobotocore-2.16.0-py3-none-any.whl.metadata (23 kB)
+#5 95.49   Downloading aiobotocore-2.15.2-py3-none-any.whl.metadata (23 kB)
+#5 95.78   Downloading aiobotocore-2.15.1-py3-none-any.whl.metadata (23 kB)
+#5 96.35   Downloading aiobotocore-2.15.0-py3-none-any.whl.metadata (23 kB)
+#5 96.87   Downloading aiobotocore-2.14.0-py3-none-any.whl.metadata (23 kB)
+#5 97.35   Downloading aiobotocore-2.13.3-py3-none-any.whl.metadata (22 kB)
+#5 97.63   Downloading aiobotocore-2.13.2-py3-none-any.whl.metadata (22 kB)
+#5 98.01   Downloading aiobotocore-2.13.1-py3-none-any.whl.metadata (22 kB)
+#5 98.35   Downloading aiobotocore-2.13.0-py3-none-any.whl.metadata (21 kB)
+#5 98.62   Downloading aiobotocore-2.12.4-py3-none-any.whl.metadata (21 kB)
+#5 98.75   Downloading aiobotocore-2.12.3-py3-none-any.whl.metadata (21 kB)
+#5 98.98   Downloading aiobotocore-2.12.2-py3-none-any.whl.metadata (21 kB)
+#5 99.24   Downloading aiobotocore-2.12.1-py3-none-any.whl.metadata (21 kB)
+#5 99.59   Downloading aiobotocore-2.12.0-py3-none-any.whl.metadata (21 kB)
+#5 99.84   Downloading aiobotocore-2.11.2-py3-none-any.whl.metadata (21 kB)
+#5 100.1   Downloading aiobotocore-2.11.1-py3-none-any.whl.metadata (21 kB)
+#5 100.5   Downloading aiobotocore-2.11.0-py3-none-any.whl.metadata (21 kB)
+#5 100.8   Downloading aiobotocore-2.10.0-py3-none-any.whl.metadata (20 kB)
+#5 101.1   Downloading aiobotocore-2.9.1-py3-none-any.whl.metadata (20 kB)
+#5 101.4   Downloading aiobotocore-2.9.0-py3-none-any.whl.metadata (20 kB)
+#5 101.5   Downloading aiobotocore-2.8.0-py3-none-any.whl.metadata (20 kB)
+#5 101.8   Downloading aiobotocore-2.7.0-py3-none-any.whl.metadata (20 kB)
+#5 102.1   Downloading aiobotocore-2.6.0-py3-none-any.whl.metadata (19 kB)
+#5 102.3   Downloading aiobotocore-2.5.4-py3-none-any.whl.metadata (19 kB)
+#5 102.6   Downloading aiobotocore-2.5.3-py3-none-any.whl.metadata (19 kB)
+#5 103.4   Downloading aiobotocore-2.5.2-py3-none-any.whl.metadata (19 kB)
+#5 103.8   Downloading aiobotocore-2.5.1-py3-none-any.whl.metadata (19 kB)
+#5 104.4   Downloading aiobotocore-2.5.0-py3-none-any.whl.metadata (19 kB)
+#5 104.7 Collecting dvc-s3<4,>=3 (from dvc[azure,gs,s3,ssh]==3.44.0)
+#5 104.8   Downloading dvc_s3-3.2.2-py3-none-any.whl.metadata (1.5 kB)
+#5 105.0   Downloading dvc_s3-3.2.1-py3-none-any.whl.metadata (1.5 kB)
+#5 105.5   Downloading dvc_s3-3.2.0-py3-none-any.whl.metadata (1.4 kB)
+#5 106.2   Downloading dvc_s3-3.1.0-py3-none-any.whl.metadata (1.4 kB)
+#5 106.3   Downloading dvc_s3-3.0.1-py3-none-any.whl.metadata (2.3 kB)
+#5 106.8   Downloading dvc_s3-3.0.0-py3-none-any.whl.metadata (2.3 kB)
+#5 106.8 Collecting boto3>=1.9.201 (from moto[s3])
+#5 106.9   Downloading boto3-1.44.11-py3-none-any.whl.metadata (6.6 kB)
+#5 112.1   Downloading boto3-1.44.10-py3-none-any.whl.metadata (6.6 kB)
+#5 117.1   Downloading boto3-1.44.9-py3-none-any.whl.metadata (6.6 kB)
+#5 122.2   Downloading boto3-1.44.8-py3-none-any.whl.metadata (6.6 kB)
+#5 125.0   Downloading boto3-1.44.7-py3-none-any.whl.metadata (6.6 kB)
+#5 130.0   Downloading boto3-1.44.6-py3-none-any.whl.metadata (6.6 kB)
+#5 135.6   Downloading boto3-1.44.5-py3-none-any.whl.metadata (6.6 kB)
+#5 139.6   Downloading boto3-1.44.4-py3-none-any.whl.metadata (6.6 kB)
+#5 144.7   Downloading boto3-1.44.3-py3-none-any.whl.metadata (6.6 kB)
+#5 147.4   Downloading boto3-1.44.2-py3-none-any.whl.metadata (6.6 kB)
+#5 152.6   Downloading boto3-1.44.1-py3-none-any.whl.metadata (6.6 kB)
+#5 157.6   Downloading boto3-1.44.0-py3-none-any.whl.metadata (6.6 kB)
+#5 163.3   Downloading boto3-1.43.127-py3-none-any.whl.metadata (6.6 kB)
+#5 163.5 Collecting botocore!=1.35.45,!=1.35.46,>=1.20.88 (from moto[s3])
+#5 163.6   Downloading botocore-1.43.127-py3-none-any.whl.metadata (5.6 kB)
+#5 168.6 Collecting boto3>=1.9.201 (from moto[s3])
+#5 168.7   Downloading boto3-1.43.126-py3-none-any.whl.metadata (6.6 kB)
+#5 173.5   Downloading boto3-1.43.125-py3-none-any.whl.metadata (6.6 kB)
+#5 178.5   Downloading boto3-1.43.124-py3-none-any.whl.metadata (6.6 kB)
+#5 182.7   Downloading boto3-1.43.123-py3-none-any.whl.metadata (6.6 kB)
+#5 185.3   Downloading boto3-1.43.122-py3-none-any.whl.metadata (6.6 kB)
+#5 188.2   Downloading boto3-1.43.121-py3-none-any.whl.metadata (6.6 kB)
+#5 193.5   Downloading boto3-1.43.120-py3-none-any.whl.metadata (6.6 kB)
+#5 198.2   Downloading boto3-1.43.119-py3-none-any.whl.metadata (6.6 kB)
+#5 202.8   Downloading boto3-1.43.118-py3-none-any.whl.metadata (6.6 kB)
+#5 209.5   Downloading boto3-1.43.117-py3-none-any.whl.metadata (6.6 kB)
+#5 209.7 Collecting botocore!=1.35.45,!=1.35.46,>=1.20.88 (from moto[s3])
+#5 209.9   Downloading botocore-1.43.117-py3-none-any.whl.metadata (5.6 kB)
+#5 211.6 Collecting multidict<8.0.0,>=6.0.0 (from aiobotocore>=2.5.0->dvc-s3<4,>=3->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 212.1   Downloading multidict-7.2.1-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl.metadata (6.1 kB)
+#5 212.5 Collecting wrapt<3.0.0,>=1.10.10 (from aiobotocore>=2.5.0->dvc-s3<4,>=3->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 212.5   Using cached wrapt-2.5.2-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl.metadata (7.6 kB)
+#5 213.0 Collecting typing_extensions>=4.0.0 (from asyncssh<3,>=2.13.1->scmrepo<4,>=3->dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 213.0   Using cached typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+#5 213.2 Collecting msal>=1.39.0 (from azure-identity>=1.4.0->dvc-azure<4,>=3.1.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 213.4   Downloading msal-1.39.0-py3-none-any.whl.metadata (11 kB)
+#5 213.5 Collecting msal-extensions>=1.2.0 (from azure-identity>=1.4.0->dvc-azure<4,>=3.1.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 213.6   Downloading msal_extensions-1.3.1-py3-none-any.whl.metadata (7.8 kB)
+#5 214.0 Collecting billiard>=4.3.2 (from celery<6,>=5.3.0->dvc-task<1,>=0.3.0->dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 214.1   Downloading billiard-4.3.2-py3-none-any.whl.metadata (5.0 kB)
+#5 214.7 Collecting vine<6.0,>=5.1.0 (from celery<6,>=5.3.0->dvc-task<1,>=0.3.0->dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 214.8   Downloading vine-5.1.0-py3-none-any.whl.metadata (2.7 kB)
+#5 215.1 Collecting click-didyoumean>=0.3.1 (from celery<6,>=5.3.0->dvc-task<1,>=0.3.0->dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 215.2   Downloading click_didyoumean-0.3.1-py3-none-any.whl.metadata (3.9 kB)
+#5 215.4 Collecting click-repl>=0.4.1 (from celery<6,>=5.3.0->dvc-task<1,>=0.3.0->dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 215.5   Downloading click_repl-0.4.1-py3-none-any.whl.metadata (3.7 kB)
+#5 215.7 Collecting click-plugins>=1.1.1.2 (from celery<6,>=5.3.0->dvc-task<1,>=0.3.0->dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 216.0   Downloading click_plugins-1.1.1.2-py2.py3-none-any.whl.metadata (6.5 kB)
+#5 216.2 Collecting tzlocal (from celery<6,>=5.3.0->dvc-task<1,>=0.3.0->dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 216.7   Downloading tzlocal-5.4.5-py3-none-any.whl.metadata (7.7 kB)
+#5 217.3 Collecting six>=1.5 (from python-dateutil<3.0.0,>=2.1->botocore!=1.35.45,!=1.35.46,>=1.20.88->moto[s3])
+#5 217.6   Downloading six-1.17.0-py2.py3-none-any.whl.metadata (1.7 kB)
+#5 218.0 Collecting pycparser (from cffi>=2.0.0->cryptography>=35.0.0->moto[s3])
+#5 218.2   Downloading pycparser-3.12-py3-none-any.whl.metadata (9.7 kB)
+#5 218.7 Collecting decorator>4.1.2 (from gcsfs>=2022.11.0->dvc-gs<4,>=3->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 218.7   Using cached decorator-5.3.2-py3-none-any.whl.metadata (4.1 kB)
+#5 218.9 Collecting google-auth-oauthlib (from gcsfs>=2022.11.0->dvc-gs<4,>=3->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 219.0   Downloading google_auth_oauthlib-1.5.0-py3-none-any.whl.metadata (2.6 kB)
+#5 219.8 Collecting google-auth>=1.2 (from gcsfs>=2022.11.0->dvc-gs<4,>=3->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 220.0   Downloading google_auth-2.63.1-py3-none-any.whl.metadata (6.0 kB)
+#5 220.5 Collecting google-cloud-storage-control (from gcsfs>=2022.11.0->dvc-gs<4,>=3->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 220.8   Downloading google_cloud_storage_control-1.17.0-py3-none-any.whl.metadata (9.8 kB)
+#5 221.1 Collecting google-cloud-storage>=3.14.1 (from gcsfs>=2022.11.0->dvc-gs<4,>=3->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 221.4   Downloading google_cloud_storage-3.17.2-py3-none-any.whl.metadata (14 kB)
+#5 221.7 Collecting gitdb<5,>=4.0.1 (from gitpython>3->scmrepo<4,>=3->dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 221.9   Downloading gitdb-4.0.12-py3-none-any.whl.metadata (1.2 kB)
+#5 222.3 Collecting amqp>=5.4.2 (from kombu<6,>=5.3.0->dvc-task<1,>=0.3.0->dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 222.5   Downloading amqp-5.4.2-py3-none-any.whl.metadata (9.4 kB)
+#5 222.7 Collecting mdurl~=0.1 (from markdown-it-py>=2.2.0->rich>=12->dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 222.9   Downloading mdurl-0.1.2-py3-none-any.whl.metadata (1.6 kB)
+#5 223.1 Collecting annotated-types>=0.6.0 (from pydantic>=2->gto<2,>=1.6.0->dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 223.3   Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+#5 225.0 Collecting pydantic-core==2.50.5 (from pydantic>=2->gto<2,>=1.6.0->dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 225.3   Downloading pydantic_core-2.50.5-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.whl.metadata (6.6 kB)
+#5 225.5 Collecting typing-inspection>=0.4.4 (from pydantic>=2->gto<2,>=1.6.0->dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 225.7   Downloading typing_inspection-0.4.5-py3-none-any.whl.metadata (2.6 kB)
+#5 225.9 Collecting python-dotenv>=1.2.2 (from pydantic-settings>=2->gto<2,>=1.6.0->dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 225.9   Using cached python_dotenv-1.2.4-py3-none-any.whl.metadata (29 kB)
+#5 227.2 Collecting orjson (from sqltrie<1,>=0.11.0->dvc-data<3.12,>=3.10->dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 227.4   Downloading orjson-3.13.0-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl.metadata (42 kB)
+#5 228.0 Collecting argcomplete (from knack->dvc-azure<4,>=3.1.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 228.1   Downloading argcomplete-3.8.0-py3-none-any.whl.metadata (16 kB)
+#5 228.5 Collecting aiohappyeyeballs>=2.5.0 (from aiohttp<4.0.0,>=3.14.0->aiobotocore>=2.5.0->dvc-s3<4,>=3->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 228.8   Downloading aiohappyeyeballs-2.7.1-py3-none-any.whl.metadata (5.9 kB)
+#5 229.0 Collecting aiosignal>=1.4.0 (from aiohttp<4.0.0,>=3.14.0->aiobotocore>=2.5.0->dvc-s3<4,>=3->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 229.1   Downloading aiosignal-1.4.0-py3-none-any.whl.metadata (3.7 kB)
+#5 229.6 Collecting frozenlist>=1.1.1 (from aiohttp<4.0.0,>=3.14.0->aiobotocore>=2.5.0->dvc-s3<4,>=3->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 229.8   Downloading frozenlist-1.8.0-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl.metadata (20 kB)
+#5 230.2 Collecting propcache>=0.2.0 (from aiohttp<4.0.0,>=3.14.0->aiobotocore>=2.5.0->dvc-s3<4,>=3->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 230.3   Downloading propcache-0.5.4-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl.metadata (25 kB)
+#5 231.6 Collecting yarl<2.0,>=1.25.1 (from aiohttp<4.0.0,>=3.14.0->aiobotocore>=2.5.0->dvc-s3<4,>=3->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 231.8   Downloading yarl-1.25.1-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl.metadata (111 kB)
+#5 232.3 Collecting isodate>=0.6.1 (from azure-storage-blob>=12.17.0->azure-storage-blob[aio]>=12.17.0->adlfs>=2023.12.0->dvc-azure<4,>=3.1.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 232.5   Downloading isodate-0.7.2-py3-none-any.whl.metadata (11 kB)
+#5 232.8 Collecting prompt_toolkit>=3.0.36 (from click-repl>=0.4.1->celery<6,>=5.3.0->dvc-task<1,>=0.3.0->dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 233.2   Downloading prompt_toolkit-3.0.53-py3-none-any.whl.metadata (6.4 kB)
+#5 233.7 Collecting smmap<6,>=3.0.1 (from gitdb<5,>=4.0.1->gitpython>3->scmrepo<4,>=3->dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 234.3   Downloading smmap-5.0.3-py3-none-any.whl.metadata (4.6 kB)
+#5 234.5 Collecting pyasn1-modules>=0.2.1 (from google-auth>=1.2->gcsfs>=2022.11.0->dvc-gs<4,>=3->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 234.7   Downloading pyasn1_modules-0.4.2-py3-none-any.whl.metadata (3.5 kB)
+#5 235.1 Collecting google-api-core<3.0.0,>=2.27.0 (from google-cloud-storage>=3.14.1->gcsfs>=2022.11.0->dvc-gs<4,>=3->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 235.3   Downloading google_api_core-2.44.0-py3-none-any.whl.metadata (3.2 kB)
+#5 235.5 Collecting google-cloud-core<3.0.0,>=2.4.2 (from google-cloud-storage>=3.14.1->gcsfs>=2022.11.0->dvc-gs<4,>=3->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 235.7   Downloading google_cloud_core-2.8.0-py3-none-any.whl.metadata (2.9 kB)
+#5 235.8 Collecting google-resumable-media<3.0.0,>=2.7.2 (from google-cloud-storage>=3.14.1->gcsfs>=2022.11.0->dvc-gs<4,>=3->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 236.0   Downloading google_resumable_media-2.11.0-py3-none-any.whl.metadata (2.3 kB)
+#5 236.3 Collecting google-crc32c<2.0.0,>=1.6.0 (from google-cloud-storage>=3.14.1->gcsfs>=2022.11.0->dvc-gs<4,>=3->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 236.5   Downloading google_crc32c-1.9.0-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.whl.metadata (2.2 kB)
+#5 236.8 Collecting PyJWT<3,>=1.0.0 (from PyJWT[crypto]<3,>=1.0.0->msal>=1.39.0->azure-identity>=1.4.0->dvc-azure<4,>=3.1.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 237.0   Downloading pyjwt-2.15.1-py3-none-any.whl.metadata (3.5 kB)
+#5 237.5 Collecting bcrypt>=3.1.3 (from asyncssh[bcrypt]; extra == "bcrypt"->sshfs[bcrypt]>=2023.4.1->dvc-ssh<5,>=4->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 237.8   Downloading bcrypt-5.0.0-cp39-abi3-manylinux_2_34_aarch64.whl.metadata (10 kB)
+#5 238.1 Collecting requests-oauthlib>=0.7.0 (from google-auth-oauthlib->gcsfs>=2022.11.0->dvc-gs<4,>=3->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 238.3   Downloading requests_oauthlib-2.0.0-py2.py3-none-any.whl.metadata (11 kB)
+#5 239.7 Collecting grpcio<2.0.0,>=1.59.0 (from google-cloud-storage-control->gcsfs>=2022.11.0->dvc-gs<4,>=3->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 240.1   Downloading grpcio-1.85.4-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.whl.metadata (3.8 kB)
+#5 240.4 Collecting proto-plus<2.0.0,>=1.26.1 (from google-cloud-storage-control->gcsfs>=2022.11.0->dvc-gs<4,>=3->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 240.6   Downloading proto_plus-1.29.0-py3-none-any.whl.metadata (2.2 kB)
+#5 241.5 Collecting protobuf<8.0.0,>=6.33.5 (from google-cloud-storage-control->gcsfs>=2022.11.0->dvc-gs<4,>=3->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 241.7   Downloading protobuf-7.36.2-cp310-abi3-manylinux2014_aarch64.whl.metadata (595 bytes)
+#5 241.9 Collecting grpc-google-iam-v1<1.0.0,>=0.14.2 (from google-cloud-storage-control->gcsfs>=2022.11.0->dvc-gs<4,>=3->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 242.1   Downloading grpc_google_iam_v1-0.14.6-py3-none-any.whl.metadata (8.9 kB)
+#5 242.5 Collecting googleapis-common-protos<2.0.0,>=1.69.2 (from google-api-core<3.0.0,>=2.27.0->google-cloud-storage>=3.14.1->gcsfs>=2022.11.0->dvc-gs<4,>=3->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 242.7   Downloading googleapis_common_protos-1.76.0-py3-none-any.whl.metadata (8.5 kB)
+#5 243.0 Collecting opentelemetry-api<2.0.0,>=1.44.0 (from google-api-core<3.0.0,>=2.27.0->google-cloud-storage>=3.14.1->gcsfs>=2022.11.0->dvc-gs<4,>=3->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 243.2   Downloading opentelemetry_api-1.45.2-py3-none-any.whl.metadata (1.4 kB)
+#5 243.5 Collecting grpcio-status<2.0.0,>=1.59.0 (from google-api-core[grpc]<3.0.0,>=2.28.0->google-cloud-storage-control->gcsfs>=2022.11.0->dvc-gs<4,>=3->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 243.8   Downloading grpcio_status-1.85.4-py3-none-any.whl.metadata (1.3 kB)
+#5 244.0 Collecting wcwidth>=0.1.4 (from prompt_toolkit>=3.0.36->click-repl>=0.4.1->celery<6,>=5.3.0->dvc-task<1,>=0.3.0->dvc==3.44.0->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 244.3   Downloading wcwidth-0.9.5-cp310-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl.metadata (26 kB)
+#5 244.7 Collecting pyasn1<0.7.0,>=0.6.1 (from pyasn1-modules>=0.2.1->google-auth>=1.2->gcsfs>=2022.11.0->dvc-gs<4,>=3->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 245.0   Downloading pyasn1-0.6.5-py3-none-any.whl.metadata (8.4 kB)
+#5 245.4 Collecting oauthlib>=3.0.0 (from requests-oauthlib>=0.7.0->google-auth-oauthlib->gcsfs>=2022.11.0->dvc-gs<4,>=3->dvc[azure,gs,s3,ssh]==3.44.0)
+#5 245.5   Downloading oauthlib-4.0.1-py3-none-any.whl.metadata (8.6 kB)
+#5 246.1 Downloading dvc-3.44.0-py3-none-any.whl (442 kB)
+#5 246.8 Using cached pytest-8.4.1-py3-none-any.whl (365 kB)
+#5 246.8 Using cached pytest_xdist-3.8.0-py3-none-any.whl (46 kB)
+#5 247.0 Downloading pytest_mock-3.17.0-py3-none-any.whl (11 kB)
+#5 247.0 Using cached pytest_timeout-2.4.0-py3-none-any.whl (14 kB)
+#5 247.0 Using cached pytest_cov-7.1.0-py3-none-any.whl (22 kB)
+#5 247.2 Downloading pytest_test_utils-0.1.0-py3-none-any.whl (11 kB)
+#5 247.5 Downloading py_partiql_parser-0.6.3-py2.py3-none-any.whl (23 kB)
+#5 247.7 Downloading mock-5.2.0-py3-none-any.whl (31 kB)
+#5 247.9 Downloading pytest_benchmark-5.3.1-py3-none-any.whl (49 kB)
+#5 248.2 Downloading pytest_lazy_fixtures-1.4.1-py3-none-any.whl (10 kB)
+#5 248.6 Downloading boto3-1.43.117-py3-none-any.whl (140 kB)
+#5 249.1 Downloading moto-5.2.6-py3-none-any.whl (7.7 MB)
+#5 257.6    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.7/7.7 MB 924.4 kB/s eta 0:00:00
+#5 257.8 Downloading colorama-0.4.6-py2.py3-none-any.whl (25 kB)
+#5 258.1 Downloading configobj-5.0.9-py2.py3-none-any.whl (35 kB)
+#5 258.1 Using cached coverage-7.17.5-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (266 kB)
+#5 258.2 Downloading cryptography-50.0.2-cp311-abi3-manylinux_2_34_aarch64.whl (4.7 MB)
+#5 262.2    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.7/4.7 MB 1.2 MB/s eta 0:00:00
+#5 262.6 Downloading distro-1.9.0-py3-none-any.whl (20 kB)
+#5 263.0 Downloading dpath-2.2.0-py3-none-any.whl (17 kB)
+#5 263.3 Downloading dvc_azure-3.1.1-py3-none-any.whl (13 kB)
+#5 263.8 Downloading dvc_data-3.11.0-py3-none-any.whl (71 kB)
+#5 264.0 Downloading dvc_gs-3.1.0-py3-none-any.whl (11 kB)
+#5 264.3 Downloading dvc_http-2.32.0-py3-none-any.whl (12 kB)
+#5 264.5 Downloading dvc_render-1.0.2-py3-none-any.whl (22 kB)
+#5 264.6 Downloading dvc_s3-3.3.0-py3-none-any.whl (14 kB)
+#5 264.8 Downloading aiobotocore-3.10.0-py3-none-any.whl (102 kB)
+#5 265.0 Downloading botocore-1.43.117-py3-none-any.whl (16.1 MB)
+#5 277.1    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.1/16.1 MB 1.3 MB/s eta 0:00:00
+#5 277.3 Downloading dvc_ssh-4.3.0-py3-none-any.whl (16 kB)
+#5 277.5 Downloading dvc_studio_client-0.23.0-py3-none-any.whl (16 kB)
+#5 277.7 Downloading dvc_task-0.40.2-py3-none-any.whl (21 kB)
+#5 277.7 Using cached execnet-2.1.2-py3-none-any.whl (40 kB)
+#5 277.8 Downloading flatten_dict-0.6.0-py3-none-any.whl (11 kB)
+#5 278.0 Downloading flufl.lock-7.1.1-py3-none-any.whl (11 kB)
+#5 278.1 Downloading funcy-2.1-py3-none-any.whl (29 kB)
+#5 278.3 Downloading grandalf-0.8-py3-none-any.whl (41 kB)
+#5 278.6 Downloading gto-1.10.1-py3-none-any.whl (45 kB)
+#5 278.9 Downloading hydra_core-1.3.8-py3-none-any.whl (168 kB)
+#5 279.2 Using cached iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+#5 279.6 Downloading iterative_telemetry-0.0.10-py3-none-any.whl (10 kB)
+#5 279.9 Downloading networkx-3.7-py3-none-any.whl (2.1 MB)
+#5 281.1    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.1/2.1 MB 1.9 MB/s eta 0:00:00
+#5 281.1 Using cached packaging-26.4-py3-none-any.whl (140 kB)
+#5 281.1 Using cached pathspec-1.1.1-py3-none-any.whl (57 kB)
+#5 281.3 Downloading platformdirs-3.11.0-py3-none-any.whl (17 kB)
+#5 281.4 Using cached pluggy-1.7.0-py3-none-any.whl (27 kB)
+#5 281.5 Downloading psutil-7.2.2-cp36-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (156 kB)
+#5 282.0 Downloading py_cpuinfo2-10.1.1-py3-none-any.whl (23 kB)
+#5 282.4 Downloading pydot-4.0.1-py3-none-any.whl (37 kB)
+#5 282.4 Using cached pygments-2.21.0-py3-none-any.whl (1.3 MB)
+#5 282.7 Downloading pygtrie-2.6.2-py3-none-any.whl (33 kB)
+#5 282.7 Using cached pyparsing-3.3.3-py3-none-any.whl (126 kB)
+#5 282.7 Using cached pyyaml-6.0.4-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (814 kB)
+#5 282.8 Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+#5 283.1 Downloading responses-0.26.3-py3-none-any.whl (36 kB)
+#5 283.3 Downloading rich-15.0.0-py3-none-any.whl (310 kB)
+#5 283.8 Downloading ruamel_yaml-0.19.1-py3-none-any.whl (118 kB)
+#5 284.8 Downloading scmrepo-3.6.2-py3-none-any.whl (74 kB)
+#5 285.0 Downloading shortuuid-1.0.13-py3-none-any.whl (10 kB)
+#5 285.4 Downloading shtab-1.13.0-py3-none-any.whl (22 kB)
+#5 285.7 Downloading tabulate-0.10.0-py3-none-any.whl (39 kB)
+#5 285.8 Using cached tomlkit-0.15.3-py3-none-any.whl (55 kB)
+#5 286.1 Downloading tqdm-4.70.1-py3-none-any.whl (80 kB)
+#5 287.8 Downloading voluptuous-0.16.0-py3-none-any.whl (31 kB)
+#5 288.4 Downloading werkzeug-3.1.9-py3-none-any.whl (228 kB)
+#5 291.2 Downloading zc_lockfile-4.1-py3-none-any.whl (9.2 kB)
+#5 291.6 Downloading xmltodict-1.0.4-py3-none-any.whl (13 kB)
+#5 292.3 Downloading adlfs-2026.8.0-py3-none-any.whl (46 kB)
+#5 293.1 Downloading aiohttp_retry-2.9.1-py3-none-any.whl (10.0 kB)
+#5 293.4 Downloading asyncssh-2.24.1-py3-none-any.whl (382 kB)
+#5 297.0 Downloading atpublic-9.0.0-py3-none-any.whl (11 kB)
+#5 297.0 Using cached attrs-26.1.0-py3-none-any.whl (67 kB)
+#5 297.3 Downloading azure_identity-1.27.0-py3-none-any.whl (203 kB)
+#5 298.6 Downloading celery-5.7.0-py3-none-any.whl (519 kB)
+#5 300.2 Downloading python_dateutil-2.9.0.post0-py2.py3-none-any.whl (229 kB)
+#5 300.7 Using cached certifi-2026.11.20-py3-none-any.whl (127 kB)
+#5 300.9 Downloading cffi-2.1.1-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.whl (222 kB)
+#5 301.4 Downloading charset_normalizer-3.5.3-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (239 kB)
+#5 301.8 Using cached click-8.5.1-py3-none-any.whl (126 kB)
+#5 302.0 Downloading dictdiffer-0.10.0-py3-none-any.whl (16 kB)
+#5 302.2 Downloading diskcache-5.6.3-py3-none-any.whl (45 kB)
+#5 302.7 Downloading dulwich-1.2.22-cp312-cp312-manylinux_2_28_aarch64.whl (1.6 MB)
+#5 304.7    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.6/1.6 MB 829.7 kB/s eta 0:00:00
+#5 305.0 Downloading dvc_objects-5.3.1-py3-none-any.whl (33 kB)
+#5 305.0 Using cached fsspec-2026.9.0-py3-none-any.whl (221 kB)
+#5 305.3 Downloading gcsfs-2026.10.1-py3-none-any.whl (88 kB)
+#5 305.7 Downloading gitpython-3.2.1-py3-none-any.whl (231 kB)
+#5 306.1 Downloading idna-3.20-py3-none-any.whl (69 kB)
+#5 306.8 Downloading jmespath-1.1.0-py3-none-any.whl (20 kB)
+#5 307.3 Downloading kombu-5.7.0-py3-none-any.whl (266 kB)
+#5 308.0 Downloading vine-5.1.0-py3-none-any.whl (9.6 kB)
+#5 308.3 Downloading markdown_it_py-4.3.0-py3-none-any.whl (96 kB)
+#5 308.6 Using cached markupsafe-3.0.4-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (24 kB)
+#5 308.8 Downloading omegaconf-2.3.1-py3-none-any.whl (79 kB)
+#5 309.0 Downloading pydantic-2.14.4-py3-none-any.whl (494 kB)
+#5 309.9 Downloading pydantic_core-2.50.5-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.whl (2.1 MB)
+#5 312.1    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.1/2.1 MB 983.2 kB/s eta 0:00:00
+#5 312.2 Downloading pydantic_settings-2.16.3-py3-none-any.whl (82 kB)
+#5 313.2 Downloading pygit2-1.21.0-cp312-cp312-manylinux_2_26_aarch64.manylinux_2_28_aarch64.whl (5.2 MB)
+#5 317.7    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.2/5.2 MB 1.3 MB/s eta 0:00:00
+#5 318.0 Downloading s3fs-2026.9.0-py3-none-any.whl (33 kB)
+#5 318.3 Downloading s3transfer-0.19.3-py3-none-any.whl (90 kB)
+#5 319.0 Downloading semver-3.2.0-py3-none-any.whl (19 kB)
+#5 319.5 Downloading sqltrie-0.11.3-py3-none-any.whl (17 kB)
+#5 319.8 Downloading sshfs-2026.11.0-py3-none-any.whl (17 kB)
+#5 320.2 Downloading urllib3-2.8.0-py3-none-any.whl (135 kB)
+#5 320.8 Downloading appdirs-1.4.4-py2.py3-none-any.whl (9.6 kB)
+#5 321.0 Downloading entrypoints-0.4.2-py3-none-any.whl (5.3 kB)
+#5 321.2 Downloading filelock-4.3.1-py3-none-any.whl (244 kB)
+#5 322.2 Downloading knack-0.14.0-py3-none-any.whl (61 kB)
+#5 322.6 Downloading aiohttp-3.14.5-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (1.9 MB)
+#5 325.5    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.9/1.9 MB 729.3 kB/s eta 0:00:00
+#5 325.6 Downloading aioitertools-0.13.0-py3-none-any.whl (24 kB)
+#5 325.8 Downloading amqp-5.4.2-py3-none-any.whl (51 kB)
+#5 326.0 Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+#5 326.2 Downloading azure_core-1.41.0-py3-none-any.whl (220 kB)
+#5 326.5 Downloading azure_storage_blob-12.31.1-py3-none-any.whl (455 kB)
+#5 327.0 Downloading billiard-4.3.2-py3-none-any.whl (90 kB)
+#5 327.3 Downloading click_didyoumean-0.3.1-py3-none-any.whl (3.6 kB)
+#5 327.4 Downloading click_plugins-1.1.1.2-py2.py3-none-any.whl (11 kB)
+#5 327.6 Downloading click_repl-0.4.1-py3-none-any.whl (14 kB)
+#5 327.6 Using cached decorator-5.3.2-py3-none-any.whl (11 kB)
+#5 327.7 Downloading gitdb-4.0.12-py3-none-any.whl (62 kB)
+#5 327.9 Downloading google_auth-2.63.1-py3-none-any.whl (271 kB)
+#5 328.2 Downloading google_cloud_storage-3.17.2-py3-none-any.whl (346 kB)
+#5 329.6 Downloading mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+#5 329.8 Downloading msal-1.39.0-py3-none-any.whl (131 kB)
+#5 330.0 Downloading msal_extensions-1.3.1-py3-none-any.whl (20 kB)
+#5 330.3 Downloading multidict-7.2.1-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (506 kB)
+#5 331.6 Using cached python_dotenv-1.2.4-py3-none-any.whl (23 kB)
+#5 331.9 Downloading six-1.17.0-py2.py3-none-any.whl (11 kB)
+#5 331.9 Using cached typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+#5 332.1 Downloading typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+#5 332.3 Using cached wrapt-2.5.2-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (250 kB)
+#5 332.4 Downloading argcomplete-3.8.0-py3-none-any.whl (45 kB)
+#5 332.7 Downloading google_auth_oauthlib-1.5.0-py3-none-any.whl (20 kB)
+#5 333.4 Downloading google_cloud_storage_control-1.17.0-py3-none-any.whl (115 kB)
+#5 334.1 Downloading orjson-3.13.0-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl (129 kB)
+#5 334.7 Downloading pycparser-3.12-py3-none-any.whl (62 kB)
+#5 334.8 Downloading tzlocal-5.4.5-py3-none-any.whl (18 kB)
+#5 335.1 Downloading aiohappyeyeballs-2.7.1-py3-none-any.whl (15 kB)
+#5 335.4 Downloading aiosignal-1.4.0-py3-none-any.whl (7.5 kB)
+#5 335.6 Downloading bcrypt-5.0.0-cp39-abi3-manylinux_2_34_aarch64.whl (275 kB)
+#5 337.2 Downloading frozenlist-1.8.0-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (243 kB)
+#5 345.8 Downloading google_api_core-2.44.0-py3-none-any.whl (225 kB)
+#5 347.3 Downloading google_cloud_core-2.8.0-py3-none-any.whl (31 kB)
+#5 347.5 Downloading google_crc32c-1.9.0-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.whl (37 kB)
+#5 348.5 Downloading google_resumable_media-2.11.0-py3-none-any.whl (81 kB)
+#5 348.9 Downloading grpc_google_iam_v1-0.14.6-py3-none-any.whl (33 kB)
+#5 349.4 Downloading grpcio-1.85.4-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.whl (7.2 MB)
+#5 357.9    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.2/7.2 MB 837.3 kB/s eta 0:00:00
+#5 358.1 Downloading isodate-0.7.2-py3-none-any.whl (22 kB)
+#5 358.4 Downloading prompt_toolkit-3.0.53-py3-none-any.whl (392 kB)
+#5 359.4 Downloading propcache-0.5.4-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (251 kB)
+#5 360.2 Downloading proto_plus-1.29.0-py3-none-any.whl (50 kB)
+#5 361.5 Downloading protobuf-7.36.2-cp310-abi3-manylinux2014_aarch64.whl (344 kB)
+#5 362.6 Downloading pyasn1_modules-0.4.2-py3-none-any.whl (181 kB)
+#5 363.2 Downloading pyjwt-2.15.1-py3-none-any.whl (33 kB)
+#5 363.7 Downloading requests_oauthlib-2.0.0-py2.py3-none-any.whl (24 kB)
+#5 363.9 Downloading smmap-5.0.3-py3-none-any.whl (24 kB)
+#5 364.2 Downloading yarl-1.25.1-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (115 kB)
+#5 365.4 Downloading googleapis_common_protos-1.76.0-py3-none-any.whl (307 kB)
+#5 366.4 Downloading grpcio_status-1.85.4-py3-none-any.whl (14 kB)
+#5 366.6 Downloading oauthlib-4.0.1-py3-none-any.whl (161 kB)
+#5 367.4 Downloading opentelemetry_api-1.45.2-py3-none-any.whl (60 kB)
+#5 368.1 Downloading pyasn1-0.6.5-py3-none-any.whl (84 kB)
+#5 368.7 Downloading wcwidth-0.9.5-cp310-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl (826 kB)
+#5 369.9    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 826.6/826.6 kB 701.8 kB/s eta 0:00:00
+#5 370.1 
+#5 370.1 [notice] A new release of pip is available: 25.0.1 -> 26.3
+#5 370.1 [notice] To update, run: pip install --upgrade pip
+#5 370.1 ERROR: THESE PACKAGES DO NOT MATCH THE HASHES FROM THE REQUIREMENTS FILE. If you have updated the package versions, please update the hashes. Otherwise, examine the package contents carefully; someone may have tampered with them.
+#5 370.1     unknown package:
+#5 370.1         Expected sha256 96f423a119f4777a4a056b66ce11527366a8bb92f54e541ade21f2374433f6d4
+#5 370.1              Got        948d6472013eaeb125a2402d6b273e9737c8ed6ddc21faaa1a2d7a59278ba3df
+#5 370.1 
+#5 ERROR: process "/bin/sh -c python -m pip install --retries 3 --timeout 35 'dvc[s3,ssh,gs,azure]==3.44.0' pytest==8.4.1 pytest-xdist pytest-mock pytest-timeout pytest-cov pytest-test-utils 'moto[s3]' mock pytest-benchmark pytest-lazy-fixtures" did not complete successfully: exit code: 1
+------
+ > [stage-0 2/2] RUN --mount=type=cache,id=agent-loop-batch100-wheels,target=/root/.cache/pip python -m pip install --retries 3 --timeout 35 'dvc[s3,ssh,gs,azure]==3.44.0' pytest==8.4.1 pytest-xdist pytest-mock pytest-timeout pytest-cov pytest-test-utils 'moto[s3]' mock pytest-benchmark pytest-lazy-fixtures:
+368.7 Downloading wcwidth-0.9.5-cp310-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl (826 kB)
+
+370.1 
+370.1 [notice] A new release of pip is available: 25.0.1 -> 26.3
+370.1 [notice] To update, run: pip install --upgrade pip
+370.1 ERROR: THESE PACKAGES DO NOT MATCH THE HASHES FROM THE REQUIREMENTS FILE. If you have updated the package versions, please update the hashes. Otherwise, examine the package contents carefully; someone may have tampered with them.
+370.1     unknown package:
+370.1         Expected sha256 96f423a119f4777a4a056b66ce11527366a8bb92f54e541ade21f2374433f6d4
+370.1              Got        948d6472013eaeb125a2402d6b273e9737c8ed6ddc21faaa1a2d7a59278ba3df
+370.1 
+------
+Dockerfile:2
+--------------------
+   1 |     FROM python:3.12-slim
+   2 | >>> RUN --mount=type=cache,id=agent-loop-batch100-wheels,target=/root/.cache/pip python -m pip install --retries 3 --timeout 35 'dvc[s3,ssh,gs,azure]==3.44.0' pytest==8.4.1 pytest-xdist pytest-mock pytest-timeout pytest-cov pytest-test-utils 'moto[s3]' mock pytest-benchmark pytest-lazy-fixtures
+   3 |     
+--------------------
+ERROR: failed to build: failed to solve: process "/bin/sh -c python -m pip install --retries 3 --timeout 35 'dvc[s3,ssh,gs,azure]==3.44.0' pytest==8.4.1 pytest-xdist pytest-mock pytest-timeout pytest-cov pytest-test-utils 'moto[s3]' mock pytest-benchmark pytest-lazy-fixtures" did not complete successfully: exit code: 1
+52856 v0.33.0-desktop.1 /Users/sigma2331/.docker/cli-plugins/docker-buildx buildx build --pull=false -t agent-loop-batch100-deps:evo-dvc-3.44.0 /Users/sigma2331/Desktop/代码/agent-loop-bench/resources/batch100/runtime/evo-dvc-3.44.0
+github.com/docker/buildx/commands.runBuildWithOptions
+	github.com/docker/buildx/commands/build.go:484
+github.com/docker/buildx/commands.runBuild
+	github.com/docker/buildx/commands/build.go:399
+github.com/docker/buildx/commands.buildCmd.func1
+	github.com/docker/buildx/commands/build.go:520
+github.com/docker/cli/cli-plugins/plugin.RunPlugin.func1.1.2
+	github.com/docker/cli@v29.3.1+incompatible/cli-plugins/plugin/plugin.go:65
+github.com/spf13/cobra.(*Command).execute
+	github.com/spf13/cobra@v1.10.2/command.go:1015
+github.com/spf13/cobra.(*Command).ExecuteC
+	github.com/spf13/cobra@v1.10.2/command.go:1148
+github.com/spf13/cobra.(*Command).Execute
+	github.com/spf13/cobra@v1.10.2/command.go:1071
+github.com/docker/cli/cli-plugins/plugin.RunPlugin
+	github.com/docker/cli@v29.3.1+incompatible/cli-plugins/plugin/plugin.go:80
+main.runPlugin
+	github.com/docker/buildx/cmd/buildx/main.go:66
+main.run
+	github.com/docker/buildx/cmd/buildx/main.go:80
+main.main
+	github.com/docker/buildx/cmd/buildx/main.go:90
+runtime.main
+	runtime/proc.go:285
+runtime.goexit
+	runtime/asm_arm64.s:1268
+
+300  /usr/local/bin/dockerd --config-file /run/config/docker/daemon.json
+github.com/moby/buildkit/executor/runcexecutor.exitError
+	/root/build-deb/engine/vendor/github.com/moby/buildkit/executor/runcexecutor/executor.go:403
+github.com/moby/buildkit/executor/runcexecutor.(*runcExecutor).Run
+	/root/build-deb/engine/vendor/github.com/moby/buildkit/executor/runcexecutor/executor.go:351
+github.com/moby/buildkit/solver/llbsolver/ops.(*ExecOp).Exec
+	/root/build-deb/engine/vendor/github.com/moby/buildkit/solver/llbsolver/ops/exec.go:498
+github.com/moby/buildkit/solver.(*sharedOp).Exec.func2
+	/root/build-deb/engine/vendor/github.com/moby/buildkit/solver/jobs.go:1182
+github.com/moby/buildkit/util/flightcontrol.(*call[...]).run
+	/root/build-deb/engine/vendor/github.com/moby/buildkit/util/flightcontrol/flightcontrol.go:122
+sync.(*Once).doSlow
+	/usr/local/go/src/sync/once.go:78
+sync.(*Once).Do
+	/usr/local/go/src/sync/once.go:69
+runtime.goexit
+	/usr/local/go/src/runtime/asm_arm64.s:1447
+
+52856 v0.33.0-desktop.1 /Users/sigma2331/.docker/cli-plugins/docker-buildx buildx build --pull=false -t agent-loop-batch100-deps:evo-dvc-3.44.0 /Users/sigma2331/Desktop/代码/agent-loop-bench/resources/batch100/runtime/evo-dvc-3.44.0
+google.golang.org/grpc.(*ClientConn).Invoke
+	google.golang.org/grpc@v1.79.3/call.go:35
+github.com/moby/buildkit/api/services/control.(*controlClient).Solve
+	github.com/moby/buildkit@v0.29.0/api/services/control/control_grpc.pb.go:88
+github.com/moby/buildkit/client.(*Client).solve.func2
+	github.com/moby/buildkit@v0.29.0/client/solve.go:320
+golang.org/x/sync/errgroup.(*Group).Go.func1
+	golang.org/x/sync@v0.19.0/errgroup/errgroup.go:93
+runtime.goexit
+	runtime/asm_arm64.s:1268
+
+300  /usr/local/bin/dockerd --config-file /run/config/docker/daemon.json
+github.com/moby/buildkit/solver.(*edge).execOp
+	/root/build-deb/engine/vendor/github.com/moby/buildkit/solver/edge.go:963
+github.com/moby/buildkit/solver/internal/pipe.NewWithFunction[...].func2
+	/root/build-deb/engine/vendor/github.com/moby/buildkit/solver/internal/pipe/pipe.go:78
+runtime.goexit
+	/usr/local/go/src/runtime/asm_arm64.s:1447
+
+52856 v0.33.0-desktop.1 /Users/sigma2331/.docker/cli-plugins/docker-buildx buildx build --pull=false -t agent-loop-batch100-deps:evo-dvc-3.44.0 /Users/sigma2331/Desktop/代码/agent-loop-bench/resources/batch100/runtime/evo-dvc-3.44.0
+github.com/moby/buildkit/client.(*Client).solve.func2
+	github.com/moby/buildkit@v0.29.0/client/solve.go:322
+golang.org/x/sync/errgroup.(*Group).Go.func1
+	golang.org/x/sync@v0.19.0/errgroup/errgroup.go:93
+
+300  /usr/local/bin/dockerd --config-file /run/config/docker/daemon.json
+github.com/moby/buildkit/solver/llbsolver/ops.(*ExecOp).Exec
+	/root/build-deb/engine/vendor/github.com/moby/buildkit/solver/llbsolver/ops/exec.go:519
+github.com/moby/buildkit/solver.(*sharedOp).Exec.func2
+	/root/build-deb/engine/vendor/github.com/moby/buildkit/solver/jobs.go:1182
+

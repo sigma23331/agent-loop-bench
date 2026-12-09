@@ -1,0 +1,216 @@
+{
+  "display_id": "T65",
+  "task_id": "nl2-fastapi-users",
+  "kind": "matched_upstream_release",
+  "adapted": true,
+  "origin": {
+    "name": "fastapi-users",
+    "version": "14.0.1",
+    "modules": [
+      "fastapi_users"
+    ],
+    "release": "https://pypi.org/project/fastapi-users/14.0.1/",
+    "source": "https://files.pythonhosted.org/packages/e4/26/7fe4e6a4f60d9cde2b95f58ba45ff03219b62bd03bea75d914b723ecfa2a/fastapi_users-14.0.1.tar.gz",
+    "sha256": "8c032b3a75c6fb2b1f5eab8ffce5321176e9916efe1fe93e7c15ee55f0b02236",
+    "source_metadata": {
+      "Documentation": "https://fastapi-users.github.io/fastapi-users/",
+      "Source": "https://github.com/fastapi-users/fastapi-users"
+    },
+    "frozen_test_functions": 286,
+    "upstream_test_functions_in_sdist": 286,
+    "exact_test_function_asts": 285,
+    "explicit_frozen_version": false,
+    "status": "located",
+    "build_backend_adapter": "hatch-to-setuptools",
+    "adaptation_basis": "First replay of original PyPI metadata failed because the sealed runtime does not include hatchling. The locked release uses a dynamic version; keep the same release version and production Python bytes."
+  },
+  "production_files_before_packaging": {
+    "LICENSE": "150aadb23082ee7a8f4b7c0663f3cd73739549ae9c2c9dcfa32d6b44229a7d21",
+    "README.md": "01aade26d339e51176cdfe637305f049a8c7d5e6987269699780435c52a0ef45",
+    "fastapi_users/__init__.py": "7dffe85aebd0328f07e41f35e519fbff91e84fc90fb85f96dcddeff06ee60fcc",
+    "fastapi_users/authentication/__init__.py": "e0cf07c8642356beb01f3e353e3e5f1c8126365781e37b1d63afe5352fb33ec0",
+    "fastapi_users/authentication/authenticator.py": "78f6e2693daf6019bcc40f428b875391617cb66bf8291dd261782d347bc4ae2d",
+    "fastapi_users/authentication/backend.py": "ec5540fb1904aa70d8ddeaf33388a34f8d481e8e041b74b43d2d1ffd3d9d8639",
+    "fastapi_users/authentication/strategy/__init__.py": "69fc0e64f0953ed491bc8a784018f5eda31a544f7c4f8b0312bf026a21c3e4e4",
+    "fastapi_users/authentication/strategy/base.py": "d8eeae41dbe5c7bd3c55dfff5d4f9885d913f537ff115a7c4dd100b223274ed9",
+    "fastapi_users/authentication/strategy/db/__init__.py": "70a6b6c6993d60e700dbbf601b1405277c437adbe9238fa7b654510e03eab6e9",
+    "fastapi_users/authentication/strategy/db/adapter.py": "dbc4121fa27f4e58648d3d247efe002b170aeb0ba03cdf84b4e994ecdf23c08d",
+    "fastapi_users/authentication/strategy/db/models.py": "949f314ae56a24d58dec0563d89b8bd85041237786b6bb03dda1a3d8e56099cb",
+    "fastapi_users/authentication/strategy/db/strategy.py": "9688615850ab0c23d79479ebc2fda6130dc7c535d5d89777fceada9bd276a242",
+    "fastapi_users/authentication/strategy/jwt.py": "d33bbbbb4dfaad198e53061a605845d6e9c946d9541b5dc67b3544d2b0286510",
+    "fastapi_users/authentication/strategy/redis.py": "ce727cdc179b8edf884fd59b4e25965f7bc5a195ed91402a6341f92039792e40",
+    "fastapi_users/authentication/transport/__init__.py": "84f375b84b6397c8d0c08cb5ec093931ac642865ef805ae12bf8f6fcb034f796",
+    "fastapi_users/authentication/transport/base.py": "8c2a0442d092dd2b4a3e908a15b7ac89a3a86067037710a97e067c30199335c3",
+    "fastapi_users/authentication/transport/bearer.py": "309bd2c946176a412c4b22f43536ed8b55bb37ea0dd23f49e38beb9c9380d8d5",
+    "fastapi_users/authentication/transport/cookie.py": "5e169e2b8265694eb39e5dbf830fae148c91dfd7e34ea55956aeb70f8711cec3",
+    "fastapi_users/db/__init__.py": "f96917df1959d948507c79d2d78c8f220067e42fa9628a19aa1a1dbc66e60349",
+    "fastapi_users/db/base.py": "13228a892ea1018eae452e4fb95bb1f8ff0f4bf78633ddebcde4435ed349a15c",
+    "fastapi_users/exceptions.py": "05aba82172554e3981c6fc72b4ec3c5e4433880a76089841b892d55b868cc060",
+    "fastapi_users/fastapi_users.py": "9db633759f5c84668ce3251997e267c2a5c781c53d6a86dd8334d71a15a6df17",
+    "fastapi_users/jwt.py": "8efd1717c7a0a5cec95524dcb7d4a79e680dbbf8c89a104ac9c06fa8140ba776",
+    "fastapi_users/manager.py": "20ce3a09818cfb58dc04a731a4ea206e2072ea7056ee14200333c90423c47b9d",
+    "fastapi_users/models.py": "01fa6a734f3cef0f9310810b070b3142d2b91e7126520323efb8b8e1978ed46a",
+    "fastapi_users/openapi.py": "5bf047ea853e9655d2a8a1b7d40818505026bad038cb8b763b4a27fcbfaba64b",
+    "fastapi_users/password.py": "4870ba5a08d9bcb236fa395041d2e3d9992a4ef7e0bd0753ea74107335a777d9",
+    "fastapi_users/py.typed": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fastapi_users/router/__init__.py": "ad1b8939e30f6738694df404b11177ab7a520d769d1db09b6adc98e4d71f6286",
+    "fastapi_users/router/auth.py": "9b369da6144e5e10ea6c78357b739d750903e9d8d7edc9e01cd24399caab0ebd",
+    "fastapi_users/router/common.py": "cd579979d52e5e7b2a57599c974b0d0beba8feec369e280402c46a083972c67f",
+    "fastapi_users/router/oauth.py": "a3048256b85ffcff2a0512f3d0c95fb009c9740ba4ab0e0b1b82ac3d3c81022d",
+    "fastapi_users/router/register.py": "c29b7f49166ace0130978a58dd1a306d2c25f461bbc7dc28b185d7a887f49656",
+    "fastapi_users/router/reset.py": "24b6aeff3c456452c9fa3f326aaadaf0d5357c8563d823e18903c9c7ec94da02",
+    "fastapi_users/router/users.py": "53b131b2b6d8a19d5f1d6841a13ece9a763d97a872e29c6074cce3a0582bd434",
+    "fastapi_users/router/verify.py": "52698eae220257760d20b18f6875522d026d03fcc63570be14b0300e39bea23e",
+    "fastapi_users/schemas.py": "ffa7704b1d0ed085312e6296bfe6e438f169dfdf170ef391688d62bcf26a60b8",
+    "fastapi_users/types.py": "c05819a62c1f0ea01e702da00af42c413979dd889eed8d9b5ea5a27e5e258495",
+    "pyproject.toml": "2ef82eb39e9b25ddedf1c823a9ef90b3712439c9f8036609d1040de5fbee031c",
+    "setup.cfg": "0cc2966b67796b94d274b43326f8e0e5f0a1b87135a7357d2d230664d16f46b5",
+    "setup.py": "8ecd4f040a9351f242a8fc1689ba3ab6feed9215a174e8cf55445085ee509c5c"
+  },
+  "archive_sha256": "0f905bb560214a53a245e3585ffec06b3f663e416abfab1c93d313b5c918b8a0",
+  "status": "validated",
+  "model_calls": 0,
+  "adaptation_path": "resources/batch100/references/T65/packaging-adaptation.patch",
+  "adaptation_sha256": "3ca81efd56dfdff71739c793be0ff2355e5ccf7d711435d56058bd7332f1e194",
+  "attempt": 2,
+  "errors": [],
+  "solution": "resources/batch100/references/T65/solution",
+  "solution_sha256": {
+    "solve.sh": "1decf06ba44fa842064940e1b322e06d51989f3aafc25ed4b7c7abdb4e006492",
+    "upstream-production.tar.gz": "0f905bb560214a53a245e3585ffec06b3f663e416abfab1c93d313b5c918b8a0"
+  },
+  "controls": {
+    "nop": {
+      "summary": "runs/batch100-references/controls/b100-reference-t65/attempt-2/nop/summary.json",
+      "reward": 0.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 1,
+        "tests": 1,
+        "failures": 0,
+        "errors": 1,
+        "skipped": 0,
+        "passed": 0
+      }
+    },
+    "oracle": {
+      "summary": "runs/batch100-references/controls/b100-reference-t65/attempt-2/oracle/summary.json",
+      "reward": 1.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 0,
+        "tests": 556,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 556
+      }
+    }
+  },
+  "submitted_diffs": [
+    "LICENSE",
+    "README.md",
+    "fastapi_users/__init__.py",
+    "fastapi_users/authentication/__init__.py",
+    "fastapi_users/authentication/authenticator.py",
+    "fastapi_users/authentication/backend.py",
+    "fastapi_users/authentication/strategy/__init__.py",
+    "fastapi_users/authentication/strategy/base.py",
+    "fastapi_users/authentication/strategy/db/__init__.py",
+    "fastapi_users/authentication/strategy/db/adapter.py",
+    "fastapi_users/authentication/strategy/db/models.py",
+    "fastapi_users/authentication/strategy/db/strategy.py",
+    "fastapi_users/authentication/strategy/jwt.py",
+    "fastapi_users/authentication/strategy/redis.py",
+    "fastapi_users/authentication/transport/__init__.py",
+    "fastapi_users/authentication/transport/base.py",
+    "fastapi_users/authentication/transport/bearer.py",
+    "fastapi_users/authentication/transport/cookie.py",
+    "fastapi_users/db/__init__.py",
+    "fastapi_users/db/base.py",
+    "fastapi_users/exceptions.py",
+    "fastapi_users/fastapi_users.py",
+    "fastapi_users/jwt.py",
+    "fastapi_users/manager.py",
+    "fastapi_users/models.py",
+    "fastapi_users/openapi.py",
+    "fastapi_users/password.py",
+    "fastapi_users/py.typed",
+    "fastapi_users/router/__init__.py",
+    "fastapi_users/router/auth.py",
+    "fastapi_users/router/common.py",
+    "fastapi_users/router/oauth.py",
+    "fastapi_users/router/register.py",
+    "fastapi_users/router/reset.py",
+    "fastapi_users/router/users.py",
+    "fastapi_users/router/verify.py",
+    "fastapi_users/schemas.py",
+    "fastapi_users/types.py",
+    "pyproject.toml",
+    "setup.cfg",
+    "setup.py"
+  ],
+  "previous_searches": [
+    {
+      "status": "failed_setup",
+      "errors": [
+        "ValueError: Publisher image has no complete, single installed target distribution"
+      ]
+    },
+    {
+      "status": "failed_harbor",
+      "kind": "matched_upstream_release",
+      "errors": [
+        "oracle: completed, reward 0.0",
+        "oracle: no passing independently installed test cases"
+      ],
+      "origin": {
+        "name": "fastapi-users",
+        "version": "14.0.1",
+        "modules": [
+          "fastapi_users"
+        ],
+        "release": "https://pypi.org/project/fastapi-users/14.0.1/",
+        "source": "https://files.pythonhosted.org/packages/e4/26/7fe4e6a4f60d9cde2b95f58ba45ff03219b62bd03bea75d914b723ecfa2a/fastapi_users-14.0.1.tar.gz",
+        "sha256": "8c032b3a75c6fb2b1f5eab8ffce5321176e9916efe1fe93e7c15ee55f0b02236",
+        "source_metadata": {
+          "Documentation": "https://fastapi-users.github.io/fastapi-users/",
+          "Source": "https://github.com/fastapi-users/fastapi-users"
+        },
+        "frozen_test_functions": 286,
+        "upstream_test_functions_in_sdist": 286,
+        "exact_test_function_asts": 285,
+        "explicit_frozen_version": false,
+        "status": "located"
+      },
+      "controls": {
+        "nop": {
+          "summary": "runs/batch100-references/controls/b100-reference-t65/nop/summary.json",
+          "reward": 0.0,
+          "score": {
+            "status": "scored",
+            "install_exit_code": 1,
+            "tests": 1,
+            "failures": 0,
+            "errors": 1,
+            "skipped": 0,
+            "passed": 0
+          }
+        },
+        "oracle": {
+          "summary": "runs/batch100-references/controls/b100-reference-t65/oracle/summary.json",
+          "reward": 0.0,
+          "score": {
+            "status": "scored",
+            "install_exit_code": 2,
+            "tests": 556,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "passed": 556
+          }
+        }
+      }
+    }
+  ]
+}

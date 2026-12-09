@@ -1,0 +1,76 @@
+{
+  "display_id": "T69",
+  "task_id": "scicode-16",
+  "model_calls": 0,
+  "previous_searches": [],
+  "kind": "self_authored",
+  "adapted": false,
+  "source_attempts": {
+    "public_dataset": "https://huggingface.co/datasets/SciCode1/SciCode/tree/4510f6a6aa27c43fad7b43da2c59602a86e88480",
+    "code_tree": "https://github.com/scicode-bench/SciCode/tree/e3158ea011d4235245a547460d3688d7ccbf9900",
+    "row_sha256": "55d68dac5d936fc6ce0c9b551b36accab768dd4044beae759374ade0aa721f2a",
+    "finding": "Pinned test split and source tree do not include a complete solution."
+  },
+  "input_changes": {
+    "solution.py": {
+      "before": null,
+      "after": "2918450384043d11982d7b8c9c4d116cb9fb5f5f71ffbdedea12bc2348fc3946"
+    }
+  },
+  "status": "validated",
+  "attempt": 2,
+  "errors": [],
+  "solution": "resources/batch100/references/T69/solution",
+  "solution_sha256": {
+    "reference.py": "2918450384043d11982d7b8c9c4d116cb9fb5f5f71ffbdedea12bc2348fc3946",
+    "solve.sh": "d654099ab547c11cb85a09236c7fe67fb9d136003fa0ad290a0c004ad40da726"
+  },
+  "controls": {
+    "nop": {
+      "summary": "runs/batch100-references/controls/b100-reference-t69/attempt-2/nop/summary.json",
+      "reward": 0.0,
+      "score": {
+        "status": "scored",
+        "tests": 6,
+        "passed": 0,
+        "skipped": 0
+      }
+    },
+    "oracle": {
+      "summary": "runs/batch100-references/controls/b100-reference-t69/attempt-2/oracle/summary.json",
+      "reward": 1.0,
+      "score": {
+        "status": "scored",
+        "tests": 6,
+        "passed": 6,
+        "skipped": 0
+      }
+    }
+  },
+  "submitted_diffs": [
+    "solution.py"
+  ],
+  "first_clean_replay": {
+    "nop": {
+      "summary": "runs/batch100-preflight/controls/scicode-16/nop/summary.json",
+      "reused_frozen_baseline": true,
+      "reward": 0.0,
+      "score": {
+        "status": "scored",
+        "tests": 6,
+        "passed": 0,
+        "skipped": 0
+      }
+    },
+    "oracle": {
+      "summary": "runs/batch100-references/controls/b100-reference-t69/oracle/summary.json",
+      "reward": 1.0,
+      "score": {
+        "status": "scored",
+        "tests": 6,
+        "passed": 6,
+        "skipped": 0
+      }
+    }
+  }
+}

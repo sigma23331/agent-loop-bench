@@ -1,0 +1,97 @@
+{
+  "display_id": "T97",
+  "task_id": "nl2-unittest-parametrize",
+  "kind": "matched_upstream_release",
+  "adapted": false,
+  "origin": {
+    "name": "unittest-parametrize",
+    "version": "1.6.0",
+    "task_id": "nl2-unittest-parametrize",
+    "modules": [
+      "unittest_parametrize"
+    ],
+    "source": "https://files.pythonhosted.org/packages/14/87/7213448c3151f8cccc410912927fc8f45b12b947b2093bd7ff19335138d5/unittest_parametrize-1.6.0.tar.gz",
+    "sha256": "d9d2209a265b61b310ce81c1890f0e3a2282025deae758773f04d5a692cf1a3f",
+    "release": "https://pypi.org/project/unittest-parametrize/1.6.0/",
+    "status": "located",
+    "source_metadata": {
+      "Changelog": "https://github.com/adamchainz/unittest-parametrize/blob/main/CHANGELOG.rst",
+      "Funding": "https://adamj.eu/books/",
+      "Repository": "https://github.com/adamchainz/unittest-parametrize"
+    },
+    "frozen_test_functions": 46,
+    "exact_test_files": 0,
+    "exact_test_function_asts": 0,
+    "upstream_test_functions_in_sdist": 0,
+    "upload_time": "2025-01-06T10:36:28.582293Z",
+    "evidence_note": "Ranked by frozen exact test file and function signature overlap, then release shortlist."
+  },
+  "production_files_before_packaging": {
+    "CHANGELOG.rst": "304b632ce70d3de2795e119e92ad9cabdf1eb4ff63907a200162e98d9da5b5b4",
+    "LICENSE": "267d7bf517e5911657852086b7f0fb6ac2f2d84c78ec2d167411f17b49416b39",
+    "MANIFEST.in": "f293dd3aae8ab7f7daaa5bc5add032cfb7195a85b21588c722521d26c5f6cfd3",
+    "README.rst": "a2cb4503403e953a165f7e041b7a2929c74605fcd12108fbf1592965d7e5cb9d",
+    "pyproject.toml": "cf9fc9c7f495bc03efee981c0e5c234dea61f4b77c8416cd1cac80514a909ab4",
+    "setup.cfg": "1c473cbaee8da5fc46e7f0158794af5cea4414c34a3cf3f180c2001f5e38bd3e",
+    "src/unittest_parametrize/__init__.py": "f9635b6b2f86a12dbf10da7d70e804de97ff0491f636bd5e5fbc22030272c627",
+    "src/unittest_parametrize/py.typed": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "archive_sha256": "43f806b6e0b98ea53ea3f4d27af33803e0f5ea390930764f68b4830c91172975",
+  "status": "validated",
+  "model_calls": 0,
+  "previous_searches": [
+    {
+      "status": "failed_setup",
+      "errors": [
+        "ValueError: Publisher image has no complete, single installed target distribution"
+      ]
+    }
+  ],
+  "attempt": 1,
+  "errors": [],
+  "solution": "resources/batch100/references/T97/solution",
+  "solution_sha256": {
+    "solve.sh": "1decf06ba44fa842064940e1b322e06d51989f3aafc25ed4b7c7abdb4e006492",
+    "upstream-production.tar.gz": "43f806b6e0b98ea53ea3f4d27af33803e0f5ea390930764f68b4830c91172975"
+  },
+  "controls": {
+    "nop": {
+      "summary": "runs/batch100-preflight/controls/nl2-unittest-parametrize/nop/summary.json",
+      "reused_frozen_baseline": true,
+      "reward": 0.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 1,
+        "tests": 26,
+        "failures": 26,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 0
+      }
+    },
+    "oracle": {
+      "summary": "runs/batch100-references/controls/b100-reference-t97/oracle/summary.json",
+      "reward": 1.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 0,
+        "tests": 26,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 26
+      }
+    }
+  },
+  "submitted_diffs": [
+    "CHANGELOG.rst",
+    "LICENSE",
+    "MANIFEST.in",
+    "README.rst",
+    "pyproject.toml",
+    "setup.cfg",
+    "src/unittest_parametrize/__init__.py",
+    "src/unittest_parametrize/py.typed"
+  ],
+  "release_search_evidence": "runs/batch100-references/supplement-20261127/source-search.json"
+}

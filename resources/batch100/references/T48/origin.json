@@ -1,0 +1,74 @@
+{
+  "display_id": "T48",
+  "task_id": "nl2-tenacity",
+  "kind": "matched_upstream_release",
+  "adapted": false,
+  "origin": {
+    "version": "9.1.4",
+    "source": "https://files.pythonhosted.org/packages/47/c6/ee486fd809e357697ee8a44d3d69222b344920433d3b6666ccd9b374630c/tenacity-9.1.4.tar.gz",
+    "upstream": "https://github.com/jd/tenacity.git",
+    "commit": "d4e868d6b8368c00b5a1fad54de36c2c8c3a0fb3",
+    "sha256": "adb31d4c263f2bd041081ab33b498309a57c77f9acf2db65aadf0898179cf93a",
+    "matching_method": "Jaccard over import-normalized function and assertion ASTs at frozen test paths",
+    "similarity": 0.973384030418251,
+    "matched": 256
+  },
+  "production_files_before_packaging": {
+    "LICENSE": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
+    "README.rst": "2cbf7a59e73844af555b6b5ef59f73712950468ecb6fdd5991df0b499bb4b717",
+    "pyproject.toml": "6cbd61388e8f617e21850f1bd686714cc5455d49a1709c7dac64eb132386b9da",
+    "setup.cfg": "10e1b9ec8e97d84b0a10cea55330c96934abe213f15aa20423fb325cca23c603",
+    "setup.py": "88c409816229d35a1eb18bfe017474be899f0acbf5ee01abcbb05ceff1bad94c",
+    "tenacity/__init__.py": "8f4bed57919393702b562309921c215cf5949a719dd37ec1d61a062b69954194",
+    "tenacity/_utils.py": "dedf514d0821a880376dd14a7c91502568a090dbe68f62b3c1c8ba18ce9203f7",
+    "tenacity/after.py": "3c8aaec27de67e3aad8db2d258f16294c37dcf4def00505b3576b9368e88f05d",
+    "tenacity/asyncio/__init__.py": "7202ae5bdd655677a0ff74c10898569ba82aca5d066963926072aaf3231b3658",
+    "tenacity/asyncio/retry.py": "ca6bbc17525f01eadce6f0ced15e3eda40af1d7ab271eda3a4ed4d96de9a2b12",
+    "tenacity/before.py": "5df4a45b6bf18d9d219d8abbcd09bee5cba13fe7087909e0542e311ab7440b15",
+    "tenacity/before_sleep.py": "289acd9d3d85eaae547b862ce766fbd5cf209afba1606caeadf5ce4f2f2bceb3",
+    "tenacity/nap.py": "7d15af9f3d5a2336c8abd029de00240198031faa28e73c4cad4e99395072ab42",
+    "tenacity/py.typed": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tenacity/retry.py": "719ac0cd698ca803912a39b3f41d4fab62af9fd197d999f3b3fdf26e0bd0c271",
+    "tenacity/stop.py": "c10bb019f08bc3c387d42df1d06f651fdc6d242ca182f89e3d0e341d1014839e",
+    "tenacity/tornadoweb.py": "d28591c569092628d5a194ff9d127621de981e6719d15e925086861c3729c2ef",
+    "tenacity/wait.py": "14b246f704c5bc3a64c0cacaf10116ec386e7b6db01ed39aa1265637c938b0f9"
+  },
+  "archive_sha256": "d46a0232e270827289ba0686956edb7c3a76b188168f2d20e3a88625d618afc7",
+  "status": "validated",
+  "model_calls": 0,
+  "attempt": 1,
+  "errors": [],
+  "solution": "resources/batch100/references/T48/solution",
+  "solution_sha256": {
+    "solve.sh": "1decf06ba44fa842064940e1b322e06d51989f3aafc25ed4b7c7abdb4e006492",
+    "upstream-production.tar.gz": "d46a0232e270827289ba0686956edb7c3a76b188168f2d20e3a88625d618afc7"
+  },
+  "controls": {
+    "nop": {
+      "summary": "runs/batch100-references/controls/b100-reference-t48/nop/summary.json",
+      "reward": 0.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 1,
+        "tests": 6,
+        "failures": 1,
+        "errors": 5,
+        "skipped": 0,
+        "passed": 0
+      }
+    },
+    "oracle": {
+      "summary": "runs/batch100-references/controls/b100-reference-t48/oracle/summary.json",
+      "reward": 1.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 0,
+        "tests": 124,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 124
+      }
+    }
+  }
+}

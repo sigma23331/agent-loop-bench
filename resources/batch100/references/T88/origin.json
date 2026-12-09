@@ -1,0 +1,179 @@
+{
+  "display_id": "T88",
+  "task_id": "nl2-xlrd",
+  "kind": "matched_upstream_release",
+  "adapted": false,
+  "origin": {
+    "name": "xlrd",
+    "version": "2.0.2",
+    "task_id": "nl2-xlrd",
+    "modules": [
+      "xlrd"
+    ],
+    "source": "https://files.pythonhosted.org/packages/07/5a/377161c2d3538d1990d7af382c79f3b2372e880b65de21b01b1a2b78691e/xlrd-2.0.2.tar.gz",
+    "sha256": "08b5e25de58f21ce71dc7db3b3b8106c1fa776f3024c54e45b45b374e89234c9",
+    "release": "https://pypi.org/project/xlrd/2.0.2/",
+    "status": "located",
+    "source_metadata": {
+      "Homepage": "http://www.python-excel.org/"
+    },
+    "frozen_test_functions": 84,
+    "exact_test_files": 0,
+    "exact_test_function_asts": 0,
+    "upstream_test_functions_in_sdist": 0,
+    "upload_time": "2025-06-14T08:46:39.039607Z",
+    "evidence_note": "Ranked by frozen exact test file and function signature overlap, then release shortlist.",
+    "additional_production_paths": [
+      "scripts/runxlrd.py"
+    ]
+  },
+  "production_files_before_packaging": {
+    "CHANGELOG.rst": "eac5b790c7c8c4679c14c8f5fbb2a9152fe1b7c5b60fc81c7b0a652c48ac37e3",
+    "LICENSE": "b5a5dbce60265e305a815a6cb83ed07f24519d8ba644f2a307994488bced8815",
+    "MANIFEST.in": "0a8dcf999f8b1d126a936a5b9a0f50d7b2964f288268441d5151446adb7a2298",
+    "README.rst": "4ec075eb3a9bd4faeb9059ff7c630cc62783c9925777b4b5ee93d20353de2739",
+    "scripts/runxlrd.py": "09ba937be215bb31acb5f0e070385a644653be1fdf19e82fb1ced722411b3cd9",
+    "setup.cfg": "b6353a8e43d8328eeb1cef210891066bf418183ee6ec1d03df4a4302957e00c9",
+    "setup.py": "b79de55b710d4744a0c2636d7fa76c09b152911faec2d89337ffe6add0afc660",
+    "xlrd/__init__.py": "926b88133f1cbad6ad1a38d6dc499a0294c481c1e672c628d027161ffb61d8fd",
+    "xlrd/biffh.py": "1a3b41a08f4f34811d6d99864ef7c343c1ee85988b25dda87dda36aa6ba7ce60",
+    "xlrd/book.py": "d4b1f1c9631be74641230525642e14b4815e9b9cbca3c337cc00dc74f085ffce",
+    "xlrd/compdoc.py": "df191fb896cb44644c74f899541b160201a4b70ec99dafb0de9fe5713093e984",
+    "xlrd/formatting.py": "e8c87a18e33b1594e3d1c2781474a5d02568fbc227603bf6288653332704c3a4",
+    "xlrd/formula.py": "72011735609a6152b3219c1aec85b4b43702d485f352f86a25750e2fbe57a1ac",
+    "xlrd/info.py": "030b2f2f9ed9fa598a0c368205f515a24c0cc0fbc92e7f638c6b6a3fd81ebcec",
+    "xlrd/sheet.py": "9a1c04a84b5e508418f632b90b25fceecb6e9363265d444e35ff3a91940c858d",
+    "xlrd/timemachine.py": "ec2b54ec563a9905bb1d23f91633352bda487cd7b1542b7f3c95c6d8cdc51007",
+    "xlrd/xldate.py": "4beb9468b5fc91ab86cb64a45ff33e4be141aaa43a1fd11f4c0569bf914c5f42"
+  },
+  "archive_sha256": "bff5a2e0eb12093aaf8a080a7ef3e1be4786c2bc5ef4d20d7a03138e7c338ae8",
+  "status": "validated",
+  "model_calls": 0,
+  "previous_searches": [
+    {
+      "status": "failed_setup",
+      "errors": [
+        "ValueError: Publisher image has no complete, single installed target distribution"
+      ]
+    },
+    {
+      "status": "failed_harbor",
+      "kind": "matched_upstream_release",
+      "errors": [
+        "oracle: completed, reward 0.0",
+        "oracle: no passing independently installed test cases"
+      ],
+      "controls": {
+        "nop": {
+          "summary": "runs/batch100-preflight/controls/nl2-xlrd/attempt-2/nop/summary.json",
+          "reused_frozen_baseline": true,
+          "reward": 0.0,
+          "score": {
+            "status": "scored",
+            "install_exit_code": 1,
+            "tests": 26,
+            "failures": 19,
+            "errors": 7,
+            "skipped": 0,
+            "passed": 0
+          }
+        },
+        "oracle": {
+          "summary": "runs/batch100-references/controls/b100-reference-t88/oracle/summary.json",
+          "reward": 0.0,
+          "score": {
+            "status": "scored",
+            "install_exit_code": 1,
+            "tests": 84,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "passed": 84
+          }
+        }
+      },
+      "origin": {
+        "name": "xlrd",
+        "version": "2.0.2",
+        "task_id": "nl2-xlrd",
+        "modules": [
+          "xlrd"
+        ],
+        "source": "https://files.pythonhosted.org/packages/07/5a/377161c2d3538d1990d7af382c79f3b2372e880b65de21b01b1a2b78691e/xlrd-2.0.2.tar.gz",
+        "sha256": "08b5e25de58f21ce71dc7db3b3b8106c1fa776f3024c54e45b45b374e89234c9",
+        "release": "https://pypi.org/project/xlrd/2.0.2/",
+        "status": "located",
+        "source_metadata": {
+          "Homepage": "http://www.python-excel.org/"
+        },
+        "frozen_test_functions": 84,
+        "exact_test_files": 0,
+        "exact_test_function_asts": 0,
+        "upstream_test_functions_in_sdist": 0,
+        "upload_time": "2025-06-14T08:46:39.039607Z",
+        "evidence_note": "Ranked by frozen exact test file and function signature overlap, then release shortlist."
+      },
+      "solution_sha256": {
+        "solve.sh": "1decf06ba44fa842064940e1b322e06d51989f3aafc25ed4b7c7abdb4e006492",
+        "upstream-production.tar.gz": "a3aa39d96e9dc015c6f5bde07748a7f4382c0d023b6a0984e126bc69c8a2e94e"
+      },
+      "saved_payload": "resources/batch100/references/T88/attempt-payloads/release-1"
+    }
+  ],
+  "attempt": 2,
+  "errors": [],
+  "solution": "resources/batch100/references/T88/solution",
+  "solution_sha256": {
+    "solve.sh": "1decf06ba44fa842064940e1b322e06d51989f3aafc25ed4b7c7abdb4e006492",
+    "upstream-production.tar.gz": "bff5a2e0eb12093aaf8a080a7ef3e1be4786c2bc5ef4d20d7a03138e7c338ae8"
+  },
+  "controls": {
+    "nop": {
+      "summary": "runs/batch100-preflight/controls/nl2-xlrd/attempt-2/nop/summary.json",
+      "reused_frozen_baseline": true,
+      "reward": 0.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 1,
+        "tests": 26,
+        "failures": 19,
+        "errors": 7,
+        "skipped": 0,
+        "passed": 0
+      }
+    },
+    "oracle": {
+      "summary": "runs/batch100-references/controls/b100-reference-t88/attempt-2/oracle/summary.json",
+      "reward": 1.0,
+      "score": {
+        "status": "scored",
+        "install_exit_code": 0,
+        "tests": 84,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 84
+      }
+    }
+  },
+  "submitted_diffs": [
+    "CHANGELOG.rst",
+    "LICENSE",
+    "MANIFEST.in",
+    "README.rst",
+    "scripts/runxlrd.py",
+    "setup.cfg",
+    "setup.py",
+    "xlrd/__init__.py",
+    "xlrd/biffh.py",
+    "xlrd/book.py",
+    "xlrd/compdoc.py",
+    "xlrd/formatting.py",
+    "xlrd/formula.py",
+    "xlrd/info.py",
+    "xlrd/sheet.py",
+    "xlrd/timemachine.py",
+    "xlrd/xldate.py"
+  ],
+  "release_search_evidence": "runs/batch100-references/supplement-20261127/source-search.json"
+}

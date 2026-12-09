@@ -1,0 +1,75 @@
+--- a/pyproject.toml
++++ b/pyproject.toml
+@@ -0,0 +1,4 @@
++[build-system]
++requires = []
++build-backend = "loader"
++backend-path = ["_offline_build"]
+--- a/setup.py
++++ b/setup.py
+@@ -1,50 +1,11 @@
+-#!/usr/bin/env python
+-# -*- coding: utf-8 -*-
++from setuptools import find_packages, setup
+ 
+-try:
+-    from setuptools import setup
+-except ImportError:
+-    from distutils.core import setup
+-
+-
+-with open("README.md") as f:
+-    readme = f.read()
+-
+-
+-VERSION = "1.1.0"
+-
+-
++packages = find_packages('.', include=['frontmatter', 'frontmatter.*'])
+ setup(
+-    name="python-frontmatter",
+-    version=VERSION,
+-    description="Parse and manage posts with YAML (or other) frontmatter",
+-    long_description=readme,
+-    long_description_content_type="text/markdown",
+-    author="Chris Amico",
+-    author_email="eyeseast@gmail.com",
+-    url="https://github.com/eyeseast/python-frontmatter",
+-    packages=["frontmatter"],
+-    include_package_data=True,
+-    install_requires=["PyYAML"],
+-    extras_require={
+-        "test": ["pytest", "toml", "pyaml", "mypy", "types-PyYAML", "types-toml"],
+-        "docs": ["sphinx"],
+-    },
+-    tests_require=["python-frontmatter[test]"],
+-    license="MIT",
+-    zip_safe=False,
+-    keywords="frontmatter",
+-    classifiers=[
+-        "Development Status :: 5 - Production/Stable",
+-        "Intended Audience :: Developers",
+-        "License :: OSI Approved :: MIT License",
+-        "Natural Language :: English",
+-        "Programming Language :: Python :: 3",
+-        "Programming Language :: Python :: 3.8",
+-        "Programming Language :: Python :: 3.9",
+-        "Programming Language :: Python :: 3.10",
+-        "Programming Language :: Python :: 3.11",
+-        "Programming Language :: Python :: 3.12",
+-    ],
+-    test_suite="test",
++    name='python-frontmatter',
++    version='1.1.0',
++    packages=packages, py_modules=[],
++    package_dir={"": '.'},
++    package_data={"": ["*", "**/*"]}, include_package_data=True,
++    entry_points={"console_scripts": []},
+ )
+--- a/setup.cfg
++++ b/setup.cfg
+@@ -1,4 +0,0 @@
+-[egg_info]
+-tag_build = 
+-tag_date = 0
+-

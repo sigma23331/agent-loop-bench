@@ -1,0 +1,79 @@
+--- a/pyproject.toml
++++ b/pyproject.toml
+@@ -1,51 +0,0 @@
+-[build-system]
+-requires = ["setuptools>=45", "setuptools_scm>=6.2"]
+-build-backend = "setuptools.build_meta"
+-
+-[tool.setuptools_scm]
+-write_to = "asteval/version.py"
+-version_scheme = "post-release"
+-
+-[tool.setuptools.packages.find]
+-include = ["asteval"]
+-
+-[tool.coverage.run]
+-omit = ["tests/*"]
+-
+-[tool.pytest.ini_options]
+-addopts = "--cov=asteval --cov-report html"
+-
+-[project]
+-name = "asteval"
+-dynamic = ["version"]
+-requires-python = ">= 3.9"
+-description = "Safe, minimalistic evaluator of python expression using ast module"
+-readme = "README.rst"
+-authors = [
+-     {name = "Matthew Newville", email = "matt.newville@gmail.com"}
+-]
+-license = {file = "LICENSE"}
+-keywords = ["AST", "expression evaluation", "eval"]
+-classifiers = [
+-    "Development Status :: 5 - Production/Stable",
+-    "Intended Audience :: Developers",
+-    "License :: OSI Approved :: MIT License",
+-    "Operating System :: OS Independent",
+-    "Programming Language :: Python :: 3.9",
+-    "Programming Language :: Python :: 3.10",
+-    "Programming Language :: Python :: 3.11",
+-    "Programming Language :: Python :: 3.12",
+-    "Programming Language :: Python :: 3.13",
+-    "Programming Language :: Python :: Implementation :: PyPy",
+-    ]
+-
+-[project.urls]
+-Homepage = " https://github.com/lmfit/asteval"
+-Documentation = "https://lmfit.github.io/asteval/"
+-Tracker = "https://github.com/lmfit/asteval/issues"
+-
+-[project.optional-dependencies]
+-dev = ["build", "twine"]
+-doc = ["Sphinx"]
+-test = ["pytest", "pytest-cov", "coverage"]
+-all = ["asteval[dev, doc, test]"]
+--- a/setup.py
++++ b/setup.py
+@@ -1,4 +1,11 @@
+-#!/usr/bin/env python
+-from setuptools import setup
+-if __name__ == "__main__":
+-    setup()
++from setuptools import find_packages, setup
++
++packages = find_packages('.', include=['asteval', 'asteval.*'])
++setup(
++    name='asteval',
++    version='1.0.6',
++    packages=packages, py_modules=[],
++    package_dir={"": '.'},
++    package_data={"": ["*", "**/*"]}, include_package_data=True,
++    entry_points={"console_scripts": []},
++)
+--- a/setup.cfg
++++ b/setup.cfg
+@@ -1,4 +0,0 @@
+-[egg_info]
+-tag_build = 
+-tag_date = 0
+-
